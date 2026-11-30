@@ -1,0 +1,42 @@
+---
+import Legal from '../../../layouts/Legal.astro';
+import { PRODUCT_NAME, GITHUB_PRIVACY_URL } from '../../../site.config.mjs';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Legal
+  title="Gizlilik"
+  path="yasal/gizlilik/"
+  description={`${PRODUCT_NAME} tanıtım sitesinin gizlilik metni taslağı. Site çerez kullanmaz, ziyaretçi izlemez ve kişisel veri toplamaz.`}
+>
+  <p>Bu taslak 30 Kasım 2026 Pazartesi günü yazıldı.</p>
+  <p>Bu metin yalnız bu tanıtım sitesini anlatır. {PRODUCT_NAME} ürünü için ürün açıldığında ayrı bir gizlilik metni yayımlanacak.</p>
+
+  <h2>Bu site hangi bilgileri toplar?</h2>
+  <p>Bu site sizden hiçbir kişisel veri toplamaz. Sitede form, üyelik ya da yorum alanı yok.</p>
+  <ul>
+    <li>Site çerez kullanmaz.</li>
+    <li>Site ziyaretçi sayacı ya da analiz aracı kullanmaz.</li>
+    <li>Site reklam göstermez.</li>
+    <li>Site başka şirketlerin betiklerini yüklemez.</li>
+  </ul>
+
+  <h2>Yazı tipleri</h2>
+  <p>Sitedeki yazı tipleri bu sitenin kendi dosyalarıdır. Tarayıcınız yazı tipi için başka bir şirkete bağlanmaz.</p>
+
+  <h2>Tema seçimi</h2>
+  <p>Açık ya da koyu temayı seçerseniz seçiminiz tarayıcınızda saklanır. Bu bilgi bize gönderilmez.</p>
+  <p>Seçimi silmek için tarayıcınızın site verilerini temizleyebilirsiniz.</p>
+
+  <h2>Siteyi barındıran hizmet</h2>
+  <p>Bu site GitHub Pages üzerinde yayımlanır. GitHub, siteyi sunarken ziyaretçinin IP adresini kaydedebilir.</p>
+  <p>GitHub bu kaydı güvenlik için tutar. Ayrıntılar için <a href={GITHUB_PRIVACY_URL}>GitHub gizlilik bildirimini</a> okuyun.</p>
+
+  <h2>Başka sitelere bağlantılar</h2>
+  <p>Bu sitede GitHub ve geliştirici sitesi gibi başka sitelere bağlantılar var. Bir bağlantıya tıklarsanız o sitenin kuralları geçerli olur.</p>
+
+  <h2>Veri sorumlusu</h2>
+  <p>Veri sorumlusunun adı ve adresi henüz yayımlanmadı. Bu bilgi hukukçu onayından sonra eklenecek.</p>
+  <p>KVKK hakkındaki bilgiler <a href={`${base}yasal/kvkk-aydinlatma/`}>KVKK aydınlatma metninde</a> yer alır.</p>
+</Legal>

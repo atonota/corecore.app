@@ -1,0 +1,30 @@
+---
+import Legal from '../../../layouts/Legal.astro';
+import { PRODUCT_NAME, SITE_REPO_URL } from '../../../site.config.mjs';
+---
+
+<Legal
+  title="Kullanım koşulları"
+  path="yasal/kullanim-kosullari/"
+  description={`${PRODUCT_NAME} tanıtım sitesinin kullanım koşulları taslağı.`}
+>
+  <p>Bu taslak 30 Kasım 2026 Pazartesi günü yazıldı.</p>
+  <p>Bu koşullar yalnız bu tanıtım sitesi için geçerlidir. Ürün için ayrı kullanım koşulları yayımlanacak.</p>
+
+  <h2>Sitenin amacı</h2>
+  <p>Bu site {PRODUCT_NAME} ürününü tanıtır. Ürün henüz kullanıma açık değil.</p>
+  <p>Sitedeki bilgiler proje belgelerine dayanır. Bilgiler bir teklif ya da sözleşme değildir.</p>
+
+  <h2>Bilgilerin değişmesi</h2>
+  <p>Ürün geliştikçe bu sitedeki bilgiler değişebilir. Özellikler, planlar ve durumlar güncellenebilir.</p>
+  <p>Bir özelliğin bugünkü durumu yanındaki etikette yazar.</p>
+
+  <h2>Fiyatlar</h2>
+  <p>Fiyatlar henüz açıklanmadı. Bu sitede hiçbir fiyat yer almaz.</p>
+
+  <h2>Sitenin kaynak kodu</h2>
+  <p>Sitenin kaynak kodu MIT lisansıyla açıktır. Kod <a href={SITE_REPO_URL}>GitHub'da</a> yer alır.</p>
+
+  <h2>Başka siteler</h2>
+  <p>Bu sitede başka sitelere bağlantılar var. O sitelerin içeriği kendi sahiplerinin sorumluluğundadır.</p>
+</Legal>
