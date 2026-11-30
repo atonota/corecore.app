@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Feature from '../../components/Feature.astro';
+import { PRODUCT_NAME, GITHUB_ORG_URL, DEV_SITE_URL, ROADMAP_URL, GUIDELINE_URL } from '../../site.config.mjs';
+---
+
+<Base
+  title="İletişim"
+  path="iletisim/"
+  description={`${PRODUCT_NAME} için müşteri iletişim kanalı henüz açılmadı. Gelişmeyi GitHub, geliştirici sitesi ve yol haritasından izleyebilirsiniz.`}
+>
+  <PageHead eyebrow="İletişim" title="İletişim">
+    <p>Müşteriler için bir iletişim kanalı henüz açılmadı. Bu yüzden bu sayfada e-posta adresi ya da form yok.</p>
+    <p>Kanal açıldığında bu sayfada duyurulacak.</p>
+  </PageHead>
+
+  <section class="section section--tint" aria-labelledby="izleyin">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="izleyin">Gelişmeyi nereden izlersiniz?</h2>
+        <p>Proje açık olarak yürütülüyor. Aşağıdaki üç yerden gelişmeyi izleyebilirsiniz.</p>
+      </div>
+      <div class="grid">
+        <Feature title="GitHub kuruluşu" icon="open">
+          <p>Kaynak kod burada herkese açıktır. Yapılan değişiklikleri buradan görebilirsiniz.</p>
+          <a class="more-link" href={GITHUB_ORG_URL}>GitHub kuruluşuna gidin</a>
+        </Feature>
+        <Feature title="Geliştirici sitesi" icon="panel">
+          <p>Teknik ayrıntılar bu sitede anlatılır. Site yazılımcılar ve teknik yöneticiler içindir.</p>
+          <a class="more-link" href={DEV_SITE_URL}>Geliştirici sitesine gidin</a>
+        </Feature>
+        <Feature title="Yol haritası" icon="signpost">
+          <p>Aşamaların sırası yönerge sitesinde yer alır. Gereksinimler ve kararlar da orada.</p>
+          <a class="more-link" href={ROADMAP_URL}>Yol haritasını görün</a>
+        </Feature>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="neden">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="neden">Neden henüz bir kanal yok?</h2>
+        <p>Ürün henüz kullanıma açık değil. Destek ve satış süreçleri de henüz kurulmadı.</p>
+      </div>
+      <div class="stack">
+        <p>Destek sistemi proje belgelerinde planlandı. Destek talepleri ürün açıldıktan sonra panelden açılacak.</p>
+        <p>Bu sayfadaki bilgiler proje belgelerine dayanır. Belgelerin tamamı yönerge sitesinde yer alır.</p>
+        <ul class="actions" role="list">
+          <li><a class="btn btn-secondary" href={GUIDELINE_URL}>Yönerge sitesine gidin</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>
