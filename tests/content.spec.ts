@@ -148,7 +148,7 @@ test('publish gate fails while demo content remains; the demo report lists the i
   if (!CONTACT_CHANNELS.form_endpoint) expect(gate.stderr).toContain('form_endpoint is empty');
   execFileSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
   const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
-  for (const l of LOCALE_CODES) expect(report).toContain(`## ${l}`);
+  for (const l of LOCALE_CODES) expect(report).toContain(`## Örnek bölümler: ${l}`);
   if (demoLeft) expect(report).toContain('src/content/stories/nordlicht.yaml');
 });
 
