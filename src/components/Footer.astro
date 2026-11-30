@@ -1,0 +1,58 @@
+---
+import Wordmark from './Wordmark.astro';
+import { FOOTER_GROUPS } from '../data/pages.mjs';
+import { DEV_SITE_URL, GITHUB_ORG_URL, ROADMAP_URL, PRODUCT_NAME, SITE_REPO_URL } from '../site.config.mjs';
+
+const base = import.meta.env.BASE_URL;
+const follow = [
+  { href: DEV_SITE_URL, label: 'Geliştirici sitesi' },
+  { href: ROADMAP_URL, label: 'Yol haritası' },
+  { href: GITHUB_ORG_URL, label: 'GitHub kuruluşu' },
+];
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <Wordmark size="footer" />
+        <p>{PRODUCT_NAME} henüz kullanıma açık değil. Ürün geliştiriliyor.</p>
+        <p>Bu site çerez kullanmaz. Ziyaretçileri izlemez.</p>
+      </div>
+      {
+        FOOTER_GROUPS.map((group) => (
+          <nav class="footer-group" aria-label={group.title}>
+            <h2 class="footer-title">{group.title}</h2>
+            <ul role="list">
+              {group.links.map((link) => (
+                <li>
+                  <a class="footer-link" href={`${base}${link.path}`}>
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))
+      }
+      <nav class="footer-group" aria-label="Gelişmeyi izleyin">
+        <h2 class="footer-title">Gelişmeyi izleyin</h2>
+        <ul role="list">
+          {
+            follow.map((link) => (
+              <li>
+                <a class="footer-link" href={link.href}>
+                  {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>Sitenin kaynak kodu MIT lisansıyla açıktır.</p>
+      <a class="footer-link" href={SITE_REPO_URL}>Sitenin kaynak kodu</a>
+    </div>
+  </div>
+</footer>

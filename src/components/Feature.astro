@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import Status, { type StatusKind } from './Status.astro';
+
+interface Props {
+  title: string;
+  status?: StatusKind;
+  icon?: string;
+  /** Heading level inside the card. */
+  level?: 2 | 3;
+  id?: string;
+}
+const { title, status, icon, level = 3, id } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+---
+
+<article class="feature" id={id}>
+  <div class="feature-top">
+    {icon && <Icon name={icon} />}
+    {status && <Status kind={status} />}
+  </div>
+  <Heading class="feature-title">{title}</Heading>
+  <div class="feature-body">
+    <slot />
+  </div>
+</article>

@@ -1,0 +1,17 @@
+---
+// Honest status badge. Only three labels exist; see StatusLegend for their meaning.
+export type StatusKind = 'ready' | 'progress' | 'planned';
+
+interface Props {
+  kind: StatusKind;
+}
+
+const LABELS: Record<StatusKind, string> = {
+  ready: 'Hazır',
+  progress: 'Geliştiriliyor',
+  planned: 'Planlandı',
+};
+const { kind } = Astro.props;
+---
+
+<span class:list={['status', `status--${kind}`]}>{LABELS[kind]}</span>

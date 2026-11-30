@@ -1,0 +1,18 @@
+---
+import { WORDMARK } from '../site.config.mjs';
+
+interface Props {
+  /** Render as plain text (footer) instead of the header size. */
+  size?: 'header' | 'footer';
+}
+const { size = 'header' } = Astro.props;
+const [first, second] = WORDMARK;
+---
+
+<span class:list={['wordmark', `wordmark--${size}`]}>
+  <svg class="wordmark-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+    <rect class="mark-outer" x="1" y="1" width="30" height="30" rx="8" />
+    <rect class="mark-inner" x="9" y="9" width="14" height="14" rx="4" />
+  </svg>
+  <span class="wordmark-text">{first}<span class="wordmark-accent">{second}</span></span>
+</span>

@@ -1,0 +1,22 @@
+---
+import { DEV_SITE_URL, ROADMAP_URL, GITHUB_ORG_URL } from '../site.config.mjs';
+
+interface Props {
+  title?: string;
+}
+const { title = 'Gelişmeyi izleyin' } = Astro.props;
+---
+
+<section class="section cta-band" aria-labelledby="cta-title">
+  <div class="wrap cta-inner">
+    <div class="cta-text">
+      <h2 id="cta-title">{title}</h2>
+      <p>Ürün henüz kullanıma açık değil. Proje belgeleri ve kaynak kodu herkese açıktır.</p>
+    </div>
+    <ul class="actions" role="list">
+      <li><a class="btn btn-primary" href={ROADMAP_URL}>Yol haritasını görün</a></li>
+      <li><a class="btn btn-secondary" href={DEV_SITE_URL}>Geliştirici sitesine gidin</a></li>
+      <li><a class="btn btn-secondary" href={GITHUB_ORG_URL}>Kaynak kodu GitHub'da</a></li>
+    </ul>
+  </div>
+</section>

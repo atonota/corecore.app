@@ -1,0 +1,73 @@
+---
+import '../styles/fonts.css';
+import '../styles/tokens.css';
+import '../styles/global.css';
+import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { PRODUCT_NAME } from '../site.config.mjs';
+
+interface Props {
+  /** Page title without the product name. */
+  title: string;
+  /** One or two plain sentences for search results and link previews. */
+  description: string;
+  /** Path relative to the site base, for example "uygulamalar/". Empty for the home page. */
+  path: string;
+  /** Keep the page out of search indexes (404). */
+  noindex?: boolean;
+}
+
+const { title, description, path, noindex = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const fullTitle = path === '' ? `${PRODUCT_NAME} | Şirket uygulamalarınız tek panelde` : `${title} | ${PRODUCT_NAME}`;
+const canonical = new URL(`${base}${path}`, Astro.site).href;
+---
+
+<!doctype html>
+<html lang="tr" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content={PRODUCT_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="sitemap" href={`${base}sitemap-index.xml`} />
+    <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      // Runs before first paint: marks JS support, restores the saved theme and
+      // keeps the visible focus mode in one place (Tab and Shift+Tab turn it on,
+      // a pointer or touch press turns it off).
+      (function () {
+        var d = document.documentElement;
+        d.setAttribute('data-js', '');
+        try {
+          var t = localStorage.getItem('corecore-theme');
+          if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+        } catch (e) {}
+        addEventListener('keydown', function (e) {
+          if (e.key === 'Tab') d.setAttribute('data-kbd', '');
+        }, true);
+        function off() { d.removeAttribute('data-kbd'); }
+        addEventListener('pointerdown', off, true);
+        addEventListener('touchstart', off, { capture: true, passive: true });
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <Header path={path} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

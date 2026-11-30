@@ -1,0 +1,7 @@
+/*
+ * Self-hosted fonts (SIL OFL 1.1). Only latin and latin-ext subsets, font-display: swap.
+ * Outfit Variable covers all text. JetBrains Mono is declared for code only;
+ * the browser downloads it only on pages that show code.
+ */
+@import '@fontsource-variable/outfit/wght.css';
+@import '@fontsource/jetbrains-mono/latin-400.css';
