@@ -1,0 +1,190 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Feature from '../../components/Feature.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import {
+  PRODUCT_NAME,
+  IDENTITY_NAME,
+  FIRST_APP_NAME,
+  GITHUB_ORG_NAME,
+  GITHUB_ORG_URL,
+  BACKEND_REPO_URL,
+  IDENTITY_REPO_URL,
+  GUIDELINE_URL,
+  ROADMAP_URL,
+} from '../../site.config.mjs';
+
+const licences = [
+  { name: `${PRODUCT_NAME} kendi kodu`, licence: 'MIT' },
+  { name: FIRST_APP_NAME, licence: 'GPL-3.0' },
+  { name: 'Frappe', licence: 'MIT' },
+  { name: 'ERPNext', licence: 'GPL-3.0' },
+  { name: 'Frappe HRMS', licence: 'GPL-3.0' },
+  { name: 'Press', licence: 'AGPL-3.0' },
+  { name: 'Keycloak', licence: 'Apache-2.0' },
+];
+
+const phases = [
+  { id: 'P0', name: 'Altyapı', after: 'Önce gelir.' },
+  { id: 'P1', name: 'Platform çekirdeği', after: 'P0 bitince başlar.' },
+  { id: 'P2', name: 'Ticari katman', after: 'P0 bitince başlar. P1 içindeki giriş adımını da bekler.' },
+  { id: 'P3', name: 'AI', after: 'P1 bitince başlar.' },
+  { id: 'P4', name: `İlk uygulama: ${FIRST_APP_NAME}`, after: 'P1 bitince başlar.' },
+  { id: 'P5', name: 'CRM ve Webshop', after: 'P2 ve P4 bitince başlar.' },
+  { id: 'P6', name: 'Operasyon düzlemi', after: 'P2 bitince başlar.' },
+  { id: 'P7', name: `${IDENTITY_NAME} ürünü`, after: 'P1 ve P2 bitince başlar.' },
+];
+---
+
+<Base
+  title="Hakkımızda"
+  path="hakkimizda/"
+  description={`${PRODUCT_NAME} nedir, neyin üzerine kurulur ve ${IDENTITY_NAME} ile nasıl çalışır? Açık kaynak proje hakkında bilgi.`}
+>
+  <PageHead eyebrow="Hakkımızda" title="Açık kaynak bir yazılım temeli">
+    <p>{PRODUCT_NAME}, şirket uygulamaları için açık kaynak bir temeldir. Proje, GitHub'daki {GITHUB_ORG_NAME} kuruluşunda geliştiriliyor.</p>
+  </PageHead>
+
+  <section class="section section--tint" aria-labelledby="nedir">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="nedir">{PRODUCT_NAME} nedir?</h2>
+        <p>{PRODUCT_NAME} bir SaaS SDK'dır. Bu iki terimi aşağıda açıklıyoruz.</p>
+      </div>
+      <ul class="fact-list" role="list">
+        <li><strong>SaaS</strong><span>İnternet üzerinden abonelikle kullanılan yazılım demektir. Kurulum yapmazsınız.</span></li>
+        <li><strong>SDK</strong><span>Yazılımcıların kendi uygulamalarını kurduğu araç takımıdır.</span></li>
+        <li><strong>Kimler kullanır?</strong><span>Bu araç takımını proje ekibi ve dış geliştiriciler kullanır. Siz, bu temel üzerinde çalışan uygulamaları kullanırsınız.</span></li>
+        <li><strong>Adı neden {PRODUCT_NAME}?</strong><span>İngilizcede "core" çekirdek demektir. Ad, sağlam ve katmanlı bir temeli anlatır.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="temel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="temel">Neyin üzerine kurulu?</h2>
+        <p>{PRODUCT_NAME}, denenmiş açık kaynak yazılımlar üzerine kurulur.</p>
+      </div>
+      <div class="grid">
+        <Feature title="Frappe ve ERPNext" icon="layers">
+          <p>Frappe, açık kaynak bir uygulama çatısıdır. ERPNext, Frappe ile yazılmış bir işletme yönetimi yazılımıdır.</p>
+          <p>{PRODUCT_NAME}, bu iki yazılımın 16. sürümünü kullanır.</p>
+        </Feature>
+        <Feature title="Press" icon="server">
+          <p>Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete ayrı bir site ve veritabanı açar.</p>
+        </Feature>
+        <Feature title="Ayrı panel" icon="panel">
+          <p>Panel ayrı bir web uygulamasıdır. Sunucuyla yalnız API üzerinden konuşur.</p>
+          <p>API, iki yazılımın birbiriyle konuştuğu kapıdır.</p>
+        </Feature>
+        <Feature title="Ortak çekirdek uygulama" icon="database">
+          <p>Her şirket sitesine aynı çekirdek uygulama kurulur. Bu uygulama kimlik, yetki ve menü bilgisini taşır.</p>
+        </Feature>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="iki-urun">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="iki-urun">İki ürün: {PRODUCT_NAME} ve {IDENTITY_NAME}</h2>
+        <p>Proje iki üründen oluşur. İki ürün birbirine bilerek bağlıdır.</p>
+      </div>
+      <ul class="fact-list" role="list">
+        <li>
+          <strong>{PRODUCT_NAME}</strong>
+          <span>Şirket uygulamalarının temelidir. Girişi {IDENTITY_NAME} ürününden alır.</span>
+        </li>
+        <li>
+          <strong>{IDENTITY_NAME}</strong>
+          <span>Projenin kimlik ürünüdür. Keycloak adlı açık kaynak kimlik sunucusuna dayanır.</span>
+        </li>
+        <li>
+          <strong>Bağlantı</strong>
+          <span>{IDENTITY_NAME} ürününün Frappe tarafı {PRODUCT_NAME} ile yazılır.</span>
+        </li>
+        <li>
+          <strong>Değiştirilebilir giriş</strong>
+          <span>{PRODUCT_NAME} varsayılan olarak {IDENTITY_NAME} kullanır. Giriş sağlayıcısı OIDC standardı sayesinde değiştirilebilir.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="lisanslar" id="lisanslar-bolumu">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="lisanslar">Açık kaynak ve lisanslar</h2>
+        <p>{PRODUCT_NAME} kendi kodunu MIT lisansıyla açar. Kullandığı yazılımların kendi lisansları vardır.</p>
+        <p>Kaynak kod GitHub'da herkese açıktır.</p>
+        <ul class="actions" role="list">
+          <li><a class="btn btn-secondary" href={BACKEND_REPO_URL}>{PRODUCT_NAME} kodu</a></li>
+          <li><a class="btn btn-secondary" href={IDENTITY_REPO_URL}>{IDENTITY_NAME} kodu</a></li>
+        </ul>
+      </div>
+      <div class="table-wrap" role="region" aria-labelledby="lisans-tablosu" tabindex="0">
+        <table>
+          <caption id="lisans-tablosu">Yazılımlar ve lisansları</caption>
+          <thead>
+            <tr>
+              <th scope="col">Yazılım</th>
+              <th scope="col">Lisans</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              licences.map((row) => (
+                <tr>
+                  <th scope="row">{row.name}</th>
+                  <td>{row.licence}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="yol">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="yol">Yol haritası</h2>
+        <p>Proje sekiz aşamadan oluşur. Aşamaların sırasını tarih değil bağımlılık belirler.</p>
+      </div>
+      <ol class="phase-list" role="list">
+        {
+          phases.map((phase) => (
+            <li class="phase">
+              <span class="phase-id">{phase.id}</span>
+              <span class="phase-text">
+                <strong>{phase.name}</strong>
+                <span>{phase.after}</span>
+              </span>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="section-foot">
+        <a class="more-link" href={ROADMAP_URL}>Yol haritasının tamamı</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="belgeler">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="belgeler">Proje belgeleri</h2>
+        <p>Gereksinimler, kararlar ve yol haritası tek bir yönerge sitesinde toplanır. Bu sitedeki bilgiler o belgelere dayanır.</p>
+      </div>
+      <ul class="actions" role="list">
+        <li><a class="btn btn-secondary" href={GUIDELINE_URL}>Yönerge sitesine gidin</a></li>
+        <li><a class="btn btn-secondary" href={GITHUB_ORG_URL}>GitHub kuruluşu</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand />
+</Base>
