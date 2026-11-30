@@ -95,6 +95,8 @@ test('unknown address: status 404 with the page in all three languages', async (
   await expect(page.locator('h1')).toHaveCount(1);
   for (const lang of LOCALE_CODES) await expect(page.locator(`main [lang="${lang}"]`)).toHaveCount(1);
   await expect(page.locator('main a.btn')).toHaveCount(3);
-  // Addresses with a trailing slash are not pages.
-  expect((await page.request.get('de/produkte/')).status()).toBe(404);
+  // Addresses with a trailing slash answer with an identical copy whose canonical has no slash.
+  const copy = await page.request.get('de/produkte/');
+  expect(copy.status()).toBe(200);
+  expect(await copy.text()).toContain(`<link rel="canonical" href="${absoluteUrl('de/produkte')}"`);
 });

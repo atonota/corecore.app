@@ -277,18 +277,19 @@ test.describe('FAQ disclosures', () => {
 
 test.describe('theme button', () => {
   test('cycles auto, light, dark and names the next state in the page language', async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'en-gb');
     const button = page.locator('#theme-button');
-    await expect(button).toHaveAttribute('aria-label', 'Switch to the light theme');
+    await expect(button).toHaveAccessibleName('Switch to the light theme');
     await button.click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-    await expect(button).toHaveAttribute('aria-label', 'Switch to the dark theme');
+    await expect(button).toHaveAccessibleName('Switch to the dark theme');
     await button.click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAttribute('aria-label', 'Switch to the system theme');
+    await expect(button).toHaveAccessibleName('Switch to the system theme');
     await page.goto('de');
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAttribute('aria-label', 'Zum Systemdesign wechseln');
+    await expect(button).toHaveAccessibleName('Zum Systemdesign wechseln');
     await button.click();
     await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
   });
@@ -304,6 +305,7 @@ test.describe('theme button', () => {
         configurable: true,
       });
     });
+    await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'tr');
     await page.locator('#theme-button').click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
@@ -403,6 +405,24 @@ test('motion uses the shared easing and positive durations', async ({ page }) =>
 
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
+
+  test('Tab shows the single non-enclosing focus indicator', async ({ page, browserName }) => {
+    await page.setViewportSize({ width: 1366, height: 900 });
+    await open(page, 'de/kontakt');
+    const tabKey = browserName === 'webkit' ? 'Alt+Tab' : 'Tab';
+    let checked = 0;
+    for (let i = 0; i < 25; i++) {
+      await page.keyboard.press(tabKey);
+      const style = await focusStyle(page);
+      if (!style) continue;
+      checked++;
+      const key = `${style.tag}#${style.id}.${style.cls}:${style.text}`;
+      expect(style.outlineStyle === 'none' || style.outlineWidth === 0, `outline on ${key}`).toBe(true);
+      expect(hasRing(style.boxShadow), `ring on ${key}`).toBe(false);
+      expect(hasIndicator(style), `no indicator on ${key}`).toBe(true);
+    }
+    expect(checked).toBeGreaterThan(10);
+  });
 
   test('navigation is a plain open list, content and FAQ work at 320', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });

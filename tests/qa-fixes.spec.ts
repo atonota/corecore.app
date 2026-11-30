@@ -1,0 +1,224 @@
+import { test, expect } from '@playwright/test';
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { PAGES, GERMAN_PAGES, LOCALE_CODES, model, open, frame } from './helpers';
+import { COMPANY } from '../src/site.config.mjs';
+
+// Fixes from the independent QA (qa/DUZELTME-app.md), one test group per item.
+const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]));
+const htmlFiles = (dir: string): string[] =>
+  readdirSync(dir).flatMap((name) => {
+    const full = join(dir, name);
+    return statSync(full).isDirectory() ? htmlFiles(full) : name.endsWith('.html') ? [full] : [];
+  });
+
+test('1. no built page shows raw Markdown markers', () => {
+  const bad: string[] = [];
+  for (const file of htmlFiles('dist')) {
+    const html = readFileSync(file, 'utf8');
+    const m = html.match(/<p>\s*(#|- |\* |\d+\. )[^<]{0,40}/);
+    if (m) bad.push(`${file}: ${m[0]}`);
+  }
+  expect(bad).toEqual([]);
+});
+
+const LISTINGS: Record<string, string> = {
+  products: 'product',
+  services: 'service',
+  solutions: 'solution',
+  customers: 'customer_story',
+  resources: 'resource',
+  news: 'news_item',
+  careers: 'job',
+};
+const listingPages = PAGES.filter((p) => p.type === 'page' && LISTINGS[p.id]);
+
+for (const p of listingPages) {
+  test(`3. /${p.url}: plain count above the cards, page head and cards one section gap apart`, async ({ page }) => {
+    const n = model.children(LISTINGS[p.id], p.locale).length;
+    const category = new Intl.PluralRules(p.locale).select(n);
+    const key = `count.${LISTINGS[p.id]}.${category}`;
+    const expected = (messages[p.locale][key] ?? messages[p.locale][`count.${LISTINGS[p.id]}.other`]).replace('{count}', String(n));
+    for (const width of [320, 1366]) {
+      await page.setViewportSize({ width, height: 900 });
+      await open(page, p.url);
+      await expect(page.locator('.listing-count')).toHaveCount(0);
+      const count = page.locator('main p.count').first();
+      await expect(count).toHaveText(expected);
+      const gap = await page.evaluate(() => {
+        const head = document.querySelector('.page-head .lead-block')!.getBoundingClientRect().bottom;
+        const card = document.querySelector('main .card')!.getBoundingClientRect().top;
+        const probe = document.createElement('div');
+        probe.style.paddingTop = matchMedia('(min-width: 60rem)').matches ? 'var(--sp-9)' : 'var(--sp-7)';
+        document.body.append(probe);
+        const token = parseFloat(getComputedStyle(probe).paddingTop);
+        probe.remove();
+        return { gap: card - head, token };
+      });
+      expect(gap.gap, `gap at ${width}`).toBeLessThanOrEqual(gap.token);
+      // The count sits directly above the first card list.
+      const order = await page.evaluate(() => {
+        const c = document.querySelector('main p.count')!;
+        const list = document.querySelector('main .cards')!;
+        return !!(c.compareDocumentPosition(list) & Node.DOCUMENT_POSITION_FOLLOWING);
+      });
+      expect(order).toBe(true);
+    }
+  });
+}
+
+test('4. German pages at 320: no word of 10 letters or fewer is hyphenated', async ({ page, browserName }, testInfo) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  const found: string[] = [];
+  for (const p of GERMAN_PAGES) {
+    await open(page, p.url);
+    const broken = await page.evaluate(() => {
+      const out: string[] = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      let node: Node | null;
+      while ((node = walker.nextNode())) {
+        const el = node.parentElement;
+        if (!el || el.closest('[hidden], .visually-hidden, script, style') || getComputedStyle(el).display === 'none') continue;
+        const text = node.textContent || '';
+        for (const m of text.matchAll(/\p{L}+/gu)) {
+          if (m[0].length > 10) continue;
+          const range = document.createRange();
+          range.setStart(node, m.index!);
+          range.setEnd(node, m.index! + m[0].length);
+          const rects = Array.from(range.getClientRects()).filter((r) => r.width > 0);
+          if (rects.length > 1 && Math.abs(rects[0].top - rects[rects.length - 1].top) > 2) out.push(m[0]);
+        }
+      }
+      return out;
+    });
+    for (const w of broken) found.push(`${p.url}: ${w}`);
+  }
+  if (browserName === 'webkit') {
+    // WebKit has no minimum word length; it is reported, not failed.
+    testInfo.annotations.push({ type: 'webkit-hyphenation', description: `${found.length} short words broken: ${found.slice(0, 10).join(', ')}` });
+    return;
+  }
+  expect(found).toEqual([]);
+});
+
+test.describe('5. 404 page', () => {
+  test('puts the visitor language first and has only neutral navigation', async ({ page }) => {
+    const res = await page.goto('tr/olmayan-sayfa');
+    expect(res?.status()).toBe(404);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'tr-TR');
+    await expect(page).toHaveTitle(messages['tr-TR']['notfound.title'] + ' | corecore');
+    await expect(page.locator('main [lang]').first()).toHaveAttribute('lang', 'tr-TR');
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('h1')).toHaveText(messages['tr-TR']['notfound.title']);
+    const header = page.locator('body > header');
+    await expect(header.locator('#site-menu, .site-nav')).toHaveCount(0);
+    for (const l of LOCALE_CODES) {
+      await expect(header.locator(`a[hreflang="${l}"]`)).toHaveCount(1);
+    }
+    await expect(page.locator('body > footer')).toHaveCount(1);
+  });
+
+  test.describe('without JavaScript', () => {
+    test.use({ javaScriptEnabled: false });
+    test('shows the three language blocks in the owner order', async ({ page }) => {
+      await page.goto('en-gb/missing');
+      const langs = await page.locator('main [lang]').evaluateAll((els) => els.map((e) => e.getAttribute('lang')));
+      expect(langs).toEqual(['de-DE', 'en-GB', 'tr-TR']);
+      await expect(page.locator('h1')).toHaveCount(1);
+    });
+  });
+});
+
+test('6. every X.html whose folder X/ exists has an identical X/index.html, left out of the sitemap', async ({ request }) => {
+  const copies: string[] = [];
+  for (const file of htmlFiles('dist')) {
+    if (file.endsWith('index.html')) continue;
+    const folder = file.slice(0, -'.html'.length);
+    if (existsSync(folder) && statSync(folder).isDirectory()) {
+      const copy = join(folder, 'index.html');
+      expect(existsSync(copy), copy).toBe(true);
+      expect(readFileSync(copy).equals(readFileSync(file)), copy).toBe(true);
+      copies.push(copy);
+    }
+  }
+  expect(copies.length).toBeGreaterThan(20);
+  const xml = await (await request.get('sitemap.xml')).text();
+  expect(xml).not.toMatch(/\/<\/loc>|index\.html/);
+  // A trailing-slash address now answers with the same page.
+  expect((await request.get('de/produkte/')).status()).toBe(200);
+});
+
+test('7. demo report count equals the count the publish gate finds', () => {
+  spawnSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
+  const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
+  const listed = Number(report.match(/Toplam: (\d+)/)![1]);
+  const items = report.split('\n').filter((l) => l.startsWith('- ')).length;
+  const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
+  const found = Number((gate.stderr.match(/failed: (\d+) problem/) || [, '0'])[1]);
+  expect(items).toBe(listed);
+  expect(listed).toBe(found);
+});
+
+test('8. the built site has no hidden files (Pages upload would drop them)', () => {
+  const hidden: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      if (name.startsWith('.')) hidden.push(join(dir, name));
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+    }
+  };
+  walk('dist');
+  expect(hidden).toEqual([]);
+});
+
+test('9 and 10. shared status labels and demo name suffix', () => {
+  expect(messages['de-DE']['status.ready']).toBe('Verfügbar');
+  expect(messages['en-GB']['status.ready']).toBe('Available');
+  expect(messages['tr-TR']['status.ready']).toBe('Hazır');
+  const offenders: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (readFileSync(full, 'utf8').includes('(Muster)')) offenders.push(full);
+    }
+  };
+  walk('src/content');
+  expect(offenders).toEqual([]);
+});
+
+test('11. breadcrumb separator is a CSS-drawn "›"', async ({ page }) => {
+  await open(page, 'de/produkte/plattform');
+  const sep = await page.evaluate(() => getComputedStyle(document.querySelectorAll('.breadcrumbs li')[1], '::before').content);
+  expect(sep.startsWith('"›"')).toBe(true);
+  await expect(page.locator('.breadcrumbs')).not.toContainText('›');
+});
+
+test('12. theme button lives in the menu at narrow widths and in the header on wide screens', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await open(page, 'de');
+  const theme = page.locator('#theme-button');
+  await expect(theme).toBeHidden();
+  await page.locator('#menu-button').click();
+  await expect(theme).toBeVisible();
+  expect(await theme.evaluate((el) => !!el.closest('#site-menu'))).toBe(true);
+  await expect(theme).toContainText(messages['de-DE']['theme.to_light']);
+  // Logo, primary action and menu button keep their room in the top rows.
+  const boxes = await page.evaluate(() =>
+    ['.brand', '.header-cta', '#menu-button'].map((s) => document.querySelector(s)!.getBoundingClientRect().width),
+  );
+  for (const w of boxes) expect(w).toBeGreaterThan(40);
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await frame(page);
+  await expect(page.locator('#menu-button')).toBeHidden();
+  await expect(theme).toBeVisible();
+});
+
+test('13. copyright line from the company setting and the year, demo-marked while invented', async ({ page }) => {
+  await open(page, 'en-gb');
+  const line = page.locator('footer', { hasText: '©' }).locator('p', { hasText: '©' });
+  await expect(line).toHaveText(`© ${new Date().getUTCFullYear()} ${COMPANY.legal_company_name}`);
+  if (COMPANY.demo) expect(await line.evaluate((el) => !!el.closest('[data-demo]'))).toBe(true);
+});

@@ -49,9 +49,10 @@ for (const p of TEMPLATE_PAGES) {
 test('axe with the menu and every sub-list open, explicit dark theme', async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 740 });
   await open(page, 'tr');
-  await page.locator('#theme-button').click();
-  await page.locator('#theme-button').click();
+  // The theme button sits in the menu at narrow widths.
   await page.locator('#menu-button').click();
+  await page.locator('#theme-button').click();
+  await page.locator('#theme-button').click();
   for (const toggle of await page.locator('#site-menu .sub-toggle').all()) await toggle.click();
   expect(await scan(page, 'menu')).toEqual([]);
 });

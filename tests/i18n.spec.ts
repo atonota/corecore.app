@@ -21,19 +21,6 @@ test('message files have identical, non-empty keys', () => {
   }
 });
 
-test('listing counts use the plural rules of the page locale', async ({ request }) => {
-  const one: Record<string, string> = { 'de-DE': 'veröffentlichter Eintrag', 'en-GB': 'published entry', 'tr-TR': 'yayımlanmış kayıt' };
-  for (const p of PAGES.filter((x) => ['page:products', 'page:careers', 'page:news'].includes(x.key))) {
-    const html = await (await request.get(p.url)).text();
-    const m = html.match(/<p class="listing-count">([^<]+)<\/p>/);
-    expect(m, p.url).toBeTruthy();
-    const n = Number(m![1].match(/\d+/)![0]);
-    const category = new Intl.PluralRules(p.locale).select(n);
-    expect(m![1], p.url).toBe(messages[p.locale][`listing.count.${category in { one: 1 } && messages[p.locale]['listing.count.one'] ? category : 'other'}`].replace('{count}', String(n)));
-    if (n === 1) expect(m![1]).toContain(one[p.locale]);
-  }
-});
-
 test('glossary has every term in all three languages', () => {
   const glossary = JSON.parse(readFileSync('src/i18n/glossary.json', 'utf8'));
   expect(glossary.terms.length).toBeGreaterThan(10);
