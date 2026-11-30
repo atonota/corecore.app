@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Feature from '../../components/Feature.astro';
+import Status from '../../components/Status.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { PRODUCT_NAME, IDENTITY_NAME } from '../../site.config.mjs';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base
+  title="Kurumsal"
+  path="kurumsal/"
+  description={`${PRODUCT_NAME} kurumsal ihtiyaçlar: kurumsal giriş, ayrılmış kaynak kademeleri, destek düzeyleri, onaylı destek erişimi ve denetim. Her maddenin durumu yazılıdır.`}
+>
+  <PageHead eyebrow="Kurumsal" title="Büyük kuruluşların ihtiyaçları">
+    <p>Büyük kuruluşların ek güvenlik ve denetim ihtiyaçları olur. Bu sayfa belgelerde yer alan kurumsal maddeleri anlatır.</p>
+    <p>Bu maddelerin çoğu planlandı. Hiçbiri bugün bir söz ya da sözleşme maddesi değildir.</p>
+  </PageHead>
+
+  <section class="section section--tint" aria-labelledby="kimlik">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="kimlik">Kurumsal giriş</h2>
+        <p>Giriş {IDENTITY_NAME} ile yapılır. Kuruluşlar giriş kurallarını kendi ihtiyaçlarına göre sıkılaştırabilecek.</p>
+      </div>
+      <div class="grid">
+        <Feature title="Zorunlu kurumsal giriş" icon="building" status="progress">
+          <p>Kuruluşunuz kurumsal girişi zorunlu yapabilecek. Bu durumda çalışanlar sosyal hesapla bu kuralı aşamaz.</p>
+        </Feature>
+        <Feature title="Güvenli hesap bağlama" icon="link" status="progress">
+          <p>Bir dış hesap, e-posta adresi aynı diye kendiliğinden bağlanmaz.</p>
+          <p>Kullanıcı yeni bir bağ eklerken kimliğini yeniden doğrular.</p>
+        </Feature>
+        <Feature title="Tek oturum" icon="key" status="progress">
+          <p>Çalışanlar bir kez giriş yapar. Bütün uygulamalara aynı oturumla girer.</p>
+        </Feature>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="kaynak">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="kaynak">Ayrılmış kaynak kademeleri</h2>
+        <p>Hassas veri taşıyan müşteriler için üç ayrım kademesi planlandı. Kademe, verinin hassasiyetine ve sözleşmeye göre seçilir.</p>
+      </div>
+      <ol class="steps" role="list">
+        <li class="step">
+          <h3>Ortak altyapı</h3>
+          <p>Varsayılan kademedir. Her şirketin yine kendi site ve veritabanı vardır.</p>
+        </li>
+        <li class="step">
+          <h3>Ayrı uygulama ortamı</h3>
+          <p>Şirketinize ayrı bir uygulama ortamı açılır. Veritabanı kullanıcısı ve şifreleme anahtarı da ayrıdır.</p>
+        </li>
+        <li class="step">
+          <h3>Ayrı sunucu</h3>
+          <p>Şirketinize ayrı bir sunucu ya da sanal makine ayrılır. Ağ ve gizli anahtarlar da ayrıdır.</p>
+        </li>
+      </ol>
+      <p class="section-foot notice-row">
+        <span>Bu kademelerin durumu:</span>
+        <Status kind="planned" />
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="destek">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="destek">Destek ve denetim</h2>
+        <p>Kurumsal müşteriler kimin ne yaptığını bilmek ister. Aşağıdaki maddeler bu ihtiyaç içindir.</p>
+      </div>
+      <div class="grid">
+        <Feature title="Destek düzeyleri" icon="support" status="planned">
+          <p>Destek yanıt süreleri plan kademesine göre belirlenecek. Türkiye'deki çalışma saatleri ve resmi tatiller hesaba katılacak.</p>
+        </Feature>
+        <Feature title="Onaylı destek erişimi" icon="key" status="planned">
+          <p>Destek ekibi sitenize yalnız sizin onayınızla girer. Onay belli bir süre için verilir.</p>
+          <p>İsterseniz erişimi süre dolmadan geri alırsınız. Her erişim kayda geçer.</p>
+        </Feature>
+        <Feature title="İkinci kişi onayı" icon="people" status="planned">
+          <p>Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek.</p>
+          <p>Operatör işlemleri için günlük bir denetim raporu hazırlanacak.</p>
+        </Feature>
+        <Feature title="Denetim kayıtları" icon="log" status="progress">
+          <p>Kayıtlardaki değişiklikler ve AI işlemleri kayda geçer. Yöneticiler için bir görüntüleme ekranı planlandı.</p>
+        </Feature>
+        <Feature title="Kendi alan adınız" icon="link" status="planned">
+          <p>Sitenizi kendi alan adınıza bağlayabileceksiniz. Bunun için alan adınızda bir DNS kaydı tanımlarsınız.</p>
+        </Feature>
+        <Feature title="Yedek ve geri yükleme" icon="layers" status="progress">
+          <p>Yedekler her gün başka bir depoya şifreli olarak alınacak. Geri yükleme düzenli olarak denenecek.</p>
+        </Feature>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sonraki">
+    <div class="wrap split">
+      <div class="section-head">
+        <h2 id="sonraki">Kurumsal plan</h2>
+        <p>Kurumsal plan, belgelerdeki dört plandan biridir. Fiyatı ve sınırları henüz açıklanmadı.</p>
+      </div>
+      <div class="stack">
+        <p>Güvenlik yaklaşımının tamamı ayrı bir sayfada anlatılır.</p>
+        <ul class="actions" role="list">
+          <li><a class="btn btn-secondary" href={`${base}guvenlik-ve-uyum/`}>Güvenlik ve uyum</a></li>
+          <li><a class="btn btn-secondary" href={`${base}fiyatlandirma/`}>Planlar</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</Base>
