@@ -2,7 +2,6 @@
   "meta.home_title": "{product}: Ihre Unternehmensanwendungen in einem Panel",
   "meta.page_title": "{page} | {product}",
   "skip.link": "Zum Inhalt springen",
-  "header.home_label": "Startseite",
   "header.menu": "Menü",
   "header.nav_label": "Hauptnavigation",
   "header.offerings": "Produkte & Dienstleistungen",
@@ -65,7 +64,6 @@
   "legal.written": "Entwurf vom {date}.",
   "listing.count.one": "{count} veröffentlichter Eintrag",
   "listing.count.other": "{count} veröffentlichte Einträge",
-  "listing.more": "Mehr zu {title}",
   "detail.back": "Zurück zur Übersicht: {page}",
   "detail.related_products": "Zugehörige Produkte",
   "detail.related_services": "Zugehörige Dienstleistungen",
@@ -94,7 +92,6 @@
   "contact.intent.supplier": "Lieferanten",
   "contact.intent.media": "Presse und Medien",
   "contact.intent.general": "Allgemeine Fragen",
-  "contact.context_title": "Ihr Anliegen",
   "contact.context_intent": "Sie fragen zum Thema: {intent}.",
   "contact.context_item": "Sie fragen zu: {title}.",
   "contact.context_none": "Wählen Sie unten ein Thema. Jedes Thema nennt den Weg, der heute offen ist.",
@@ -106,7 +103,6 @@
   "redirect.link": "Zur deutschen Startseite",
   "sitemap.intro": "Hier finden Sie alle veröffentlichten Seiten dieser Sprache.",
   "home.status_notice": "{product} ist noch nicht verfügbar.",
-  "home.legend_title": "Was die Statusangaben bedeuten",
   "form.required": "Pflichtfeld",
   "form.optional": "optional",
   "form.error_summary": "Bitte prüfen Sie diese Angaben:",
@@ -151,5 +147,6 @@
   "job.location": "Standort: {location}. Vollzeit.",
   "home.cta_products": "Produkte ansehen",
   "home.cta_demo": "Demo anfragen",
-  "thanks.next": "Wie geht es weiter?"
+  "thanks.next": "Wie geht es weiter?",
+  "header.home_link": "{product}, Startseite"
 }

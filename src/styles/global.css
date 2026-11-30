@@ -11,6 +11,12 @@
   box-sizing: border-box;
 }
 
+/* Flex and grid items may shrink below their longest word. Long words then break at syllables
+   (hyphens) or, only for strings longer than a line, through overflow-wrap: break-word. */
+:where(body *) {
+  min-width: 0;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -144,6 +150,15 @@ html[data-kbd] a:not([class]):focus-visible {
   text-decoration-color: var(--c-focus);
 }
 
+/* Native radio buttons and checkboxes: the bar sits under the whole choice row, not on the round control. */
+html[data-kbd] .choice input:focus-visible {
+  box-shadow: none;
+}
+
+html[data-kbd] .choice:has(:focus-visible) {
+  box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus);
+}
+
 /* The skip target is not a control; focus moves on to its first link. */
 html[data-kbd] main:focus-visible {
   box-shadow: none;
@@ -247,10 +262,12 @@ html[data-kbd] main:focus-visible {
 
 /* ---------- Buttons ---------- */
 .btn {
-  display: inline-flex;
-  align-items: center;
+  /* A grid track that may shrink lets a long label wrap inside the button instead of overflowing. */
+  display: inline-grid;
+  grid-template-columns: minmax(0, max-content);
+  align-content: center;
   justify-content: center;
-  gap: var(--sp-2);
+  max-width: 100%;
   min-height: var(--hit);
   min-width: var(--hit);
   padding: var(--sp-2) var(--sp-5);
@@ -683,6 +700,11 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 .lead-block > p {
   font-size: var(--fs-lead);
   color: var(--c-ink-2);
+}
+
+.listing-count {
+  color: var(--c-ink-2);
+  font-weight: var(--fw-strong);
 }
 
 /* ---------- Hero ---------- */
@@ -1636,6 +1658,12 @@ html[data-kbd] .cta-band .btn-primary:focus-visible {
   resize: vertical;
 }
 
+/* The focus bar is a straight line: the field's bottom corners lose their radius in focus mode. */
+html[data-kbd] .field :is(input, textarea):focus-visible {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
 .field [aria-invalid='true'] {
   border-color: var(--c-accent);
 }
@@ -1743,4 +1771,33 @@ html[data-kbd] .cta-band .btn-primary:focus-visible {
 .footer-company {
   display: grid;
   gap: var(--sp-1);
+}
+
+/* ---------- Standalone links keep the full hit area ---------- */
+/* A shrinkable grid track lets long labels wrap inside the link at 200 percent text. */
+.nav-link,
+.sub-link,
+.footer-link,
+.more-link,
+.card-title a,
+.breadcrumbs a,
+.sitemap-group a,
+.form-summary a {
+  display: inline-grid;
+  grid-template-columns: minmax(0, max-content);
+  align-content: center;
+  min-height: var(--hit);
+}
+
+.nav-link,
+.sub-link {
+  display: grid;
+}
+
+.footer-link,
+.more-link,
+.breadcrumbs a,
+.sitemap-group a,
+.card-title a {
+  min-width: var(--hit);
 }

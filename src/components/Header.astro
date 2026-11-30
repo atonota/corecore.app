@@ -3,6 +3,7 @@ import Wordmark from './Wordmark.astro';
 import { HEADER, LOCALES } from '../data/registry.mjs';
 import { t } from '../i18n/index.mjs';
 import { getModel, href, type Route } from '../lib/site';
+import { PRODUCT_NAME } from '../site.config.mjs';
 
 interface Props {
   locale: string;
@@ -47,7 +48,7 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
 
 <header class="site-header" data-labels={JSON.stringify({ light: t(locale, 'theme.to_light'), dark: t(locale, 'theme.to_dark'), auto: t(locale, 'theme.to_auto') })}>
   <div class="header-inner">
-    <a class="brand" href={href(home)} aria-label={t(locale, 'header.home_label')}>
+    <a class="brand" href={href(home)} aria-label={t(locale, 'header.home_link', { product: PRODUCT_NAME })}>
       <Wordmark />
     </a>
     <button id="menu-button" class="menu-button js-only" type="button" aria-expanded="false" aria-controls="site-menu">

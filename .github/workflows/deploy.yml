@@ -40,7 +40,7 @@ jobs:
         run: npx playwright install --with-deps chromium webkit
 
       - name: Run Playwright tests
-        run: npx playwright test --project=chromium --project=webkit --project=iphone-13
+        run: npx playwright test --project=chromium --project=webkit --project=iphone-13 --project=pseudo
 
       - name: Upload Playwright report
         if: always()
@@ -52,6 +52,12 @@ jobs:
             test-results/
           retention-days: 14
           if-no-files-found: ignore
+
+      # Publish gate: fails while demo content remains, the form endpoint is empty
+      # or the company information is missing. Nothing reaches Pages until it passes.
+      - name: Check publish readiness
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: npm run check:publish
 
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

@@ -99,7 +99,9 @@ const hidden = computedType && records.length === 0;
           <div class="faq">
             {items.map((item) => (
               <details>
-                <summary>{fill(item.title)}</summary>
+                <summary>
+                  <span>{fill(item.title)}</span>
+                </summary>
                 <div class="faq-answer" set:html={rich(item.text)} />
               </details>
             ))}

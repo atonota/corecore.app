@@ -36,7 +36,7 @@ translations:
       - 71% want to use AI only with human approval.
       - 58% name data protection as the biggest hurdle.
   tr-TR:
-    status: "published"
+    status: "draft"
     slug: "orta-olcekli-sirketlerde-dijitallesme-2026"
     title: "Rapor: orta ölçekli şirketlerde dijitalleşme 2026"
     summary: "200 orta ölçekli şirketle panel, AI ve veri koruma üzerine yapılan bir anket."

@@ -80,7 +80,7 @@ const year = new Date().getUTCFullYear();
       </nav>
       {
         company.length > 0 && (
-          <div class="footer-company">
+          <div class="footer-company" data-demo={COMPANY.demo ? '' : undefined}>
             {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
             {company.slice(1).map((line) => <p>{line}</p>)}
           </div>

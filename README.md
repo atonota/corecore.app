@@ -1,12 +1,18 @@
 # corecore.app
 
-Bu depo corecore tanıtım sitesinin kaynak kodudur. Site, işletme sahipleri ve bilgi işlem yöneticileri içindir.
+Bu depo corecore tanıtım sitesinin kaynak kodudur. Site, şirket sahipleri ve bilgi işlem yöneticileri içindir.
 
-corecore henüz kullanıma açık değil. Site, ürünün bugünkü durumunu dürüstçe anlatır.
+Site üç dilde yayımlanır. Diller sırasıyla Almanca, İngilizce ve Türkçedir. Almanca ilk dildir.
+
+Sitedeki birçok metin örnek içeriktir. Yayından önce bu içerik gerçek içerikle değiştirilmelidir. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
 
 ## Site nerede yayımlanır?
 
 Site GitHub Pages üzerinde yayımlanacak. Adres şudur: https://atonota.github.io/corecore.app/
+
+Kök adres ziyaretçiyi Almanca ana sayfaya gönderir. GitHub Pages kalıcı yönlendirme (301) yapamaz. Bu yüzden kök sayfa tarayıcıyı yönlendirir. Gerçek 301 yönlendirmesi için ileride kendi alan adının sunucusu ya da bir ara sunucu gerekir.
+
+Adreslerin sonunda eğik çizgi yoktur. Örneğin `/de/produkte` adresini `de/produkte.html` dosyası karşılar.
 
 ## Siteyi kendi bilgisayarınızda açma
 
@@ -16,6 +22,8 @@ Node.js 24 gerekir. Komutları sırayla çalıştırın:
 2. Siteyi derleyin: `npm run build`
 3. Derlenen siteyi açın: `npm run preview`
 
+`npm run build` iki çıktı üretir. `dist` klasörü yayımlanacak sitedir. `dist-pseudo` klasörü yalnız testler içindir. Bu klasörde bütün arayüz metinleri yüzde 40 uzatılır.
+
 ## Testler
 
 Testler Playwright ile çalışır. Chromium ve WebKit tarayıcıları kullanılır.
@@ -24,11 +32,18 @@ Testler Playwright ile çalışır. Chromium ve WebKit tarayıcıları kullanıl
 2. Siteyi derleyin: `npm run build`
 3. Testleri çalıştırın: `npx playwright test --workers=1`
 
-4341 numaralı bağlantı noktası doluysa `PW_PORT` değişkeniyle başka bir numara verin.
+Testler 4341 ve 4342 numaralı bağlantı noktalarını kullanır. Bu noktalar doluysa `PW_PORT` ile başka numara verin.
+
+## Yayın öncesi kontrol
+
+- `npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar.
+- `npm run check:publish` komutu örnek içerik kaldığında hata verir. Form adresi ya da şirket bilgileri boşsa da hata verir.
+
+Yayın iş akışı bu kontrolü GitHub Pages adımından önce çalıştırır.
 
 ## Ürün adı ve adresler
 
-Ürün adı, site adresleri ve depo bağlantıları tek bir dosyadadır: `src/site.config.mjs`. Sayfalar bu değerleri o dosyadan okur.
+Ürün adı, site adresleri ve depo bağlantıları tek bir dosyadadır: `src/site.config.mjs`. Sayfalar ve içerik bu değerleri o dosyadan okur.
 
 ## Lisans
 

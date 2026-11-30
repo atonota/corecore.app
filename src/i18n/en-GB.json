@@ -2,7 +2,6 @@
   "meta.home_title": "{product}: your company apps in one panel",
   "meta.page_title": "{page} | {product}",
   "skip.link": "Skip to content",
-  "header.home_label": "Home",
   "header.menu": "Menu",
   "header.nav_label": "Main navigation",
   "header.offerings": "Products & services",
@@ -65,7 +64,6 @@
   "legal.written": "Draft dated {date}.",
   "listing.count.one": "{count} published entry",
   "listing.count.other": "{count} published entries",
-  "listing.more": "More about {title}",
   "detail.back": "Back to the overview: {page}",
   "detail.related_products": "Related products",
   "detail.related_services": "Related services",
@@ -94,7 +92,6 @@
   "contact.intent.supplier": "Suppliers",
   "contact.intent.media": "Press and media",
   "contact.intent.general": "General questions",
-  "contact.context_title": "Your enquiry",
   "contact.context_intent": "You are asking about: {intent}.",
   "contact.context_item": "You are asking about: {title}.",
   "contact.context_none": "Choose a topic below. Each topic names the channel that is open today.",
@@ -106,7 +103,6 @@
   "redirect.link": "Go to the German home page",
   "sitemap.intro": "This page lists every published page in this language.",
   "home.status_notice": "{product} is not available yet.",
-  "home.legend_title": "What the status labels mean",
   "form.required": "Required",
   "form.optional": "optional",
   "form.error_summary": "Please check these details:",
@@ -151,5 +147,6 @@
   "job.location": "Location: {location}. Full time.",
   "home.cta_products": "Explore products",
   "home.cta_demo": "Request a demo",
-  "thanks.next": "What next?"
+  "thanks.next": "What next?",
+  "header.home_link": "{product}, home"
 }

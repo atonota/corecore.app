@@ -109,7 +109,7 @@ translations:
   tr-TR:
     status: published
     title: İletişim
-    summary: Satış, tanıtım, iş ortaklığı ve {{PRODUCT_NAME}} hakkındaki diğer sorularınız için ekibimizle görüşün.
+    summary: Satış, tanıtım, iş ortaklığı ve diğer sorularınız için ekibimizle görüşün.
     body: |
       Konunuzu seçin. Form, konuya uygun alanları gösterir. Genellikle bir iş günü içinde yanıt veririz.
     sections:

@@ -22,8 +22,10 @@ interface Props {
   alternates: { locale: string; route: Route | null }[];
   /** Keep the page out of search indexes (404, thank-you). */
   noindex?: boolean;
+  /** The whole page is invented demo content (marker only, nothing visible). */
+  demo?: boolean;
 }
-const { locale, title, description, route, alternates, noindex = false } = Astro.props;
+const { locale, title, description, route, alternates, noindex = false, demo = false } = Astro.props;
 const base = SITE_BASE;
 const canonical = route ? absolute(route) : null;
 const published = alternates.filter((a) => a.route);
@@ -73,7 +75,7 @@ const ogLocale = locale.replace('-', '_');
   <body>
     <a class="skip-link" href="#main">{t(locale, 'skip.link')}</a>
     <Header locale={locale} route={route} alternates={alternates} />
-    <main id="main" tabindex="-1">
+    <main id="main" tabindex="-1" data-demo={demo ? '' : undefined}>
       <slot />
     </main>
     <Footer locale={locale} />

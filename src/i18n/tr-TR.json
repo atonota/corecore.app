@@ -2,7 +2,6 @@
   "meta.home_title": "{product}: şirket uygulamalarınız tek panelde",
   "meta.page_title": "{page} | {product}",
   "skip.link": "İçeriğe geç",
-  "header.home_label": "Ana sayfa",
   "header.menu": "Menü",
   "header.nav_label": "Ana menü",
   "header.offerings": "Ürün ve hizmetler",
@@ -62,10 +61,9 @@
   "legend.planned": "Bu parça proje belgelerinde yer alıyor. Kodu henüz yazılmadı.",
   "legal.draft_title": "Taslak: hukukçu onayı bekliyor",
   "legal.draft_text": "Bu metin bir taslaktır. Bir hukukçu metni henüz incelemedi. Metin, onaydan sonra değişebilir.",
-  "legal.written": "Taslak tarihi: {date}.",
+  "legal.written": "Bu taslak {date} günü yazıldı.",
   "listing.count.one": "{count} yayımlanmış kayıt",
   "listing.count.other": "{count} yayımlanmış kayıt",
-  "listing.more": "{title} hakkında daha fazlası",
   "detail.back": "Genel bakışa dönün: {page}",
   "detail.related_products": "İlgili ürünler",
   "detail.related_services": "İlgili hizmetler",
@@ -94,7 +92,6 @@
   "contact.intent.supplier": "Tedarikçiler",
   "contact.intent.media": "Basın ve medya",
   "contact.intent.general": "Genel sorular",
-  "contact.context_title": "Talebiniz",
   "contact.context_intent": "Sorduğunuz konu: {intent}.",
   "contact.context_item": "Sorduğunuz kayıt: {title}.",
   "contact.context_none": "Aşağıdan bir konu seçin. Her konu, bugün açık olan yolu gösterir.",
@@ -106,7 +103,6 @@
   "redirect.link": "Almanca ana sayfaya gidin",
   "sitemap.intro": "Bu sayfa, bu dildeki bütün yayımlanmış sayfaları listeler.",
   "home.status_notice": "{product} henüz kullanıma açık değil.",
-  "home.legend_title": "Durum etiketleri ne anlatır?",
   "form.required": "Zorunlu alan",
   "form.optional": "isteğe bağlı",
   "form.error_summary": "Lütfen bu bilgileri kontrol edin:",
@@ -151,5 +147,6 @@
   "job.location": "Çalışma yeri: {location}. Tam zamanlı.",
   "home.cta_products": "Ürünleri inceleyin",
   "home.cta_demo": "Tanıtım isteyin",
-  "thanks.next": "Sırada ne var?"
+  "thanks.next": "Sırada ne var?",
+  "header.home_link": "{product}, ana sayfa"
 }

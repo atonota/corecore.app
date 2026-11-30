@@ -7,7 +7,7 @@ import HeroArt from '../components/HeroArt.astro';
 import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
 import { FOOTER } from '../data/registry.mjs';
-import { t } from '../i18n/index.mjs';
+import { t, tp } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
 import { getModel, href, resolver, type Route } from '../lib/site';
 import { fill, plain, renderRich } from '../lib/text.mjs';
@@ -78,11 +78,24 @@ if (route.type === 'service') contactQuery.service_id = route.id;
 if (route.type === 'solution') contactQuery.solution_id = route.id;
 const productsPage = model.get('page:products', locale);
 
+// Listing pages show how many entries are published, with the locale's plural rules.
+const LISTING_TYPES: Record<string, string> = {
+  products: 'product',
+  services: 'service',
+  solutions: 'solution',
+  customers: 'customer_story',
+  resources: 'resource',
+  news: 'news_item',
+  careers: 'job',
+};
+const listingType = route.type === 'page' ? LISTING_TYPES[route.id] : undefined;
+const listingCount = listingType ? model.children(listingType, locale).length : null;
+
 let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
 ---
 
-<Base locale={locale} title={title} description={plain(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system}>
+<Base locale={locale} title={title} description={plain(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system} demo={!!record.demo}>
   {
     isHome ? (
       <section class="hero" aria-labelledby="hero-title" data-demo={record.demo ? '' : undefined}>
@@ -122,6 +135,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
           <h1>{fill(tr.title)}</h1>
           <div class="lead-block">
             <p class="lead">{fill(tr.summary)}</p>
+            {listingCount !== null && <p class="listing-count">{tp(locale, 'listing.count', listingCount)}</p>}
             {(record.stage || record.date || tr.location) && (
               <p class="notice-row">
                 {record.stage && <Status kind={record.stage} locale={locale} />}
