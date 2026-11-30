@@ -1,0 +1,32 @@
+id: "news-security-audit"
+type: "resource"
+owner: "marketing"
+order: 4
+kind: "news"
+demo: true
+date: "2026-10-21"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "sicherheitspruefung-abgeschlossen"
+    title: "Sicherheitsprüfung abgeschlossen"
+    summary: "Ein unabhängiges Team hat die Plattform geprüft."
+    body: |
+      Ein unabhängiges Prüfteam hat Anmeldung, Berechtigungen und Protokolle getestet. Alle kritischen Befunde sind behoben. Mehr im [Trust Center](page:trust).
+  en-GB:
+    status: "published"
+    slug: "security-review-completed"
+    title: "Security review completed"
+    summary: "An independent team has reviewed the platform."
+    body: |
+      An independent team tested sign-in, permissions and logs. All critical findings have been fixed. More in the [trust centre](page:trust).
+  tr-TR:
+    status: "published"
+    slug: "guvenlik-denetimi-tamamlandi"
+    title: "Güvenlik denetimi tamamlandı"
+    summary: "Bağımsız bir ekip platformu denetledi."
+    body: |
+      Bağımsız bir ekip girişi, yetkileri ve kayıtları test etti. Kritik bulguların hepsi giderildi. Ayrıntılar [güven merkezinde](page:trust) yer alır.

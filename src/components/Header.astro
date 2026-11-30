@@ -1,50 +1,64 @@
 ---
 import Wordmark from './Wordmark.astro';
-import { MAIN_NAV } from '../data/pages.mjs';
-import { DEV_SITE_URL, PRODUCT_NAME } from '../site.config.mjs';
+import { HEADER, LOCALES } from '../data/registry.mjs';
+import { t } from '../i18n/index.mjs';
+import { getModel, href, type Route } from '../lib/site';
 
 interface Props {
-  path: string;
+  locale: string;
+  /** Current route; null on pages outside the registry (404). */
+  route: Route | null;
+  /** Language versions of the current page: one entry per locale, route null when not published. */
+  alternates: { locale: string; route: Route | null }[];
 }
-const { path } = Astro.props;
-const base = import.meta.env.BASE_URL;
-const isCurrent = (p: string) => path === p;
+const { locale, route, alternates } = Astro.props;
+const model = await getModel();
+const home = model.get('page:home', locale)!;
+
+type NavLink = { route: Route; label: string };
+type NavItem = { type: 'link'; link: NavLink } | { type: 'dropdown'; id: string; label: string; links: NavLink[] };
+const pageLink = (id: string): NavLink | null => {
+  const r = model.get(`page:${id}`, locale);
+  return r ? { route: r, label: t(locale, `page.${id}`) } : null;
+};
+const items: NavItem[] = [];
+for (const entry of HEADER.navigation) {
+  if (entry.type === 'link') {
+    const link = pageLink(entry.page!);
+    if (link) items.push({ type: 'link', link });
+  } else {
+    const links = entry.pages!.map(pageLink).filter((l): l is NavLink => !!l);
+    if (links.length) items.push({ type: 'dropdown', id: entry.id, label: t(locale, entry.label!), links });
+  }
+}
+const isCurrent = (r: Route) => !!route && r.key === route.key;
+
+// Primary action: contact page with intent and the product, service or solution of this page.
+const contact = model.get(`page:${HEADER.primary_action.page}`, locale);
+const query: Record<string, string> = { ...HEADER.primary_action.query };
+if (route?.type === 'product') query.product_id = route.id;
+if (route?.type === 'service') query.service_id = route.id;
+if (route?.type === 'solution') query.solution_id = route.id;
+const ctaHref = contact ? href(contact, query) : null;
+
+const current = LOCALES.find((l) => l.code === locale)!;
+const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.locale === l.code)?.route ?? null }));
 ---
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href={base} aria-label={`${PRODUCT_NAME} ana sayfa`}>
+<header class="site-header" data-labels={JSON.stringify({ light: t(locale, 'theme.to_light'), dark: t(locale, 'theme.to_dark'), auto: t(locale, 'theme.to_auto') })}>
+  <div class="header-inner">
+    <a class="brand" href={href(home)} aria-label={t(locale, 'header.home_label')}>
       <Wordmark />
     </a>
-    <button
-      id="menu-button"
-      class="menu-button js-only"
-      type="button"
-      aria-expanded="false"
-      aria-controls="site-nav"
-    >
+    <button id="menu-button" class="menu-button js-only" type="button" aria-expanded="false" aria-controls="site-menu">
       <svg class="menu-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <rect class="menu-bar menu-bar--1" x="3" y="6" width="18" height="2" rx="1"></rect>
         <rect class="menu-bar menu-bar--2" x="3" y="11" width="18" height="2" rx="1"></rect>
         <rect class="menu-bar menu-bar--3" x="3" y="16" width="18" height="2" rx="1"></rect>
       </svg>
-      <span>Menü</span>
+      <span>{t(locale, 'header.menu')}</span>
     </button>
-    <nav id="site-nav" class="site-nav" aria-label="Ana menü">
-      <ul class="nav-list" role="list">
-        {
-          MAIN_NAV.map((item) => (
-            <li>
-              <a class="nav-link" href={`${base}${item.path}`} aria-current={isCurrent(item.path) ? 'page' : undefined}>
-                {item.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      <a class="nav-dev" href={DEV_SITE_URL}>Geliştirici sitesi</a>
-    </nav>
-    <button id="theme-button" class="theme-button js-only" type="button" aria-label="Açık temaya geç" data-next="light">
+    <button id="theme-button" class="theme-button js-only" type="button" aria-label={t(locale, 'theme.to_light')} data-next="light">
       <svg class="theme-icon theme-icon--light" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <circle cx="12" cy="12" r="5"></circle>
         <rect x="11" y="1" width="2" height="4" rx="1"></rect>
@@ -61,69 +75,199 @@ const isCurrent = (p: string) => path === p;
         <rect x="8" y="19" width="8" height="2" rx="1"></rect>
       </svg>
     </button>
+    <div id="site-menu" class="site-menu">
+      <nav class="site-nav" aria-label={t(locale, 'header.nav_label')}>
+        <ul class="nav-list" role="list">
+          {
+            items.map((item) =>
+              item.type === 'link' ? (
+                <li class="nav-item">
+                  <a class="nav-link" href={href(item.link.route)} aria-current={isCurrent(item.link.route) ? 'page' : undefined}>
+                    {item.link.label}
+                  </a>
+                </li>
+              ) : (
+                <li class="nav-item has-sub">
+                  <button class="sub-toggle js-only" type="button" aria-expanded="false" aria-controls={`sub-${item.id}`}>
+                    <span>{item.label}</span>
+                    <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <rect x="5" y="9" width="9" height="2.5" rx="1.25" transform="rotate(45 9.5 10.25)" />
+                      <rect x="10" y="9" width="9" height="2.5" rx="1.25" transform="rotate(-45 14.5 10.25)" />
+                    </svg>
+                  </button>
+                  <span class="sub-label no-js">{item.label}</span>
+                  <ul class="sub-list" id={`sub-${item.id}`} role="list">
+                    {item.links.map((l) => (
+                      <li>
+                        <a class="sub-link" href={href(l.route)} aria-current={isCurrent(l.route) ? 'page' : undefined}>
+                          {l.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ),
+            )
+          }
+        </ul>
+      </nav>
+      <nav class="lang-nav" aria-label={t(locale, 'header.language')}>
+        <div class="nav-item has-sub lang-item">
+          <button class="sub-toggle js-only" type="button" aria-expanded="false" aria-controls="sub-language" aria-label={t(locale, 'header.language_button', { language: current.name })}>
+            <span lang={current.code}>{current.name}</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="5" y="9" width="9" height="2.5" rx="1.25" transform="rotate(45 9.5 10.25)" />
+              <rect x="10" y="9" width="9" height="2.5" rx="1.25" transform="rotate(-45 14.5 10.25)" />
+            </svg>
+          </button>
+          <span class="sub-label no-js">{t(locale, 'header.language')}</span>
+          <ul class="sub-list" id="sub-language" role="list">
+            {
+              languages.map((l) =>
+                l.code === locale ? (
+                  <li>
+                    <span class="sub-link lang-current" aria-current="true" lang={l.code}>
+                      {l.name}
+                    </span>
+                  </li>
+                ) : l.route ? (
+                  <li>
+                    <a class="sub-link" href={href(l.route)} hreflang={l.code} lang={l.code}>
+                      {l.name}
+                    </a>
+                  </li>
+                ) : (
+                  <li>
+                    <span class="sub-link lang-unavailable" aria-disabled="true">
+                      <span lang={l.code}>{l.name}</span> <span class="lang-note">({t(locale, 'header.language_unavailable')})</span>
+                    </span>
+                  </li>
+                ),
+              )
+            }
+          </ul>
+        </div>
+      </nav>
+    </div>
+    {ctaHref && <a class="btn btn-primary header-cta" href={ctaHref}>{t(locale, 'header.primary_action')}</a>}
   </div>
 </header>
 
 <script>
-  // Enhancements only: the page works without this script.
+  // Enhancements only: without this script the navigation is a plain, fully open list.
   const KEY = 'corecore-theme';
   const root = document.documentElement;
-  const header = document.querySelector<HTMLElement>('.site-header');
-  const menuButton = document.getElementById('menu-button');
-  const nav = document.getElementById('site-nav');
-  const themeButton = document.getElementById('theme-button');
+  const header = document.querySelector<HTMLElement>('.site-header')!;
+  const inner = header.querySelector<HTMLElement>('.header-inner')!;
+  const menuButton = document.getElementById('menu-button')!;
+  const menu = document.getElementById('site-menu')!;
+  const themeButton = document.getElementById('theme-button')!;
+  const toggles = Array.from(header.querySelectorAll<HTMLButtonElement>('.sub-toggle'));
 
-  // Mobile navigation disclosure. State changes at once; only visuals animate.
+  const isPanelMode = () => getComputedStyle(menuButton).display === 'none';
+
+  // State changes happen at once; only visuals animate.
+  function setSub(toggle: HTMLButtonElement, open: boolean) {
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  function closeSubs(except?: HTMLButtonElement) {
+    for (const t of toggles) if (t !== except) setSub(t, false);
+  }
   function setMenu(open: boolean, returnFocus = false) {
-    if (!menuButton || !header) return;
     menuButton.setAttribute('aria-expanded', String(open));
     header.toggleAttribute('data-menu-open', open);
+    if (!open) closeSubs();
     if (!open && returnFocus) menuButton.focus();
   }
-  menuButton?.addEventListener('click', () => {
-    setMenu(menuButton.getAttribute('aria-expanded') !== 'true');
-  });
+
+  menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+  for (const toggle of toggles) {
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') !== 'true';
+      if (isPanelMode()) closeSubs(toggle);
+      setSub(toggle, open);
+    });
+  }
+
   document.addEventListener('keydown', (event) => {
-    if (event.key !== 'Escape' || menuButton?.getAttribute('aria-expanded') !== 'true') return;
+    if (event.key !== 'Escape') return;
     const active = document.activeElement;
-    const inside = active === menuButton || (!!nav && nav.contains(active));
-    setMenu(false, inside);
+    const openToggle = toggles.find((t) => t.getAttribute('aria-expanded') === 'true' && t.parentElement!.contains(active));
+    if (openToggle) {
+      setSub(openToggle, false);
+      openToggle.focus();
+      return;
+    }
+    const anyOpen = toggles.find((t) => t.getAttribute('aria-expanded') === 'true');
+    if (anyOpen && isPanelMode()) {
+      closeSubs();
+      return;
+    }
+    if (menuButton.getAttribute('aria-expanded') === 'true') {
+      setMenu(false, menu.contains(active) || active === menuButton);
+    }
   });
+
+  // Dropdown panels close when a pointer press or focus lands outside them.
+  document.addEventListener('pointerdown', (event) => {
+    if (!isPanelMode()) return;
+    for (const t of toggles) if (!t.parentElement!.contains(event.target as Node)) setSub(t, false);
+  });
+  header.addEventListener('focusout', (event) => {
+    if (!isPanelMode()) return;
+    const next = event.relatedTarget as Node | null;
+    for (const t of toggles) if (next && !t.parentElement!.contains(next)) setSub(t, false);
+  });
+
+  // Content-driven switch: when the labels do not fit in one row, use the menu disclosure.
+  function fit() {
+    header.removeAttribute('data-compact');
+    if (isPanelMode() && (inner.scrollWidth > inner.clientWidth + 1 || menu.scrollWidth > menu.clientWidth + 1)) {
+      header.setAttribute('data-compact', '');
+    }
+  }
+  // Re-check on viewport changes and when text size changes (the wordmark grows with the root font size).
+  let queued = false;
+  const schedule = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      fit();
+    });
+  };
+  addEventListener('resize', schedule);
+  new ResizeObserver(schedule).observe(header.querySelector('.brand')!);
+  document.fonts?.ready.then(schedule);
+  fit();
 
   // Theme cycle: auto, light, dark. The button name says what the next state is.
   type Mode = 'auto' | 'light' | 'dark';
   const NEXT: Record<Mode, Mode> = { auto: 'light', light: 'dark', dark: 'auto' };
-  const LABEL: Record<Mode, string> = {
-    light: 'Açık temaya geç',
-    dark: 'Koyu temaya geç',
-    auto: 'Sistem temasına geç',
-  };
-  function readMode(): Mode {
+  const LABELS = JSON.parse(header.dataset.labels || '{}') as Record<Mode, string>;
+  const readMode = (): Mode => {
     const value = root.getAttribute('data-theme');
     return value === 'light' || value === 'dark' ? value : 'auto';
+  };
+  function label(mode: Mode) {
+    const next = NEXT[mode];
+    themeButton.setAttribute('aria-label', LABELS[next]);
+    themeButton.setAttribute('data-next', next);
   }
-  function applyMode(mode: Mode) {
+  function apply(mode: Mode) {
     if (mode === 'auto') root.removeAttribute('data-theme');
     else root.setAttribute('data-theme', mode);
     try {
       if (mode === 'auto') localStorage.removeItem(KEY);
       else localStorage.setItem(KEY, mode);
     } catch {
-      // Storage can be unavailable (private mode); the choice then lasts for this page only.
+      // Storage can be blocked; the choice then lasts for this page only.
     }
-    labelButton(mode);
+    label(mode);
   }
-  function labelButton(mode: Mode) {
-    if (!themeButton) return;
-    const next = NEXT[mode];
-    themeButton.setAttribute('aria-label', LABEL[next]);
-    themeButton.setAttribute('data-next', next);
-  }
-  labelButton(readMode());
-  themeButton?.addEventListener('click', () => applyMode(NEXT[readMode()]));
+  label(readMode());
+  themeButton.addEventListener('click', () => apply(NEXT[readMode()]));
 
   // Skip link: move focus to main in browsers that only scroll on fragment links.
-  document.querySelector('.skip-link')?.addEventListener('click', () => {
-    document.getElementById('main')?.focus();
-  });
+  document.querySelector('.skip-link')?.addEventListener('click', () => document.getElementById('main')?.focus());
 </script>

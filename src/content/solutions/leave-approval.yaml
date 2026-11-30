@@ -1,0 +1,77 @@
+id: "leave-approval"
+type: "solution"
+owner: "product-owner"
+order: 1
+kind: "use_case"
+product_ids:
+  - "hrms-tr"
+  - "platform"
+service_ids:
+  - "einfuehrung"
+translations:
+  de-DE:
+    status: "published"
+    slug: "urlaub-mit-freigabe"
+    title: "Urlaub mit Freigabe"
+    summary: "Urlaubsanträge, die sauber freigegeben und protokolliert werden."
+    body: |
+      ### Für wen?
+      Für Personalabteilungen und Führungskräfte, die Urlaub heute per E-Mail oder Tabelle verwalten.
+
+      ### Das Problem
+      Anträge gehen verloren. Niemand sieht den aktuellen Stand. Am Jahresende stimmen die Urlaubskonten nicht.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Der Ansatz"
+        items:
+          - title: "Antrag im Panel"
+            text: "Mitarbeitende stellen den Antrag auf dem Smartphone."
+          - title: "Freigabe"
+            text: "Die Führungskraft entscheidet. Der KI-Assistent kann die Freigabe vorbereiten."
+          - title: "Protokoll"
+            text: "Jede Entscheidung wird protokolliert und ist später nachvollziehbar."
+  en-GB:
+    status: "published"
+    slug: "leave-with-approval"
+    title: "Leave with approval"
+    summary: "Leave requests that are approved cleanly and logged."
+    body: |
+      ### Who is it for?
+      For HR teams and managers who handle leave by email or spreadsheet today.
+
+      ### The problem
+      Requests get lost. Nobody sees the current state. At the end of the year the leave balances do not add up.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "The approach"
+        items:
+          - title: "Request in the panel"
+            text: "Employees submit the request on their phone."
+          - title: "Approval"
+            text: "The manager decides. The AI assistant can prepare the approval."
+          - title: "Log"
+            text: "Every decision is logged and can be traced later."
+  tr-TR:
+    status: "published"
+    slug: "onayli-izin-yonetimi"
+    title: "Onaylı izin yönetimi"
+    summary: "Düzgün onaylanan ve kayda geçen izin talepleri."
+    body: |
+      ### Kimler için?
+      İzinleri bugün e-posta ya da tabloyla yöneten insan kaynakları ekipleri ve yöneticiler için.
+
+      ### Sorun
+      Talepler kaybolur. Kimse güncel durumu görmez. Yıl sonunda izin bakiyeleri tutmaz.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Yaklaşım"
+        items:
+          - title: "Panelden talep"
+            text: "Çalışan talebini telefondan açar."
+          - title: "Onay"
+            text: "Yönetici karar verir. AI asistanı onayı hazırlayabilir."
+          - title: "Kayıt"
+            text: "Her karar kayda geçer. Karar sonradan izlenebilir."

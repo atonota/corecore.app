@@ -1,0 +1,101 @@
+id: "nordlicht"
+type: "customer_story"
+owner: "marketing"
+order: 1
+demo: true
+customer: "Nordlicht Logistik GmbH"
+product_ids:
+  - "hrms-tr"
+  - "platform"
+service_ids:
+  - "einfuehrung"
+solution_ids:
+  - "leave-approval"
+translations:
+  de-DE:
+    status: "published"
+    slug: "nordlicht-logistik"
+    title: "Nordlicht Logistik: Urlaub in Minuten statt Tagen"
+    summary: "Ein Logistikunternehmen mit 480 Mitarbeitenden ersetzt Papieranträge durch Freigaben im Panel."
+    body: |
+      ### Ausgangslage
+      Urlaubsanträge liefen über Papier und E-Mail. Führungskräfte in drei Lagern verloren den Überblick.
+
+      ### Vorgehen
+      In sechs Wochen führte das Team {{FIRST_APP_NAME}} ein und übernahm alle Urlaubskonten.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Ergebnisse"
+        items:
+          - value: "-70 %"
+            title: "Bearbeitungszeit je Antrag"
+          - value: "480"
+            title: "Mitarbeitende im Panel"
+          - value: "6 Wochen"
+            title: "bis zum Start"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Stimme des Kunden"
+        items:
+          - text: "Unsere Schichtleitungen entscheiden jetzt auf dem Smartphone. Das spart jeden Tag Zeit."
+            title: "M. Hartmann"
+            role: "Leiterin Personal, Nordlicht Logistik GmbH"
+  en-GB:
+    status: "published"
+    slug: "nordlicht-logistics"
+    title: "Nordlicht Logistik: leave in minutes, not days"
+    summary: "A logistics company with 480 employees replaces paper forms with approvals in the panel."
+    body: |
+      ### Starting point
+      Leave requests ran on paper and by email. Managers in three warehouses lost track.
+
+      ### Approach
+      In six weeks the team introduced {{FIRST_APP_NAME}} and moved every leave balance over.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Results"
+        items:
+          - value: "-70%"
+            title: "Handling time per request"
+          - value: "480"
+            title: "Employees in the panel"
+          - value: "6 weeks"
+            title: "to go-live"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Customer voice"
+        items:
+          - text: "Our shift leads now decide on their phones. That saves time every single day."
+            title: "M. Hartmann"
+            role: "Head of HR, Nordlicht Logistik GmbH"
+  tr-TR:
+    status: "published"
+    slug: "nordlicht-lojistik"
+    title: "Nordlicht Logistik: izin günler yerine dakikalar içinde"
+    summary: "480 çalışanı olan bir lojistik şirketi kâğıt formların yerine panelde onayı kullanıyor."
+    body: |
+      ### Başlangıç
+      İzin talepleri kâğıtla ve e-postayla yürüyordu. Üç depodaki yöneticiler genel durumu göremiyordu.
+
+      ### Yaklaşım
+      Ekip, {{FIRST_APP_NAME}} uygulamasını altı haftada kurdu. Bütün izin bakiyeleri aktarıldı.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Sonuçlar"
+        items:
+          - value: "-%70"
+            title: "Talep başına işlem süresi"
+          - value: "480"
+            title: "Paneli kullanan çalışan"
+          - value: "6 hafta"
+            title: "kullanıma geçişe kadar"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Müşterinin sözü"
+        items:
+          - text: "Vardiya sorumlularımız artık telefondan karar veriyor. Bu bize her gün zaman kazandırıyor."
+            title: "M. Hartmann"
+            role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH"

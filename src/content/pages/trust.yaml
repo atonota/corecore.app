@@ -1,0 +1,433 @@
+id: trust
+type: page
+owner: security-lead
+translations:
+  de-DE:
+    status: published
+    title: Trust Center
+    summary: Wie {{PRODUCT_NAME}} Sicherheit, Datenschutz und Betrieb angeht. Jeder Punkt trägt seinen heutigen Status.
+    body: |
+      Diese Punkte sind Anforderungen aus den Projektunterlagen. Das Produkt ist noch nicht live. Deshalb ist kein Punkt ein Zertifikat oder ein Prüfergebnis.
+    sections:
+      - id: stand
+        layout: legend
+        heading: Was die Statusangaben bedeuten
+      - id: sicherheit
+        layout: cards
+        heading: IT-Sicherheit
+        intro: Anmeldung, Berechtigungen und Protokolle sind die Grundlage.
+        items:
+          - title: Anmeldung mit {{IDENTITY_NAME}}
+            icon: key
+            status: ready
+            text: Ihr Passwort geben Sie nur auf der Anmeldeseite ein. Die Anwendungen sehen es nie. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
+          - title: Berechtigungen auf dem Server
+            icon: people
+            status: ready
+            text: Jede Person sieht nur Datensätze, für die sie berechtigt ist. Der Server prüft das. Ein ausgeblendeter Knopf gilt nicht als Berechtigung.
+          - title: Sitzungen mit Grenzen
+            icon: log
+            status: progress
+            text: Eine Sitzung endet nach einer Stunde ohne Aktivität. Sie dauert höchstens 24 Stunden. Wiederholte Fehlversuche werden begrenzt.
+          - title: Starke Anmeldung
+            icon: key
+            status: progress
+            text: Passkeys und Zwei-Faktor-Anmeldung sind in Arbeit. Ein Passkey ist eine Anmeldung ohne Passwort über Ihr Gerät.
+          - title: Prüfprotokolle
+            icon: log
+            status: progress
+            text: Änderungen an Datensätzen und Aktionen der KI werden protokolliert. Aktivitäts- und Zugriffsprotokolle bleiben 365 Tage erhalten.
+          - title: Testumgebungen
+            icon: server
+            status: progress
+            text: Jede Änderung durchläuft drei Testumgebungen, bevor sie live geht. Sie heißen alpha, beta und rc.
+      - id: datenschutz
+        layout: cards
+        heading: Datenschutz
+        intro: KVKK ist das türkische Datenschutzgesetz. Das Programm dafür umfasst diese Punkte.
+        items:
+          - title: KVKK-Programm
+            icon: privacy
+            status: progress
+            text: Mit jedem Kunden wird ein Vertrag zur Datenverarbeitung geschlossen. Dazu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
+          - title: Speicherort der Daten
+            icon: server
+            status: progress
+            text: Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland. Das Programm behandelt diese Übermittlung.
+          - title: Maskierung vor der KI
+            icon: assistant
+            status: progress
+            text: Bevor Daten an ein externes KI-Modell gehen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBAN werden nie gesendet.
+          - title: Hinweis bei der ersten Anmeldung
+            icon: log
+            status: planned
+            text: Beim ersten Öffnen des Panels erscheint ein Datenschutzhinweis. Zustimmungen werden mit ihrer Version gespeichert.
+          - title: Datenexport
+            icon: transfer
+            status: planned
+            text: Sie können alle Ihre Daten als verschlüsselte Sicherung aus dem Panel herunterladen.
+          - title: Kündigung und Löschung
+            icon: trash
+            status: progress
+            text: Wenn Sie gehen, wird Ihre Umgebung zuerst archiviert. Nach der vertraglichen Frist werden die Sicherungen gelöscht. Laut Projektentscheidung sind das 30 Tage. Eine signierte Bestätigung belegt die Löschung.
+      - id: kontinuitaet
+        layout: cards
+        heading: Betrieb und Support
+        intro: Sicherungen, Wiederherstellung und Support für den laufenden Betrieb.
+        items:
+          - title: Verschlüsselte Sicherungen
+            icon: layers
+            status: progress
+            text: Sicherungen werden täglich verschlüsselt in einem getrennten Speicher abgelegt.
+          - title: Geprüfte Wiederherstellung
+            icon: layers
+            status: progress
+            text: Die Wiederherstellung aus einer Sicherung wird regelmäßig geprobt.
+          - title: Support-Stufen
+            icon: support
+            status: planned
+            text: Antwortzeiten richten sich nach dem Plan. Arbeitszeiten und Feiertage in der Türkei werden berücksichtigt.
+          - title: Support-Zugang nur mit Zustimmung
+            icon: key
+            status: planned
+            text: Das Support-Team betritt Ihre Umgebung nur mit Ihrer Zustimmung und nur für eine bestimmte Zeit. Jeder Zugang wird mit Grund protokolliert.
+      - id: organisationen
+        layout: cards
+        heading: Für große Organisationen
+        intro: Diese Punkte stehen in den Projektunterlagen. Sie sind heute kein Vertragsbestandteil.
+        items:
+          - title: Pflicht zur Firmenanmeldung
+            icon: building
+            status: progress
+            text: Ihre Organisation kann die Firmenanmeldung verpflichtend machen. Dann umgeht niemand diese Regel mit einem privaten Konto.
+          - title: Sichere Kontoverknüpfung
+            icon: link
+            status: progress
+            text: Ein externes Konto wird nie nur wegen gleicher E-Mail-Adresse verknüpft. Wer eine Verknüpfung hinzufügt, bestätigt seine Identität erneut.
+          - title: Getrennte Ressourcen
+            icon: database
+            status: planned
+            text: Für sensible Daten sind drei Stufen geplant. Gemeinsame Infrastruktur, eine eigene Anwendungsumgebung oder ein eigener Server.
+          - title: Vier-Augen-Prinzip
+            icon: people
+            status: planned
+            text: Kritische Aktionen von Plattformbetreibern brauchen die Freigabe einer zweiten Person. Ein täglicher Prüfbericht fasst sie zusammen.
+      - id: zertifikate
+        layout: cards
+        demo: true
+        heading: Zertifikate und Nachweise
+        intro: Unabhängige Prüfungen bestätigen unsere Prozesse. Die Berichte erhalten Kunden auf Anfrage.
+        items:
+          - title: ISO/IEC 27001 (Demo)
+            icon: key
+            text: Informationssicherheits-Managementsystem für Entwicklung und Betrieb der Plattform.
+          - title: ISO/IEC 27701 (Demo)
+            icon: privacy
+            text: Erweiterung für den Schutz personenbezogener Daten.
+          - title: Penetrationstest 2026 (Demo)
+            icon: log
+            text: Jährlicher Test durch ein unabhängiges Prüfteam. Alle kritischen Befunde wurden behoben.
+      - id: vertraege
+        layout: links
+        heading: Verträge zur Datenverarbeitung
+        intro: Hier finden Sie den Auftragsverarbeitungsvertrag und die aktuelle Liste der Unterauftragsverarbeiter.
+        links:
+          - label: Auftragsverarbeitungsvertrag
+            to: page:data_processing
+          - label: Unterauftragsverarbeiter
+            to: page:subprocessors
+      - id: website
+        layout: prose
+        heading: Diese Website
+        intro: Diese Website setzt keine Cookies. Sie verfolgt keine Besucher und erhebt keine personenbezogenen Daten. Sie wird über GitHub Pages ausgeliefert.
+        links:
+          - label: Datenschutzhinweis lesen
+            to: page:privacy
+          - label: Alle Anforderungen ansehen
+            href: "{{REQUIREMENTS_URL}}"
+  en-GB:
+    status: published
+    title: Trust centre
+    summary: How {{PRODUCT_NAME}} approaches security, data protection and operations. Each point shows its current status.
+    body: |
+      These points are requirements from the project documents. The product is not live yet. So none of them is a certificate or an audit result.
+    sections:
+      - id: stand
+        layout: legend
+        heading: What the status labels mean
+      - id: sicherheit
+        layout: cards
+        heading: Information security
+        intro: Sign-in, permissions and logs form the foundation.
+        items:
+          - title: Sign-in with {{IDENTITY_NAME}}
+            icon: key
+            status: ready
+            text: You type your password only on the sign-in page. The applications never see it. Local password sign-in on company sites is switched off.
+          - title: Permissions on the server
+            icon: people
+            status: ready
+            text: Each person sees only the records they are allowed to see. The server checks this. Hiding a button does not count as a permission.
+          - title: Sessions with limits
+            icon: log
+            status: progress
+            text: A session ends after one hour without activity. It lasts 24 hours at most. Repeated failed sign-in attempts are limited.
+          - title: Strong sign-in
+            icon: key
+            status: progress
+            text: Passkeys and two-factor sign-in are in progress. A passkey lets your device confirm who you are without a password.
+          - title: Audit logs
+            icon: log
+            status: progress
+            text: Changes to records and actions of the AI are logged. Activity and access logs are kept for 365 days.
+          - title: Test environments
+            icon: server
+            status: progress
+            text: Every change passes three test environments before it goes live. They are called alpha, beta and rc.
+      - id: datenschutz
+        layout: cards
+        heading: Data protection
+        intro: KVKK is the Turkish data protection law. The programme for it covers these points.
+        items:
+          - title: KVKK programme
+            icon: privacy
+            status: progress
+            text: Each customer signs a data processing agreement. The programme also covers registration with VERBİS, a data inventory and a plan for the first 72 hours after a data breach.
+          - title: Where the data lives
+            icon: server
+            status: progress
+            text: Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this is a transfer abroad. The programme deals with this transfer.
+          - title: Masking before the AI
+            icon: assistant
+            status: progress
+            text: Personal details are masked before data reaches an external AI model. Turkish identity numbers and IBANs are never sent.
+          - title: Notice at first sign-in
+            icon: log
+            status: planned
+            text: A privacy notice appears the first time you open the panel. Consents are stored with their version.
+          - title: Data export
+            icon: transfer
+            status: planned
+            text: You can download all your data from the panel as an encrypted backup.
+          - title: Leaving and deletion
+            icon: trash
+            status: progress
+            text: If you leave, your site is archived first. When the contractual period ends, the backups are deleted. The project decision sets this at 30 days. A signed confirmation proves the deletion.
+      - id: kontinuitaet
+        layout: cards
+        heading: Service continuity and support
+        intro: Backups, restores and support for day-to-day operation.
+        items:
+          - title: Encrypted backups
+            icon: layers
+            status: progress
+            text: Backups are stored every day, encrypted, in a separate storage.
+          - title: Tested restores
+            icon: layers
+            status: progress
+            text: Restoring from a backup is rehearsed regularly.
+          - title: Support levels
+            icon: support
+            status: planned
+            text: Response times will depend on the plan. Working hours and public holidays in Türkiye are taken into account.
+          - title: Support access only with consent
+            icon: key
+            status: planned
+            text: The support team enters your site only with your consent and only for a set time. Every access is logged with its reason.
+      - id: organisationen
+        layout: cards
+        heading: For larger organisations
+        intro: These points are in the project documents. None of them is a contract term today.
+        items:
+          - title: Mandatory company sign-in
+            icon: building
+            status: progress
+            text: Your organisation can make company sign-in mandatory. Then nobody can bypass the rule with a personal account.
+          - title: Safe account linking
+            icon: link
+            status: progress
+            text: An outside account is never linked just because the email address matches. Anyone adding a link confirms their identity again.
+          - title: Separated resources
+            icon: database
+            status: planned
+            text: Three levels are planned for sensitive data. Shared infrastructure, a separate application environment or a dedicated server.
+          - title: Second-person approval
+            icon: people
+            status: planned
+            text: Critical actions by platform operators need approval from a second person. A daily audit report sums them up.
+      - id: zertifikate
+        layout: cards
+        demo: true
+        heading: Certificates and evidence
+        intro: Independent audits confirm our processes. Customers receive the reports on request.
+        items:
+          - title: ISO/IEC 27001 (Demo)
+            icon: key
+            text: Information security management system for developing and running the platform.
+          - title: ISO/IEC 27701 (Demo)
+            icon: privacy
+            text: Extension for the protection of personal data.
+          - title: Penetration test 2026 (Demo)
+            icon: log
+            text: Annual test by an independent team. All critical findings have been fixed.
+      - id: vertraege
+        layout: links
+        heading: Data processing and sub-processors
+        intro: Here you find the data processing agreement and the current list of sub-processors.
+        links:
+          - label: Data processing agreement
+            to: page:data_processing
+          - label: Sub-processors
+            to: page:subprocessors
+      - id: website
+        layout: prose
+        heading: This website
+        intro: This website sets no cookies. It does not track visitors or collect personal data. It is served by GitHub Pages.
+        links:
+          - label: Read the privacy notice
+            to: page:privacy
+          - label: See all requirements
+            href: "{{REQUIREMENTS_URL}}"
+  tr-TR:
+    status: published
+    title: Güven merkezi
+    summary: "{{PRODUCT_NAME}} güvenlik, veri koruma ve işletme konularına nasıl yaklaşır? Her maddenin bugünkü durumu yanında yazar."
+    body: |
+      Bu maddeler proje belgelerindeki gereksinimlerdir. Ürün henüz canlı değil. Bu yüzden hiçbir madde bir sertifika ya da denetim sonucu değildir.
+    sections:
+      - id: stand
+        layout: legend
+        heading: Durum etiketleri ne anlatır?
+      - id: sicherheit
+        layout: cards
+        heading: Bilgi güvenliği
+        intro: Giriş, yetkiler ve kayıtlar güvenliğin temelidir.
+        items:
+          - title: "{{IDENTITY_NAME}} ile giriş"
+            icon: key
+            status: ready
+            text: Parolanızı yalnız giriş ekranına yazarsınız. Uygulamalar parolayı görmez. Şirket sitelerindeki yerel parola girişi kapalıdır.
+          - title: Yetkiyi sunucu denetler
+            icon: people
+            status: ready
+            text: Her kullanıcı yalnız yetkisi olan kayıtları görür. Bunu sunucu denetler. Ekranda bir düğmeyi gizlemek yetki sayılmaz.
+          - title: Oturum sınırları
+            icon: log
+            status: progress
+            text: Oturum, bir saat işlem yapılmazsa kapanır. Bir oturum en çok 24 saat sürer. Art arda hatalı giriş denemeleri sınırlanır.
+          - title: Güçlü giriş
+            icon: key
+            status: progress
+            text: Geçiş anahtarı ve iki adımlı doğrulama hazırlanıyor. Geçiş anahtarı, parolasız bir giriş yöntemidir. Kimliğinizi cihazınız doğrular.
+          - title: Denetim kayıtları
+            icon: log
+            status: progress
+            text: Kayıtlardaki değişiklikler ve AI işlemleri kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanır.
+          - title: Deneme ortamları
+            icon: server
+            status: progress
+            text: Her değişiklik canlı ortama çıkmadan önce üç deneme ortamından geçer. Bu ortamların adları alpha, beta ve rc'dir.
+      - id: datenschutz
+        layout: cards
+        heading: Veri koruma
+        intro: KVKK, kişisel verileri koruma kanunudur. KVKK programı şu işleri kapsar.
+        items:
+          - title: KVKK programı
+            icon: privacy
+            status: progress
+            text: Her müşteriyle bir veri işleme sözleşmesi yapılacak. VERBİS kaydı ve veri envanteri hazırlanacak. Bir veri ihlalinde ilk 72 saatte yapılacak işler yazılı olacak.
+          - title: Verinin yeri
+            icon: server
+            status: progress
+            text: Platform verileri Almanya ve Finlandiya'daki Hetzner sunucularında tutulur. KVKK'ya göre bu, yurt dışına veri aktarımıdır. KVKK programı bu aktarımı ele alır.
+          - title: AI'dan önce maskeleme
+            icon: assistant
+            status: progress
+            text: Veri dış bir AI modeline gitmeden önce kişisel bilgiler maskelenir. Örneğin TC kimlik numarası ve IBAN gönderilmez.
+          - title: İlk girişte aydınlatma
+            icon: log
+            status: planned
+            text: Panele ilk girişte aydınlatma metni gösterilecek. Onaylar sürüm bilgisiyle saklanacak.
+          - title: Veriyi dışa aktarma
+            icon: transfer
+            status: planned
+            text: Verinizin tamamını panelden şifreli bir yedek olarak indirebileceksiniz.
+          - title: Ayrılma ve silme
+            icon: trash
+            status: progress
+            text: Ayrılırsanız siteniz önce arşivlenir. Sözleşmedeki süre bitince yedekler silinir. Proje kararına göre bu süre 30 gündür. Silme işlemi imzalı bir belgeyle doğrulanır.
+      - id: kontinuitaet
+        layout: cards
+        heading: Hizmet sürekliliği ve destek
+        intro: Yedekler, geri yükleme ve günlük işletme için destek.
+        items:
+          - title: Şifreli yedek
+            icon: layers
+            status: progress
+            text: Yedekler her gün şifreli olarak ayrı bir depoya alınır.
+          - title: Denenmiş geri yükleme
+            icon: layers
+            status: progress
+            text: Yedekten geri yükleme düzenli olarak denenir.
+          - title: Destek düzeyleri
+            icon: support
+            status: planned
+            text: Destek yanıt süreleri plana göre belirlenecek. Türkiye'deki çalışma saatleri ve resmi tatiller hesaba katılacak.
+          - title: Onaylı destek erişimi
+            icon: key
+            status: planned
+            text: Destek ekibi sitenize yalnız sizin onayınızla ve belli bir süre için girer. Her erişim, nedeniyle birlikte kayda geçer.
+      - id: organisationen
+        layout: cards
+        heading: Büyük kuruluşlar için
+        intro: Bu maddeler proje belgelerinde yer alıyor. Hiçbiri bugün bir sözleşme maddesi değildir.
+        items:
+          - title: Zorunlu kurumsal giriş
+            icon: building
+            status: progress
+            text: Kuruluşunuz kurumsal girişi zorunlu yapabilecek. Bu durumda çalışanlar kişisel hesapla bu kuralı aşamaz.
+          - title: Güvenli hesap bağlama
+            icon: link
+            status: progress
+            text: Bir dış hesap, e-posta adresi aynı diye kendiliğinden bağlanmaz. Kullanıcı yeni bir bağ eklerken kimliğini yeniden doğrular.
+          - title: Ayrılmış kaynaklar
+            icon: database
+            status: planned
+            text: Hassas veriler için üç kademe planlandı. Kademeler ortak altyapı, ayrı uygulama ortamı ve ayrı sunucudur.
+          - title: İkinci kişi onayı
+            icon: people
+            status: planned
+            text: Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek. Günlük bir denetim raporu bu işlemleri özetleyecek.
+      - id: zertifikate
+        layout: cards
+        demo: true
+        heading: Sertifikalar ve belgeler
+        intro: Bağımsız denetimler süreçlerimizi doğrular. Müşteriler raporları talep edebilir.
+        items:
+          - title: ISO/IEC 27001 (Demo)
+            icon: key
+            text: Platformun geliştirilmesi ve işletilmesi için bilgi güvenliği yönetim sistemi.
+          - title: ISO/IEC 27701 (Demo)
+            icon: privacy
+            text: Kişisel verilerin korunması için ek standart.
+          - title: Sızma testi 2026 (Demo)
+            icon: log
+            text: Bağımsız bir ekip her yıl test yapar. Kritik bulguların hepsi giderildi.
+      - id: vertraege
+        layout: links
+        heading: Veri işleme ve alt veri işleyenler
+        intro: Veri işleme sözleşmesi ve güncel alt veri işleyenler listesi burada yer alır.
+        links:
+          - label: Veri işleme sözleşmesi
+            to: page:data_processing
+          - label: Alt veri işleyenler
+            to: page:subprocessors
+      - id: website
+        layout: prose
+        heading: Bu web sitesi
+        intro: Bu site çerez kullanmaz. Ziyaretçileri izlemez ve kişisel veri toplamaz. Site, GitHub Pages üzerinden yayımlanır.
+        links:
+          - label: Gizlilik bildirimini okuyun
+            to: page:privacy
+          - label: Bütün gereksinimleri görün
+            href: "{{REQUIREMENTS_URL}}"

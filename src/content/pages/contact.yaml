@@ -1,0 +1,160 @@
+id: contact
+type: page
+owner: sales-lead
+translations:
+  de-DE:
+    status: published
+    title: Kontakt
+    summary: Sprechen Sie mit unserem Team über Vertrieb, Demos, Partnerschaften und alle anderen Fragen zu {{PRODUCT_NAME}}.
+    body: |
+      Wählen Sie Ihr Anliegen. Das Formular zeigt die passenden Felder. Wir antworten in der Regel innerhalb eines Werktags.
+    sections:
+      - id: formular
+        layout: form
+        form: contact
+        demo: true
+        heading: Ihre Anfrage
+      - id: wege
+        layout: cards
+        demo: true
+        heading: Weitere Wege zu uns
+        items:
+          - title: E-Mail
+            icon: support
+            text: info@example.com
+          - title: Telefon
+            icon: phone
+            text: +49 30 1234567, werktags von 9 bis 18 Uhr
+          - title: Anschrift
+            icon: building
+            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      - id: anliegen
+        layout: cards
+        demo: true
+        heading: Was mit Ihrer Anfrage passiert
+        items:
+          - id: intent-sales
+            title: Vertrieb
+            text: Eine Ansprechperson aus dem Vertrieb meldet sich und klärt Plan, Umfang und Preis.
+          - id: intent-demo
+            title: Demo
+            text: Wir zeigen Ihnen das Panel in 30 Minuten per Video. Sie wählen den Termin.
+          - id: intent-partnership
+            title: Partnerschaft
+            text: Unser Partnerteam stellt Ihnen die Partnerstufen und die nächsten Schritte vor.
+          - id: intent-supplier
+            title: Lieferanten
+            text: Der Einkauf prüft Ihr Angebot und erklärt den Ablauf der Aufnahme.
+          - id: intent-media
+            title: Presse und Medien
+            text: Die Pressestelle beantwortet Anfragen und sendet Bildmaterial.
+          - id: intent-general
+            title: Allgemeine Fragen
+            text: Wir leiten Ihre Frage an die richtige Stelle weiter. Für Support nutzen Sie bitte die Support-Seite.
+            link:
+              label: Zum Support
+              to: page:support
+  en-GB:
+    status: published
+    title: Contact us
+    summary: Talk to our team about sales, demos, partnerships and any other question about {{PRODUCT_NAME}}.
+    body: |
+      Choose your topic. The form shows the matching fields. We usually reply within one working day.
+    sections:
+      - id: formular
+        layout: form
+        form: contact
+        demo: true
+        heading: Your enquiry
+      - id: wege
+        layout: cards
+        demo: true
+        heading: Other ways to reach us
+        items:
+          - title: Email
+            icon: support
+            text: info@example.com
+          - title: Phone
+            icon: phone
+            text: +49 30 1234567, working days from 9:00 to 18:00
+          - title: Address
+            icon: building
+            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      - id: anliegen
+        layout: cards
+        demo: true
+        heading: What happens to your enquiry
+        items:
+          - id: intent-sales
+            title: Sales
+            text: A sales contact gets in touch to discuss plan, scope and price.
+          - id: intent-demo
+            title: Demo
+            text: We show you the panel in a 30-minute video call. You pick the time.
+          - id: intent-partnership
+            title: Partnership
+            text: Our partner team introduces the partner levels and the next steps.
+          - id: intent-supplier
+            title: Suppliers
+            text: Procurement reviews your offer and explains how onboarding works.
+          - id: intent-media
+            title: Press and media
+            text: The press office answers questions and sends images.
+          - id: intent-general
+            title: General questions
+            text: We pass your question to the right person. For support, please use the support page.
+            link:
+              label: Go to support
+              to: page:support
+  tr-TR:
+    status: published
+    title: İletişim
+    summary: Satış, tanıtım, iş ortaklığı ve {{PRODUCT_NAME}} hakkındaki diğer sorularınız için ekibimizle görüşün.
+    body: |
+      Konunuzu seçin. Form, konuya uygun alanları gösterir. Genellikle bir iş günü içinde yanıt veririz.
+    sections:
+      - id: formular
+        layout: form
+        form: contact
+        demo: true
+        heading: Talebiniz
+      - id: wege
+        layout: cards
+        demo: true
+        heading: Bize ulaşmanın diğer yolları
+        items:
+          - title: E-posta
+            icon: support
+            text: info@example.com
+          - title: Telefon
+            icon: phone
+            text: +49 30 1234567, hafta içi 09.00 ile 18.00 arası
+          - title: Adres
+            icon: building
+            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      - id: anliegen
+        layout: cards
+        demo: true
+        heading: Talebinize ne olur?
+        items:
+          - id: intent-sales
+            title: Satış
+            text: Satış ekibinden bir kişi size ulaşır. Plan, kapsam ve fiyatı birlikte konuşursunuz.
+          - id: intent-demo
+            title: Tanıtım
+            text: Paneli size 30 dakikalık bir görüntülü görüşmede gösteririz. Saati siz seçersiniz.
+          - id: intent-partnership
+            title: İş ortaklığı
+            text: İş ortaklığı ekibimiz ortaklık düzeylerini ve sonraki adımları anlatır.
+          - id: intent-supplier
+            title: Tedarikçiler
+            text: Satın alma ekibi teklifinizi inceler. Kabul sürecini size anlatır.
+          - id: intent-media
+            title: Basın ve medya
+            text: Basın ekibi sorularınızı yanıtlar ve görsel gönderir.
+          - id: intent-general
+            title: Genel sorular
+            text: Sorunuzu doğru kişiye iletiriz. Destek için lütfen destek sayfasını kullanın.
+            link:
+              label: Destek sayfasına gidin
+              to: page:support

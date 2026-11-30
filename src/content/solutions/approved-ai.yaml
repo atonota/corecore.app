@@ -1,0 +1,75 @@
+id: "approved-ai"
+type: "solution"
+owner: "product-owner"
+order: 2
+kind: "use_case"
+product_ids:
+  - "platform"
+service_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "ki-mit-freigabe"
+    title: "KI mit Freigabe"
+    summary: "Ein KI-Assistent, der Arbeit vorbereitet und auf Ihre Freigabe wartet."
+    body: |
+      ### Für wen?
+      Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten abzugeben.
+
+      ### Das Problem
+      Viele KI-Werkzeuge ändern Daten selbstständig. Niemand weiß später, wer was entschieden hat.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Der Ansatz"
+        items:
+          - title: "Vorschlag"
+            text: "Der Assistent zeigt, welcher Datensatz sich wie ändern würde."
+          - title: "Freigabe"
+            text: "Eine angemeldete Person gibt frei. Der Server prüft die Freigabe."
+          - title: "Protokoll"
+            text: "Die Aktion wird mit Vorschlag und Entscheidung protokolliert."
+  en-GB:
+    status: "published"
+    slug: "ai-with-approval"
+    title: "AI with approval"
+    summary: "An AI assistant that prepares work and waits for your approval."
+    body: |
+      ### Who is it for?
+      For companies that want to use AI without giving up control of their data.
+
+      ### The problem
+      Many AI tools change data on their own. Later nobody knows who decided what.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "The approach"
+        items:
+          - title: "Proposal"
+            text: "The assistant shows which record would change and how."
+          - title: "Approval"
+            text: "A signed-in person approves. The server checks the approval."
+          - title: "Log"
+            text: "The action is logged with the proposal and the decision."
+  tr-TR:
+    status: "published"
+    slug: "onayli-ai"
+    title: "Onaylı AI"
+    summary: "İşi hazırlayan ve onayınızı bekleyen bir AI asistanı."
+    body: |
+      ### Kimler için?
+      Verisinin kontrolünü bırakmadan AI kullanmak isteyen şirketler için.
+
+      ### Sorun
+      Birçok AI aracı veriyi kendi kendine değiştirir. Sonra kimin neye karar verdiği bilinmez.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Yaklaşım"
+        items:
+          - title: "Öneri"
+            text: "Asistan, hangi kaydın nasıl değişeceğini gösterir."
+          - title: "Onay"
+            text: "Oturum açmış bir kişi onaylar. Onayı sunucu denetler."
+          - title: "Kayıt"
+            text: "İşlem, öneri ve kararla birlikte kayda geçer."

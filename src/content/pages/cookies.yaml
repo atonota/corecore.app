@@ -1,0 +1,54 @@
+id: cookies
+type: page
+owner: legal
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Cookie-Richtlinie
+    summary: Diese Website setzt keine Cookies. Deshalb gibt es kein Cookie-Banner.
+    body: |
+      ### Was ist ein Cookie?
+      Ein Cookie ist eine kleine Datei, die eine Website im Browser ablegt. Damit kann eine Website Besucher wiedererkennen.
+
+      ### Setzt diese Website Cookies?
+      Nein. Diese Website setzt keine Cookies. Deshalb gibt es kein Cookie-Banner. Sie nutzt auch keine Analyse-, Werbe- oder Social-Media-Cookies.
+
+      ### Die einzige gespeicherte Information
+      Ihre Design-Auswahl speichert der Browser lokal. Das ist kein Cookie und wird nicht an uns gesendet. Ohne Auswahl wird nichts gespeichert.
+
+      ### Cookies im Produkt
+      Das Produkt {{PRODUCT_NAME}} braucht für die Anmeldung Sitzungscookies. Dafür erscheint ein eigener Text. Eine Einstellungsseite für Einwilligungen ist geplant. Dort sind „Akzeptieren“ und „Ablehnen“ gleich gewichtet.
+  en-GB:
+    status: published
+    title: Cookie policy
+    summary: This website sets no cookies. That is why there is no cookie banner.
+    body: |
+      ### What is a cookie?
+      A cookie is a small file that a website stores in your browser. It lets a website recognise visitors.
+
+      ### Does this website set cookies?
+      No. This website sets no cookies. That is why there is no cookie banner. It uses no analytics, advertising or social media cookies either.
+
+      ### The only stored information
+      Your browser stores your theme choice locally. It is not a cookie and is not sent to us. Without a choice nothing is stored.
+
+      ### Cookies in the product
+      The {{PRODUCT_NAME}} product needs session cookies for sign-in. A separate text will cover them. A consent settings page is planned. There, “Accept” and “Reject” carry equal weight.
+  tr-TR:
+    status: published
+    title: Çerez politikası
+    summary: Bu site çerez kullanmaz. Bu yüzden sitede çerez onay kutusu yok.
+    body: |
+      ### Çerez nedir?
+      Çerez, bir sitenin tarayıcınıza bıraktığı küçük bir dosyadır. Siteler çerezle ziyaretçiyi tanıyabilir.
+
+      ### Bu site çerez kullanır mı?
+      Hayır. Bu site çerez kullanmaz. Bu yüzden sitede çerez onay kutusu yok. Site analiz, reklam ya da sosyal medya çerezi de kullanmaz.
+
+      ### Tarayıcıda saklanan tek bilgi
+      Tema seçiminizi tarayıcınız saklar. Bu bilgi bir çerez değildir. Bilgi bize gönderilmez. Tema seçmezseniz hiçbir bilgi saklanmaz.
+
+      ### Ürün için çerezler
+      {{PRODUCT_NAME}} ürünü giriş için oturum çerezleri kullanacak. Bunun için ayrı bir metin yayımlanacak. Bir rıza tercih merkezi de planlandı. Bu merkezde "Kabul et" ve "Reddet" seçenekleri eşit ağırlıkta olacak.

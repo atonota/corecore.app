@@ -1,0 +1,16 @@
+id: site_map
+type: page
+owner: product-owner
+translations:
+  de-DE:
+    status: published
+    title: Sitemap
+    summary: Alle veröffentlichten Seiten dieser Website auf Deutsch, nach Bereichen geordnet.
+  en-GB:
+    status: published
+    title: Sitemap
+    summary: Every published page of this website in English, grouped by section.
+  tr-TR:
+    status: published
+    title: Site haritası
+    summary: Bu sitenin Türkçe olarak yayımlanmış bütün sayfaları, bölümlere göre.

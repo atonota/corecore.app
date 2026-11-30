@@ -1,0 +1,110 @@
+id: governance
+type: page
+owner: management
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Unternehmensführung
+    summary: Gremien, Verantwortlichkeiten und Richtlinien der Musterfirma GmbH.
+    body: |
+      Klare Zuständigkeiten und offene Regeln schaffen Vertrauen. Hier sehen Sie, wer entscheidet und welche Richtlinien gelten.
+    sections:
+      - id: gremien
+        layout: team
+        heading: Geschäftsführung und Beirat
+        items:
+          - title: Lena Brandt
+            role: Geschäftsführerin
+          - title: Emre Kaya
+            role: Geschäftsführer Technik
+          - title: Dr. Jonas Feld
+            role: Vorsitzender des Beirats
+          - title: Ayla Demir
+            role: Datenschutzbeauftragte
+      - id: richtlinien
+        layout: cards
+        heading: Richtlinien
+        items:
+          - title: Verhaltenskodex
+            icon: people
+            text: Regeln für faires, respektvolles und gesetzestreues Handeln.
+          - title: Antikorruption
+            icon: key
+            text: Keine Geschenke über 50 € und klare Regeln für Interessenkonflikte.
+          - title: Hinweisgeberschutz
+            icon: privacy
+            text: Hinweise können vertraulich und auf Wunsch anonym abgegeben werden.
+            link:
+              label: Zum Hinweisgebersystem
+              to: page:speak_up
+  en-GB:
+    status: published
+    title: Corporate governance
+    summary: Boards, responsibilities and policies of Musterfirma GmbH.
+    body: |
+      Clear responsibilities and open rules build trust. Here you can see who decides and which policies apply.
+    sections:
+      - id: gremien
+        layout: team
+        heading: Management and advisory board
+        items:
+          - title: Lena Brandt
+            role: Managing Director
+          - title: Emre Kaya
+            role: Managing Director, Technology
+          - title: Dr Jonas Feld
+            role: Chair of the Advisory Board
+          - title: Ayla Demir
+            role: Data Protection Officer
+      - id: richtlinien
+        layout: cards
+        heading: Policies
+        items:
+          - title: Code of conduct
+            icon: people
+            text: Rules for fair, respectful and lawful conduct.
+          - title: Anti-corruption
+            icon: key
+            text: No gifts above €50 and clear rules for conflicts of interest.
+          - title: Whistleblower protection
+            icon: privacy
+            text: Reports can be made in confidence and, if you wish, anonymously.
+            link:
+              label: Go to speak up
+              to: page:speak_up
+  tr-TR:
+    status: published
+    title: Kurumsal yönetim
+    summary: Musterfirma GmbH'nin kurulları, sorumlulukları ve politikaları.
+    body: |
+      Açık sorumluluklar ve açık kurallar güven sağlar. Burada kimin karar verdiğini ve hangi politikaların geçerli olduğunu görürsünüz.
+    sections:
+      - id: gremien
+        layout: team
+        heading: Yönetim ve danışma kurulu
+        items:
+          - title: Lena Brandt
+            role: Genel müdür
+          - title: Emre Kaya
+            role: Teknoloji genel müdürü
+          - title: Dr. Jonas Feld
+            role: Danışma kurulu başkanı
+          - title: Ayla Demir
+            role: Veri koruma sorumlusu
+      - id: richtlinien
+        layout: cards
+        heading: Politikalar
+        items:
+          - title: Davranış kuralları
+            icon: people
+            text: Adil, saygılı ve yasalara uygun davranış kuralları.
+          - title: Yolsuzlukla mücadele
+            icon: key
+            text: 50 € üzerinde hediye kabul edilmez. Çıkar çatışmaları için açık kurallar vardır.
+          - title: Bildirimde bulunanların korunması
+            icon: privacy
+            text: Bildirimler gizli ve isterseniz adsız yapılabilir.
+            link:
+              label: Etik bildirim sayfasına gidin
+              to: page:speak_up

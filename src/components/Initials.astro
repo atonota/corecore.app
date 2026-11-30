@@ -1,0 +1,17 @@
+---
+// Decorative initials avatar for (fictional) people. The name is always in the text next to it.
+interface Props {
+  name: string;
+}
+const { name } = Astro.props;
+const initials = name
+  .replace(/^(Dr\.?|Prof\.?)\s+/i, '')
+  .split(/\s+/)
+  .filter(Boolean)
+  .map((part) => part[0])
+  .slice(0, 2)
+  .join('')
+  .toLocaleUpperCase();
+---
+
+<span class="avatar" aria-hidden="true">{initials}</span>

@@ -1,0 +1,23 @@
+id: thank_you
+type: page
+owner: product-owner
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Vielen Dank
+    summary: Ihre Nachricht ist bei uns angekommen.
+    body: |
+      Danke für Ihre Nachricht. Wir melden uns so bald wie möglich.
+  en-GB:
+    status: published
+    title: Thank you
+    summary: Your message has reached us.
+    body: |
+      Thank you for your message. We will get back to you as soon as we can.
+  tr-TR:
+    status: published
+    title: Teşekkürler
+    summary: Mesajınız bize ulaştı.
+    body: |
+      Mesajınız için teşekkür ederiz. En kısa sürede size dönüş yapacağız.

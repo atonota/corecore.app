@@ -1,0 +1,32 @@
+id: "news-platform-preview"
+type: "resource"
+owner: "marketing"
+order: 1
+kind: "news"
+demo: true
+date: "2026-11-26"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "vorschau-auf-das-panel"
+    title: "Erste Vorschau auf das Panel"
+    summary: "Kundinnen und Kunden aus dem Pilotprogramm sehen das Panel zum ersten Mal."
+    body: |
+      In einer geschlossenen Vorschau haben zwölf Pilotunternehmen das Panel getestet. Ihre Rückmeldungen fließen direkt in die nächsten Versionen.
+  en-GB:
+    status: "published"
+    slug: "first-preview-of-the-panel"
+    title: "First preview of the panel"
+    summary: "Customers in the pilot programme see the panel for the first time."
+    body: |
+      In a closed preview, twelve pilot companies tested the panel. Their feedback goes straight into the next releases.
+  tr-TR:
+    status: "published"
+    slug: "panelin-ilk-on-gosterimi"
+    title: "Panelin ilk ön gösterimi"
+    summary: "Pilot programındaki müşteriler paneli ilk kez gördü."
+    body: |
+      Kapalı bir ön gösterimde on iki pilot şirket paneli test etti. Geri bildirimleri sonraki sürümlere doğrudan yansıyacak.

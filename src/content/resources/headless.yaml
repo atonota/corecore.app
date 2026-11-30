@@ -1,0 +1,54 @@
+id: "headless"
+type: "resource"
+owner: "marketing"
+order: 1
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "was-headless-bedeutet"
+    title: "Was „headless“ für Ihr Unternehmen bedeutet"
+    summary: "Das Panel ist vom Server getrennt. Was das heißt und warum es Ihnen nützt."
+    body: |
+      „Headless“ heißt: Die Oberfläche und der Server sind getrennte Programme. Bei {{PRODUCT_NAME}} ist das Panel eine eigene Webanwendung. Es spricht nur über die API mit dem Server.
+
+      ### Was Sie davon haben
+      - Das Panel kann sich schneller weiterentwickeln als der Server.
+      - Dieselbe API steht Ihren eigenen Programmen offen.
+      - Listen und Formulare entstehen aus den Belegdefinitionen. Neue Felder erscheinen deshalb ohne Umbau.
+
+      ### Was gleich bleibt
+      Der Server prüft jede Berechtigung. Ein ausgeblendeter Knopf im Panel ersetzt nie die Prüfung auf dem Server.
+  en-GB:
+    status: "published"
+    slug: "what-headless-means"
+    title: "What “headless” means for your company"
+    summary: "The panel is separate from the server. What that means and why it helps you."
+    body: |
+      “Headless” means the interface and the server are separate programs. In {{PRODUCT_NAME}}, the panel is a web application of its own. It talks to the server only through the API.
+
+      ### What you gain
+      - The panel can evolve faster than the server.
+      - The same API is open to your own programs.
+      - Lists and forms are built from document definitions. New fields therefore appear without rebuilding anything.
+
+      ### What stays the same
+      The server checks every permission. A hidden button in the panel never replaces the check on the server.
+  tr-TR:
+    status: "published"
+    slug: "sunucudan-ayri-panel"
+    title: "Sunucudan ayrı çalışan panel şirketiniz için ne anlama gelir?"
+    summary: "Panel sunucudan ayrı çalışır. Bunun anlamını ve size yararını anlatıyoruz."
+    body: |
+      {{PRODUCT_NAME}} panelinde arayüz ve sunucu ayrı programlardır. Panel ayrı bir web uygulamasıdır. Sunucuyla yalnız API üzerinden konuşur. İngilizcede buna "headless" denir.
+
+      ### Size yararı
+      - Panel, sunucudan daha hızlı gelişebilir.
+      - Aynı API kendi programlarınıza da açıktır.
+      - Listeler ve formlar belge tanımlarından üretilir. Bu yüzden yeni alanlar ek iş olmadan görünür.
+
+      ### Değişmeyen kural
+      Her yetkiyi sunucu denetler. Panelde bir düğmeyi gizlemek, sunucudaki denetimin yerini tutmaz.

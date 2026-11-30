@@ -1,0 +1,113 @@
+id: suppliers
+type: page
+owner: procurement
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Lieferanten
+    summary: Wie wir Lieferanten auswählen, welche Anforderungen gelten und wie die Aufnahme abläuft.
+    body: |
+      Wir arbeiten mit Lieferanten, die Datenschutz, Sicherheit und faire Arbeitsbedingungen ernst nehmen.
+    sections:
+      - id: anforderungen
+        layout: cards
+        heading: Unsere Anforderungen
+        items:
+          - title: Datenschutz
+            icon: privacy
+            text: Wer personenbezogene Daten verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung.
+          - title: Sicherheit
+            icon: key
+            text: Wir prüfen Sicherheitsnachweise und verlangen Meldung von Vorfällen binnen 24 Stunden.
+          - title: Verhaltenskodex
+            icon: people
+            text: Alle Lieferanten erkennen unseren Verhaltenskodex für faire Arbeit an.
+      - id: aufnahme
+        layout: steps
+        heading: Ablauf der Aufnahme
+        items:
+          - title: Angebot senden
+            text: Sie beschreiben Ihre Leistung über das Kontaktformular.
+          - title: Prüfung
+            text: Der Einkauf prüft Angebot, Nachweise und Verträge.
+          - title: Vertrag
+            text: Wir schließen Rahmenvertrag und gegebenenfalls Auftragsverarbeitung.
+          - title: Zusammenarbeit
+            text: Einmal im Jahr bewerten wir die Zusammenarbeit gemeinsam.
+        links:
+          - label: Angebot einreichen
+            to: page:contact
+            query: { intent: supplier }
+  en-GB:
+    status: published
+    title: Suppliers
+    summary: How we choose suppliers, which requirements apply and how onboarding works.
+    body: |
+      We work with suppliers who take data protection, security and fair working conditions seriously.
+    sections:
+      - id: anforderungen
+        layout: cards
+        heading: Our requirements
+        items:
+          - title: Data protection
+            icon: privacy
+            text: Anyone processing personal data signs a data processing agreement.
+          - title: Security
+            icon: key
+            text: We review security evidence and require incidents to be reported within 24 hours.
+          - title: Code of conduct
+            icon: people
+            text: All suppliers accept our code of conduct for fair work.
+      - id: aufnahme
+        layout: steps
+        heading: How onboarding works
+        items:
+          - title: Send your offer
+            text: Describe your service using the contact form.
+          - title: Review
+            text: Procurement reviews the offer, the evidence and the contracts.
+          - title: Contract
+            text: We sign a framework contract and, where needed, a data processing agreement.
+          - title: Working together
+            text: Once a year we review the cooperation together.
+        links:
+          - label: Submit an offer
+            to: page:contact
+            query: { intent: supplier }
+  tr-TR:
+    status: published
+    title: Tedarikçiler
+    summary: Tedarikçileri nasıl seçiyoruz? Hangi koşullar geçerli? Kabul süreci nasıl işler?
+    body: |
+      Veri korumaya, güvenliğe ve adil çalışma koşullarına önem veren tedarikçilerle çalışırız.
+    sections:
+      - id: anforderungen
+        layout: cards
+        heading: Koşullarımız
+        items:
+          - title: Veri koruma
+            icon: privacy
+            text: Kişisel veri işleyen her tedarikçi bir veri işleme sözleşmesi imzalar.
+          - title: Güvenlik
+            icon: key
+            text: Güvenlik belgelerini inceleriz. Bir olay olursa 24 saat içinde bildirilmesini isteriz.
+          - title: Davranış kuralları
+            icon: people
+            text: Bütün tedarikçiler adil çalışma için davranış kurallarımızı kabul eder.
+      - id: aufnahme
+        layout: steps
+        heading: Kabul süreci
+        items:
+          - title: Teklif gönderin
+            text: Hizmetinizi iletişim formuyla anlatın.
+          - title: İnceleme
+            text: Satın alma ekibi teklifi, belgeleri ve sözleşmeleri inceler.
+          - title: Sözleşme
+            text: Çerçeve sözleşmeyi ve gerekirse veri işleme sözleşmesini imzalarız.
+          - title: Birlikte çalışma
+            text: Yılda bir kez iş birliğini birlikte değerlendiririz.
+        links:
+          - label: Teklif gönderin
+            to: page:contact
+            query: { intent: supplier }

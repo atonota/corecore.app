@@ -1,0 +1,66 @@
+id: accessibility
+type: page
+owner: product-owner
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Barrierefreiheit
+    summary: Unser Ziel ist WCAG 2.2 AA. So testen wir, wo es noch Grenzen gibt und wie Sie Probleme melden.
+    body: |
+      ### Unser Ziel
+      Diese Website soll die [Web Content Accessibility Guidelines 2.2]({{WCAG_URL}}) auf Stufe AA erfüllen.
+
+      ### So testen wir
+      - Automatische Prüfung mit axe in Chromium und WebKit, im hellen und dunklen Design
+      - Bedienung nur mit der Tastatur
+      - Jede Seite ab 320 Pixel Breite, mit 200 Prozent Schriftgröße und mit reduzierter Bewegung
+
+      ### Bekannte Grenzen
+      - Tests auf echten Smartphones und mit Screenreadern durch Menschen stehen noch aus.
+      - Automatische Prüfungen finden nicht jedes Problem.
+      - Die Silbentrennung hängt vom Browser ab.
+
+      ### Probleme melden
+      Melden Sie Probleme bitte [im Code-Archiv der Website auf GitHub]({{SITE_ISSUES_URL}}). Beschreiben Sie die Seite und das Problem.
+  en-GB:
+    status: published
+    title: Accessibility
+    summary: Our target is WCAG 2.2 AA. How we test, where limits remain and how to report a problem.
+    body: |
+      ### Our target
+      This website aims to meet the [Web Content Accessibility Guidelines 2.2]({{WCAG_URL}}) at level AA.
+
+      ### How we test
+      - Automated checks with axe in Chromium and WebKit, in the light and dark theme
+      - Using every page with the keyboard only
+      - Every page from 320 pixels wide, with 200 percent text size and with reduced motion
+
+      ### Known limits
+      - Tests on real phones and with screen readers by people have not been done yet.
+      - Automated checks do not find every problem.
+      - Hyphenation depends on the browser.
+
+      ### Report a problem
+      Please report problems [in the website's code repository on GitHub]({{SITE_ISSUES_URL}}). Describe the page and the problem.
+  tr-TR:
+    status: published
+    title: Erişilebilirlik
+    summary: Hedefimiz WCAG 2.2 AA düzeyidir. Nasıl test ediyoruz, hangi sınırlar var ve sorunları nasıl bildirirsiniz?
+    body: |
+      ### Hedefimiz
+      Bu site [Web İçeriği Erişilebilirlik Yönergeleri 2.2]({{WCAG_URL}}) belgesinin AA düzeyini hedefler.
+
+      ### Nasıl test ediyoruz?
+      - Chromium ve WebKit tarayıcılarında, açık ve koyu temada axe ile otomatik denetim yapıyoruz.
+      - Her sayfayı yalnız klavyeyle kullanıyoruz.
+      - Her sayfayı 320 piksel genişlikten başlayarak deniyoruz. Yazıyı yüzde 200 büyütüyoruz. Hareketi azaltılmış ayarla da deniyoruz.
+
+      ### Bilinen sınırlar
+      - Gerçek telefonlarda ve ekran okuyucularla insanlar henüz test etmedi.
+      - Otomatik denetimler her sorunu bulamaz.
+      - Kelimelerin hecelerden bölünmesi tarayıcıya göre değişir.
+
+      ### Sorun bildirin
+      Sorunları lütfen [sitenin GitHub'daki kod deposunda]({{SITE_ISSUES_URL}}) bildirin. Sayfayı ve sorunu anlatın.

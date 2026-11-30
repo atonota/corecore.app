@@ -1,0 +1,70 @@
+id: "customer-success"
+type: "job"
+owner: "people-team"
+order: 4
+demo: true
+date: "2026-11-06"
+translations:
+  de-DE:
+    status: "published"
+    slug: "kundenerfolg-tuerkei"
+    title: "Kundenerfolg Türkei (m/w/d)"
+    summary: "Sie begleiten Kunden in der Türkei von der Einführung bis zum Alltag."
+    location: "İstanbul"
+    body: |
+      ### Ihre Aufgaben
+      - Sie arbeiten im Team an echten Kundenanforderungen.
+      - Sie schreiben zuerst Tests und dann Code.
+      - Sie erklären Ihre Arbeit offen und verständlich.
+
+      ### Was Sie mitbringen
+      - Erfahrung in einem ähnlichen Bereich
+      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Jetzt bewerben"
+  en-GB:
+    status: "published"
+    slug: "customer-success-turkiye"
+    title: "Customer success, Türkiye"
+    summary: "You guide customers in Türkiye from implementation to daily use."
+    location: "İstanbul"
+    body: |
+      ### Your tasks
+      - You work in a team on real customer requirements.
+      - You write tests first and code second.
+      - You explain your work openly and clearly.
+
+      ### What you bring
+      - Experience in a similar field
+      - Good German or English, Turkish is a plus
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Apply now"
+  tr-TR:
+    status: "published"
+    slug: "musteri-basarisi-turkiye"
+    title: "Müşteri başarısı uzmanı (Türkiye)"
+    summary: "Türkiye'deki müşterilere kurulumdan günlük kullanıma kadar eşlik edersiniz."
+    location: "İstanbul"
+    body: |
+      ### Görevleriniz
+      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
+      - Önce testi, sonra kodu yazarsınız.
+      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+
+      ### Aradığımız nitelikler
+      - Benzer bir alanda deneyim
+      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Hemen başvurun"

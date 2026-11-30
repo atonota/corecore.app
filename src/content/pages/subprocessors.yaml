@@ -1,0 +1,52 @@
+id: subprocessors
+type: page
+owner: legal
+demo: true
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Unterauftragsverarbeiter
+    summary: Diese Unternehmen verarbeiten im Auftrag der Musterfirma GmbH Daten für {{PRODUCT_NAME}}.
+    body: |
+      Über neue Unterauftragsverarbeiter informieren wir unsere Kunden 30 Tage vorher.
+    sections:
+      - id: liste
+        layout: table
+        heading: Aktuelle Liste
+        columns: [Unternehmen, Zweck, Ort]
+        rows:
+          - [Hetzner Online GmbH, Hosting der Plattform, Deutschland und Finnland]
+          - [Postwerk Mail GmbH (Muster), Versand von System-E-Mails, Deutschland]
+          - [Fehlerblick Monitoring GmbH (Muster), Fehlerüberwachung, Deutschland]
+  en-GB:
+    status: published
+    title: Sub-processors
+    summary: These companies process data for {{PRODUCT_NAME}} on behalf of Musterfirma GmbH.
+    body: |
+      We inform our customers about new sub-processors 30 days in advance.
+    sections:
+      - id: liste
+        layout: table
+        heading: Current list
+        columns: [Company, Purpose, Location]
+        rows:
+          - [Hetzner Online GmbH, Hosting the platform, Germany and Finland]
+          - [Postwerk Mail GmbH (Muster), Sending system emails, Germany]
+          - [Fehlerblick Monitoring GmbH (Muster), Error monitoring, Germany]
+  tr-TR:
+    status: published
+    title: Alt veri işleyenler
+    summary: Bu şirketler, Musterfirma GmbH adına {{PRODUCT_NAME}} için veri işler.
+    body: |
+      Yeni alt veri işleyenleri müşterilerimize 30 gün önceden bildiririz.
+    sections:
+      - id: liste
+        layout: table
+        heading: Güncel liste
+        columns: [Şirket, Amaç, Yer]
+        rows:
+          - [Hetzner Online GmbH, Platformun barındırılması, Almanya ve Finlandiya]
+          - [Postwerk Mail GmbH (Muster), Sistem e-postalarının gönderilmesi, Almanya]
+          - [Fehlerblick Monitoring GmbH (Muster), Hata izleme, Almanya]

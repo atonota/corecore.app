@@ -1,0 +1,68 @@
+id: "ai-approval"
+type: "resource"
+owner: "marketing"
+order: 2
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids:
+  - "approved-ai"
+  - "leave-approval"
+translations:
+  de-DE:
+    status: "published"
+    slug: "wie-ki-aktionen-freigegeben-werden"
+    title: "Wie KI-Aktionen freigegeben werden"
+    summary: "Der KI-Assistent schlägt vor. Eine Person entscheidet. So läuft eine Freigabe ab."
+    body: |
+      Der KI-Assistent von {{PRODUCT_NAME}} darf Daten nicht selbstständig ändern. Jede schreibende Aktion braucht die Freigabe einer angemeldeten Person.
+
+      ### Der Ablauf
+      1. Sie bitten den Assistenten um eine Aufgabe.
+      2. Der Assistent zeigt vorher, welcher Datensatz sich wie ändern würde.
+      3. Sie geben frei oder lehnen ab.
+      4. Der Server prüft die Freigabe und führt die Aktion aus.
+
+      ### Was protokolliert wird
+      Vorschlag, Entscheidung und Ergebnis werden protokolliert. Auch abgelehnte Vorschläge erscheinen im Protokoll.
+
+      ### Ihre Berechtigungen gelten
+      Der Assistent arbeitet mit Ihren Berechtigungen. Was Sie nicht sehen dürfen, sieht auch der Assistent nicht.
+  en-GB:
+    status: "published"
+    slug: "how-ai-actions-are-approved"
+    title: "How AI actions are approved"
+    summary: "The AI assistant proposes. A person decides. This is how an approval works."
+    body: |
+      The {{PRODUCT_NAME}} AI assistant may not change data on its own. Every action that writes data needs approval from a signed-in person.
+
+      ### The steps
+      1. You ask the assistant to do a task.
+      2. The assistant shows in advance which record would change and how.
+      3. You approve or reject.
+      4. The server checks the approval and runs the action.
+
+      ### What is logged
+      The proposal, the decision and the result are logged. Rejected proposals appear in the log too.
+
+      ### Your permissions apply
+      The assistant works with your permissions. What you may not see, the assistant cannot see either.
+  tr-TR:
+    status: "published"
+    slug: "ai-islemleri-nasil-onaylanir"
+    title: "AI işlemleri nasıl onaylanır?"
+    summary: "AI asistanı önerir. Bir kişi karar verir. Onay şöyle işler."
+    body: |
+      {{PRODUCT_NAME}} AI asistanı veriyi kendi kendine değiştiremez. Veri değiştiren her işlem, oturum açmış bir kişinin onayını bekler.
+
+      ### Adımlar
+      1. Asistandan bir iş istersiniz.
+      2. Asistan, hangi kaydın nasıl değişeceğini önceden gösterir.
+      3. Siz onaylarsınız ya da reddedersiniz.
+      4. Sunucu onayı denetler ve işlemi yapar.
+
+      ### Neler kayda geçer?
+      Öneri, karar ve sonuç kayda geçer. Reddedilen öneriler de kayda geçer.
+
+      ### Sizin yetkiniz geçerlidir
+      Asistan sizin yetkinizle çalışır. Sizin göremediğiniz bir kaydı asistan da göremez.

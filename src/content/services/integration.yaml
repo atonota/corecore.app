@@ -1,0 +1,36 @@
+id: "integration"
+type: "service"
+owner: "services-team"
+order: 4
+demo: true
+stage: "planned"
+product_ids:
+  - "platform"
+translations:
+  de-DE:
+    status: "published"
+    slug: "integrationen"
+    title: "Integrationen"
+    summary: "Wir verbinden {{PRODUCT_NAME}} über die offene API mit Ihren vorhandenen Systemen."
+    body: |
+      Viele Unternehmen nutzen Buchhaltung, Zeiterfassung oder ein eigenes Portal. Wir verbinden diese Systeme über die offene API mit dem Panel.
+
+      Jede Integration erhält Tests und eine kurze Dokumentation.
+  en-GB:
+    status: "published"
+    slug: "integrations"
+    title: "Integrations"
+    summary: "We connect {{PRODUCT_NAME}} to your existing systems through the open API."
+    body: |
+      Many companies use accounting, time tracking or their own portal. We connect these systems to the panel through the open API.
+
+      Every integration comes with tests and short documentation.
+  tr-TR:
+    status: "published"
+    slug: "entegrasyonlar"
+    title: "Entegrasyonlar"
+    summary: "{{PRODUCT_NAME}} ürününü açık API üzerinden mevcut sistemlerinize bağlarız."
+    body: |
+      Birçok şirket muhasebe, mesai takibi ya da kendi portalını kullanır. Bu sistemleri açık API üzerinden panele bağlarız.
+
+      Her entegrasyonun testleri ve kısa bir belgesi olur.

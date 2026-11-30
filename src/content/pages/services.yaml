@@ -1,0 +1,35 @@
+id: services
+type: page
+owner: marketing
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Dienstleistungen
+    summary: "Einführung, Schulung, Betreuung und Integrationen rund um {{PRODUCT_NAME}}."
+    body: |
+      Unser Team begleitet Sie vom ersten Gespräch bis zum laufenden Betrieb. Jede Leistung ist auf die Produkte von {{PRODUCT_NAME}} abgestimmt.
+    sections:
+      - id: alle
+        layout: services
+        heading: Alle Dienstleistungen
+  en-GB:
+    status: published
+    title: Services
+    summary: "Implementation, training, managed support and integrations around {{PRODUCT_NAME}}."
+    body: |
+      Our team supports you from the first conversation to day-to-day operation. Every service is designed around the {{PRODUCT_NAME}} products.
+    sections:
+      - id: alle
+        layout: services
+        heading: All services
+  tr-TR:
+    status: published
+    title: Hizmetler
+    summary: "{{PRODUCT_NAME}} için kurulum, eğitim, bakım ve entegrasyon hizmetleri."
+    body: |
+      Ekibimiz ilk görüşmeden günlük kullanıma kadar yanınızdadır. Her hizmet {{PRODUCT_NAME}} ürünlerine göre hazırlanır.
+    sections:
+      - id: alle
+        layout: services
+        heading: Bütün hizmetler

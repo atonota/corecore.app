@@ -1,0 +1,218 @@
+---
+// Renders one content section from a record. The layout decides the markup; text comes from the record.
+import Feature from './Feature.astro';
+import StatusLegend from './StatusLegend.astro';
+import RecordCards from './RecordCards.astro';
+import Initials from './Initials.astro';
+import Form from './Form.astro';
+import { t } from '../i18n/index.mjs';
+import { formatDate, formatPrice } from '../i18n/format.mjs';
+import { getModel, resolver, linkHref, type Route } from '../lib/site';
+import { fill, renderRich } from '../lib/text.mjs';
+
+interface Props {
+  section: any;
+  locale: string;
+  route: Route;
+  tint?: boolean;
+  /** Maximum number of records for computed lists (home page teasers). */
+  limit?: number;
+}
+const { section, locale, route, tint = false, limit } = Astro.props;
+const model = await getModel();
+const resolve = resolver(model, locale);
+const rich = (text?: string) => (text ? renderRich(text, resolve, { headingLevel: 3 }) : '');
+const items: any[] = section.items ?? [];
+const titleId = `${section.id}-title`;
+
+const COMPUTED: Record<string, string> = {
+  products: 'product',
+  services: 'service',
+  solutions: 'solution',
+  stories: 'customer_story',
+  resources: 'resource',
+  news: 'news_item',
+  jobs: 'job',
+};
+const computedType = COMPUTED[section.layout];
+let records: Route[] = computedType ? model.children(computedType, locale) : [];
+if (limit) records = records.slice(0, limit);
+const hidden = computedType && records.length === 0;
+---
+
+{
+  !hidden && (
+    <section
+      class:list={['section', tint && 'section--tint', `section--${section.layout}`]}
+      id={section.id}
+      aria-labelledby={titleId}
+      data-demo={section.demo ? '' : undefined}
+    >
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id={titleId}>{fill(section.heading)}</h2>
+          {section.intro && section.layout !== 'prose' && <div class="lead-rich" set:html={rich(section.intro)} />}
+        </div>
+
+        {section.layout === 'prose' && <div class="prose" set:html={rich(section.intro)} />}
+
+        {section.layout === 'legend' && <StatusLegend locale={locale} />}
+
+        {section.layout === 'cards' && (
+          <div class="grid">
+            {items.map((item) => (
+              <Feature title={fill(item.title)} locale={locale} status={item.status} icon={item.icon} id={item.id}>
+                <Fragment set:html={rich(item.text)} />
+                {item.link && (
+                  <a class="more-link" href={linkHref(model, locale, item.link)}>
+                    {fill(item.link.label)}
+                  </a>
+                )}
+              </Feature>
+            ))}
+          </div>
+        )}
+
+        {section.layout === 'steps' && (
+          <ol class="steps" role="list">
+            {items.map((item) => (
+              <li class="step">
+                <h3>{fill(item.title)}</h3>
+                <div class="step-text" set:html={rich(item.text)} />
+              </li>
+            ))}
+          </ol>
+        )}
+
+        {section.layout === 'facts' && (
+          <ul class="fact-list" role="list">
+            {items.map((item) => (
+              <li>
+                {item.date ? <time class="fact-term" datetime={item.date}>{formatDate(locale, item.date)}</time> : <strong class="fact-term">{fill(item.title)}</strong>}
+                <div class="fact-text" set:html={rich(item.text)} />
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'faq' && (
+          <div class="faq">
+            {items.map((item) => (
+              <details>
+                <summary>{fill(item.title)}</summary>
+                <div class="faq-answer" set:html={rich(item.text)} />
+              </details>
+            ))}
+          </div>
+        )}
+
+        {section.layout === 'table' && (
+          <div class="table-wrap" role="region" aria-labelledby={titleId} tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  {section.columns.map((c: string) => (
+                    <th scope="col">{fill(c)}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {section.rows.map((row: string[]) => (
+                  <tr>
+                    {row.map((cell, i) => (i === 0 ? <th scope="row">{fill(cell)}</th> : <td>{fill(cell)}</td>))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        {section.layout === 'stats' && (
+          <dl class="stats">
+            {items.map((item) => (
+              <div class="stat">
+                <dt class="stat-label">{fill(item.title)}</dt>
+                <dd class="stat-value">{fill(item.value)}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+
+        {section.layout === 'logos' && (
+          <ul class="logos" role="list">
+            {items.map((item) => (
+              <li class="logo-word">{fill(item.title)}</li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'quotes' && (
+          <div class="quotes">
+            {items.map((item) => (
+              <figure class="quote">
+                <blockquote>
+                  <p>{fill(item.text)}</p>
+                </blockquote>
+                <figcaption>
+                  <Initials name={item.title} />
+                  <span class="quote-person">
+                    <strong>{fill(item.title)}</strong>
+                    <span>{fill(item.role)}</span>
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
+
+        {section.layout === 'team' && (
+          <ul class="team" role="list">
+            {items.map((item) => (
+              <li class="person">
+                <Initials name={item.title} />
+                <span class="person-text">
+                  <strong>{fill(item.title)}</strong>
+                  <span>{fill(item.role)}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'pricing' && (
+          <ul class="plans" role="list">
+            {items.map((item) => (
+              <li class:list={['plan', item.featured && 'plan--featured']}>
+                <h3>{fill(item.title)}</h3>
+                {typeof item.price === 'number' && <p class="plan-price">{formatPrice(locale, item.price)}</p>}
+                {item.value && <p class="plan-note">{fill(item.value)}</p>}
+                <div class="plan-features" set:html={rich(item.text)} />
+                {item.link && (
+                  <a class="btn btn-primary" href={linkHref(model, locale, item.link)}>
+                    {fill(item.link.label)}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {computedType && <RecordCards routes={records} locale={locale} />}
+
+        {section.layout === 'form' && <Form form={section.form} locale={locale} route={route} />}
+
+        {section.links && section.links.length > 0 && (
+          <ul class="actions section-actions" role="list">
+            {section.links.map((link: any, i: number) => (
+              <li>
+                <a class:list={['btn', i === 0 && section.layout === 'links' ? 'btn-primary' : 'btn-secondary']} href={linkHref(model, locale, link)}>
+                  {fill(link.label)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </section>
+  )
+}

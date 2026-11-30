@@ -1,0 +1,60 @@
+id: terms
+type: page
+owner: legal
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Nutzungsbedingungen
+    summary: Die Bedingungen für die Nutzung dieser Website.
+    body: |
+      Diese Bedingungen gelten nur für diese Website. Für das Produkt erscheinen eigene Bedingungen.
+
+      ### Zweck der Website
+      Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben sind kein Angebot und kein Vertrag.
+
+      ### Änderungen
+      Das Produkt entwickelt sich weiter. Funktionen, Pläne und Status auf dieser Website können sich ändern. Den heutigen Stand zeigt die Statusangabe neben jeder Funktion.
+
+      ### Quellcode der Website
+      Der Code dieser Website steht unter der MIT-Lizenz. Er liegt [auf GitHub]({{SITE_REPO_URL}}).
+
+      ### Andere Websites
+      Diese Website verlinkt andere Websites. Für deren Inhalte sind ihre Betreiber verantwortlich.
+  en-GB:
+    status: published
+    title: Terms of use
+    summary: The terms for using this website.
+    body: |
+      These terms cover this website only. The product will have its own terms.
+
+      ### Purpose of the website
+      The website presents {{PRODUCT_NAME}}. Its contents are neither an offer nor a contract.
+
+      ### Changes
+      The product keeps developing. Features, plans and statuses on this website may change. The status label next to each feature shows where it stands today.
+
+      ### Source code of the website
+      The code of this website is released under the MIT licence. It is [on GitHub]({{SITE_REPO_URL}}).
+
+      ### Other websites
+      This website links to other websites. Their operators are responsible for their contents.
+  tr-TR:
+    status: published
+    title: Kullanım koşulları
+    summary: Bu siteyi kullanma koşulları.
+    body: |
+      Bu koşullar yalnız bu site için geçerlidir. Ürün için ayrı kullanım koşulları yayımlanacak.
+
+      ### Sitenin amacı
+      Bu site {{PRODUCT_NAME}} ürününü tanıtır. Sitedeki bilgiler bir teklif ya da sözleşme değildir.
+
+      ### Bilgilerin değişmesi
+      Ürün geliştikçe bu sitedeki bilgiler değişebilir. Özellikler, planlar ve durumlar güncellenebilir. Bir özelliğin bugünkü durumu yanındaki etikette yazar.
+
+      ### Sitenin kaynak kodu
+      Sitenin kaynak kodu MIT lisansıyla açıktır. Kod [GitHub'da]({{SITE_REPO_URL}}) yer alır.
+
+      ### Başka siteler
+      Bu sitede başka sitelere bağlantılar var. O sitelerin içeriği kendi sahiplerinin sorumluluğundadır.

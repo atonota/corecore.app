@@ -1,18 +1,23 @@
 ---
 import Status from './Status.astro';
+import { t } from '../i18n/index.mjs';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+const kinds = ['ready', 'progress', 'planned'] as const;
 ---
 
 <dl class="legend">
-  <div class="legend-row">
-    <dt><Status kind="ready" /></dt>
-    <dd>Bu parçanın kodu yazıldı ve testten geçti. Parça canlı ortamda henüz kullanılmıyor.</dd>
-  </div>
-  <div class="legend-row">
-    <dt><Status kind="progress" /></dt>
-    <dd>Bu parça üzerinde çalışılıyor. Bir kısmının kodu var.</dd>
-  </div>
-  <div class="legend-row">
-    <dt><Status kind="planned" /></dt>
-    <dd>Bu parça proje belgelerinde yer alıyor. Kodu henüz yazılmadı.</dd>
-  </div>
+  {
+    kinds.map((kind) => (
+      <div class="legend-row">
+        <dt>
+          <Status kind={kind} locale={locale} />
+        </dt>
+        <dd>{t(locale, `legend.${kind}`)}</dd>
+      </div>
+    ))
+  }
 </dl>

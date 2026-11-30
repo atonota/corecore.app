@@ -1,0 +1,35 @@
+id: customers
+type: page
+owner: marketing
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Kundengeschichten
+    summary: "Wie Unternehmen mit {{PRODUCT_NAME}} ihre Abläufe vereinfachen."
+    body: |
+      Lesen Sie, welche Aufgabe unsere Kunden lösen wollten, wie sie vorgegangen sind und was sich messbar verändert hat.
+    sections:
+      - id: alle
+        layout: stories
+        heading: Alle Kundengeschichten
+  en-GB:
+    status: published
+    title: Customer stories
+    summary: "How companies simplify their work with {{PRODUCT_NAME}}."
+    body: |
+      Read which problem our customers wanted to solve, how they went about it and what changed in measurable terms.
+    sections:
+      - id: alle
+        layout: stories
+        heading: All customer stories
+  tr-TR:
+    status: published
+    title: Müşteri hikâyeleri
+    summary: "Şirketler {{PRODUCT_NAME}} ile işlerini nasıl kolaylaştırıyor?"
+    body: |
+      Müşterilerimizin hangi sorunu çözmek istediğini okuyun. Nasıl ilerlediklerini ve neyin ölçülebilir biçimde değiştiğini görün.
+    sections:
+      - id: alle
+        layout: stories
+        heading: Bütün müşteri hikâyeleri

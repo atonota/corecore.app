@@ -1,0 +1,95 @@
+id: responsibility
+type: page
+owner: management
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Unsere Verantwortung
+    summary: Wie wir Verantwortung für Menschen, Umwelt und offene Software übernehmen.
+    body: |
+      Software prägt, wie Menschen arbeiten. Deshalb achten wir auf Barrierefreiheit, sparsamen Betrieb und offenen Austausch.
+    sections:
+      - id: zahlen
+        layout: stats
+        heading: Unsere Ziele für 2026
+        items:
+          - value: "100 %"
+            title: Strom aus erneuerbaren Quellen für unsere Büros
+          - value: "0"
+            title: Tracking-Cookies auf unseren Websites
+          - value: "3"
+            title: Sprachen für jede Oberfläche
+      - id: felder
+        layout: cards
+        heading: Handlungsfelder
+        items:
+          - title: Barrierefreiheit
+            icon: people
+            text: Unsere Oberflächen folgen WCAG 2.2 AA. Wir testen mit Tastatur und kleinen Bildschirmen.
+          - title: Sparsamer Betrieb
+            icon: server
+            text: Leichte Seiten und kleine Datenmengen sparen Energie bei uns und bei unseren Kunden.
+          - title: Offene Software
+            icon: open
+            text: Wir geben Verbesserungen an die Projekte zurück, auf denen wir aufbauen.
+  en-GB:
+    status: published
+    title: Our responsibility
+    summary: How we take responsibility for people, the environment and open software.
+    body: |
+      Software shapes how people work. That is why we care about accessibility, efficient operation and open exchange.
+    sections:
+      - id: zahlen
+        layout: stats
+        heading: Our goals for 2026
+        items:
+          - value: 100%
+            title: Electricity from renewable sources for our offices
+          - value: "0"
+            title: Tracking cookies on our websites
+          - value: "3"
+            title: Languages for every screen
+      - id: felder
+        layout: cards
+        heading: Areas of action
+        items:
+          - title: Accessibility
+            icon: people
+            text: Our interfaces follow WCAG 2.2 AA. We test with keyboards and small screens.
+          - title: Efficient operation
+            icon: server
+            text: Light pages and small amounts of data save energy for us and for our customers.
+          - title: Open software
+            icon: open
+            text: We give improvements back to the projects we build on.
+  tr-TR:
+    status: published
+    title: Sorumluluklarımız
+    summary: İnsanlara, çevreye ve açık yazılıma karşı sorumluluğumuzu nasıl üstleniyoruz?
+    body: |
+      Yazılım, insanların çalışma biçimini etkiler. Bu yüzden erişilebilirliğe, tasarruflu işletmeye ve açık paylaşıma önem veririz.
+    sections:
+      - id: zahlen
+        layout: stats
+        heading: 2026 hedeflerimiz
+        items:
+          - value: "%100"
+            title: Ofislerimizde yenilenebilir kaynaklardan elektrik
+          - value: "0"
+            title: Sitelerimizde izleme çerezi
+          - value: "3"
+            title: Her ekran için dil sayısı
+      - id: felder
+        layout: cards
+        heading: Çalışma alanları
+        items:
+          - title: Erişilebilirlik
+            icon: people
+            text: Ekranlarımız WCAG 2.2 AA düzeyini hedefler. Klavye ve küçük ekranlarla test ederiz.
+          - title: Tasarruflu işletme
+            icon: server
+            text: Hafif sayfalar ve az veri, bizde ve müşterilerimizde enerji tasarrufu sağlar.
+          - title: Açık yazılım
+            icon: open
+            text: Üzerine kurduğumuz projelere geliştirmelerimizi geri veririz.

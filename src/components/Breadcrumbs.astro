@@ -1,0 +1,30 @@
+---
+import { t } from '../i18n/index.mjs';
+import { href, type Route } from '../lib/site';
+import { plain } from '../lib/text.mjs';
+
+interface Props {
+  trail: Route[];
+  locale: string;
+}
+const { trail, locale } = Astro.props;
+const label = (r: Route) => (r.type === 'page' ? t(locale, `page.${r.id}`) : plain(r.tr.title));
+---
+
+<nav class="breadcrumbs" aria-label={t(locale, 'breadcrumb.label')}>
+  <ol role="list">
+    {
+      trail.map((r, i) =>
+        i < trail.length - 1 ? (
+          <li>
+            <a href={href(r)}>{label(r)}</a>
+          </li>
+        ) : (
+          <li>
+            <span aria-current="page">{label(r)}</span>
+          </li>
+        ),
+      )
+    }
+  </ol>
+</nav>

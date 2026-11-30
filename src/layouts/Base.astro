@@ -5,47 +5,55 @@ import '../styles/global.css';
 import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { t } from '../i18n/index.mjs';
+import { absolute, type Route } from '../lib/site';
+import { SITE_BASE } from '../site.config.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
+import { DEFAULT_LOCALE } from '../data/registry.mjs';
 
 interface Props {
-  /** Page title without the product name. */
+  locale: string;
+  /** Full document title. */
   title: string;
-  /** One or two plain sentences for search results and link previews. */
   description: string;
-  /** Path relative to the site base, for example "uygulamalar/". Empty for the home page. */
-  path: string;
-  /** Keep the page out of search indexes (404). */
+  /** Current route; null for pages outside the registry (404). */
+  route: Route | null;
+  /** Language versions of the page in the owner's order; null where not published. */
+  alternates: { locale: string; route: Route | null }[];
+  /** Keep the page out of search indexes (404, thank-you). */
   noindex?: boolean;
 }
-
-const { title, description, path, noindex = false } = Astro.props;
-const base = import.meta.env.BASE_URL;
-const fullTitle = path === '' ? `${PRODUCT_NAME} | Şirket uygulamalarınız tek panelde` : `${title} | ${PRODUCT_NAME}`;
-const canonical = new URL(`${base}${path}`, Astro.site).href;
+const { locale, title, description, route, alternates, noindex = false } = Astro.props;
+const base = SITE_BASE;
+const canonical = route ? absolute(route) : null;
+const published = alternates.filter((a) => a.route);
+const xDefault = alternates.find((a) => a.locale === DEFAULT_LOCALE)?.route ?? null;
+const ogLocale = locale.replace('-', '_');
 ---
 
 <!doctype html>
-<html lang="tr" dir="ltr">
+<html lang={locale} dir="ltr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{fullTitle}</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
-    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonical && !noindex && <link rel="canonical" href={canonical} />}
+    {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
+    {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}
     <meta name="color-scheme" content="light dark" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale" content={ogLocale} />
     <meta property="og:site_name" content={PRODUCT_NAME} />
-    <meta property="og:title" content={fullTitle} />
+    <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    {!noindex && <meta property="og:url" content={canonical} />}
+    {canonical && !noindex && <meta property="og:url" content={canonical} />}
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
-    <link rel="sitemap" href={`${base}sitemap-index.xml`} />
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>
-      // Runs before first paint: marks JS support, restores the saved theme and
-      // keeps the visible focus mode in one place (Tab and Shift+Tab turn it on,
-      // a pointer or touch press turns it off).
+      // Runs before first paint: marks JS support, restores the saved theme and keeps the
+      // visible focus mode in one place (Tab and Shift+Tab turn it on, a pointer or touch press turns it off).
       (function () {
         var d = document.documentElement;
         d.setAttribute('data-js', '');
@@ -63,11 +71,11 @@ const canonical = new URL(`${base}${path}`, Astro.site).href;
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">İçeriğe geç</a>
-    <Header path={path} />
+    <a class="skip-link" href="#main">{t(locale, 'skip.link')}</a>
+    <Header locale={locale} route={route} alternates={alternates} />
     <main id="main" tabindex="-1">
       <slot />
     </main>
-    <Footer />
+    <Footer locale={locale} />
   </body>
 </html>

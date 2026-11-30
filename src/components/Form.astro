@@ -1,0 +1,271 @@
+---
+// Complete, accessible forms. Demo mode (no form endpoint): controls carry no names, nothing is sent
+// and submitting opens the thank-you page. Live mode: the form posts to the configured endpoint.
+import { FORMS } from '../data/forms.mjs';
+import { CONTEXT_FIELDS } from '../data/registry.mjs';
+import { CONTACT_CHANNELS } from '../site.config.mjs';
+import { t } from '../i18n/index.mjs';
+import { getModel, href, type Route } from '../lib/site';
+import { fill } from '../lib/text.mjs';
+
+interface Props {
+  form: keyof typeof FORMS;
+  locale: string;
+  route: Route;
+}
+const { form, locale } = Astro.props;
+const def = FORMS[form] as { context?: boolean; fields: any[] };
+const model = await getModel();
+const endpoint = CONTACT_CHANNELS.form_endpoint;
+const live = Boolean(endpoint);
+const thanks = href(model.get('page:thank_you', locale)!);
+const privacy = model.get('page:privacy', locale);
+const fid = `form-${form}`;
+const sink = `${fid}-sink`;
+const nameOf = (id: string) => (live ? id : undefined);
+
+const choiceLabel = (field: string, value: string) =>
+  field === 'intent' ? t(locale, `contact.intent.${value}`) : t(locale, `form.choice.${field}.${value}`);
+const hasHint = (id: string) => ['site', 'reply_email'].includes(id);
+
+const errors = {
+  required: t(locale, 'form.error.required'),
+  choice: t(locale, 'form.error.choice'),
+  email: t(locale, 'form.error.email'),
+  url: t(locale, 'form.error.url'),
+  number: t(locale, 'form.error.number'),
+  consent: t(locale, 'form.error.consent'),
+};
+
+// Context for the contact form: titles of published records and intent names in this locale.
+let context: string | undefined;
+if (def.context) {
+  const titles = (type: string) => Object.fromEntries(model.children(type, locale).map((r) => [r.id, fill(r.tr.title)]));
+  context = JSON.stringify({
+    intents: Object.fromEntries(def.fields[0].choices.map((c: string) => [c, choiceLabel('intent', c)])),
+    product_id: titles('product'),
+    service_id: titles('service'),
+    solution_id: titles('solution'),
+    item: t(locale, 'contact.context_item', { title: '{title}' }),
+    intent: t(locale, 'contact.context_intent', { intent: '{intent}' }),
+  });
+}
+---
+
+{!live && <form id={sink} hidden aria-hidden="true" />}
+<form
+  id={fid}
+  class="form"
+  action={live ? endpoint : thanks}
+  method={live ? 'post' : 'get'}
+  data-form={form}
+  data-mode={live ? 'live' : 'demo'}
+  data-thanks={thanks}
+  data-errors={JSON.stringify(errors)}
+  data-context={context}
+>
+  <div class="form-summary" role="alert" tabindex="-1" hidden>
+    <p class="form-summary-title">{t(locale, 'form.error_summary')}</p>
+    <ul role="list"></ul>
+  </div>
+  {
+    def.context && (
+      <p class="form-context" data-context-output>
+        {t(locale, 'contact.context_none')}
+      </p>
+    )
+  }
+  {def.context && live && CONTEXT_FIELDS.filter((f) => f !== 'intent').map((f) => <input type="hidden" name={f} value="" />)}
+  {
+    def.fields.map((field) => {
+      const id = `${fid}-${field.id}`;
+      const label = t(locale, `form.field.${field.id}`);
+      const marker = field.required ? t(locale, 'form.required') : t(locale, 'form.optional');
+      if (field.type === 'radio') {
+        return (
+          <fieldset class="field field--choices" data-field={field.id} data-required={field.required ? '' : undefined}>
+            <legend>
+              {label} <span class="field-marker">({marker})</span>
+            </legend>
+            <div class="choices">
+              {field.choices.map((c: string) => (
+                <label class="choice">
+                  <input type="radio" id={`${id}-${c}`} name={live ? field.id : `${fid}-${field.id}`} form={live ? undefined : sink} value={c} checked={c === field.initial} />
+                  <span>{choiceLabel(field.id, c)}</span>
+                </label>
+              ))}
+            </div>
+            <p class="field-error" id={`${id}-error`} hidden />
+          </fieldset>
+        );
+      }
+      if (field.type === 'checkbox') {
+        return (
+          <div class="field field--check" data-field={field.id} data-check={field.id}>
+            <label class="choice">
+              <input type="checkbox" id={id} name={nameOf(field.id)} required={field.required} value="yes" />
+              <span>
+                {label}
+                {field.required && <span class="field-marker"> ({marker})</span>}
+              </span>
+            </label>
+            {field.id === 'consent' && privacy && (
+              <a class="more-link" href={href(privacy)}>
+                {t(locale, 'form.privacy_link')}
+              </a>
+            )}
+            <p class="field-error" id={`${id}-error`} hidden />
+          </div>
+        );
+      }
+      const hint = hasHint(field.id) ? `${id}-hint` : undefined;
+      const attrs = {
+        id,
+        name: nameOf(field.id),
+        required: field.required,
+        autocomplete: field.autocomplete,
+        'aria-describedby': hint,
+      };
+      return (
+        <div class="field" data-field={field.id} data-intents={field.intents?.join(' ')} data-hidden-when={field.hiddenWhen}>
+          <label for={id}>
+            {label} <span class="field-marker">({marker})</span>
+          </label>
+          {hint && (
+            <p class="field-hint" id={hint}>
+              {t(locale, `form.hint.${field.id}`)}
+            </p>
+          )}
+          {field.type === 'textarea' ? (
+            <textarea {...attrs} rows="5" />
+          ) : (
+            <input {...attrs} type={field.type} inputmode={field.type === 'number' ? 'numeric' : undefined} min={field.type === 'number' ? 1 : undefined} />
+          )}
+          <p class="field-error" id={`${id}-error`} hidden />
+        </div>
+      );
+    })
+  }
+  <button class="btn btn-primary form-submit" type="submit">{t(locale, `form.submit.${form}`)}</button>
+</form>
+
+<script>
+  // Progressive enhancement: intent-dependent fields, context from the query, accessible validation.
+  type Errors = Record<'required' | 'choice' | 'email' | 'url' | 'number' | 'consent', string>;
+  for (const form of Array.from(document.querySelectorAll<HTMLFormElement>('form[data-form]'))) {
+    const errors = JSON.parse(form.dataset.errors || '{}') as Errors;
+    const summary = form.querySelector<HTMLElement>('.form-summary')!;
+    const fields = () => Array.from(form.querySelectorAll<HTMLElement>('[data-field]'));
+    const radios = (f: HTMLElement) => Array.from(f.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+    form.noValidate = true;
+
+    function update() {
+      const intent = form.querySelector<HTMLInputElement>('[data-field="intent"] input:checked')?.value;
+      for (const f of Array.from(form.querySelectorAll<HTMLElement>('[data-intents]'))) {
+        f.hidden = !!intent && !(f.dataset.intents || '').split(' ').includes(intent);
+      }
+      for (const f of Array.from(form.querySelectorAll<HTMLElement>('[data-hidden-when]'))) {
+        const box = form.querySelector<HTMLInputElement>(`[data-check="${f.dataset.hiddenWhen}"] input`);
+        f.hidden = !!box?.checked;
+      }
+    }
+    form.addEventListener('change', update);
+
+    if (form.dataset.context) {
+      const ctx = JSON.parse(form.dataset.context) as Record<string, any>;
+      const params = new URLSearchParams(location.search);
+      const output = form.querySelector<HTMLElement>('[data-context-output]');
+      const intent = params.get('intent');
+      if (intent && ctx.intents[intent]) {
+        const radio = form.querySelector<HTMLInputElement>(`[data-field="intent"] input[value="${intent}"]`);
+        if (radio) radio.checked = true;
+      }
+      let text = '';
+      for (const key of ['product_id', 'service_id', 'solution_id']) {
+        const value = params.get(key);
+        if (value && ctx[key]?.[value]) {
+          text = ctx.item.replace('{title}', ctx[key][value]);
+          const hidden = form.querySelector<HTMLInputElement>(`input[type="hidden"][name="${key}"]`);
+          if (hidden) hidden.value = value;
+        }
+      }
+      if (!text && intent && ctx.intents[intent]) text = ctx.intent.replace('{intent}', ctx.intents[intent]);
+      if (output && text) output.textContent = text;
+    }
+    update();
+
+    function setError(field: HTMLElement, message: string) {
+      const error = field.querySelector<HTMLElement>('.field-error')!;
+      const control = field.querySelector<HTMLInputElement | HTMLTextAreaElement>('input:not([type="radio"]), textarea');
+      error.textContent = message;
+      error.hidden = !message;
+      const targets = control ? [control] : radios(field);
+      for (const c of targets) {
+        if (message) c.setAttribute('aria-invalid', 'true');
+        else c.removeAttribute('aria-invalid');
+        const ids = (c.getAttribute('aria-describedby') || '').split(' ').filter((x) => x && x !== error.id);
+        if (message) ids.push(error.id);
+        if (ids.length) c.setAttribute('aria-describedby', ids.join(' '));
+        else c.removeAttribute('aria-describedby');
+      }
+    }
+
+    function check(field: HTMLElement): string {
+      if (field.hidden) return '';
+      if (field.classList.contains('field--choices')) {
+        return field.hasAttribute('data-required') && !radios(field).some((r) => r.checked) ? errors.choice : '';
+      }
+      const control = field.querySelector<HTMLInputElement | HTMLTextAreaElement>('input, textarea');
+      if (!control) return '';
+      if (control instanceof HTMLInputElement && control.type === 'checkbox') {
+        return control.required && !control.checked ? (field.dataset.field === 'consent' ? errors.consent : errors.required) : '';
+      }
+      const value = control.value.trim();
+      if (control.required && !value) return errors.required;
+      if (value && !control.validity.valid) {
+        const type = control.getAttribute('type');
+        if (type === 'email') return errors.email;
+        if (type === 'url') return errors.url;
+        if (type === 'number') return errors.number;
+      }
+      return '';
+    }
+
+    form.addEventListener('submit', (event) => {
+      const problems: { field: HTMLElement; message: string }[] = [];
+      for (const field of fields()) {
+        const message = check(field);
+        setError(field, message);
+        if (message) problems.push({ field, message });
+      }
+      const list = summary.querySelector('ul')!;
+      list.replaceChildren();
+      if (problems.length) {
+        event.preventDefault();
+        for (const { field, message } of problems) {
+          const target = field.querySelector<HTMLElement>('input:not([type="hidden"]), textarea')!;
+          const label = (field.querySelector('label, legend')?.textContent || '').replace(/\s+/g, ' ').trim();
+          const item = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = `#${target.id || ''}`;
+          link.textContent = `${label}: ${message}`;
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            target.focus();
+          });
+          item.append(link);
+          list.append(item);
+        }
+        summary.hidden = false;
+        summary.focus();
+        return;
+      }
+      summary.hidden = true;
+      if (form.dataset.mode === 'demo') {
+        // Demo mode: nothing is sent anywhere; only the thank-you page opens.
+        event.preventDefault();
+        location.assign(form.dataset.thanks!);
+      }
+    });
+  }
+</script>

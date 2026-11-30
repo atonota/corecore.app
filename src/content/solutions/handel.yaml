@@ -1,0 +1,79 @@
+id: "handel"
+type: "solution"
+owner: "product-owner"
+order: 4
+kind: "industry"
+product_ids:
+  - "platform"
+  - "crm"
+  - "webshop"
+service_ids:
+  - "integration"
+demo: true
+translations:
+  de-DE:
+    status: "published"
+    slug: "handel"
+    title: "Handel"
+    summary: "Filialen, Kundenkontakte und Onlineverkauf in einem Panel."
+    body: |
+      ### Für wen?
+      Für Händler mit mehreren Filialen und einem eigenen Onlineshop.
+
+      ### Das Problem
+      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Der Ansatz"
+        items:
+          - title: "Ein Panel"
+            text: "Filialen, CRM und Webshop öffnen sich im selben Panel."
+          - title: "Saubere Rechte"
+            text: "Jede Filiale sieht nur ihre eigenen Daten."
+          - title: "Anbindung"
+            text: "Bestehende Kassensysteme werden über die API angebunden."
+  en-GB:
+    status: "published"
+    slug: "retail"
+    title: "Retail"
+    summary: "Branches, customer contacts and online sales in one panel."
+    body: |
+      ### Who is it for?
+      For retailers with several branches and their own online shop.
+
+      ### The problem
+      Customer data, orders and staff planning live in separate systems.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "The approach"
+        items:
+          - title: "One panel"
+            text: "Branches, CRM and webshop open in the same panel."
+          - title: "Clean permissions"
+            text: "Each branch sees only its own data."
+          - title: "Connection"
+            text: "Existing till systems connect through the API."
+  tr-TR:
+    status: "published"
+    slug: "perakende"
+    title: "Perakende"
+    summary: "Şubeler, müşteri ilişkileri ve internet satışı tek panelde."
+    body: |
+      ### Kimler için?
+      Birden çok şubesi ve kendi internet mağazası olan perakendeciler için.
+
+      ### Sorun
+      Müşteri verileri, siparişler ve personel planı ayrı sistemlerde durur.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Yaklaşım"
+        items:
+          - title: "Tek panel"
+            text: "Şubeler, CRM ve Webshop aynı panelde açılır."
+          - title: "Düzgün yetkiler"
+            text: "Her şube yalnız kendi verisini görür."
+          - title: "Bağlantı"
+            text: "Mevcut kasa sistemleri API üzerinden bağlanır."

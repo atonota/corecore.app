@@ -1,0 +1,50 @@
+---
+import Status from './Status.astro';
+import { t } from '../i18n/index.mjs';
+import { formatDate } from '../i18n/format.mjs';
+import { href, type Route } from '../lib/site';
+import { fill } from '../lib/text.mjs';
+
+interface Props {
+  routes: Route[];
+  locale: string;
+  /** Heading level of the card titles. */
+  level?: 2 | 3;
+}
+const { routes, locale, level = 3 } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3';
+const eyebrow = (r: Route) => {
+  const rec = r.record as { kind?: string; customer?: string };
+  if (r.type === 'customer_story') return fill(rec.customer ?? '');
+  if (r.type === 'resource' && rec.kind) return t(locale, `kind.${rec.kind}`);
+  if (r.type === 'solution' && rec.kind) return t(locale, `kind.${rec.kind}`);
+  return t(locale, `type.${r.type}`);
+};
+---
+
+<ul class="cards" role="list">
+  {
+    routes.map((r) => {
+      const rec = r.record as { stage?: 'ready' | 'progress' | 'planned'; date?: string };
+      const location = (r.tr as { location?: string }).location;
+      return (
+        <li class="card" data-demo={(r.record as { demo?: boolean }).demo ? '' : undefined}>
+          <div class="card-top">
+            <span class="card-eyebrow">{eyebrow(r)}</span>
+            {rec.stage && <Status kind={rec.stage} locale={locale} />}
+          </div>
+          <Heading class="card-title">
+            <a href={href(r)}>{fill(r.tr.title)}</a>
+          </Heading>
+          <p class="card-summary">{fill(r.tr.summary)}</p>
+          {(rec.date || location) && (
+            <p class="card-meta">
+              {rec.date && <time datetime={rec.date}>{formatDate(locale, rec.date)}</time>}
+              {location && <span>{t(locale, 'job.location', { location })}</span>}
+            </p>
+          )}
+        </li>
+      );
+    })
+  }
+</ul>

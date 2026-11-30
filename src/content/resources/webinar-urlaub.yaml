@@ -1,0 +1,54 @@
+id: "webinar-urlaub"
+type: "resource"
+owner: "marketing"
+order: 6
+kind: "event"
+demo: true
+date: "2026-12-10"
+product_ids:
+  - "hrms-tr"
+solution_ids:
+  - "leave-approval"
+translations:
+  de-DE:
+    status: "published"
+    slug: "webinar-urlaubsantraege"
+    title: "Webinar: Urlaubsanträge in zehn Minuten einrichten"
+    summary: "Live-Vorführung mit Fragerunde. Online, 45 Minuten."
+    body: |
+      Im Webinar zeigen wir, wie Sie Urlaubsarten, Freigaben und Rollen in zehn Minuten einrichten.
+
+      ### Ablauf
+      - Vorführung im Panel
+      - Freigabe mit dem KI-Assistenten
+      - Fragerunde
+
+      Die Teilnahme ist kostenlos. Anmeldung über die [Kontaktseite](page:contact).
+  en-GB:
+    status: "published"
+    slug: "webinar-leave-requests"
+    title: "Webinar: set up leave requests in ten minutes"
+    summary: "Live demonstration with questions. Online, 45 minutes."
+    body: |
+      In this webinar we show how to set up leave types, approvals and roles in ten minutes.
+
+      ### Agenda
+      - Demonstration in the panel
+      - Approval with the AI assistant
+      - Questions
+
+      Taking part is free. Register through the [contact page](page:contact).
+  tr-TR:
+    status: "published"
+    slug: "web-semineri-izin-talepleri"
+    title: "Web semineri: izin taleplerini on dakikada kurun"
+    summary: "Soru cevaplı canlı gösterim. Çevrim içi, 45 dakika."
+    body: |
+      Bu seminerde izin türlerini, onayları ve rolleri on dakikada nasıl kuracağınızı gösteriyoruz.
+
+      ### Akış
+      - Panelde gösterim
+      - AI asistanıyla onay
+      - Sorular
+
+      Katılım ücretsizdir. [İletişim sayfasından](page:contact) kayıt olun.

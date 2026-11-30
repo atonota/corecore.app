@@ -1,0 +1,143 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+// Content model from the owner's information architecture. One YAML file per record.
+// Every record has an id that never changes, a type, an owner and one translation per locale
+// (de-DE is the source). A translation appears on the site only when its status is "published".
+
+const status = z.enum(['draft', 'published']);
+const stage = z.enum(['ready', 'progress', 'planned']);
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase ASCII words joined by hyphens');
+
+const link = z.object({
+  label: z.string(),
+  /** Internal target: "page:trust", "page:trust#kvkk", "product:platform". */
+  to: z.string().optional(),
+  /** External address or {{PLACEHOLDER}} from site.config.mjs. */
+  href: z.string().optional(),
+  query: z.record(z.string(), z.string()).optional(),
+});
+
+const item = z.object({
+  /** Optional anchor id for the item, the same in every locale. */
+  id: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  title: z.string().optional(),
+  text: z.string().optional(),
+  status: stage.optional(),
+  icon: z.string().optional(),
+  /** ISO date, rendered in the page locale format. */
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  link: link.optional(),
+  /** Statistics: the figure shown large. Pricing: the price line. */
+  value: z.string().optional(),
+  /** People and quotes: the role or company line. */
+  role: z.string().optional(),
+  /** Pricing: price in euros, formatted with Intl.NumberFormat for the page locale. */
+  price: z.number().optional(),
+  /** Pricing: marks the highlighted plan. */
+  featured: z.boolean().optional(),
+});
+
+const section = z.object({
+  /** Anchor id; the same in every locale. */
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  layout: z.enum([
+    'cards', 'steps', 'facts', 'prose', 'faq', 'legend', 'links', 'table', 'stats', 'logos', 'quotes', 'pricing', 'team',
+    'products', 'services', 'solutions', 'stories', 'resources', 'news', 'jobs', 'form',
+  ]),
+  /** Invented demo content that the owner must replace before publishing. */
+  demo: z.boolean().optional(),
+  /** Form layout: which form to render (see src/data/forms.mjs). */
+  form: z.enum(['contact', 'support', 'speak_up', 'application']).optional(),
+  heading: z.string(),
+  intro: z.string().optional(),
+  items: z.array(item).optional(),
+  /** Table layout: header row and body rows. */
+  columns: z.array(z.string()).optional(),
+  rows: z.array(z.array(z.string())).optional(),
+  links: z.array(link).optional(),
+});
+
+const translation = z.object({
+  status,
+  title: z.string(),
+  summary: z.string(),
+  eyebrow: z.string().optional(),
+  body: z.string().optional(),
+  slug: slug.optional(),
+  /** Jobs: place of work in this language. */
+  location: z.string().optional(),
+  sections: z.array(section).optional(),
+});
+
+const translations = z.object({ 'de-DE': translation, 'en-GB': translation, 'tr-TR': translation });
+const ids = z.array(z.string()).default([]);
+const base = {
+  id: z.string(),
+  owner: z.string(),
+  order: z.number().optional(),
+  /** Invented demo record that the owner must replace before publishing. */
+  demo: z.boolean().default(false),
+  translations,
+};
+
+const loader = (dir: string) => glob({ pattern: '*.yaml', base: `./src/content/${dir}` });
+
+const pages = defineCollection({
+  loader: loader('pages'),
+  schema: z.object({
+    ...base,
+    type: z.literal('page'),
+    /** Legal texts show the draft notice and the date they were written. */
+    legal: z.boolean().optional(),
+    written: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  }),
+});
+
+const products = defineCollection({
+  loader: loader('products'),
+  schema: z.object({ ...base, type: z.literal('product'), stage }),
+});
+
+const services = defineCollection({
+  loader: loader('services'),
+  schema: z.object({ ...base, type: z.literal('service'), stage, product_ids: ids }),
+});
+
+const solutions = defineCollection({
+  loader: loader('solutions'),
+  schema: z.object({ ...base, type: z.literal('solution'), kind: z.enum(['industry', 'use_case']), product_ids: ids, service_ids: ids }),
+});
+
+const stories = defineCollection({
+  loader: loader('stories'),
+  schema: z.object({
+    ...base,
+    type: z.literal('customer_story'),
+    /** Customer name shown as a text wordmark (fictional in demo records). */
+    customer: z.string(),
+    product_ids: ids,
+    service_ids: ids,
+    solution_ids: ids,
+  }),
+});
+
+const resources = defineCollection({
+  loader: loader('resources'),
+  schema: z.object({
+    ...base,
+    type: z.literal('resource'),
+    kind: z.enum(['article', 'guide', 'report', 'event', 'news']),
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    product_ids: ids,
+    service_ids: ids,
+    solution_ids: ids,
+  }),
+});
+
+const jobs = defineCollection({
+  loader: loader('jobs'),
+  schema: z.object({ ...base, type: z.literal('job'), date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }),
+});
+
+export const collections = { pages, products, services, solutions, stories, resources, jobs };

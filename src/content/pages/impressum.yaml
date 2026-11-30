@@ -1,0 +1,64 @@
+id: impressum
+type: page
+owner: legal
+demo: true
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Impressum
+    summary: Angaben zum Anbieter dieser Website.
+    body: |
+      ### Anbieter
+      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+
+      ### Vertreten durch
+      Lena Brandt, Geschäftsführerin
+
+      ### Kontakt
+      Telefon: +49 30 1234567, E-Mail: info@example.com
+
+      ### Registereintrag
+      Amtsgericht Musterstadt, HRB 12345
+
+      ### Umsatzsteuer-Identifikationsnummer
+      DE123456789
+  en-GB:
+    status: published
+    title: Imprint
+    summary: Legal information about the provider of this website.
+    body: |
+      ### Provider
+      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+
+      ### Represented by
+      Lena Brandt, Managing Director
+
+      ### Contact
+      Phone: +49 30 1234567, email: info@example.com
+
+      ### Commercial register
+      Local court of Musterstadt, HRB 12345
+
+      ### VAT identification number
+      DE123456789
+  tr-TR:
+    status: published
+    title: Künye
+    summary: Bu sitenin sağlayıcısı hakkında yasal bilgiler.
+    body: |
+      ### Sağlayıcı
+      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+
+      ### Temsil eden
+      Lena Brandt, genel müdür
+
+      ### İletişim
+      Telefon: +49 30 1234567, e-posta: info@example.com
+
+      ### Ticaret sicili
+      Musterstadt yerel mahkemesi, HRB 12345
+
+      ### KDV kimlik numarası
+      DE123456789

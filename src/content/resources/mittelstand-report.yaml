@@ -1,0 +1,49 @@
+id: "mittelstand-report"
+type: "resource"
+owner: "marketing"
+order: 5
+kind: "report"
+demo: true
+date: "2026-10-28"
+product_ids:
+  - "platform"
+solution_ids:
+  - "fertigung"
+  - "handel"
+translations:
+  de-DE:
+    status: "published"
+    slug: "digitalisierung-im-mittelstand-2026"
+    title: "Bericht: Digitalisierung im Mittelstand 2026"
+    summary: "Eine Umfrage unter 200 mittelständischen Unternehmen zu Panels, KI und Datenschutz."
+    body: |
+      Für diesen Bericht haben wir 200 Unternehmen mit 50 bis 500 Mitarbeitenden befragt.
+
+      ### Die wichtigsten Ergebnisse
+      - 64 % nutzen mehr als fünf getrennte Programme.
+      - 71 % wollen KI nur mit menschlicher Freigabe einsetzen.
+      - 58 % nennen den Datenschutz als größte Hürde.
+  en-GB:
+    status: "published"
+    slug: "digitalisation-in-mid-sized-companies-2026"
+    title: "Report: digitalisation in mid-sized companies 2026"
+    summary: "A survey of 200 mid-sized companies on panels, AI and data protection."
+    body: |
+      For this report we surveyed 200 companies with 50 to 500 employees.
+
+      ### Key findings
+      - 64% use more than five separate programs.
+      - 71% want to use AI only with human approval.
+      - 58% name data protection as the biggest hurdle.
+  tr-TR:
+    status: "published"
+    slug: "orta-olcekli-sirketlerde-dijitallesme-2026"
+    title: "Rapor: orta ölçekli şirketlerde dijitalleşme 2026"
+    summary: "200 orta ölçekli şirketle panel, AI ve veri koruma üzerine yapılan bir anket."
+    body: |
+      Bu rapor için 50 ile 500 arasında çalışanı olan 200 şirkete sorular sorduk.
+
+      ### Temel bulgular
+      - Şirketlerin %64'ü beşten fazla ayrı program kullanıyor.
+      - Şirketlerin %71'i AI'yı yalnız insan onayıyla kullanmak istiyor.
+      - Şirketlerin %58'i en büyük engel olarak veri korumayı gösteriyor.

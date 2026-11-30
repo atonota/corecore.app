@@ -1,0 +1,137 @@
+id: partners
+type: page
+owner: partner-team
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Partner werden
+    summary: Partnerstufen, Vorteile und der Weg zur Partnerschaft mit {{PRODUCT_NAME}}.
+    body: |
+      Partner führen {{PRODUCT_NAME}} bei ihren Kunden ein, bauen Erweiterungen oder empfehlen uns weiter. Wir unterstützen Sie mit Schulung, Material und einem festen Ansprechpartner.
+    sections:
+      - id: stufen
+        layout: pricing
+        heading: Partnerstufen
+        items:
+          - title: Empfehlung
+            value: 10 % Provision
+            text: |
+              - Empfehlungen über einen persönlichen Link
+              - Vertriebsmaterial in drei Sprachen
+          - title: Einführung
+            value: 20 % Rabatt
+            featured: true
+            text: |
+              - Zertifizierte Schulung für Ihr Team
+              - Eigene Testumgebung
+              - Gemeinsame Kundentermine
+          - title: Technologie
+            value: Individuell
+            text: |
+              - Zugang zu Vorabversionen
+              - Gemeinsame Roadmap-Termine
+      - id: weg
+        layout: steps
+        heading: Ihr Weg zur Partnerschaft
+        items:
+          - title: Anfrage senden
+            text: Sie beschreiben Ihr Unternehmen und Ihre Kunden.
+          - title: Gespräch
+            text: Wir klären, welche Stufe passt.
+          - title: Schulung
+            text: Ihr Team lernt Produkt und Einführung kennen.
+          - title: Start
+            text: Sie erhalten Testumgebung, Material und Ansprechpartner.
+        links:
+          - label: Partnerschaft anfragen
+            to: page:contact
+            query: { intent: partnership }
+  en-GB:
+    status: published
+    title: Partner with us
+    summary: Partner levels, benefits and the way to a partnership with {{PRODUCT_NAME}}.
+    body: |
+      Partners introduce {{PRODUCT_NAME}} to their customers, build extensions or recommend us. We support you with training, materials and a dedicated contact.
+    sections:
+      - id: stufen
+        layout: pricing
+        heading: Partner levels
+        items:
+          - title: Referral
+            value: 10% commission
+            text: |
+              - Referrals through a personal link
+              - Sales materials in three languages
+          - title: Implementation
+            value: 20% discount
+            featured: true
+            text: |
+              - Certified training for your team
+              - Your own test environment
+              - Joint customer meetings
+          - title: Technology
+            value: Individual
+            text: |
+              - Access to preview releases
+              - Joint roadmap sessions
+      - id: weg
+        layout: steps
+        heading: Your way to a partnership
+        items:
+          - title: Send an enquiry
+            text: You describe your company and your customers.
+          - title: Conversation
+            text: Together we agree which level fits.
+          - title: Training
+            text: Your team learns the product and how to introduce it.
+          - title: Start
+            text: You receive a test environment, materials and a contact.
+        links:
+          - label: Ask about a partnership
+            to: page:contact
+            query: { intent: partnership }
+  tr-TR:
+    status: published
+    title: İş ortaklığı
+    summary: "{{PRODUCT_NAME}} iş ortaklığı düzeyleri, avantajları ve başvuru yolu."
+    body: |
+      İş ortakları {{PRODUCT_NAME}} ürününü müşterilerine kurar, eklenti geliştirir ya da bizi önerir. Size eğitim, tanıtım malzemesi ve sabit bir muhatap sunarız.
+    sections:
+      - id: stufen
+        layout: pricing
+        heading: Ortaklık düzeyleri
+        items:
+          - title: Öneri ortağı
+            value: "%10 komisyon"
+            text: |
+              - Kişisel bir bağlantıyla öneri
+              - Üç dilde satış malzemesi
+          - title: Kurulum ortağı
+            value: "%20 indirim"
+            featured: true
+            text: |
+              - Ekibiniz için sertifikalı eğitim
+              - Size ait bir deneme ortamı
+              - Ortak müşteri görüşmeleri
+          - title: Teknoloji ortağı
+            value: Size özel
+            text: |
+              - Ön sürümlere erişim
+              - Ortak yol haritası toplantıları
+      - id: weg
+        layout: steps
+        heading: İş ortaklığına giden yol
+        items:
+          - title: Talep gönderin
+            text: Şirketinizi ve müşterilerinizi anlatırsınız.
+          - title: Görüşme
+            text: Hangi düzeyin uygun olduğunu birlikte belirleriz.
+          - title: Eğitim
+            text: Ekibiniz ürünü ve kurulumu öğrenir.
+          - title: Başlangıç
+            text: Deneme ortamı, malzeme ve bir muhatap alırsınız.
+        links:
+          - label: İş ortaklığı için yazın
+            to: page:contact
+            query: { intent: partnership }

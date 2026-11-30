@@ -1,0 +1,70 @@
+id: data_processing
+type: page
+owner: legal
+demo: true
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Auftragsverarbeitungsvertrag
+    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}.
+    body: |
+      ### Gegenstand
+      Die Musterfirma GmbH verarbeitet personenbezogene Daten im Auftrag ihrer Kunden. Das geschieht nur, um {{PRODUCT_NAME}} bereitzustellen.
+
+      ### Weisungen
+      Wir verarbeiten Daten nur nach Ihren dokumentierten Weisungen. Ihre Einstellungen im Panel gelten als Weisung.
+
+      ### Technische und organisatorische Maßnahmen
+      - Eigene Datenbank je Kunde
+      - Verschlüsselte Sicherungen in einem getrennten Speicher
+      - Protokollierung von Zugriffen und Änderungen
+
+      ### Unterauftragsverarbeiter
+      Die aktuelle Liste steht auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über Änderungen informieren wir 30 Tage vorher.
+
+      ### Ende des Vertrags
+      Nach Vertragsende archivieren wir Ihre Umgebung. Nach 30 Tagen löschen wir die Sicherungen und bestätigen die Löschung schriftlich.
+  en-GB:
+    status: published
+    title: Data processing agreement
+    summary: The main rules of the data processing agreement for {{PRODUCT_NAME}} customers.
+    body: |
+      ### Subject
+      Musterfirma GmbH processes personal data on behalf of its customers. It does so only to provide {{PRODUCT_NAME}}.
+
+      ### Instructions
+      We process data only on your documented instructions. Your settings in the panel count as instructions.
+
+      ### Technical and organisational measures
+      - A separate database per customer
+      - Encrypted backups in separate storage
+      - Logging of access and changes
+
+      ### Sub-processors
+      The current list is on the [sub-processors](page:subprocessors) page. We announce changes 30 days in advance.
+
+      ### End of the agreement
+      When the agreement ends, we archive your site. After 30 days we delete the backups and confirm the deletion in writing.
+  tr-TR:
+    status: published
+    title: Veri işleme sözleşmesi
+    summary: "{{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesinin temel kuralları."
+    body: |
+      ### Konu
+      Musterfirma GmbH, müşterileri adına kişisel veri işler. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak için yapar.
+
+      ### Talimatlar
+      Verileri yalnız sizin yazılı talimatınızla işleriz. Paneldeki ayarlarınız talimat sayılır.
+
+      ### Teknik ve idari önlemler
+      - Her müşteriye ayrı veritabanı
+      - Ayrı bir depoda şifreli yedekler
+      - Erişimlerin ve değişikliklerin kayda geçmesi
+
+      ### Alt veri işleyenler
+      Güncel liste [Alt veri işleyenler](page:subprocessors) sayfasında yer alır. Değişiklikleri 30 gün önceden bildiririz.
+
+      ### Sözleşmenin sona ermesi
+      Sözleşme bitince sitenizi arşivleriz. 30 gün sonra yedekleri siler ve silmeyi yazılı olarak doğrularız.

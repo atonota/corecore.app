@@ -1,0 +1,34 @@
+id: solutions
+type: page
+owner: product-owner
+translations:
+  de-DE:
+    status: published
+    title: Lösungen
+    summary: Anwendungsfälle, für die {{PRODUCT_NAME}} gedacht ist, mit den passenden Produkten.
+    body: |
+      Eine Lösung beschreibt einen konkreten Bedarf in Ihrem Unternehmen. Sie zeigt, welche Produkte dafür gedacht sind und wie weit sie heute sind.
+    sections:
+      - id: alle
+        layout: solutions
+        heading: Alle Lösungen
+  en-GB:
+    status: published
+    title: Solutions
+    summary: Use cases that {{PRODUCT_NAME}} is meant for, with the products that serve them.
+    body: |
+      A solution describes a concrete need in your company. It shows which products are meant for it and how far they are today.
+    sections:
+      - id: alle
+        layout: solutions
+        heading: All solutions
+  tr-TR:
+    status: published
+    title: Çözümler
+    summary: "{{PRODUCT_NAME}} ürününün hangi ihtiyaçlar için hazırlandığını anlatan kullanım örnekleri."
+    body: |
+      Bir çözüm, şirketinizdeki somut bir ihtiyacı anlatır. Çözüm, bu ihtiyaç için hangi ürünlerin hazırlandığını gösterir. Ürünlerin bugünkü durumu da yazar.
+    sections:
+      - id: alle
+        layout: solutions
+        heading: Bütün çözümler

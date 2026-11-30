@@ -1,0 +1,51 @@
+id: "personalakte"
+type: "resource"
+owner: "marketing"
+order: 4
+kind: "article"
+demo: true
+date: "2026-11-12"
+product_ids:
+  - "hrms-tr"
+solution_ids:
+  - "leave-approval"
+translations:
+  de-DE:
+    status: "published"
+    slug: "fuenf-schritte-zur-digitalen-personalakte"
+    title: "Fünf Schritte zur digitalen Personalakte"
+    summary: "Wie Sie Papierakten in einem Monat ablösen, ohne den Betrieb zu stören."
+    body: |
+      Viele Unternehmen bewahren Personalakten noch auf Papier auf. Der Umstieg gelingt am besten in kleinen Schritten.
+
+      1. Klären Sie, welche Unterlagen wirklich nötig sind.
+      2. Legen Sie Rollen und Berechtigungen fest.
+      3. Übernehmen Sie zuerst die Stammdaten.
+      4. Digitalisieren Sie laufende Vorgänge wie Urlaub.
+      5. Archivieren Sie alte Akten nach den gesetzlichen Fristen.
+  en-GB:
+    status: "published"
+    slug: "five-steps-to-digital-personnel-files"
+    title: "Five steps to digital personnel files"
+    summary: "How to replace paper files within a month without disrupting daily work."
+    body: |
+      Many companies still keep personnel files on paper. The switch works best in small steps.
+
+      1. Agree which documents are really needed.
+      2. Define roles and permissions.
+      3. Move the master data first.
+      4. Digitise ongoing processes such as leave.
+      5. Archive old files according to the statutory periods.
+  tr-TR:
+    status: "published"
+    slug: "dijital-ozluk-dosyasina-bes-adim"
+    title: "Dijital özlük dosyasına beş adım"
+    summary: "Kâğıt dosyaları günlük işi aksatmadan bir ayda nasıl bırakırsınız?"
+    body: |
+      Birçok şirket özlük dosyalarını hâlâ kâğıtta tutar. Geçiş en iyi küçük adımlarla olur.
+
+      1. Hangi belgelerin gerçekten gerektiğini belirleyin.
+      2. Rolleri ve yetkileri tanımlayın.
+      3. Önce ana verileri aktarın.
+      4. İzin gibi süren işleri dijitale taşıyın.
+      5. Eski dosyaları yasal sürelere göre arşivleyin.

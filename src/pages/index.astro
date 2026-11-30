@@ -1,183 +1,33 @@
 ---
-import Base from '../layouts/Base.astro';
-import HeroArt from '../components/HeroArt.astro';
-import Feature from '../components/Feature.astro';
-import Status from '../components/Status.astro';
-import StatusLegend from '../components/StatusLegend.astro';
-import CtaBand from '../components/CtaBand.astro';
-import { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, ROADMAP_URL, DEV_SITE_URL } from '../site.config.mjs';
+// Root address: GitHub Pages cannot send a 301, so this page forwards to the German home page.
+// It is not indexed. A real 301 needs the custom domain host or a proxy later.
+import '../styles/fonts.css';
+import '../styles/tokens.css';
+import '../styles/global.css';
+import { getModel, href, absolute } from '../lib/site';
+import { t } from '../i18n/index.mjs';
+import { DEFAULT_LOCALE } from '../data/registry.mjs';
 
-const base = import.meta.env.BASE_URL;
+const model = await getModel();
+const home = model.get('page:home', DEFAULT_LOCALE)!;
+const target = href(home);
 ---
 
-<Base
-  title="Ana sayfa"
-  path=""
-  description={`${PRODUCT_NAME}, şirket uygulamalarını tek panelde toplar. Ürün geliştiriliyor. İlk uygulama ${FIRST_APP_NAME} olacak.`}
->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <p class="eyebrow">Şirketler için iş uygulamaları</p>
-        <h1 id="hero-title">Şirket uygulamalarınız tek panelde</h1>
-        <p class="lead">
-          {PRODUCT_NAME} ile şirketinizin uygulamalarını tek bir panelden kullanırsınız. Panel önce telefon için
-          tasarlanır. AI asistanı iş önerir ama son kararı bir kişi verir.
-        </p>
-        <p class="notice-row">
-          <Status kind="progress" />
-          <span>Ürün henüz kullanıma açık değil.</span>
-        </p>
-        <ul class="actions" role="list">
-          <li><a class="btn btn-primary" href={`${base}uygulamalar/`}>Uygulamaları inceleyin</a></li>
-          <li><a class="btn btn-secondary" href={ROADMAP_URL}>Yol haritasını görün</a></li>
-        </ul>
-      </div>
-      <HeroArt />
-    </div>
-  </section>
-
-  <section class="section section--tint" aria-labelledby="durum">
-    <div class="wrap split">
-      <div class="section-head">
-        <h2 id="durum">Ürünün bugünkü durumu</h2>
-        <p>{PRODUCT_NAME} henüz kullanıma açık değil. Proje ekibi ürünün temelini ve ilk uygulamayı geliştiriyor.</p>
-        <p>Bu sitede her özelliğin yanında bir durum etiketi var. Etiketler size bugünkü durumu dürüstçe anlatır.</p>
-      </div>
-      <StatusLegend />
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="neden">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="neden">{PRODUCT_NAME} size ne sunacak?</h2>
-        <p>Aşağıdaki maddeler ürünün temel fikirlerini anlatır. Her maddenin bugünkü durumu yanında yazar.</p>
-      </div>
-      <div class="grid">
-        <Feature title="Tek panel" icon="panel" status="progress">
-          <p>Şirketinizin uygulamaları aynı panelde çalışır. Listeler, formlar ve raporlar aynı düzende görünür.</p>
-          <p>Ekibiniz yalnız bir ekranı öğrenir.</p>
-        </Feature>
-        <Feature title="Türkiye için hazırlanır" icon="local" status="progress">
-          <p>İlk uygulama Türkiye'deki bordro ve izin kurallarına göre hazırlanıyor.</p>
-          <p>Giriş ekranları Türkçe olacak.</p>
-        </Feature>
-        <Feature title="Önce telefon" icon="phone" status="progress">
-          <p>Ekranlar önce telefon için tasarlanır. Sonra tablet ve bilgisayar ekranına genişler.</p>
-          <p>Amaç, işinizi telefonda da rahatça yapmanızdır.</p>
-        </Feature>
-        <Feature title="Onay bekleyen AI asistanı" icon="assistant" status="progress">
-          <p>AI, yapay zekâ demektir. AI asistanı size bir iş önerir.</p>
-          <p>Öneri, bir kişi onaylamadan çalışmaz. Her işlem bir kayda yazılır.</p>
-        </Feature>
-        <Feature title="KVKK'ya dikkat" icon="privacy" status="progress">
-          <p>KVKK, Türkiye'nin kişisel verileri koruma kanunudur.</p>
-          <p>Ürün bu kanuna göre tasarlanır. KVKK programı hazırlanıyor.</p>
-        </Feature>
-        <Feature title="Açık kaynak" icon="open">
-          <p>{PRODUCT_NAME} kodu MIT lisansıyla açıktır. Kodu herkes okuyabilir.</p>
-          <p>Proje belgeleri de herkese açıktır.</p>
-        </Feature>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tint" aria-labelledby="uygulamalar">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="uygulamalar">Uygulamalar</h2>
-        <p>İlk uygulama insan kaynakları için hazırlanıyor. Diğer uygulamalar sonraki aşamada gelecek.</p>
-      </div>
-      <div class="grid">
-        <Feature title={FIRST_APP_NAME} icon="leave" status="progress">
-          <p>{FIRST_APP_NAME}, insan kaynakları uygulamasıdır. İlk parçası izin talepleridir.</p>
-          <p>Çalışan izin ister. Yöneticisi talebi onaylar ya da reddeder.</p>
-          <a class="more-link" href={`${base}uygulamalar/#hrms-tr`}>{FIRST_APP_NAME} ayrıntıları</a>
-        </Feature>
-        <Feature title="CRM" icon="funnel" status="planned">
-          <p>CRM, müşteri ilişkileri yönetimi demektir.</p>
-          <p>Bu uygulama ilk uygulamadan sonraki aşamada planlandı.</p>
-          <a class="more-link" href={`${base}uygulamalar/#crm`}>CRM ayrıntıları</a>
-        </Feature>
-        <Feature title="Webshop" icon="shop" status="planned">
-          <p>Webshop, internet üzerinden satış uygulamasıdır.</p>
-          <p>Bu uygulama CRM ile aynı aşamada planlandı.</p>
-          <a class="more-link" href={`${base}uygulamalar/#webshop`}>Webshop ayrıntıları</a>
-        </Feature>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="nasil">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="nasil">Nasıl çalışacak?</h2>
-        <p>Ürün açıldığında başlangıç üç adımdan oluşacak.</p>
-      </div>
-      <ol class="steps" role="list">
-        <li class="step">
-          <h3>Şirketinize ayrı bir alan açılır</h3>
-          <p>Her şirkete ayrı bir site ve ayrı bir veritabanı açılır. Verileriniz başka şirketlerin verisiyle karışmaz.</p>
-        </li>
-        <li class="step">
-          <h3>Ekibiniz güvenle giriş yapar</h3>
-          <p>Giriş, {IDENTITY_NAME} ile yapılır. {IDENTITY_NAME}, projenin kimlik ürünüdür. Ekibiniz tek hesapla bütün uygulamalara girer.</p>
-        </li>
-        <li class="step">
-          <h3>Uygulamaları panelden kullanırsınız</h3>
-          <p>Uygulamalar aynı panelde açılır. AI asistanı iş önerir. Son kararı her zaman bir kişi verir.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section section--tint" aria-labelledby="guvenlik">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="guvenlik">Güvenlik ve KVKK</h2>
-        <p>Güvenlik ürünün temelindedir. Aşağıda dört temel kural var.</p>
-      </div>
-      <div class="grid">
-        <Feature title="Her şirkete ayrı veritabanı" icon="database" status="progress">
-          <p>Her şirketin verisi kendi veritabanında durur.</p>
-        </Feature>
-        <Feature title={`${IDENTITY_NAME} ile giriş`} icon="key" status="ready">
-          <p>Giriş, {IDENTITY_NAME} üzerinden yapılır. Şirket sitelerinde ayrı parola girişi kapalıdır.</p>
-        </Feature>
-        <Feature title="Veriler Hetzner sunucularında" icon="server" status="progress">
-          <p>Platform verileri Hetzner sunucularında tutulur. Hetzner, bir barındırma şirketidir.</p>
-        </Feature>
-        <Feature title="İşlem kayıtları" icon="log" status="progress">
-          <p>Önemli işlemler kayda geçer. Kimin neyi değiştirdiği sonradan görülür.</p>
-        </Feature>
-      </div>
-      <p class="section-foot">
-        <a class="more-link" href={`${base}guvenlik-ve-uyum/`}>Güvenlik ve uyum ayrıntıları</a>
-      </p>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="planlar">
-    <div class="wrap split">
-      <div class="section-head">
-        <h2 id="planlar">Planlar</h2>
-        <p>Proje belgelerinde dört plan var. Planların adları Deneme, Başlangıç, Büyüme ve Kurumsal.</p>
-        <p><strong>Fiyatlar henüz açıklanmadı.</strong></p>
-      </div>
-      <div class="stack">
-        <p>Planlar kullanım sınırlarına göre birbirinden ayrılır. Fiyatlar karar verilince yayımlanacak.</p>
-        <ul class="actions" role="list">
-          <li><a class="btn btn-secondary" href={`${base}fiyatlandirma/`}>Planları inceleyin</a></li>
-          <li><a class="btn btn-secondary" href={`${base}kurumsal/`}>Kurumsal ihtiyaçlar</a></li>
-        </ul>
-        <p>Teknik ayrıntıları merak ediyorsanız geliştirici sitesine bakın.</p>
-        <ul class="actions" role="list">
-          <li><a class="btn btn-secondary" href={DEV_SITE_URL}>Geliştirici sitesine gidin</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <CtaBand />
-</Base>
+<!doctype html>
+<html lang={DEFAULT_LOCALE}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t(DEFAULT_LOCALE, 'redirect.title')}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={absolute(home)} />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+  </head>
+  <body>
+    <main id="main" class="wrap not-found">
+      <h1>{t(DEFAULT_LOCALE, 'redirect.title')}</h1>
+      <p>{t(DEFAULT_LOCALE, 'redirect.text')}</p>
+      <p><a class="btn btn-primary" href={target}>{t(DEFAULT_LOCALE, 'redirect.link')}</a></p>
+    </main>
+  </body>
+</html>

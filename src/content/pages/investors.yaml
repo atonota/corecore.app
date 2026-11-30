@@ -1,0 +1,92 @@
+id: investors
+type: page
+owner: management
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Investor Relations
+    summary: Kennzahlen, Gesellschafterstruktur und Kontakt für Investoren.
+    body: |
+      Die Musterfirma GmbH ist ein unabhängiges Softwareunternehmen. Hier finden Investoren die wichtigsten Kennzahlen und ihre Ansprechperson.
+    sections:
+      - id: kennzahlen
+        layout: stats
+        heading: Auf einen Blick
+        items:
+          - value: "2026"
+            title: Gründungsjahr
+          - value: "24"
+            title: Mitarbeitende an drei Standorten
+          - value: "3"
+            title: Sprachen ab dem ersten Tag
+      - id: struktur
+        layout: table
+        heading: Gesellschafter
+        columns: [Gesellschafter, Anteil]
+        rows:
+          - [Gründungsteam, 72 %]
+          - [Mitarbeitende, 8 %]
+          - [Beispiel Ventures I (Muster), 20 %]
+      - id: kontakt
+        layout: prose
+        heading: Kontakt für Investoren
+        intro: Schreiben Sie an investor@example.com. Termine vereinbaren wir gern auch per Video.
+  en-GB:
+    status: published
+    title: Investor relations
+    summary: Key figures, shareholder structure and contact for investors.
+    body: |
+      Musterfirma GmbH is an independent software company. Investors find the key figures and their contact person here.
+    sections:
+      - id: kennzahlen
+        layout: stats
+        heading: At a glance
+        items:
+          - value: "2026"
+            title: Year founded
+          - value: "24"
+            title: Employees in three offices
+          - value: "3"
+            title: Languages from day one
+      - id: struktur
+        layout: table
+        heading: Shareholders
+        columns: [Shareholder, Share]
+        rows:
+          - [Founding team, 72%]
+          - [Employees, 8%]
+          - [Beispiel Ventures I (Muster), 20%]
+      - id: kontakt
+        layout: prose
+        heading: Investor contact
+        intro: Write to investor@example.com. We are also happy to meet by video.
+  tr-TR:
+    status: published
+    title: Yatırımcı ilişkileri
+    summary: Yatırımcılar için temel rakamlar, ortaklık yapısı ve iletişim.
+    body: |
+      Musterfirma GmbH bağımsız bir yazılım şirketidir. Yatırımcılar temel rakamları ve muhataplarını burada bulur.
+    sections:
+      - id: kennzahlen
+        layout: stats
+        heading: Bir bakışta
+        items:
+          - value: "2026"
+            title: Kuruluş yılı
+          - value: "24"
+            title: Üç ofiste çalışan kişi sayısı
+          - value: "3"
+            title: İlk günden desteklenen dil
+      - id: struktur
+        layout: table
+        heading: Ortaklar
+        columns: [Ortak, Pay]
+        rows:
+          - [Kurucu ekip, "%72"]
+          - [Çalışanlar, "%8"]
+          - [Beispiel Ventures I (Muster), "%20"]
+      - id: kontakt
+        layout: prose
+        heading: Yatırımcı iletişimi
+        intro: investor@example.com adresine yazın. Görüntülü görüşme de yapabiliriz.

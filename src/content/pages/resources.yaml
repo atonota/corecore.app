@@ -1,0 +1,52 @@
+id: resources
+type: page
+owner: product-owner
+translations:
+  de-DE:
+    status: published
+    title: Ressourcen
+    summary: Leitfäden zu {{PRODUCT_NAME}} in einfacher Sprache und der Weg zur technischen Dokumentation.
+    body: |
+      Hier finden Sie Leitfäden, Artikel und Berichte zu {{PRODUCT_NAME}}. Heute gibt es Leitfäden. Weitere Arten folgen, sobald echte Inhalte vorliegen.
+    sections:
+      - id: dokumentation
+        layout: links
+        heading: Technische Dokumentation
+        intro: Anforderungen, Entscheidungen und Roadmap stehen auf der öffentlichen Projektseite. Technische Details erklärt die Website für Entwickler.
+        links:
+          - label: Zur Projektdokumentation
+            href: "{{GUIDELINE_URL}}"
+          - label: Zur Website für Entwickler
+            href: "{{DEV_SITE_URL}}"
+  en-GB:
+    status: published
+    title: Resources
+    summary: Plain-language guides about {{PRODUCT_NAME}} and the way to the technical documentation.
+    body: |
+      Here you find guides, articles and reports about {{PRODUCT_NAME}}. Today there are guides. Other kinds will follow once there is real content.
+    sections:
+      - id: dokumentation
+        layout: links
+        heading: Technical documentation
+        intro: Requirements, decisions and the roadmap are on the public project site. The developer site explains the technical details.
+        links:
+          - label: Open the project documentation
+            href: "{{GUIDELINE_URL}}"
+          - label: Go to the developer site
+            href: "{{DEV_SITE_URL}}"
+  tr-TR:
+    status: published
+    title: Kaynaklar
+    summary: "{{PRODUCT_NAME}} hakkında sade dilde rehberler ve teknik belgelere giden yol."
+    body: |
+      Bu sayfada {{PRODUCT_NAME}} hakkında rehberler, makaleler ve raporlar yer alır. Bugün rehberler var. Diğer türler, gerçek içerik hazır olunca eklenecek.
+    sections:
+      - id: dokumentation
+        layout: links
+        heading: Teknik belgeler
+        intro: Gereksinimler, kararlar ve yol haritası projenin açık yönerge sitesinde yer alır. Teknik ayrıntıları geliştirici sitesi anlatır.
+        links:
+          - label: Proje belgelerini açın
+            href: "{{GUIDELINE_URL}}"
+          - label: Geliştirici sitesine gidin
+            href: "{{DEV_SITE_URL}}"

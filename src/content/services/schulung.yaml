@@ -1,0 +1,36 @@
+id: "schulung"
+type: "service"
+owner: "services-team"
+order: 2
+demo: true
+stage: "planned"
+product_ids:
+  - "platform"
+translations:
+  de-DE:
+    status: "published"
+    slug: "schulung"
+    title: "Schulung"
+    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratoren."
+    body: |
+      Wir schulen Ihr Team online oder vor Ort. Jede Schulung dauert höchstens zwei Stunden und arbeitet mit Ihren eigenen Daten.
+
+      Administratoren lernen Rollen, Freigaben und Berichte. Führungskräfte lernen, Anträge schnell zu prüfen.
+  en-GB:
+    status: "published"
+    slug: "training"
+    title: "Training"
+    summary: "Short, practical training for employees, managers and administrators."
+    body: |
+      We train your team online or on site. Each session lasts two hours at most and uses your own data.
+
+      Administrators learn roles, approvals and reports. Managers learn to review requests quickly.
+  tr-TR:
+    status: "published"
+    slug: "egitim"
+    title: "Eğitim"
+    summary: "Çalışanlar, yöneticiler ve sistem yöneticileri için kısa ve uygulamalı eğitimler."
+    body: |
+      Ekibinizi çevrim içi ya da yerinde eğitiriz. Her eğitim en çok iki saat sürer. Eğitimde kendi verilerinizle çalışırsınız.
+
+      Sistem yöneticileri rolleri, onayları ve raporları öğrenir. Yöneticiler talepleri hızlı incelemeyi öğrenir.

@@ -1,5 +1,5 @@
-// Single source for brand names, site addresses and repository links.
-// Pages and components read these values; do not hard-code them elsewhere.
+// Single source for brand names, site addresses, repository links and company settings.
+// Pages, components and content placeholders read these values; do not hard-code them elsewhere.
 
 /** Product name, shown in text and in the wordmark. */
 export const PRODUCT_NAME = 'corecore';
@@ -14,9 +14,9 @@ export const FIRST_APP_NAME = 'HRMS TR';
 export const SITE_URL = process.env.SITE_URL || 'https://atonota.github.io';
 export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/corecore.app/');
 
-/** Public addresses of the two sites. */
-export const APP_SITE_URL = 'https://atonota.github.io/corecore.app/';
+/** Public addresses of the sister sites. */
 export const DEV_SITE_URL = 'https://atonota.github.io/corecore.dev/';
+export const IDENTITY_SITE_URL = 'https://atonota.github.io/idpass.dev/';
 /** Planned domains (not live yet). */
 export const APP_DOMAIN = 'corecore.app';
 export const DEV_DOMAIN = 'corecore.dev';
@@ -25,13 +25,65 @@ export const DEV_DOMAIN = 'corecore.dev';
 export const GITHUB_ORG_NAME = 'atonota';
 export const GITHUB_ORG_URL = `https://github.com/${GITHUB_ORG_NAME}`;
 export const SITE_REPO_URL = 'https://github.com/atonota/corecore.app';
+export const SITE_ISSUES_URL = `${SITE_REPO_URL}/issues`;
 export const BACKEND_REPO_URL = 'https://github.com/atonota/corecore';
+export const PANEL_REPO_URL = 'https://github.com/atonota/corecore-web';
 export const IDENTITY_REPO_URL = 'https://github.com/atonota/idpass';
 export const GUIDELINE_URL = 'https://karacaismail.github.io/frappesetup/';
 export const ROADMAP_URL = `${GUIDELINE_URL}yol-haritasi/`;
 export const REQUIREMENTS_URL = `${GUIDELINE_URL}gereksinimler/`;
 export const GITHUB_PRIVACY_URL =
   'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement';
+export const WCAG_URL = 'https://www.w3.org/TR/WCAG22/';
+
+/**
+ * Company settings. The footer and the legal pages show a field only when it has a value.
+ * Today they hold German placeholder ("Muster") values marked as demo; `npm run check:publish`
+ * fails until the owner replaces them with verified data and removes the demo flag.
+ */
+export const COMPANY = {
+  demo: true,
+  legal_company_name: 'Musterfirma GmbH',
+  registered_address: 'Musterstraße 1, 12345 Musterstadt',
+  registration_number: 'Amtsgericht Musterstadt, HRB 12345',
+};
+
+/** Real social profiles, for example { platform: 'LinkedIn', url: 'https://…' }. Empty today. */
+export const SOCIAL_LINKS = [];
+
+/**
+ * Contact channels. While `form_endpoint` is empty the forms run in demo mode:
+ * their controls have no names, nothing is sent, and submitting opens the thank-you page.
+ */
+export const CONTACT_CHANNELS = {
+  demo: true,
+  form_endpoint: '',
+  email: 'info@example.com',
+  phone: '+49 30 1234567',
+};
+
+/** External service status page. Linked from the trust centre only when set. */
+export const STATUS_PAGE_URL = '';
+
+/** Names that content records may use as {{PLACEHOLDER}}. */
+export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME };
+
+/** Addresses that content records may use as {{PLACEHOLDER}} in links. */
+export const URLS = {
+  DEV_SITE_URL,
+  IDENTITY_SITE_URL,
+  GITHUB_ORG_URL,
+  SITE_REPO_URL,
+  SITE_ISSUES_URL,
+  BACKEND_REPO_URL,
+  PANEL_REPO_URL,
+  IDENTITY_REPO_URL,
+  GUIDELINE_URL,
+  ROADMAP_URL,
+  REQUIREMENTS_URL,
+  GITHUB_PRIVACY_URL,
+  WCAG_URL,
+};
 
 /** Ensure the base path starts and ends with a slash. */
 function normaliseBase(value) {

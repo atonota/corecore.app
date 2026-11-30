@@ -1,0 +1,70 @@
+id: "frontend"
+type: "job"
+owner: "people-team"
+order: 1
+demo: true
+date: "2026-11-20"
+translations:
+  de-DE:
+    status: "published"
+    slug: "frontend-entwicklerin-oder-entwickler"
+    title: "Frontend-Entwicklung (m/w/d)"
+    summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone."
+    location: "Berlin oder remote"
+    body: |
+      ### Ihre Aufgaben
+      - Sie arbeiten im Team an echten Kundenanforderungen.
+      - Sie schreiben zuerst Tests und dann Code.
+      - Sie erklären Ihre Arbeit offen und verständlich.
+
+      ### Was Sie mitbringen
+      - Erfahrung in einem ähnlichen Bereich
+      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Jetzt bewerben"
+  en-GB:
+    status: "published"
+    slug: "frontend-developer"
+    title: "Frontend developer"
+    summary: "You build the panel with React and Ant Design, phones first."
+    location: "Berlin or remote"
+    body: |
+      ### Your tasks
+      - You work in a team on real customer requirements.
+      - You write tests first and code second.
+      - You explain your work openly and clearly.
+
+      ### What you bring
+      - Experience in a similar field
+      - Good German or English, Turkish is a plus
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Apply now"
+  tr-TR:
+    status: "published"
+    slug: "on-yuz-gelistirici"
+    title: "Ön yüz geliştirici"
+    summary: "Paneli React ve Ant Design ile, önce telefon için geliştirirsiniz."
+    location: "Berlin ya da uzaktan"
+    body: |
+      ### Görevleriniz
+      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
+      - Önce testi, sonra kodu yazarsınız.
+      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+
+      ### Aradığımız nitelikler
+      - Benzer bir alanda deneyim
+      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Hemen başvurun"

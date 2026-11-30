@@ -1,0 +1,76 @@
+id: "einfuehrung"
+type: "service"
+owner: "services-team"
+order: 1
+demo: true
+stage: "planned"
+product_ids:
+  - "platform"
+  - "hrms-tr"
+translations:
+  de-DE:
+    status: "published"
+    slug: "einfuehrung-und-migration"
+    title: "Einführung und Migration"
+    summary: "Wir richten Ihre Umgebung ein und übernehmen Ihre Daten aus dem bisherigen System."
+    body: |
+      Ein festes Team plant mit Ihnen die Einführung. Wir übernehmen Stammdaten, Urlaubskonten und Rollen aus Ihrem bisherigen System.
+
+      Nach dem Start begleiten wir Sie zwei Wochen lang eng.
+    sections:
+      - id: "ablauf"
+        layout: "steps"
+        heading: "Ablauf"
+        items:
+          - title: "Analyse"
+            text: "Wir erfassen Abläufe, Rollen und Datenquellen."
+          - title: "Einrichtung"
+            text: "Wir richten Umgebung, Rollen und Freigaben ein."
+          - title: "Datenübernahme"
+            text: "Wir übernehmen Ihre Daten und prüfen sie gemeinsam."
+          - title: "Start"
+            text: "Ihr Team arbeitet im Panel. Wir bleiben erreichbar."
+  en-GB:
+    status: "published"
+    slug: "implementation-and-migration"
+    title: "Implementation and migration"
+    summary: "We set up your environment and move your data over from your current system."
+    body: |
+      A dedicated team plans the rollout with you. We move master data, leave balances and roles over from your current system.
+
+      After go-live we stay close to you for two weeks.
+    sections:
+      - id: "ablauf"
+        layout: "steps"
+        heading: "How it works"
+        items:
+          - title: "Analysis"
+            text: "We map processes, roles and data sources."
+          - title: "Set-up"
+            text: "We set up the environment, roles and approvals."
+          - title: "Data migration"
+            text: "We move your data and check it together with you."
+          - title: "Go-live"
+            text: "Your team works in the panel. We stay available."
+  tr-TR:
+    status: "published"
+    slug: "kurulum-ve-veri-aktarimi"
+    title: "Kurulum ve veri aktarımı"
+    summary: "Ortamınızı kurarız. Verilerinizi eski sisteminizden aktarırız."
+    body: |
+      Sabit bir ekip kurulumu sizinle birlikte planlar. Ana verileri, izin bakiyelerini ve rolleri eski sisteminizden aktarırız.
+
+      Kullanıma geçtikten sonra iki hafta boyunca yakından destek veririz.
+    sections:
+      - id: "ablauf"
+        layout: "steps"
+        heading: "Adımlar"
+        items:
+          - title: "İnceleme"
+            text: "Süreçleri, rolleri ve veri kaynaklarını çıkarırız."
+          - title: "Kurulum"
+            text: "Ortamı, rolleri ve onayları kurarız."
+          - title: "Veri aktarımı"
+            text: "Verilerinizi aktarır ve sizinle birlikte kontrol ederiz."
+          - title: "Kullanıma geçiş"
+            text: "Ekibiniz panelde çalışır. Biz ulaşılabilir kalırız."

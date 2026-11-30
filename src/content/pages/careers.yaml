@@ -1,0 +1,110 @@
+id: careers
+type: page
+owner: people-team
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Karriere
+    summary: Arbeiten Sie mit uns an offener Software für Unternehmen. Offene Stellen, Arbeitsweise und Bewerbungsablauf.
+    body: |
+      Wir bauen eine offene Grundlage für Unternehmenssoftware. Dafür suchen wir Menschen, die sorgfältig arbeiten und gern erklären.
+    sections:
+      - id: stellen
+        layout: jobs
+        heading: Offene Stellen
+      - id: vorteile
+        layout: cards
+        heading: Was wir bieten
+        items:
+          - title: Remote zuerst
+            icon: phone
+            text: Sie arbeiten von dort, wo Sie gut arbeiten. Zweimal im Jahr treffen wir uns alle.
+          - title: Zeit zum Lernen
+            icon: layers
+            text: Jede Person hat ein jährliches Budget für Kurse, Bücher und Konferenzen.
+          - title: Offene Arbeit
+            icon: open
+            text: Ihr Code ist öffentlich. Sie zeigen Ihre Arbeit der ganzen Welt.
+      - id: ablauf
+        layout: steps
+        heading: So läuft die Bewerbung
+        items:
+          - title: Bewerbung senden
+            text: Sie senden uns Ihr Profil über das Formular der Stelle.
+          - title: Kennenlernen
+            text: Ein Gespräch von 45 Minuten mit dem Team.
+          - title: Praxisaufgabe
+            text: Eine kleine, bezahlte Aufgabe aus dem echten Alltag.
+          - title: Entscheidung
+            text: Sie erhalten innerhalb einer Woche eine Antwort.
+  en-GB:
+    status: published
+    title: Careers
+    summary: Build open software for companies with us. Open roles, how we work and how to apply.
+    body: |
+      We are building an open foundation for business software. We are looking for people who work carefully and enjoy explaining things.
+    sections:
+      - id: stellen
+        layout: jobs
+        heading: Open roles
+      - id: vorteile
+        layout: cards
+        heading: What we offer
+        items:
+          - title: Remote first
+            icon: phone
+            text: Work from wherever you work well. The whole team meets twice a year.
+          - title: Time to learn
+            icon: layers
+            text: Everyone has a yearly budget for courses, books and conferences.
+          - title: Work in the open
+            icon: open
+            text: Your code is public. You show your work to the whole world.
+      - id: ablauf
+        layout: steps
+        heading: How applying works
+        items:
+          - title: Send your application
+            text: Send us your profile using the form on the job page.
+          - title: Get to know us
+            text: A 45-minute conversation with the team.
+          - title: Practical task
+            text: A small, paid task from real day-to-day work.
+          - title: Decision
+            text: You receive an answer within one week.
+  tr-TR:
+    status: published
+    title: Kariyer
+    summary: Şirketler için açık yazılımı bizimle geliştirin. Açık pozisyonlar, çalışma biçimimiz ve başvuru adımları.
+    body: |
+      Şirket yazılımları için açık bir temel kuruyoruz. Özenle çalışan ve anlatmayı seven kişiler arıyoruz.
+    sections:
+      - id: stellen
+        layout: jobs
+        heading: Açık pozisyonlar
+      - id: vorteile
+        layout: cards
+        heading: Neler sunuyoruz?
+        items:
+          - title: Önce uzaktan çalışma
+            icon: phone
+            text: İyi çalıştığınız yerden çalışırsınız. Bütün ekip yılda iki kez buluşur.
+          - title: Öğrenmeye zaman
+            icon: layers
+            text: Herkesin kurs, kitap ve konferans için yıllık bir bütçesi var.
+          - title: Açık çalışma
+            icon: open
+            text: Kodunuz herkese açıktır. Çalışmanızı bütün dünyaya gösterirsiniz.
+      - id: ablauf
+        layout: steps
+        heading: Başvuru nasıl ilerler?
+        items:
+          - title: Başvurunuzu gönderin
+            text: Profilinizi ilan sayfasındaki formla gönderin.
+          - title: Tanışma
+            text: Ekiple 45 dakikalık bir görüşme yaparsınız.
+          - title: Uygulama görevi
+            text: Günlük işten küçük ve ücretli bir görev yaparsınız.
+          - title: Karar
+            text: Bir hafta içinde yanıt alırsınız.

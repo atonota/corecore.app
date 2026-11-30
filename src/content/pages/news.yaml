@@ -1,0 +1,35 @@
+id: news
+type: page
+owner: marketing
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Neuigkeiten
+    summary: "Meldungen aus dem Projekt und dem Unternehmen hinter {{PRODUCT_NAME}}."
+    body: |
+      Hier lesen Sie, was sich bei Produkt, Team und Partnern tut.
+    sections:
+      - id: alle
+        layout: news
+        heading: Alle Meldungen
+  en-GB:
+    status: published
+    title: News
+    summary: "Announcements from the project and the company behind {{PRODUCT_NAME}}."
+    body: |
+      Read what is happening with the product, the team and our partners.
+    sections:
+      - id: alle
+        layout: news
+        heading: All news
+  tr-TR:
+    status: published
+    title: Haberler
+    summary: "{{PRODUCT_NAME}} projesinden ve şirketinden haberler."
+    body: |
+      Ürün, ekip ve iş ortaklarımızla ilgili gelişmeleri burada okuyun.
+    sections:
+      - id: alle
+        layout: news
+        heading: Bütün haberler

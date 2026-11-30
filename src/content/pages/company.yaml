@@ -1,0 +1,466 @@
+id: company
+type: page
+owner: product-owner
+translations:
+  de-DE:
+    status: published
+    title: Eine offene Grundlage für Firmensoftware
+    summary: Was {{PRODUCT_NAME}} ist, worauf es aufbaut, wie das Team arbeitet und welche Schritte bisher erreicht wurden.
+    sections:
+      - id: ueberblick
+        layout: facts
+        heading: Was ist {{PRODUCT_NAME}}?
+        intro: "{{PRODUCT_NAME}} ist ein SaaS-SDK. Die beiden Begriffe erklären wir hier."
+        items:
+          - title: SaaS
+            text: Software, die Sie über das Internet im Abonnement nutzen. Sie installieren nichts selbst.
+          - title: SDK
+            text: Ein Werkzeugsatz, mit dem Entwickler eigene Anwendungen bauen.
+          - title: Wer nutzt es?
+            text: Das Projektteam und externe Entwickler nutzen den Werkzeugsatz. Sie nutzen die Anwendungen, die darauf laufen.
+          - title: Warum der Name?
+            text: Das englische Wort „core“ bedeutet Kern. Der Name steht für eine solide Grundlage aus mehreren Schichten.
+      - id: arbeitsweise
+        layout: cards
+        heading: Wie wir arbeiten
+        intro: Diese Regeln gelten für jede Arbeit am Produkt.
+        items:
+          - title: Offener Quellcode
+            icon: open
+            text: Der eigene Code steht unter der MIT-Lizenz. Projektunterlagen, Entscheidungen und Roadmap sind öffentlich.
+          - title: Zuerst die Tests
+            icon: log
+            text: Für jedes neue Verhalten entsteht zuerst ein Test. Erst danach wird der Code geschrieben.
+          - title: Türkisch zuerst
+            icon: local
+            text: Die erste Anwendung folgt türkischen Regeln. Oberflächen erscheinen zuerst auf Türkisch.
+          - title: Zuerst das Smartphone
+            icon: phone
+            text: Jede Oberfläche entsteht zuerst für 320 Pixel Breite. Das entspricht einem kleinen Smartphone.
+          - title: Freigabe vor KI-Aktionen
+            icon: assistant
+            text: Eine KI-Aktion läuft erst nach der Freigabe einer Person. Die Freigabe prüft der Server.
+      - id: grundlage
+        layout: cards
+        heading: Worauf es aufbaut
+        intro: "{{PRODUCT_NAME}} baut auf bewährter Open-Source-Software auf."
+        items:
+          - title: Frappe und ERPNext
+            icon: layers
+            text: Frappe ist ein offenes Framework für Anwendungen. ERPNext ist eine Unternehmenssoftware auf Frappe. {{PRODUCT_NAME}} nutzt Version 16 von beiden.
+          - title: Press
+            icon: server
+            text: Press verwaltet Firmenumgebungen, Pläne und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
+          - title: Ein eigenes Panel
+            icon: panel
+            text: Das Panel ist eine eigene Webanwendung. Es spricht nur über die API mit dem Server. Eine API ist die Schnittstelle zwischen zwei Programmen.
+          - title: Ein gemeinsamer Kern
+            icon: database
+            text: Jede Firmenumgebung erhält dieselbe Kernanwendung. Sie trägt Identität, Berechtigungen und Menüs.
+      - id: zwei-produkte
+        layout: facts
+        heading: Zwei Produkte, bewusst verbunden
+        items:
+          - title: "{{PRODUCT_NAME}}"
+            text: Die Grundlage für Unternehmensanwendungen. Die Anmeldung kommt von {{IDENTITY_NAME}}.
+          - title: "{{IDENTITY_NAME}}"
+            text: Das Identitätsprodukt des Projekts. Es basiert auf Keycloak, einem offenen Identitätsserver.
+          - title: Die Verbindung
+            text: Der Frappe-Teil von {{IDENTITY_NAME}} wird mit {{PRODUCT_NAME}} gebaut.
+          - title: Austauschbare Anmeldung
+            text: "{{PRODUCT_NAME}} nutzt standardmäßig {{IDENTITY_NAME}}. Dank des Standards OIDC lässt sich der Anbieter austauschen."
+        links:
+          - label: Zur Website von {{IDENTITY_NAME}}
+            href: "{{IDENTITY_SITE_URL}}"
+      - id: lizenzen
+        layout: table
+        heading: Open Source und Lizenzen
+        intro: Der eigene Code steht unter der MIT-Lizenz. Die genutzte Software hat eigene Lizenzen.
+        columns: [Software, Lizenz]
+        rows:
+          - ["{{PRODUCT_NAME}} (eigener Code)", MIT]
+          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - [Frappe, MIT]
+          - [ERPNext, GPL-3.0]
+          - [Frappe HRMS, GPL-3.0]
+          - [Press, AGPL-3.0]
+          - [Keycloak, Apache-2.0]
+        links:
+          - label: Code von {{PRODUCT_NAME}}
+            href: "{{BACKEND_REPO_URL}}"
+          - label: Code von {{IDENTITY_NAME}}
+            href: "{{IDENTITY_REPO_URL}}"
+      - id: team
+        layout: team
+        demo: true
+        heading: Führungsteam
+        intro: Ein kleines Team mit Erfahrung in Unternehmenssoftware, Sicherheit und Personalwesen.
+        items:
+          - title: Lena Brandt
+            role: Geschäftsführerin
+          - title: Emre Kaya
+            role: Technischer Leiter
+          - title: Sophie Wren
+            role: Leiterin Produkt
+          - title: Deniz Aksoy
+            role: Leiter Kundenerfolg
+      - id: standorte
+        layout: cards
+        demo: true
+        heading: Standorte
+        intro: Wir arbeiten verteilt und treffen uns regelmäßig an drei Standorten.
+        items:
+          - title: Berlin
+            icon: building
+            text: Musterstraße 1, 12345 Musterstadt
+          - title: İstanbul
+            icon: building
+            text: Örnek Caddesi 1, 34000 Örnekşehir
+          - title: London
+            icon: building
+            text: 1 Example Street, London EX1 2MP
+      - id: meilensteine
+        layout: facts
+        heading: Bisherige Meilensteine
+        intro: Nur belegte Daten aus den Projektunterlagen.
+        items:
+          - date: "2026-10-08"
+            text: Die ersten Einträge der öffentlichen Projektunterlagen entstehen.
+          - date: "2026-11-23"
+            text: Das Team prüft den Stand aller Pflichtanforderungen der MVP-Phasen.
+          - date: "2026-11-27"
+            text: Der Status wird nach weiteren abgeschlossenen Arbeiten aktualisiert.
+          - date: "2026-11-30"
+            text: Struktur und Sprachen der drei Websites werden festgelegt. Deutsch ist die erste Sprache.
+      - id: phasen
+        layout: facts
+        heading: Roadmap nach Abhängigkeiten
+        intro: Das Projekt hat acht Phasen. Ihre Reihenfolge ergibt sich aus Abhängigkeiten, nicht aus Terminen.
+        items:
+          - title: P0 Infrastruktur
+            text: Kommt zuerst.
+          - title: P1 Plattformkern
+            text: Beginnt nach P0.
+          - title: P2 Kaufmännische Ebene
+            text: Beginnt nach P0 und wartet zusätzlich auf den Anmeldeschritt aus P1.
+          - title: P3 KI
+            text: Beginnt nach P1.
+          - title: P4 Erste Anwendung {{FIRST_APP_NAME}}
+            text: Beginnt nach P1.
+          - title: P5 CRM und Webshop
+            text: Beginnt nach P2 und P4.
+          - title: P6 Betriebsebene
+            text: Beginnt nach P2.
+          - title: P7 Produkt {{IDENTITY_NAME}}
+            text: Beginnt nach P1 und P2.
+        links:
+          - label: Zur vollständigen Roadmap
+            href: "{{ROADMAP_URL}}"
+  en-GB:
+    status: published
+    title: An open foundation for company software
+    summary: What {{PRODUCT_NAME}} is, what it is built on, how the team works and which steps have been reached so far.
+    sections:
+      - id: ueberblick
+        layout: facts
+        heading: What is {{PRODUCT_NAME}}?
+        intro: "{{PRODUCT_NAME}} is a SaaS SDK. Here is what the two terms mean."
+        items:
+          - title: SaaS
+            text: Software you use over the internet on a subscription. You install nothing yourself.
+          - title: SDK
+            text: A toolkit that developers use to build their own applications.
+          - title: Who uses it?
+            text: The project team and outside developers use the toolkit. You use the applications that run on it.
+          - title: Why the name?
+            text: “Core” means the centre of something. The name stands for a solid foundation built in layers.
+      - id: arbeitsweise
+        layout: cards
+        heading: How we work
+        intro: These rules apply to all work on the product.
+        items:
+          - title: Open source
+            icon: open
+            text: Our own code is released under the MIT licence. Project documents, decisions and the roadmap are public.
+          - title: Tests first
+            icon: log
+            text: Every new behaviour gets a test first. Only then is the code written.
+          - title: Turkish first
+            icon: local
+            text: The first application follows Turkish rules. Screens appear in Turkish first.
+          - title: Phones first
+            icon: phone
+            text: Every screen is designed at 320 pixels wide first. That is the width of a small phone.
+          - title: Approval before AI actions
+            icon: assistant
+            text: An AI action runs only after a person approves it. The server checks the approval.
+      - id: grundlage
+        layout: cards
+        heading: What it is built on
+        intro: "{{PRODUCT_NAME}} is built on proven open-source software."
+        items:
+          - title: Frappe and ERPNext
+            icon: layers
+            text: Frappe is an open framework for applications. ERPNext is business software built on Frappe. {{PRODUCT_NAME}} uses version 16 of both.
+          - title: Press
+            icon: server
+            text: Press manages company sites, plans and invoices. Each company gets its own site with its own database.
+          - title: A separate panel
+            icon: panel
+            text: The panel is a separate web application. It talks to the server only through the API. An API is the interface between two programs.
+          - title: A shared core
+            icon: database
+            text: Every company site gets the same core application. It carries identity, permissions and menus.
+      - id: zwei-produkte
+        layout: facts
+        heading: Two products, linked by design
+        items:
+          - title: "{{PRODUCT_NAME}}"
+            text: The foundation for company applications. It takes sign-in from {{IDENTITY_NAME}}.
+          - title: "{{IDENTITY_NAME}}"
+            text: The project's identity product. It is based on Keycloak, an open identity server.
+          - title: The link
+            text: The Frappe part of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}.
+          - title: Replaceable sign-in
+            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Thanks to the OIDC standard, the provider can be replaced."
+        links:
+          - label: Visit the {{IDENTITY_NAME}} site
+            href: "{{IDENTITY_SITE_URL}}"
+      - id: lizenzen
+        layout: table
+        heading: Open source and licences
+        intro: Our own code is released under the MIT licence. The software we build on keeps its own licences.
+        columns: [Software, Licence]
+        rows:
+          - ["{{PRODUCT_NAME}} (own code)", MIT]
+          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - [Frappe, MIT]
+          - [ERPNext, GPL-3.0]
+          - [Frappe HRMS, GPL-3.0]
+          - [Press, AGPL-3.0]
+          - [Keycloak, Apache-2.0]
+        links:
+          - label: "{{PRODUCT_NAME}} code"
+            href: "{{BACKEND_REPO_URL}}"
+          - label: "{{IDENTITY_NAME}} code"
+            href: "{{IDENTITY_REPO_URL}}"
+      - id: team
+        layout: team
+        demo: true
+        heading: Leadership team
+        intro: A small team with experience in business software, security and human resources.
+        items:
+          - title: Lena Brandt
+            role: Managing Director
+          - title: Emre Kaya
+            role: Chief Technology Officer
+          - title: Sophie Wren
+            role: Head of Product
+          - title: Deniz Aksoy
+            role: Head of Customer Success
+      - id: standorte
+        layout: cards
+        demo: true
+        heading: Offices
+        intro: We work as a distributed team and meet regularly at three offices.
+        items:
+          - title: Berlin
+            icon: building
+            text: Musterstraße 1, 12345 Musterstadt
+          - title: İstanbul
+            icon: building
+            text: Örnek Caddesi 1, 34000 Örnekşehir
+          - title: London
+            icon: building
+            text: 1 Example Street, London EX1 2MP
+      - id: meilensteine
+        layout: facts
+        heading: Milestones so far
+        intro: Only dated facts from the project documents.
+        items:
+          - date: "2026-10-08"
+            text: The first entries of the public project documents are written.
+          - date: "2026-11-23"
+            text: The team reviews the status of every required item in the MVP phases.
+          - date: "2026-11-27"
+            text: The status is updated after more work is merged.
+          - date: "2026-11-30"
+            text: The structure and the languages of the three websites are decided. German comes first.
+      - id: phasen
+        layout: facts
+        heading: Roadmap by dependency
+        intro: The project has eight phases. Their order comes from dependencies, not from dates.
+        items:
+          - title: P0 Infrastructure
+            text: Comes first.
+          - title: P1 Platform core
+            text: Starts after P0.
+          - title: P2 Commercial layer
+            text: Starts after P0. It also waits for the sign-in step in P1.
+          - title: P3 AI
+            text: Starts after P1.
+          - title: P4 First application, {{FIRST_APP_NAME}}
+            text: Starts after P1.
+          - title: P5 CRM and Webshop
+            text: Starts after P2 and P4.
+          - title: P6 Operations plane
+            text: Starts after P2.
+          - title: P7 {{IDENTITY_NAME}} product
+            text: Starts after P1 and P2.
+        links:
+          - label: See the full roadmap
+            href: "{{ROADMAP_URL}}"
+  tr-TR:
+    status: published
+    title: Açık kaynak bir yazılım temeli
+    summary: "{{PRODUCT_NAME}} nedir, neyin üzerine kurulur, ekip nasıl çalışır ve şimdiye kadar hangi adımlar atıldı?"
+    sections:
+      - id: ueberblick
+        layout: facts
+        heading: "{{PRODUCT_NAME}} nedir?"
+        intro: "{{PRODUCT_NAME}} bir SaaS SDK'dır. Bu iki terimi aşağıda açıklıyoruz."
+        items:
+          - title: SaaS
+            text: İnternet üzerinden abonelikle kullanılan yazılım demektir. Kurulum yapmazsınız.
+          - title: SDK
+            text: Yazılımcıların kendi uygulamalarını kurduğu araç takımıdır.
+          - title: Kimler kullanır?
+            text: Bu araç takımını proje ekibi ve dış geliştiriciler kullanır. Siz, bu temel üzerinde çalışan uygulamaları kullanırsınız.
+          - title: Adın anlamı ne?
+            text: İngilizcede "core" çekirdek demektir. Ad, sağlam ve katmanlı bir temeli anlatır.
+      - id: arbeitsweise
+        layout: cards
+        heading: Nasıl çalışıyoruz?
+        intro: Ürün üzerindeki her iş bu kurallara uyar.
+        items:
+          - title: Açık kaynak
+            icon: open
+            text: Kendi kodumuz MIT lisansıyla açıktır. Proje belgeleri, kararlar ve yol haritası herkese açıktır.
+          - title: Önce test
+            icon: log
+            text: Her yeni davranış için önce bir test yazılır. Kod bundan sonra yazılır.
+          - title: Önce Türkçe
+            icon: local
+            text: İlk uygulama Türkiye'deki kurallara uyar. Ekranlar önce Türkçe hazırlanır.
+          - title: Önce telefon
+            icon: phone
+            text: Her ekran önce 320 piksel genişlikte tasarlanır. Bu, küçük bir telefon ekranıdır.
+          - title: AI işinden önce onay
+            icon: assistant
+            text: Bir AI işlemi, bir kişi onaylamadan çalışmaz. Onayı sunucu denetler.
+      - id: grundlage
+        layout: cards
+        heading: Neyin üzerine kurulu?
+        intro: "{{PRODUCT_NAME}}, denenmiş açık kaynak yazılımlar üzerine kurulur."
+        items:
+          - title: Frappe ve ERPNext
+            icon: layers
+            text: Frappe, açık kaynak bir uygulama çatısıdır. ERPNext, Frappe ile yazılmış bir işletme yazılımıdır. {{PRODUCT_NAME}}, ikisinin de 16. sürümünü kullanır.
+          - title: Press
+            icon: server
+            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete ayrı bir site ve veritabanı açar.
+          - title: Ayrı panel
+            icon: panel
+            text: Panel ayrı bir web uygulamasıdır. Sunucuyla yalnız API üzerinden konuşur. API, iki yazılımın birbiriyle konuştuğu kapıdır.
+          - title: Ortak çekirdek uygulama
+            icon: database
+            text: Her şirket sitesine aynı çekirdek uygulama kurulur. Bu uygulama kimlik, yetki ve menü bilgisini taşır.
+      - id: zwei-produkte
+        layout: facts
+        heading: "İki ürün: {{PRODUCT_NAME}} ve {{IDENTITY_NAME}}"
+        items:
+          - title: "{{PRODUCT_NAME}}"
+            text: Şirket uygulamalarının temelidir. Girişi {{IDENTITY_NAME}} ürününden alır.
+          - title: "{{IDENTITY_NAME}}"
+            text: Projenin kimlik ürünüdür. Keycloak adlı açık kaynak kimlik sunucusuna dayanır.
+          - title: Bağlantı
+            text: "{{IDENTITY_NAME}} ürününün Frappe tarafı {{PRODUCT_NAME}} ile yazılır."
+          - title: Değiştirilebilir giriş
+            text: "{{PRODUCT_NAME}} varsayılan olarak {{IDENTITY_NAME}} kullanır. OIDC standardı sayesinde giriş sağlayıcısı değiştirilebilir."
+        links:
+          - label: "{{IDENTITY_NAME}} sitesine gidin"
+            href: "{{IDENTITY_SITE_URL}}"
+      - id: lizenzen
+        layout: table
+        heading: Açık kaynak ve lisanslar
+        intro: "{{PRODUCT_NAME}} kendi kodunu MIT lisansıyla açar. Kullandığı yazılımların kendi lisansları vardır."
+        columns: [Yazılım, Lisans]
+        rows:
+          - ["{{PRODUCT_NAME}} kendi kodu", MIT]
+          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - [Frappe, MIT]
+          - [ERPNext, GPL-3.0]
+          - [Frappe HRMS, GPL-3.0]
+          - [Press, AGPL-3.0]
+          - [Keycloak, Apache-2.0]
+        links:
+          - label: "{{PRODUCT_NAME}} kodu"
+            href: "{{BACKEND_REPO_URL}}"
+          - label: "{{IDENTITY_NAME}} kodu"
+            href: "{{IDENTITY_REPO_URL}}"
+      - id: team
+        layout: team
+        demo: true
+        heading: Yönetim ekibi
+        intro: Küçük bir ekibiz. İşletme yazılımı, güvenlik ve insan kaynakları alanında deneyimliyiz.
+        items:
+          - title: Lena Brandt
+            role: Genel müdür
+          - title: Emre Kaya
+            role: Teknoloji direktörü
+          - title: Sophie Wren
+            role: Ürün yöneticisi
+          - title: Deniz Aksoy
+            role: Müşteri başarısı yöneticisi
+      - id: standorte
+        layout: cards
+        demo: true
+        heading: Ofisler
+        intro: Dağıtık çalışırız. Üç ofiste düzenli olarak bir araya geliriz.
+        items:
+          - title: Berlin
+            icon: building
+            text: Musterstraße 1, 12345 Musterstadt
+          - title: İstanbul
+            icon: building
+            text: Örnek Caddesi 1, 34000 Örnekşehir
+          - title: Londra
+            icon: building
+            text: 1 Example Street, London EX1 2MP
+      - id: meilensteine
+        layout: facts
+        heading: Şimdiye kadarki adımlar
+        intro: Burada yalnız proje belgelerindeki tarihli bilgiler yer alır.
+        items:
+          - date: "2026-10-08"
+            text: Açık proje belgelerinin ilk kayıtları yazıldı.
+          - date: "2026-11-23"
+            text: Ekip, MVP aşamalarındaki bütün zorunlu maddelerin durumunu denetledi.
+          - date: "2026-11-27"
+            text: Yeni işler birleşince durumlar güncellendi.
+          - date: "2026-11-30"
+            text: Üç web sitesinin yapısı ve dilleri belirlendi. İlk dil Almancadır.
+      - id: phasen
+        layout: facts
+        heading: Bağımlılığa göre yol haritası
+        intro: Proje sekiz aşamadan oluşur. Aşamaların sırasını tarih değil bağımlılık belirler.
+        items:
+          - title: P0 Altyapı
+            text: Önce gelir.
+          - title: P1 Platform çekirdeği
+            text: P0 bitince başlar.
+          - title: P2 Ticari katman
+            text: P0 bitince başlar. P1 içindeki giriş adımını da bekler.
+          - title: P3 AI
+            text: P1 bitince başlar.
+          - title: "P4 İlk uygulama: {{FIRST_APP_NAME}}"
+            text: P1 bitince başlar.
+          - title: P5 CRM ve Webshop
+            text: P2 ve P4 bitince başlar.
+          - title: P6 Operasyon düzlemi
+            text: P2 bitince başlar.
+          - title: P7 {{IDENTITY_NAME}} ürünü
+            text: P1 ve P2 bitince başlar.
+        links:
+          - label: Yol haritasının tamamı
+            href: "{{ROADMAP_URL}}"

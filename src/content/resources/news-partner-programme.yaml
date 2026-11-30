@@ -1,0 +1,31 @@
+id: "news-partner-programme"
+type: "resource"
+owner: "marketing"
+order: 3
+kind: "news"
+demo: true
+date: "2026-11-04"
+product_ids: []
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "partnerprogramm-gestartet"
+    title: "Partnerprogramm gestartet"
+    summary: "Beratungshäuser können ab sofort Partner werden."
+    body: |
+      Mit dem neuen Partnerprogramm unterstützen wir Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen. Mehr dazu auf der Seite [Partner werden](page:partners).
+  en-GB:
+    status: "published"
+    slug: "partner-programme-launched"
+    title: "Partner programme launched"
+    summary: "Consultancies can now become partners."
+    body: |
+      With the new partner programme we support consultancies that introduce {{PRODUCT_NAME}} to their customers. Read more on the [partner page](page:partners).
+  tr-TR:
+    status: "published"
+    slug: "is-ortakligi-programi-basladi"
+    title: "İş ortaklığı programı başladı"
+    summary: "Danışmanlık şirketleri artık iş ortağımız olabilir."
+    body: |
+      Yeni iş ortaklığı programıyla {{PRODUCT_NAME}} ürününü müşterilerine kuran danışmanlık şirketlerini destekliyoruz. Ayrıntılar [iş ortaklığı sayfasında](page:partners) yer alır.

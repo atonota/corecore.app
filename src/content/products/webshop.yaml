@@ -1,0 +1,81 @@
+id: webshop
+type: product
+owner: product-owner
+order: 4
+stage: planned
+translations:
+  de-DE:
+    status: published
+    slug: webshop
+    title: Webshop
+    summary: Verkaufen Sie im Internet mit Katalog, Warenkorb und Bestellungen im selben Panel. Geplant für Phase P5.
+    body: |
+      Der Webshop ist eine Anwendung für den Verkauf im Internet. Er ist wie das CRM für Phase P5 geplant und wird als eigene Anwendung aktiviert.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Geplante Funktionen
+        items:
+          - title: Produktkatalog
+            icon: shop
+            status: planned
+            text: Pflegen Sie Artikel, Bilder und Preise an einer Stelle.
+          - title: Bestellungen
+            icon: log
+            status: planned
+            text: Bestellungen landen direkt im Panel, mit Rechnung und Versandstatus.
+          - title: Zahlung in Euro
+            icon: transfer
+            status: planned
+            text: Kartenzahlung und Überweisung sind geplant.
+  en-GB:
+    status: published
+    slug: webshop
+    title: Webshop
+    summary: Sell online with a catalogue, a basket and orders in the same panel. Planned for phase P5.
+    body: |
+      The webshop is an application for selling online. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Planned capabilities
+        items:
+          - title: Product catalogue
+            icon: shop
+            status: planned
+            text: Manage items, images and prices in one place.
+          - title: Orders
+            icon: log
+            status: planned
+            text: Orders arrive straight in the panel, with invoice and shipping status.
+          - title: Payment in euros
+            icon: transfer
+            status: planned
+            text: Card payment and bank transfer are planned.
+  tr-TR:
+    status: published
+    slug: webshop
+    title: Webshop
+    summary: Katalog, sepet ve siparişlerle internetten satış yapın. P5 aşamasında planlandı.
+    body: |
+      Webshop, internet üzerinden satış uygulamasıdır. CRM gibi P5 aşamasında planlandı. Ayrı bir uygulama olarak etkinleştirilecek.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Planlanan özellikler
+        items:
+          - title: Ürün kataloğu
+            icon: shop
+            status: planned
+            text: Ürünleri, görselleri ve fiyatları tek yerden yönetin.
+          - title: Siparişler
+            icon: log
+            status: planned
+            text: Siparişler fatura ve kargo durumuyla doğrudan panele düşer.
+          - title: Euro ile ödeme
+            icon: transfer
+            status: planned
+            text: Kartla ödeme ve havale planlandı.

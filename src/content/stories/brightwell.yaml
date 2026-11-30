@@ -1,0 +1,100 @@
+id: "brightwell"
+type: "customer_story"
+owner: "marketing"
+order: 3
+demo: true
+customer: "Brightwell Analytics Ltd."
+product_ids:
+  - "platform"
+service_ids:
+  - "integration"
+solution_ids:
+  - "approved-ai"
+translations:
+  de-DE:
+    status: "published"
+    slug: "brightwell-analytics"
+    title: "Brightwell Analytics: KI mit klaren Regeln"
+    summary: "Ein Analyseunternehmen nutzt den KI-Assistenten und behält jede Entscheidung in der Hand."
+    body: |
+      ### Ausgangslage
+      Das Team wollte KI für Routinearbeit nutzen. Die Datenschutzbeauftragte bestand auf Kontrolle und Nachweisen.
+
+      ### Vorgehen
+      Der Assistent bereitet Änderungen vor. Jede Änderung braucht eine Freigabe und landet im Protokoll.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Ergebnisse"
+        items:
+          - value: "100 %"
+            title: "protokollierte KI-Aktionen"
+          - value: "12 Std."
+            title: "gesparte Zeit pro Woche"
+          - value: "0"
+            title: "Änderungen ohne Freigabe"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Stimme des Kunden"
+        items:
+          - text: "Wir nutzen KI, ohne die Kontrolle abzugeben."
+            title: "R. Ashdown"
+            role: "Datenschutzbeauftragte, Brightwell Analytics Ltd."
+  en-GB:
+    status: "published"
+    slug: "brightwell-analytics"
+    title: "Brightwell Analytics: AI with clear rules"
+    summary: "An analytics firm uses the AI assistant and keeps every decision in its own hands."
+    body: |
+      ### Starting point
+      The team wanted AI for routine work. The data protection officer insisted on control and evidence.
+
+      ### Approach
+      The assistant prepares changes. Every change needs an approval and lands in the log.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Results"
+        items:
+          - value: "100%"
+            title: "AI actions logged"
+          - value: "12 hrs"
+            title: "saved per week"
+          - value: "0"
+            title: "changes without approval"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Customer voice"
+        items:
+          - text: "We use AI without giving up control."
+            title: "R. Ashdown"
+            role: "Data Protection Officer, Brightwell Analytics Ltd."
+  tr-TR:
+    status: "published"
+    slug: "brightwell-analytics"
+    title: "Brightwell Analytics: açık kurallarla AI"
+    summary: "Bir analiz şirketi AI asistanını kullanıyor ve her kararı kendi elinde tutuyor."
+    body: |
+      ### Başlangıç
+      Ekip, rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu kontrol ve kanıt istiyordu.
+
+      ### Yaklaşım
+      Asistan değişiklikleri hazırlar. Her değişiklik onay ister ve kayda geçer.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Sonuçlar"
+        items:
+          - value: "%100"
+            title: "kayda geçen AI işlemi"
+          - value: "12 saat"
+            title: "haftada kazanılan zaman"
+          - value: "0"
+            title: "onaysız değişiklik"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Müşterinin sözü"
+        items:
+          - text: "Kontrolü bırakmadan AI kullanıyoruz."
+            title: "R. Ashdown"
+            role: "Veri koruma sorumlusu, Brightwell Analytics Ltd."

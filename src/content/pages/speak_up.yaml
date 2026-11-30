@@ -1,0 +1,71 @@
+id: speak_up
+type: page
+owner: compliance
+demo: true
+translations:
+  de-DE:
+    status: published
+    title: Hinweisgebersystem
+    summary: Melden Sie Verstöße vertraulich und auf Wunsch anonym. So läuft ein Hinweis ab.
+    body: |
+      Sie haben einen Verstoß gegen Gesetze oder unseren Verhaltenskodex bemerkt? Melden Sie ihn hier. Niemand erleidet Nachteile, weil er in gutem Glauben einen Hinweis gibt.
+    sections:
+      - id: ablauf
+        layout: steps
+        heading: So wird Ihr Hinweis bearbeitet
+        items:
+          - title: Eingang bestätigen
+            text: Innerhalb von sieben Tagen bestätigen wir den Eingang.
+          - title: Prüfen
+            text: Eine unabhängige Stelle prüft den Hinweis vertraulich.
+          - title: Rückmeldung
+            text: Innerhalb von drei Monaten erhalten Sie eine Rückmeldung zu den Maßnahmen.
+      - id: meldung
+        layout: form
+        form: speak_up
+        heading: Hinweis abgeben
+        intro: Sie entscheiden, ob Sie Ihren Namen nennen. Eine E-Mail-Adresse brauchen wir nur für Rückfragen.
+  en-GB:
+    status: published
+    title: Speak up
+    summary: Report misconduct in confidence and, if you wish, anonymously. This is how a report is handled.
+    body: |
+      Have you noticed a breach of the law or of our code of conduct? Report it here. Nobody suffers a disadvantage for reporting in good faith.
+    sections:
+      - id: ablauf
+        layout: steps
+        heading: How your report is handled
+        items:
+          - title: Confirm receipt
+            text: We confirm receipt within seven days.
+          - title: Review
+            text: An independent function reviews the report in confidence.
+          - title: Feedback
+            text: Within three months you receive feedback on the measures taken.
+      - id: meldung
+        layout: form
+        form: speak_up
+        heading: Make a report
+        intro: You decide whether to give your name. We need an email address only for follow-up questions.
+  tr-TR:
+    status: published
+    title: Etik bildirim
+    summary: Kural ihlallerini gizli ve isterseniz adsız bildirin. Bildiriminizin nasıl işlendiğini görün.
+    body: |
+      Yasalara ya da davranış kurallarımıza aykırı bir durum mu gördünüz? Burada bildirin. İyi niyetle bildirimde bulunan hiç kimse zarar görmez.
+    sections:
+      - id: ablauf
+        layout: steps
+        heading: Bildiriminiz nasıl işlenir?
+        items:
+          - title: Alındı bilgisi
+            text: Bildiriminizi aldığımızı yedi gün içinde bildiririz.
+          - title: İnceleme
+            text: Bağımsız bir birim bildirimi gizli olarak inceler.
+          - title: Geri bildirim
+            text: Üç ay içinde alınan önlemler hakkında bilgi alırsınız.
+      - id: meldung
+        layout: form
+        form: speak_up
+        heading: Bildirimde bulunun
+        intro: Adınızı verip vermemeye siz karar verirsiniz. E-posta adresini yalnız size soru sormak için isteriz.

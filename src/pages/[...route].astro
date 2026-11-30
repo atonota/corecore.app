@@ -1,0 +1,274 @@
+---
+// Every published page of every locale comes from this one route, generated from the registry and the records.
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import HeroArt from '../components/HeroArt.astro';
+import Status from '../components/Status.astro';
+import RecordCards from '../components/RecordCards.astro';
+import { FOOTER } from '../data/registry.mjs';
+import { t } from '../i18n/index.mjs';
+import { formatDate } from '../i18n/format.mjs';
+import { getModel, href, resolver, type Route } from '../lib/site';
+import { fill, plain, renderRich } from '../lib/text.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
+
+export async function getStaticPaths() {
+  const model = await getModel();
+  return model.routes.map((r) => ({ params: { route: r.url }, props: { key: r.key, locale: r.locale } }));
+}
+
+const { key, locale } = Astro.props as { key: string; locale: string };
+const model = await getModel();
+const route = model.get(key, locale)!;
+const tr = route.tr as any;
+const record = route.record as any;
+const resolve = resolver(model, locale);
+const isHome = route.key === 'page:home';
+const isDetail = route.type !== 'page';
+const title = isHome
+  ? t(locale, 'meta.home_title', { product: PRODUCT_NAME })
+  : t(locale, 'meta.page_title', { page: plain(tr.title), product: PRODUCT_NAME });
+const sections: any[] = tr.sections ?? [];
+const pageLabel = (r: Route) => (r.type === 'page' ? t(locale, `page.${r.id}`) : plain(r.tr.title));
+
+// Eyebrow above the title of detail pages: customer, kind or type.
+let eyebrow = '';
+if (route.type === 'customer_story') eyebrow = fill(record.customer);
+else if (route.type === 'resource') eyebrow = t(locale, `kind.${record.kind}`);
+else if (route.type === 'solution') eyebrow = t(locale, `kind.${record.kind}`);
+else if (isDetail) eyebrow = t(locale, `type.${route.type}`);
+
+// Resources listing: grouped by kind (news has its own listing).
+const kinds = ['article', 'guide', 'report', 'event'];
+const resourceGroups =
+  route.key === 'page:resources'
+    ? kinds.map((kind) => ({ kind, routes: model.children('resource', locale).filter((r) => (r.record as any).kind === kind) })).filter((g) => g.routes.length)
+    : [];
+
+// Human sitemap: footer groups, each page with its published children.
+const childrenOf = (parent: Route) => model.routes.filter((r) => r.locale === locale && r.parentKey === parent.key && !r.system);
+const siteGroups =
+  route.key === 'page:site_map'
+    ? [
+        ...FOOTER.columns.map((c) => ({ title: t(locale, c.label), pages: c.pages })),
+        { title: t(locale, 'footer.legal'), pages: FOOTER.bottom_links },
+      ]
+        .map((g) => ({ title: g.title, routes: g.pages.map((id) => model.get(`page:${id}`, locale)).filter((r): r is Route => !!r) }))
+        .filter((g) => g.routes.length)
+    : [];
+const trustChildren = (r: Route) => (r.id === 'trust' ? childrenOf(r) : []);
+
+// Detail pages: relations in both directions, the listing page and a contact call with context.
+const related = isDetail ? model.related(route) : null;
+const relatedGroups = related
+  ? [
+      { key: 'products', label: 'detail.related_products', routes: related.products },
+      { key: 'services', label: 'detail.related_services', routes: related.services },
+      { key: 'solutions', label: 'detail.related_solutions', routes: related.solutions },
+      { key: 'stories', label: 'detail.related_stories', routes: related.stories },
+      { key: 'resources', label: 'detail.related_resources', routes: related.resources },
+    ].filter((g) => g.routes.length)
+  : [];
+const parent = route.parentKey ? model.get(route.parentKey, locale)! : null;
+const contact = model.get('page:contact', locale);
+const contactQuery: Record<string, string> = { intent: 'sales' };
+if (route.type === 'product') contactQuery.product_id = route.id;
+if (route.type === 'service') contactQuery.service_id = route.id;
+if (route.type === 'solution') contactQuery.solution_id = route.id;
+const productsPage = model.get('page:products', locale);
+
+let tintIndex = 0;
+const nextTint = () => tintIndex++ % 2 === 1;
+---
+
+<Base locale={locale} title={title} description={plain(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system}>
+  {
+    isHome ? (
+      <section class="hero" aria-labelledby="hero-title" data-demo={record.demo ? '' : undefined}>
+        <div class="wrap hero-grid">
+          <div class="hero-text">
+            <h1 id="hero-title">{fill(tr.title)}</h1>
+            <p class="lead">{fill(tr.summary)}</p>
+            <p class="notice-row">
+              <Status kind="progress" locale={locale} />
+              <span>{t(locale, 'home.status_notice', { product: PRODUCT_NAME })}</span>
+            </p>
+            <ul class="actions" role="list">
+              {productsPage && (
+                <li>
+                  <a class="btn btn-primary" href={href(productsPage)}>
+                    {t(locale, 'home.cta_products')}
+                  </a>
+                </li>
+              )}
+              {contact && (
+                <li>
+                  <a class="btn btn-secondary" href={href(contact, { intent: 'demo' })}>
+                    {t(locale, 'home.cta_demo')}
+                  </a>
+                </li>
+              )}
+            </ul>
+          </div>
+          <HeroArt />
+        </div>
+      </section>
+    ) : (
+      <section class="page-head" data-demo={record.demo ? '' : undefined}>
+        <div class="wrap">
+          <Breadcrumbs trail={model.trail(route)} locale={locale} />
+          {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+          <h1>{fill(tr.title)}</h1>
+          <div class="lead-block">
+            <p class="lead">{fill(tr.summary)}</p>
+            {(record.stage || record.date || tr.location) && (
+              <p class="notice-row">
+                {record.stage && <Status kind={record.stage} locale={locale} />}
+                {record.date && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
+                {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
+              </p>
+            )}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    record.legal && (
+      <div class="wrap legal-notice">
+        <div class="notice notice--draft" role="note">
+          <p class="notice-title">{t(locale, 'legal.draft_title')}</p>
+          <p>{t(locale, 'legal.draft_text')}</p>
+          {record.written && (
+            <p set:html={t(locale, 'legal.written', { date: `<time datetime="${record.written}">${formatDate(locale, record.written)}</time>` })} />
+          )}
+        </div>
+      </div>
+    )
+  }
+
+  {
+    tr.body && (
+      <section class:list={['section', 'section--body', nextTint() && 'section--tint']} aria-label={plain(tr.title)} data-demo={record.demo ? '' : undefined}>
+        <div class="wrap">
+          <div class="prose" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    resourceGroups.map((g) => (
+      <section class:list={['section', nextTint() && 'section--tint']} id={`kind-${g.kind}`} aria-labelledby={`kind-${g.kind}-title`}>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id={`kind-${g.kind}-title`}>{t(locale, `kind.${g.kind}`)}</h2>
+          </div>
+          <RecordCards routes={g.routes} locale={locale} />
+        </div>
+      </section>
+    ))
+  }
+
+  {sections.map((s) => <Section section={s} locale={locale} route={route} tint={nextTint()} limit={isHome ? 3 : undefined} />)}
+
+  {
+    siteGroups.length > 0 && (
+      <section class="section" aria-labelledby="sitemap-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="sitemap-title" class="visually-hidden">
+              {plain(tr.title)}
+            </h2>
+            <p class="lead">{t(locale, 'sitemap.intro')}</p>
+          </div>
+          <div class="sitemap-groups">
+            <div class="sitemap-group">
+              <h3>{t(locale, 'page.home')}</h3>
+              <ul role="list">
+                <li>
+                  <a href={href(model.get('page:home', locale)!)}>{t(locale, 'page.home')}</a>
+                </li>
+              </ul>
+            </div>
+            {siteGroups.map((g) => (
+              <div class="sitemap-group">
+                <h3>{g.title}</h3>
+                <ul role="list">
+                  {g.routes.map((r) => {
+                    const kids = [...childrenOf(r).filter((c) => c.type !== 'page'), ...trustChildren(r).filter((c) => c.type === 'page')];
+                    return (
+                      <li>
+                        <a href={href(r)}>{pageLabel(r)}</a>
+                        {kids.length > 0 && (
+                          <ul role="list">
+                            {kids.map((c) => (
+                              <li>
+                                <a href={href(c)}>{pageLabel(c)}</a>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    relatedGroups.map((g) => (
+      <section class:list={['section', nextTint() && 'section--tint']} aria-labelledby={`related-${g.key}`}>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id={`related-${g.key}`}>{t(locale, g.label)}</h2>
+          </div>
+          <RecordCards routes={g.routes} locale={locale} />
+        </div>
+      </section>
+    ))
+  }
+
+  {
+    (isDetail || route.system) && (
+      <section class="section cta-band" aria-labelledby="cta-title">
+        <div class="wrap cta-inner">
+          <div class="cta-text">
+            <h2 id="cta-title">{route.system ? t(locale, 'thanks.next') : t(locale, 'detail.cta_title')}</h2>
+            {!route.system && <p>{t(locale, 'detail.cta_text')}</p>}
+          </div>
+          <ul class="actions" role="list">
+            {contact && !route.system && (
+              <li>
+                <a class="btn btn-primary" href={href(contact, contactQuery)}>
+                  {t(locale, 'header.primary_action')}
+                </a>
+              </li>
+            )}
+            {route.system && (
+              <li>
+                <a class="btn btn-primary" href={href(model.get('page:home', locale)!)}>
+                  {t(locale, 'notfound.home')}
+                </a>
+              </li>
+            )}
+            {parent && (
+              <li>
+                <a class="btn btn-secondary back-link" href={href(parent)}>
+                  {t(locale, 'detail.back', { page: pageLabel(parent) })}
+                </a>
+              </li>
+            )}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+</Base>

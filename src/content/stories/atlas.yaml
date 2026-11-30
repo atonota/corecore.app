@@ -1,0 +1,100 @@
+id: "atlas"
+type: "customer_story"
+owner: "marketing"
+order: 2
+demo: true
+customer: "Atlas Ölçüm A.Ş."
+product_ids:
+  - "hrms-tr"
+service_ids:
+  - "schulung"
+solution_ids:
+  - "fertigung"
+translations:
+  de-DE:
+    status: "published"
+    slug: "atlas-oelcuem"
+    title: "Atlas Ölçüm: Schichtplanung ohne Engpässe"
+    summary: "Ein Hersteller von Messgeräten plant Urlaub und Schichten in zwei Werken gemeinsam."
+    body: |
+      ### Ausgangslage
+      Zwei Werke planten Schichten getrennt. Engpässe fielen oft erst am Vortag auf.
+
+      ### Vorgehen
+      Nach einer Schulung für 40 Schichtleitungen arbeiten beide Werke im selben Panel.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Ergebnisse"
+        items:
+          - value: "-45 %"
+            title: "kurzfristige Schichtwechsel"
+          - value: "2"
+            title: "Werke in einem Panel"
+          - value: "40"
+            title: "geschulte Schichtleitungen"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Stimme des Kunden"
+        items:
+          - text: "Wir sehen Engpässe jetzt eine Woche früher."
+            title: "K. Yıldız"
+            role: "Werksleiter, Atlas Ölçüm A.Ş."
+  en-GB:
+    status: "published"
+    slug: "atlas-olcum"
+    title: "Atlas Ölçüm: shift planning without bottlenecks"
+    summary: "A maker of measuring instruments plans leave and shifts across two plants together."
+    body: |
+      ### Starting point
+      Two plants planned shifts separately. Bottlenecks often appeared only the day before.
+
+      ### Approach
+      After training 40 shift leads, both plants work in the same panel.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Results"
+        items:
+          - value: "-45%"
+            title: "short-notice shift changes"
+          - value: "2"
+            title: "plants in one panel"
+          - value: "40"
+            title: "trained shift leads"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Customer voice"
+        items:
+          - text: "We now see bottlenecks a week earlier."
+            title: "K. Yıldız"
+            role: "Plant Manager, Atlas Ölçüm A.Ş."
+  tr-TR:
+    status: "published"
+    slug: "atlas-olcum"
+    title: "Atlas Ölçüm: darboğazsız vardiya planı"
+    summary: "Bir ölçüm cihazı üreticisi iki fabrikada izinleri ve vardiyaları birlikte planlıyor."
+    body: |
+      ### Başlangıç
+      İki fabrika vardiyaları ayrı ayrı planlıyordu. Darboğazlar çoğu zaman bir gün önce fark ediliyordu.
+
+      ### Yaklaşım
+      40 vardiya sorumlusu eğitim aldı. Şimdi iki fabrika aynı panelde çalışıyor.
+    sections:
+      - id: "ergebnisse"
+        layout: "stats"
+        heading: "Sonuçlar"
+        items:
+          - value: "-%45"
+            title: "son dakika vardiya değişikliği"
+          - value: "2"
+            title: "fabrika tek panelde"
+          - value: "40"
+            title: "eğitim alan vardiya sorumlusu"
+      - id: "stimme"
+        layout: "quotes"
+        heading: "Müşterinin sözü"
+        items:
+          - text: "Darboğazları artık bir hafta önce görüyoruz."
+            title: "K. Yıldız"
+            role: "Fabrika müdürü, Atlas Ölçüm A.Ş."

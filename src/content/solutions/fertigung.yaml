@@ -1,0 +1,79 @@
+id: "fertigung"
+type: "solution"
+owner: "product-owner"
+order: 3
+kind: "industry"
+product_ids:
+  - "platform"
+  - "hrms-tr"
+service_ids:
+  - "einfuehrung"
+  - "schulung"
+demo: true
+translations:
+  de-DE:
+    status: "published"
+    slug: "produktion"
+    title: "Produktion"
+    summary: "Schichtbetrieb, Urlaubsplanung und Freigaben für produzierende Unternehmen."
+    body: |
+      ### Für wen?
+      Für Werke mit Schichtbetrieb und vielen Mitarbeitenden ohne festen Arbeitsplatz am Computer.
+
+      ### Das Problem
+      Urlaub und Schichten werden auf Papier geplant. Engpässe fallen erst auf, wenn es zu spät ist.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Der Ansatz"
+        items:
+          - title: "Smartphone zuerst"
+            text: "Mitarbeitende stellen Anträge auf dem eigenen Smartphone."
+          - title: "Freigabe nach Schicht"
+            text: "Schichtleitungen sehen Engpässe, bevor sie freigeben."
+          - title: "Übersicht"
+            text: "Die Werksleitung sieht alle Abwesenheiten auf einen Blick."
+  en-GB:
+    status: "published"
+    slug: "manufacturing"
+    title: "Manufacturing"
+    summary: "Shift work, leave planning and approvals for manufacturing companies."
+    body: |
+      ### Who is it for?
+      For plants with shift work and many employees without a desk computer.
+
+      ### The problem
+      Leave and shifts are planned on paper. Bottlenecks show up only when it is too late.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "The approach"
+        items:
+          - title: "Phones first"
+            text: "Employees submit requests on their own phone."
+          - title: "Approval by shift"
+            text: "Shift leads see bottlenecks before they approve."
+          - title: "Overview"
+            text: "Plant management sees every absence at a glance."
+  tr-TR:
+    status: "published"
+    slug: "uretim"
+    title: "Üretim"
+    summary: "Üretim şirketleri için vardiya, izin planlama ve onaylar."
+    body: |
+      ### Kimler için?
+      Vardiyalı çalışan ve çalışanlarının çoğu bilgisayar başında olmayan fabrikalar için.
+
+      ### Sorun
+      İzinler ve vardiyalar kâğıtta planlanır. Darboğazlar ancak iş işten geçince fark edilir.
+    sections:
+      - id: "ansatz"
+        layout: "steps"
+        heading: "Yaklaşım"
+        items:
+          - title: "Önce telefon"
+            text: "Çalışanlar taleplerini kendi telefonlarından açar."
+          - title: "Vardiyaya göre onay"
+            text: "Vardiya sorumluları onaydan önce darboğazları görür."
+          - title: "Genel bakış"
+            text: "Fabrika yönetimi bütün izinleri tek bakışta görür."

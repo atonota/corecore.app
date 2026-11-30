@@ -1,0 +1,66 @@
+id: "data-kvkk"
+type: "resource"
+owner: "marketing"
+order: 3
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "ihre-daten-und-kvkk"
+    title: "Ihre Daten und das KVKK"
+    summary: "Wo Ihre Daten liegen, wie sie getrennt werden und was das türkische Datenschutzgesetz verlangt."
+    body: |
+      KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. {{PRODUCT_NAME}} wird danach gestaltet.
+
+      ### Wo die Daten liegen
+      Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland. Das KVKK-Programm regelt diese Übermittlung.
+
+      ### Wie die Daten getrennt sind
+      Jedes Unternehmen hat eine eigene Umgebung und eine eigene Datenbank.
+
+      ### Was das Programm umfasst
+      - Ein Vertrag zur Datenverarbeitung mit jedem Kunden
+      - Die Eintragung bei VERBİS
+      - Ein Verzeichnis aller Datenempfänger im Ausland
+      - Ein Plan für die ersten 72 Stunden nach einer Datenpanne
+  en-GB:
+    status: "published"
+    slug: "your-data-and-kvkk"
+    title: "Your data and KVKK"
+    summary: "Where your data lives, how it is kept apart and what the Turkish data protection law requires."
+    body: |
+      KVKK is the Turkish law on the protection of personal data. {{PRODUCT_NAME}} is designed around it.
+
+      ### Where the data lives
+      Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this is a transfer abroad. The KVKK programme governs this transfer.
+
+      ### How the data is kept apart
+      Each company has its own site and its own database.
+
+      ### What the programme covers
+      - A data processing agreement with every customer
+      - Registration with VERBİS
+      - An inventory of every recipient abroad
+      - A plan for the first 72 hours after a data breach
+  tr-TR:
+    status: "published"
+    slug: "verileriniz-ve-kvkk"
+    title: "Verileriniz ve KVKK"
+    summary: "Verileriniz nerede durur, nasıl ayrılır ve KVKK ne ister?"
+    body: |
+      KVKK, Kişisel Verilerin Korunması Kanunudur. {{PRODUCT_NAME}} bu kanuna göre tasarlanır.
+
+      ### Veriler nerede durur?
+      Platform verileri Almanya ve Finlandiya'daki Hetzner sunucularında tutulur. KVKK'ya göre bu, yurt dışına veri aktarımıdır. KVKK programı bu aktarımı düzenler.
+
+      ### Veriler nasıl ayrılır?
+      Her şirketin kendi sitesi ve kendi veritabanı vardır.
+
+      ### Program neleri kapsar?
+      - Her müşteriyle bir veri işleme sözleşmesi
+      - VERBİS kaydı
+      - Yurt dışındaki bütün alıcıların listesi
+      - Bir veri ihlalinde ilk 72 saatte yapılacak işlerin planı

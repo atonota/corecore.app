@@ -1,0 +1,81 @@
+id: crm
+type: product
+owner: product-owner
+order: 3
+stage: planned
+translations:
+  de-DE:
+    status: published
+    slug: crm
+    title: CRM
+    summary: Kunden, Kontakte und Verkaufschancen im selben Panel. Geplant für Phase P5.
+    body: |
+      CRM steht für Kundenbeziehungsmanagement. Die Anwendung ist für Phase P5 geplant. Diese Phase beginnt, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Geplante Funktionen
+        items:
+          - title: Verkaufschancen
+            icon: funnel
+            status: planned
+            text: Verfolgen Sie jede Chance vom ersten Kontakt bis zum Abschluss.
+          - title: Angebote
+            icon: log
+            status: planned
+            text: Erstellen Sie Angebote direkt aus der Verkaufschance.
+          - title: Aufgaben und Termine
+            icon: signpost
+            status: planned
+            text: Der KI-Assistent schlägt Folgeaufgaben vor. Sie geben sie frei.
+  en-GB:
+    status: published
+    slug: crm
+    title: CRM
+    summary: Customers, contacts and sales opportunities in the same panel. Planned for phase P5.
+    body: |
+      CRM stands for customer relationship management. The application is planned for phase P5. That phase starts once the first application and the commercial layer are finished.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Planned capabilities
+        items:
+          - title: Opportunities
+            icon: funnel
+            status: planned
+            text: Follow every opportunity from first contact to signed deal.
+          - title: Quotes
+            icon: log
+            status: planned
+            text: Create quotes straight from the opportunity.
+          - title: Tasks and meetings
+            icon: signpost
+            status: planned
+            text: The AI assistant proposes follow-up tasks. You approve them.
+  tr-TR:
+    status: published
+    slug: crm
+    title: CRM
+    summary: Müşteriler, kişiler ve satış fırsatları aynı panelde. P5 aşamasında planlandı.
+    body: |
+      CRM, müşteri ilişkileri yönetimi demektir. Uygulama P5 aşamasında planlandı. Bu aşama, ilk uygulama ve ticari katman bitince başlar.
+    sections:
+      - id: funktionen
+        layout: cards
+        demo: true
+        heading: Planlanan özellikler
+        items:
+          - title: Satış fırsatları
+            icon: funnel
+            status: planned
+            text: Her fırsatı ilk görüşmeden satışa kadar izleyin.
+          - title: Teklifler
+            icon: log
+            status: planned
+            text: Teklifleri doğrudan fırsat kaydından hazırlayın.
+          - title: Görevler ve toplantılar
+            icon: signpost
+            status: planned
+            text: AI asistanı sonraki görevleri önerir. Siz onaylarsınız.

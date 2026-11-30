@@ -1,0 +1,37 @@
+id: "betreuung"
+type: "service"
+owner: "services-team"
+order: 3
+demo: true
+stage: "planned"
+product_ids:
+  - "platform"
+  - "hrms-tr"
+translations:
+  de-DE:
+    status: "published"
+    slug: "betreuung-und-wartung"
+    title: "Betreuung und Wartung"
+    summary: "Wir halten Ihre Umgebung aktuell, überwachen den Betrieb und helfen bei Fragen."
+    body: |
+      Mit der Betreuung kümmern wir uns um Updates, Sicherungen und Überwachung. Sie erhalten jeden Monat einen kurzen Bericht.
+
+      Die gesetzlichen Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr für Sie.
+  en-GB:
+    status: "published"
+    slug: "managed-support"
+    title: "Managed support"
+    summary: "We keep your environment up to date, monitor operation and help with questions."
+    body: |
+      With managed support we take care of updates, backups and monitoring. You receive a short report every month.
+
+      We update the statutory values in {{FIRST_APP_NAME}} for you every year.
+  tr-TR:
+    status: "published"
+    slug: "bakim-ve-destek"
+    title: "Bakım ve destek"
+    summary: "Ortamınızı güncel tutarız, çalışmasını izleriz ve sorularınıza yardım ederiz."
+    body: |
+      Bakım hizmetiyle güncellemeleri, yedekleri ve izlemeyi biz üstleniriz. Her ay kısa bir rapor alırsınız.
+
+      {{FIRST_APP_NAME}} içindeki mevzuat değerlerini her yıl sizin için güncelleriz.

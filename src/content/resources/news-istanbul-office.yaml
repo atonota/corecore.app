@@ -1,0 +1,31 @@
+id: "news-istanbul-office"
+type: "resource"
+owner: "marketing"
+order: 2
+kind: "news"
+demo: true
+date: "2026-11-18"
+product_ids: []
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "neues-buero-in-istanbul"
+    title: "Neues Büro in İstanbul"
+    summary: "Das Team wächst. Ein zweites Büro unterstützt Kunden in der Türkei."
+    body: |
+      Unser neues Büro in İstanbul bringt Support und Einführung näher an unsere Kunden in der Türkei.
+  en-GB:
+    status: "published"
+    slug: "new-office-in-istanbul"
+    title: "New office in İstanbul"
+    summary: "The team is growing. A second office supports customers in Türkiye."
+    body: |
+      Our new office in İstanbul brings support and implementation closer to our customers in Türkiye.
+  tr-TR:
+    status: "published"
+    slug: "istanbulda-yeni-ofis"
+    title: "İstanbul'da yeni ofis"
+    summary: "Ekip büyüyor. İkinci ofis Türkiye'deki müşterilere destek veriyor."
+    body: |
+      İstanbul'daki yeni ofisimiz, destek ve kurulum hizmetlerini Türkiye'deki müşterilerimize yaklaştırıyor.

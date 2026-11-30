@@ -1,0 +1,87 @@
+id: privacy
+type: page
+owner: legal
+legal: true
+written: "2026-11-30"
+translations:
+  de-DE:
+    status: published
+    title: Datenschutzhinweis
+    summary: Welche Daten diese Website verarbeitet. Sie setzt keine Cookies und verfolgt keine Besucher.
+    body: |
+      Dieser Hinweis gilt nur für diese Website. Für das Produkt {{PRODUCT_NAME}} erscheint ein eigener Hinweis.
+
+      ### Welche Daten erhebt diese Website?
+      - Die Website setzt keine Cookies.
+      - Sie nutzt keine Besucherzählung und keine Analysewerkzeuge.
+      - Sie zeigt keine Werbung.
+      - Sie lädt keine Skripte anderer Unternehmen.
+
+      ### Formulare
+      Wenn Sie ein Formular absenden, nutzen wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. Wir löschen sie, wenn sie dafür nicht mehr nötig sind.
+
+      ### Schriften
+      Die Schriften liegen auf dieser Website. Ihr Browser verbindet sich dafür mit keinem anderen Unternehmen.
+
+      ### Design-Auswahl
+      Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl. Die Information wird nicht an uns gesendet. Sie löschen sie, indem Sie die Website-Daten Ihres Browsers löschen.
+
+      ### Hosting
+      Die Website wird über GitHub Pages ausgeliefert. GitHub kann dabei Ihre IP-Adresse zu Sicherheitszwecken protokollieren. Einzelheiten stehen im [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
+
+      ### Verantwortlicher
+      Die Angaben zum Verantwortlichen stehen im [Impressum](page:impressum).
+  en-GB:
+    status: published
+    title: Privacy notice
+    summary: Which data this website processes. It sets no cookies and does not track visitors.
+    body: |
+      This notice covers this website only. The {{PRODUCT_NAME}} product will have its own notice.
+
+      ### What data does this website collect?
+      - The website sets no cookies.
+      - It uses no visitor counters and no analytics tools.
+      - It shows no advertising.
+      - It loads no scripts from other companies.
+
+      ### Forms
+      If you send a form, we use your details only to answer your enquiry. We delete them when they are no longer needed for that.
+
+      ### Fonts
+      The fonts are stored on this website. Your browser does not connect to another company for them.
+
+      ### Theme choice
+      If you choose a light or dark theme, your browser stores the choice. It is not sent to us. You can remove it by clearing your browser's site data.
+
+      ### Hosting
+      The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub's privacy statement]({{GITHUB_PRIVACY_URL}}).
+
+      ### Controller
+      Details of the controller are in the [imprint](page:impressum).
+  tr-TR:
+    status: published
+    title: Gizlilik bildirimi
+    summary: Bu site hangi verileri işler? Site çerez kullanmaz ve ziyaretçileri izlemez.
+    body: |
+      Bu metin yalnız bu siteyi anlatır. {{PRODUCT_NAME}} ürünü için ayrı bir gizlilik metni yayımlanacak.
+
+      ### Bu site hangi bilgileri toplar?
+      - Site çerez kullanmaz.
+      - Site ziyaretçi sayacı ya da analiz aracı kullanmaz.
+      - Site reklam göstermez.
+      - Site başka şirketlerin betiklerini yüklemez.
+
+      ### Formlar
+      Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bu iş bitince bilgileri sileriz.
+
+      ### Yazı tipleri
+      Sitedeki yazı tipleri bu sitenin kendi dosyalarıdır. Tarayıcınız yazı tipi için başka bir şirkete bağlanmaz.
+
+      ### Tema seçimi
+      Açık ya da koyu temayı seçerseniz seçiminiz tarayıcınızda saklanır. Bu bilgi bize gönderilmez. Seçimi silmek için tarayıcınızın site verilerini temizleyebilirsiniz.
+
+      ### Siteyi barındıran hizmet
+      Bu site GitHub Pages üzerinde yayımlanır. GitHub, siteyi sunarken IP adresinizi güvenlik için kaydedebilir. Ayrıntılar için [GitHub gizlilik bildirimini]({{GITHUB_PRIVACY_URL}}) okuyun.
+
+      ### Veri sorumlusu
+      Veri sorumlusunun bilgileri [künyede](page:impressum) yer alır.
