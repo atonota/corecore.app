@@ -1,7 +1,38 @@
 import type { Page } from '@playwright/test';
-import { ALL_PAGES } from '../src/data/pages.mjs';
+import { buildModel } from '../src/lib/model.mjs';
+import { readContent } from '../scripts/content-data.mjs';
+import { LOCALES } from '../src/data/registry.mjs';
 
-export const PAGES: { path: string; title: string }[] = ALL_PAGES;
+/** The same model the site is built from. */
+export const model = buildModel(readContent().collections);
+
+export type TestPage = { key: string; id: string; type: string; locale: string; url: string; system: boolean };
+
+/** Every published page in every locale (url is relative to the site base, without a trailing slash). */
+export const PAGES: TestPage[] = model.routes.map((r: any) => ({ key: r.key, id: r.id, type: r.type, locale: r.locale, url: r.url, system: !!r.system }));
+
+/** One page per template and locale, for the deeper checks (all widths, menus, 200% text). */
+const TEMPLATE_KEYS = [
+  'page:home',
+  'page:products',
+  'page:resources',
+  'page:company',
+  'page:trust',
+  'page:support',
+  'page:contact',
+  'page:privacy',
+  'page:site_map',
+  'page:careers',
+  'product:platform',
+  'solution:leave-approval',
+  'customer_story:nordlicht',
+  'resource:ai-approval',
+  'news_item:news-istanbul-office',
+  'job:frontend',
+];
+export const TEMPLATE_PAGES = PAGES.filter((p) => TEMPLATE_KEYS.includes(p.key));
+export const GERMAN_PAGES = PAGES.filter((p) => p.locale === 'de-DE');
+export const LOCALE_CODES: string[] = LOCALES.map((l: any) => l.code);
 
 /** Acceptance viewports, smallest first (owner's order). */
 export const VIEWPORTS = [
@@ -22,12 +53,14 @@ export const SHORT_VIEWPORTS = [
   { name: '667x375', width: 667, height: 375 },
 ];
 
-/** Navigate to a page path relative to the site base and wait for fonts. */
-export async function open(page: Page, path: string) {
-  const response = await page.goto(path || './');
+/** Navigate to a page url relative to the site base and wait for fonts. */
+export async function open(page: Page, url: string) {
+  const response = await page.goto(url || './');
   await page.evaluate(() => document.fonts.ready.then(() => true));
   return response;
 }
+
+export const frame = (page: Page) => page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(true)))));
 
 /** Horizontal overflow of the whole page in CSS px (0 when none). */
 export async function pageOverflow(page: Page) {
@@ -47,13 +80,11 @@ export async function smallText(page: Page, minPx: number) {
       const text = node.textContent?.trim();
       if (!text) continue;
       const el = node.parentElement;
-      if (!el) continue;
+      if (!el || el.closest('[hidden]')) continue;
       const style = getComputedStyle(el);
       if (style.visibility === 'hidden' || style.display === 'none') continue;
       const rect = el.getBoundingClientRect();
-      if (rect.width === 0 || rect.height === 0) continue;
-      // Skip visually hidden helper text (clip-path / 1px boxes).
-      if (rect.width <= 1 && rect.height <= 1) continue;
+      if (rect.width <= 1 || rect.height <= 1) continue;
       const size = parseFloat(style.fontSize);
       if (size < min - 0.01) bad.push(`${el.tagName.toLowerCase()} ${size}px: ${text.slice(0, 40)}`);
     }
@@ -61,15 +92,26 @@ export async function smallText(page: Page, minPx: number) {
   }, minPx);
 }
 
-/**
- * Pairs of standalone controls and headings whose boxes overlap.
- * Nested elements are ignored; only leaf items are compared.
- */
+/** Elements whose content is wider than their box (clipped or spilling text). Table scroll boxes are exempt. */
+export async function spilled(page: Page) {
+  return page.evaluate(() =>
+    Array.from(document.querySelectorAll<HTMLElement>('body *'))
+      .filter((el) => {
+        if (el.closest('.table-wrap, svg, [hidden], .visually-hidden')) return false;
+        const s = getComputedStyle(el);
+        if (s.display === 'inline' || s.display === 'none' || el.clientWidth === 0) return false;
+        return el.scrollWidth > el.clientWidth + 1;
+      })
+      .map((el) => `${el.tagName.toLowerCase()}.${el.className} ${el.scrollWidth}>${el.clientWidth}: ${(el.textContent || '').trim().slice(0, 30)}`),
+  );
+}
+
+/** Pairs of standalone controls and headings whose boxes overlap. Nested elements are ignored. */
 export async function overlaps(page: Page) {
   return page.evaluate(() => {
     const items = Array.from(
       document.querySelectorAll<HTMLElement>(
-        'header a, header button, main h1, main h2, main h3, main .btn, main summary, footer a',
+        'header a, header button, main h1, main h2, main h3, main .btn, main summary, main input, main textarea, footer a',
       ),
     ).filter((el) => {
       const r = el.getBoundingClientRect();
@@ -82,6 +124,8 @@ export async function overlaps(page: Page) {
         const a = items[i];
         const b = items[j];
         if (a.contains(b) || b.contains(a)) continue;
+        // A label wraps its own input.
+        if (a.closest('label') && a.closest('label') === b.closest('label')) continue;
         const ra = a.getBoundingClientRect();
         const rb = b.getBoundingClientRect();
         const x = Math.min(ra.right, rb.right) - Math.max(ra.left, rb.left);

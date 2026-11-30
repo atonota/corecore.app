@@ -1,11 +1,13 @@
 import { test, expect, type Page } from '@playwright/test';
-import { PAGES, open } from './helpers';
+import { TEMPLATE_PAGES, open } from './helpers';
 
 /** Style snapshot of the focused element: outline, borders, shadow and underline. */
 async function focusStyle(page: Page) {
   return page.evaluate(() => {
-    const el = document.activeElement as HTMLElement | null;
-    if (!el || el === document.body) return null;
+    const active = document.activeElement as HTMLElement | null;
+    if (!active || active === document.body) return null;
+    // Radio buttons and checkboxes show the indicator on their whole choice row.
+    const el = (active.matches('input[type="radio"], input[type="checkbox"]') && active.closest<HTMLElement>('.choice')) || active;
     const s = getComputedStyle(el);
     return {
       tag: el.tagName.toLowerCase(),
@@ -18,6 +20,7 @@ async function focusStyle(page: Page) {
       borders: [s.borderTopWidth, s.borderRightWidth, s.borderBottomWidth, s.borderLeftWidth].join(' '),
       decoThickness: s.textDecorationThickness,
       decoLine: s.textDecorationLine,
+      bottomRadius: parseFloat(s.borderBottomLeftRadius) + parseFloat(s.borderBottomRightRadius),
       matchesFocusVisible: el.matches(':focus-visible'),
     };
   });
@@ -42,7 +45,7 @@ function hasIndicator(style: NonNullable<Awaited<ReturnType<typeof focusStyle>>>
 }
 
 test.describe('focus mode', () => {
-  for (const path of ['', 'sss/', 'fiyatlandirma/']) {
+  for (const path of ['de', 'en-gb/support', 'tr/urunler/platform']) {
     test(`Tab turns focus mode on, single non-enclosing indicator on /${path}`, async ({ page, browserName }) => {
       await page.setViewportSize({ width: 1366, height: 900 });
       await open(page, path);
@@ -60,6 +63,8 @@ test.describe('focus mode', () => {
         expect(style!.outlineStyle === 'none' || style!.outlineWidth === 0, `outline on ${key}`).toBe(true);
         expect(hasRing(style!.boxShadow), `ring on ${key}: ${style!.boxShadow}`).toBe(false);
         expect(hasIndicator(style!), `no indicator on ${key}`).toBe(true);
+        // The bar is a straight line: the corners it touches carry no radius.
+        if (/inset/.test(style!.boxShadow)) expect(style!.bottomRadius, `rounded bar on ${key}`).toBe(0);
         await page.keyboard.press(tabKey);
       }
       expect(seen.size).toBeGreaterThan(10);
@@ -75,13 +80,15 @@ test.describe('focus mode', () => {
   }
 
   test('focused control keeps its borders (no frame added)', async ({ page, browserName }) => {
-    await open(page, '');
+    await open(page, 'de/kontakt');
     const tabKey = browserName === 'webkit' ? 'Alt+Tab' : 'Tab';
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 25; i++) {
       await page.keyboard.press(tabKey);
       const focused = await focusStyle(page);
+      if (!focused) continue;
       const blurred = await page.evaluate(() => {
-        const el = document.activeElement as HTMLElement;
+        const active = document.activeElement as HTMLElement;
+        const el = (active.matches('input[type="radio"], input[type="checkbox"]') && active.closest<HTMLElement>('.choice')) || active;
         const clone = el.cloneNode(true) as HTMLElement;
         clone.removeAttribute('id');
         el.parentElement!.appendChild(clone);
@@ -94,8 +101,48 @@ test.describe('focus mode', () => {
     }
   });
 
+  test('Shift+Tab alone turns focus mode on', async ({ page, browserName }) => {
+    await open(page, 'de/trust-center');
+    await page.locator('footer a').last().focus();
+    await expect(page.locator('html')).not.toHaveAttribute('data-kbd', /.*/);
+    await page.keyboard.press(browserName === 'webkit' ? 'Alt+Shift+Tab' : 'Shift+Tab');
+    await expect(page.locator('html')).toHaveAttribute('data-kbd', '');
+    const style = await focusStyle(page);
+    expect(hasIndicator(style!)).toBe(true);
+    expect(hasRing(style!.boxShadow)).toBe(false);
+  });
+
+  test('forced colours: focus mode shows the CanvasText outline only', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'forced-colors emulation is available in Chromium only');
+    await page.emulateMedia({ forcedColors: 'active' });
+    await open(page, 'de');
+    // Before Tab: a focused control has no outline.
+    await page.locator('#theme-button').focus();
+    const before = await focusStyle(page);
+    expect(before!.outlineStyle === 'none' || before!.outlineWidth === 0).toBe(true);
+    await page.keyboard.press('Tab');
+    await expect(page.locator('html')).toHaveAttribute('data-kbd', '');
+    const after = await focusStyle(page);
+    expect(after!.outlineStyle).toBe('solid');
+    expect(after!.outlineWidth).toBe(2);
+  });
+
+  test('a touch turns focus mode off @touch', async ({ page }) => {
+    await open(page, 'de');
+    // touchstart on its own (no pointer event) turns the mode off.
+    await page.keyboard.press('Tab');
+    await expect(page.locator('html')).toHaveAttribute('data-kbd', '');
+    await page.evaluate(() => document.body.dispatchEvent(new TouchEvent('touchstart', { bubbles: true })));
+    await expect(page.locator('html')).not.toHaveAttribute('data-kbd', /.*/);
+    // A real tap does the same.
+    await page.keyboard.press('Tab');
+    await expect(page.locator('html')).toHaveAttribute('data-kbd', '');
+    await page.locator('main h1').tap();
+    await expect(page.locator('html')).not.toHaveAttribute('data-kbd', /.*/);
+  });
+
   test('arrow keys and typing do not turn focus mode on', async ({ page }) => {
-    await open(page, '');
+    await open(page, 'de');
     await page.keyboard.press('ArrowDown');
     await page.keyboard.press('a');
     await page.keyboard.press('Escape');
@@ -104,13 +151,13 @@ test.describe('focus mode', () => {
 
   test('skip link is first, visible on focus and moves to main', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await open(page, 'ozellikler/');
+    await open(page, 'en-gb/products');
     const tabKey = browserName === 'webkit' ? 'Alt+Tab' : 'Tab';
     await page.keyboard.press(tabKey);
     const skip = page.locator('a.skip-link');
     await expect(skip).toBeFocused();
-    const box = await skip.boundingBox();
-    expect(box && box.height >= 44 && box.y >= 0).toBe(true);
+    await expect.poll(async () => (await skip.boundingBox())?.y ?? -1).toBeGreaterThanOrEqual(0);
+    expect((await skip.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     await page.keyboard.press('Enter');
     await expect(page.locator('main#main')).toBeFocused();
     await page.keyboard.press(tabKey);
@@ -119,58 +166,107 @@ test.describe('focus mode', () => {
   });
 });
 
-test.describe('mobile menu', () => {
+test.describe('mobile menu and sub-lists', () => {
   test.beforeEach(async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
   });
 
   for (const key of ['Enter', 'Space']) {
-    test(`${key} opens, Escape closes and returns focus`, async ({ page }) => {
-      await open(page, '');
+    test(`${key} opens the menu and a sub-list; Escape closes them and returns focus`, async ({ page }) => {
+      await open(page, 'de');
       const button = page.locator('#menu-button');
-      const nav = page.locator('#site-nav');
-      await expect(button).toBeVisible();
+      const menu = page.locator('#site-menu');
       await expect(button).toHaveAttribute('aria-expanded', 'false');
-      await expect(nav).toBeHidden();
+      await expect(menu).toBeHidden();
       await button.focus();
       await page.keyboard.press(key === 'Space' ? ' ' : 'Enter');
       // State changes at once, before any animation finishes.
       expect(await button.getAttribute('aria-expanded')).toBe('true');
-      await expect(nav).toBeVisible();
-      // Move into the menu, then Escape.
-      await page.keyboard.press('Tab');
-      expect(await page.evaluate(() => !!document.activeElement?.closest('#site-nav'))).toBe(true);
+      await expect(menu).toBeVisible();
+      const toggle = menu.locator('.sub-toggle').first();
+      await toggle.focus();
+      await page.keyboard.press(key === 'Space' ? ' ' : 'Enter');
+      expect(await toggle.getAttribute('aria-expanded')).toBe('true');
+      const list = page.locator(`#${await toggle.getAttribute('aria-controls')}`);
+      await expect(list).toBeVisible();
+      await list.locator('a').first().focus();
+      // First Escape closes the sub-list and returns focus to its button.
+      await page.keyboard.press('Escape');
+      expect(await toggle.getAttribute('aria-expanded')).toBe('false');
+      await expect(toggle).toBeFocused();
+      await expect(list).toBeHidden();
+      // Second Escape closes the menu and returns focus to the menu button.
       await page.keyboard.press('Escape');
       expect(await button.getAttribute('aria-expanded')).toBe('false');
       await expect(button).toBeFocused();
-      await expect(nav).toBeHidden();
+      await expect(menu).toBeHidden();
     });
   }
 
   test('menu marks the current page and links work', async ({ page }) => {
-    await open(page, 'kurumsal/');
+    await open(page, 'en-gb/solutions');
     await page.locator('#menu-button').click();
-    const current = page.locator('#site-nav a[aria-current="page"]');
-    await expect(current).toHaveText('Kurumsal');
-    await page.locator('#site-nav a', { hasText: 'SSS' }).click();
-    await expect(page).toHaveURL(/\/sss\/$/);
+    await expect(page.locator('#site-menu a[aria-current="page"]')).toHaveText('Solutions');
+    await page.locator('#site-menu .sub-toggle').first().click();
+    await page.locator('#site-menu a', { hasText: 'Products' }).first().click();
+    await expect(page).toHaveURL(/\/en-gb\/products$/);
     await expect(page.locator('#menu-button')).toHaveAttribute('aria-expanded', 'false');
   });
 
-  test('desktop shows navigation without the menu button', async ({ page }) => {
+  test('language selector goes to the same page in the other language', async ({ page }) => {
+    await open(page, 'de/produkte/plattform');
+    await page.locator('#menu-button').click();
+    await page.locator('.lang-item .sub-toggle').click();
+    await page.locator('#sub-language a[hreflang="tr-TR"]').click();
+    await expect(page).toHaveURL(/\/tr\/urunler\/platform$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'tr-TR');
+  });
+});
+
+test.describe('desktop dropdowns', () => {
+  test.beforeEach(async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await open(page, '');
-    await expect(page.locator('#menu-button')).toBeHidden();
-    await expect(page.locator('#site-nav')).toBeVisible();
+  });
+
+  for (const key of ['Enter', 'Space']) {
+    test(`${key} opens a dropdown, Escape closes it and returns focus`, async ({ page }) => {
+      await open(page, 'de');
+      await expect(page.locator('#menu-button')).toBeHidden();
+      const toggle = page.locator('#site-menu .sub-toggle').first();
+      await toggle.focus();
+      await page.keyboard.press(key === 'Space' ? ' ' : 'Enter');
+      expect(await toggle.getAttribute('aria-expanded')).toBe('true');
+      const list = page.locator(`#${await toggle.getAttribute('aria-controls')}`);
+      await expect(list).toBeVisible();
+      await page.keyboard.press('Tab');
+      expect(await page.evaluate(() => !!document.activeElement?.closest('.sub-list'))).toBe(true);
+      await page.keyboard.press('Escape');
+      expect(await toggle.getAttribute('aria-expanded')).toBe('false');
+      await expect(toggle).toBeFocused();
+      await expect(list).toBeHidden();
+    });
+  }
+
+  test('only one dropdown is open; a click outside or focus leaving closes it', async ({ page }) => {
+    await open(page, 'en-gb');
+    const toggles = page.locator('#site-menu .sub-toggle');
+    await toggles.nth(0).click();
+    await toggles.nth(1).click();
+    await expect(toggles.nth(0)).toHaveAttribute('aria-expanded', 'false');
+    await expect(toggles.nth(1)).toHaveAttribute('aria-expanded', 'true');
+    await page.mouse.click(600, 600);
+    await expect(toggles.nth(1)).toHaveAttribute('aria-expanded', 'false');
+    await toggles.nth(1).click();
+    await page.locator('.header-cta').focus();
+    await expect(toggles.nth(1)).toHaveAttribute('aria-expanded', 'false');
   });
 });
 
 test.describe('FAQ disclosures', () => {
   test('summary opens and closes with Enter and Space', async ({ page }) => {
-    await open(page, 'sss/');
+    await open(page, 'de/support');
     const first = page.locator('main details').first();
-    const summary = first.locator('summary');
-    await summary.focus();
+    await first.locator('summary').focus();
     await page.keyboard.press('Enter');
     await expect(first).toHaveJSProperty('open', true);
     await page.keyboard.press(' ');
@@ -179,26 +275,45 @@ test.describe('FAQ disclosures', () => {
 });
 
 test.describe('theme button', () => {
-  test('cycles auto, light, dark and names the next state', async ({ page }) => {
-    await open(page, '');
+  test('cycles auto, light, dark and names the next state in the page language', async ({ page }) => {
+    await open(page, 'en-gb');
     const button = page.locator('#theme-button');
-    await expect(button).toHaveAttribute('aria-label', /Açık temaya geç/);
+    await expect(button).toHaveAttribute('aria-label', 'Switch to the light theme');
     await button.click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-    await expect(button).toHaveAttribute('aria-label', /Koyu temaya geç/);
+    await expect(button).toHaveAttribute('aria-label', 'Switch to the dark theme');
     await button.click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAttribute('aria-label', /Sistem temasına geç/);
-    await page.reload();
+    await expect(button).toHaveAttribute('aria-label', 'Switch to the system theme');
+    await page.goto('de');
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(button).toHaveAttribute('aria-label', 'Zum Systemdesign wechseln');
     await button.click();
     await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
   });
 
+  test('works when browser storage is blocked', async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => {
+      Object.defineProperty(window, 'localStorage', {
+        get() {
+          throw new DOMException('blocked', 'SecurityError');
+        },
+        configurable: true,
+      });
+    });
+    await open(page, 'tr');
+    await page.locator('#theme-button').click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    expect(errors).toEqual([]);
+  });
+
   test('dark theme changes the page background', async ({ page }) => {
-    await open(page, '');
+    await open(page, 'de');
     const light = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     await page.emulateMedia({ colorScheme: 'dark' });
+    await page.waitForFunction(() => document.getAnimations().length === 0);
     const dark = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     expect(dark).not.toBe(light);
   });
@@ -208,13 +323,11 @@ test.describe('theme button', () => {
 async function smallTargets(page: Page, min: number) {
   return page.evaluate((minSize) => {
     const bad: string[] = [];
-    for (const el of Array.from(document.querySelectorAll<HTMLElement>('a[href], button, summary'))) {
-      if (el.closest('p, td, dd, figcaption')) continue;
-      // Inline text link: shares its line box with other text in the same parent.
-      const parentText = el.parentElement?.textContent?.trim() ?? '';
-      if (getComputedStyle(el).display === 'inline' && parentText !== (el.textContent ?? '').trim()) continue;
-      if (el.classList.contains('skip-link')) continue;
+    for (const el of Array.from(document.querySelectorAll<HTMLElement>('a[href], button, summary, input, textarea, label.choice'))) {
+      if (el.closest('p, td, dd, li.card p, .prose li, .faq-answer, figcaption')) continue;
       const s = getComputedStyle(el);
+      if (s.display === 'inline' && (el.parentElement?.textContent?.trim() ?? '') !== (el.textContent ?? '').trim()) continue;
+      if (el.classList.contains('skip-link') || (el as HTMLInputElement).type === 'radio' || (el as HTMLInputElement).type === 'checkbox') continue;
       if (s.visibility === 'hidden' || el.closest('[hidden]')) continue;
       const r = el.getBoundingClientRect();
       if (r.width === 0 && r.height === 0) continue;
@@ -227,38 +340,41 @@ async function smallTargets(page: Page, min: number) {
 }
 
 test.describe('touch targets', () => {
-  for (const p of PAGES) {
-    test(`standalone controls >= 44px on /${p.path}`, async ({ page }) => {
+  for (const p of TEMPLATE_PAGES) {
+    test(`standalone controls >= 44px on /${p.url}`, async ({ page }) => {
       for (const width of [320, 1366]) {
         await page.setViewportSize({ width, height: 900 });
-        await open(page, p.path);
-        if (width === 320) await page.locator('#menu-button').click();
+        await open(page, p.url);
+        if (width === 320) {
+          await page.locator('#menu-button').click();
+          for (const toggle of await page.locator('#site-menu .sub-toggle').all()) await toggle.click();
+        }
         expect(await smallTargets(page, 44), `width ${width}`).toEqual([]);
       }
     });
   }
 
-  for (const path of ['', 'sss/', 'ozellikler/']) {
-    test(`coarse pointer controls >= 48px on /${path} @touch`, async ({ page }) => {
-      await open(page, path);
+  for (const url of ['de', 'de/support', 'tr/iletisim']) {
+    test(`coarse pointer controls >= 48px on /${url} @touch`, async ({ page }) => {
+      await open(page, url);
       await page.locator('#menu-button').tap();
       expect(await smallTargets(page, 48)).toEqual([]);
     });
   }
 
   test('menu opens with a tap @touch', async ({ page }) => {
-    await open(page, '');
+    await open(page, 'de');
     await page.locator('#menu-button').tap();
-    await expect(page.locator('#site-nav')).toBeVisible();
+    await expect(page.locator('#site-menu')).toBeVisible();
     await page.locator('#menu-button').tap();
-    await expect(page.locator('#site-nav')).toBeHidden();
+    await expect(page.locator('#site-menu')).toBeHidden();
   });
 });
 
 test('reduced motion: no transition or animation longer than 1ms', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  for (const path of ['', 'sss/']) {
-    await open(page, path);
+  for (const url of ['de', 'en-gb/support']) {
+    await open(page, url);
     const slow = await page.evaluate(() => {
       const toMs = (v: string) => v.split(',').map((t) => (t.trim().endsWith('ms') ? parseFloat(t) : parseFloat(t) * 1000));
       return Array.from(document.querySelectorAll('*'))
@@ -273,12 +389,12 @@ test('reduced motion: no transition or animation longer than 1ms', async ({ page
 });
 
 test('motion uses the shared easing and positive durations', async ({ page }) => {
-  await open(page, '');
+  await open(page, 'de');
   const bad = await page.evaluate(() =>
     Array.from(document.querySelectorAll('*'))
       .map((el) => getComputedStyle(el))
       .filter((s) => s.transitionDuration !== '0s')
-      .filter((s) => !s.transitionTimingFunction.split(',').every((f) => f.trim() === 'cubic-bezier(0.65, 0, 0.35, 1)'))
+      .filter((s) => !s.transitionTimingFunction.split(/,(?![^(]*\))/).every((f) => f.trim() === 'cubic-bezier(0.65, 0, 0.35, 1)'))
       .map((s) => s.transitionTimingFunction),
   );
   expect(bad).toEqual([]);
@@ -287,17 +403,18 @@ test('motion uses the shared easing and positive durations', async ({ page }) =>
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('navigation, content and FAQ work at 320', async ({ page }) => {
+  test('navigation is a plain open list, content and FAQ work at 320', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, 'sss/');
-    await expect(page.locator('#site-nav')).toBeVisible();
+    await open(page, 'de/support');
+    await expect(page.locator('#site-menu')).toBeVisible();
     await expect(page.locator('#menu-button')).toBeHidden();
     await expect(page.locator('#theme-button')).toBeHidden();
+    await expect(page.locator('#sub-language')).toBeVisible();
     const first = page.locator('main details').first();
     await first.locator('summary').click();
     await expect(first).toHaveJSProperty('open', true);
-    await page.locator('#site-nav a', { hasText: 'Fiyatlandırma' }).click();
-    await expect(page).toHaveURL(/\/fiyatlandirma\/$/);
-    await expect(page.locator('main')).toContainText('Fiyatlar henüz açıklanmadı');
+    await page.locator('#site-menu a', { hasText: 'Lösungen' }).click();
+    await expect(page).toHaveURL(/\/de\/loesungen$/);
+    await expect(page.locator('h1')).toHaveText('Lösungen');
   });
 });

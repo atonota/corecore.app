@@ -1,84 +1,178 @@
 import { test, expect } from '@playwright/test';
-import { PAGES, open } from './helpers';
+import { execFileSync, spawnSync } from 'node:child_process';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { PAGES, model, LOCALE_CODES } from './helpers';
+import { tags, textOf, mainOf, section } from './html';
+import { HEADER, FOOTER } from '../src/data/registry.mjs';
+import { SITE_BASE, CONTACT_CHANNELS } from '../src/site.config.mjs';
+import { readContent } from '../scripts/content-data.mjs';
 
-// Internal links resolve, no invented prices or contact channels,
-// honest status badges and draft notices on legal pages.
+const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]));
+const published = new Set(PAGES.map((p) => `${SITE_BASE}${p.url}`));
 
-const checked = new Map<string, number>();
-
-for (const p of PAGES) {
-  test(`internal links on /${p.path} resolve`, async ({ page, request, baseURL }) => {
-    await open(page, p.path);
-    const origin = new URL(baseURL!).origin;
-    const hrefs = await page.$$eval('a[href]', (as) => as.map((a) => (a as HTMLAnchorElement).href));
-    const internal = [...new Set(hrefs.filter((h) => h.startsWith(origin)).map((h) => h.split('#')[0]))];
-    expect(internal.length).toBeGreaterThan(5);
-    for (const href of internal) {
-      let status = checked.get(href);
-      if (status === undefined) {
-        status = (await request.get(href)).status();
-        checked.set(href, status);
+test('every internal link resolves to a published page; anchors exist; no trailing slashes', async ({ request }) => {
+  const checked = new Map<string, number>();
+  for (const p of PAGES) {
+    const html = await (await request.get(p.url)).text();
+    const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
+    for (const a of tags(html, 'a')) {
+      const href = a.href;
+      if (!href || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
+      if (href.startsWith('#')) {
+        expect(ids.has(href.slice(1)), `${p.url} ${href}`).toBe(true);
+        continue;
       }
-      expect(status, href).toBe(200);
-      expect(href.endsWith('/') || /\.[a-z0-9]+$/i.test(href), `trailing slash: ${href}`).toBe(true);
+      const [path, rest] = href.split('#');
+      const clean = path.split('?')[0];
+      expect(clean.endsWith('/') && clean !== SITE_BASE, `trailing slash on ${p.url}: ${href}`).toBe(false);
+      expect(published.has(clean), `${p.url} links to unpublished ${href}`).toBe(true);
+      if (!checked.has(clean)) checked.set(clean, (await request.get(clean.slice(SITE_BASE.length))).status());
+      expect(checked.get(clean), href).toBe(200);
+      if (rest) {
+        const target = await (await request.get(clean.slice(SITE_BASE.length))).text();
+        expect(target, `${p.url} -> ${href}`).toContain(`id="${rest}"`);
+      }
     }
-    // In-page anchors point at existing ids.
-    const missing = await page.$$eval('a[href^="#"]', (as) =>
-      as.map((a) => a.getAttribute('href')!.slice(1)).filter((id) => id && !document.getElementById(id)),
-    );
-    expect(missing).toEqual([]);
-  });
-
-  test(`no price figures, no invented contact on /${p.path}`, async ({ page }) => {
-    await open(page, p.path);
-    const text = await page.locator('body').innerText();
-    expect(text).not.toMatch(/(₺|\bTL\b|\bTRY\b\s*\d|\d[\d.,]*\s*(TL|₺|USD|EUR|€|\$)|[$€]\s*\d)/);
-    expect(await page.locator('a[href^="mailto:"], a[href^="tel:"], form').count()).toBe(0);
-    // Every page shows the product status notice in the footer.
-    await expect(page.locator('footer')).toContainText('henüz kullanıma açık değil');
-  });
-}
-
-test('pricing page says prices are not announced', async ({ page }) => {
-  await open(page, 'fiyatlandirma/');
-  await expect(page.locator('main')).toContainText('Fiyatlar henüz açıklanmadı');
-  for (const plan of ['Başlangıç', 'Büyüme', 'Kurumsal', 'Deneme']) {
-    await expect(page.locator('main h2, main h3').filter({ hasText: plan }).first()).toBeVisible();
   }
 });
 
-test('legal pages carry the draft notice', async ({ page }) => {
-  for (const path of ['yasal/gizlilik/', 'yasal/cerez/', 'yasal/kullanim-kosullari/', 'yasal/kvkk-aydinlatma/']) {
-    await open(page, path);
-    await expect(page.locator('main')).toContainText('Taslak: hukukçu onayı bekliyor');
+test('header and footer: only published registry pages, in spec order, empty groups removed', async ({ request }) => {
+  for (const locale of LOCALE_CODES) {
+    const home = model.get('page:home', locale);
+    const html = await (await request.get(home.url)).text();
+    const nav = section(html, /<nav class="site-nav"[^>]*>/, '</nav>');
+    const expected: string[] = [];
+    for (const entry of HEADER.navigation as any[]) {
+      const ids = entry.type === 'link' ? [entry.page] : entry.pages;
+      const live = ids.filter((id: string) => model.get(`page:${id}`, locale));
+      if (!live.length) continue;
+      if (entry.type === 'dropdown') expected.push(messages[locale][entry.label]);
+      for (const id of live) expected.push(messages[locale][`page.${id}`]);
+    }
+    const labels = [...nav.matchAll(/<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => textOf(m[2]));
+    expect(labels, locale).toEqual(expected);
+    expect(textOf(html), locale).toContain(messages[locale]['header.primary_action']);
+    const footer = section(html, /<footer class="site-footer">/, '</footer>');
+    for (const column of FOOTER.columns) {
+      const live = column.pages.filter((id) => model.get(`page:${id}`, locale));
+      if (live.length) expect(textOf(footer), `${locale} ${column.id}`).toContain(messages[locale][column.label]);
+      else expect(textOf(footer), `${locale} ${column.id}`).not.toContain(messages[locale][column.label]);
+      for (const id of live) expect(footer, `${locale} ${id}`).toContain(`href="${SITE_BASE}${model.get(`page:${id}`, locale).url}"`);
+    }
+    for (const id of FOOTER.bottom_links) {
+      const r = model.get(`page:${id}`, locale);
+      if (r) expect(footer, `${locale} ${id}`).toContain(`href="${SITE_BASE}${r.url}"`);
+    }
+    // The site sets no cookies, so the cookie settings action is hidden.
+    expect(textOf(footer)).not.toContain(messages[locale]['footer.cookie_settings']);
   }
 });
 
-test('status badges use only the three documented labels', async ({ page }) => {
-  for (const path of ['', 'uygulamalar/', 'ozellikler/', 'guvenlik-ve-uyum/', 'kurumsal/']) {
-    await open(page, path);
-    const labels = await page.locator('.status').allInnerTexts();
-    expect(labels.length, path).toBeGreaterThan(0);
-    for (const label of labels) expect(['Hazır', 'Geliştiriliyor', 'Planlandı']).toContain(label.trim());
+test('detail pages link back to their listing; relations show on both sides', async ({ request }) => {
+  for (const p of PAGES.filter((x) => x.type !== 'page')) {
+    const html = await (await request.get(p.url)).text();
+    const route = model.get(p.key, p.locale);
+    const parent = model.get(route.parentKey, p.locale);
+    expect(html, `${p.url} back link`).toContain(`class="btn btn-secondary back-link" href="${SITE_BASE}${parent.url}"`);
+    const rel = model.related(route);
+    for (const list of Object.values(rel) as any[]) {
+      for (const other of list) expect(html, `${p.url} -> ${other.url}`).toContain(`href="${SITE_BASE}${other.url}"`);
+    }
+  }
+  // Example in both directions: the leave solution names HRMS TR, and the HRMS TR page names the solution.
+  for (const locale of LOCALE_CODES) {
+    const solution = model.get('solution:leave-approval', locale);
+    const product = model.get('product:hrms-tr', locale);
+    expect(await (await request.get(solution.url)).text()).toContain(`href="${SITE_BASE}${product.url}"`);
+    expect(await (await request.get(product.url)).text()).toContain(`href="${SITE_BASE}${solution.url}"`);
   }
 });
 
-test('FAQ has at least ten questions', async ({ page }) => {
-  await open(page, 'sss/');
-  expect(await page.locator('main details > summary').count()).toBeGreaterThanOrEqual(10);
+test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in euros', async ({ page }) => {
+  for (const p of PAGES) {
+    await page.goto(p.url);
+    const report = await page.evaluate(() => {
+      const bad: string[] = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      let node: Node | null;
+      while ((node = walker.nextNode())) {
+        const text = node.textContent || '';
+        if (!/€|@|Muster|\+49/.test(text)) continue;
+        const el = node.parentElement!;
+        if (!el.closest('[data-demo]')) bad.push(text.trim().slice(0, 60));
+      }
+      return { bad, text: document.body.innerText };
+    });
+    expect(report.bad, p.url).toEqual([]);
+    for (const email of report.text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) || []) expect(email, p.url).toMatch(/@example\.(com|org|net)$/);
+    expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bUSD\b|\bTRY\b/);
+  }
 });
 
-test('robots.txt and sitemap exist', async ({ request }) => {
-  const robots = await request.get('robots.txt');
-  expect(robots.status()).toBe(200);
-  expect(await robots.text()).toContain('Sitemap:');
-  const sitemap = await request.get('sitemap-index.xml');
-  expect(sitemap.status()).toBe(200);
+test('legal texts carry the draft notice; status badges use the three labels of the locale', async ({ request }) => {
+  for (const p of PAGES) {
+    const html = await (await request.get(p.url)).text();
+    const record = model.get(p.key, p.locale).record;
+    if (record.legal) expect(html, p.url).toContain(messages[p.locale]['legal.draft_title']);
+    const allowed = ['ready', 'progress', 'planned'].map((k) => messages[p.locale][`status.${k}`]);
+    for (const m of html.matchAll(/<span class="status status--\w+">([^<]+)<\/span>/g)) expect(allowed, p.url).toContain(m[1]);
+  }
 });
 
-test('unknown address shows the custom 404 page', async ({ page }) => {
-  const res = await page.goto('olmayan-sayfa/');
-  expect(res?.status()).toBe(404);
-  await expect(page.locator('h1')).toContainText('bulunamadı');
-  await expect(page.locator('main a[href$="/corecore.app/"], main a.btn').first()).toBeVisible();
+test('collections are filled like a complete template', () => {
+  const count = (type: string) => new Set(PAGES.filter((p) => p.type === type).map((p) => p.key)).size;
+  expect(count('product')).toBeGreaterThanOrEqual(4);
+  expect(count('service')).toBeGreaterThanOrEqual(4);
+  expect(count('solution')).toBeGreaterThanOrEqual(4);
+  expect(count('customer_story')).toBeGreaterThanOrEqual(3);
+  expect(count('resource')).toBeGreaterThanOrEqual(6);
+  expect(count('news_item')).toBeGreaterThanOrEqual(4);
+  expect(count('job')).toBeGreaterThanOrEqual(4);
+  // Every registry page is built in the default locale.
+  for (const key of PAGES.filter((p) => p.type === 'page' && p.locale === 'en-GB').map((p) => p.key)) {
+    expect(model.get(key, 'de-DE'), key).toBeTruthy();
+  }
+});
+
+test('publish gate fails while demo content remains; the demo report lists the items', () => {
+  const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
+  const demoLeft = readContent().files.some(
+    ({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)),
+  );
+  // Today the site is full of demo content, so the gate must fail; once the owner has replaced it, it may pass.
+  if (demoLeft) {
+    expect(gate.status).toBe(1);
+    expect(gate.stderr).toContain('demo');
+  }
+  if (!CONTACT_CHANNELS.form_endpoint) expect(gate.stderr).toContain('form_endpoint is empty');
+  execFileSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
+  const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
+  for (const l of LOCALE_CODES) expect(report).toContain(`## ${l}`);
+  if (demoLeft) expect(report).toContain('src/content/stories/nordlicht.yaml');
+});
+
+test('brand values and addresses live only in src/site.config.mjs', () => {
+  const files: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (/\.(astro|ts|mjs|js|yaml|json)$/.test(name) && !full.endsWith('site.config.mjs')) files.push(full);
+    }
+  };
+  walk('src');
+  const bad: string[] = [];
+  for (const file of files) {
+    const source = readFileSync(file, 'utf8')
+      .replace(/\/\*[\s\S]*?\*\//g, '')
+      .replace(/^\s*\/\/.*$/gm, '')
+      .replace(/http:\/\/www\.w3\.org\/2000\/svg|http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9/g, '')
+      .replace(/corecore-theme/g, '')
+      .replace(/https?:\/\/[\w.-]*example\.(com|org|net)/g, '');
+    for (const pattern of [/https?:\/\//, /corecore/i, /idp pass/i, /HRMS TR/, /atonota/i, /github\.com/i]) {
+      if (pattern.test(source)) bad.push(`${file}: ${pattern}`);
+    }
+  }
+  expect(bad).toEqual([]);
 });

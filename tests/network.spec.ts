@@ -6,7 +6,7 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 // Sizes: gzip (zlib default level) of the response body for HTML, CSS and JS;
 // raw bytes for fonts, which are already compressed (woff2).
 const BUDGET = { js: 10 * 1024, css: 30 * 1024, font: 90 * 1024, html: 40 * 1024 };
-const ROUTES = ['', 'guvenlik-ve-uyum/', 'fiyatlandirma/'];
+const ROUTES = ['de', 'de/produkte', 'de/trust-center'];
 const WIDTHS = [320, 1366];
 
 type Row = { url: string; type: string; status: number; raw: number; gzip: number };
@@ -92,3 +92,23 @@ for (const route of ROUTES) {
     });
   }
 }
+
+test('fonts: one preloaded face, swap display, latin and latin-ext files only', async ({ request }) => {
+  const html = await (await request.get('de')).text();
+  const preloads = [...html.matchAll(/<link[^>]+rel="preload"[^>]*>/g)].map((m) => m[0]).filter((l) => /as="font"/.test(l));
+  expect(preloads).toHaveLength(1);
+  expect(preloads[0]).toMatch(/outfit-latin-wght-normal/);
+  const cssLinks = [...html.matchAll(/<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"/g)].map((m) => m[1]);
+  expect(cssLinks.length).toBeGreaterThan(0);
+  let faces = 0;
+  for (const href of cssLinks) {
+    const css = await (await request.get(href)).text();
+    for (const block of css.match(/@font-face\s*{[^}]*}/g) || []) {
+      faces++;
+      expect(block, block.slice(0, 120)).toMatch(/font-display:\s*swap/);
+      const files = [...block.matchAll(/url\(([^)]+)\)/g)].map((m) => m[1]);
+      for (const f of files) expect(f).toMatch(/(outfit|jetbrains-mono)-latin(-ext)?-/);
+    }
+  }
+  expect(faces).toBeGreaterThan(0);
+});
