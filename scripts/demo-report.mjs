@@ -32,13 +32,13 @@ for (const locale of LOCALES) {
     const tr = data.translations?.[locale];
     if (!tr) continue;
     if (data.demo) {
-      lines.push(`- Bütün kayıt örnek: **${tr.title}** (\`${path}\`)`);
+      lines.push(`- **${tr.title}** kaydının tamamı örnektir. Dosya: \`${path}\``);
       count++;
       continue;
     }
     for (const section of tr.sections || []) {
       if (section.demo) {
-        lines.push(`- Bölüm örnek: **${section.heading}** sayfada **${tr.title}** (\`${path}\`, bölüm \`${section.id}\`)`);
+        lines.push(`- **${tr.title}** sayfasındaki **${section.heading}** bölümü örnektir. Dosya: \`${path}\`, bölüm: \`${section.id}\``);
         count++;
       }
     }
