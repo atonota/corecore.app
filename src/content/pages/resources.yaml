@@ -9,6 +9,9 @@ translations:
     body: |
       Hier finden Sie Leitfäden, Artikel und Berichte zu {{PRODUCT_NAME}}. Heute gibt es Leitfäden. Weitere Arten folgen, sobald echte Inhalte vorliegen.
     sections:
+      - id: alle
+        layout: resources
+        heading: Alle Ressourcen
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
@@ -25,6 +28,9 @@ translations:
     body: |
       Here you find guides, articles and reports about {{PRODUCT_NAME}}. Today there are guides. Other kinds will follow once there is real content.
     sections:
+      - id: alle
+        layout: resources
+        heading: All resources
       - id: dokumentation
         layout: links
         heading: Technical documentation
@@ -41,6 +47,9 @@ translations:
     body: |
       Bu sayfada {{PRODUCT_NAME}} hakkında rehberler, makaleler ve raporlar yer alır. Bugün rehberler var. Diğer türler, gerçek içerik hazır olunca eklenecek.
     sections:
+      - id: alle
+        layout: resources
+        heading: Bütün kaynaklar
       - id: dokumentation
         layout: links
         heading: Teknik belgeler

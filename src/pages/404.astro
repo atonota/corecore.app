@@ -1,20 +1,33 @@
 ---
 // One 404 page for the whole site (GitHub Pages serves 404.html for every unknown address).
-// It speaks all three languages in the owner's order, each block marked with its language.
+// Without JavaScript it shows the three languages in the owner's order. A small inline script reads the
+// locale prefix of the address, puts that language first and sets the page language and title.
 import Base from '../layouts/Base.astro';
 import { LOCALES, DEFAULT_LOCALE } from '../data/registry.mjs';
 import { t } from '../i18n/index.mjs';
 import { getModel, href } from '../lib/site';
+import { PRODUCT_NAME, SITE_BASE } from '../site.config.mjs';
 
 const model = await getModel();
-const homes = LOCALES.map((l) => ({ locale: l.code, route: model.get('page:home', l.code) ?? null }));
+const homes = LOCALES.map((l) => ({ locale: l.code, prefix: l.prefix, route: model.get('page:home', l.code) ?? null }));
+const titleOf = (locale: string) => t(locale, 'meta.page_title', { page: t(locale, 'notfound.title'), product: PRODUCT_NAME });
+const config = JSON.stringify({ base: SITE_BASE, prefixes: Object.fromEntries(homes.map((h) => [h.prefix, h.locale])) });
+const script = `(function(){var c=${config};var p=location.pathname;if(p.indexOf(c.base)!==0)return;var seg=p.slice(c.base.length).split('/')[0];var lang=c.prefixes[seg];if(!lang)return;var box=document.querySelector('.not-found');var block=box&&box.querySelector('[data-locale="'+lang+'"]');if(!block)return;var first=box.querySelector('.not-found-block');if(block!==first){var swap=function(el,tag){var n=document.createElement(tag);for(var i=0;i<el.attributes.length;i++)n.setAttribute(el.attributes[i].name,el.attributes[i].value);n.innerHTML=el.innerHTML;el.replaceWith(n);};swap(first.querySelector('h1'),'h2');swap(block.querySelector('h2'),'h1');box.insertBefore(block,first);}document.documentElement.lang=lang;document.title=block.getAttribute('data-title');})();`;
 ---
 
-<Base locale={DEFAULT_LOCALE} title={t(DEFAULT_LOCALE, 'notfound.title')} description={t(DEFAULT_LOCALE, 'notfound.text')} route={null} alternates={homes} noindex>
+<Base
+  locale={DEFAULT_LOCALE}
+  title={titleOf(DEFAULT_LOCALE)}
+  description={t(DEFAULT_LOCALE, 'notfound.text')}
+  route={null}
+  alternates={homes.map((h) => ({ locale: h.locale, route: h.route }))}
+  noindex
+  minimal
+>
   <section class="wrap not-found">
     {
       homes.map((h, i) => (
-        <div class="not-found-block" lang={h.locale}>
+        <div class="not-found-block" lang={h.locale} data-locale={h.locale} data-title={titleOf(h.locale)}>
           {i === 0 ? <h1>{t(h.locale, 'notfound.title')}</h1> : <h2>{t(h.locale, 'notfound.title')}</h2>}
           <p class="lead">{t(h.locale, 'notfound.text')}</p>
           {h.route && (
@@ -28,4 +41,5 @@ const homes = LOCALES.map((l) => ({ locale: l.code, route: model.get('page:home'
       ))
     }
   </section>
+  <script is:inline set:html={script} />
 </Base>

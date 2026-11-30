@@ -39,13 +39,6 @@ else if (route.type === 'resource') eyebrow = t(locale, `kind.${record.kind}`);
 else if (route.type === 'solution') eyebrow = t(locale, `kind.${record.kind}`);
 else if (isDetail) eyebrow = t(locale, `type.${route.type}`);
 
-// Resources listing: grouped by kind (news has its own listing).
-const kinds = ['article', 'guide', 'report', 'event'];
-const resourceGroups =
-  route.key === 'page:resources'
-    ? kinds.map((kind) => ({ kind, routes: model.children('resource', locale).filter((r) => (r.record as any).kind === kind) })).filter((g) => g.routes.length)
-    : [];
-
 // Human sitemap: footer groups, each page with its published children.
 const childrenOf = (parent: Route) => model.routes.filter((r) => r.locale === locale && r.parentKey === parent.key && !r.system);
 const siteGroups =
@@ -89,7 +82,18 @@ const LISTING_TYPES: Record<string, string> = {
   careers: 'job',
 };
 const listingType = route.type === 'page' ? LISTING_TYPES[route.id] : undefined;
-const listingCount = listingType ? model.children(listingType, locale).length : null;
+const listingCount = listingType ? tp(locale, `count.${listingType}`, model.children(listingType, locale).length) : null;
+// The first section that lists this type follows the page head directly and carries the count.
+const LAYOUT_OF: Record<string, string> = {
+  product: 'products',
+  service: 'services',
+  solution: 'solutions',
+  customer_story: 'stories',
+  resource: 'resources',
+  news_item: 'news',
+  job: 'jobs',
+};
+const firstListIndex = listingType ? sections.findIndex((s) => s.layout === LAYOUT_OF[listingType]) : -1;
 
 let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
@@ -128,14 +132,14 @@ const nextTint = () => tintIndex++ % 2 === 1;
         </div>
       </section>
     ) : (
-      <section class="page-head" data-demo={record.demo ? '' : undefined}>
+      <section class:list={['page-head', listingType && 'page-head--listing']} data-demo={record.demo ? '' : undefined}>
         <div class="wrap">
           <Breadcrumbs trail={model.trail(route)} locale={locale} />
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
           <h1>{fill(tr.title)}</h1>
           <div class="lead-block">
             <p class="lead">{fill(tr.summary)}</p>
-            {listingCount !== null && <p class="listing-count">{tp(locale, 'listing.count', listingCount)}</p>}
+            {listingType && tr.body && <div class="lead-rich" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />}
             {(record.stage || record.date || tr.location) && (
               <p class="notice-row">
                 {record.stage && <Status kind={record.stage} locale={locale} />}
@@ -164,7 +168,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
   }
 
   {
-    tr.body && (
+    tr.body && !listingType && (
       <section class:list={['section', 'section--body', nextTint() && 'section--tint']} aria-label={plain(tr.title)} data-demo={record.demo ? '' : undefined}>
         <div class="wrap">
           <div class="prose" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />
@@ -174,19 +178,14 @@ const nextTint = () => tintIndex++ % 2 === 1;
   }
 
   {
-    resourceGroups.map((g) => (
-      <section class:list={['section', nextTint() && 'section--tint']} id={`kind-${g.kind}`} aria-labelledby={`kind-${g.kind}-title`}>
-        <div class="wrap">
-          <div class="section-head">
-            <h2 id={`kind-${g.kind}-title`}>{t(locale, `kind.${g.kind}`)}</h2>
-          </div>
-          <RecordCards routes={g.routes} locale={locale} />
-        </div>
-      </section>
-    ))
+    sections.map((s, i) =>
+      i === firstListIndex ? (
+        <Section section={s} locale={locale} route={route} afterHead count={listingCount!} tint={(nextTint(), false)} />
+      ) : (
+        <Section section={s} locale={locale} route={route} tint={nextTint()} limit={isHome ? 3 : undefined} />
+      ),
+    )
   }
-
-  {sections.map((s) => <Section section={s} locale={locale} route={route} tint={nextTint()} limit={isHome ? 3 : undefined} />)}
 
   {
     siteGroups.length > 0 && (

@@ -18,8 +18,8 @@ translations:
         columns: [Unternehmen, Zweck, Ort]
         rows:
           - [Hetzner Online GmbH, Hosting der Plattform, Deutschland und Finnland]
-          - [Postwerk Mail GmbH (Muster), Versand von System-E-Mails, Deutschland]
-          - [Fehlerblick Monitoring GmbH (Muster), Fehlerüberwachung, Deutschland]
+          - [Postwerk Mail GmbH (Demo), Versand von System-E-Mails, Deutschland]
+          - [Fehlerblick Monitoring GmbH (Demo), Fehlerüberwachung, Deutschland]
   en-GB:
     status: published
     title: Sub-processors
@@ -33,8 +33,8 @@ translations:
         columns: [Company, Purpose, Location]
         rows:
           - [Hetzner Online GmbH, Hosting the platform, Germany and Finland]
-          - [Postwerk Mail GmbH (Muster), Sending system emails, Germany]
-          - [Fehlerblick Monitoring GmbH (Muster), Error monitoring, Germany]
+          - [Postwerk Mail GmbH (Demo), Sending system emails, Germany]
+          - [Fehlerblick Monitoring GmbH (Demo), Error monitoring, Germany]
   tr-TR:
     status: published
     title: Alt veri işleyenler
@@ -48,5 +48,5 @@ translations:
         columns: [Şirket, Amaç, Yer]
         rows:
           - [Hetzner Online GmbH, Platformun barındırılması, Almanya ve Finlandiya]
-          - [Postwerk Mail GmbH (Muster), Sistem e-postalarının gönderilmesi, Almanya]
-          - [Fehlerblick Monitoring GmbH (Muster), Hata izleme, Almanya]
+          - [Postwerk Mail GmbH (Demo), Sistem e-postalarının gönderilmesi, Almanya]
+          - [Fehlerblick Monitoring GmbH (Demo), Hata izleme, Almanya]

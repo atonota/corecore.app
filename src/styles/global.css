@@ -43,7 +43,11 @@ body {
   overflow-wrap: break-word;
   -webkit-hyphens: auto;
   hyphens: auto;
-  hyphenate-limit-chars: 10 4 4;
+  /* Only words of 12 letters or more break, keeping at least 5 letters on each side.
+     WebKit has no minimum word length; its before and after limits keep words under 10 letters whole. */
+  hyphenate-limit-chars: 12 5 5;
+  -webkit-hyphenate-limit-before: 5;
+  -webkit-hyphenate-limit-after: 5;
   transition:
     background-color var(--dur) var(--ease),
     color var(--dur) var(--ease);
@@ -129,13 +133,15 @@ ol[role='list'] {
   padding: 0;
 }
 
-/* ---------- Focus: one central mode, one non-enclosing indicator ---------- */
+/* ---------- Focus: one central mode, one non-enclosing indicator ----------
+   With JavaScript the mode starts off and Tab turns it on (data-kbd). Without JavaScript the browser's
+   own :focus-visible decides, so keyboard users still see the same single indicator. */
 :focus-visible {
   /* Replaced below by the bottom bar or the thick underline in focus mode. */
   outline: none;
 }
 
-html[data-kbd] :focus-visible {
+:is(html[data-kbd], html:not([data-js])) :focus-visible {
   box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus);
   /* The bar is a straight line: the corners it touches lose their radius. */
   border-end-start-radius: 0;
@@ -143,7 +149,7 @@ html[data-kbd] :focus-visible {
 }
 
 /* Inline text links (no class) get a thick underline instead of the bar. */
-html[data-kbd] a:not([class]):focus-visible {
+:is(html[data-kbd], html:not([data-js])) a:not([class]):focus-visible {
   box-shadow: none;
   text-decoration-line: underline;
   text-decoration-thickness: var(--focus-bar);
@@ -151,21 +157,21 @@ html[data-kbd] a:not([class]):focus-visible {
 }
 
 /* Native radio buttons and checkboxes: the bar sits under the whole choice row, not on the round control. */
-html[data-kbd] .choice input:focus-visible {
+:is(html[data-kbd], html:not([data-js])) .choice input:focus-visible {
   box-shadow: none;
 }
 
-html[data-kbd] .choice:has(:focus-visible) {
+:is(html[data-kbd], html:not([data-js])) .choice:has(:focus-visible) {
   box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus);
 }
 
 /* The skip target is not a control; focus moves on to its first link. */
-html[data-kbd] main:focus-visible {
+:is(html[data-kbd], html:not([data-js])) main:focus-visible {
   box-shadow: none;
 }
 
 @media (forced-colors: active) {
-  html[data-kbd] :focus-visible {
+  :is(html[data-kbd], html:not([data-js])) :focus-visible {
     outline: 2px solid CanvasText;
   }
 }
@@ -319,7 +325,7 @@ html[data-kbd] main:focus-visible {
   color: var(--c-ink);
 }
 
-html[data-kbd] .btn-secondary:focus-visible {
+:is(html[data-kbd], html:not([data-js])) .btn-secondary:focus-visible {
   box-shadow:
     inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus),
     var(--sh-1);
@@ -500,6 +506,11 @@ html[data-js] .sub-toggle {
   display: block;
 }
 
+/* In the menu the theme button shows its label; on wide screens only its icon is visible. */
+.site-menu .theme-button {
+  justify-self: start;
+}
+
 .header-cta {
   order: 5;
   flex: 1 1 100%;
@@ -631,8 +642,13 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     height: 1rem;
   }
 
-  html[data-js] .site-header:not([data-compact]) .theme-button {
-    order: 2;
+  html[data-js] .site-header:not([data-compact]) .theme-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 
   html[data-js] .site-header:not([data-compact]) .header-cta {
@@ -702,9 +718,18 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   color: var(--c-ink-2);
 }
 
-.listing-count {
+/* Listing pages: the page head and the card list are one section gap apart, not two. */
+.page-head--listing {
+  padding-block-end: var(--sp-4);
+}
+
+.section--after-head {
+  padding-block-start: 0;
+}
+
+.count {
+  margin-block-end: var(--sp-2);
   color: var(--c-ink-2);
-  font-weight: var(--fw-strong);
 }
 
 /* ---------- Hero ---------- */
@@ -1255,12 +1280,12 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   background: var(--c-surface-3);
 }
 
-html[data-kbd] .cta-band .btn-secondary:focus-visible {
+:is(html[data-kbd], html:not([data-js])) .cta-band .btn-secondary:focus-visible {
   box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus);
 }
 
 /* The accent focus bar needs contrast against the dark band. */
-html[data-kbd] .cta-band .btn-primary:focus-visible {
+:is(html[data-kbd], html:not([data-js])) .cta-band .btn-primary:focus-visible {
   box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-bg);
 }
 
@@ -1339,6 +1364,17 @@ html[data-kbd] .cta-band .btn-primary:focus-visible {
   margin-block-start: var(--sp-5);
 }
 
+/* ---------- Minimal header and footer (404 page) ---------- */
+.minimal-lang-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-1);
+}
+
+.site-footer--minimal {
+  padding-block: var(--sp-5);
+}
+
 /* ---------- Legal pages ---------- */
 .legal-notice {
   padding-block-end: var(--sp-2);
@@ -1412,12 +1448,11 @@ html[data-kbd] .cta-band .btn-primary:focus-visible {
   gap: var(--sp-2);
 }
 
+/* The separator is drawn by CSS; the empty alternative text keeps screen readers from reading it. */
 .breadcrumbs li + li::before {
-  content: '';
-  width: 0.375rem;
-  height: 0.375rem;
-  border-radius: 50%;
-  background: var(--c-line);
+  content: '›';
+  content: '›' / '';
+  color: var(--c-ink-2);
 }
 
 /* ---------- Record cards ---------- */
@@ -1659,7 +1694,7 @@ html[data-kbd] .cta-band .btn-primary:focus-visible {
 }
 
 /* The focus bar is a straight line: the field's bottom corners lose their radius in focus mode. */
-html[data-kbd] .field :is(input, textarea):focus-visible {
+:is(html[data-kbd], html:not([data-js])) .field :is(input, textarea):focus-visible {
   border-end-start-radius: 0;
   border-end-end-radius: 0;
 }

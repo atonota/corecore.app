@@ -22,3 +22,27 @@ export function readContent(root = process.cwd()) {
   }
   return { collections: out, files };
 }
+
+/**
+ * Every item that blocks publishing, in one list shared by the demo report and the publish gate:
+ * demo settings, empty settings, demo records (once each) and demo sections (once per translation,
+ * draft translations included).
+ */
+export function publishBlockers(company, contact, root = process.cwd()) {
+  const items = [];
+  if (company.demo) items.push({ kind: 'setting', key: 'COMPANY.demo', path: 'src/site.config.mjs' });
+  if (contact.demo) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.demo', path: 'src/site.config.mjs' });
+  if (!contact.form_endpoint) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.form_endpoint', path: 'src/site.config.mjs' });
+  for (const field of ['legal_company_name', 'registered_address', 'registration_number']) {
+    if (!company[field]) items.push({ kind: 'setting', key: `COMPANY.${field}`, path: 'src/site.config.mjs' });
+  }
+  for (const { path, data } of readContent(root).files) {
+    if (data.demo) items.push({ kind: 'record', path, data });
+    for (const [locale, tr] of Object.entries(data.translations || {})) {
+      for (const section of tr.sections || []) {
+        if (section.demo) items.push({ kind: 'section', path, data, locale, section, tr });
+      }
+    }
+  }
+  return items;
+}

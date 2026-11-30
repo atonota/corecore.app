@@ -1,0 +1,51 @@
+---
+// Language-neutral header and footer for the 404 page: the logo and the three locale homes, nothing else.
+import Wordmark from './Wordmark.astro';
+import { LOCALES, DEFAULT_LOCALE } from '../data/registry.mjs';
+import { t } from '../i18n/index.mjs';
+import { getModel, href } from '../lib/site';
+import { COMPANY, PRODUCT_NAME } from '../site.config.mjs';
+
+interface Props {
+  part: 'header' | 'footer';
+}
+const { part } = Astro.props;
+const model = await getModel();
+const homes = LOCALES.map((l) => ({ ...l, route: model.get('page:home', l.code)! }));
+const label = LOCALES.map((l) => t(l.code, 'header.language')).join(' · ');
+const year = new Date().getUTCFullYear();
+---
+
+{
+  part === 'header' ? (
+    <header class="site-header site-header--minimal">
+      <div class="header-inner">
+        <a class="brand" href={href(homes[0].route)} aria-label={t(DEFAULT_LOCALE, 'header.home_link', { product: PRODUCT_NAME })}>
+          <Wordmark />
+        </a>
+        <nav class="minimal-lang" aria-label={label}>
+          <ul class="minimal-lang-list" role="list">
+            {homes.map((h) => (
+              <li>
+                <a class="nav-link" href={href(h.route)} hreflang={h.code} lang={h.code}>
+                  {h.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+  ) : (
+    <footer class="site-footer site-footer--minimal">
+      <div class="wrap footer-bottom">
+        <Wordmark size="footer" />
+        {COMPANY.legal_company_name && (
+          <p data-demo={COMPANY.demo ? '' : undefined}>
+            © {year} {COMPANY.legal_company_name}
+          </p>
+        )}
+      </div>
+    </footer>
+  )
+}

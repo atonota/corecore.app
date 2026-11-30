@@ -1,29 +1,149 @@
 {
   "_note": "Agreed terms in the three languages. Use them the same way in every record and message. Brand and product names are never translated.",
   "terms": [
-    { "id": "saas", "de-DE": "SaaS (Software als Dienst über das Internet)", "en-GB": "SaaS (software delivered as a service over the internet)", "tr-TR": "SaaS (internet üzerinden abonelikle kullanılan yazılım)" },
-    { "id": "sdk", "de-DE": "SDK (Werkzeugsatz für Entwickler)", "en-GB": "SDK (a toolkit for developers)", "tr-TR": "SDK (yazılımcılar için araç takımı)" },
-    { "id": "tenant", "de-DE": "Mandant", "en-GB": "tenant", "tr-TR": "kiracı" },
-    { "id": "company_site", "de-DE": "Firmenumgebung", "en-GB": "company site", "tr-TR": "şirket sitesi" },
-    { "id": "sign_in", "de-DE": "Anmeldung", "en-GB": "sign-in", "tr-TR": "giriş" },
-    { "id": "permission", "de-DE": "Berechtigung", "en-GB": "permission", "tr-TR": "yetki" },
-    { "id": "role", "de-DE": "Rolle", "en-GB": "role", "tr-TR": "rol" },
-    { "id": "approval", "de-DE": "Freigabe", "en-GB": "approval", "tr-TR": "onay" },
-    { "id": "action_log", "de-DE": "Aktionsprotokoll", "en-GB": "action log", "tr-TR": "işlem kaydı" },
-    { "id": "audit_log", "de-DE": "Prüfprotokoll", "en-GB": "audit log", "tr-TR": "denetim kaydı" },
-    { "id": "panel", "de-DE": "Panel", "en-GB": "panel", "tr-TR": "panel" },
-    { "id": "headless", "de-DE": "Headless (Oberfläche getrennt vom Server)", "en-GB": "headless (interface separate from the server)", "tr-TR": "sunucudan ayrı çalışan arayüz" },
-    { "id": "ai_assistant", "de-DE": "KI-Assistent", "en-GB": "AI assistant", "tr-TR": "AI asistanı" },
-    { "id": "leave_request", "de-DE": "Urlaubsantrag", "en-GB": "leave request", "tr-TR": "izin talebi" },
-    { "id": "kvkk", "de-DE": "KVKK (türkisches Datenschutzgesetz)", "en-GB": "KVKK (the Turkish data protection law)", "tr-TR": "KVKK (Kişisel Verilerin Korunması Kanunu)" },
-    { "id": "data_export", "de-DE": "Datenexport", "en-GB": "data export", "tr-TR": "verinin dışa aktarılması" },
-    { "id": "backup", "de-DE": "Sicherung", "en-GB": "backup", "tr-TR": "yedek" },
-    { "id": "plan_trial", "de-DE": "Testphase", "en-GB": "trial", "tr-TR": "deneme" },
-    { "id": "plan_starter", "de-DE": "Başlangıç (Einstieg)", "en-GB": "Başlangıç (Starter)", "tr-TR": "Başlangıç" },
-    { "id": "plan_growth", "de-DE": "Büyüme (Wachstum)", "en-GB": "Büyüme (Growth)", "tr-TR": "Büyüme" },
-    { "id": "plan_enterprise", "de-DE": "Kurumsal (Enterprise)", "en-GB": "Kurumsal (Enterprise)", "tr-TR": "Kurumsal" },
-    { "id": "status_ready", "de-DE": "Bereit", "en-GB": "Ready", "tr-TR": "Hazır" },
-    { "id": "status_progress", "de-DE": "In Entwicklung", "en-GB": "In development", "tr-TR": "Geliştiriliyor" },
-    { "id": "status_planned", "de-DE": "Geplant", "en-GB": "Planned", "tr-TR": "Planlandı" }
+    {
+      "id": "saas",
+      "de-DE": "SaaS (Software als Dienst über das Internet)",
+      "en-GB": "SaaS (software delivered as a service over the internet)",
+      "tr-TR": "SaaS (internet üzerinden abonelikle kullanılan yazılım)"
+    },
+    {
+      "id": "sdk",
+      "de-DE": "SDK (Werkzeugsatz für Entwickler)",
+      "en-GB": "SDK (a toolkit for developers)",
+      "tr-TR": "SDK (yazılımcılar için araç takımı)"
+    },
+    {
+      "id": "tenant",
+      "de-DE": "Mandant",
+      "en-GB": "tenant",
+      "tr-TR": "kiracı"
+    },
+    {
+      "id": "company_site",
+      "de-DE": "Firmenumgebung",
+      "en-GB": "company site",
+      "tr-TR": "şirket sitesi"
+    },
+    {
+      "id": "sign_in",
+      "de-DE": "Anmeldung",
+      "en-GB": "sign-in",
+      "tr-TR": "giriş"
+    },
+    {
+      "id": "permission",
+      "de-DE": "Berechtigung",
+      "en-GB": "permission",
+      "tr-TR": "yetki"
+    },
+    {
+      "id": "role",
+      "de-DE": "Rolle",
+      "en-GB": "role",
+      "tr-TR": "rol"
+    },
+    {
+      "id": "approval",
+      "de-DE": "Freigabe",
+      "en-GB": "approval",
+      "tr-TR": "onay"
+    },
+    {
+      "id": "action_log",
+      "de-DE": "Aktionsprotokoll",
+      "en-GB": "action log",
+      "tr-TR": "işlem kaydı"
+    },
+    {
+      "id": "audit_log",
+      "de-DE": "Prüfprotokoll",
+      "en-GB": "audit log",
+      "tr-TR": "denetim kaydı"
+    },
+    {
+      "id": "panel",
+      "de-DE": "Panel",
+      "en-GB": "panel",
+      "tr-TR": "panel"
+    },
+    {
+      "id": "headless",
+      "de-DE": "Headless (Oberfläche getrennt vom Server)",
+      "en-GB": "headless (interface separate from the server)",
+      "tr-TR": "sunucudan ayrı çalışan arayüz"
+    },
+    {
+      "id": "ai_assistant",
+      "de-DE": "KI-Assistent",
+      "en-GB": "AI assistant",
+      "tr-TR": "AI asistanı"
+    },
+    {
+      "id": "leave_request",
+      "de-DE": "Urlaubsantrag",
+      "en-GB": "leave request",
+      "tr-TR": "izin talebi"
+    },
+    {
+      "id": "kvkk",
+      "de-DE": "KVKK (türkisches Datenschutzgesetz)",
+      "en-GB": "KVKK (the Turkish data protection law)",
+      "tr-TR": "KVKK (Kişisel Verilerin Korunması Kanunu)"
+    },
+    {
+      "id": "data_export",
+      "de-DE": "Datenexport",
+      "en-GB": "data export",
+      "tr-TR": "verinin dışa aktarılması"
+    },
+    {
+      "id": "backup",
+      "de-DE": "Sicherung",
+      "en-GB": "backup",
+      "tr-TR": "yedek"
+    },
+    {
+      "id": "plan_trial",
+      "de-DE": "Testphase",
+      "en-GB": "trial",
+      "tr-TR": "deneme"
+    },
+    {
+      "id": "plan_starter",
+      "de-DE": "Başlangıç (Einstieg)",
+      "en-GB": "Başlangıç (Starter)",
+      "tr-TR": "Başlangıç"
+    },
+    {
+      "id": "plan_growth",
+      "de-DE": "Büyüme (Wachstum)",
+      "en-GB": "Büyüme (Growth)",
+      "tr-TR": "Büyüme"
+    },
+    {
+      "id": "plan_enterprise",
+      "de-DE": "Kurumsal (Enterprise)",
+      "en-GB": "Kurumsal (Enterprise)",
+      "tr-TR": "Kurumsal"
+    },
+    {
+      "id": "status_ready",
+      "de-DE": "Verfügbar",
+      "en-GB": "Available",
+      "tr-TR": "Hazır"
+    },
+    {
+      "id": "status_progress",
+      "de-DE": "In Entwicklung",
+      "en-GB": "In development",
+      "tr-TR": "Geliştiriliyor"
+    },
+    {
+      "id": "status_planned",
+      "de-DE": "Geplant",
+      "en-GB": "Planned",
+      "tr-TR": "Planlandı"
+    }
   ]
 }

@@ -27,7 +27,7 @@ translations:
         rows:
           - [Gründungsteam, 72 %]
           - [Mitarbeitende, 8 %]
-          - [Beispiel Ventures I (Muster), 20 %]
+          - [Beispiel Ventures I (Demo), 20 %]
       - id: kontakt
         layout: prose
         heading: Kontakt für Investoren
@@ -56,7 +56,7 @@ translations:
         rows:
           - [Founding team, 72%]
           - [Employees, 8%]
-          - [Beispiel Ventures I (Muster), 20%]
+          - [Beispiel Ventures I (Demo), 20%]
       - id: kontakt
         layout: prose
         heading: Investor contact
@@ -85,7 +85,7 @@ translations:
         rows:
           - [Kurucu ekip, "%72"]
           - [Çalışanlar, "%8"]
-          - [Beispiel Ventures I (Muster), "%20"]
+          - [Beispiel Ventures I (Demo), "%20"]
       - id: kontakt
         layout: prose
         heading: Yatırımcı iletişimi

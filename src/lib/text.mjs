@@ -1,5 +1,5 @@
 // Small, safe text renderer for content records. Supports a deliberate subset of Markdown:
-// paragraphs (blank line), "- " lists, "1. " lists, "### " sub-headings, **bold** and [label](target).
+// paragraphs, "- " and "1. " lists, "### " sub-headings, **bold** and [label](target), read line by line.
 // Everything else is escaped. Placeholders like {{PRODUCT_NAME}} come from src/site.config.mjs.
 import { NAMES, URLS } from '../site.config.mjs';
 
@@ -41,23 +41,49 @@ export function renderInline(text, resolve) {
   return html;
 }
 
-/** Block markup: paragraphs, lists and sub-headings. */
+/**
+ * Block markup, read line by line: "### " lines are sub-headings, runs of "- " or "1. " lines are lists,
+ * other consecutive lines form one paragraph. Blank lines end a paragraph or list.
+ */
 export function renderRich(text, resolve, { headingLevel = 3 } = {}) {
   if (!text) return '';
-  const blocks = String(text).trim().split(/\n\s*\n/);
-  return blocks
-    .map((block) => {
-      const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
-      if (lines.every((l) => l.startsWith('- '))) {
-        return `<ul>${lines.map((l) => `<li>${renderInline(l.slice(2), resolve)}</li>`).join('')}</ul>`;
-      }
-      if (lines.every((l) => /^\d+\.\s/.test(l))) {
-        return `<ol>${lines.map((l) => `<li>${renderInline(l.replace(/^\d+\.\s+/, ''), resolve)}</li>`).join('')}</ol>`;
-      }
-      if (lines.length === 1 && lines[0].startsWith('### ')) {
-        return `<h${headingLevel}>${renderInline(lines[0].slice(4), resolve)}</h${headingLevel}>`;
-      }
-      return `<p>${renderInline(lines.join(' '), resolve)}</p>`;
-    })
-    .join('');
+  const out = [];
+  let para = [];
+  let list = null; // { tag: 'ul' | 'ol', items: [] }
+  const flushPara = () => {
+    if (para.length) out.push(`<p>${renderInline(para.join(' '), resolve)}</p>`);
+    para = [];
+  };
+  const flushList = () => {
+    if (list) out.push(`<${list.tag}>${list.items.map((i) => `<li>${renderInline(i, resolve)}</li>`).join('')}</${list.tag}>`);
+    list = null;
+  };
+  for (const raw of String(text).split('\n')) {
+    const line = raw.trim();
+    if (!line) {
+      flushPara();
+      flushList();
+      continue;
+    }
+    const heading = line.match(/^#{1,6}\s+(.*)$/);
+    const bullet = line.match(/^[-*]\s+(.*)$/);
+    const numbered = line.match(/^\d+\.\s+(.*)$/);
+    if (heading) {
+      flushPara();
+      flushList();
+      out.push(`<h${headingLevel}>${renderInline(heading[1], resolve)}</h${headingLevel}>`);
+    } else if (bullet || numbered) {
+      flushPara();
+      const tag = bullet ? 'ul' : 'ol';
+      if (list && list.tag !== tag) flushList();
+      list ??= { tag, items: [] };
+      list.items.push((bullet || numbered)[1]);
+    } else {
+      flushList();
+      para.push(line);
+    }
+  }
+  flushPara();
+  flushList();
+  return out.join('');
 }

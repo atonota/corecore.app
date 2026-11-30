@@ -14,6 +14,8 @@ Kök adres ziyaretçiyi Almanca ana sayfaya gönderir. GitHub Pages kalıcı yö
 
 Adreslerin sonunda eğik çizgi yoktur. Örneğin `/de/produkte` adresini `de/produkte.html` dosyası karşılar.
 
+Bazı sayfaların aynı adla bir klasörü de vardır. Örneğin `de.html` dosyasının yanında `de/` klasörü vardır. GitHub Pages bu durumda adresi `/de/` adresine yönlendirebilir. Bu yüzden derleme, böyle her sayfanın aynı kopyasını `de/index.html` olarak da yazar. Kopyalar site haritasında yer almaz.
+
 ## Siteyi kendi bilgisayarınızda açma
 
 Node.js 24 gerekir. Komutları sırayla çalıştırın:

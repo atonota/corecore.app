@@ -58,7 +58,17 @@ Sitedeki birçok metin örnektir. Örneğin müşteri adları, kişiler, rakamla
 3. Listedeki her maddeyi gerçek içerikle değiştirin.
 4. Sonra o maddedeki `demo: true` satırını silin.
 
+Listedeki madde sayısı, yayın kontrolünün bulduğu sorun sayısına eşittir. Taslak çevirilerdeki örnek bölümler de listededir.
+
+Uydurma şirket adlarının sonunda "(Demo)" yazar. Örneğin "Postwerk Mail GmbH (Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
+
 Gerçek ürün bilgileri örnek değildir. Bu bilgiler `demo` işareti taşımaz. Örneğin ürünlerin durum etiketleri gerçektir.
+
+Durum etiketleri üç dilde şöyledir:
+
+- "Verfügbar", "Available" ve "Hazır" etiketi kodu yazılmış ve test edilmiş parçayı gösterir.
+- "In Entwicklung", "In development" ve "Geliştiriliyor" etiketi üzerinde çalışılan parçayı gösterir.
+- "Geplant", "Planned" ve "Planlandı" etiketi planlanan parçayı gösterir.
 
 ## Şirket bilgilerini doldurmak
 

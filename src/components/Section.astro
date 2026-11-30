@@ -17,8 +17,12 @@ interface Props {
   tint?: boolean;
   /** Maximum number of records for computed lists (home page teasers). */
   limit?: number;
+  /** Listing pages: the section follows the page head directly; its heading is for screen readers only. */
+  afterHead?: boolean;
+  /** Listing pages: the plain count shown directly above the cards. */
+  count?: string;
 }
-const { section, locale, route, tint = false, limit } = Astro.props;
+const { section, locale, route, tint = false, limit, afterHead = false, count } = Astro.props;
 const model = await getModel();
 const resolve = resolver(model, locale);
 const rich = (text?: string) => (text ? renderRich(text, resolve, { headingLevel: 3 }) : '');
@@ -44,16 +48,22 @@ const hidden = computedType && records.length === 0;
 {
   !hidden && (
     <section
-      class:list={['section', tint && 'section--tint', `section--${section.layout}`]}
+      class:list={['section', tint && 'section--tint', `section--${section.layout}`, afterHead && 'section--after-head']}
       id={section.id}
       aria-labelledby={section.layout === 'table' ? undefined : titleId}
       data-demo={section.demo ? '' : undefined}
     >
       <div class="wrap">
-        <div class="section-head">
-          <h2 id={titleId}>{fill(section.heading)}</h2>
-          {section.intro && section.layout !== 'prose' && <div class="lead-rich" set:html={rich(section.intro)} />}
-        </div>
+        {afterHead ? (
+          <h2 id={titleId} class="visually-hidden">
+            {fill(section.heading)}
+          </h2>
+        ) : (
+          <div class="section-head">
+            <h2 id={titleId}>{fill(section.heading)}</h2>
+            {section.intro && section.layout !== 'prose' && <div class="lead-rich" set:html={rich(section.intro)} />}
+          </div>
+        )}
 
         {section.layout === 'prose' && <div class="prose" set:html={rich(section.intro)} />}
 
@@ -200,6 +210,7 @@ const hidden = computedType && records.length === 0;
           </ul>
         )}
 
+        {computedType && count && <p class="count">{count}</p>}
         {computedType && <RecordCards routes={records} locale={locale} />}
 
         {section.layout === 'form' && <Form form={section.form} locale={locale} route={route} />}
