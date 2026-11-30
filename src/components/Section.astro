@@ -24,6 +24,7 @@ const resolve = resolver(model, locale);
 const rich = (text?: string) => (text ? renderRich(text, resolve, { headingLevel: 3 }) : '');
 const items: any[] = section.items ?? [];
 const titleId = `${section.id}-title`;
+// Table sections: the scroll box is the landmark (named by the heading), so the section itself stays unnamed.
 
 const COMPUTED: Record<string, string> = {
   products: 'product',
@@ -45,7 +46,7 @@ const hidden = computedType && records.length === 0;
     <section
       class:list={['section', tint && 'section--tint', `section--${section.layout}`]}
       id={section.id}
-      aria-labelledby={titleId}
+      aria-labelledby={section.layout === 'table' ? undefined : titleId}
       data-demo={section.demo ? '' : undefined}
     >
       <div class="wrap">

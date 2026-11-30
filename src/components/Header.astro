@@ -214,10 +214,11 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
     if (!isPanelMode()) return;
     for (const t of toggles) if (!t.parentElement!.contains(event.target as Node)) setSub(t, false);
   });
-  header.addEventListener('focusout', (event) => {
+  // Focus entering anything outside an open dropdown closes it (Safari does not focus clicked buttons,
+  // so this listens for focus arriving elsewhere rather than for focus leaving).
+  document.addEventListener('focusin', (event) => {
     if (!isPanelMode()) return;
-    const next = event.relatedTarget as Node | null;
-    for (const t of toggles) if (next && !t.parentElement!.contains(next)) setSub(t, false);
+    for (const t of toggles) if (!t.parentElement!.contains(event.target as Node)) setSub(t, false);
   });
 
   // Content-driven switch: when the labels do not fit in one row, use the menu disclosure.
