@@ -665,6 +665,13 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     white-space: nowrap;
   }
 
+  /* Items keep their natural width in the one-row header. When they do not fit, the menu row
+     overflows, which the header script detects and answers with the menu disclosure. */
+  html[data-js] .site-header:not([data-compact]) :is(.brand, .header-cta, .site-menu > *, .nav-list > li, .nav-link, .sub-toggle, .theme-button) {
+    flex-shrink: 0;
+    min-width: max-content;
+  }
+
   html[data-js] .site-header:not([data-compact]) .nav-item.has-sub {
     position: relative;
   }
