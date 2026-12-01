@@ -4,13 +4,17 @@ Bu depo corecore tanıtım sitesinin kaynak kodudur. Site, şirket sahipleri ve 
 
 Site üç dilde yayımlanır. Diller sırasıyla Almanca, İngilizce ve Türkçedir. Almanca ilk dildir.
 
-Sitedeki birçok metin örnek içeriktir. Yayından önce bu içerik gerçek içerikle değiştirilmelidir. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
+Sitedeki birçok metin örnek içeriktir. Sahip bu içeriği zamanla gerçek içerikle değiştirir. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
 
 ## Site nerede yayımlanır?
 
-Site GitHub Pages üzerinde yayımlanacak. Adres şudur: https://atonota.github.io/corecore.app/
+Site GitHub Pages üzerinde, kendi alan adında yayımlanır. Adres şudur: https://corecore.app/
 
-Kök adres ziyaretçiyi Almanca ana sayfaya gönderir. GitHub Pages kalıcı yönlendirme (301) yapamaz. Bu yüzden kök sayfa tarayıcıyı yönlendirir. Gerçek 301 yönlendirmesi için ileride kendi alan adının sunucusu ya da bir ara sunucu gerekir.
+Alan adı GitHub depo ayarlarında tanımlıdır. Bu yüzden derleme `CNAME` dosyası yazmaz. Site alan adının kökündedir. Derleme bunun için `SITE_URL=https://corecore.app` ve `SITE_BASE=/` değerlerini kullanır. Bu değerler `src/site.config.mjs` dosyasında varsayılandır.
+
+Kök adres ziyaretçiyi Almanca ana sayfaya gönderir. GitHub Pages kalıcı yönlendirme (301) yapamaz. Bu yüzden kök sayfa tarayıcıyı yönlendirir.
+
+Arama motorları siteyi bugün listelemez. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayrıntı `ICERIK.md` dosyasındadır.
 
 Adreslerin sonunda eğik çizgi yoktur. Örneğin `/de/produkte` adresini `de/produkte.html` dosyası karşılar.
 
@@ -24,7 +28,7 @@ Node.js 24 gerekir. Komutları sırayla çalıştırın:
 2. Siteyi derleyin: `npm run build`
 3. Derlenen siteyi açın: `npm run preview`
 
-`npm run build` iki çıktı üretir. `dist` klasörü yayımlanacak sitedir. `dist-pseudo` klasörü yalnız testler içindir. Bu klasörde bütün arayüz metinleri yüzde 40 uzatılır.
+`npm run build` iki çıktı üretir. `dist` klasörü yayımlanacak sitedir. `dist-pseudo` klasörü yalnız testler içindir. Bu klasörde bütün arayüz metinleri yüzde 40 uzatılır. Bu klasör arama motoru ayarı açık olarak derlenir. Böylece testler iki durumu da denetler.
 
 ## Testler
 
@@ -72,12 +76,13 @@ Fotoğrafların ilk görünüm ölçümü şöyledir:
 
 Sayfanın tamamı kaydırılınca en çok 374 KB fotoğraf indi. Bu ölçüm 390 piksel ve 3 kat yoğunlukta ürün sayfasında yapıldı.
 
-## Yayın öncesi kontrol
+## Örnek içerik listesi
 
-- `npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar.
-- `npm run check:publish` komutu örnek içerik kaldığında hata verir. Form adresi ya da şirket bilgileri boşsa da hata verir.
+`npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar. Liste sahibin düzenleme listesidir. Liste yayını durdurmaz.
 
-Yayın iş akışı bu kontrolü GitHub Pages adımından önce çalıştırır.
+## Yayın
+
+`main` dalına her gönderimde iş akışı çalışır. İş akışı paketleri kurar, siteyi derler ve testleri çalıştırır. Testler geçerse `dist` klasörü GitHub Pages'e yüklenir.
 
 ## Ürün adı ve adresler
 

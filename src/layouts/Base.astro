@@ -8,7 +8,8 @@ import Footer from '../components/Footer.astro';
 import MinimalChrome from '../components/MinimalChrome.astro';
 import { t } from '../i18n/index.mjs';
 import { absolute, type Route } from '../lib/site';
-import { SITE_BASE } from '../site.config.mjs';
+import { SITE_BASE, SEARCH_INDEXING } from '../site.config.mjs';
+import { robotsContent } from '../lib/robots.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
 import { DEFAULT_LOCALE } from '../data/registry.mjs';
 
@@ -34,6 +35,7 @@ const canonical = route ? absolute(route) : null;
 const published = alternates.filter((a) => a.route);
 const xDefault = alternates.find((a) => a.locale === DEFAULT_LOCALE)?.route ?? null;
 const ogLocale = locale.replace('-', '_');
+const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex });
 ---
 
 <!doctype html>
@@ -43,7 +45,8 @@ const ogLocale = locale.replace('-', '_');
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {robots && <meta name="robots" content={robots} />}
+    {robots && <meta name="googlebot" content={robots} />}
     {canonical && !noindex && <link rel="canonical" href={canonical} />}
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
     {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}

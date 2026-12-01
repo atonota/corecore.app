@@ -58,7 +58,7 @@ Sitedeki birçok metin örnektir. Örneğin müşteri adları, kişiler, rakamla
 3. Listedeki her maddeyi gerçek içerikle değiştirin.
 4. Sonra o maddedeki `demo: true` satırını silin.
 
-Listedeki madde sayısı, yayın kontrolünün bulduğu sorun sayısına eşittir. Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir.
+Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir. Bu liste bir kilit değildir. Örnek içerik kalsa da site yayımlanır.
 
 Uydurma şirket adlarının sonunda "(Demo)" yazar. Örneğin "Postwerk Mail GmbH (Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
 
@@ -101,7 +101,7 @@ Bir fotoğrafı değiştirmek için şu adımları izleyin:
 
 Fotoğraf kırpılırken yüzler görünür kalmalıdır. Bunu `focus` alanı sağlar. Örneğin `50% 20%` yüzü üst tarafta tutar. İlk sayı yatay, ikinci sayı dikey konumdur.
 
-Bir fotoğrafı olduğu gibi tutabilirsiniz. Önce fotoğrafın kaynağını ve lisansını `GORSEL-KAYNAKLARI.md` dosyasında kontrol edin. Sonra `demo: true` değerini `demo: false` yapın. `demo` satırı hiç yoksa yayın kontrolü fotoğrafı onaylanmamış sayar.
+Bir fotoğrafı olduğu gibi tutabilirsiniz. Önce fotoğrafın kaynağını ve lisansını `GORSEL-KAYNAKLARI.md` dosyasında kontrol edin. Sonra `demo: true` değerini `demo: false` yapın. `demo` satırı hiç yoksa liste fotoğrafı onaylanmamış sayar.
 
 ### Kişi fotoğrafları neden değişmeli?
 
@@ -109,7 +109,7 @@ Bazı fotoğraflar bir adın, bir sözün ya da bir görevin yanında durur. Ör
 
 Bu fotoğraflardaki kişiler gerçek kişilerdir. Ama o adları taşımazlar. O sözleri de söylemediler. Fotoğrafı yanlış bir adla yayımlamak bu kişileri yanıltıcı biçimde gösterir. Fotoğraf sitelerinin kuralları da bunu yasaklar. Örneğin Pexels, kişinin bir ürünü desteklediği izlenimini yasaklar. Unsplash da aynı şeyi önerir.
 
-Bu yüzden kişi fotoğraflarını onaylamayın. Her birini gerçek bir kişinin fotoğrafıyla değiştirin. O kişi fotoğrafın sitede kullanılmasına izin vermiş olmalıdır. Sonra kaydın `credit` alanına `provider: own` yazın. Yayın kontrolü kişi fotoğrafını ancak bundan sonra geçirir.
+Bu yüzden kişi fotoğraflarını onaylamayın. Her birini gerçek bir kişinin fotoğrafıyla değiştirin. O kişi fotoğrafın sitede kullanılmasına izin vermiş olmalıdır. Sonra kaydın `credit` alanına `provider: own` yazın. Kişi fotoğrafı ancak bundan sonra listeden çıkar.
 
 ### Fotoğraflar nasıl gösterilir?
 
@@ -146,12 +146,16 @@ Menü adları ve düğme metinleri `src/i18n` klasöründedir. Her dilin ayrı b
 
 Ortak terimler `src/i18n/glossary.json` dosyasındadır. Yeni metin yazarken bu terimleri kullanın.
 
-## Yayından önce son kontrol
+## Arama motorları
 
-`npm run check:publish` komutunu çalıştırın. Bu komut üç durumda hata verir:
+Site bugün yayında. Ama arama motorları siteyi listelemez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır.
 
-- Örnek içerik kaldıysa. Onay bekleyen fotoğraflar da örnek içeriktir.
-- Form adresi boşsa.
-- Şirket bilgileri eksikse.
+Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayar bugün `false` değerindedir. Bu durumda her sayfada bir not vardır. Not arama motorlarına "bu sayfayı listeleme" der. `robots.txt` dosyası ise arama motorlarının siteyi okumasına izin verir. Arama motoru notu ancak sayfayı okuyunca görür.
 
-Yayın iş akışı bu komutu kendisi de çalıştırır. Komut hata verirse site yayımlanmaz.
+Siteyi arama motorlarına açmak için şu adımları izleyin:
+
+1. `src/site.config.mjs` dosyasını açın.
+2. `SEARCH_INDEXING` satırının sonundaki `false` değerini `true` yapın.
+3. Değişikliği ana dala gönderin. Yayın iş akışı siteyi yeniden yayımlar.
+
+Bundan sonra sayfalardaki not kalkar. Teşekkür sayfası, 404 sayfası ve kök adres listelenmemeye devam eder.

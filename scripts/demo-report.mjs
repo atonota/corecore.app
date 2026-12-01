@@ -1,7 +1,7 @@
-// Writes DEMO-ICERIK-LISTESI.md: every item the publish gate blocks on, with its file,
-// so the owner can work through the list. The total equals the count of `npm run check:publish`.
+// Writes DEMO-ICERIK-LISTESI.md: every demo item and empty setting, with its file,
+// so the owner can work through the list before replacing the sample content.
 import { writeFileSync } from 'node:fs';
-import { publishBlockers } from './content-data.mjs';
+import { demoItems } from './content-data.mjs';
 import { COMPANY, CONTACT_CHANNELS, SOCIAL_LINKS } from '../src/site.config.mjs';
 
 const LOCALES = ['de-DE', 'en-GB', 'tr-TR'];
@@ -13,7 +13,7 @@ const SETTINGS = {
   'COMPANY.registered_address': 'Şirketin kayıtlı adresi boş.',
   'COMPANY.registration_number': 'Şirketin sicil numarası boş.',
 };
-const items = publishBlockers(COMPANY, CONTACT_CHANNELS);
+const items = demoItems(COMPANY, CONTACT_CHANNELS);
 const title = (data, locale) => data.translations?.[locale]?.title ?? data.id;
 const lines = [
   '# Demo içerik listesi',
@@ -39,7 +39,7 @@ lines.push(
   '',
   'Bütün fotoğraflar ücretsiz kaynaklardan indirildi. Kaynaklar `GORSEL-KAYNAKLARI.md` dosyasındadır. Her fotoğraf yayından önce onay ister. Fotoğrafı onaylamak için `src/data/images.yaml` dosyasında `demo: true` satırını `demo: false` yapın.',
   '',
-  'Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Yayın kontrolü bu fotoğrafları ancak `provider: own` yazınca geçer.',
+  'Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Sonra kaydın `credit` alanına `provider: own` yazın. Fotoğraf ancak bundan sonra bu listeden çıkar.',
   '',
 );
 for (const i of items.filter((x) => x.kind === 'image')) {

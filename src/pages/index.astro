@@ -7,10 +7,13 @@ import '../styles/global.css';
 import { getModel, href, absolute } from '../lib/site';
 import { t } from '../i18n/index.mjs';
 import { DEFAULT_LOCALE } from '../data/registry.mjs';
+import { SEARCH_INDEXING } from '../site.config.mjs';
+import { robotsContent } from '../lib/robots.mjs';
 
 const model = await getModel();
 const home = model.get('page:home', DEFAULT_LOCALE)!;
 const target = href(home);
+const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex: true });
 ---
 
 <!doctype html>
@@ -19,7 +22,8 @@ const target = href(home);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{t(DEFAULT_LOCALE, 'redirect.title')}</title>
-    <meta name="robots" content="noindex" />
+    <meta name="robots" content={robots} />
+    <meta name="googlebot" content={robots} />
     <link rel="canonical" href={absolute(home)} />
     <meta http-equiv="refresh" content={`0; url=${target}`} />
   </head>

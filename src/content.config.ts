@@ -165,7 +165,7 @@ const images = defineCollection({
     }),
     /** A person shown next to a name, quote or role: a stock portrait must be replaced before publishing. */
     portrait: z.boolean().default(false),
-    /** Required: true for a downloaded photo the owner has not approved; the publish gate blocks until it is false. */
+    /** Required: true for a downloaded photo the owner has not approved yet; the demo report lists it until it is false. */
     demo: z.boolean(),
   }),
 });

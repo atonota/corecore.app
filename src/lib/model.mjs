@@ -170,7 +170,7 @@ export function buildModel(collections) {
   };
 }
 
-/** Base-relative href ("/corecore.app/de/produkte") for a route url ("de/produkte"). */
+/** Base-relative href ("/de/produkte" at the domain root) for a route url ("de/produkte"). */
 export function hrefOf(base, url, query) {
   const q = query && Object.keys(query).length ? `?${new URLSearchParams(query).toString()}` : '';
   return `${base}${url}${q}`;

@@ -16,7 +16,7 @@ test('every page: canonical, hreflang and language selector follow the content m
     const alternates = Object.fromEntries(links.filter((l) => l.rel === 'alternate' && l.hreflang).map((l) => [l.hreflang, l.href]));
     const published = model.alternates(p.key).filter((a: any) => a.route);
     if (p.system) {
-      expect(html, p.url).toContain('<meta name="robots" content="noindex"');
+      expect(html, p.url).toMatch(/<meta name="robots" content="noindex(, nofollow)?"/);
       expect(canonical, p.url).toEqual([]);
       expect(alternates, p.url).toEqual({});
     } else {
@@ -81,7 +81,7 @@ test('root page forwards to the German home page, is not indexed and has a visib
   const res = await request.get('./');
   expect(res.status()).toBe(200);
   const html = await res.text();
-  expect(html).toContain('<meta name="robots" content="noindex"');
+  expect(html).toMatch(/<meta name="robots" content="noindex(, nofollow)?"/);
   expect(html).toMatch(new RegExp(`http-equiv="refresh" content="0; url=${SITE_BASE}de"`));
   expect(tags(html, 'link').find((l) => l.rel === 'canonical')?.href).toBe(absoluteUrl('de'));
   expect(html).toContain(`href="${SITE_BASE}de"`);

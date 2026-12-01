@@ -10,14 +10,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && PSEUDO_LOCALE=1 astro build",
+    "build": "astro build && PSEUDO_LOCALE=1 SEARCH_INDEXING=true astro build",
     "build:site": "astro build",
     "preview": "node scripts/serve.mjs --dir dist",
     "astro": "astro",
     "test:e2e": "playwright test",
     "test:e2e:report": "playwright show-report",
     "demo:report": "node scripts/demo-report.mjs",
-    "check:publish": "node scripts/check-publish.mjs",
     "images:credits": "node scripts/image-credits.mjs"
   },
   "dependencies": {

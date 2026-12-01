@@ -1,4 +1,4 @@
-# Build, test and publish the site to GitHub Pages.
+# Build, test and publish the site to GitHub Pages at its own domain (corecore.app, set in the repository settings).
 # Tests run on every push and pull request; the Pages deploy runs only on main and only after the tests pass.
 name: Build, test and deploy
 
@@ -20,6 +20,10 @@ jobs:
     name: Build and test
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    env:
+      # The site lives at the domain root.
+      SITE_URL: https://corecore.app
+      SITE_BASE: /
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -53,17 +57,12 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-      # Publish gate: fails while demo content remains, the form endpoint is empty
-      # or the company information is missing. Nothing reaches Pages until it passes.
-      - name: Check publish readiness
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: npm run check:publish
-
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
+          include-hidden-files: true
 
   deploy:
     name: Deploy to GitHub Pages

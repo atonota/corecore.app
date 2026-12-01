@@ -5,7 +5,7 @@
 # - alt: short description per locale (cards and portraits next to a name are decorative and show no alt)
 # - credit: provider (unsplash, pexels, pixabay, openverse, own), photo page slug, author, author handle, download date
 # - portrait: a person shown next to a name, quote or role (stock portraits must be replaced before publishing)
-# - demo: invented demo content; `npm run check:publish` fails while any photo carries it
+# - demo: true until the owner approves the photo (then false); `npm run demo:report` lists every photo still to check
 # GORSEL-KAYNAKLARI.md is generated from this file: run `npm run images:credits` after every change.
 
 home-hero:

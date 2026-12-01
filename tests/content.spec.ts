@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { PAGES, model, LOCALE_CODES } from './helpers';
 import { tags, textOf, mainOf, section } from './html';
@@ -135,17 +135,15 @@ test('collections are filled like a complete template', () => {
   }
 });
 
-test('publish gate fails while demo content remains; the demo report lists the items', () => {
-  const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
+test('the demo report lists the demo items; demo markers are a checklist, not a publish lock', () => {
   const demoLeft = readContent().files.some(
     ({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)),
   );
-  // Today the site is full of demo content, so the gate must fail; once the owner has replaced it, it may pass.
-  if (demoLeft) {
-    expect(gate.status).toBe(1);
-    expect(gate.stderr).toContain('demo');
-  }
-  if (!CONTACT_CHANNELS.form_endpoint) expect(gate.stderr).toContain('form_endpoint is empty');
+  // Owner's decision (1 December 2026): the publish lock is removed; nothing blocks a deploy.
+  const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
+  expect(pkg.scripts['check:publish']).toBeUndefined();
+  expect(existsSync('scripts/check-publish.mjs')).toBe(false);
+  expect(readFileSync('.github/workflows/deploy.yml', 'utf8')).not.toContain('check:publish');
   execFileSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
   const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
   for (const l of LOCALE_CODES) expect(report).toContain(`## Örnek bölümler: ${l}`);

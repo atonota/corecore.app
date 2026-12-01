@@ -55,7 +55,7 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 
 Bütün fotoğraflar ücretsiz kaynaklardan indirildi. Kaynaklar `GORSEL-KAYNAKLARI.md` dosyasındadır. Her fotoğraf yayından önce onay ister. Fotoğrafı onaylamak için `src/data/images.yaml` dosyasında `demo: true` satırını `demo: false` yapın.
 
-Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Yayın kontrolü bu fotoğrafları ancak `provider: own` yazınca geçer.
+Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Sonra kaydın `credit` alanına `provider: own` yazın. Fotoğraf ancak bundan sonra bu listeden çıkar.
 
 - **home-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/home-hero.jpg`
 - **products-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/products-hero.jpg`

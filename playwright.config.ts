@@ -5,7 +5,7 @@ import { defineConfig, devices } from '@playwright/test';
 // PW_PORT: use another port when 4341 is taken; the pseudo-localised build is served on PW_PORT + 1.
 const PORT = process.env.PW_PORT ? Number(process.env.PW_PORT) : 4341;
 if (!Number.isInteger(PORT) || PORT < 1 || PORT > 65534) throw new Error(`Invalid PW_PORT: ${process.env.PW_PORT}`);
-const rawBase = (process.env.SITE_BASE || '/corecore.app/').replace(/^\/+|\/+$/g, '');
+const rawBase = (process.env.SITE_BASE || '/').replace(/^\/+|\/+$/g, '');
 const BASE_PATH = rawBase ? `/${rawBase}/` : '/';
 export const BASE_URL = `http://127.0.0.1:${PORT}${BASE_PATH}`;
 export const PSEUDO_URL = `http://127.0.0.1:${PORT + 1}${BASE_PATH}`;

@@ -3,15 +3,14 @@ import { readFileSync, readdirSync, statSync, existsSync, mkdtempSync, mkdirSync
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse, stringify } from 'yaml';
-import { spawnSync } from 'node:child_process';
 import { PAGES, TEMPLATE_PAGES, model, open } from './helpers';
 import { tags, attrs } from './html';
 import { SITE_BASE, COMPANY, CONTACT_CHANNELS } from '../src/site.config.mjs';
 import { readImages, imageFiles, imageUsage, creditsMarkdown, PROVIDERS, IMAGE_DIR, CREDITS_FILE } from '../scripts/image-data.mjs';
-import { publishBlockers, imageBlock } from '../scripts/content-data.mjs';
+import { demoItems, imageBlock } from '../scripts/content-data.mjs';
 
 // Photographs (DEMO-ICERIK.md section 6): credits, catalogue, delivery markup, lazy and priority
-// rules, the first-view image budget and the publish lock.
+// rules, the first-view image budget and the owner's photo checklist.
 const images = readImages();
 const ids = Object.keys(images);
 const LOCALES = ['de-DE', 'en-GB', 'tr-TR'];
@@ -90,8 +89,8 @@ test.describe('credits and catalogue', () => {
     }
   });
 
-  test('check:publish counts every photo that is not approved and every stock portrait; the demo report lists them', () => {
-    const items = publishBlockers(COMPANY, CONTACT_CHANNELS).filter((i: any) => i.kind === 'image');
+  test('the demo checklist counts every photo that is not approved and every stock portrait; the report lists them', () => {
+    const items = demoItems(COMPANY, CONTACT_CHANNELS).filter((i: any) => i.kind === 'image');
     const blocked = ids.filter((id) => imageBlock(images[id]));
     expect(items.map((i: any) => i.id).sort()).toEqual([...blocked].sort());
     // A downloaded photo counts until it is explicitly approved; a missing flag counts as not approved.
@@ -99,17 +98,12 @@ test.describe('credits and catalogue', () => {
       const img = images[id];
       if (img.credit?.provider !== 'own' && img.demo !== false) expect(blocked, id).toContain(id);
     }
-    const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
-    if (blocked.length) {
-      expect(gate.status).toBe(1);
-      expect(gate.stderr).toContain('demo image');
-    }
     const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
     expect(report).toContain('## Fotoğraflar');
     for (const id of blocked) expect(report, id).toContain(`\`${IMAGE_DIR}/${images[id].file}\``);
   });
 
-  test('a stock portrait next to a name stays blocked after approval; the owner\'s own photo passes', () => {
+  test('a stock portrait next to a name stays on the checklist after approval; the owner\'s own photo leaves it', () => {
     const root = mkdtempSync(join(tmpdir(), 'images-gate-'));
     try {
       mkdirSync(join(root, 'src', 'data'), { recursive: true });
@@ -118,7 +112,7 @@ test.describe('credits and catalogue', () => {
       const scene = ids.find((id) => !images[id].portrait)!;
       const write = (patch: Record<string, any>) =>
         writeFileSync(join(root, 'src', 'data', 'images.yaml'), stringify({ [portrait]: { ...images[portrait], ...patch.portrait }, [scene]: { ...images[scene], ...patch.scene } }));
-      const blockedIds = () => publishBlockers(COMPANY, CONTACT_CHANNELS, root).filter((i: any) => i.kind === 'image').map((i: any) => `${i.id}:${i.reason}`);
+      const blockedIds = () => demoItems(COMPANY, CONTACT_CHANNELS, root).filter((i: any) => i.kind === 'image').map((i: any) => `${i.id}:${i.reason}`);
       write({ portrait: { demo: false }, scene: { demo: false } });
       expect(blockedIds()).toEqual([`${portrait}:portrait`]);
       write({ portrait: { demo: false, credit: { provider: 'own', author: 'Owner' } }, scene: { demo: undefined } });

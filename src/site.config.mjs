@@ -10,14 +10,21 @@ export const IDENTITY_NAME = 'idp pass';
 /** First application. */
 export const FIRST_APP_NAME = 'HRMS TR';
 
-/** Deployment origin and base path. Override with SITE_URL and SITE_BASE at build time. */
-export const SITE_URL = process.env.SITE_URL || 'https://atonota.github.io';
-export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/corecore.app/');
+/** Deployment origin and base path: the site lives at the root of its own domain. Override with SITE_URL and SITE_BASE at build time. */
+export const SITE_URL = process.env.SITE_URL || 'https://corecore.app';
+export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/');
+
+/**
+ * Search engine switch. While it is false, every page carries `noindex, nofollow` for robots and googlebot;
+ * robots.txt still allows crawling so crawlers can read that. Set it to true when the owner opens the site
+ * to search engines. (The SEARCH_INDEXING environment variable overrides it; the test-only long-text build uses it.)
+ */
+export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_INDEXING === 'true' : false;
 
 /** Public addresses of the sister sites. */
-export const DEV_SITE_URL = 'https://atonota.github.io/corecore.dev/';
-export const IDENTITY_SITE_URL = 'https://atonota.github.io/idpass.dev/';
-/** Planned domains (not live yet). */
+export const DEV_SITE_URL = 'https://corecore.dev/';
+export const IDENTITY_SITE_URL = 'https://idpass.dev/';
+/** Domains of the two corecore sites. */
 export const APP_DOMAIN = 'corecore.app';
 export const DEV_DOMAIN = 'corecore.dev';
 
@@ -41,8 +48,8 @@ export const WCAG_URL = 'https://www.w3.org/TR/WCAG22/';
 
 /**
  * Company settings. The footer and the legal pages show a field only when it has a value.
- * Today they hold German placeholder ("Muster") values marked as demo; `npm run check:publish`
- * fails until the owner replaces them with verified data and removes the demo flag.
+ * Today they hold German placeholder ("Muster") values marked as demo; `npm run demo:report`
+ * lists them until the owner replaces them with verified data and removes the demo flag.
  */
 export const COMPANY = {
   demo: true,

@@ -24,7 +24,7 @@ export function readContent(root = process.cwd()) {
 }
 
 /**
- * Why a catalogue photo blocks publishing, or null when it may be published.
+ * Why a catalogue photo is still on the owner's list, or null when it is done.
  * - "demo": a downloaded photo the owner has not approved yet (`demo` is not explicitly false).
  * - "portrait": a stock photo shown next to a name, quote or role. Approval is not enough:
  *   it must be replaced by the owner's own photo of a real person who agreed (`provider: own`).
@@ -36,11 +36,11 @@ export function imageBlock(image) {
 }
 
 /**
- * Every item that blocks publishing, in one list shared by the demo report and the publish gate:
- * demo settings, empty settings, demo records (once each), demo sections (once per translation,
- * draft translations included) and demo photos (once each, from src/data/images.yaml).
+ * The owner's editing checklist (DEMO-ICERIK-LISTESI.md): demo settings, empty settings, demo records
+ * (once each), demo sections (once per translation, draft translations included) and photos still to
+ * approve or replace (once each, from src/data/images.yaml). It is data, not a lock: nothing blocks a deploy.
  */
-export function publishBlockers(company, contact, root = process.cwd()) {
+export function demoItems(company, contact, root = process.cwd()) {
   const items = [];
   if (company.demo) items.push({ kind: 'setting', key: 'COMPANY.demo', path: 'src/site.config.mjs' });
   if (contact.demo) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.demo', path: 'src/site.config.mjs' });

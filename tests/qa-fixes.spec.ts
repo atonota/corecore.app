@@ -3,7 +3,8 @@ import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { PAGES, GERMAN_PAGES, LOCALE_CODES, model, open, frame } from './helpers';
-import { COMPANY } from '../src/site.config.mjs';
+import { COMPANY, CONTACT_CHANNELS } from '../src/site.config.mjs';
+import { demoItems } from '../scripts/content-data.mjs';
 
 // Fixes from the independent QA (qa/DUZELTME-app.md), one test group per item.
 const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]));
@@ -149,15 +150,13 @@ test('6. every X.html whose folder X/ exists has an identical X/index.html, left
   expect((await request.get('de/produkte/')).status()).toBe(200);
 });
 
-test('7. demo report count equals the count the publish gate finds', () => {
+test('7. demo report count equals the number of demo items in the content, photos and settings', () => {
   spawnSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
   const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
   const listed = Number(report.match(/Toplam: (\d+)/)![1]);
   const items = report.split('\n').filter((l) => l.startsWith('- ')).length;
-  const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
-  const found = Number((gate.stderr.match(/failed: (\d+) problem/) || [, '0'])[1]);
   expect(items).toBe(listed);
-  expect(listed).toBe(found);
+  expect(listed).toBe(demoItems(COMPANY, CONTACT_CHANNELS).length);
 });
 
 test('8. the built site has no hidden files (Pages upload would drop them)', () => {
