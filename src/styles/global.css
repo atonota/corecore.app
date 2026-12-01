@@ -216,7 +216,8 @@ ol[role='list'] {
   width: 100%;
   max-width: var(--page-max);
   margin-inline: auto;
-  padding-inline: var(--gutter);
+  /* viewport-fit=cover lets the page run under a notch in landscape; the safe area keeps the content clear of it. */
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
 }
 
 .section {
@@ -3211,10 +3212,10 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   z-index: 20;
   display: flex;
   flex-direction: column;
+  /* svh is the part of the screen a phone browser always shows; vh and dvh also count the space under its bars. */
   min-block-size: 30vh;
   max-block-size: 45vh;
-  overflow-y: auto;
-  overscroll-behavior: contain;
+  overflow: hidden;
   background: var(--c-inverse-bg);
   color: var(--c-inverse-ink);
   box-shadow: var(--sh-3);
@@ -3226,10 +3227,10 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     visibility var(--dur) var(--ease);
 }
 
-@supports (min-block-size: 30dvh) {
+@supports (min-block-size: 30svh) {
   .consent {
-    min-block-size: 30dvh;
-    max-block-size: 45dvh;
+    min-block-size: 30svh;
+    max-block-size: 45svh;
   }
 }
 
@@ -3242,12 +3243,31 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     visibility 0s var(--ease);
 }
 
+/* The banner is a column: the text part scrolls inside the banner, the action row stays at its bottom edge.
+   If even the buttons do not fit (very large text), the whole banner content scrolls. */
 .consent-inner {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: var(--sp-4);
-  /* Auto margins centre the content and fall back to the top when it is taller than the banner. */
-  margin-block: auto;
-  padding-block: var(--sp-5);
+  flex: 1 1 auto;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-block: var(--sp-4) max(var(--sp-4), env(safe-area-inset-bottom));
+}
+
+.consent-body {
+  display: grid;
+  align-content: start;
+  gap: var(--sp-4);
+  flex: 1 1 auto;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.consent-actions {
+  flex: none;
 }
 
 .consent h2 {
@@ -3264,9 +3284,18 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 
 .consent-actions {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  /* Two columns on phones keep the action row short, so the buttons fit next to the text. The column minimum is
+     in rem: with large text the buttons stack, and no word is broken inside a button. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   gap: var(--sp-3);
   max-inline-size: 44rem;
+}
+
+/* Narrower side padding on phones leaves room for the button label. */
+@media (max-width: 59.99rem) {
+  .consent-actions .btn {
+    padding-inline: var(--sp-3);
+  }
 }
 
 /* Accept and reject carry exactly the same weight (GDPR, EDPB guidance). */
@@ -3335,9 +3364,17 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 
 @media (min-width: 60rem) {
   .consent-inner {
+    display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     align-items: center;
+    align-content: center;
     column-gap: var(--sp-7);
+    padding-block: var(--sp-5) max(var(--sp-5), env(safe-area-inset-bottom));
+  }
+
+  /* On wide screens the text, the categories and the buttons share one grid again. */
+  .consent-body {
+    display: contents;
   }
 
   .consent-head {

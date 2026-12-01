@@ -150,6 +150,69 @@ test.describe('consent banner', () => {
     await expect(page.getByRole('button', { name: messages['de-DE']['consent.save'] })).toBeInViewport();
   });
 
+  // iPhone Safari (owner's screenshots, 1 December 2026): the bottom bars cover part of the layout viewport.
+  // 390x664 and 320x568 are phone heights minus those bars. Every button must be fully on screen and clickable,
+  // with the settings closed and open, and the banner keeps to 30 to 45 percent of the visible height.
+  const buttonsOnScreen = async (page: Page, height: number) => {
+    const banner = page.locator('[data-consent]');
+    const box = (await banner.boundingBox())!;
+    expect(box.height / height, 'banner share').toBeGreaterThanOrEqual(0.3 - 0.005);
+    expect(box.height / height, 'banner share').toBeLessThanOrEqual(0.45 + 0.005);
+    const buttons = banner.locator('.consent-actions button:visible');
+    expect(await buttons.count()).toBeGreaterThanOrEqual(3);
+    for (const b of await buttons.all()) {
+      await expect(b).toBeInViewport({ ratio: 1 });
+      const hit = await b.evaluate((el) => {
+        const r = el.getBoundingClientRect();
+        return el.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+      });
+      expect(hit, await b.innerText()).toBe(true);
+    }
+  };
+  for (const [width, height] of [
+    [390, 664],
+    [320, 568],
+  ]) {
+    for (const locale of ['de', 'en-gb', 'tr']) {
+      test(`phone with browser bars ${width}x${height} /${locale}: every button visible and clickable, settings closed and open`, async ({ page }) => {
+        await page.setViewportSize({ width, height });
+        await open(page, locale);
+        await expect(bannerOpen(page)).toBeVisible();
+        await page.waitForTimeout(400);
+        await buttonsOnScreen(page, height);
+        await page.locator('[data-consent-action="settings"]').click();
+        await expect(page.locator('[data-consent-action="save"]')).toBeVisible();
+        await buttonsOnScreen(page, height);
+      });
+    }
+  }
+
+  test('phone with browser bars, 200 % text: the text part scrolls inside the banner', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 664 });
+    await open(page, 'de');
+    await setRootFontSize(page, 200);
+    await expect(bannerOpen(page)).toBeVisible();
+    const body = page.locator('[data-consent] .consent-body');
+    expect(await body.evaluate((el) => el.scrollHeight > el.clientHeight && getComputedStyle(el).overflowY === 'auto')).toBe(true);
+    const box = (await page.locator('[data-consent]').boundingBox())!;
+    expect(box.height / 664).toBeLessThanOrEqual(0.455);
+    await expect(page.getByRole('button', { name: messages['de-DE']['consent.accept'] })).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole('button', { name: messages['de-DE']['consent.reject'] })).toBeInViewport({ ratio: 1 });
+  });
+
+  test('iPhone profile: every banner button visible and clickable @touch', async ({ page }) => {
+    await open(page, 'tr');
+    await expect(bannerOpen(page)).toBeVisible();
+    await page.waitForTimeout(400);
+    const height = page.viewportSize()!.height;
+    await buttonsOnScreen(page, height);
+    await page.locator('[data-consent-action="settings"]').tap();
+    await expect(page.locator('[data-consent-action="save"]')).toBeVisible();
+    await buttonsOnScreen(page, height);
+    await page.locator('[data-consent-action="reject"]').tap();
+    await expect(bannerOpen(page)).toHaveCount(0);
+  });
+
   test('without JavaScript the banner never shows', async ({ browser }) => {
     const context = await browser.newContext({ javaScriptEnabled: false });
     const page = await context.newPage();

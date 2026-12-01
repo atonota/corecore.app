@@ -24,6 +24,7 @@ const categories = [
 
 <section class="consent" aria-labelledby="consent-title" data-consent hidden>
   <div class="wrap consent-inner">
+    <div class="consent-body">
     <div class="consent-head consent-text">
       <h2 id="consent-title">{t(locale, 'consent.title')}</h2>
       <p>{t(locale, 'consent.text')}</p>
@@ -50,6 +51,7 @@ const categories = [
         ))
       }
     </fieldset>
+    </div>
     <div class="consent-actions">
       <button class="btn btn-consent" type="button" data-consent-action="accept">{t(locale, 'consent.accept')}</button>
       <button class="btn btn-consent" type="button" data-consent-action="reject">{t(locale, 'consent.reject')}</button>
