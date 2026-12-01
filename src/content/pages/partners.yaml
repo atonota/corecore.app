@@ -45,7 +45,7 @@ translations:
             value: 20 % Rabatt
             featured: true
             text: |
-              - Zertifizierte Schulung für Ihr Team
+              - Schulung mit Abschlussnachweis für Ihr Team
               - Eigene Testumgebung für Vorführungen
               - Gemeinsame Kundentermine mit unserem Team
           - title: Technologie
@@ -58,13 +58,13 @@ translations:
         layout: comparison
         demo: true
         heading: Die Stufen im Vergleich
-        intro: Jede Stufe baut auf der vorherigen auf. Wechseln können Sie jederzeit, sobald Ihr Geschäft es verlangt.
+        intro: Jede Stufe baut auf der vorherigen auf. Wechseln können Sie jederzeit, wenn Ihr Geschäft es verlangt.
         columns: [Leistung, Empfehlung, Einführung, Technologie]
         rows:
           - [Vergütung, "10 % Provision", "20 % Rabatt", Nach Vereinbarung]
           - [Vertriebsmaterial in drei Sprachen, "yes", "yes", "yes"]
           - [Feste Ansprechperson, "yes", "yes", "yes"]
-          - [Zertifizierte Schulung, "no", "yes", "yes"]
+          - [Schulung mit Abschlussnachweis, "no", "yes", "yes"]
           - [Eigene Testumgebung für Vorführungen, "no", "yes", "yes"]
           - [Gemeinsame Kundentermine, "partial", "yes", "yes"]
           - [Zugang zu Vorabversionen, "no", "partial", "yes"]
@@ -126,15 +126,15 @@ translations:
             value: 20% discount
             featured: true
             text: |
-              - Certified training for your team
+              - Training with a certificate of completion for your team
               - Your own test environment for demonstrations
               - Joint customer meetings with our team
           - title: Technology
-            value: Tailored
+            value: By arrangement
             text: |
               - Access to preview releases
               - Joint roadmap sessions
-              - Technical exchange directly with the development team
+              - Direct technical discussions with the development team
       - id: vergleich
         layout: comparison
         demo: true
@@ -145,8 +145,8 @@ translations:
           - [Reward, "10% commission", "20% discount", Tailored]
           - [Sales material in three languages, "yes", "yes", "yes"]
           - [A named contact, "yes", "yes", "yes"]
-          - [Certified training, "no", "yes", "yes"]
-          - [Own test environment for demonstrations, "no", "yes", "yes"]
+          - [Training with a certificate, "no", "yes", "yes"]
+          - [Your own test environment for demonstrations, "no", "yes", "yes"]
           - [Joint customer meetings, "partial", "yes", "yes"]
           - [Access to preview releases, "no", "partial", "yes"]
           - [Roadmap sessions with the engineering team, "no", "no", "yes"]
@@ -157,7 +157,7 @@ translations:
           - title: Send an enquiry
             text: Describe your company and your customers in a few sentences. That is all it takes to begin.
           - title: Conversation
-            text: In a first conversation we agree together which level suits you.
+            text: In an initial conversation we agree which level suits you.
           - title: Training
             text: Your team gets to know the product and rehearses an implementation on a real example.
           - title: Start
@@ -168,7 +168,7 @@ translations:
             query: { intent: partnership }
   tr-TR:
     status: published
-    title: "İş ortağımız olun: Sizin müşterileriniz, bizim temelimiz"
+    title: "İş ortağımız olun: sizin müşterileriniz, bizim temelimiz"
     summary: Kurulum yapan, eklenti geliştiren ya da bizi başkalarına öneren şirketler için {{PRODUCT_NAME}} iş ortaklığının düzeyleri, avantajları ve başvuru yolu.
     body: |
       İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size özel bir muhatapla yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
@@ -180,12 +180,12 @@ translations:
         items:
           - icon: open
             title: Açık temel
-            text: Kod açıktır. Kimsenin sizden kilitleyip saklayamayacağı bir şeyin üzerine inşa edersiniz.
+            text: Kod açıktır. Kimsenin sizden saklayamayacağı ya da kilit altına alamayacağı bir temel üzerine kurarsınız.
           - icon: learn
             title: Kalıcı eğitim
             text: Ekibiniz ürünü slaytlarla değil, gerçek örneklerle öğrenir.
           - icon: handshake
-            title: Sabit muhatap
+            title: Size ayrılmış irtibat kişisi
             text: Müşterilerinizi tanıyan ve aradığınızda telefonu açan bir insan.
           - icon: globe
             title: Üç dil
@@ -200,7 +200,7 @@ translations:
           - title: Öneri ortağı
             value: "%10 komisyon"
             text: |
-              - Kişisel bir bağlantıyla öneri
+              - Size özel bir bağlantıyla müşteri yönlendirme
               - Üç dilde satış malzemesi
               - Her müşterinin ilk on iki ayı için komisyon
           - title: Kurulum ortağı

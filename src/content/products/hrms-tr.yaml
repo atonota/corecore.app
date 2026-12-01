@@ -27,7 +27,7 @@ translations:
           - title: Weiterleitung
             text: Der Antrag geht ohne Umweg an die zuständige Führungskraft.
           - title: Entscheidung
-            text: Die Führungskraft genehmigt oder lehnt ab. Der KI-Assistent kann die Freigabe vorbereiten, die Entscheidung trifft aber immer die Führungskraft.
+            text: Die Führungskraft genehmigt den Antrag oder lehnt ihn ab. Der KI-Assistent kann die Freigabe vorbereiten, die Entscheidung trifft aber immer die Führungskraft.
       - id: kern
         layout: iconlist
         heading: "Was {{FIRST_APP_NAME}} können soll"
@@ -86,7 +86,7 @@ translations:
           - label: "Demo anfragen"
             to: page:contact
             query: { intent: demo, product_id: hrms-tr }
-          - label: "Einführung ansehen"
+          - label: "Einführung und Migration ansehen"
             to: service:einfuehrung
 
   en-GB:
@@ -204,7 +204,7 @@ translations:
           - title: "İzin talepleri"
             icon: leave
             status: progress
-            text: "Talep açılır, doğru kişiye gider, karara bağlanır. Sepette bekleyen form yerine tek ve açık bir yol vardır."
+            text: "Talep açılır, doğru kişiye gider, karara bağlanır. Evrak sepetinde bekleyen form yerine tek ve açık bir yol vardır."
           - title: "Telefondan onay"
             icon: phone
             status: progress
@@ -229,7 +229,7 @@ translations:
         layout: prose
         heading: Planlanan kapsam
         intro: |
-          Uygulama, Türkiye'deki mevzuatın etrafında kuruluyor. Plan şu konuları kapsıyor:
+          Uygulama, Türkiye'deki mevzuata göre kuruluyor. Plan şu konuları kapsıyor:
 
           - SGK primleri, gelir vergisi ve damga vergisiyle bordro
           - Kıdem tazminatı ve ihbar süreleri

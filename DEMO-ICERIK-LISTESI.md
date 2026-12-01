@@ -16,7 +16,7 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 
 ## Bütünüyle örnek kayıtlar
 
-- **Karriere: Arbeit, die sich sehen lassen kann** kaydının tamamı örnektir. Dosya: `src/content/pages/careers.yaml`
+- **Arbeit, die sich sehen lassen kann** kaydının tamamı örnektir. Dosya: `src/content/pages/careers.yaml`
 - **Cookie-Richtlinie** kaydının tamamı örnektir. Dosya: `src/content/pages/cookies.yaml`
 - **Kundengeschichten** kaydının tamamı örnektir. Dosya: `src/content/pages/customers.yaml`
 - **Auftragsverarbeitungsvertrag** kaydının tamamı örnektir. Dosya: `src/content/pages/data_processing.yaml`
@@ -30,7 +30,7 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 - **Hinweisgebersystem** kaydının tamamı örnektir. Dosya: `src/content/pages/speak_up.yaml`
 - **Unterauftragsverarbeiter** kaydının tamamı örnektir. Dosya: `src/content/pages/subprocessors.yaml`
 - **Lieferanten: Verlässlichkeit auf beiden Seiten** kaydının tamamı örnektir. Dosya: `src/content/pages/suppliers.yaml`
-- **Vielen Dank für Ihre Nachricht** kaydının tamamı örnektir. Dosya: `src/content/pages/thank_you.yaml`
+- **Danke für Ihr Interesse** kaydının tamamı örnektir. Dosya: `src/content/pages/thank_you.yaml`
 - **Betreuung und Wartung** kaydının tamamı örnektir. Dosya: `src/content/services/betreuung.yaml`
 - **Einführung und Migration** kaydının tamamı örnektir. Dosya: `src/content/services/einfuehrung.yaml`
 - **Integrationen** kaydının tamamı örnektir. Dosya: `src/content/services/integration.yaml`
@@ -42,20 +42,21 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 - **Atlas Ölçüm: Schichtplanung ohne Engpässe** kaydının tamamı örnektir. Dosya: `src/content/stories/atlas.yaml`
 - **Brightwell Analytics: KI mit klaren Regeln** kaydının tamamı örnektir. Dosya: `src/content/stories/brightwell.yaml`
 - **Nordlicht Logistik: Urlaub in Minuten statt Tagen** kaydının tamamı örnektir. Dosya: `src/content/stories/nordlicht.yaml`
-- **Mittelstand 2026: viele Programme, klare Regeln für KI** kaydının tamamı örnektir. Dosya: `src/content/resources/mittelstand-report.yaml`
+- **Mittelstand 2026 (Demo): viele Programme, klare Regeln für KI** kaydının tamamı örnektir. Dosya: `src/content/resources/mittelstand-report.yaml`
 - **{{INVESTOR_NAME}} beteiligt sich an {{PRODUCT_NAME}} und {{IDENTITY_NAME}}** kaydının tamamı örnektir. Dosya: `src/content/resources/news-investor.yaml`
-- **Neues Büro in İstanbul eröffnet** kaydının tamamı örnektir. Dosya: `src/content/resources/news-istanbul-office.yaml`
+- **Neues Büro in Istanbul eröffnet** kaydının tamamı örnektir. Dosya: `src/content/resources/news-istanbul-office.yaml`
 - **Partnerprogramm für Beratungshäuser gestartet** kaydının tamamı örnektir. Dosya: `src/content/resources/news-partner-programme.yaml`
 - **Erste Vorschau: Zwölf Pilotunternehmen testen das Panel** kaydının tamamı örnektir. Dosya: `src/content/resources/news-platform-preview.yaml`
-- **Unabhängige Sicherheitsprüfung abgeschlossen** kaydının tamamı örnektir. Dosya: `src/content/resources/news-security-audit.yaml`
+- **Unabhängige Sicherheitsprüfung abgeschlossen (Demo)** kaydının tamamı örnektir. Dosya: `src/content/resources/news-security-audit.yaml`
 - **Vom Aktenschrank zur digitalen Personalakte in fünf Schritten** kaydının tamamı örnektir. Dosya: `src/content/resources/personalakte.yaml`
 - **Webinar: Urlaubsanträge in zehn Minuten einrichten** kaydının tamamı örnektir. Dosya: `src/content/resources/webinar-urlaub.yaml`
-- **Backend-Entwicklung mit Frappe (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/backend.yaml`
-- **Kundenerfolg Türkei (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/customer-success.yaml`
-- **Produktdesign (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/design.yaml`
-- **Frontend-Entwicklung mit React (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/frontend.yaml`
-- **Plattformbetrieb und DevOps (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/platform-operations.yaml`
-- **Technische Redaktion und Lokalisierung (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/technical-writing.yaml`
+- **Senior Python-Backend-Entwickler (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/backend.yaml`
+- **Mid-Level Customer Success Manager Türkei (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/customer-success.yaml`
+- **Mid-Level Product Designer (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/design.yaml`
+- **Junior Frontend-Entwickler (React, TypeScript) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/frontend.yaml`
+- **Mid-Level Full-stack-Entwickler (Python, React) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/fullstack.yaml`
+- **Senior DevOps Engineer (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/platform-operations.yaml`
+- **Mid-Level Technical Writer (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/technical-writing.yaml`
 
 ## Fotoğraflar
 
@@ -125,9 +126,9 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 
 ## Örnek bölümler: de-DE
 
-- **Karriere: Arbeit, die sich sehen lassen kann** sayfasındaki **Was wir bieten** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `vorteile`
-- **Karriere: Arbeit, die sich sehen lassen kann** sayfasındaki **Aus dem Team** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `stimme`
-- **Karriere: Arbeit, die sich sehen lassen kann** sayfasındaki **Fragen rund um Ihre Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
+- **Arbeit, die sich sehen lassen kann** sayfasındaki **Was wir bieten** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `vorteile`
+- **Arbeit, die sich sehen lassen kann** sayfasındaki **Aus dem Team** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `stimme`
+- **Arbeit, die sich sehen lassen kann** sayfasındaki **Fragen rund um Ihre Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
 - **Ein offenes Fundament für Unternehmenssoftware** sayfasındaki **Das Unternehmen in Zahlen** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `zahlen`
 - **Ein offenes Fundament für Unternehmenssoftware** sayfasındaki **Ein Investor, der beide Hälften trägt** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `investor`
 - **Ein offenes Fundament für Unternehmenssoftware** sayfasındaki **Führungsteam** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `team`
@@ -144,7 +145,7 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.** sayfasındaki **Diese Unternehmen planen bereits mit uns** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `kunden`
 - **Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.** sayfasındaki **Was der Pilotbetrieb zeigt** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `zahlen`
 - **Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.** sayfasındaki **Stimmen aus dem Pilotbetrieb** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `stimmen`
-- **Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.** sayfasındaki **Pläne und Preise** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `plaene`
+- **Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.** sayfasındaki **Tarife und Preise** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `plaene`
 - **Kapital mit langem Atem für ein offenes Fundament** sayfasındaki **Die Runde auf einen Blick** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `kennzahlen`
 - **Kapital mit langem Atem für ein offenes Fundament** sayfasındaki **Wer {{INVESTOR_NAME}} ist** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `investor`
 - **Kapital mit langem Atem für ein offenes Fundament** sayfasındaki **Warum {{INVESTOR_NAME}} eingestiegen ist** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `warum`
@@ -157,12 +158,12 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kapital mit langem Atem für ein offenes Fundament** sayfasındaki **Sprechen wir über die nächsten Kapitel** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `kontakt`
 - **Neuigkeiten** sayfasındaki **Fakten für die Presse** bölümü örnektir. Dosya: `src/content/pages/news.yaml`, bölüm: `pressefakten`
 - **Partner werden: Ihre Kunden, unser Fundament** sayfasındaki **Die Stufen im Vergleich** bölümü örnektir. Dosya: `src/content/pages/partners.yaml`, bölüm: `vergleich`
-- **Produkte** sayfasındaki **Pläne und Preise** bölümü örnektir. Dosya: `src/content/pages/products.yaml`, bölüm: `preise`
+- **Produkte** sayfasındaki **Tarife und Preise** bölümü örnektir. Dosya: `src/content/pages/products.yaml`, bölüm: `preise`
 - **Unsere Verantwortung** sayfasındaki **Schritte, die wir schon gegangen sind** bölümü örnektir. Dosya: `src/content/pages/responsibility.yaml`, bölüm: `meilensteine`
 - **Dienstleistungen** sayfasındaki **So verläuft eine Zusammenarbeit** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `ablauf`
 - **Dienstleistungen** sayfasındaki **Was in jeder Leistung steckt** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `inklusive`
 - **Dienstleistungen** sayfasındaki **Aus einem Pilotprojekt** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `stimme`
-- **Lösungen** sayfasındaki **Was sich bei unseren Kunden messbar verändert hat** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
+- **Lösungen** sayfasındaki **Was sich bei unseren Pilotunternehmen messbar verändert hat** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
 - **Lösungen** sayfasındaki **Vom ersten Gespräch bis zum Start** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `weg`
 - **Support: Antworten für heute, Wege für morgen** sayfasındaki **Support-Anfrage senden** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
 - **Support: Antworten für heute, Wege für morgen** sayfasındaki **Support-Kanäle nach dem Start** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `kanaele`
@@ -170,18 +171,19 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Trust Center** sayfasındaki **Sicherheitslage auf einen Blick** bölümü örnektir. Dosya: `src/content/pages/trust.yaml`, bölüm: `lage`
 - **Trust Center** sayfasındaki **Zertifikate und Prüfungen** bölümü örnektir. Dosya: `src/content/pages/trust.yaml`, bölüm: `zertifikate`
 - **CRM** sayfasındaki **Geplante Funktionen** bölümü örnektir. Dosya: `src/content/products/crm.yaml`, bölüm: `funktionen`
-- **{{PRODUCT_NAME}} Plattform** sayfasındaki **Pläne und Preise** bölümü örnektir. Dosya: `src/content/products/platform.yaml`, bölüm: `preise`
+- **{{PRODUCT_NAME}}-Plattform** sayfasındaki **Pläne und Preise** bölümü örnektir. Dosya: `src/content/products/platform.yaml`, bölüm: `preise`
 - **Webshop** sayfasındaki **Geplante Funktionen** bölümü örnektir. Dosya: `src/content/products/webshop.yaml`, bölüm: `funktionen`
 - **Betreuung und Wartung** sayfasındaki **Was die Betreuung umfasst** bölümü örnektir. Dosya: `src/content/services/betreuung.yaml`, bölüm: `inklusive`
 - **Einführung und Migration** sayfasındaki **Häufige Fragen zur Einführung** bölümü örnektir. Dosya: `src/content/services/einfuehrung.yaml`, bölüm: `fragen`
 - **Integrationen** sayfasındaki **So entsteht eine Integration** bölümü örnektir. Dosya: `src/content/services/integration.yaml`, bölüm: `ablauf`
 - **Schulung** sayfasındaki **Formate für jede Rolle** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
-- **Backend-Entwicklung mit Frappe (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Kundenerfolg Türkei (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Produktdesign (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Frontend-Entwicklung mit React (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Plattformbetrieb und DevOps (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Technische Redaktion und Lokalisierung (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Senior Python-Backend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Customer Success Manager Türkei (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-Level Product Designer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend-Entwickler (React, TypeScript) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Full-stack-Entwickler (Python, React) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Senior DevOps Engineer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-Level Technical Writer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
 ## Örnek bölümler: en-GB
 
@@ -222,7 +224,7 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Services** sayfasındaki **How an engagement runs** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `ablauf`
 - **Services** sayfasındaki **What comes with every service** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `inklusive`
 - **Services** sayfasındaki **From a pilot project** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `stimme`
-- **Solutions** sayfasındaki **What has measurably changed for our customers** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
+- **Solutions** sayfasındaki **What can measurably change for customers** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
 - **Solutions** sayfasındaki **From the first conversation to go-live** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `weg`
 - **Support: answers for today, channels for tomorrow** sayfasındaki **Send a support request** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
 - **Support: answers for today, channels for tomorrow** sayfasındaki **Support channels after launch** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `kanaele`
@@ -236,19 +238,20 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Implementation and migration** sayfasındaki **Questions about implementation** bölümü örnektir. Dosya: `src/content/services/einfuehrung.yaml`, bölüm: `fragen`
 - **Integrations** sayfasındaki **How an integration comes together** bölümü örnektir. Dosya: `src/content/services/integration.yaml`, bölüm: `ablauf`
 - **Training** sayfasındaki **Formats for every role** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
-- **Backend developer, Frappe** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Customer success, Türkiye** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Product designer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Frontend developer, React** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Platform operations engineer, DevOps** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Technical writer, localisation** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Senior Python Backend Developer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-level Customer Success Manager, Türkiye** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-level Product Designer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend Developer (React, TypeScript)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-level Full-stack Developer (Python, React)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Senior DevOps Engineer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-level Technical Writer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
 ## Örnek bölümler: tr-TR
 
-- **Kariyer: İmzanızı taşıyan işler** sayfasındaki **Size neler sunuyoruz?** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `vorteile`
-- **Kariyer: İmzanızı taşıyan işler** sayfasındaki **Ekipten** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `stimme`
-- **Kariyer: İmzanızı taşıyan işler** sayfasındaki **Başvurunuzla ilgili sorular** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
-- **İşletme yazılımları için açık bir temel** sayfasındaki **Rakamlarla şirket** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `zahlen`
+- **Kariyer: imzanızı taşıyan işler** sayfasındaki **Size neler sunuyoruz?** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `vorteile`
+- **Kariyer: imzanızı taşıyan işler** sayfasındaki **Ekipten** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `stimme`
+- **Kariyer: imzanızı taşıyan işler** sayfasındaki **Başvurunuzla ilgili sorular** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
+- **İşletme yazılımları için açık bir temel** sayfasındaki **Rakamlarla biz** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `zahlen`
 - **İşletme yazılımları için açık bir temel** sayfasındaki **İki yarıyı birden taşıyan yatırımcı** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `investor`
 - **İşletme yazılımları için açık bir temel** sayfasındaki **Yönetim ekibi** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `team`
 - **İşletme yazılımları için açık bir temel** sayfasındaki **Ofisler** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `standorte`
@@ -259,12 +262,12 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Çerez politikası** sayfasındaki **Haklarınız** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `rights`
 - **Müşteri hikâyeleri** sayfasındaki **Rakamlarla üç hikâye** bölümü örnektir. Dosya: `src/content/pages/customers.yaml`, bölüm: `zahlen`
 - **Müşteri hikâyeleri** sayfasındaki **Akılda kalan bir ses** bölümü örnektir. Dosya: `src/content/pages/customers.yaml`, bölüm: `stimme`
-- **Müşteri hikâyeleri** sayfasındaki **İyi bir topluluğun içindesiniz** bölümü örnektir. Dosya: `src/content/pages/customers.yaml`, bölüm: `marken`
+- **Müşteri hikâyeleri** sayfasındaki **İyi bir topluluğa katılırsınız** bölümü örnektir. Dosya: `src/content/pages/customers.yaml`, bölüm: `marken`
 - **Kurumsal yönetim** sayfasındaki **{{INVESTOR_NAME}} holdinginin danışma kurulundaki koltuğu** bölümü örnektir. Dosya: `src/content/pages/governance.yaml`, bölüm: `investor`
-- **Bütün şirketiniz tek panelde. Son söz her zaman sizde.** sayfasındaki **Şimdiden bizimle plan yapan şirketler** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `kunden`
-- **Bütün şirketiniz tek panelde. Son söz her zaman sizde.** sayfasındaki **Pilot dönem ne gösteriyor?** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `zahlen`
-- **Bütün şirketiniz tek panelde. Son söz her zaman sizde.** sayfasındaki **Pilot dönemden sesler** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `stimmen`
-- **Bütün şirketiniz tek panelde. Son söz her zaman sizde.** sayfasındaki **Planlar ve fiyatlar** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `plaene`
+- **Bütün şirketiniz tek panelde, son söz her zaman sizde** sayfasındaki **Şimdiden bizimle plan yapan şirketler** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `kunden`
+- **Bütün şirketiniz tek panelde, son söz her zaman sizde** sayfasındaki **Pilot dönem ne gösteriyor?** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `zahlen`
+- **Bütün şirketiniz tek panelde, son söz her zaman sizde** sayfasındaki **Pilot dönemden sesler** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `stimmen`
+- **Bütün şirketiniz tek panelde, son söz her zaman sizde** sayfasındaki **Planlar ve fiyatlar** bölümü örnektir. Dosya: `src/content/pages/home.yaml`, bölüm: `plaene`
 - **Açık bir temele uzun soluklu sermaye** sayfasındaki **Tek bakışta yatırım turu** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `kennzahlen`
 - **Açık bir temele uzun soluklu sermaye** sayfasındaki **{{INVESTOR_NAME}} kimdir?** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `investor`
 - **Açık bir temele uzun soluklu sermaye** sayfasındaki **{{INVESTOR_NAME}} neden yatırım yaptı?** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `warum`
@@ -276,17 +279,17 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Açık bir temele uzun soluklu sermaye** sayfasındaki **Yatırımcıların sorduğu sorular** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `faq`
 - **Açık bir temele uzun soluklu sermaye** sayfasındaki **Sonraki bölümleri birlikte konuşalım** bölümü örnektir. Dosya: `src/content/pages/investors.yaml`, bölüm: `kontakt`
 - **Haberler** sayfasındaki **Basın için bilgiler** bölümü örnektir. Dosya: `src/content/pages/news.yaml`, bölüm: `pressefakten`
-- **İş ortağımız olun: Sizin müşterileriniz, bizim temelimiz** sayfasındaki **Düzeylerin karşılaştırması** bölümü örnektir. Dosya: `src/content/pages/partners.yaml`, bölüm: `vergleich`
+- **İş ortağımız olun: sizin müşterileriniz, bizim temelimiz** sayfasındaki **Düzeylerin karşılaştırması** bölümü örnektir. Dosya: `src/content/pages/partners.yaml`, bölüm: `vergleich`
 - **Ürünler** sayfasındaki **Planlar ve fiyatlar** bölümü örnektir. Dosya: `src/content/pages/products.yaml`, bölüm: `preise`
 - **Sorumluluklarımız** sayfasındaki **Şimdiden attığımız adımlar** bölümü örnektir. Dosya: `src/content/pages/responsibility.yaml`, bölüm: `meilensteine`
 - **Hizmetler** sayfasındaki **Bir iş birliği nasıl ilerler?** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `ablauf`
-- **Hizmetler** sayfasındaki **Her hizmette olanlar** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `inklusive`
-- **Hizmetler** sayfasındaki **Pilot projeden** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `stimme`
-- **Çözümler** sayfasındaki **Müşterilerimizde ölçülebilir biçimde neler değişti?** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
+- **Hizmetler** sayfasındaki **Her hizmette geçerli sözlerimiz** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `inklusive`
+- **Hizmetler** sayfasındaki **Pilot projeden bir izlenim** bölümü örnektir. Dosya: `src/content/pages/services.yaml`, bölüm: `stimme`
+- **Çözümler** sayfasındaki **Pilot ekiplerde ölçülebilir biçimde neler değişti?** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `ergebnisse`
 - **Çözümler** sayfasındaki **İlk görüşmeden canlıya geçişe** bölümü örnektir. Dosya: `src/content/pages/solutions.yaml`, bölüm: `weg`
-- **Destek: Bugünün yanıtları, yarının yolları** sayfasındaki **Destek talebi gönderin** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
-- **Destek: Bugünün yanıtları, yarının yolları** sayfasındaki **Açılıştan sonra destek kanalları** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `kanaele`
-- **Destek: Bugünün yanıtları, yarının yolları** sayfasındaki **Plana göre destek** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `stufen`
+- **Destek: bugünün yanıtları, yarının yolları** sayfasındaki **Destek talebi gönderin** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
+- **Destek: bugünün yanıtları, yarının yolları** sayfasındaki **Açılıştan sonra destek kanalları** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `kanaele`
+- **Destek: bugünün yanıtları, yarının yolları** sayfasındaki **Plana göre destek** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `stufen`
 - **Güven merkezi** sayfasındaki **Tek bakışta güvenlik durumu** bölümü örnektir. Dosya: `src/content/pages/trust.yaml`, bölüm: `lage`
 - **Güven merkezi** sayfasındaki **Sertifikalar ve denetimler** bölümü örnektir. Dosya: `src/content/pages/trust.yaml`, bölüm: `zertifikate`
 - **CRM** sayfasındaki **Planlanan özellikler** bölümü örnektir. Dosya: `src/content/products/crm.yaml`, bölüm: `funktionen`
@@ -295,12 +298,13 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Bakım ve destek** sayfasındaki **Bakım ve destek neleri kapsar?** bölümü örnektir. Dosya: `src/content/services/betreuung.yaml`, bölüm: `inklusive`
 - **Kurulum ve veri aktarımı** sayfasındaki **Kurulumla ilgili sorular** bölümü örnektir. Dosya: `src/content/services/einfuehrung.yaml`, bölüm: `fragen`
 - **Entegrasyonlar** sayfasındaki **Bir entegrasyon nasıl ortaya çıkar?** bölümü örnektir. Dosya: `src/content/services/integration.yaml`, bölüm: `ablauf`
-- **Eğitim** sayfasındaki **Her rol için ayrı biçim** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
-- **Arka uç geliştirici (Frappe)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Müşteri başarısı uzmanı (Türkiye)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Ürün tasarımcısı** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Ön yüz geliştirici (React)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Platform operasyon mühendisi (DevOps)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Teknik yazar ve yerelleştirme uzmanı** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Eğitim** sayfasındaki **Her rol için ayrı eğitim** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
+- **Kıdemli Python Backend Geliştirici** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Customer Success Uzmanı (Türkiye)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-Level Product Designer** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend Geliştirici (React, TypeScript)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Full-stack Geliştirici (Python, React)** sayfasındaki **Başvurun** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-Level Technical Writer** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 273 madde.
+Toplam: 277 madde.

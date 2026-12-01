@@ -18,7 +18,7 @@ translations:
         layout: steps
         demo: true
         heading: So verläuft eine Zusammenarbeit
-        intro: Kein Projekt beginnt mit einem Formular, sondern mit einem Gespräch. Danach folgen fünf Etappen, und an jeder wissen Sie, wer gerade am Zug ist.
+        intro: Kein Projekt beginnt mit einem Formular, sondern mit einem Gespräch. Danach folgen fünf Etappen, und bei jeder wissen Sie, wer gerade am Zug ist.
         items:
           - title: Erstgespräch
             text: Eine Stunde, ein Bildschirm, Ihre Fragen. Wir hören zu, bevor wir irgendetwas vorschlagen, und sagen offen, was das Produkt heute kann.
@@ -27,9 +27,9 @@ translations:
           - title: Einführung
             text: Ein festes Team richtet Ihre Umgebung ein, übernimmt Ihre Daten und prüft sie mit Ihnen, Stichprobe für Stichprobe.
           - title: Schulung
-            text: Kurze Einheiten mit Ihren eigenen Daten. Führungskräfte entscheiden danach einen Antrag in Sekunden, auch auf dem Smartphone.
+            text: Kurze Einheiten mit Ihren eigenen Daten. Führungskräfte entscheiden danach in Sekunden über einen Antrag, auch auf dem Smartphone.
           - title: Betreuung
-            text: Updates, Sicherungen und Überwachung übernehmen wir. Sie erhalten jeden Monat einen kurzen Bericht und einen festen Ansprechpartner.
+            text: Updates, Sicherungen und Überwachung übernehmen wir. Sie erhalten jeden Monat einen kurzen Bericht und eine feste Ansprechperson.
       - id: inklusive
         layout: iconlist
         demo: true
@@ -38,13 +38,13 @@ translations:
         items:
           - title: Ein festes Team
             icon: people
-            text: Dieselben Menschen vom Erstgespräch bis zum Start. Niemand muss Ihre Geschichte zweimal hören.
+            text: Dieselben Menschen vom Erstgespräch bis zum Start. Sie müssen Ihre Geschichte nur einmal erzählen.
           - title: Fester Preis
             icon: coin
             text: Umfang und Preis stehen vor dem Start fest, in Euro und ohne Kleingedrucktes.
           - title: Geprüfte Daten
             icon: check
-            text: Jede Datenübernahme wird mit Ihnen gemeinsam stichprobenartig geprüft.
+            text: Jede Datenübernahme prüfen wir gemeinsam mit Ihnen in Stichproben.
           - title: Lernen am eigenen Fall
             icon: learn
             text: Geschult wird an Ihren eigenen Daten, nicht an Lehrbuchbeispielen.
@@ -96,7 +96,7 @@ translations:
           - title: Implementation
             text: A dedicated team sets up your environment, brings your data across and checks it with you, sample by sample.
           - title: Training
-            text: Short sessions using your own data. Afterwards, managers decide a request in seconds, even on a phone.
+            text: Short sessions using your own data. Afterwards, managers decide on a request in seconds, even on a phone.
           - title: Managed support
             text: We take care of updates, backups and monitoring. Every month you receive a short report, and you always have a named contact.
       - id: inklusive
@@ -161,7 +161,7 @@ translations:
           - title: İlk görüşme
             text: Bir saat, bir ekran ve sizin sorularınız. Bir şey önermeden önce dinleriz. Ürünün bugün neler yapabildiğini de açıkça söyleriz.
           - title: Keşif
-            text: Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını haritalarız. Sonunda kapsamı belli, fiyatı sabit kısa bir plan çıkar.
+            text: Ekibinizle aynı masaya oturur, süreçlerin, rollerin ve veri kaynaklarının haritasını çıkarırız. Sonunda kapsamı belli, fiyatı sabit kısa bir plan çıkar.
           - title: Kurulum
             text: Size ayrılmış bir ekip ortamınızı kurar, verilerinizi taşır ve sizinle birlikte örnek örnek kontrol eder.
           - title: Eğitim
@@ -171,8 +171,8 @@ translations:
       - id: inklusive
         layout: iconlist
         demo: true
-        heading: Her hizmette olanlar
-        intro: Yalnızca tek bir eğitim de alsanız, kurulumun tamamını da üstlenmemizi isteseniz, şu sözler her zaman geçerlidir.
+        heading: Her hizmette geçerli sözlerimiz
+        intro: İster yalnızca tek bir eğitim alın, ister kurulumun tamamını bize bırakın, şu sözler her zaman geçerlidir.
         items:
           - title: Size ayrılmış ekip
             icon: people
@@ -195,7 +195,7 @@ translations:
       - id: stimme
         layout: pullquote
         demo: true
-        heading: Pilot projeden
+        heading: Pilot projeden bir izlenim
         items:
           - text: Önce dinlediler, sonra çizdiler, ancak en sonunda kuruluma geçtiler. Canlıya geçtiğimiz gün her vardiya amiri nereye tıklayacağını biliyordu.
             title: M. Hartmann

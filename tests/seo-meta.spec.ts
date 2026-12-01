@@ -190,8 +190,10 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
     expect(crumbs.map((c: any) => c.item), p.url).toEqual(trail.map((r: any) => absoluteUrl(r.url)));
     expect(crumbs.map((c: any) => c.position)).toEqual(trail.map((_: unknown, i: number) => i + 1));
     const specific: Record<string, string> = { product: 'SoftwareApplication', service: 'Service', resource: 'Article', customer_story: 'Article', news_item: 'NewsArticle', job: 'JobPosting' };
-    if (specific[p.type]) expect(byType(specific[p.type]), p.url).toHaveLength(1);
-    if (p.type === 'job') expect(byType('JobPosting')[0].jobLocation.address.addressLocality, p.url).toBe(tr.location);
+    // Demo roles carry no JobPosting markup (owner's rule, IS-ILANI-ADLARI.md); real roles carry exactly one.
+    const demoJob = p.type === 'job' && model.get(p.key, p.locale).record.demo;
+    if (specific[p.type]) expect(byType(specific[p.type]), p.url).toHaveLength(demoJob ? 0 : 1);
+    if (p.type === 'job' && !demoJob) expect(byType('JobPosting')[0].jobLocation.address.addressLocality, p.url).toBe(tr.location);
   }
 });
 

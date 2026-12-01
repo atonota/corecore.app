@@ -31,6 +31,14 @@
   --c-sun: #e8b23a;
   --c-danger: #b3261e;
   --c-danger-soft: #fbe4e1;
+  /* Form fields: their own surface, one step darker than page and card (never a hole in the card). */
+  --field-bg: #e6ece9;
+  --field-bg-hover: #dde5e1;
+  --field-bg-filled: #e1e8e5;
+  --field-bg-disabled: #d3ddd8;
+  --field-border: #6b7a74;
+  --field-border-hover: #3b4a45;
+  --field-border-invalid: #b3261e;
   --c-focus: #0d7259;
   --c-status-ready: #0d7259;
   --c-status-progress: #7a5200;
@@ -82,6 +90,19 @@
   --r-md: 10px;
   --r-lg: 16px;
   --r-pill: 999px;
+  --r-xs: 4px;
+  /* One radius and one padding per family, so every card and every control looks the same. */
+  --card-radius: var(--r-lg);
+  --card-pad: var(--sp-5);
+  --control-radius: var(--r-md);
+  --control-pad-block: var(--sp-2);
+  --control-pad-inline: var(--sp-3);
+  --control-border: 1px;
+  --check-size: 1.25rem;
+  --check-border: 2px;
+  --check-radius: var(--r-xs);
+  --check-gap: var(--sp-3);
+  --field-gap: var(--sp-2);
   --sh-1: 0 1px 2px rgb(15 26 23 / 0.06);
   --sh-2: 0 6px 18px rgb(15 26 23 / 0.08);
   --sh-3: 0 18px 48px rgb(15 26 23 / 0.14);
@@ -131,6 +152,13 @@
     --c-status-planned: #a9bab3;
     --c-danger: #ff8a80;
     --c-danger-soft: #3d1a17;
+    --field-bg: #1f2b27;
+    --field-bg-hover: #26342f;
+    --field-bg-filled: #22302b;
+    --field-bg-disabled: #18221f;
+    --field-border: #7d8f88;
+    --field-border-hover: #a9bab3;
+    --field-border-invalid: #ff8a80;
     --c-inverse-bg: #eef5f2;
     --c-inverse-surface: #dbe7e2;
     --c-inverse-ink: #0f1a17;
@@ -171,6 +199,13 @@
   --c-status-planned: #a9bab3;
   --c-danger: #ff8a80;
   --c-danger-soft: #3d1a17;
+  --field-bg: #1f2b27;
+  --field-bg-hover: #26342f;
+  --field-bg-filled: #22302b;
+  --field-bg-disabled: #18221f;
+  --field-border: #7d8f88;
+  --field-border-hover: #a9bab3;
+  --field-border-invalid: #ff8a80;
   --c-inverse-bg: #eef5f2;
   --c-inverse-surface: #dbe7e2;
   --c-inverse-ink: #0f1a17;

@@ -8,7 +8,7 @@ translations:
     title: Lösungen
     summary: Anwendungsfälle aus dem Arbeitsalltag, für die {{PRODUCT_NAME}} gedacht ist – jeweils mit den Produkten, die sie tragen.
     body: |
-      Eine Lösung beginnt nicht bei der Software, sondern bei einem konkreten Bedarf in Ihrem Unternehmen. Sie zeigt, welche Produkte dafür gedacht sind und wie weit diese heute sind.
+      Eine Lösung beginnt nicht bei der Software, sondern bei einem konkreten Bedarf in Ihrem Unternehmen. Jede Lösung zeigt, welche Produkte dafür gedacht sind und wie weit diese heute sind.
     sections:
       - id: alle
         layout: solutions
@@ -16,7 +16,7 @@ translations:
       - id: ergebnisse
         layout: stats
         demo: true
-        heading: Was sich bei unseren Kunden messbar verändert hat
+        heading: Was sich bei unseren Pilotunternehmen messbar verändert hat
         intro: Zahlen erzählen keine ganze Geschichte, aber sie zeigen, wohin die Reise geht. So sieht der Alltag aus, wenn Papier, Tabellen und Telefonketten dem Panel weichen.
         items:
           - value: "-70 %"
@@ -24,7 +24,7 @@ translations:
           - value: "-45 %"
             title: Kurzfristige Schichtwechsel in der Produktion
           - value: "12 Std."
-            title: Routinearbeit, die ein Team pro Woche zurückgewinnt
+            title: Zeit, die ein Team pro Woche bei Routinearbeit zurückgewinnt
           - value: "0"
             title: KI-Änderungen ohne menschliche Freigabe
       - id: branchen
@@ -79,7 +79,7 @@ translations:
   en-GB:
     status: published
     title: Solutions
-    summary: Everyday use cases that {{PRODUCT_NAME}} is meant for, each with the products that carry it.
+    summary: Everyday use cases that {{PRODUCT_NAME}} is meant for, each with the products that support it.
     body: |
       A solution starts not with software but with a concrete need in your company. It shows which products are meant for it and how far along they are today.
     sections:
@@ -89,8 +89,8 @@ translations:
       - id: ergebnisse
         layout: stats
         demo: true
-        heading: What has measurably changed for our customers
-        intro: Figures never tell the whole story, but they show which way the road runs. This is what everyday work looks like once paper, spreadsheets and phone chains give way to the panel.
+        heading: What can measurably change for customers
+        intro: Figures never tell the whole story, but they show which way things are heading. This is what everyday work looks like once paper, spreadsheets and phone chains give way to the panel.
         items:
           - value: "-70%"
             title: Handling time per leave request
@@ -116,7 +116,7 @@ translations:
             text: Branches and an online shop that finally know the same customers.
           - icon: people
             title: Professional services
-            text: Teams whose most valuable tool is their own time, and who want to account for it cleanly.
+            text: Teams whose most valuable tool is their own time, and who want to account for it accurately.
           - icon: laptop
             title: Technology
             text: Software houses building their own applications on an open foundation.
@@ -130,18 +130,18 @@ translations:
         intro: Not a sprawling project with an uncertain ending, but a road walked in manageable stages. Each stage ends with something you can hold in your hands.
         items:
           - title: First conversation
-            text: You tell us where things stick today. We listen, ask questions and say honestly whether {{PRODUCT_NAME}} is the right lever.
+            text: You tell us where things get stuck today. We listen, ask questions and say honestly whether {{PRODUCT_NAME}} is the right lever.
           - title: Workshop
             text: Together we trace your process, from the first request to the final approval, and agree what should be better at the end.
           - title: Pilot with one team
-            text: One team moves into the panel first. Whatever catches there, we smooth out before everyone else joins.
+            text: One team moves into the panel first. Whatever snags there, we iron out before everyone else joins.
           - title: Training and data migration
             text: Your data moves across, and your key people learn the panel and pass that knowledge on in-house.
           - title: Go-live with support
             text: Everyone works in the panel, and we stay close by until the new routine feels like second nature.
       - id: kontakt
         layout: cta
-        heading: Your use case is not listed?
+        heading: Don't see your use case?
         intro: Tell us which process costs you time day after day. The answer is often closer than the paper trail suggests.
         links:
           - label: Talk to our team
@@ -162,7 +162,7 @@ translations:
       - id: ergebnisse
         layout: stats
         demo: true
-        heading: Müşterilerimizde ölçülebilir biçimde neler değişti?
+        heading: Pilot ekiplerde ölçülebilir biçimde neler değişti?
         intro: Rakamlar hikâyenin tamamını anlatmaz, ama yolun nereye çıktığını gösterir. Kâğıtlar, tablolar ve telefon zincirleri yerini panele bıraktığında gündelik iş böyle görünüyor.
         items:
           - value: "-%70"
@@ -170,17 +170,17 @@ translations:
           - value: "-%45"
             title: Üretimde son dakika vardiya değişikliği
           - value: "12 saat"
-            title: Bir ekibin her hafta geri kazandığı rutin iş
+            title: Bir ekibin rutin işlerden her hafta geri kazandığı zaman
           - value: "0"
             title: İnsan onayı olmadan yapılan AI değişikliği
       - id: branchen
         layout: iconlist
-        heading: Hangi sektörler için üretiyoruz?
+        heading: Hangi sektörler için geliştiriyoruz?
         intro: İnsanların talep açtığı, vardiya değiştirdiği ve verdiği kararları kanıtlaması gereken her yerde {{PRODUCT_NAME}} kendine yer bulur.
         items:
           - icon: transfer
             title: Lojistik
-            text: Kararların iki kamyonun arasında verildiği depolar, rampalar ve rotalar.
+            text: Kararların iki kamyon arasında verildiği depolar, rampalar ve rotalar.
           - icon: building
             title: Üretim
             text: Neredeyse kimsenin kendine ait masası olmayan, vardiyalı çalışan fabrikalar.
@@ -189,7 +189,7 @@ translations:
             text: Sonunda aynı müşterileri tanıyan şubeler ve internet mağazası.
           - icon: people
             title: Hizmet ve danışmanlık
-            text: En değerli aracı kendi zamanı olan ve onu düzgünce kayda geçirmek isteyen ekipler.
+            text: En değerli kaynağı zamanı olan ve bu zamanı düzgünce kayda geçirmek isteyen ekipler.
           - icon: laptop
             title: Teknoloji
             text: Açık bir temel üzerinde kendi uygulamalarını geliştiren yazılım şirketleri.
@@ -203,7 +203,7 @@ translations:
         intro: Sonu belirsiz dev bir proje değil, ölçülü aşamalarla yürünen bir yol. Her aşama elle tutulur bir sonuçla biter.
         items:
           - title: İlk görüşme
-            text: Bugün işlerin nerede tıkandığını anlatırsınız. Biz dinler, sorular sorar ve {{PRODUCT_NAME}} platformunun doğru kaldıraç olup olmadığını açıkça söyleriz.
+            text: Bugün işlerin nerede tıkandığını anlatırsınız. Biz dinler, sorular sorar ve {{PRODUCT_NAME}} platformunun doğru araç olup olmadığını açıkça söyleriz.
           - title: Çalıştay
             text: İlk talepten son onaya kadar sürecinizi birlikte çizer, sonunda neyin daha iyi olması gerektiğini birlikte belirleriz.
           - title: Tek ekiple pilot

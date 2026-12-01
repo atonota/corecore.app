@@ -5,13 +5,15 @@ image: "job-customer-success"
 order: 4
 demo: true
 date: "2026-11-06"
+level: "mid"
 translations:
   de-DE:
     status: "published"
-    slug: "kundenerfolg-tuerkei"
-    title: "Kundenerfolg Türkei (m/w/d)"
+    slug: "mid-level-customer-success-manager"
+    former_slugs: ["kundenerfolg-tuerkei"]
+    title: "Mid-Level Customer Success Manager Türkei (m/w/d)"
     summary: "Sie begleiten Kunden in der Türkei vom ersten Gespräch über die Einführung bis in den Alltag."
-    location: "İstanbul"
+    location: "Istanbul"
     team: "Kundenerfolg"
     body: |
       ### Ihre Aufgaben
@@ -30,15 +32,16 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "customer-success-turkiye"
-    title: "Customer success, Türkiye"
+    slug: "mid-level-customer-success-manager"
+    former_slugs: ["customer-success-turkiye"]
+    title: "Mid-level Customer Success Manager, Türkiye"
     summary: "You guide customers in Türkiye from the first conversation through implementation and into daily use."
     location: "İstanbul"
     team: "Customer Success"
     body: |
       ### Your tasks
       - You take new customers through implementation, from an empty panel to the first approved request.
-      - You listen when something sticks and carry it clearly to the product team.
+      - You listen when customers get stuck and pass what you hear clearly to the product team.
       - You write guides that still make sense at six in the morning.
 
       ### What you bring
@@ -52,15 +55,16 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "musteri-basarisi-turkiye"
-    title: "Müşteri başarısı uzmanı (Türkiye)"
+    slug: "mid-level-customer-success-uzmani"
+    former_slugs: ["musteri-basarisi-turkiye"]
+    title: "Mid-Level Customer Success Uzmanı (Türkiye)"
     summary: "Türkiye'deki müşterilere ilk görüşmeden kuruluma, oradan da günlük kullanıma kadar yol arkadaşlığı edersiniz."
     location: "İstanbul"
     team: "Müşteri başarısı"
     body: |
       ### Görevleriniz
       - Yeni müşterilere, boş bir panelden ilk onaylanan talebe kadar bütün kurulum boyunca rehberlik edersiniz.
-      - Bir şey takıldığında dinler, sorunu ürün ekibine anlaşılır biçimde aktarırsınız.
+      - Müşteri bir yerde takıldığında onu dinler, sorunu ürün ekibine anlaşılır biçimde aktarırsınız.
       - Sabahın altısında bile kolayca anlaşılan kılavuzlar yazarsınız.
 
       ### Aradığımız nitelikler

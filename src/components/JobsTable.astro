@@ -1,5 +1,6 @@
 ---
-// Open roles as a table: role, team, location and date. It scrolls inside its own box on phones.
+// Open roles as a table: role, level, team, location and date. It scrolls inside its own box on phones.
+// Level chips above it filter the rows without JavaScript (radio buttons and :has in global.css).
 import { t } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
 import { href, type Route } from '../lib/site';
@@ -11,37 +12,70 @@ interface Props {
   labelledby: string;
 }
 const { routes, locale, labelledby } = Astro.props;
+const ORDER = ['junior', 'mid', 'senior', 'lead'];
+const levelOf = (r: Route) => (r.record as { level?: string }).level ?? '';
+const levels = ORDER.filter((l) => routes.some((r) => levelOf(r) === l));
+const count = (l: string) => routes.filter((r) => levelOf(r) === l).length;
+const name = `${labelledby}-level`;
 ---
 
-<div class="table-wrap jobs-wrap" role="region" aria-labelledby={labelledby} tabindex="0">
-  <table class="jobs">
-    <thead>
-      <tr>
-        <th scope="col">{t(locale, 'jobs.role')}</th>
-        <th scope="col">{t(locale, 'jobs.team')}</th>
-        <th scope="col">{t(locale, 'jobs.location')}</th>
-        <th scope="col">{t(locale, 'jobs.date')}</th>
-      </tr>
-    </thead>
-    <tbody>
-      {
-        routes.map((r) => {
-          const tr = r.tr as { location?: string; team?: string };
-          const date = (r.record as any).date as string;
-          return (
-            <tr data-demo={(r.record as any).demo ? '' : undefined}>
-              <th scope="row">
-                <a href={href(r)}>{fill(r.tr.title)}</a>
-              </th>
-              <td>{tr.team ? fill(tr.team) : ''}</td>
-              <td>{tr.location ? fill(tr.location) : ''}</td>
-              <td>
-                <time datetime={date}>{formatDate(locale, date)}</time>
-              </td>
-            </tr>
-          );
-        })
-      }
-    </tbody>
-  </table>
+<div class="filterable filterable--jobs">
+  {
+    levels.length > 1 && (
+      <fieldset class="chips">
+        <legend>{t(locale, 'filter.level')}</legend>
+        <div class="chips-row">
+          <label class="chip-choice">
+            <input type="radio" name={name} value="all" checked />
+            <span>
+              {t(locale, 'filter.all')} ({routes.length})
+            </span>
+          </label>
+          {levels.map((l) => (
+            <label class="chip-choice">
+              <input type="radio" name={name} value={l} />
+              <span>
+                {t(locale, `level.${l}`)} ({count(l)})
+              </span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    )
+  }
+  <div class="table-wrap jobs-wrap" role="region" aria-labelledby={labelledby} tabindex="0">
+    <table class="jobs">
+      <thead>
+        <tr>
+          <th scope="col">{t(locale, 'jobs.role')}</th>
+          <th scope="col">{t(locale, 'jobs.level')}</th>
+          <th scope="col">{t(locale, 'jobs.team')}</th>
+          <th scope="col">{t(locale, 'jobs.location')}</th>
+          <th scope="col">{t(locale, 'jobs.date')}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          routes.map((r) => {
+            const tr = r.tr as { location?: string; team?: string };
+            const date = (r.record as any).date as string;
+            const level = levelOf(r);
+            return (
+              <tr data-level={level} data-demo={(r.record as any).demo ? '' : undefined}>
+                <th scope="row">
+                  <a href={href(r)}>{fill(r.tr.title)}</a>
+                </th>
+                <td>{level && <span class="chip chip--primary">{t(locale, `level.${level}`)}</span>}</td>
+                <td>{tr.team ? fill(tr.team) : ''}</td>
+                <td>{tr.location ? fill(tr.location) : ''}</td>
+                <td>
+                  <time datetime={date}>{formatDate(locale, date)}</time>
+                </td>
+              </tr>
+            );
+          })
+        }
+      </tbody>
+    </table>
+  </div>
 </div>

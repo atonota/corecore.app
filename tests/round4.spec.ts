@@ -284,7 +284,7 @@ test('page characters: news timeline with a featured story, resources with type 
   await expect(page.locator('.cards--featured .card')).toHaveCount(1);
   expect(await page.locator('.news-rail .news-entry').count()).toBeGreaterThanOrEqual(3);
   await open(page, url('page:careers', 'de-DE'));
-  expect(await page.locator('table.jobs tbody tr').count()).toBeGreaterThanOrEqual(6);
+  expect(await page.locator('table.jobs tbody tr').count()).toBeGreaterThanOrEqual(7);
   await open(page, url('page:resources', 'de-DE'));
   const chips = page.locator('.chips .chip-choice');
   expect(await chips.count()).toBeGreaterThanOrEqual(3);

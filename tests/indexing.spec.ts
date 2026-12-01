@@ -66,7 +66,9 @@ test('switch on (long-text build): normal pages allow large image previews, syst
   for (const file of htmlFiles('dist-pseudo')) {
     const rel = file.slice('dist-pseudo/'.length);
     const html = readFileSync(file, 'utf8');
-    const expected = systemFiles.has(rel) ? ['noindex'] : ['max-image-preview:large'];
+    // Forwarding pages for former addresses (meta refresh) are system pages too.
+    const forwarding = /<meta\s+http-equiv="refresh"/i.test(html);
+    const expected = systemFiles.has(rel) || forwarding ? ['noindex'] : ['max-image-preview:large'];
     for (const name of ['robots', 'googlebot']) {
       const values = metas(html, name);
       if (JSON.stringify(values) !== JSON.stringify(expected)) bad.push(`${rel}: ${name} ${JSON.stringify(values)}`);

@@ -12,7 +12,7 @@ translations:
     body: |
       Manche Beteiligungen beginnen mit einer Tabellenkalkulation. Diese begann mit einer Frage, gestellt am Rand eines Gesprächs über Architektur: Was wäre, wenn Unternehmenssoftware wieder offen, prüfbar und in Europa verwurzelt sein dürfte?
 
-      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Anmeldeprodukt auf Basis von Keycloak, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
+      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Identitätsprodukt auf Basis von Keycloak, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
 
       Für Kunden bedeutet das vor allem eines: Hinter dem offenen Fundament steht Kapital, das in Jahren denkt statt in Quartalen. Auf dieser Seite erfahren Sie, wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist, wohin das Geld fließt und wie Kontrolle und Vertrauen geregelt sind.
     sections:
@@ -44,12 +44,12 @@ translations:
           - title: Europäisch gedacht
             icon: globe
             text: Datenschutz, Mehrsprachigkeit und Datenhaltung in Europa stehen am Anfang jeder Architektur, nicht als lästige Pflichtübung am Ende.
-          - title: Unternehmer am Tisch
+          - title: Unternehmergeist am Tisch
             icon: handshake
             text: Im Team der Holding sitzen Menschen, die selbst Software gebaut, verkauft und betrieben haben. Sie stellen unbequeme Fragen, und sie bleiben, wenn es stürmisch wird.
           - title: Ein Portfolio, das ineinandergreift
             icon: layers
-            text: "{{PRODUCT_NAME}} und {{IDENTITY_NAME}} sind Bausteine eines größeren Gedankens: Fundamente, die einander stützen, statt nebeneinanderher zu laufen."
+            text: "{{PRODUCT_NAME}} und {{IDENTITY_NAME}} sind Bausteine eines größeren Gedankens: Fundamente, die einander stützen, statt nebeneinanderherzulaufen."
       - id: warum
         layout: iconlist
         demo: true
@@ -85,7 +85,7 @@ translations:
             text: "**45 %** fließen in das Produkt: in den Plattformkern, das Panel, die Freigabe von KI-Vorschlägen und die erste Anwendung {{FIRST_APP_NAME}}. Die Reihenfolge bestimmen die Abhängigkeiten der Roadmap, nicht der Kalender."
           - title: Team
             icon: people
-            text: "**30 %** gehen in Menschen: Entwicklung, Sicherheit, Produktdesign und Kundenerfolg. Gesucht sind Leute, die gründlich arbeiten und gern erklären."
+            text: "**30 %** fließen in Köpfe: Entwicklung, Sicherheit, Produktdesign und Kundenerfolg. Gesucht sind Leute, die gründlich arbeiten und gern erklären."
           - title: Märkte
             icon: globe
             text: "**15 %** bauen Vertrieb und Partnerschaften in der Türkei, im deutschsprachigen Raum und im Vereinigten Königreich auf, mit Material in drei Sprachen vom ersten Tag an."
@@ -111,7 +111,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: Das Anmeldeprodukt des Projekts auf Basis von Keycloak. Sein Frappe-Teil wird mit {{PRODUCT_NAME}} gebaut, und so stützen sich beide wie die zwei Hälften eines Bogens.
+            text: Das Identitätsprodukt des Projekts auf Basis von Keycloak. Sein Frappe-Teil wird mit {{PRODUCT_NAME}} gebaut, und so stützen sich beide wie die zwei Hälften eines Bogens.
             link:
               label: Website von {{IDENTITY_NAME}}
               href: "{{IDENTITY_SITE_URL}}"
@@ -152,7 +152,7 @@ translations:
           - **Berichtsrhythmus:** Monatlich ein kurzer Kennzahlenbericht, vierteljährlich eine Beiratssitzung mit ausführlichem Bericht zu Produkt, Finanzen und Risiken.
           - **Informationsrechte:** Die Holding erhält Einsicht in Jahresabschluss, Budget und Planung sowie in alle Prüfberichte zur Sicherheit.
           - **Zustimmungsvorbehalte:** Nur wenige, vertraglich benannte Entscheidungen brauchen die Zustimmung des Beirats, etwa neue Finanzierungsrunden oder der Verkauf wesentlicher Rechte am Code.
-          - **Unabhängigkeit des Produkts:** Lizenz, Roadmap und technische Entscheidungen bleiben beim Team. Der offene Quellcode steht nicht zur Verhandlung.
+          - **Unabhängigkeit des Produkts:** Lizenz, Roadmap und technische Entscheidungen bleiben bei uns. Der offene Quellcode steht nicht zur Verhandlung.
 
           Wie Geschäftsführung, Beirat und Richtlinien insgesamt zusammenspielen, lesen Sie auf der Seite [Unternehmensführung](page:governance).
       - id: struktur
@@ -179,9 +179,9 @@ translations:
         heading: Fragen von Investoren
         items:
           - title: Bestimmt {{INVESTOR_NAME}} die Roadmap mit?
-            text: Nicht im Alltag. Die Roadmap folgt den Abhängigkeiten zwischen den Phasen und bleibt Sache des Teams. Der Beirat berät, entscheidet aber nur über wenige, vertraglich benannte Fragen.
+            text: Nicht im Alltag. Die Roadmap folgt den Abhängigkeiten zwischen den Phasen und bleibt unsere Sache. Der Beirat berät, entscheidet aber nur über wenige, vertraglich benannte Fragen.
           - title: Bleibt der Code offen?
-            text: Ja. Der eigene Code steht unter der MIT-Lizenz, und daran ändert die Beteiligung nichts. Offenheit war einer der Gründe, warum {{INVESTOR_NAME}} eingestiegen ist.
+            text: Ja. Unser eigener Code steht unter der MIT-Lizenz, und daran ändert die Beteiligung nichts. Offenheit war einer der Gründe, warum {{INVESTOR_NAME}} eingestiegen ist.
           - title: Warum eine Beteiligung an zwei Produkten?
             text: Weil sie zusammengehören. {{PRODUCT_NAME}} bezieht die Anmeldung von {{IDENTITY_NAME}}, und dessen Frappe-Teil wird mit {{PRODUCT_NAME}} gebaut. Wer nur eine Hälfte finanziert, lässt den Bogen offen.
           - title: Ist {{PRODUCT_NAME}} schon auf dem Markt?
@@ -208,11 +208,11 @@ translations:
     title: Patient capital for an open foundation
     summary: "Why {{INVESTOR_NAME}} invested in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}, where the capital goes, and how board oversight and reporting are organised."
     body: |
-      Some investments begin with a spreadsheet. This one began with a question, asked on the margins of a conversation about architecture: what if business software were allowed to be open, auditable and rooted in Europe once more?
+      Some investments begin with a spreadsheet. This one began with a question, asked on the sidelines of a conversation about architecture: what if business software were allowed to be open, auditable and rooted in Europe once more?
 
-      The holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) chose not merely to ask that question but to fund an answer. It has invested in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based sign-in product through which people sign in to {{PRODUCT_NAME}}.
+      The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) chose not merely to ask that question but to fund an answer. It has invested in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based identity product people use to sign in to {{PRODUCT_NAME}}.
 
-      For customers, it means one thing above all: behind the open foundation stands capital that thinks in years rather than quarters. On this page you will find who {{INVESTOR_NAME}} is, why the holding came on board, where the money goes and how oversight and trust are governed.
+      For customers, it means one thing above all: behind the open foundation stands capital that thinks in years rather than quarters. On this page you will find who {{INVESTOR_NAME}} is, why the holding company came on board, where the money goes and how oversight and trust are governed.
     sections:
       - id: kennzahlen
         layout: stats
@@ -231,20 +231,20 @@ translations:
         layout: bento
         demo: true
         heading: Who {{INVESTOR_NAME}} is
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is a holding that builds and backs open, European-minded software foundations. It buys substance, not headlines: code you can read, teams that stay, and products that will still bear weight a decade from now."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is a holding company that builds and backs open, European-minded software foundations. It buys substance, not headlines: code you can read, teams that stay, and products that will still bear weight a decade from now."
         items:
-          - title: A holding in it for the long haul
+          - title: A holding company in it for the long haul
             icon: building
             text: "{{INVESTOR_NAME}} takes stakes in only a few companies and works all the more closely with each, from the first prototype to the mature platform. Patience is not a luxury here. It is the business model."
           - title: Openness as a principle
             icon: open
-            text: To the holding, open source is not a concession but an insurance policy. Customers keep control, and good ideas outlive any change of supplier.
+            text: To the holding company, open source is not a concession but an insurance policy. Customers keep control, and good ideas outlive any change of supplier.
           - title: European by instinct
             icon: globe
             text: Data protection, many languages and data kept in Europe sit at the start of every architecture, not tacked on at the end as a chore.
           - title: Founders at the table
             icon: handshake
-            text: The holding's team is made up of people who have built, sold and run software themselves. They ask awkward questions, and they stay when the weather turns.
+            text: The holding company's team is made up of people who have built, sold and run software themselves. They ask awkward questions, and they stay when the weather turns.
           - title: A portfolio that interlocks
             icon: layers
             text: "{{PRODUCT_NAME}} and {{IDENTITY_NAME}} are building blocks of a larger idea: foundations that hold each other up instead of running side by side."
@@ -262,7 +262,7 @@ translations:
             text: Frappe and ERPNext, both at version 16, carry the product. Nobody here is reinventing the wheel.
           - title: Sign-in kept in-house
             icon: key
-            text: With {{IDENTITY_NAME}}, the project holds sign-in in its own hands, built on Keycloak and the open OIDC standard.
+            text: With {{IDENTITY_NAME}}, the project keeps sign-in in its own hands, built on Keycloak and the open OIDC standard.
           - title: AI only after approval
             icon: assistant
             text: An AI action runs only once a person approves it, and the server itself checks that approval.
@@ -293,17 +293,17 @@ translations:
       - id: beziehung
         layout: cards
         heading: Three names, one arch
-        intro: How {{INVESTOR_NAME}}, {{PRODUCT_NAME}} and {{IDENTITY_NAME}} fit together can be told in three sentences. Behind each one lies a deliberate choice.
+        intro: How {{INVESTOR_NAME}}, {{PRODUCT_NAME}} and {{IDENTITY_NAME}} fit together can be explained in three sentences. Behind each one lies a deliberate choice.
         items:
           - title: "{{INVESTOR_NAME}}"
             icon: building
-            text: The holding owns stakes in both products. It funds, guides and makes sure both paths lead to the same place.
+            text: The holding company owns stakes in both products. It funds, guides and makes sure both paths lead to the same place.
             link:
               label: Visit {{INVESTOR_NAME}}
               href: "{{INVESTOR_URL}}"
           - title: "{{PRODUCT_NAME}}"
             icon: layers
-            text: The SaaS SDK and business platform. By default {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, over the open OIDC standard, so the provider can be replaced.
+            text: The SaaS SDK and business platform. By default {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, using the open OIDC standard, so the provider can be replaced.
             link:
               label: How both products work together
               to: page:company#zwei-produkte
@@ -324,13 +324,13 @@ translations:
             text: A talk about open identity services turns into a long evening on a bigger question, namely who business software really belongs to.
           - date: "2026-09-17"
             title: Due diligence
-            text: For four weeks, specialists at the holding read code, decisions and documents. Their verdict fits on a single page.
+            text: For four weeks, specialists at the holding company read code, decisions and documents. Their verdict fits on a single page.
           - date: "2026-10-29"
             title: Term sheet signed
             text: "Both sides agree on the key terms: stakes in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}, a seat on the advisory board and clear information rights."
           - date: "2026-11-25"
             title: Closing and announcement
-            text: The capital arrives, and the investment goes public.
+            text: The capital arrives, and the investment is announced.
             link:
               label: Read the announcement
               to: news_item:news-investor
@@ -345,10 +345,10 @@ translations:
         demo: true
         heading: A voice, with clear rules
         intro: |
-          Capital brings a voice, and a voice needs rules. {{INVESTOR_NAME}} appoints one representative to the advisory board: Selin Arıkan, Managing Partner of the holding. Two independent members sit alongside her, and Dr Jonas Feld remains chair.
+          Capital brings a voice, and a voice needs rules. {{INVESTOR_NAME}} appoints one representative to the advisory board: Selin Arıkan, Managing Partner of the holding company. Two independent members sit alongside her, and Dr Jonas Feld remains chair.
 
           - **Reporting rhythm:** a short set of key figures every month, and a board meeting every quarter with a full report on product, finances and risks.
-          - **Information rights:** the holding sees the annual accounts, budget and plans, as well as every security audit report.
+          - **Information rights:** the holding company sees the annual accounts, budget and plans, as well as every security audit report.
           - **Reserved matters:** only a few decisions, named in the contract, need the board's consent, such as new funding rounds or the sale of material rights in the code.
           - **Product independence:** licence, roadmap and technical decisions stay with the team. The open source code is not up for negotiation.
 
@@ -361,7 +361,7 @@ translations:
         columns: [Shareholder, Share, Type of holding]
         rows:
           - [Founding team, "58%", Ordinary shares]
-          - [Employees, "10%", Virtual share programme]
+          - [Employees, "10%", Virtual share scheme]
           - ["{{INVESTOR_NAME}}", "32%", Ordinary shares with information rights]
       - id: zitat
         layout: pullquote
@@ -379,13 +379,13 @@ translations:
           - title: Does {{INVESTOR_NAME}} help set the roadmap?
             text: Not day to day. The roadmap follows the dependencies between phases and remains a matter for the team. The board advises, but decides only a few questions named in the contract.
           - title: Will the code stay open?
-            text: Yes. Our own code is released under the MIT licence, and the investment changes nothing about it. Openness was one of the reasons {{INVESTOR_NAME}} came on board.
+            text: Yes. Our own code is released under the MIT licence, and the investment does not change that. Openness was one of the reasons {{INVESTOR_NAME}} came on board.
           - title: Why invest in two products?
-            text: Because they belong together. {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Fund only one half and the arch stays open.
+            text: Because they belong together. {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Fund only one half and the arch cannot stand.
           - title: Is {{PRODUCT_NAME}} on the market yet?
             text: Not yet. {{PRODUCT_NAME}} is in development. The public roadmap shows where each phase stands.
-          - title: How often is there reporting?
-            text: Monthly with key figures, quarterly in full at the advisory board, and once a year with the audited annual accounts.
+          - title: How often do you report?
+            text: Monthly with key figures, quarterly in full to the advisory board, and once a year with the audited annual accounts.
           - title: Can other investors take part?
             text: We are happy to talk. New rounds need the board's consent, so that existing commitments to customers and staff remain protected.
       - id: kontakt
@@ -408,9 +408,9 @@ translations:
     body: |
       Kimi yatırımlar bir hesap tablosuyla başlar. Bu yatırım ise mimari üzerine yapılan bir sohbetin kıyısında sorulan tek bir soruyla başladı: İşletme yazılımları yeniden açık, denetlenebilir ve köklerini Avrupa'ya salmış olabilse ne olurdu?
 
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi bu soruyu sormakla yetinmedi, cevabını finanse etmeye karar verdi. Holding, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} platformuna yatırım yaptı. Aynı turda, insanların {{PRODUCT_NAME}} platformuna giriş yaptığı, Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de ortak oldu.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi bu soruyu sormakla yetinmedi, cevabını finanse etmeye karar verdi. Holding, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} ürününe yatırım yaptı. Aynı turda, insanların {{PRODUCT_NAME}} platformuna giriş yaptığı, Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de ortak oldu.
 
-      Müşteriler açısından bunun anlamı açık: Açık temelin arkasında çeyrek dönemlerle değil, yıllarla düşünen bir sermaye duruyor. Bu sayfada {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını, paranın nereye gittiğini ve denetimle güvenin nasıl düzenlendiğini bulacaksınız.
+      Müşteriler açısından bunun anlamı açık: Açık temelin arkasında çeyrek dönemleri değil, yılları düşünen bir sermaye duruyor. Bu sayfada {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını, paranın nereye gittiğini ve denetimle güvenin nasıl düzenlendiğini bulacaksınız.
     sections:
       - id: kennzahlen
         layout: stats
@@ -422,14 +422,14 @@ translations:
           - value: "2"
             title: "Tek turda yapılan yatırım: {{PRODUCT_NAME}} ve {{IDENTITY_NAME}}"
           - value: "3"
-            title: "Odaktaki pazar: Türkiye, DACH bölgesi ve Birleşik Krallık"
+            title: "Odaktaki pazarlar: Türkiye, Almanca konuşulan ülkeler ve Birleşik Krallık"
           - value: "1"
             title: Danışma kurulunda bir koltuk, yanında iki bağımsız üye
       - id: investor
         layout: bento
         demo: true
         heading: "{{INVESTOR_NAME}} kimdir?"
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), açık ve Avrupa'yı gözeten yazılım temelleri kuran ve bu temellere yatırım yapan bir holdingdir. Manşet satın almaz, öz satın alır: okunabilen kod, kalıcı ekipler ve on yıl sonra da yük taşıyabilecek ürünler."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), açık ve Avrupa odaklı yazılım temelleri kuran ve bu temellere yatırım yapan bir holdingdir. Manşetlere değil, öze yatırım yapar: okunabilen kod, kalıcı ekipler ve on yıl sonra da yük taşıyabilecek ürünler."
         items:
           - title: Uzun soluklu bir holding
             icon: building
@@ -437,7 +437,7 @@ translations:
           - title: İlke olarak açıklık
             icon: open
             text: Holding için açık kaynak kod bir taviz değil, bir güvencedir. Müşteriler kontrolü elinde tutar, iyi fikirler de her sağlayıcı değişikliğini atlatır.
-          - title: Avrupa'yı gözeten bakış
+          - title: Avrupa odaklı bakış
             icon: globe
             text: Veri koruma, çok dillilik ve verinin Avrupa'da tutulması, her mimarinin en başında yer alır. Sonradan eklenen zoraki bir ödev olarak görülmez.
           - title: Masada girişimciler
@@ -484,7 +484,7 @@ translations:
             text: "**%30** insana ayrıldı. Yazılım geliştirme, güvenlik, ürün tasarımı ve müşteri başarısı ekipleri büyüyor. Titiz çalışan ve anlatmayı seven kişileri arıyoruz."
           - title: Pazarlar
             icon: globe
-            text: "**%15** Türkiye'de, Almanca konuşulan ülkelerde ve Birleşik Krallık'ta satış ve iş ortaklıkları kuruyor. Tanıtım malzemeleri ilk günden üç dilde hazır."
+            text: "**%15** ile Türkiye'de, Almanca konuşulan ülkelerde ve Birleşik Krallık'ta satış ve iş ortaklıkları kuruluyor. Tanıtım malzemeleri ilk günden üç dilde hazır."
           - title: Güvenlik ve kanıt
             icon: shield
             text: "**%10** bağımsız denetimleri, sızma testlerini ve sertifikalara hazırlığı finanse ediyor. Güvenin okunup doğrulanabilir olması gerekir."
@@ -519,7 +519,7 @@ translations:
         items:
           - date: "2026-07-09"
             title: İlk sohbet
-            text: Açık kimlik hizmetleri üzerine başlayan bir konuşma, uzun bir akşama dönüştü. Masadaki asıl soru şuydu, işletme yazılımı aslında kime aittir?
+            text: "Açık kimlik hizmetleri üzerine başlayan bir konuşma, uzun bir akşama dönüştü. Masadaki asıl soru şuydu: İşletme yazılımı aslında kime aittir?"
           - date: "2026-09-17"
             title: İnceleme
             text: Holdingin uzmanları dört hafta boyunca kodu, kararları ve belgeleri okudu. Vardıkları sonuç tek bir sayfaya sığdı.
@@ -535,7 +535,7 @@ translations:
           - date: "2026-12-10"
             title: Genişleyen danışma kurulunun ilk toplantısı
             text: Danışma kurulu yeni üyeleriyle toplanıyor ve raporların hangi sıklıkla sunulacağına karar veriyor.
-          - value: "2027, 2. çeyrek"
+          - value: "2027'nin 2. çeyreği"
             title: İlk altı aylık rapor
             text: Yönetim rakamları, riskleri ve yol haritasının durumunu ayrıntılı biçimde sunuyor.
       - id: governance
@@ -559,7 +559,7 @@ translations:
         columns: [Ortak, Pay, Ortaklık türü]
         rows:
           - [Kurucu ekip, "%58", Şirket payı]
-          - [Çalışanlar, "%10", Sanal pay programı]
+          - [Çalışanlar, "%10", Sanal hisse programı]
           - ["{{INVESTOR_NAME}}", "%32", Bilgi alma haklarıyla birlikte şirket payı]
       - id: zitat
         layout: pullquote
@@ -590,7 +590,7 @@ translations:
         layout: cta
         demo: true
         heading: Sonraki bölümleri birlikte konuşalım
-        intro: Rakamlar, ortaklık ya da strateji üzerine sorularınızı investor@example.com adresine yazabilirsiniz. Görüntülü bir görüşmeyi de memnuniyetle ayarlarız, çoğunlukla bir hafta içinde.
+        intro: Rakamlar, ortaklık ya da strateji üzerine sorularınızı investor@example.com adresine yazabilirsiniz. Görüntülü bir görüşmeyi de memnuniyetle, çoğunlukla bir hafta içinde ayarlarız.
         links:
           - label: Bize ulaşın
             to: page:contact

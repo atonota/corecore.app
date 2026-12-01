@@ -145,7 +145,8 @@ export async function structuredData(route: Route, title: string, description: s
     article.datePublished = published;
     article.dateModified = modified;
     graph.push(article);
-  } else if (route.type === 'job') {
+  } else if (route.type === 'job' && !record.demo) {
+    // Only real roles get JobPosting markup; invented demo roles must not reach job search (IS-ILANI-ADLARI.md).
     graph.push({
       '@type': 'JobPosting',
       '@id': `${url}#job`,

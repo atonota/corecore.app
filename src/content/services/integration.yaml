@@ -40,7 +40,7 @@ translations:
           - label: "Integration besprechen"
             to: page:contact
             query: { intent: sales, service_id: integration }
-          - label: "Alle Dienstleistungen"
+          - label: "Alle Dienstleistungen ansehen"
             to: page:services
 
   en-GB:
@@ -59,7 +59,7 @@ translations:
         heading: "How an integration comes together"
         intro: "Every connection takes the same path, so nothing unexpected flows down the line at the end."
         items:
-          - title: "Map of systems"
+          - title: "System map"
             text: "We record which programs you run and which data should travel between them."
           - title: "Connection design"
             text: "We decide which fields flow, in which direction and how often. You approve the design."

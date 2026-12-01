@@ -27,7 +27,7 @@ translations:
         items:
           - title: Barrierefreiheit
             icon: people
-            text: Unsere Oberflächen folgen WCAG 2.2 AA. Wir testen mit der Tastatur und auf Bildschirmen, die kaum breiter sind als eine Handfläche.
+            text: Unsere Oberflächen orientieren sich an WCAG 2.2 AA. Wir testen mit der Tastatur und auf Bildschirmen, die kaum breiter sind als eine Handfläche.
           - title: Sparsamer Betrieb
             icon: server
             text: Leichte Seiten und kleine Datenmengen sparen Energie, bei uns ebenso wie bei unseren Kunden. Jedes eingesparte Kilobyte zählt.
@@ -41,12 +41,12 @@ translations:
         items:
           - icon: people
             title: Für alle bedienbar
-            text: Jede Oberfläche funktioniert mit Tastatur, Screenreader und vergrößerter Schrift.
+            text: Jede Oberfläche soll mit Tastatur, Screenreader und vergrößerter Schrift funktionieren.
           - icon: phone
             title: Zuerst das kleine Display
             text: Wir beginnen bei 320 Pixeln Breite, damit niemand ein neues Gerät braucht.
           - icon: privacy
-            title: Keine Verfolgung
+            title: Kein Tracking
             text: Unsere Websites laden keine Tracker und setzen keine Tracking-Cookies.
           - icon: server
             title: Leichte Seiten
@@ -66,10 +66,10 @@ translations:
             title: Ökostrom für das Berliner Büro
             text: Der Stromvertrag läuft seitdem vollständig über erneuerbare Quellen.
           - date: "2026-06-18"
-            title: Erste Prüfung mit Screenreader-Nutzern
+            title: Erste Prüfung mit Screenreader-Nutzenden
             text: Fünf Menschen, die täglich mit einem Screenreader arbeiten, haben unsere Entwürfe geprüft. Jeder ihrer Hinweise ist umgesetzt.
           - date: "2026-09-24"
-            title: Erster Beitrag an ein offenes Projekt
+            title: Erster Beitrag zu einem offenen Projekt
             text: Eine Verbesserung aus unserem Team ist in die offene Software zurückgeflossen, auf der wir aufbauen.
           - date: "2026-11-12"
             title: Websites ohne Tracking-Cookies
@@ -97,7 +97,7 @@ translations:
         items:
           - title: Accessibility
             icon: people
-            text: Our interfaces follow WCAG 2.2 AA. We test with the keyboard and on screens barely wider than the palm of a hand.
+            text: Our interfaces aim to meet WCAG 2.2 AA. We test with the keyboard and on screens barely wider than the palm of a hand.
           - title: Efficient operation
             icon: server
             text: Light pages and small amounts of data save energy, for us and for our customers alike. Every kilobyte saved counts.
@@ -134,7 +134,7 @@ translations:
         items:
           - date: "2026-03-02"
             title: Green electricity for the Berlin office
-            text: Since then the electricity contract has run entirely on renewable sources.
+            text: Our electricity contract now runs entirely on renewable sources.
           - date: "2026-06-18"
             title: First review with screen reader users
             text: Five people who work with a screen reader every day reviewed our designs. Every one of their suggestions has been implemented.
@@ -143,13 +143,13 @@ translations:
             text: An improvement from our team has flowed back into the open software we build on.
           - date: "2026-11-12"
             title: Websites without tracking cookies
-            text: All three websites manage without trackers. Measurement would only ever follow explicit consent, and even that does not happen today.
+            text: All three websites work without trackers. We would only ever measure visits with your explicit consent, and today we do not measure at all.
   tr-TR:
     status: published
     title: Sorumluluklarımız
     summary: Yazılımımızla çalışan insanlara, yazılımın harcadığı elektriğe ve üzerinde yükseldiği açık yazılıma karşı sorumluluğumuzu nasıl taşıdığımızı anlatıyoruz.
     body: |
-      Yazılım, insanların gününü nasıl geçirdiğini biçimlendirir ve açılan her sayfa biraz elektrik harcar. Bu yüzden erişilebilirliğe, tasarruflu işletmeye ve açık paylaşıma özen gösteriyoruz.
+      Yazılım, insanların gününü nasıl geçirdiğini biçimlendirir ve açılan her sayfa biraz elektrik harcar. Bu yüzden erişilebilirliğe, enerjiyi tutumlu kullanmaya ve açık paylaşıma özen gösteriyoruz.
     sections:
       - id: zahlen
         layout: stats
@@ -168,7 +168,7 @@ translations:
           - title: Erişilebilirlik
             icon: people
             text: Arayüzlerimiz WCAG 2.2 AA ölçütlerini izler. Klavyeyle ve bir avuç içinden pek geniş olmayan ekranlarda test ederiz.
-          - title: Tasarruflu işletme
+          - title: Tutumlu enerji kullanımı
             icon: server
             text: Hafif sayfalar ve küçük veri miktarları hem bizde hem müşterilerimizde enerji tasarrufu sağlar. Damlaya damlaya göl olur. Tasarruf edilen her kilobayt da hesaba girer.
           - title: Açık yazılım
@@ -180,7 +180,7 @@ translations:
         intro: Büyük sözler kolay yazılır. Biz bu ilkeleri her gün yaptıklarımızla ölçüyoruz.
         items:
           - icon: people
-            title: Herkesin kullanabileceği
+            title: Herkesin kullanabileceği arayüzler
             text: Her arayüz klavyeyle, ekran okuyucuyla ve büyütülmüş yazıyla çalışır.
           - icon: phone
             title: Önce küçük ekran
@@ -196,7 +196,7 @@ translations:
             text: Açık yazılımda yaptığımız iyileştirmeler, üzerine inşa ettiğimiz projelere geri döner.
           - icon: globe
             title: İlk günden üç dil
-            text: Almanca, İngilizce ve Türkçe eşittir. Hiçbir dil ikinci sınıf bir çeviri değildir.
+            text: Almanca, İngilizce ve Türkçe eşit değerdedir. Hiçbir dil ikinci sınıf bir çeviri değildir.
       - id: meilensteine
         layout: timeline
         demo: true
@@ -204,13 +204,13 @@ translations:
         items:
           - date: "2026-03-02"
             title: Berlin ofisi için yeşil elektrik
-            text: O günden beri elektrik sözleşmemiz tamamen yenilenebilir kaynaklara dayanıyor.
+            text: Berlin ofisimizin elektrik sözleşmesi artık tamamen yenilenebilir kaynaklara dayanıyor.
           - date: "2026-06-18"
             title: Ekran okuyucu kullanıcılarıyla ilk inceleme
             text: Her gün ekran okuyucuyla çalışan beş kişi tasarımlarımızı inceledi. Önerilerinin hepsi uygulandı.
           - date: "2026-09-24"
             title: Açık bir projeye ilk katkı
-            text: Ekibimizden çıkan bir iyileştirme, üzerine inşa ettiğimiz açık yazılıma geri kazandırıldı.
+            text: Ekibimizden çıkan bir iyileştirme, üzerine inşa ettiğimiz açık yazılıma katkı olarak geri verildi.
           - date: "2026-11-12"
             title: İzleme çerezi olmayan siteler
-            text: Üç sitemizin üçü de izleme aracı olmadan çalışıyor. Ölçüm ancak açık onayla yapılabilir, bugün ise hiç yapılmıyor.
+            text: Üç sitemiz de izleme aracı olmadan çalışıyor. Ölçüm ancak açık onayla yapılabilir, bugün ise hiç yapılmıyor.

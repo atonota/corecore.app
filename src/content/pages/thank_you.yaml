@@ -5,19 +5,25 @@ demo: true
 translations:
   de-DE:
     status: published
-    title: Vielen Dank für Ihre Nachricht
-    summary: Ihre Nachricht ist bei uns angekommen. Wir lesen jede Anfrage persönlich und antworten Ihnen so bald wie möglich.
+    title: Danke für Ihr Interesse
+    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Schreiben Sie uns bis dahin bitte per E-Mail."
     body: |
-      Ein Mensch aus unserem Team liest Ihre Zeilen und meldet sich so bald wie möglich bei Ihnen.
+      Die Formulare dieser Website sind noch nicht angeschlossen. Ihre Eingaben haben Ihr Gerät nicht verlassen, und bei uns ist keine Nachricht angekommen.
+
+      Wenn Sie uns schon heute erreichen möchten, schreiben Sie bitte an info@example.com. Sobald die Formulare angeschlossen sind, landet Ihre Anfrage direkt bei unserem Team.
   en-GB:
     status: published
-    title: Thank you for your message
-    summary: Your message has reached us. We read every enquiry ourselves and will reply to you as soon as we can.
+    title: Thank you for your interest
+    summary: "This form is still a preview: it sent nothing and stored nothing. Until it is connected, please write to us by email instead."
     body: |
-      Someone from our team will read your message and get back to you as soon as possible.
+      The forms on this website are not connected yet. What you entered never left your device, and no message has reached us.
+
+      If you would like to reach us today, please write to info@example.com. Once the forms are connected, your request will go straight to our team.
   tr-TR:
     status: published
-    title: Mesajınız için teşekkür ederiz
-    summary: Mesajınız bize ulaştı. Her talebi kendimiz okuyoruz ve size en kısa sürede dönüyoruz.
+    title: İlginiz için teşekkür ederiz
+    summary: "Bu form henüz bir önizleme: Hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize şimdilik lütfen e-postayla yazın."
     body: |
-      Ekibimizden biri satırlarınızı okuyacak ve en kısa sürede sizinle iletişime geçecek.
+      Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
+
+      Bize bugün ulaşmak isterseniz lütfen info@example.com adresine yazın. Formlar bağlandığında talebiniz doğrudan ekibimize ulaşacak.

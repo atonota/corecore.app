@@ -39,7 +39,7 @@ translations:
         heading: "Häufige Fragen"
         items:
           - title: "Wann ist das CRM verfügbar?"
-            text: "Das CRM gehört zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge folgt den Abhängigkeiten."
+            text: "Das CRM gehört zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge ergibt sich aus den Abhängigkeiten."
           - title: "Arbeitet das CRM mit den anderen Anwendungen zusammen?"
             text: "Ja, so ist es angelegt. Es läuft im selben Panel, mit derselben Anmeldung über {{IDENTITY_NAME}} und denselben Rollen und Berechtigungen wie {{FIRST_APP_NAME}}."
           - title: "Darf die KI im CRM selbstständig handeln?"
@@ -54,7 +54,7 @@ translations:
           - label: "Wünsche einreichen"
             to: page:contact
             query: { intent: general, product_id: crm }
-          - label: "Alle Produkte"
+          - label: "Alle Produkte ansehen"
             to: page:products
 
   en-GB:
@@ -94,16 +94,16 @@ translations:
             text: "The CRM belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies."
           - title: "Will the CRM work alongside the other applications?"
             text: "Yes, that is how it is designed. It runs in the same panel, with the same {{IDENTITY_NAME}} sign-in and the same roles and permissions as {{FIRST_APP_NAME}}."
-          - title: "May the AI act on its own in the CRM?"
+          - title: "Can the AI act on its own in the CRM?"
             text: "No. The platform's ground rule applies here too: the assistant proposes, a signed-in person approves, and every action goes into the log."
-          - title: "Can I have a say already?"
-            text: "Gladly. Requirements and the roadmap are public, and we welcome your wishes for a CRM through the contact form."
+          - title: "Can I have a say now?"
+            text: "Gladly. Requirements and the roadmap are public, and we welcome your ideas for a CRM through the contact form."
       - id: start
         layout: cta
         heading: "A CRM shaped around your sales team"
         intro: "Tell us how your sales team works today and where opportunities slip away. Your answers feed into the planning of phase P5."
         links:
-          - label: "Share your wishes"
+          - label: "Share your ideas"
             to: page:contact
             query: { intent: general, product_id: crm }
           - label: "All products"
@@ -147,7 +147,7 @@ translations:
           - title: "CRM diğer uygulamalarla birlikte çalışacak mı?"
             text: "Evet, tasarımı buna göre. CRM aynı panelde, {{IDENTITY_NAME}} üzerinden aynı girişle ve {{FIRST_APP_NAME}} uygulamasıyla aynı roller ve yetkilerle çalışacak."
           - title: "AI, CRM içinde kendi başına hareket edebilecek mi?"
-            text: "Hayır. Platformun temel kuralı burada da geçerli. Asistan önerir, oturum açmış bir kişi onaylar ve her işlem kayda geçer."
+            text: "Hayır. Platformun temel kuralı burada da geçerli. Asistan önerir, giriş yapmış bir kişi onaylar ve her işlem kayda geçer."
           - title: "Şimdiden söz sahibi olabilir miyim?"
             text: "Elbette. Gereksinimler ve yol haritası herkese açık. CRM ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
       - id: start

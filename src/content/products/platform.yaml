@@ -8,10 +8,10 @@ translations:
   de-DE:
     status: published
     slug: plattform
-    title: "{{PRODUCT_NAME}} Plattform"
+    title: "{{PRODUCT_NAME}}-Plattform"
     summary: Ein Panel für alle Anwendungen Ihres Unternehmens – mit Rollen, Berichten und einem KI-Assistenten, der Vorschläge macht und erst nach Ihrer Freigabe handelt.
     body: |
-      Viele Unternehmen arbeiten mit einem Flickenteppich aus Programmen. Jedes verlangt eine eigene Anmeldung und folgt einer eigenen Bedienung. Die {{PRODUCT_NAME}} Plattform führt die Anwendungen in einem gemeinsamen Panel zusammen.
+      Viele Unternehmen arbeiten mit einem Flickenteppich aus Programmen. Jedes verlangt eine eigene Anmeldung und hat eine eigene Bedienlogik. Die {{PRODUCT_NAME}}-Plattform führt die Anwendungen in einem gemeinsamen Panel zusammen.
 
       Listen und Formulare entstehen aus Belegdefinitionen. Eine Belegdefinition beschreibt, aus welchen Feldern ein Datensatz besteht, und das Panel baut daraus die Oberfläche. Deshalb sieht jede Anwendung gleich aus und lässt sich gleich bedienen.
     sections:
@@ -26,7 +26,7 @@ translations:
           - title: Ein Panel
             icon: panel
             status: progress
-            text: Alle Anwendungen öffnen sich im selben Panel. Das Seitenmenü baut sich aus den installierten Anwendungen auf – kommt eine hinzu, erscheint sie dort.
+            text: Alle Anwendungen öffnen sich im selben Panel. Das Seitenmenü baut sich aus den installierten Anwendungen auf. Kommt eine hinzu, erscheint sie dort.
           - title: Listen und Ansichten
             icon: log
             status: progress
@@ -46,7 +46,7 @@ translations:
           - title: Freigabe durch eine Person
             icon: key
             status: ready
-            text: Jede schreibende KI-Aktion braucht die Freigabe einer angemeldeten Person. Der Server prüft diese Freigabe – ohne sie geschieht nichts.
+            text: Jede schreibende KI-Aktion braucht die Freigabe einer angemeldeten Person. Der Server prüft diese Freigabe. Ohne sie geschieht nichts.
           - title: Aktionsprotokoll
             icon: log
             status: progress
@@ -55,14 +55,14 @@ translations:
             icon: signpost
             status: planned
             text: Jede Seite hat ihre eigene Hilfe. Beim ersten Besuch einer Seite führt eine kurze Tour durch das Wichtigste.
-          - title: Datenimport und Export
+          - title: Datenimport und -export
             icon: transfer
             status: planned
             text: Vorhandene Daten importieren Sie aus Dateien. Alle Daten laden Sie als verschlüsselte Sicherung herunter.
           - title: Mehrsprachig
             icon: local
             status: progress
-            text: Jeder Text der Oberfläche stammt aus einer Sprachliste, nichts ist fest eingebaut. Türkisch ist die erste Sprache.
+            text: Jeder Text der Oberfläche stammt aus einer Übersetzungsdatei, nichts ist fest eingebaut. Türkisch ist die erste Sprache.
       - id: integrationen
         layout: cards
         heading: Integrationen und Kompatibilität
@@ -74,7 +74,7 @@ translations:
           - title: Frappe und ERPNext 16
             icon: layers
             status: progress
-            text: Die Plattform baut auf Frappe 16 und ERPNext 16 auf, zwei offenen Systemen. Press verwaltet Umgebungen, Pläne und Rechnungen.
+            text: Die Plattform baut auf Frappe 16 und ERPNext 16 auf, zwei offenen Systemen. Frappe Press verwaltet Umgebungen, Tarife und Rechnungen.
           - title: Offene API
             icon: link
             status: progress
@@ -134,7 +134,7 @@ translations:
           - label: Demo anfragen
             to: page:contact
             query: { intent: demo, product_id: platform }
-          - label: Alle Produkte
+          - label: Alle Produkte ansehen
             to: page:products
 
   en-GB:
@@ -150,7 +150,7 @@ translations:
       - id: "was-ist"
         layout: "prose"
         heading: "What is {{PRODUCT_NAME}}?"
-        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first, and its AI assistant acts only after a person has approved. {{PRODUCT_NAME}} is not available yet."
+        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first, and its AI assistant acts only after a person has approved its proposal. {{PRODUCT_NAME}} is not available yet."
       - id: funktionen
         layout: cards
         heading: Capabilities at a glance
@@ -158,7 +158,7 @@ translations:
           - title: One panel
             icon: panel
             status: progress
-            text: All applications open in the same panel. The side menu is built from the installed applications – add one, and it appears there.
+            text: All applications open in the same panel. The side menu is built from the installed applications . Add one, and it appears there.
           - title: Lists and views
             icon: log
             status: progress
@@ -178,11 +178,11 @@ translations:
           - title: Approval by a person
             icon: key
             status: ready
-            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval – without it, nothing happens.
+            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval . Without it, nothing happens.
           - title: Action log
             icon: log
             status: progress
-            text: Every action of the assistant is logged, including the proposals that were rejected.
+            text: Every action the assistant takes is logged, including the proposals that were rejected.
           - title: Help and tours
             icon: signpost
             status: planned
@@ -194,7 +194,7 @@ translations:
           - title: Multilingual
             icon: local
             status: progress
-            text: Every interface text comes from a language list, so nothing is hard-wired. Turkish is the first language.
+            text: All interface text comes from translation files, so nothing is hard-wired. Turkish is the first language.
       - id: integrationen
         layout: cards
         heading: Integrations and compatibility
@@ -261,7 +261,7 @@ translations:
       - id: start
         layout: cta
         heading: See the panel for yourself
-        intro: In a short walkthrough we show you where the platform stands today, with no slide marathon and no polished mock-ups. Whatever is still growing, we name plainly.
+        intro: In a short walkthrough we show you where the platform stands today, with no slide marathon and no polished mock-ups. Where something is still unfinished, we say so plainly.
         links:
           - label: Request a demo
             to: page:contact
@@ -285,7 +285,7 @@ translations:
         intro: "{{PRODUCT_NAME}}, işletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları önce telefon için tasarlanan tek bir panelde toplar. Platformdaki AI asistanı ancak bir kişi onay verdikten sonra harekete geçer. {{PRODUCT_NAME}} henüz kullanıma açık değil."
       - id: funktionen
         layout: cards
-        heading: Yeteneklere kısa bir bakış
+        heading: Özelliklere kısa bir bakış
         items:
           - title: Tek panel
             icon: panel
@@ -310,7 +310,7 @@ translations:
           - title: Kişi onayı
             icon: key
             status: ready
-            text: Veri yazan her AI işlemi, oturum açmış bir kişinin onayını bekler. Bu onayı sunucu denetler. Onay yoksa hiçbir şey olmaz.
+            text: Veri yazan her AI işlemi, giriş yapmış bir kişinin onayını bekler. Bu onayı sunucu denetler. Onay yoksa hiçbir şey olmaz.
           - title: İşlem kaydı
             icon: log
             status: progress
@@ -371,7 +371,7 @@ translations:
               - Onay bekleyen AI asistanı
               - 100 GB dosya alanı
           - title: Kurumsal
-            value: Fiyat teklif üzerine
+            value: Teklif üzerine
             text: |
               - Ayrı bir ortam ya da size ayrılmış bir sunucu
               - Destekte dört saat içinde yanıt

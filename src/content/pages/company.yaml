@@ -6,19 +6,19 @@ translations:
   de-DE:
     status: published
     title: Ein offenes Fundament für Unternehmenssoftware
-    summary: Was {{PRODUCT_NAME}} ist, auf welchen Schultern es steht, nach welchen Regeln das Team arbeitet und welche Etappen bereits hinter ihm liegen.
+    summary: Was {{PRODUCT_NAME}} ist, auf welchen Schultern es steht, nach welchen Regeln wir arbeiten und welche Etappen bereits hinter uns liegen.
     sections:
       - id: ueberblick
         layout: facts
         heading: Was ist {{PRODUCT_NAME}}?
-        intro: "{{PRODUCT_NAME}} ist ein SaaS-SDK. Zwei Kürzel, die mehr verbergen als erklären – deshalb hier in Klartext."
+        intro: "{{PRODUCT_NAME}} ist ein SaaS-SDK. Zwei Kürzel, die mehr verbergen als erklären – deshalb hier im Klartext."
         items:
           - title: SaaS
             text: Software, die Sie über das Internet im Abonnement nutzen. Sie installieren nichts selbst, und um Aktualisierungen kümmert sich der Anbieter.
           - title: SDK
-            text: Ein Werkzeugsatz, mit dem Entwickler eigene Anwendungen bauen. Man stellt ihn sich am besten als gut sortierte Werkstatt vor, nicht als fertiges Möbelstück.
+            text: Ein Werkzeugsatz, mit dem Entwicklerinnen und Entwickler eigene Anwendungen bauen. Man stellt ihn sich am besten als gut sortierte Werkstatt vor, nicht als fertiges Möbelstück.
           - title: Wer nutzt es?
-            text: Das Projektteam und externe Entwickler arbeiten mit dem Werkzeugsatz. Sie selbst nutzen die Anwendungen, die daraus entstehen.
+            text: Unser Team und externe Entwicklerinnen und Entwickler arbeiten mit dem Werkzeugsatz. Sie selbst nutzen die Anwendungen, die daraus entstehen.
           - title: Warum der Name?
             text: Das englische Wort „core“ bedeutet Kern. Der Name steht für ein solides Fundament, Schicht um Schicht gebaut.
       - id: zahlen
@@ -41,7 +41,7 @@ translations:
         items:
           - title: Offener Quellcode
             icon: open
-            text: Der eigene Code steht unter der MIT-Lizenz. Projektunterlagen, Entscheidungen und Roadmap sind öffentlich. Wer wissen will, warum etwas so gebaut ist, kann es nachlesen.
+            text: Unser eigener Code steht unter der MIT-Lizenz. Projektunterlagen, Entscheidungen und Roadmap sind öffentlich. Wer wissen will, warum etwas so gebaut ist, kann es nachlesen.
           - title: Zuerst die Tests
             icon: log
             text: Jedes neue Verhalten beginnt mit einem Test, der zunächst scheitert. Erst danach entsteht der Code, der ihn bestehen lässt.
@@ -56,7 +56,7 @@ translations:
             text: Eine KI-Aktion läuft erst nach der Freigabe einer Person. Diese Freigabe prüft der Server selbst.
       - id: grundlage
         layout: cards
-        heading: Worauf es aufbaut
+        heading: Worauf {{PRODUCT_NAME}} aufbaut
         intro: "{{PRODUCT_NAME}} steht auf den Schultern bewährter Open-Source-Software."
         items:
           - title: Frappe und ERPNext
@@ -64,7 +64,7 @@ translations:
             text: Frappe ist ein offenes Framework für Anwendungen. ERPNext ist eine Unternehmenssoftware, die auf Frappe aufbaut. {{PRODUCT_NAME}} nutzt Version 16 von beiden.
           - title: Press
             icon: server
-            text: Press verwaltet Firmenumgebungen, Pläne und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
+            text: Press verwaltet Firmenumgebungen, Tarife und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
           - title: Ein eigenes Panel
             icon: panel
             text: Das Panel ist eine eigenständige Webanwendung. Es spricht mit dem Server ausschließlich über die API, die Schnittstelle zwischen zwei Programmen. Listen und Formulare baut es aus der Beschreibung der Daten selbst auf.
@@ -93,7 +93,7 @@ translations:
         intro: |
           Ein Bogen hält nur, wenn beide Seiten tragen. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat deshalb nicht in eine Hälfte investiert, sondern in beide: in {{PRODUCT_NAME}} und in {{IDENTITY_NAME}}.
 
-          {{INVESTOR_NAME}} baut und begleitet offene, europäisch gedachte Softwarefundamente. Die Holding bringt Kapital mit, das in Jahren denkt, und Menschen, die Software selbst gebaut und betrieben haben. Lizenz, Roadmap und technische Entscheidungen bleiben beim Team.
+          {{INVESTOR_NAME}} baut und begleitet offene, europäisch gedachte Softwarefundamente. Die Holding bringt Kapital mit, das in Jahren denkt, und Menschen, die Software selbst gebaut und betrieben haben. Lizenz, Roadmap und technische Entscheidungen bleiben bei uns.
 
           Wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist und wie die Zusammenarbeit geregelt ist, erzählt die Seite [Investor Relations](page:investors).
         links:
@@ -115,9 +115,9 @@ translations:
           - [Press, AGPL-3.0]
           - [Keycloak, Apache-2.0]
         links:
-          - label: Code von {{PRODUCT_NAME}}
+          - label: Quellcode von {{PRODUCT_NAME}} ansehen
             href: "{{BACKEND_REPO_URL}}"
-          - label: Code von {{IDENTITY_NAME}}
+          - label: Quellcode von {{IDENTITY_NAME}} ansehen
             href: "{{IDENTITY_REPO_URL}}"
       - id: team
         layout: team
@@ -147,7 +147,7 @@ translations:
             image: office-berlin
             icon: building
             text: Musterstraße 1, 12345 Musterstadt
-          - title: İstanbul
+          - title: Istanbul
             image: office-istanbul
             icon: building
             text: Örnek Caddesi 1, 34000 Örnekşehir
@@ -158,20 +158,20 @@ translations:
       - id: meilensteine
         layout: timeline
         heading: Bisherige Meilensteine
-        intro: Hier stehen nur Daten, die sich in den Projektunterlagen belegen lassen.
+        intro: Hier stehen nur Ereignisse, die sich in den Projektunterlagen belegen lassen.
         items:
           - date: "2026-10-08"
             text: Die ersten Einträge der öffentlichen Projektunterlagen entstehen.
           - date: "2026-11-23"
-            text: Das Team prüft den Stand aller Pflichtanforderungen der MVP-Phasen.
+            text: Wir prüfen den Stand aller Pflichtanforderungen der MVP-Phasen.
           - date: "2026-11-27"
-            text: Nach weiteren abgeschlossenen Arbeiten wird der Status aktualisiert.
+            text: Wir aktualisieren den Stand, sobald weitere Arbeiten abgeschlossen sind.
           - date: "2026-11-30"
-            text: Struktur und Sprachen der drei Websites werden festgelegt. Deutsch ist die erste Sprache.
+            text: Wir legen Struktur und Sprachen der drei Websites fest. Deutsch ist die erste Sprache.
       - id: phasen
         layout: facts
         heading: Roadmap nach Abhängigkeiten
-        intro: Das Projekt gliedert sich in acht Phasen. Ihre Reihenfolge folgt den Abhängigkeiten, nicht dem Kalender. Eine Phase beginnt erst, wenn ihr Fundament steht.
+        intro: Das Projekt gliedert sich in acht Phasen. Ihre Reihenfolge richtet sich nach den Abhängigkeiten, nicht nach dem Kalender. Eine Phase beginnt erst, wenn ihr Fundament steht.
         items:
           - title: P0 Infrastruktur
             text: Kommt zuerst. Auf ihr ruht alles Weitere.
@@ -195,7 +195,7 @@ translations:
   en-GB:
     status: published
     title: An open foundation for business software
-    summary: What {{PRODUCT_NAME}} is, whose shoulders it stands on, the rules the team works by and the milestones already behind it.
+    summary: What {{PRODUCT_NAME}} is, whose shoulders it stands on, the rules we work by and the milestones already behind it.
     sections:
       - id: ueberblick
         layout: facts
@@ -233,7 +233,7 @@ translations:
             text: Our own code is released under the MIT licence. Project documents, decisions and the roadmap are public. Anyone who wants to know why something was built a certain way can look it up.
           - title: Tests first
             icon: log
-            text: Every new behaviour begins with a test that fails at first. Only then is the code written that makes it pass.
+            text: Every new behaviour begins with a test that fails at first. Only then do we write the code that makes it pass.
           - title: Turkish first
             icon: local
             text: The first application follows Turkish rules. Screens appear in Turkish first, and other languages follow.
@@ -271,7 +271,7 @@ translations:
           - title: The link
             text: The Frappe part of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}. The two products hold each other up, like the two halves of an arch.
           - title: Replaceable sign-in
-            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in runs over the open OIDC standard, the provider can be replaced."
+            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in uses the open OIDC standard, the provider can be replaced."
         links:
           - label: Visit the {{IDENTITY_NAME}} site
             href: "{{IDENTITY_SITE_URL}}"
@@ -280,11 +280,11 @@ translations:
         demo: true
         heading: An investor who carries both halves
         intro: |
-          An arch only stands if both sides bear weight. That is why the holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) did not invest in one half but in both: in {{PRODUCT_NAME}} and in {{IDENTITY_NAME}}.
+          An arch only stands if both sides bear weight. That is why the holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) did not invest in one half but in both: in {{PRODUCT_NAME}} and in {{IDENTITY_NAME}}.
 
           {{INVESTOR_NAME}} builds and backs open, European-minded software foundations. It brings capital that thinks in years, and people who have built and run software themselves. Licence, roadmap and technical decisions stay with the team.
 
-          Who {{INVESTOR_NAME}} is, why the holding came on board and how the partnership is governed are told on the [investor relations](page:investors) page.
+          The [investor relations](page:investors) page explains who {{INVESTOR_NAME}} is, why the holding company came on board and how the partnership is governed.
         links:
           - label: Go to investor relations
             to: page:investors
@@ -352,7 +352,7 @@ translations:
           - date: "2026-10-08"
             text: The first entries of the public project documents are written.
           - date: "2026-11-23"
-            text: The team reviews the status of every required item in the MVP phases.
+            text: The team reviews the status of every requirement in the MVP phases.
           - date: "2026-11-27"
             text: The status is updated after more work is merged.
           - date: "2026-11-30"
@@ -402,7 +402,7 @@ translations:
       - id: zahlen
         layout: stats
         demo: true
-        heading: Rakamlarla şirket
+        heading: Rakamlarla biz
         items:
           - value: "24"
             title: "Berlin, İstanbul ve Londra'da çalışan kişi"
@@ -451,7 +451,7 @@ translations:
             text: Her şirket sitesine aynı çekirdek uygulama kurulur. Kimlik, yetki ve menü bilgisini bu uygulama taşır. Geri kalan her şey bu omurgaya bağlanır.
       - id: zwei-produkte
         layout: facts
-        heading: Bilerek birbirine bağlanan iki ürün
+        heading: Bilinçli olarak birbirine bağlanan iki ürün
         items:
           - title: "{{PRODUCT_NAME}}"
             text: Şirket uygulamalarının temelidir. Giriş hizmetini {{IDENTITY_NAME}} ürününden alır.
@@ -460,7 +460,7 @@ translations:
           - title: Bağlantı
             text: "{{IDENTITY_NAME}} ürününün Frappe tarafı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır."
           - title: Değiştirilebilir giriş
-            text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
+            text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} ürününü kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
         links:
           - label: "{{IDENTITY_NAME}} sitesine gidin"
             href: "{{IDENTITY_SITE_URL}}"
@@ -471,11 +471,11 @@ translations:
         intro: |
           Bir kemer, ancak iki yanı da yük taşıdığında ayakta kalır. Bu yüzden [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi yalnız bir yarıya değil, ikisine birden yatırım yaptı: {{PRODUCT_NAME}} platformuna ve {{IDENTITY_NAME}} ürününe.
 
-          {{INVESTOR_NAME}}, açık ve Avrupa'yı gözeten yazılım temelleri kuran ve onlara eşlik eden bir holdingdir. Yıllarla düşünen sermayeyi ve yazılımı kendi elleriyle kurup işletmiş insanları masaya getiriyor. Lisans, yol haritası ve teknik kararlar ise ekipte kalıyor.
+          {{INVESTOR_NAME}}, açık ve Avrupa odaklı yazılım temelleri kuran ve onlara eşlik eden bir holdingdir. Uzun vadeli düşünen sermayeyi ve yazılımı kendi elleriyle kurup işletmiş insanları masaya getiriyor. Lisans, yol haritası ve teknik kararlar ise ekipte kalıyor.
 
           {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını ve ortaklığın nasıl yönetildiğini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
         links:
-          - label: Yatırımcı ilişkilerine gidin
+          - label: Yatırımcı ilişkileri sayfasına gidin
             to: page:investors
           - label: "{{INVESTOR_NAME}} sitesine gidin"
             href: "{{INVESTOR_URL}}"
@@ -501,7 +501,7 @@ translations:
         layout: team
         demo: true
         heading: Yönetim ekibi
-        intro: İşletme yazılımında, güvenlikte ve insan kaynaklarında uzun yıllar biriktirmiş küçük bir ekibiz. Bir şeyi enine boyuna anlatmaya da her zaman sabrımız var.
+        intro: İşletme yazılımında, güvenlikte ve insan kaynaklarında uzun yıllar deneyim biriktirmiş küçük bir ekibiz. Bir şeyi enine boyuna anlatmaya da her zaman sabrımız var.
         items:
           - title: Lena Brandt
             image: portrait-brandt

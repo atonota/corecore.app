@@ -12,10 +12,10 @@ translations:
   de-DE:
     status: "published"
     slug: "neues-buero-in-istanbul"
-    title: "Neues Büro in İstanbul eröffnet"
-    summary: "Das Team wächst. Mit dem neuen Büro in İstanbul rücken Einführung und Support näher an unsere Kunden in der Türkei: in ihre Sprache, ihre Zeitzone und ihren Arbeitstag."
+    title: "Neues Büro in Istanbul eröffnet"
+    summary: "Das Team wächst. Mit dem neuen Büro in Istanbul rücken Einführung und Support näher an unsere Kunden in der Türkei: in ihre Sprache, ihre Zeitzone und ihren Arbeitstag."
     body: |
-      Kaffee, Kartons, die ersten Schreibtische: In İstanbul hat unser neues Büro geöffnet. Von hier aus begleiten wir Einführung und Support in der Türkei.
+      Kaffee, Kartons, die ersten Schreibtische: In Istanbul hat unser neues Büro geöffnet. Von hier aus begleiten wir Einführung und Support in der Türkei.
   en-GB:
     status: "published"
     slug: "new-office-in-istanbul"
@@ -27,6 +27,6 @@ translations:
     status: "published"
     slug: "istanbulda-yeni-ofis"
     title: "İstanbul'daki yeni ofisimiz açıldı"
-    summary: "Ekibimiz büyüyor. İstanbul'daki yeni ofisle kurulum ve destek, Türkiye'deki müşterilerimize bir adım daha yaklaşıyor: onların dilinde, onların saat diliminde ve iş gününün tam ortasında."
+    summary: "Ekibimiz büyüyor. İstanbul'daki yeni ofisle kurulum ve destek, Türkiye'deki müşterilerimize bir adım daha yaklaşacak: onların dilinde, onların saat diliminde ve iş gününün tam ortasında."
     body: |
       Ocakta demlenen ilk çay, açılmayı bekleyen koliler, yerleşen ilk masalar. İstanbul'daki yeni ofisimiz kapılarını açtı. Türkiye'deki kurulum ve destek işlerini artık buradan yürütüyoruz.

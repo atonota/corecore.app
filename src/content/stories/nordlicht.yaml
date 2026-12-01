@@ -45,7 +45,7 @@ translations:
           - text: "Früher lief ich mit einem Stapel Zettel durchs Lager. Heute entscheiden unsere Schichtleitungen auf dem Smartphone, meist noch bevor der Kaffee kalt ist."
             title: "M. Hartmann"
             image: portrait-hartmann
-            role: "Leiterin Personal, Nordlicht Logistik GmbH"
+            role: "Leiterin Personal, Nordlicht Logistik GmbH (Demo)"
   en-GB:
     status: "published"
     slug: "nordlicht-logistics"
@@ -78,7 +78,7 @@ translations:
           - text: "I used to walk the warehouse with a stack of forms. Now our shift leads decide on their phones, usually before their coffee has gone cold."
             title: "M. Hartmann"
             image: portrait-hartmann
-            role: "Head of HR, Nordlicht Logistik GmbH"
+            role: "Head of HR, Nordlicht Logistik GmbH (Demo)"
   tr-TR:
     status: "published"
     slug: "nordlicht-lojistik"
@@ -92,16 +92,16 @@ translations:
       İzin talepleri üç depo arasında kâğıt üzerinde yol alıyordu. Kimi formlar evrak sepetlerinde günlerce bekliyordu ve yöneticiler çoktan ipin ucunu kaçırmıştı.
 
       ### Yaklaşım
-      Ekip altı hafta içinde {{FIRST_APP_NAME}} uygulamasını devreye aldı ve bütün izin bakiyelerini yeni sisteme taşıdı. Vardiya amirleri artık kararlarını yükleme rampasında, iki kamyonun arasında veriyor.
+      Ekip altı hafta içinde {{FIRST_APP_NAME}} uygulamasını devreye aldı ve bütün izin bakiyelerini yeni sisteme taşıdı. Vardiya amirleri artık kararlarını yükleme rampasında, iki kamyon arasında veriyor.
     sections:
       - id: "ergebnisse"
         layout: "stats"
         heading: "Neler değişti?"
         items:
           - value: "-%70"
-            title: "Talep başına işlem süresi"
+            title: "talep başına işlem süresi"
           - value: "480"
-            title: "Panelde çalışan kişi"
+            title: "panelde çalışan kişi"
           - value: "6 hafta"
             title: "karardan canlıya geçişe kadar"
       - id: "stimme"
@@ -111,4 +111,4 @@ translations:
           - text: "Eskiden elimde bir deste formla depoyu baştan başa dolaşırdım. Şimdi vardiya amirlerimiz kararı telefonlarından veriyor, çoğu zaman da çayları soğumadan."
             title: "M. Hartmann"
             image: portrait-hartmann
-            role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH"
+            role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)"

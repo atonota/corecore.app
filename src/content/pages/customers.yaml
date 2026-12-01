@@ -9,7 +9,7 @@ translations:
     title: Kundengeschichten
     summary: "Drei Unternehmen, drei Ausgangslagen und ein gemeinsamer Nenner: weniger Papier, klarere Entscheidungen und messbar bessere Abläufe mit {{PRODUCT_NAME}}."
     body: |
-      Jede Geschichte beginnt mit einem Problem, das niemand mehr hinnehmen wollte. Lesen Sie, wie unsere Kunden vorgegangen sind und was sich messbar verändert hat.
+      Jede Geschichte beginnt mit einem Problem, das niemand mehr hinnehmen wollte. Lesen Sie, wie unsere Pilotunternehmen vorgegangen sind und was sich messbar verändert hat.
     sections:
       - id: alle
         layout: stories
@@ -20,7 +20,7 @@ translations:
         heading: Drei Geschichten in Zahlen
         items:
           - value: "520"
-            title: Menschen arbeiten täglich im Panel
+            title: Menschen arbeiten im Pilotbetrieb täglich im Panel
           - value: "3"
             title: Länder, drei Sprachen, ein Fundament
           - value: "6 Wochen"
@@ -40,7 +40,7 @@ translations:
         layout: logos
         demo: true
         heading: In guter Gesellschaft
-        intro: Logistiker, Hersteller, Händler und Analysten aus drei Ländern arbeiten bereits mit uns an ihren Abläufen.
+        intro: Logistiker, Hersteller, Händler und Analysten aus drei Ländern erproben mit uns im Pilotbetrieb ihre Abläufe.
         items:
           - title: Nordlicht Logistik (Demo)
           - title: Atlas Ölçüm (Demo)
@@ -53,7 +53,7 @@ translations:
         heading: Schreiben Sie das nächste Kapitel
         intro: Jede dieser Geschichten begann mit einem Gespräch und einem Problem, das niemand mehr hinnehmen wollte. Erzählen Sie uns Ihres.
         links:
-          - label: Vorführung anfragen
+          - label: Demo anfragen
             to: page:contact
             query: { intent: demo }
           - label: Lösungen ansehen
@@ -89,12 +89,12 @@ translations:
           - text: "We did not simply digitise a form. We gave our shift leads back an hour every day, and they now spend it with their teams rather than with paperwork."
             title: M. Hartmann
             image: portrait-hartmann
-            role: Head of HR, Nordlicht Logistik GmbH
+            role: Head of HR, Nordlicht Logistik GmbH (Demo)
       - id: marken
         layout: logos
         demo: true
         heading: In good company
-        intro: Logistics firms, manufacturers, retailers and analysts in three countries are already reshaping their processes with us.
+        intro: Logistics firms, manufacturers, retailers and analysts in three countries are already planning their processes with us.
         items:
           - title: Nordlicht Logistik (Demo)
           - title: Atlas Ölçüm (Demo)
@@ -128,11 +128,11 @@ translations:
         heading: Rakamlarla üç hikâye
         items:
           - value: "520"
-            title: Her gün panelde çalışan kişi
+            title: her gün panelde çalışan kişi
           - value: "3"
-            title: Ülke, üç dil, tek temel
+            title: ülke, üç dil, tek temel
           - value: "6 hafta"
-            title: Nordlicht Logistik'te karardan canlıya geçişe
+            title: Nordlicht Logistik'te karardan canlıya geçiş süresi
           - value: "0"
             title: Brightwell Analytics'te onaysız değişiklik
       - id: stimme
@@ -143,12 +143,12 @@ translations:
           - text: "Yalnızca bir formu dijitale taşımadık. Vardiya amirlerimize her gün bir saatlerini geri verdik. O saati artık kâğıtlarla değil, ekipleriyle geçiriyorlar."
             title: M. Hartmann
             image: portrait-hartmann
-            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH
+            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
       - id: marken
         layout: logos
         demo: true
-        heading: İyi bir topluluğun içindesiniz
-        intro: Üç ülkeden lojistik firmaları, üreticiler, perakendeciler ve analistler süreçlerini şimdiden bizimle yeniden kuruyor.
+        heading: İyi bir topluluğa katılırsınız
+        intro: Üç ülkeden lojistik firmaları, üreticiler, perakendeciler ve analistler süreçlerini pilot olarak bizimle yeniden kuruyor.
         items:
           - title: Nordlicht Logistik (Demo)
           - title: Atlas Ölçüm (Demo)

@@ -17,7 +17,7 @@ translations:
         items:
           - title: Datenschutz
             icon: privacy
-            text: Wer personenbezogene Daten für uns verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung. Ohne ihn wechselt kein einziger Datensatz die Hand.
+            text: Wer personenbezogene Daten für uns verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung. Ohne ihn geben wir keinen einzigen Datensatz aus der Hand.
           - title: Sicherheit
             icon: key
             text: Wir prüfen Sicherheitsnachweise, bevor die Zusammenarbeit beginnt. Sicherheitsvorfälle melden Sie uns binnen 24 Stunden.
@@ -31,7 +31,7 @@ translations:
           - title: Angebot senden
             text: Sie beschreiben Ihre Leistung über das Kontaktformular, gern mit Referenzen.
           - title: Prüfung
-            text: Der Einkauf prüft Angebot, Nachweise und Vertragsentwürfe sorgfältig und meldet sich mit etwaigen Rückfragen.
+            text: Unser Einkauf prüft Angebot, Nachweise und Vertragsentwürfe sorgfältig und meldet sich, wenn Fragen offen sind.
           - title: Vertrag
             text: Wir schließen einen Rahmenvertrag und, wo nötig, einen Vertrag zur Auftragsverarbeitung.
           - title: Zusammenarbeit
@@ -43,7 +43,7 @@ translations:
   en-GB:
     status: published
     title: "Suppliers: reliability on both sides"
-    summary: How we choose suppliers, which requirements apply and how onboarding works, from the first offer to the signed contract.
+    summary: How we choose suppliers, which requirements apply and how onboarding works, from the first proposal to the signed contract.
     body: |
       We work with suppliers who take data protection, security and fair work seriously. Our customers' trust extends all the way to you.
     sections:
@@ -64,21 +64,21 @@ translations:
         layout: steps
         heading: How onboarding works
         items:
-          - title: Send your offer
+          - title: Send your proposal
             text: Describe your service using the contact form, with references if you have them.
           - title: Review
-            text: Procurement reviews the offer, the evidence and the draft contracts carefully and comes back with any questions.
+            text: Procurement reviews the proposal, the evidence and the draft contracts carefully and comes back with any questions.
           - title: Contract
             text: We sign a framework contract and, where needed, a data processing agreement.
           - title: Working together
-            text: Once a year we sit down and review the cooperation together, candidly and in both directions.
+            text: Once a year we sit down together and review how we work with each other, candidly and in both directions.
         links:
-          - label: Submit an offer
+          - label: Submit a proposal
             to: page:contact
             query: { intent: supplier }
   tr-TR:
     status: published
-    title: "Tedarikçiler: İki yönlü güven"
+    title: "Tedarikçiler: iki yönlü güven"
     summary: Tedarikçileri nasıl seçtiğimizi, hangi koşulların geçerli olduğunu ve ilk tekliften imzalı sözleşmeye kadar kabul sürecinin nasıl işlediğini burada bulabilirsiniz.
     body: |
       Veri korumayı, güvenliği ve adil çalışma koşullarını ciddiye alan tedarikçilerle çalışırız. Çünkü müşterilerimizin bize duyduğu güven, sizin kapınıza kadar uzanır.

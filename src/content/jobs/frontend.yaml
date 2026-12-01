@@ -5,11 +5,13 @@ image: "job-frontend"
 order: 1
 demo: true
 date: "2026-11-20"
+level: "junior"
 translations:
   de-DE:
     status: "published"
-    slug: "frontend-entwicklerin-oder-entwickler"
-    title: "Frontend-Entwicklung mit React (m/w/d)"
+    slug: "junior-frontend-entwickler"
+    former_slugs: ["frontend-entwicklerin-oder-entwickler"]
+    title: "Junior Frontend-Entwickler (React, TypeScript) (m/w/d)"
     summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
     location: "Berlin oder remote"
     team: "Entwicklung"
@@ -30,8 +32,9 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "frontend-developer"
-    title: "Frontend developer, React"
+    slug: "junior-frontend-developer"
+    former_slugs: ["frontend-developer"]
+    title: "Junior Frontend Developer (React, TypeScript)"
     summary: "You build the panel with React and Ant Design, for the phone first and then for every larger screen."
     location: "Berlin or remote"
     team: "Engineering"
@@ -52,8 +55,9 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "on-yuz-gelistirici"
-    title: "Ön yüz geliştirici (React)"
+    slug: "junior-frontend-gelistirici"
+    former_slugs: ["on-yuz-gelistirici"]
+    title: "Junior Frontend Geliştirici (React, TypeScript)"
     summary: "Paneli React ve Ant Design ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
     location: "Berlin ya da uzaktan"
     team: "Yazılım geliştirme"

@@ -5,11 +5,13 @@ image: "job-design"
 order: 3
 demo: true
 date: "2026-11-14"
+level: "mid"
 translations:
   de-DE:
     status: "published"
-    slug: "produktdesign"
-    title: "Produktdesign (m/w/d)"
+    slug: "mid-level-product-designer"
+    former_slugs: ["produktdesign"]
+    title: "Mid-Level Product Designer (m/w/d)"
     summary: "Sie gestalten klare Abläufe für Panel und Anwendungen, in drei Sprachen und zuerst für den kleinsten Bildschirm."
     location: "Remote"
     team: "Produkt & Design"
@@ -30,8 +32,9 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "product-designer"
-    title: "Product designer"
+    slug: "mid-level-product-designer"
+    former_slugs: ["product-designer"]
+    title: "Mid-level Product Designer"
     summary: "You design clear flows for the panel and its applications, in three languages and for the smallest screen first."
     location: "Remote"
     team: "Product & Design"
@@ -52,8 +55,9 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "urun-tasarimcisi"
-    title: "Ürün tasarımcısı"
+    slug: "mid-level-product-designer"
+    former_slugs: ["urun-tasarimcisi"]
+    title: "Mid-Level Product Designer"
     summary: "Panel ve uygulamalar için, üç dilde ve önce en küçük ekranı düşünerek berrak akışlar tasarlarsınız."
     location: "Uzaktan"
     team: "Ürün ve tasarım"

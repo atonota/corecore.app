@@ -1,0 +1,25 @@
+---
+// Branded checkbox: a native input (so it works without JavaScript) drawn as a token-styled box with a
+// check mark. The whole row is the label, so the hit area covers box and text. The box sits on the first
+// line of the label. Focus shows the bar under the row (no enclosing ring).
+interface Props {
+  id?: string;
+  name?: string;
+  value?: string;
+  checked?: boolean;
+  disabled?: boolean;
+  required?: boolean;
+  /** Extra attributes for the input, for example data-consent-category. */
+  data?: Record<string, string>;
+  class?: string;
+}
+const { id, name, value, checked = false, disabled = false, required = false, data = {}, class: className } = Astro.props;
+---
+
+<label class:list={['choice', 'check', className]}>
+  <input class="check-input" type="checkbox" id={id} name={name} value={value} checked={checked} disabled={disabled} required={required} {...data} />
+  <span class="check-box" aria-hidden="true">
+    <svg viewBox="0 0 20 20" focusable="false"><path d="M4.5 10.5l3.5 3.5 7.5-8" /></svg>
+  </span>
+  <span class="check-label"><slot /></span>
+</label>

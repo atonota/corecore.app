@@ -7,6 +7,7 @@
 // without JavaScript nothing could be loaded anyway.
 import { t } from '../i18n/index.mjs';
 import { getModel, href } from '../lib/site';
+import Checkbox from './Checkbox.astro';
 
 interface Props {
   locale: string;
@@ -36,18 +37,16 @@ const categories = [
     </div>
     <fieldset class="consent-categories" id="consent-categories" hidden>
       <legend>{t(locale, 'consent.categories')}</legend>
-      <label class="consent-category">
-        <input type="checkbox" checked disabled />
+      <Checkbox checked disabled class="consent-category">
         <strong>{t(locale, 'consent.necessary')}</strong>
         <span>{t(locale, 'consent.necessary_text')}</span>
-      </label>
+      </Checkbox>
       {
         categories.map((c) => (
-          <label class="consent-category">
-            <input type="checkbox" data-consent-category={c.id} />
+          <Checkbox data={{ 'data-consent-category': c.id }} class="consent-category">
             <strong>{c.label}</strong>
             <span>{c.text}</span>
-          </label>
+          </Checkbox>
         ))
       }
     </fieldset>
@@ -74,6 +73,8 @@ const categories = [
     const save = banner.querySelector<HTMLElement>('[data-consent-action="save"]')!;
     const boxes = Array.from(banner.querySelectorAll<HTMLInputElement>('[data-consent-category]'));
     let returnTo: HTMLElement | null = null;
+    // A pending "take the closed banner out of the page" step; reopening cancels it.
+    let cancelHide = () => {};
 
     const read = (): Choice | null => {
       try {
@@ -97,6 +98,7 @@ const categories = [
       for (const box of boxes) box.checked = !!choice?.[box.dataset.consentCategory as 'analytics' | 'marketing'];
       showSettings(withSettings);
       returnTo = from;
+      cancelHide();
       banner.hidden = false;
       // Two frames: the closed position is painted first, so the slide-in runs.
       requestAnimationFrame(() =>
@@ -111,15 +113,19 @@ const categories = [
       banner.removeAttribute('data-open');
       // Out of the page once the slide has ended, so nothing in it keeps running or stays focusable.
       const done = () => {
-        if (!banner.hasAttribute('data-open')) banner.hidden = true;
+        cancelHide();
+        banner.hidden = true;
       };
       const onEnd = (event: Event) => {
-        if (event.target !== banner) return;
-        banner.removeEventListener('transitionend', onEnd);
-        done();
+        if (event.target === banner) done();
       };
+      const timer = setTimeout(done, 400);
       banner.addEventListener('transitionend', onEnd);
-      setTimeout(done, 400);
+      cancelHide = () => {
+        clearTimeout(timer);
+        banner.removeEventListener('transitionend', onEnd);
+        cancelHide = () => {};
+      };
       showSettings(false);
       if (inside) (returnTo ?? document.querySelector<HTMLElement>('main'))?.focus({ preventScroll: true });
       returnTo = null;

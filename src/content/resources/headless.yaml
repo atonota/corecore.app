@@ -36,7 +36,7 @@ translations:
       ### What you gain
       - The panel can evolve faster than the server.
       - The same API is open to your own programs as well.
-      - Lists and forms are built from document definitions. When a field is added, it therefore appears in the panel without anyone rebuilding a screen.
+      - Lists and forms are built from document definitions. So when a field is added, it appears in the panel without anyone rebuilding a screen.
 
       ### What never changes
       The server checks every permission. A hidden button in the panel is a curtain, not a lock: it never replaces the check on the server.
@@ -48,7 +48,7 @@ translations:
     title: "“Headless” nedir? Panel ile sunucu neden ayrı çalışır?"
     summary: "{{PRODUCT_NAME}} platformunda, üzerinde çalıştığınız ekranlar ile arkadaki sunucu iki ayrı programdır. İkisini yalnız bir API birbirine bağlar. Bunun ne anlama geldiğini, size ne kazandırdığını ve hiç esnemeyen kuralı anlatıyoruz."
     body: |
-      Bir lokanta düşünün. Konuklar salonda oturur, yemek mutfakta pişer, her sipariş de servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur, kendi başına bir web uygulamasıdır. Sunucu mutfaktır. Servis penceresinin adı API'dir ve ikisi yalnız bu pencereden konuşur. İngilizcede bu yapıya "headless" denir.
+      Bir lokanta düşünün. Konuklar salonda oturur, yemek mutfakta pişer, her sipariş de servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur, kendi başına bir web uygulamasıdır. Sunucu mutfaktır. Servis penceresinin adı API'dir ve ikisi yalnız bu pencereden konuşur. İngilizcede bu yapıya “headless” denir.
 
       ### Size ne kazandırır?
       - Panel, sunucudan daha hızlı gelişebilir.

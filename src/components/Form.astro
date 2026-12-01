@@ -7,6 +7,7 @@ import { CONTACT_CHANNELS } from '../site.config.mjs';
 import { t } from '../i18n/index.mjs';
 import { getModel, href, type Route } from '../lib/site';
 import { fill } from '../lib/text.mjs';
+import Checkbox from './Checkbox.astro';
 
 interface Props {
   form: keyof typeof FORMS;
@@ -102,15 +103,12 @@ if (def.context) {
       if (field.type === 'checkbox') {
         return (
           <div class="field field--check" data-field={field.id} data-check={field.id}>
-            <label class="choice">
-              <input type="checkbox" id={id} name={nameOf(field.id)} required={field.required} value="yes" />
-              <span>
-                {label}
-                {field.required && <span class="field-marker"> ({marker})</span>}
-              </span>
-            </label>
+            <Checkbox id={id} name={nameOf(field.id)} required={field.required} value="yes">
+              {label}
+              {field.required && <span class="field-marker"> ({marker})</span>}
+            </Checkbox>
             {field.id === 'consent' && privacy && (
-              <a class="more-link" href={href(privacy)}>
+              <a class="more-link check-link" href={href(privacy)}>
                 {t(locale, 'form.privacy_link')}
               </a>
             )}
@@ -125,6 +123,8 @@ if (def.context) {
         required: field.required,
         autocomplete: field.autocomplete,
         'aria-describedby': hint,
+        // A blank placeholder lets CSS tell an empty field from a filled one (:placeholder-shown).
+        placeholder: ' ',
       };
       return (
         <div class="field" data-field={field.id} data-intents={field.intents?.join(' ')} data-hidden-when={field.hiddenWhen}>

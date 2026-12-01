@@ -5,12 +5,14 @@ image: "office-berlin"
 order: 5
 demo: true
 date: "2026-11-25"
+level: "senior"
 translations:
   de-DE:
     status: "published"
-    slug: "plattformbetrieb-devops"
-    title: "Plattformbetrieb und DevOps (m/w/d)"
-    summary: "Sie halten die Server unter jeder Firmenumgebung ruhig und sicher: Testumgebungen, Sicherungen und Updates, bevor sie jemand vermisst."
+    slug: "senior-devops-engineer"
+    former_slugs: ["plattformbetrieb-devops"]
+    title: "Senior DevOps Engineer (m/w/d)"
+    summary: "Sie sorgen dafür, dass die Server unter jeder Firmenumgebung ruhig und sicher laufen: mit Testumgebungen, Sicherungen und Updates, bevor jemand sie vermisst."
     location: "Berlin oder remote"
     team: "Plattform & Betrieb"
     body: |
@@ -31,8 +33,9 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "platform-operations-devops"
-    title: "Platform operations engineer, DevOps"
+    slug: "senior-devops-engineer"
+    former_slugs: ["platform-operations-devops"]
+    title: "Senior DevOps Engineer"
     summary: "You keep the servers beneath every company site calm and secure: test environments, backups and updates, long before anyone misses them."
     location: "Berlin or remote"
     team: "Platform & Operations"
@@ -44,7 +47,7 @@ translations:
 
       ### What you bring
       - Several years of experience with Linux, containers and infrastructure as code
-      - A steady temperament in an incident and the habit of logging every intervention
+      - A steady temperament in an incident and the habit of logging every change you make
       - Good German or English, with Turkish a welcome plus
     sections:
       - id: "bewerbung"
@@ -54,8 +57,9 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "platform-operasyon-devops"
-    title: "Platform operasyon mühendisi (DevOps)"
+    slug: "kidemli-devops-muhendisi"
+    former_slugs: ["platform-operasyon-devops"]
+    title: "Kıdemli DevOps Mühendisi"
     summary: "Her şirket sitesinin altındaki sunucuları sakin ve güvenli tutarsınız. Test ortamları, yedekler ve güncellemeler, kimse aramadan yerinde olur."
     location: "Berlin ya da uzaktan"
     team: "Platform ve operasyon"
@@ -63,7 +67,7 @@ translations:
       ### Görevleriniz
       - Platformu Hetzner sunucularında işletir, alpha, beta ve rc test ortamlarını her değişikliğin aynı yoldan geçeceği biçimde kurarsınız.
       - Yedeklemeyi otomatikleştirir, geri yüklemeyi sıradanlaşana kadar prova edersiniz. Güvenilirlik tam da o noktada başlar.
-      - Gece üçte nöbetteki arkadaşınızın doğru kolu bulmasını sağlayan işletme el kitapları yazarsınız.
+      - Gece üçte nöbetteki arkadaşınızın doğru düğmeye basmasını sağlayan işletim kılavuzları yazarsınız.
 
       ### Aradığımız nitelikler
       - Linux, konteynerler ve kod olarak altyapı konusunda birkaç yıllık deneyim

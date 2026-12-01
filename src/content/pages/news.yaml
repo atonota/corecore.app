@@ -23,11 +23,11 @@ translations:
           - title: Was wir bauen
             text: "{{PRODUCT_NAME}} ist ein SaaS-SDK auf Basis von Frappe und ERPNext: ein offenes Fundament für Unternehmensanwendungen. Das Produkt ist in Entwicklung."
           - title: Standorte
-            text: Berlin, İstanbul und London, dazu ein Team, das über drei Zeitzonen verteilt arbeitet.
+            text: Berlin, Istanbul und London, dazu ein Team, das über drei Zeitzonen verteilt arbeitet.
           - title: Finanzierung
             text: 8,5 Mio. € in einer gemeinsamen Runde für {{PRODUCT_NAME}} und {{IDENTITY_NAME}}, angeführt von {{INVESTOR_NAME}}, bekannt gegeben im November 2026.
           - title: Lizenz
-            text: Der eigene Code steht unter der MIT-Lizenz und ist öffentlich einsehbar.
+            text: Unser eigener Code steht unter der MIT-Lizenz und ist öffentlich einsehbar.
           - title: Pressekontakt
             text: presse@example.com, +49 30 1234567
       - id: presse
@@ -38,7 +38,7 @@ translations:
           - label: Presseanfrage senden
             to: page:contact
             query: { intent: media }
-          - label: Mehr über das Unternehmen
+          - label: Mehr über uns erfahren
             to: page:company
   en-GB:
     status: published
@@ -95,17 +95,17 @@ translations:
           - title: Ne geliştiriyoruz?
             text: "{{PRODUCT_NAME}}, Frappe ve ERPNext üzerine kurulu bir SaaS SDK. İşletme uygulamaları için açık bir temel. Ürün geliştirme aşamasında."
           - title: Ofisler
-            text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılmış olarak çalışıyor.
+            text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılarak çalışıyor.
           - title: Yatırım
             text: "{{PRODUCT_NAME}} ve {{IDENTITY_NAME}} için ortak bir turda 8,5 milyon €. Tura {{INVESTOR_NAME}} öncülük etti, duyuru Kasım 2026'da yapıldı."
           - title: Lisans
-            text: Kendi kodumuz MIT lisansıyla yayımlanıyor ve herkes tarafından okunabiliyor.
+            text: Kendi kodumuz MIT lisansıyla yayımlanıyor ve herkes okuyabiliyor.
           - title: Basın iletişimi
             text: basin@example.com, +49 30 1234567
       - id: presse
         layout: cta
         heading: Hakkımızda mı yazıyorsunuz?
-        intro: Röportaj, arka plan görüşmesi ya da baskı kalitesinde görsel, basın ekibimiz bir iş günü içinde size döner.
+        intro: İster röportaj, ister arka plan görüşmesi ya da baskı kalitesinde görsel isteyin, basın ekibimiz bir iş günü içinde size yanıt verir.
         links:
           - label: Basın talebi gönderin
             to: page:contact

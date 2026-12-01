@@ -32,8 +32,8 @@ translations:
         heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Ein Panel"
-            text: "Filialen, CRM und Webshop öffnen sich im selben Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
-          - title: "Saubere Rechte"
+            text: "Filialverwaltung, CRM und Webshop öffnen sich im selben Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
+          - title: "Klare Berechtigungen"
             text: "Jede Filiale sieht nur ihre eigenen Daten. Die Zentrale sieht das ganze Bild."
           - title: "Anbindung"
             text: "Bestehende Kassensysteme werden über die API angebunden. Was an der Kasse geschieht, steht kurz darauf im Panel."
@@ -57,8 +57,8 @@ translations:
         heading: "The approach in three steps"
         items:
           - title: "One panel"
-            text: "Branches, CRM and webshop open in the same panel. CRM and Webshop are planned and join as soon as they are available."
-          - title: "Clean permissions"
+            text: "Branches, CRM and Webshop open in the same panel. CRM and Webshop are planned and join as soon as they are available."
+          - title: "Clear permissions"
             text: "Each branch sees only its own data. Head office sees the whole picture."
           - title: "Connection"
             text: "Existing till systems connect through the API. What happens at the till appears in the panel shortly afterwards."
@@ -69,7 +69,7 @@ translations:
     summary: "Şubeler, müşteri ilişkileri ve internetten satış tek panelde. Böylece çarşıdaki kasa da internet mağazası da aynı müşterileri tanır."
     metric:
       value: "-%60"
-      label: "Mükerrer müşteri kaydı"
+      label: "Yinelenen müşteri kaydı"
     body: |
       ### Kimler için?
       Birden çok şubesi ve kendine ait bir internet mağazası olan perakendeciler için.
@@ -82,8 +82,8 @@ translations:
         heading: "Üç adımda yaklaşım"
         items:
           - title: "Tek panel"
-            text: "Şubeler, CRM ve Webshop aynı panelde açılır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
-          - title: "Düzgün yetkiler"
+            text: "Şubeler aynı panelde çalışır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
+          - title: "Net yetkiler"
             text: "Her şube yalnızca kendi verisini görür. Genel merkez ise resmin tamamını görür."
           - title: "Bağlantı"
             text: "Var olan kasa sistemleri API üzerinden bağlanır. Kasada olan biten, kısa bir süre sonra panelde görünür."

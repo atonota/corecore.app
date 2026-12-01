@@ -8,7 +8,7 @@ translations:
     title: Trust Center
     summary: Wie {{PRODUCT_NAME}} Sicherheit, Datenschutz und Betrieb angeht – Punkt für Punkt und jeweils mit dem Stand, den er heute tatsächlich hat.
     body: |
-      Vertrauen braucht nachprüfbare Angaben, keine großen Worte. Jeder Punkt mit Statusangabe ist eine Anforderung aus den Projektunterlagen. Das Produkt ist noch nicht live – deshalb ist keiner dieser Punkte ein Zertifikat oder ein Prüfergebnis.
+      Vertrauen braucht nachprüfbare Angaben, keine großen Worte. Jeder Punkt mit Statusangabe ist eine Anforderung aus den Projektunterlagen. Das Produkt ist noch nicht live. Deshalb ist keiner dieser Punkte ein Zertifikat oder ein Prüfergebnis.
     sections:
       - id: stand
         layout: legend
@@ -26,17 +26,17 @@ translations:
           - title: Eigene Datenbank je Kunde
             value: Architektur festgelegt
             status: progress
-            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über Press wird gerade gebaut.
+            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über Frappe Press wird gerade gebaut.
           - title: Verschlüsselte Sicherungen
             value: In Arbeit
             status: progress
-            text: Tägliche Sicherungen in einem getrennten Speicher, dazu regelmäßige Proben der Wiederherstellung.
+            text: Tägliche Sicherungen in einem getrennten Speicher, dazu regelmäßige Testläufe der Wiederherstellung.
           - title: Protokollierung von Zugriffen
             value: In Arbeit
             status: progress
-            text: Aktivitäts- und Zugriffsprotokolle sollen 365 Tage erhalten bleiben. Aktionen der KI werden mit protokolliert.
+            text: Aktivitäts- und Zugriffsprotokolle sollen 365 Tage erhalten bleiben. Aktionen der KI werden mitprotokolliert.
           - title: Meldeweg für Schwachstellen
-            value: Offen
+            value: Verfügbar
             status: ready
             text: Sicherheitslücken melden Sie vertraulich über die private Meldefunktion von GitHub. Nur das Projektteam sieht Ihre Meldung.
           - title: Penetrationstest (Demo)
@@ -51,11 +51,11 @@ translations:
           - title: Anmeldung mit {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: Ihr Passwort tippen Sie ausschließlich auf der Anmeldeseite ein. Die Anwendungen bekommen es nie zu sehen. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
+            text: Ihr Passwort tippen Sie ausschließlich auf der Anmeldeseite ein. Die Anwendungen bekommen es nie zu sehen. Eine lokale Passwort-Anmeldung in den Firmenumgebungen ist nicht vorgesehen.
           - title: Berechtigungen auf dem Server
             icon: people
             status: ready
-            text: Jede Person sieht nur die Datensätze, für die sie berechtigt ist – darüber entscheidet der Server, nicht die Oberfläche. Ein ausgeblendeter Knopf gilt nicht als Berechtigung.
+            text: Jede Person sieht nur die Datensätze, für die sie berechtigt ist. Darüber entscheidet der Server, nicht die Oberfläche. Ein ausgeblendeter Knopf ersetzt keine Berechtigungsprüfung.
           - title: Sitzungen mit Grenzen
             icon: log
             status: progress
@@ -89,15 +89,15 @@ translations:
           - title: KVKK-Programm
             icon: privacy
             status: progress
-            text: Mit jedem Kunden wird ein Vertrag zur Datenverarbeitung geschlossen. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
+            text: Mit jedem Kunden schließen wir einen Vertrag zur Datenverarbeitung. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
           - title: Speicherort der Daten
             icon: server
             status: progress
-            text: Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
+            text: Die Plattformdaten sollen auf Servern von Hetzner in Deutschland und Finnland liegen. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
           - title: Maskierung vor der KI
             icon: assistant
             status: progress
-            text: Bevor Daten ein externes KI-Modell erreichen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBAN werden nie an ein solches Modell gesendet.
+            text: Bevor Daten ein externes KI-Modell erreichen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBANs werden nie an ein solches Modell gesendet.
           - title: Hinweis bei der ersten Anmeldung
             icon: log
             status: planned
@@ -105,7 +105,7 @@ translations:
           - title: Datenexport
             icon: transfer
             status: planned
-            text: Sie können Ihre Daten vollständig als verschlüsselte Sicherung aus dem Panel herunterladen.
+            text: Sie sollen Ihre Daten vollständig als verschlüsselte Sicherung aus dem Panel herunterladen können.
           - title: Kündigung und Löschung
             icon: trash
             status: progress
@@ -118,7 +118,7 @@ translations:
           - title: Verschlüsselte Sicherungen
             icon: layers
             status: progress
-            text: Jeden Tag wird eine verschlüsselte Sicherung angelegt und in einem getrennten Speicher abgelegt.
+            text: Wir werden jeden Tag eine verschlüsselte Sicherung anlegen und in einem getrennten Speicher aufbewahren.
           - title: Geprüfte Wiederherstellung
             icon: layers
             status: progress
@@ -143,7 +143,7 @@ translations:
           - title: Sichere Kontoverknüpfung
             icon: link
             status: progress
-            text: Eine gleiche E-Mail-Adresse allein verknüpft nie ein externes Konto. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut seine Identität.
+            text: Eine übereinstimmende E-Mail-Adresse allein reicht nie aus, um ein externes Konto zu verknüpfen. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut seine Identität.
           - title: Getrennte Ressourcen
             icon: database
             status: planned
@@ -190,7 +190,7 @@ translations:
       - id: website
         layout: prose
         heading: Diese Website
-        intro: Diese Website kommt ohne Cookies aus. Sie verfolgt keine Besucher und erhebt keine personenbezogenen Daten. Ausgeliefert wird sie über GitHub Pages.
+        intro: Diese Website kommt ohne Cookies aus. Sie verfolgt niemanden und erhebt keine personenbezogenen Daten. Ausgeliefert wird sie über GitHub Pages.
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
@@ -210,7 +210,7 @@ translations:
         layout: statusboard
         demo: true
         heading: Security at a glance
-        intro: "An honest picture rather than a row of green ticks in advance: {{PRODUCT_NAME}} is in development, so none of these controls is running in live operation yet. The colour shows how far each one has come."
+        intro: "An honest picture rather than a premature row of green ticks: {{PRODUCT_NAME}} is in development, so none of these controls is running in live operation yet. The colour shows how far each one has come."
         items:
           - title: Encryption in transit
             value: In progress
@@ -223,7 +223,7 @@ translations:
           - title: Encrypted backups
             value: In progress
             status: progress
-            text: Daily backups in separate storage, together with regular restore rehearsals.
+            text: Daily backups in separate storage, together with regular test restores.
           - title: Access logging
             value: In progress
             status: progress
@@ -235,7 +235,7 @@ translations:
           - title: Penetration test (Demo)
             value: Planned before launch
             status: planned
-            text: Before the first company site goes live, an independent team is to attack the platform on purpose.
+            text: Before the first company site goes live, an independent team will deliberately attack the platform.
       - id: sicherheit
         layout: cards
         heading: Information security
@@ -248,7 +248,7 @@ translations:
           - title: Permissions on the server
             icon: people
             status: ready
-            text: Each person sees only the records they are entitled to see – the server decides, not the screen. Hiding a button does not count as a permission.
+            text: Each person sees only the records they are entitled to see . The server decides, not the screen. Hiding a button does not count as a permission.
           - title: Sessions with limits
             icon: log
             status: progress
@@ -264,11 +264,11 @@ translations:
           - title: Test environments
             icon: server
             status: progress
-            text: "No change goes straight to live. Each one first passes through three test environments: alpha, beta and rc."
+            text: "No change goes straight into production. Each one first passes through three test environments: alpha, beta and rc."
       - id: schwachstellen
         layout: links
         heading: Report a vulnerability
-        intro: Anyone who finds a weakness helps us close it before someone exploits it. Please report vulnerabilities privately through GitHub’s private reporting rather than in a public issue. Only the project team sees your report.
+        intro: Anyone who finds a weakness helps us close it before someone exploits it. Please report vulnerabilities through GitHub's private reporting feature rather than in a public issue. Only the project team sees your report.
         links:
           - label: Report a vulnerability in {{PRODUCT_NAME}}
             href: "{{SECURITY_REPORT_URL}}"
@@ -286,7 +286,7 @@ translations:
           - title: Where the data lives
             icon: server
             status: progress
-            text: Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this counts as a transfer abroad, and the programme treats it as one.
+            text: Platform data is to be stored on Hetzner servers in Germany and Finland. Under KVKK this counts as a transfer abroad, and the programme treats it as one.
           - title: Masking before the AI
             icon: assistant
             status: progress
@@ -298,7 +298,7 @@ translations:
           - title: Data export
             icon: transfer
             status: planned
-            text: You can download all of your data from the panel as an encrypted backup.
+            text: You will be able to download all of your data from the panel as an encrypted backup.
           - title: Leaving and deletion
             icon: trash
             status: progress
@@ -315,7 +315,7 @@ translations:
           - title: Tested restores
             icon: layers
             status: progress
-            text: A backup is only as good as its restore. That is why restoring from a backup is rehearsed regularly.
+            text: A backup is only as good as its restore. That is why we test restoring from a backup regularly.
           - title: Support levels
             icon: support
             status: planned
@@ -323,7 +323,7 @@ translations:
           - title: Support access only with consent
             icon: key
             status: planned
-            text: The support team enters your site only with your consent and only for a set period. Every access is logged together with its reason.
+            text: The support team accesses your site only with your consent and only for a set period. Every access is logged together with its reason.
       - id: organisationen
         layout: cards
         heading: For larger organisations
@@ -337,7 +337,7 @@ translations:
             icon: link
             status: progress
             text: A matching email address alone never links an outside account. Anyone adding a link confirms their identity again first.
-          - title: Separated resources
+          - title: Separate resources
             icon: database
             status: planned
             text: "Three levels are planned for sensitive data: shared infrastructure, a separate application environment or a dedicated server."
@@ -392,7 +392,7 @@ translations:
   tr-TR:
     status: published
     title: Güven merkezi
-    summary: "{{PRODUCT_NAME}} platformu güvenliğe, veri korumaya ve işletmeye nasıl yaklaşıyor? Her maddeyi, bugün gerçekte bulunduğu durumla birlikte burada tek tek okuyabilirsiniz."
+    summary: "{{PRODUCT_NAME}} platformu güvenliğe, veri korumaya ve sistemin işletimine nasıl yaklaşıyor? Her maddeyi, bugün gerçekte bulunduğu durumla birlikte burada tek tek okuyabilirsiniz."
     body: |
       Güven, büyük sözlerle değil, denetlenebilir bilgilerle kurulur. Durum etiketi taşıyan her madde, proje belgelerinde yazılı bir gereksinimdir. Ürün henüz canlıya çıkmadı. Bu yüzden aşağıdaki maddelerin hiçbiri bir sertifika ya da denetim sonucu değildir.
     sections:
@@ -412,7 +412,7 @@ translations:
           - title: Her müşteriye ayrı veritabanı
             value: Mimari belirlendi
             status: progress
-            text: Her şirket, kendi veritabanına sahip kendi şirket sitesini alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
+            text: Her şirket, kendi veritabanı olan bir şirket sitesi alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
           - title: Şifreli yedekler
             value: Üzerinde çalışılıyor
             status: progress
@@ -422,13 +422,13 @@ translations:
             status: progress
             text: Etkinlik ve erişim kayıtları 365 gün saklanacak. AI işlemleri de kayda geçecek.
           - title: Güvenlik açığı bildirimi
-            value: Açık
+            value: Kullanıma açık
             status: ready
             text: Güvenlik açıklarını GitHub'ın özel bildirim özelliğiyle gizli olarak iletebilirsiniz. Bildiriminizi yalnızca proje ekibi görür.
           - title: Sızma testi (Demo)
             value: Açılıştan önce planlandı
             status: planned
-            text: İlk şirket sitesi canlıya geçmeden önce bağımsız bir ekip platforma bilerek saldıracak.
+            text: İlk şirket sitesi canlıya geçmeden önce bağımsız bir ekip platformu hedefli bir saldırıyla sınayacak.
       - id: sicherheit
         layout: cards
         heading: Bilgi güvenliği
@@ -453,7 +453,7 @@ translations:
           - title: Denetim kayıtları
             icon: log
             status: progress
-            text: Kayıtlarda yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanır.
+            text: Kayıtlarda yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanacak.
           - title: Deneme ortamları
             icon: server
             status: progress
@@ -461,16 +461,16 @@ translations:
       - id: schwachstellen
         layout: links
         heading: Güvenlik açığı bildirin
-        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub’ın gizli bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
+        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın gizli bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
         links:
-          - label: "{{PRODUCT_NAME}} platformundaki açığı bildirin"
+          - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildirin"
             href: "{{SECURITY_REPORT_URL}}"
-          - label: "{{IDENTITY_NAME}} ürünündeki açığı bildirin"
+          - label: "{{IDENTITY_NAME}} ürünündeki bir açığı bildirin"
             href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Veri koruma
-        intro: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Bu kanun için kurduğumuz program aşağıdaki maddeleri kapsıyor.
+        intro: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Bu kanuna uyum için kurduğumuz program aşağıdaki maddeleri kapsıyor.
         items:
           - title: KVKK programı
             icon: privacy
@@ -484,7 +484,7 @@ translations:
             icon: assistant
             status: progress
             text: Veriler dışarıdaki bir AI modeline ulaşmadan önce kişisel bilgiler maskelenir. T.C. kimlik numaraları ve IBAN'lar böyle bir modele hiçbir zaman gönderilmez.
-          - title: İlk girişte aydınlatma
+          - title: İlk girişte aydınlatma metni
             icon: log
             status: planned
             text: Paneli ilk kez açtığınızda karşınıza bir aydınlatma metni çıkacak. Her onay, onaylanan metnin sürümüyle birlikte saklanacak.
@@ -555,11 +555,11 @@ translations:
           - title: SOC 2 Tip II (Demo)
             icon: shield
             value: Denetim planlandı
-            text: Uzun bir dönemi kapsayan denetim raporu. Denetimlerin yalnızca kâğıt üzerinde var olmadığını, zaman içinde de işlediğini gösterir.
+            text: Uzun bir dönemi kapsayan denetim raporu. Güvenlik kontrollerinin yalnızca kâğıt üzerinde var olmadığını, zaman içinde de işlediğini gösterir.
           - title: TISAX (Demo)
             icon: shield
             value: Değerlendirme planlandı
-            text: Otomotiv sektörünün tedarikçilerinin bilgiyi güvenle işlediklerini kanıtlamak için ihtiyaç duyduğu değerlendirme.
+            text: Otomotiv tedarikçilerinin bilgiyi güvenle işlediklerini kanıtlamak için ihtiyaç duyduğu değerlendirme.
           - title: BSI C5 (Demo)
             icon: shield
             value: Onay raporu planlandı

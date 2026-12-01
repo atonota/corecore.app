@@ -15,7 +15,7 @@ translations:
         heading: Alle Ressourcen
       - id: arten
         layout: iconlist
-        heading: Was Sie hier finden
+        heading: Was finde ich hier?
         intro: "Vier Formate, ein Anspruch: Sie sollen nach der Lektüre mehr wissen und weniger rätseln."
         items:
           - icon: signpost
@@ -33,7 +33,7 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
-        intro: Anforderungen, Entscheidungen und Roadmap liegen offen auf der öffentlichen Projektseite. Wie die Bausteine technisch ineinandergreifen, erklärt die Website für Entwickler.
+        intro: Anforderungen, Entscheidungen und Roadmap sind auf der Projektseite öffentlich einsehbar. Wie die Bausteine technisch ineinandergreifen, erklärt die Website für Entwickler.
         links:
           - label: Zur Projektdokumentation
             href: "{{GUIDELINE_URL}}"
@@ -44,14 +44,14 @@ translations:
     title: Resources
     summary: Plain-spoken guides to how {{PRODUCT_NAME}} is being designed and built, and a short path into the technical documentation for anyone who wants to go deeper.
     body: |
-      Where does my data live? Who may change what? And what does the AI do when nobody is watching? Our guides answer questions like these without jargon. Alongside them are articles, reports and events around {{PRODUCT_NAME}}.
+      Where does my data live? Who may change what? And what does the AI do when nobody is watching? Our guides answer questions like these without jargon. Alongside them are articles, reports and events about {{PRODUCT_NAME}}.
     sections:
       - id: alle
         layout: resources
         heading: All resources
       - id: arten
         layout: iconlist
-        heading: What you will find here
+        heading: What will I find here?
         intro: "Four formats, one ambition: after reading, you should know more and puzzle less."
         items:
           - icon: signpost
@@ -80,15 +80,15 @@ translations:
     title: Kaynaklar
     summary: "{{PRODUCT_NAME}} platformunun nasıl tasarlandığını ve nasıl kurulduğunu sade bir dille anlatan rehberler. Daha derine inmek isteyenler için de teknik belgelere uzanan kısa bir yol."
     body: |
-      Verileriniz nerede duruyor? Kim neyi değiştirebilir? Kimse başında değilken yapay zekâ ne yapıyor? Rehberlerimiz bu soruları jargona boğmadan yanıtlıyor. Yanlarında {{PRODUCT_NAME}} platformu üzerine makaleler, raporlar ve etkinlikler de bulacaksınız.
+      Verileriniz nerede duruyor? Kim neyi değiştirebilir? Kimse başında değilken AI asistanı ne yapıyor? Rehberlerimiz bu soruları jargona boğmadan yanıtlıyor. Yanlarında {{PRODUCT_NAME}} platformu üzerine makaleler, raporlar ve etkinlikler de bulacaksınız.
     sections:
       - id: alle
         layout: resources
         heading: Bütün kaynaklar
       - id: arten
         layout: iconlist
-        heading: Burada neler bulacaksınız?
-        intro: Dört biçim, tek bir hedef. Okumayı bitirdiğinizde daha çok şey bilmeli, daha az şey merak etmelisiniz.
+        heading: Burada neler bulurum?
+        intro: Dört biçim, tek bir hedef. Okumayı bitirdiğinizde daha çok şey bilir, daha az şey merak edersiniz.
         items:
           - icon: signpost
             title: Rehberler

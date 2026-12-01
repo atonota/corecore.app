@@ -6,7 +6,7 @@ translations:
   de-DE:
     status: published
     title: Produkte
-    summary: Eine Plattform, ein Panel, mehrere Anwendungen – und bei jeder steht offen, wie weit sie heute ist. Die erste Anwendung heißt {{FIRST_APP_NAME}}.
+    summary: Eine Plattform, ein Panel, mehrere Anwendungen – und bei jeder sagen wir offen, wie weit sie heute ist. Die erste Anwendung heißt {{FIRST_APP_NAME}}.
     body: |
       Alle Anwendungen laufen auf derselben Plattform und öffnen sich im selben Panel. Wer eine kennt, findet sich in der nächsten sofort zurecht. Neben jedem Produkt steht sein heutiger Status.
     sections:
@@ -42,7 +42,7 @@ translations:
           - title: Eine Anmeldung
             icon: key
             status: ready
-            text: Ein Konto bei {{IDENTITY_NAME}} öffnet jede Anwendung, über den offenen Standard OIDC.
+            text: Über den offenen Standard OIDC öffnet ein Konto bei {{IDENTITY_NAME}} jede Anwendung.
           - title: Berechtigungen
             icon: people
             status: ready
@@ -69,22 +69,22 @@ translations:
         intro: |
           CRM und Webshop sind für Phase P5 geplant. CRM steht für Kundenbeziehungsmanagement: Kunden, Kontakte und Verkaufschancen an einem Ort. Ein Webshop ist eine Anwendung für den Verkauf im Internet.
 
-          Die Reihenfolge folgt den Abhängigkeiten, nicht dem Kalender. Phase P5 beginnt erst, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
+          Die Reihenfolge richtet sich nach den Abhängigkeiten, nicht nach dem Kalender. Phase P5 beginnt erst, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
         links:
           - label: Roadmap ansehen
             href: "{{ROADMAP_URL}}"
       - id: preise
         layout: pricing
         demo: true
-        heading: Pläne und Preise
-        intro: Ein Plan umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorweg gibt es 14 kostenlose Testtage.
+        heading: Tarife und Preise
+        intro: Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorab gibt es eine kostenlose Testphase von 14 Tagen.
         items:
           - title: Başlangıç (Einstieg)
             price: 19
             value: pro Person und Monat
             text: Für Teams, die mit dem Personalwesen beginnen und den Rest später nachziehen.
             features:
-              - "{{FIRST_APP_NAME}} mit Urlaub und Freigaben"
+              - "{{FIRST_APP_NAME}} mit Urlaubsverwaltung und Freigaben"
               - Anmeldung mit {{IDENTITY_NAME}}
               - Rollen und Berechtigungen
               - 10 GB Dateiablage
@@ -110,7 +110,7 @@ translations:
               query: { intent: demo, product_id: platform }
           - title: Kurumsal (Enterprise)
             value: Preis auf Anfrage
-            text: Für Organisationen mit eigenen Regeln, eigenen Prüfern und hohem Anspruch an Verfügbarkeit.
+            text: Für Organisationen mit eigenen Regeln, eigenen Prüferinnen und Prüfern und hohem Anspruch an Verfügbarkeit.
             features:
               - Eigene Umgebung oder eigener Server
               - Antwort im Support binnen vier Stunden
@@ -125,19 +125,19 @@ translations:
         layout: faq
         heading: Häufige Fragen zu den Produkten
         items:
-          - title: Muss ich alle Produkte nehmen?
+          - title: Muss ich alle Produkte buchen?
             text: Nein. Die Plattform bildet das Fundament, und Sie schalten nur die Anwendungen ein, die Sie wirklich brauchen. Kommt später eine hinzu, erscheint sie im selben Panel und im selben Seitenmenü.
           - title: Worin unterscheiden sich Plattform und Anwendung?
             text: Die Plattform kümmert sich um Anmeldung, Berechtigungen, Protokoll, KI-Freigaben und die Oberfläche. Eine Anwendung wie {{FIRST_APP_NAME}} bringt das Fachwissen mit, etwa Urlaubsarten oder Lohnregeln.
           - title: Wann kommen CRM und Webshop?
-            text: Beide gehören zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge folgt den Abhängigkeiten.
+            text: Beide gehören zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge richtet sich nach den Abhängigkeiten.
           - title: Unter welchen Lizenzen stehen die Produkte?
-            text: Der eigene Code von {{PRODUCT_NAME}} steht unter MIT-Lizenz. {{FIRST_APP_NAME}} baut auf Frappe HRMS auf und steht deshalb unter GPL-3.0. Frappe selbst nutzt die MIT-Lizenz, ERPNext die GPL-3.0.
+            text: Unser eigener Code für {{PRODUCT_NAME}} steht unter der MIT-Lizenz. {{FIRST_APP_NAME}} baut auf Frappe HRMS auf und steht deshalb unter GPL-3.0. Frappe selbst nutzt die MIT-Lizenz, ERPNext die GPL-3.0.
           - title: Kann ich eigene Anwendungen bauen?
             text: Ja, darauf ist die Plattform angelegt. {{PRODUCT_NAME}} ist ein SDK, also ein Werkzeugsatz für Entwickler, und die offene API steht auch Ihren eigenen Programmen zur Verfügung. Mehr dazu auf der [Website für Entwickler]({{DEV_SITE_URL}}).
       - id: start
         layout: cta
-        heading: Welches Produkt passt zu Ihnen?
+        heading: Welches Produkt passt zu mir?
         intro: Beschreiben Sie uns Ihren Betrieb in zwei, drei Sätzen. Wir zeigen Ihnen, womit Sie sinnvoll beginnen, und sagen ehrlich, was heute schon steht und was noch wächst.
         links:
           - label: Demo anfragen
@@ -158,7 +158,7 @@ translations:
       - id: matrix
         layout: comparison
         heading: Which product does what?
-        intro: The platform lays the foundation, and the applications build on it. A tick means finished and tested. Where work is still under way, the cell gives the honest state.
+        intro: The platform lays the foundation, and the applications build on it. A tick means finished and tested. Where work is still under way, the cell says honestly how far it has got.
         columns:
           - Capability
           - Platform
@@ -178,13 +178,13 @@ translations:
           - ["Catalogue, basket and orders", "no", "no", "no", Planned]
       - id: gemeinsam
         layout: iconlist
-        heading: What every product brings along
+        heading: What every product comes with
         intro: Switch on an application and the foundation comes with it. No application has to reinvent these six things.
         items:
           - title: One sign-in
             icon: key
             status: ready
-            text: A single {{IDENTITY_NAME}} account opens every application, over the open standard OIDC.
+            text: A single {{IDENTITY_NAME}} account opens every application, using the open OIDC standard.
           - title: Permissions
             icon: people
             status: ready
@@ -252,11 +252,11 @@ translations:
               query: { intent: demo, product_id: platform }
           - title: Kurumsal (Enterprise)
             value: Price on request
-            text: For organisations with their own rules, their own auditors and high demands on availability.
+            text: For organisations with their own rules, their own auditors and strict availability requirements.
             features:
               - A separate environment or a dedicated server
               - Support replies within four hours
-              - Second-person approval for operators
+              - Two-person approval for operators
               - Guided implementation and training
               - Data processing agreement
             link:
@@ -267,10 +267,10 @@ translations:
         layout: faq
         heading: Questions about the products
         items:
-          - title: Do I have to take every product?
+          - title: Do I have to use every product?
             text: No. The platform is the foundation, and you switch on only the applications you actually need. Add one later and it appears in the same panel and the same side menu.
-          - title: How do platform and application differ?
-            text: The platform takes care of sign-in, permissions, logging, AI approvals and the interface. An application such as {{FIRST_APP_NAME}} brings the subject knowledge, such as leave types or payroll rules.
+          - title: How does the platform differ from an application?
+            text: The platform takes care of sign-in, permissions, logging, AI approvals and the interface. An application such as {{FIRST_APP_NAME}} brings the domain knowledge, such as leave types or payroll rules.
           - title: When will CRM and Webshop arrive?
             text: Both belong to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies.
           - title: Which licences apply?
@@ -279,8 +279,8 @@ translations:
             text: Yes, the platform is made for it. {{PRODUCT_NAME}} is an SDK, a toolkit for developers, and the open API is available to your own programs too. Find out more on the [developer site]({{DEV_SITE_URL}}).
       - id: start
         layout: cta
-        heading: Which product suits you?
-        intro: Describe your business to us in two or three sentences. We will show you where it makes sense to begin, and tell you plainly what already stands and what is still growing.
+        heading: Which product is right for me?
+        intro: Describe your business to us in two or three sentences. We will show you where it makes sense to begin, and tell you plainly what is already built and what is still growing.
         links:
           - label: Request a demo
             to: page:contact
@@ -310,7 +310,7 @@ translations:
         rows:
           - ["{{IDENTITY_NAME}} ile giriş", "yes", Platform üzerinden, Planlandı, Planlandı]
           - [Alan düzeyine kadar roller ve yetkiler, "yes", Platform üzerinden, Planlandı, Planlandı]
-          - [AI işlemlerinin bir kişi tarafından onaylanması, "yes", Geliştiriliyor, Planlandı, Planlandı]
+          - [AI işlemlerine insan onayı, "yes", Geliştiriliyor, Planlandı, Planlandı]
           - [Paneldeki AI asistanı, Geliştiriliyor, Geliştiriliyor, Planlandı, Planlandı]
           - [İşlem kaydı, Geliştiriliyor, Geliştiriliyor, Planlandı, Planlandı]
           - [Raporlar ve panolar, Planlandı, Planlandı, Planlandı, Planlandı]
@@ -320,7 +320,7 @@ translations:
           - ["Katalog, sepet ve siparişler", "no", "no", "no", Planlandı]
       - id: gemeinsam
         layout: iconlist
-        heading: Her ürünün yanında gelenler
+        heading: Her ürünle birlikte gelenler
         intro: Bir uygulamayı açtığınızda temel de onunla birlikte gelir. Hiçbir uygulama şu altı şeyi yeniden icat etmek zorunda kalmaz.
         items:
           - title: Tek giriş
@@ -361,7 +361,7 @@ translations:
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: Her plan, platformu ve adını verdiği uygulamaları kapsar. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir ve fiyat her dilde aynıdır. Önce 14 günlük ücretsiz bir deneme sizi bekliyor.
+        intro: Her plan, platformu ve planda adı geçen uygulamaları kapsar. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir ve fiyat her dilde aynıdır. Ürün açıldığında önce 14 günlük ücretsiz bir deneme sizi bekleyecek.
         items:
           - title: Başlangıç
             price: 19
@@ -399,7 +399,7 @@ translations:
               - Ayrı bir ortam ya da size ayrılmış bir sunucu
               - Destekte dört saat içinde yanıt
               - Operatörler için ikinci kişi onayı
-              - Eşlik edilen kurulum ve eğitim
+              - Rehberli kurulum ve eğitim
               - Veri işleme sözleşmesi
             link:
               label: Teklif isteyin
@@ -421,7 +421,7 @@ translations:
             text: Evet, platform tam da bunun için tasarlandı. {{PRODUCT_NAME}} bir SDK, yani yazılımcılar için bir araç takımıdır. Açık API, sizin kendi programlarınıza da açıktır. Ayrıntılar [geliştirici sitesinde]({{DEV_SITE_URL}}).
       - id: start
         layout: cta
-        heading: Size hangi ürün uyar?
+        heading: Bana hangi ürün uyar?
         intro: İşletmenizi bize iki üç cümleyle anlatın. Nereden başlamanın mantıklı olduğunu gösterelim. Bugün neyin hazır olduğunu, neyin hâlâ büyüdüğünü de açıkça söyleyelim.
         links:
           - label: Tanıtım isteyin

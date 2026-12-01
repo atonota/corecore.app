@@ -13,7 +13,7 @@ translations:
   de-DE:
     status: "published"
     slug: "sicherheitspruefung-abgeschlossen"
-    title: "Unabhängige Sicherheitsprüfung abgeschlossen"
+    title: "Unabhängige Sicherheitsprüfung abgeschlossen (Demo)"
     summary: "Drei Wochen lang hat ein unabhängiges Prüfteam versucht, Anmeldung, Berechtigungen und Protokolle der Plattform zu überlisten. Das Ergebnis: Alle kritischen Befunde sind behoben."
     body: |
       Das Prüfteam hat die Plattform so angegriffen, wie es ein Fremder tun würde, nur mit Erlaubnis und Protokoll. Alle kritischen Befunde sind behoben, die übrigen eingeplant. Mehr im [Trust Center](page:trust).
@@ -21,13 +21,13 @@ translations:
     status: "published"
     slug: "security-review-completed"
     title: "Independent security review completed"
-    summary: "For three weeks an independent team of testers tried to outwit the platform’s sign-in, permissions and logs. The outcome: every critical finding has been fixed."
+    summary: "For three weeks an independent team of testers tried to outwit the platform’s sign-in, permissions and logs. The outcome in this demo scenario: every critical finding has been fixed."
     body: |
       The testers attacked the platform as an outsider would, only with permission and a written record. Every critical finding has been fixed, and the rest are scheduled. More in the [trust centre](page:trust).
   tr-TR:
     status: "published"
     slug: "guvenlik-denetimi-tamamlandi"
-    title: "Bağımsız güvenlik denetimi tamamlandı"
-    summary: "Bağımsız bir denetim ekibi üç hafta boyunca platformun giriş adımını, yetkilerini ve kayıtlarını alt etmeye çalıştı. Sonuç: Kritik bulguların hepsi giderildi."
+    title: "Bağımsız güvenlik denetimi tamamlandı (Demo)"
+    summary: "Bağımsız bir denetim ekibi üç hafta boyunca platformun giriş adımını, yetkilerini ve kayıtlarını aşmaya çalıştı. Sonuç: Kritik bulguların hepsi giderildi."
     body: |
       Denetim ekibi platforma dışarıdan gelen bir saldırgan gibi yüklendi, tek bir farkla: Her adım izinliydi ve kayda geçti. Kritik bulguların hepsi giderildi, kalanlar da iş planına alındı. Ayrıntıları [güven merkezinde](page:trust) bulabilirsiniz.

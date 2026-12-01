@@ -13,7 +13,7 @@ translations:
     status: "published"
     slug: "partnerprogramm-gestartet"
     title: "Partnerprogramm für Beratungshäuser gestartet"
-    summary: "Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen, können ab sofort Partner werden. Sie erhalten Schulung, Material und einen festen Ansprechpartner, damit jede Einführung auf solidem Grund steht."
+    summary: "Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen, können ab sofort Partner werden. Sie erhalten Schulung, Material und eine feste Ansprechperson, damit jede Einführung auf solidem Grund steht."
     body: |
       Die besten Einführungen entstehen nah am Kunden, oft an dessen eigenem Besprechungstisch. Darum unterstützen wir ab sofort Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen. Stufen und Leistungen finden Sie auf der Seite [Partner werden](page:partners).
   en-GB:
@@ -27,6 +27,6 @@ translations:
     status: "published"
     slug: "is-ortakligi-programi-basladi"
     title: "Danışmanlık şirketleri için iş ortaklığı programı başladı"
-    summary: "{{PRODUCT_NAME}} platformunu müşterilerine kuran danışmanlık şirketleri artık iş ortağımız olabilir. Eğitim, tanıtım malzemesi ve adı belli bir muhatap alıyorlar. Böylece her kurulum sağlam bir zemine oturuyor."
+    summary: "{{PRODUCT_NAME}} platformunu müşterilerine kuracak danışmanlık şirketleri artık iş ortağımız olabilir. Eğitim, tanıtım malzemesi ve adı belli bir muhatap alıyorlar. Böylece her kurulum sağlam bir zemine oturuyor."
     body: |
       En iyi kurulumlar müşteriye yakın yerde, çoğu zaman müşterinin kendi toplantı masasında olgunlaşır. Bu yüzden {{PRODUCT_NAME}} platformunu müşterilerine kuran danışmanlık şirketlerini artık destekliyoruz. Düzeyleri ve olanakları [iş ortaklığı sayfasında](page:partners) bulabilirsiniz.

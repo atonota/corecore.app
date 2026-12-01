@@ -6,8 +6,8 @@ demo: true
 translations:
   de-DE:
     status: published
-    title: "Karriere: Arbeit, die sich sehen lassen kann"
-    summary: Arbeiten Sie mit uns an offener Software für Unternehmen. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Weg Ihrer Bewerbung, Schritt für Schritt.
+    title: "Arbeit, die sich sehen lassen kann"
+    summary: Arbeiten Sie mit uns an quelloffener Software für Unternehmen. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Weg Ihrer Bewerbung, Schritt für Schritt.
     body: |
       Wir bauen ein offenes Fundament für Unternehmenssoftware. Dafür suchen wir Menschen, die gründlich arbeiten, gern erklären und lieber einmal zu oft fragen als einmal zu wenig.
     sections:
@@ -27,7 +27,7 @@ translations:
             text: Code, Entscheidungen und Roadmap liegen offen. Wer verstehen will, warum etwas so ist, kann es nachlesen.
           - icon: learn
             title: Erklären gehört dazu
-            text: Eine gute Idee ist erst fertig, wenn auch Nicht-Entwickler sie verstehen. Wir erklären gern und ohne Herablassung.
+            text: Eine gute Idee ist erst fertig, wenn auch Menschen ohne Entwicklungserfahrung sie verstehen. Wir erklären gern und ohne Herablassung.
           - icon: handshake
             title: Verlässlich im Kleinen
             text: Wer etwas zusagt, hält es ein oder sagt rechtzeitig Bescheid. Vertrauen wächst aus vielen gehaltenen kleinen Versprechen.
@@ -41,7 +41,7 @@ translations:
         intro: Gute Arbeit braucht Ruhe, Werkzeug und Vertrauen. Dafür sorgen wir, damit Sie sich auf das Wesentliche konzentrieren können.
         items:
           - icon: home
-            title: Remote zuerst
+            title: Remote als Normalfall
             text: Sie arbeiten dort, wo Ihnen die besten Gedanken kommen, ob am Küchentisch in Leipzig oder im Café in Kadıköy.
           - icon: coffee
             title: Zweimal im Jahr zusammen
@@ -50,7 +50,7 @@ translations:
             title: Zeit und Geld zum Lernen
             text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen, dazu vier Lerntage ohne Meetings.
           - icon: open
-            title: Offene Arbeit
+            title: Arbeit, die man zeigen kann
             text: Ihr Code ist öffentlich und trägt Ihren Namen. Was Sie hier bauen, können Sie jedem zeigen, der danach fragt.
           - icon: laptop
             title: Ausstattung nach Wahl
@@ -93,10 +93,10 @@ translations:
           - title: Muss ich Deutsch sprechen?
             text: Nicht für jede Stelle. Unsere Arbeitssprache ist Englisch, viele Kunden sprechen Deutsch oder Türkisch. In jeder Ausschreibung steht, welche Sprachen die Rolle braucht.
           - title: Kann ich vollständig remote arbeiten?
-            text: Ja, solange Sie in einer Zeitzone zwischen London und İstanbul leben. Unsere Büros in Berlin, London und İstanbul stehen Ihnen trotzdem jederzeit offen.
+            text: Ja, solange Sie in einer Zeitzone zwischen London und İstanbul leben. Unsere Büros in Berlin, London und Istanbul stehen Ihnen trotzdem jederzeit offen.
           - title: Wie läuft die bezahlte Praxisaufgabe ab?
             text: Sie erhalten eine kleine Aufgabe aus unserem Alltag und bis zu vier Stunden Zeit, die wir Ihnen vergüten. Danach sprechen wir gemeinsam über Ihre Lösung, nicht über Fehler.
-          - title: Stellen Sie auch Berufseinsteiger ein?
+          - title: Stellen Sie auch Berufseinsteigerinnen und -einsteiger ein?
             text: Ja. Was zählt, ist die Art, wie Sie denken und lernen. Für Einsteigerinnen und Einsteiger gibt es eine feste Ansprechperson für die ersten Monate.
           - title: Kann ich mich initiativ bewerben?
             text: Sehr gern. Schreiben Sie uns über das Kontaktformular, was Sie gut können und was Sie bei uns bewegen möchten.
@@ -105,7 +105,7 @@ translations:
     title: "Careers: work you can show the world"
     summary: Build open software for companies with us. Here you will find open roles, the way we work and every step of the application process.
     body: |
-      We are building an open foundation for business software. We are looking for people who work thoroughly, enjoy explaining things and would rather ask once too often than once too seldom.
+      We are building an open foundation for business software. We are looking for people who work thoroughly, enjoy explaining things and would rather ask one question too many than one too few.
     sections:
       - id: stellen
         layout: jobs
@@ -123,13 +123,13 @@ translations:
             text: Code, decisions and roadmap are public. Anyone who wants to understand why something is the way it is can read up on it.
           - icon: learn
             title: Explaining is part of the job
-            text: A good idea is finished only when non-developers understand it too. We explain gladly and never condescendingly.
+            text: A good idea is finished only when non-developers understand it too. We are happy to explain, and we never talk down to anyone.
           - icon: handshake
             title: Reliable in small things
             text: When we promise something, we deliver or speak up in good time. Trust grows from many small promises kept.
           - icon: heart
             title: People before processes
-            text: We build software for people at the loading bay and the machine. So we treat one another as we would wish to be treated.
+            text: We build software for people at the loading bay and on the shop floor. So we treat one another as we would wish to be treated.
       - id: vorteile
         layout: iconlist
         demo: true
@@ -180,7 +180,7 @@ translations:
           - title: Practical task
             text: A small, paid task drawn from real day-to-day work, not a puzzle on a whiteboard. Afterwards we talk your solution through together.
           - title: Decision
-            text: You receive an answer within one week, even when it is a no. If you wish, we will tell you honestly why.
+            text: You will hear from us within a week, even if the answer is no. If you wish, we will tell you honestly why.
       - id: fragen
         layout: faq
         demo: true
@@ -191,14 +191,14 @@ translations:
           - title: Can I work fully remotely?
             text: Yes, as long as you live in a time zone between London and İstanbul. Our offices in Berlin, London and İstanbul are still open to you whenever you like.
           - title: How does the paid practical task work?
-            text: You receive a small task from our day-to-day work and up to four hours of time, which we pay for. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
+            text: You receive a small task from our day-to-day work and up to four hours, which we pay for. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
           - title: Do you hire people early in their careers?
             text: Yes. What counts is how you think and learn. Newcomers get a dedicated buddy for their first months.
           - title: Can I send a speculative application?
-            text: By all means. Write to us using the contact form, telling us what you do well and what you would like to move forward here.
+            text: By all means. Write to us using the contact form, telling us what you do well and what you would like to achieve here.
   tr-TR:
     status: published
-    title: "Kariyer: İmzanızı taşıyan işler"
+    title: "Kariyer: imzanızı taşıyan işler"
     summary: Şirketler için açık yazılımı bizimle birlikte geliştirin. Bu sayfada açık pozisyonları, çalışma biçimimizi ve başvurunuzun her adımını bulacaksınız.
     body: |
       İşletme yazılımları için açık bir temel kuruyoruz. Bunun için özenle çalışan, anlatmaktan keyif alan ve bir kez eksik sormaktansa bir kez fazla sormayı yeğleyen insanlar arıyoruz.
@@ -209,13 +209,13 @@ translations:
       - id: werte
         layout: iconlist
         heading: Bağlı kaldığımız ilkeler
-        intro: Yalnızca duvarda asılı duran değerlerin bedeli yoktur. Bizimkiler her kod incelemesinde, her sohbette ve verdiğimiz her kararda kendini gösterir.
+        intro: Yalnızca duvarda asılı duran değerler hiçbir şey ifade etmez. Bizimkiler her kod incelemesinde, her sohbette ve verdiğimiz her kararda kendini gösterir.
         items:
           - icon: check
             title: Hızdan önce özen
             text: Önce testi, sonra kodu yazarız. Sonradan pahalıya patlayan bir kestirme, aslında kestirme sayılmaz.
           - icon: open
-            title: İnançla açık
+            title: İnandığımız için açığız
             text: Kod, kararlar ve yol haritası herkese açıktır. Bir şeyin neden öyle olduğunu merak eden, gidip okuyabilir.
           - icon: learn
             title: Anlatmak işin parçası
@@ -233,7 +233,7 @@ translations:
         intro: İyi bir iş huzur, doğru araçlar ve güven ister. Siz asıl işinize odaklanabilesiniz diye bu üçünü biz sağlarız.
         items:
           - icon: home
-            title: Önce uzaktan çalışma
+            title: Uzaktan çalışma esas
             text: En iyi fikirlerin aklınıza geldiği yerden çalışın. Eskişehir'deki mutfak masanız da olabilir, Kadıköy'de bir kafe de.
           - icon: coffee
             title: Yılda iki kez bir arada
@@ -242,8 +242,8 @@ translations:
             title: Öğrenmeye zaman ve bütçe
             text: Herkese kurslar, kitaplar ve konferanslar için yıllık 1.500 € bütçe ayrılır. Buna toplantısız dört öğrenme günü eklenir.
           - icon: open
-            title: Açıkta yapılan iş
-            text: Kodunuz herkese açıktır ve adınızı taşır. Burada ne inşa ederseniz, soran herkese gösterebilirsiniz.
+            title: Herkesin görebildiği iş
+            text: Kodunuz herkese açıktır ve adınızı taşır. Burada ne geliştirirseniz, soran herkese gösterebilirsiniz.
           - icon: laptop
             title: Seçtiğiniz donanım
             text: Dizüstü bilgisayarınızı, ekranınızı ve sandalyenizi kendiniz seçersiniz. Rahat oturan, daha berrak düşünür.
@@ -289,6 +289,6 @@ translations:
           - title: Ücretli uygulama görevi nasıl ilerliyor?
             text: Gündelik işimizden alınmış küçük bir görev ve en fazla dört saatlik bir süre alırsınız. Bu süreyi size öderiz. Ardından hatalarınızı değil, çözümünüzü ve düşünme biçiminizi birlikte konuşuruz.
           - title: Kariyerinin başındaki adayları da işe alıyor musunuz?
-            text: Evet. Önemli olan nasıl düşündüğünüz ve nasıl öğrendiğinizdir. Yeni başlayanlara ilk aylar boyunca sabit bir yol arkadaşı eşlik eder.
+            text: Evet. Önemli olan nasıl düşündüğünüz ve nasıl öğrendiğinizdir. Yeni başlayanlara ilk aylar boyunca hep aynı yol arkadaşı eşlik eder.
           - title: Açık pozisyon olmadan başvurabilir miyim?
             text: Memnuniyetle. İletişim formundan bize neyi iyi yaptığınızı ve burada neyi ileri taşımak istediğinizi yazın.

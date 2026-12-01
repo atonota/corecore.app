@@ -129,6 +129,16 @@ Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Sa
 
 Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfayı yayından önce gerçek bilgilerle doldurun.
 
+## İş ilanları
+
+İş ilanları `src/content/jobs` klasöründedir. İlan adı önce seviyeyi, sonra alanı ve görevi söyler. Örneğin "Kıdemli Python Backend Geliştirici" yazılır.
+
+- Seviye `level` alanındadır. Değerler `junior`, `mid`, `senior` ve `lead` olabilir.
+- İlan adına Frappe gibi bir ürün adı yazmayın. Bu bilgi ilanın "Aradığımız deneyim" bölümüne yazılır.
+- Bir ilanın adını değiştirirseniz adresi de değişir. Eski adresi `former_slugs` listesine yazın. Site eski adreste küçük bir yönlendirme sayfası üretir.
+
+Örnek ilanlar iş arama sitelerine bildirilmez. İlan gerçek olunca `demo: true` satırını silin. O zaman ilan sayfası arama motorları için iş ilanı bilgisini de taşır.
+
 ## Yatırımcı bilgileri
 
 Yatırımcı şirketin adı ve adresi `src/site.config.mjs` dosyasındadır. Ad `INVESTOR_NAME`, adres `INVESTOR_URL` alanındadır. Metinlerde ad yerine `{{INVESTOR_NAME}}` yazın. Adres yerine `{{INVESTOR_URL}}` yazın.
@@ -147,6 +157,10 @@ Bu metinlerdeki tutarlar, tarihler, oranlar ve sözler örnektir. Bu yüzden `de
 Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür sayfasını açar.
 
 Gerçek bir form adresiniz olunca adresi `src/site.config.mjs` dosyasına yazın. Adresi `CONTACT_CHANNELS` bölümündeki `form_endpoint` alanına yazın. Sonra aynı bölümdeki `demo: true` satırını silin. Bundan sonra formlar bu adrese gönderilir.
+
+### Onay kutuları
+
+Formlardaki onay kutuları sitenin kendi tasarımıyla çizilir. Kutunun yanındaki yazının tamamı tıklanabilir. JavaScript kapalıyken de kutu çalışır.
 
 ### Konu seçimi
 

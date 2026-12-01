@@ -289,7 +289,7 @@ test.describe('theme button', () => {
     await expect(button).toHaveAccessibleName('Use the system theme');
     await page.goto('de');
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAccessibleName('Design des Systems verwenden');
+    await expect(button).toHaveAccessibleName('Systemeinstellung verwenden');
     await button.click();
     await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
   });

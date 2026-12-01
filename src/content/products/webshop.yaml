@@ -54,7 +54,7 @@ translations:
           - label: "Wünsche einreichen"
             to: page:contact
             query: { intent: general, product_id: webshop }
-          - label: "Alle Produkte"
+          - label: "Alle Produkte ansehen"
             to: page:products
 
   en-GB:
@@ -63,7 +63,7 @@ translations:
     title: Webshop
     summary: Sell online, with a catalogue, a basket and orders in the same panel as every other application. Planned for phase P5.
     body: |
-      The webshop is an application for selling online, your company's shop window facing the street. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
+      The Webshop is an application for selling online: your company's shop window onto the street. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
     sections:
       - id: "was-ist"
         layout: "prose"
@@ -92,18 +92,18 @@ translations:
         items:
           - title: "When will the Webshop be available?"
             text: "Like the CRM, the Webshop belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date."
-          - title: "Does the Webshop run apart from the other applications?"
+          - title: "Does the Webshop run separately from the other applications?"
             text: "It is switched on as a separate application, yet it opens in the same panel. It shares sign-in, roles and permissions with every other application."
-          - title: "May the AI change prices or orders?"
+          - title: "Can the AI change prices or orders?"
             text: "Not without you. The assistant can propose changes, but they run only after approval from a signed-in person."
-          - title: "Can I have a say already?"
-            text: "Gladly. Requirements and the roadmap are public, and we welcome your wishes for a webshop through the contact form."
+          - title: "Can I have a say now?"
+            text: "Gladly. Requirements and the roadmap are public, and we welcome your ideas for a webshop through the contact form."
       - id: start
         layout: cta
         heading: "Your shop window, wired to the stockroom"
         intro: "Do you already sell online, or would you like to start? Tell us about it. Your answers feed into the planning of phase P5."
         links:
-          - label: "Share your wishes"
+          - label: "Share your ideas"
             to: page:contact
             query: { intent: general, product_id: webshop }
           - label: "All products"
@@ -147,7 +147,7 @@ translations:
           - title: "Webshop diğer uygulamalardan ayrı mı çalışacak?"
             text: "Ayrı bir uygulama olarak açılacak, ama aynı panelin içinde yer alacak. Girişi, rolleri ve yetkileri diğer bütün uygulamalarla paylaşacak."
           - title: "AI fiyatları ya da siparişleri değiştirebilecek mi?"
-            text: "Sizin onayınız olmadan hayır. Asistan değişiklik önerebilir. Öneriler ancak oturum açmış bir kişi onay verdikten sonra uygulanır."
+            text: "Sizin onayınız olmadan hayır. Asistan değişiklik önerebilir. Öneriler ancak giriş yapmış bir kişi onay verdikten sonra uygulanır."
           - title: "Şimdiden söz sahibi olabilir miyim?"
             text: "Elbette. Gereksinimler ve yol haritası herkese açık. Webshop ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
       - id: start

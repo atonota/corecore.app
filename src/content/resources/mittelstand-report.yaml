@@ -15,7 +15,7 @@ translations:
   de-DE:
     status: "published"
     slug: "digitalisierung-im-mittelstand-2026"
-    title: "Mittelstand 2026: viele Programme, klare Regeln für KI"
+    title: "Mittelstand 2026 (Demo): viele Programme, klare Regeln für KI"
     summary: "Wir haben 200 mittelständische Unternehmen gefragt, womit sie arbeiten, was sie bremst und was sie von KI erwarten. Das Bild ist deutlich: zu viele Insellösungen, große Sorge um den Datenschutz und KI nur unter Aufsicht."
     body: |
       Für diesen Bericht haben wir 200 Unternehmen mit 50 bis 500 Mitarbeitenden befragt, vom Maschinenbauer bis zum Großhändler.
@@ -44,7 +44,7 @@ translations:
     status: "draft"
     slug: "orta-olcekli-sirketlerde-dijitallesme-2026"
     title: "Orta ölçekli şirketler 2026: dağınık programlar, AI için net kurallar"
-    summary: "200 orta ölçekli şirkete hangi programlarla çalıştıklarını, onları neyin yavaşlattığını ve AI'dan ne beklediklerini sorduk. Tablo apaçık: birbirinden kopuk çok sayıda program, veri koruma konusunda derin bir kaygı ve yalnız gözetim altında çalışan bir AI."
+    summary: "200 orta ölçekli şirkete hangi programlarla çalıştıklarını, onları neyin yavaşlattığını ve AI'dan ne beklediklerini sorduk. Tablo apaçık: birbirinden kopuk çok sayıda program, veri koruma konusunda derin bir kaygı ve AI'dan yalnız gözetim altında çalışma beklentisi."
     body: |
       Bu rapor için 50 ile 500 arasında çalışanı olan 200 şirketle konuştuk. Aralarında makine üreticisi de vardı, toptancı da.
 

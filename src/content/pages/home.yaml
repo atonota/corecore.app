@@ -33,7 +33,7 @@ translations:
           - title: KI, die um Erlaubnis fragt
             icon: assistant
             status: progress
-            text: Der Assistent bereitet vor, ordnet und schlägt vor. Ausgeführt wird erst, wenn eine Person zustimmt, und jede Aktion landet im Protokoll.
+            text: Der Assistent bereitet vor, ordnet und schlägt vor. Ausgeführt wird erst, wenn eine Person zustimmt, und jede Aktion landet im Prüfprotokoll.
           - title: Zuerst für das Smartphone
             icon: phone
             status: progress
@@ -44,7 +44,7 @@ translations:
             text: Türkisches Lohn- und Urlaubsrecht, Anmeldeseiten auf Türkisch, Datenschutz nach KVKK. Örtliche Regeln sind hier der Ausgangspunkt.
           - title: Offen bis auf den Grund
             icon: open
-            text: Der eigene Code steht unter MIT-Lizenz. Anforderungen, Entscheidungen und Roadmap liegen offen. Sie müssen uns nichts glauben – Sie können nachsehen.
+            text: Unser eigener Code steht unter der MIT-Lizenz. Anforderungen, Entscheidungen und Roadmap liegen offen. Sie müssen uns nichts glauben. Sie können nachsehen.
       - id: zahlen
         layout: stats
         demo: true
@@ -77,7 +77,7 @@ translations:
           - title: Ihr Unternehmen erhält einen eigenen Bereich
             text: Jedes Unternehmen bekommt eine eigene Umgebung mit eigener Datenbank. Ihre Daten bleiben unter sich und vermischen sich nie mit denen anderer Firmen.
           - title: Ihr Team meldet sich sicher an
-            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein einziges Konto öffnet jede Anwendung, und eine vergessene Zweitanmeldung gibt es nicht mehr.
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein einziges Konto öffnet jede Anwendung, und eine zweite Anmeldung, die man vergessen könnte, gibt es nicht mehr.
           - title: Sie schalten Ihre Anwendungen ein
             text: Den Anfang macht {{FIRST_APP_NAME}}. Rollen und Berechtigungen legen fest, wer was sehen und ändern darf, bis hinunter zum einzelnen Feld.
           - title: Sie arbeiten im Panel, der Assistent arbeitet zu
@@ -85,7 +85,7 @@ translations:
       - id: vergleich
         layout: comparison
         heading: "{{PRODUCT_NAME}} oder der übliche Flickenteppich"
-        intro: Viele Betriebe arbeiten mit Tabellen, E-Mail-Ketten und einer schwerfälligen Großsoftware zugleich. Die Spalte {{PRODUCT_NAME}} beschreibt das Zielbild, auf das wir bauen. Wie weit jede Funktion heute ist, steht auf den Produktseiten.
+        intro: Viele Betriebe arbeiten mit Tabellen, E-Mail-Ketten und einer schwerfälligen Großsoftware zugleich. Die Spalte {{PRODUCT_NAME}} beschreibt das Zielbild, auf das wir hinarbeiten. Wie weit jede Funktion heute ist, steht auf den Produktseiten.
         columns:
           - Funktion
           - "{{PRODUCT_NAME}}"
@@ -151,15 +151,15 @@ translations:
       - id: plaene
         layout: pricing
         demo: true
-        heading: Pläne und Preise
-        intro: Beginnen Sie mit 14 kostenlosen Testtagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe.
+        heading: Tarife und Preise
+        intro: Beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe.
         items:
           - title: Başlangıç (Einstieg)
             price: 19
             value: pro Person und Monat
             text: Für Teams, die mit dem Personalwesen beginnen und den Rest später nachziehen.
             features:
-              - "{{FIRST_APP_NAME}} mit Urlaub und Freigaben"
+              - "{{FIRST_APP_NAME}} mit Urlaubsverwaltung und Freigaben"
               - Anmeldung mit {{IDENTITY_NAME}}
               - Rollen und Berechtigungen
               - 10 GB Dateiablage
@@ -185,7 +185,7 @@ translations:
               query: { intent: demo, product_id: platform }
           - title: Kurumsal (Enterprise)
             value: Preis auf Anfrage
-            text: Für Organisationen mit eigenen Regeln, eigenen Prüfern und hohem Anspruch an Verfügbarkeit.
+            text: Für Organisationen mit eigenen Regeln, eigenen Prüferinnen und Prüfern und hohem Anspruch an Verfügbarkeit.
             features:
               - Eigene Umgebung oder eigener Server
               - Antwort im Support binnen vier Stunden
@@ -197,7 +197,7 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
         links:
-          - label: Alle Pläne im Detail
+          - label: Alle Tarife im Detail
             to: product:platform#preise
       - id: loesungen
         layout: solutions
@@ -218,7 +218,7 @@ translations:
           - title: Wie meldet sich mein Team an?
             text: Über {{IDENTITY_NAME}}, das auf Keycloak aufbauende Identitätsprodukt des Projekts. Die Anmeldung folgt dem offenen Standard OIDC, deshalb lässt sich der Anbieter bei Bedarf austauschen.
           - title: Was kostet {{PRODUCT_NAME}}?
-            text: Es gibt drei Pläne, Başlangıç, Büyüme und Kurumsal, dazu eine kostenlose Testphase. Abgerechnet wird in Euro, und die Sprache der Website ändert keinen Preis. Die Einzelheiten finden Sie unter [Pläne und Preise](product:platform#preise).
+            text: "Es gibt drei Tarife: Başlangıç, Büyüme und Kurumsal, dazu eine kostenlose Testphase. Abgerechnet wird in Euro, und die Sprache der Website ändert keinen Preis. Die Einzelheiten finden Sie unter [Pläne und Preise](product:platform#preise)."
       - id: ressourcen
         layout: resources
         heading: Leitfäden
@@ -267,14 +267,14 @@ translations:
           - title: Phones first
             icon: phone
             status: progress
-            text: Every screen is drawn for the shift lead between two rounds of the warehouse. Tablet and desk come afterwards.
+            text: Every screen is designed for the shift lead to use between two rounds of the warehouse. Tablet and desk come afterwards.
           - title: At home in Türkiye
             icon: local
             status: progress
             text: Turkish payroll and leave law, sign-in screens in Turkish, data protection under KVKK. Local rules are the starting point here.
           - title: Open all the way down
             icon: open
-            text: Its own code is released under the MIT licence. Requirements, decisions and the roadmap are public. You need not take our word for it. You can check.
+            text: Our own code is released under the MIT licence. Requirements, decisions and the roadmap are public. You need not take our word for it. You can check.
       - id: zahlen
         layout: stats
         demo: true
@@ -302,15 +302,15 @@ translations:
       - id: ablauf
         layout: steps
         heading: How it is meant to work
-        intro: From the first day to the first approval on a phone takes four calm steps. Nobody has to touch a server along the way.
+        intro: It takes four calm steps to get from the first day to the first approval on a phone. Nobody has to touch a server along the way.
         items:
           - title: Your company gets its own space
             text: Each company gets its own site and its own database. Your records keep to themselves and never mingle with another company's data.
           - title: Your team signs in securely
-            text: Sign-in runs through {{IDENTITY_NAME}}, the project's identity product. A single account opens every application, and the forgotten second login is a thing of the past.
+            text: Sign-in runs through {{IDENTITY_NAME}}, the project's identity product. A single account opens every application, and the forgotten second sign-in is a thing of the past.
           - title: You switch on your applications
             text: First comes {{FIRST_APP_NAME}}. Roles and permissions decide who may see and change what, right down to a single field.
-          - title: You work in the panel, the assistant lends a hand
+          - title: You work in the panel and the assistant lends a hand
             text: Every application opens in the same panel. The AI assistant prepares the ground and makes suggestions. A person always makes the decision.
       - id: vergleich
         layout: comparison
@@ -320,15 +320,15 @@ translations:
           - Capability
           - "{{PRODUCT_NAME}}"
           - Spreadsheets and email
-          - Classic ERP suite
+          - Traditional ERP suite
         rows:
           - [All applications in one panel, "yes", "no", partial]
           - [Designed for phones first, "yes", partial, "no"]
           - [One sign-in for every application, "yes", "no", partial]
-          - [AI suggestions only after human approval, "yes", "no", partial]
+          - [AI actions only after human approval, "yes", "no", partial]
           - [A separate database per company, "yes", "no", partial]
           - [A complete action log, "yes", "no", "yes"]
-          - [Open source code, "yes", "no", "no"]
+          - [Open-source code, "yes", "no", "no"]
           - [Turkish payroll and leave law, In development, "no", partial]
       - id: sicherheit
         layout: iconlist
@@ -366,15 +366,15 @@ translations:
           - text: A leave request used to sit in a tray for three days. Now our shift leads decide on their phones before the first lorry backs up to the loading bay.
             title: M. Hartmann
             image: portrait-hartmann
-            role: Head of HR, Nordlicht Logistik GmbH
+            role: Head of HR, Nordlicht Logistik GmbH (Demo)
           - text: The assistant does the groundwork, and the final say stays with us. That is exactly how we wanted to bring AI in.
             title: R. Ashdown
             image: portrait-ashdown
-            role: Data Protection Officer, Brightwell Analytics Ltd.
+            role: Data Protection Officer, Brightwell Analytics Ltd (Demo)
           - text: Two plants, two shift rotas, one panel. For the first time we spot a gap before it ambushes us on a Monday morning.
             title: K. Yıldız
             image: portrait-yildiz
-            role: Plant Manager, Atlas Ölçüm A.Ş.
+            role: Plant Manager, Atlas Ölçüm A.Ş. (Demo)
       - id: geschichten
         layout: stories
         heading: Customer stories
@@ -415,11 +415,11 @@ translations:
               query: { intent: demo, product_id: platform }
           - title: Kurumsal (Enterprise)
             value: Price on request
-            text: For organisations with their own rules, their own auditors and high demands on availability.
+            text: For organisations with their own rules, their own auditors and strict availability requirements.
             features:
               - A separate environment or a dedicated server
               - Support replies within four hours
-              - Second-person approval for operators
+              - Two-person approval for operators
               - Guided implementation and training
               - Data processing agreement
             link:
@@ -455,8 +455,8 @@ translations:
         intro: Short guides explain the key ideas in plain language, in roughly the time it takes a coffee to cool.
       - id: start
         layout: cta
-        heading: See {{PRODUCT_NAME}} against your own working day
-        intro: Tell us where things stick today – the leave request, the approval, the hunt through five programs. We will show you how the panel answers, and tell you plainly what already stands.
+        heading: See how {{PRODUCT_NAME}} fits your own working day
+        intro: "Tell us where things get stuck today: the leave request, the approval, the hunt through five programs. We will show you how the panel answers, and tell you plainly what is already built."
         links:
           - label: Request a demo
             to: page:contact
@@ -465,7 +465,7 @@ translations:
             to: page:products
   tr-TR:
     status: published
-    title: Bütün şirketiniz tek panelde. Son söz her zaman sizde.
+    title: Bütün şirketiniz tek panelde, son söz her zaman sizde
     summary: "{{PRODUCT_NAME}} platformu, şirketinizin uygulamalarını tek bir panelde buluşturur ve bu paneli önce cebinizdeki telefon için tasarlar. AI asistanı bir sonraki adımı önerir. Bir insan onay vermeden tek bir adım bile atılmaz."
     sections:
       - id: kunden
@@ -490,15 +490,15 @@ translations:
             icon: panel
             status: progress
             text: İzin talepleri, müşteri dosyaları, siparişler… Her uygulama aynı panelde, aynı listeler, formlar ve raporlarla açılır. Yan menü, açtığınız her yeni uygulamayla birlikte büyür. Bir ekranı öğrenen hepsini öğrenmiş olur. Ekibiniz de vaktini aramakla değil, işini yapmakla geçirir.
-          - title: İzin isteyen AI asistanı
+          - title: Onay isteyen AI asistanı
             icon: assistant
             status: progress
-            text: Asistan hazırlar, düzenler ve önerir. Bir kişi onay vermeden hiçbir adım çalışmaz. Her işlem kayda geçer.
+            text: Asistan hazırlar, düzenler ve önerir. Bir kişi onay vermeden hiçbir adım atılmaz. Her işlem kayda geçer.
           - title: Önce telefon
             icon: phone
             status: progress
             text: Her ekran, iki depo turu arasında telefonuna göz atan vardiya amiri düşünülerek çizilir. Tablet ve masa başı sonra gelir.
-          - title: Türkiye'de evinde
+          - title: Türkiye'de kendi evinde
             icon: local
             status: progress
             text: Türk bordro ve izin mevzuatı, Türkçe giriş ekranları, KVKK'ya uygun veri koruma. Yerel kurallar burada yolun başlangıç noktasıdır.
@@ -535,7 +535,7 @@ translations:
         intro: İlk günden telefondaki ilk onaya kadar dört sakin adım var. Bu yolda kimsenin bir sunucuya elini sürmesi gerekmez.
         items:
           - title: Şirketinize ayrı bir alan açılır
-            text: Her şirket kendi sitesine ve kendi veritabanına sahip olur. Kayıtlarınız kendi yerinde durur, başka bir şirketin verisine asla karışmaz.
+            text: Her şirketin kendi sitesi ve kendi veritabanı olur. Kayıtlarınız kendi yerinde durur, başka bir şirketin verisine asla karışmaz.
           - title: Ekibiniz güvenle giriş yapar
             text: Giriş, projenin kimlik ürünü olan {{IDENTITY_NAME}} üzerinden yapılır. Tek bir hesap bütün uygulamaların kapısını açar. Unutulan ikinci parola derdi de geride kalır.
           - title: Uygulamalarınızı açarsınız
@@ -544,8 +544,8 @@ translations:
             text: Bütün uygulamalar aynı panelde açılır. AI asistanı zemini hazırlar ve önerilerde bulunur. Kararı ise her zaman bir insan verir.
       - id: vergleich
         layout: comparison
-        heading: "Alışılmış yama bohçası yerine {{PRODUCT_NAME}} platformu"
-        intro: Pek çok işletme tablolarla, e-posta zincirleriyle ve hantal bir kurumsal yazılımla aynı anda boğuşur. {{PRODUCT_NAME}} sütunu, üzerine inşa ettiğimiz hedef resmi anlatır. Her özelliğin bugün ne kadar yol aldığını ürün sayfalarında bulursunuz.
+        heading: "Alışılmış yamalı bohça yerine {{PRODUCT_NAME}} platformu"
+        intro: Pek çok işletme tablolarla, e-posta zincirleriyle ve hantal bir kurumsal yazılımla aynı anda boğuşur. {{PRODUCT_NAME}} sütunu, ulaşmak istediğimiz hedefi anlatır. Her özelliğin bugün ne kadar yol aldığını ürün sayfalarında bulursunuz.
         columns:
           - Özellik
           - "{{PRODUCT_NAME}}"
@@ -596,15 +596,15 @@ translations:
           - text: Eskiden bir izin formu üç gün boyunca bir sepette beklerdi. Bugün vardiya amirlerimiz, sabahın ilk kamyonu rampaya yanaşmadan kararı telefonlarından veriyor.
             title: M. Hartmann
             image: portrait-hartmann
-            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH
+            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
           - text: Ön hazırlığı asistan yapıyor, son söz bizde kalıyor. AI asistanını tam da böyle kullanmak istiyorduk.
             title: R. Ashdown
             image: portrait-ashdown
-            role: Veri koruma sorumlusu, Brightwell Analytics Ltd.
+            role: Veri koruma sorumlusu, Brightwell Analytics Ltd. (Demo)
           - text: İki fabrika, iki vardiya planı, tek panel. Bir boşluğu ilk kez, pazartesi sabahı karşımıza dikilmeden önce görüyoruz.
             title: K. Yıldız
             image: portrait-yildiz
-            role: Fabrika müdürü, Atlas Ölçüm A.Ş.
+            role: Fabrika müdürü, Atlas Ölçüm A.Ş. (Demo)
       - id: geschichten
         layout: stories
         heading: Müşteri hikâyeleri
@@ -612,7 +612,7 @@ translations:
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: 14 günlük ücretsiz denemeyle başlayın. Kredi kartı istemiyoruz, sizi hiçbir taahhüde de bağlamıyoruz. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez.
+        intro: Ürün açıldığında 14 günlük ücretsiz denemeyle başlayabilirsiniz. Kredi kartı istemiyoruz, sizi hiçbir taahhüde de bağlamıyoruz. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez.
         items:
           - title: Başlangıç
             price: 19
@@ -650,7 +650,7 @@ translations:
               - Ayrı bir ortam ya da size ayrılmış bir sunucu
               - Destekte dört saat içinde yanıt
               - Operatörler için ikinci kişi onayı
-              - Eşlik edilen kurulum ve eğitim
+              - Rehberli kurulum ve eğitim
               - Veri işleme sözleşmesi
             link:
               label: Teklif isteyin
@@ -662,19 +662,19 @@ translations:
       - id: loesungen
         layout: solutions
         heading: Çözümler
-        intro: Depo zeminindeki izin talebinden onay bekleyen AI işlemine kadar, bu kullanım örnekleri ürünlerin ne için tasarlandığını gösteriyor.
+        intro: Depodaki izin talebinden onay bekleyen AI işlemine kadar, bu kullanım örnekleri ürünlerin ne için tasarlandığını gösteriyor.
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
           - title: "{{PRODUCT_NAME}} tam olarak nedir?"
-            text: İşletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları, önce telefon için tasarlanan tek bir panelde toplar. Kaputun altında, kendini kanıtlamış iki açık sistem çalışır. Frappe ve ERPNext, 16. sürümleriyle platformun temelini oluşturur.
+            text: İşletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları, önce telefon için tasarlanan tek bir panelde toplar. Perde arkasında, kendini kanıtlamış iki açık sistem çalışır. Frappe ve ERPNext, 16. sürümleriyle platformun temelini oluşturur.
           - title: "{{PRODUCT_NAME}} platformunu bugün kullanabilir miyim?"
             text: Henüz değil. Temel ve ilk uygulama geliştiriliyor. Gelişmeyi herkese açık [yol haritasında]({{ROADMAP_URL}}), [geliştirici sitesinde]({{DEV_SITE_URL}}) ve [GitHub'daki kaynak kodda]({{GITHUB_ORG_URL}}) izleyebilirsiniz.
           - title: Verilerimiz nerede duruyor?
             text: Bir barındırma şirketi olan Hetzner'in sunucularında. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor. Her şirket, kimseyle paylaşmadığı kendi veritabanını alır.
           - title: AI bizim haberimiz olmadan bir şeyi değiştirebilir mi?
-            text: Hayır. Asistan önerir ve hangi kaydın nasıl değişeceğini gösterir. Veri yazan her işlem, oturum açmış bir kişinin onayını bekler. Sunucu, onayı olmayan her işlemi geri çevirir.
+            text: Hayır. Asistan önerir ve hangi kaydın nasıl değişeceğini gösterir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler. Sunucu, onayı olmayan her işlemi geri çevirir.
           - title: Ekibim nasıl giriş yapar?
             text: Projenin Keycloak üzerine kurulan kimlik ürünü {{IDENTITY_NAME}} üzerinden. Giriş, açık bir standart olan OIDC ile çalışır. Gerekirse giriş sağlayıcısı değiştirilebilir.
           - title: "{{PRODUCT_NAME}} ne kadar tutuyor?"

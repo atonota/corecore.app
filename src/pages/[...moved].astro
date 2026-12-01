@@ -1,0 +1,58 @@
+---
+// Former addresses of renamed records (for example job titles with a level): a small page that forwards
+// to the new address. GitHub Pages cannot send a 301, so the page uses a meta refresh, a canonical link
+// to the new address and noindex. The sitemap leaves redirect pages out.
+import '../styles/fonts.css';
+import '../styles/tokens.css';
+import '../styles/global.css';
+import { getModel, href, absolute } from '../lib/site';
+import { prefixOf } from '../lib/model.mjs';
+import { DETAILS } from '../data/registry.mjs';
+import { t } from '../i18n/index.mjs';
+import { SEARCH_INDEXING } from '../site.config.mjs';
+import { robotsContent } from '../lib/robots.mjs';
+import { plain } from '../lib/text.mjs';
+
+export async function getStaticPaths() {
+  const model = await getModel();
+  const paths: { params: { moved: string }; props: { key: string; locale: string } }[] = [];
+  for (const r of model.routes) {
+    const former = ((r.tr as { former_slugs?: string[] }).former_slugs ?? []) as string[];
+    const template = (DETAILS as Record<string, { paths: Record<string, string> }>)[r.type];
+    if (!template) continue;
+    for (const slug of former) {
+      const url = `${prefixOf(r.locale)}${template.paths[r.locale].replace('{slug}', slug)}`;
+      if (model.routes.some((x) => x.url === url)) throw new Error(`Former address ${url} is in use`);
+      paths.push({ params: { moved: url }, props: { key: r.key, locale: r.locale } });
+    }
+  }
+  return paths;
+}
+
+const { key, locale } = Astro.props as { key: string; locale: string };
+const model = await getModel();
+const route = model.get(key, locale)!;
+const target = href(route);
+const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex: true });
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t(locale, 'moved.title')}</title>
+    <meta name="robots" content={robots} />
+    <meta name="googlebot" content={robots} />
+    <meta name="tdm-reservation" content="1" />
+    <link rel="canonical" href={absolute(route)} />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+  </head>
+  <body>
+    <main id="main" class="wrap not-found">
+      <h1>{t(locale, 'moved.title')}</h1>
+      <p>{t(locale, 'moved.text', { page: plain(route.tr.title) })}</p>
+      <p><a class="btn btn-primary" href={target}>{t(locale, 'moved.link')}</a></p>
+    </main>
+  </body>
+</html>

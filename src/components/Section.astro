@@ -15,7 +15,7 @@ import Mark from './blocks/Mark.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate, formatPrice } from '../i18n/format.mjs';
 import { getModel, resolver, linkHref, type Route } from '../lib/site';
-import { fill, renderRich } from '../lib/text.mjs';
+import { fill, renderRich, cellHtml } from '../lib/text.mjs';
 
 interface Props {
   section: any;
@@ -144,7 +144,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
               <tbody>
                 {section.rows.map((row: string[]) => (
                   <tr>
-                    {row.map((cell, i) => (i === 0 ? <th scope="row">{fill(cell)}</th> : <td>{fill(cell)}</td>))}
+                    {row.map((cell, i) => (i === 0 ? <th scope="row" set:html={cellHtml(cell)} /> : <td set:html={cellHtml(cell)} />))}
                   </tr>
                 ))}
               </tbody>

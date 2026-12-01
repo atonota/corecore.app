@@ -46,6 +46,24 @@ export function metaDescription(text, max = 160) {
 }
 
 /**
+ * Technical strings (e-mail addresses, domains, cookie names with underscores) are wrapped in
+ * <span class="token">, which never hyphenates them: a hyphen inside "info@example.com" or
+ * "facebook.com" would change what the reader copies. Only text outside tags is touched.
+ */
+const TOKEN = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\b[a-z0-9-]+(?:\.[a-z]{2,})+\b|\b\w+_\w+(?:_\w+)*(?:<[A-Z]+>)?/g;
+export function markTokens(html) {
+  return String(html)
+    .split(/(<[^>]+>)/)
+    .map((part) => (part.startsWith('<') ? part : part.replace(TOKEN, (m) => `<span class="token">${m}</span>`)))
+    .join('');
+}
+
+/** Plain text for a table cell or label: placeholders filled, HTML escaped, technical strings marked. */
+export function cellHtml(text) {
+  return markTokens(escapeHtml(fill(text)));
+}
+
+/**
  * Inline markup. `resolve(target)` turns a link target ("page:trust#kvkk", "product:platform",
  * or an absolute https address after placeholder filling) into an href.
  */
@@ -56,7 +74,7 @@ export function renderInline(text, resolve) {
     const href = resolve(target.replace(/&amp;/g, '&'));
     return `<a href="${escapeHtml(href)}">${label}</a>`;
   });
-  return html;
+  return markTokens(html);
 }
 
 /**

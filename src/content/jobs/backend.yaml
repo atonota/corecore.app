@@ -5,19 +5,21 @@ image: "job-backend"
 order: 2
 demo: true
 date: "2026-11-20"
+level: "senior"
 translations:
   de-DE:
     status: "published"
-    slug: "backend-entwicklung-frappe"
-    title: "Backend-Entwicklung mit Frappe (m/w/d)"
+    slug: "senior-python-backend-entwickler"
+    former_slugs: ["backend-entwicklung-frappe"]
+    title: "Senior Python-Backend-Entwickler (m/w/d)"
     summary: "Sie bauen Anwendungen und Schnittstellen auf Frappe und ERPNext, das Fundament, auf dem jede Firmenumgebung steht."
-    location: "İstanbul oder remote"
+    location: "Istanbul oder remote"
     team: "Entwicklung"
     body: |
       ### Ihre Aufgaben
       - Sie entwickeln Anwendungen und APIs auf Frappe und ERPNext 16.
       - Sie schreiben zuerst den Test, dann den Code, der ihn bestehen lässt.
-      - Sie erklären Ihre Entscheidungen so, dass auch Nicht-Entwickler folgen können.
+      - Sie erklären Ihre Entscheidungen so, dass auch Menschen ohne Entwicklungserfahrung folgen können.
 
       ### Was Sie mitbringen
       - Mehrere Jahre Erfahrung mit Python und relationalen Datenbanken
@@ -30,8 +32,9 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "backend-developer-frappe"
-    title: "Backend developer, Frappe"
+    slug: "senior-python-backend-developer"
+    former_slugs: ["backend-developer-frappe"]
+    title: "Senior Python Backend Developer"
     summary: "You build applications and APIs on Frappe and ERPNext, the foundation every company site stands on."
     location: "İstanbul or remote"
     team: "Engineering"
@@ -52,8 +55,9 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "arka-uc-gelistirici-frappe"
-    title: "Arka uç geliştirici (Frappe)"
+    slug: "kidemli-python-backend-gelistirici"
+    former_slugs: ["arka-uc-gelistirici-frappe"]
+    title: "Kıdemli Python Backend Geliştirici"
     summary: "Frappe ve ERPNext üzerinde, her şirket sitesinin dayandığı temeli oluşturan uygulamaları ve API'leri geliştirirsiniz."
     location: "İstanbul ya da uzaktan"
     team: "Yazılım geliştirme"

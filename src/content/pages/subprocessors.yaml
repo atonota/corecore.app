@@ -25,7 +25,7 @@ translations:
     title: Sub-processors
     summary: These companies process data for {{PRODUCT_NAME}} on behalf of Musterfirma GmbH, each listed with its purpose and location.
     body: |
-      We inform our customers about every new sub-processor 30 days in advance.
+      We will notify customers of every new sub-processor 30 days in advance.
     sections:
       - id: liste
         layout: table

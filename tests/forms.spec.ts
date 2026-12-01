@@ -3,7 +3,7 @@ import { PAGES, open } from './helpers';
 
 // Forms are complete but in demo mode send nothing: controls carry no names,
 // submitting opens the thank-you page, and no request carries the entered data.
-const FORM_PAGES = ['de/kontakt', 'en-gb/support', 'tr/sirket/etik-bildirim', 'de/unternehmen/karriere/frontend-entwicklerin-oder-entwickler'];
+const FORM_PAGES = ['de/kontakt', 'en-gb/support', 'tr/sirket/etik-bildirim', 'de/unternehmen/karriere/junior-frontend-entwickler'];
 
 test('demo mode: no form control has a name, so nothing can be submitted', async ({ request }) => {
   for (const p of PAGES) {

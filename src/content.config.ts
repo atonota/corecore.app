@@ -75,6 +75,8 @@ const translation = z.object({
   slug: slug.optional(),
   /** Jobs: place of work in this language. */
   location: z.string().optional(),
+  /** Earlier slugs of this record; each gets a small page that forwards to the current address. */
+  former_slugs: z.array(slug).optional(),
   /** Jobs: team or department in this language. */
   team: z.string().optional(),
   /** Solutions and customer stories: the outcome shown large on the card and the page head. */
@@ -151,7 +153,13 @@ const resources = defineCollection({
 
 const jobs = defineCollection({
   loader: loader('jobs'),
-  schema: z.object({ ...base, type: z.literal('job'), date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }),
+  schema: z.object({
+    ...base,
+    type: z.literal('job'),
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    /** Market level of the role (job titles name it: Junior, Mid-level, Senior, Lead). */
+    level: z.enum(['junior', 'mid', 'senior', 'lead']),
+  }),
 });
 
 /**

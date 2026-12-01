@@ -7,7 +7,7 @@ translations:
   de-DE:
     status: published
     title: Barrierefreiheit
-    summary: Unser Ziel ist WCAG 2.2 auf Stufe AA. Hier lesen Sie, wie wir testen, wo es noch Grenzen gibt und wie Sie uns Probleme melden.
+    summary: Wir wollen WCAG 2.2 auf Stufe AA erfüllen. Hier lesen Sie, wie wir testen, wo es noch Grenzen gibt und wie Sie uns Probleme melden.
     body: |
       ### Unser Ziel
       Diese Website soll die [Web Content Accessibility Guidelines 2.2]({{WCAG_URL}}) auf Stufe AA erfüllen.
@@ -18,7 +18,7 @@ translations:
       - Jede Seite ab 320 Pixel Breite, mit 200 Prozent Schriftgröße und mit reduzierter Bewegung
 
       ### Bekannte Grenzen
-      - Tests auf echten Smartphones und Tests mit Screenreadern durch Menschen stehen noch aus.
+      - Tests auf echten Smartphones und Tests mit Menschen, die Screenreader nutzen, stehen noch aus.
       - Automatische Prüfungen finden nicht jedes Problem.
       - Die Silbentrennung hängt vom Browser ab.
 
@@ -34,11 +34,11 @@ translations:
 
       ### How we test
       - Automated checks with axe in Chromium and WebKit, in both the light and the dark theme
-      - Using every page with the keyboard alone
+      - Manual checks of every page using the keyboard alone
       - Every page from 320 pixels wide, with text enlarged to 200 per cent and with reduced motion
 
       ### Known limits
-      - Tests on real phones, and tests with screen readers carried out by people, have not been done yet.
+      - We have not yet tested on real phones or run manual screen-reader tests.
       - Automated checks do not find every problem.
       - Hyphenation depends on the browser.
 
@@ -47,7 +47,7 @@ translations:
   tr-TR:
     status: published
     title: Erişilebilirlik
-    summary: Hedefimiz WCAG 2.2 yönergelerinin AA düzeyidir. Nasıl test ettiğimizi, hangi sınırların sürdüğünü ve bir sorunu bize nasıl bildirebileceğinizi burada bulabilirsiniz.
+    summary: Hedefimiz WCAG 2.2 yönergelerinin AA düzeyidir. Nasıl test ettiğimizi, hangi sınırların hâlâ bulunduğunu ve bir sorunu bize nasıl bildirebileceğinizi burada bulabilirsiniz.
     body: |
       ### Hedefimiz
       Bu site, [Web İçeriği Erişilebilirlik Yönergeleri 2.2]({{WCAG_URL}}) belgesinin AA düzeyini karşılamayı hedefler.
@@ -58,7 +58,7 @@ translations:
       - Her sayfayı 320 piksel genişlikten başlayarak, yazıyı yüzde 200 büyüterek ve azaltılmış hareket ayarıyla deniyoruz.
 
       ### Bilinen sınırlar
-      - Gerçek telefonlarda henüz test yapılmadı. İnsanların ekran okuyucuyla yaptığı testler de henüz yapılmadı.
+      - Henüz gerçek telefonlarda test yapmadık. Ekran okuyucu kullanan kişilerle de henüz test yapmadık.
       - Otomatik denetimler her sorunu bulamaz.
       - Kelimelerin satır sonunda hecelerinden bölünmesi tarayıcıya göre değişir.
 

@@ -28,7 +28,7 @@ translations:
       - **Sicherheit und Nachweise (10 %):** unabhängige Prüfungen, Penetrationstests und die Vorbereitung auf Zertifizierungen.
 
       ### Stimmen
-      „Wir hätten schneller wachsen können, mit lauterem Geld. Wir wollten aber Partner, die verstehen, warum wir zuerst die Tests schreiben und dann den Code“, sagt Lena Brandt, Geschäftsführerin von {{PRODUCT_NAME}}. „Mit {{INVESTOR_NAME}} haben wir Kapital gefunden, das den gleichen langen Atem hat wie unser Fundament.“
+      „Wir hätten schneller wachsen können, mit ungeduldigerem Geld. Wir wollten aber Partner, die verstehen, warum wir zuerst die Tests schreiben und dann den Code“, sagt Lena Brandt, Geschäftsführerin von {{PRODUCT_NAME}}. „Mit {{INVESTOR_NAME}} haben wir Kapital gefunden, das den gleichen langen Atem hat wie unser Fundament.“
 
       „Wir haben nicht nach dem lautesten Pitch gesucht, sondern nach Code, der auch in zehn Jahren noch lesbar ist“, sagt Selin Arıkan, Managing Partner bei {{INVESTOR_NAME}}. „Bei {{PRODUCT_NAME}} und {{IDENTITY_NAME}} haben wir ihn gefunden, und dazu ein Team, das lieber erklärt als verspricht.“
 
@@ -40,9 +40,9 @@ translations:
     status: "published"
     slug: "holding-invests-in-both-products"
     title: "{{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}"
-    summary: "The holding {{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. The capital strengthens the product, the team and the road into three markets."
+    summary: "The holding company {{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. The capital strengthens the product, the team and the move into three markets."
     body: |
-      Berlin, 25 November 2026. The holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is investing in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based sign-in product. The funding round totals €8.5m. The founding team keeps its majority.
+      Berlin, 25 November 2026. The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is investing in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based sign-in product. The funding round totals €8.5m. The founding team keeps its majority.
 
       ### Where things stood
       For many firms, business software is a house whose keys someone else keeps. The data sits somewhere out of sight, the rules hide in the small print, and anyone who wants to change supplier leaves empty-handed. {{PRODUCT_NAME}} takes the opposite course: open code under the MIT licence, decisions made in public and a foundation of Frappe and ERPNext. Sign-in comes from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Two products that carry each other like the halves of an arch. That is exactly why {{INVESTOR_NAME}} is investing in both.
@@ -61,17 +61,17 @@ translations:
       ### What happens next
       Selin Arıkan joins the advisory board, which Dr Jonas Feld continues to chair. The first meeting in its new line-up is scheduled for December. Licence, roadmap and technical decisions stay with the team. {{PRODUCT_NAME}} remains in development.
 
-      More on the investment, how the funds are used and how the partnership is governed can be found on the [investor relations](page:investors) page.
+      You will find more on the investment, the use of funds and how the partnership is governed on the [investor relations](page:investors) page.
   tr-TR:
     status: "published"
     slug: "holding-iki-urune-birden-yatirim-yapti"
     title: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu"
     summary: "{{INVESTOR_NAME}} holdingi {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine yatırım yaptı. Sermaye ürünü, ekibi ve üç pazara açılan yolu güçlendiriyor."
     body: |
-      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} platformuna ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon €. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
+      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu {{PRODUCT_NAME}} şirketine ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon €. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
 
       ### Başlangıç noktası
-      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde durur, kurallar ince yazılarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
+      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde durur, kurallar küçük puntolu satırlarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
 
       ### Sermaye nereye akıyor?
       - **Ürün (%45):** Platform çekirdeği, panel, AI önerilerinin onayı ve ilk uygulama {{FIRST_APP_NAME}}. Sırayı yol haritasındaki bağımlılıklar belirliyor.
@@ -80,11 +80,11 @@ translations:
       - **Güvenlik ve kanıt (%10):** Bağımsız denetimler, sızma testleri ve sertifikalara hazırlık finanse ediliyor.
 
       ### Kimler ne diyor?
-      {{PRODUCT_NAME}} genel müdürü Lena Brandt şöyle diyor: “Daha gürültülü bir parayla daha hızlı büyüyebilirdik. Ama önce testi, sonra kodu neden yazdığımızı anlayan ortaklar istedik. {{INVESTOR_NAME}} holdinginde, temelimiz kadar uzun soluklu bir sermaye bulduk.”
+      {{PRODUCT_NAME}} genel müdürü Lena Brandt şöyle diyor: “Daha gösterişli bir yatırımla daha hızlı büyüyebilirdik. Ama önce testi, sonra kodu neden yazdığımızı anlayan ortaklar istedik. {{INVESTOR_NAME}} holdinginde, temelimiz kadar uzun soluklu bir sermaye bulduk.”
 
       {{INVESTOR_NAME}} holdinginin yönetici ortağı Selin Arıkan ise şunları söylüyor: “En gür sesle yapılan sunumu aramadık. On yıl sonra da okunabilecek kodu aradık. Onu {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} projelerinde bulduk. Yanında da söz vermek yerine anlatmayı seçen bir ekip bulduk.”
 
       ### Bundan sonra ne olacak?
-      Selin Arıkan, başkanlığını Dr. Jonas Feld'in sürdürdüğü danışma kuruluna katılıyor. Kurulun yeni haliyle ilk toplantısı aralık ayında yapılacak. Lisans, yol haritası ve teknik kararlar ekipte kalıyor. {{PRODUCT_NAME}} geliştirme aşamasında olmayı sürdürüyor.
+      Selin Arıkan, başkanlığını Dr. Jonas Feld'in sürdürdüğü danışma kuruluna katılıyor. Kurulun yeni hâliyle ilk toplantısı aralık ayında yapılacak. Lisans, yol haritası ve teknik kararlar ekipte kalıyor. {{PRODUCT_NAME}} geliştirme aşamasında olmayı sürdürüyor.
 
       Yatırımın ayrıntılarını, paranın nasıl kullanılacağını ve ortaklığın kurallarını [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.

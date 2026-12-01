@@ -52,7 +52,7 @@ translations:
       ### Cookies and similar technologies
       Today this website loads no analytics or advertising service. On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device: it is neither set as a cookie nor sent to us.
 
-      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. Our [cookie policy](page:cookies) explains in detail which services might come into question in future, which cookies they would set and how long those would be kept.
+      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. Our [cookie policy](page:cookies) explains in detail which services we might use in future, which cookies they would set and how long those would be kept.
 
       ### Forms
       If you send a form, we use your details solely to answer your enquiry. When they are no longer needed for that purpose, we delete them.
@@ -67,7 +67,7 @@ translations:
       The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}).
 
       ### Controller
-      Details of the controller are in the [imprint](page:impressum).
+      Details of the controller are in the [legal notice](page:impressum).
   tr-TR:
     status: published
     title: Gizlilik bildirimi

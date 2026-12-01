@@ -44,7 +44,7 @@ translations:
           - text: "Früher haben wir Lücken am Vorabend mit Telefonketten gestopft. Heute sehen wir Engpässe eine Woche früher und können in Ruhe planen."
             title: "K. Yıldız"
             image: portrait-yildiz
-            role: "Werksleiter, Atlas Ölçüm A.Ş."
+            role: "Werksleiter, Atlas Ölçüm A.Ş. (Demo)"
   en-GB:
     status: "published"
     slug: "atlas-olcum"
@@ -77,7 +77,7 @@ translations:
           - text: "We used to plug gaps the evening before with a frantic ring-round. Now we spot bottlenecks a week earlier and can plan calmly."
             title: "K. Yıldız"
             image: portrait-yildiz
-            role: "Plant Manager, Atlas Ölçüm A.Ş."
+            role: "Plant Manager, Atlas Ölçüm A.Ş. (Demo)"
   tr-TR:
     status: "published"
     slug: "atlas-olcum"
@@ -110,4 +110,4 @@ translations:
           - text: "Eskiden boşlukları bir akşam önce, telaşla telefon üstüne telefon açarak kapatırdık. Şimdi darboğazları bir hafta önceden görüyor, planımızı sakin kafayla yapıyoruz."
             title: "K. Yıldız"
             image: portrait-yildiz
-            role: "Fabrika müdürü, Atlas Ölçüm A.Ş."
+            role: "Fabrika müdürü, Atlas Ölçüm A.Ş. (Demo)"

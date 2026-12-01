@@ -97,7 +97,7 @@ translations:
         columns: ["Cookie", "Zweck", "Speicherdauer", "Anbieter"]
         rows:
           - ["_ga", "Unterscheidet Besucher anhand einer zufällig erzeugten Kennung", "2 Jahre", "Google, Erstanbieter-Cookie"]
-          - ["_ga_<ID>", "Speichert den Sitzungsstatus für diese Website; <ID> steht für die Kennung des Datenstroms", "2 Jahre", "Google, Erstanbieter-Cookie"]
+          - ["_ga_<ID>", "Speichert den Sitzungsstatus für diese Website. <ID> steht für die Kennung des Datenstroms", "2 Jahre", "Google, Erstanbieter-Cookie"]
       - id: marketing
         layout: prose
         heading: Marketing
@@ -166,7 +166,7 @@ translations:
 
           - **USA:** Bevor ein Dienst in Betrieb geht, prüfen wir in der offiziellen Liste des US-Handelsministeriums, ob Google LLC, Meta Platforms, Inc., NextRoll, Inc. und Taboola, Inc. nach dem EU-US Data Privacy Framework zertifiziert sind. Für zertifizierte Unternehmen gilt der Angemessenheitsbeschluss der EU-Kommission vom 10. Juli 2023. Fehlt die Zertifizierung, schließen wir Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO ab.
           - **Russland:** Yandex Metrica übermittelt Daten nach Russland. Weil weder ein Angemessenheitsbeschluss noch geeignete Garantien bestehen, würde der Dienst nur mit Ihrer ausdrücklichen Einwilligung nach Art. 49 Abs. 1 lit. a DSGVO geladen, die Sie gesondert und nach einem Hinweis auf die Risiken erteilen.
-          - **Türkei und KVKK:** Art. 9 KVKK wurde durch das Gesetz Nr. 7499 geändert, in Kraft seit dem 1. Juni 2024. Seitdem dürfen personenbezogene Daten ins Ausland übermittelt werden, wenn ein Angemessenheitsbeschluss vorliegt oder geeignete Garantien bestehen. Wir würden dafür die Standardverträge der türkischen Datenschutzbehörde verwenden und der Behörde den Abschluss innerhalb von fünf Arbeitstagen melden. Nur wo das nicht möglich ist und die Übermittlung gelegentlich erfolgt, stützen wir sie auf Ihre ausdrückliche Einwilligung nach Art. 9 Abs. 6 lit. a KVKK.
+          - **Türkei und KVKK:** Art. 9 KVKK wurde durch das Gesetz Nr. 7499 geändert, in Kraft seit dem 1. Juni 2024. Seitdem dürfen personenbezogene Daten ins Ausland übermittelt werden, wenn ein Angemessenheitsbeschluss vorliegt oder geeignete Garantien bestehen. Wir würden dafür die Standardverträge der türkischen Datenschutzbehörde verwenden und der Behörde den Abschluss innerhalb von fünf Arbeitstagen melden. Nur wo das nicht möglich wäre und die Übermittlung gelegentlich erfolgte, wäre die Grundlage Ihre ausdrückliche Einwilligung nach Art. 9 Abs. 6 lit. a KVKK.
       - id: retention
         layout: prose
         heading: Speicherdauer
@@ -280,7 +280,7 @@ translations:
       - id: necessary
         layout: table
         heading: Strictly necessary entries
-        intro: Your browser keeps these two entries in its local storage. They are not cookies, they are never sent to us or to anyone else, and they contain no identifier that could single you out as a person.
+        intro: Your browser keeps these two entries in its local storage. They are not cookies. They are never sent to us or to anyone else, and they contain no identifier that could single you out as a person.
         columns: ["Entry", "Purpose", "Lifetime", "Stored in"]
         rows:
           - ["Cookie choice", "Records which categories you allowed or declined, so that the banner does not reappear on every visit.", "12 months", "Your browser's local storage"]
@@ -289,7 +289,7 @@ translations:
         layout: prose
         heading: Analytics
         intro: |
-          Analytics services answer sober questions: which pages are read, where do visitors leave, on which devices is the website used? They work with pseudonymous identifiers, never with your name. Both services in this category would load only after you have agreed to the “Analytics” category.
+          Analytics services answer plain questions: which pages are read, where do visitors leave, on which devices is the website used? They work with pseudonymous identifiers, never with your name. Both services in this category would load only after you have agreed to the “Analytics” category.
       - id: yandex-metrica
         layout: table
         heading: Yandex Metrica
@@ -403,7 +403,7 @@ translations:
             text: On your first visit, a banner slides in at the bottom of the screen. It can be operated entirely by keyboard, and you can keep reading while it is open.
           - title: Two equal buttons
             text: “Accept all” and “Reject all” are the same size, share the same design and are equally easy to reach. Declining costs you no extra click.
-          - title: Fine control under “Settings”
+          - title: Fine-grained control under “Settings”
             text: Under “Settings” you switch the “Analytics” and “Marketing” categories on or off individually. “Strictly necessary” always stays on. Every other switch starts in the off position.
           - title: Your choice is stored
             text: Your browser stores the decision for 12 months in your device's local storage. After that, we ask you again.
@@ -417,7 +417,7 @@ translations:
 
           Alternatively, you can delete this website's data in your browser settings. Doing so also removes your stored choice, and the banner will appear again on your next visit.
 
-          Withdrawal takes effect for the future. It does not affect the lawfulness of processing carried out on the basis of your consent before you withdrew it (Article 7(3) GDPR). The same applies when you withdraw explicit consent given under the KVKK.
+          Withdrawal applies only from that point on. It does not affect the lawfulness of processing carried out on the basis of your consent before you withdrew it (Article 7(3) GDPR). The same applies when you withdraw explicit consent given under the KVKK.
       - id: rights
         layout: prose
         demo: true
@@ -425,7 +425,7 @@ translations:
         intro: |
           Under the GDPR you have the right of access (Article 15), rectification (Article 16), erasure (Article 17), restriction of processing (Article 18), data portability (Article 20) and objection (Article 21). You may also lodge a complaint with a data protection supervisory authority, in particular in the Member State of your habitual residence, your place of work or the place of the alleged infringement (Article 77 GDPR).
 
-          Under Article 11 KVKK you may, among other things, learn whether and how your data are processed and to whom they have been transferred at home or abroad. You may request their correction or erasure and claim compensation for damage caused by unlawful processing. Please address your request to us first; we reply within 30 days. If you disagree with our reply or receive none, you may complain to the Turkish Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of our reply, and at the latest 60 days after your request (Articles 13 and 14 KVKK).
+          Under Article 11 KVKK you may, among other things, learn whether and how your data are processed and to whom they have been transferred within Türkiye or abroad. You may request their correction or erasure and claim compensation for damage caused by unlawful processing. Please address your request to us first; we reply within 30 days. If you disagree with our reply or receive none, you may complain to the Turkish Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of our reply, and at the latest 60 days after your request (Articles 13 and 14 KVKK).
 
           Please send your requests to datenschutz@example.com.
       - id: questions
@@ -435,16 +435,16 @@ translations:
           - title: Does this website set cookies today?
             text: No. Today the website keeps only your cookie choice and, if you made one, your theme choice in local storage. None of the six services is loaded.
           - title: What happens if I reject everything?
-            text: Nothing to your disadvantage. You can use every page in full. We simply store that you declined, so that we do not ask you again on every visit.
+            text: Nothing bad. You can use every page in full. We simply store that you declined, so that we do not ask you again on every visit.
           - title: Why does the policy describe a Russian service?
-            text: "This policy describes every service that might come into question, so that no gap remains. Because of the transfer to Russia, especially strict conditions apply to Yandex Metrica: it would load only with your separate, explicit consent."
+            text: "This policy describes every service we might use, so that no gap remains. Because of the transfer to Russia, especially strict conditions apply to Yandex Metrica: it would load only with your separate, explicit consent."
           - title: Does this policy also cover the product?
-            text: No. It covers this website only. The {{PRODUCT_NAME}} product will have a text of its own.
+            text: No. It covers this website only. The {{PRODUCT_NAME}} product will have a policy of its own.
       - id: changes
         layout: prose
-        heading: Status and changes
+        heading: Current version and changes
         intro: |
-          Status: December 2026. This policy is a draft awaiting legal review. Before any service is switched on, we shall re-check cookie names, lifetimes, provider details and certifications, and update this text. If the set of services changes materially, we shall ask for your consent again.
+          Last updated: December 2026. This policy is a draft awaiting legal review. Before any service is switched on, we shall re-check cookie names, lifetimes, provider details and certifications, and update this text. If the set of services changes materially, we shall ask for your consent again.
   tr-TR:
     status: published
     title: Çerez politikası
@@ -469,7 +469,7 @@ translations:
 
           E-posta: datenschutz@example.com
 
-          Çerezler, rızanız ve haklarınızla ilgili sorularınızı bu adrese yazabilirsiniz. Bir sağlayıcıyla sorumluluğu paylaştığımız durumlarda (Meta, Criteo) ortak sorumlu, ilgili bölümde ayrıca belirtilir.
+          Çerezler, rızanız ve haklarınızla ilgili sorularınızı bu adrese yazabilirsiniz. Bir sağlayıcıyla sorumluluğu paylaştığımız durumlarda (Meta, Criteo) ortak sorumluluğu ilgili bölümde ayrıca belirtiriz.
       - id: technologies
         layout: prose
         heading: Çerezler ve benzeri teknolojiler
@@ -515,7 +515,7 @@ translations:
         heading: Yandex Metrica
         intro: |
           - **Sağlayıcı:** YANDEX LLC, Moskova, Rusya Federasyonu.
-          - **Amaç:** Erişim ölçümü ve ziyaretçilerin siteyi nasıl kullandığının toplu olarak değerlendirilmesi.
+          - **Amaç:** Ziyaretçi sayısının ölçümü ve ziyaretçilerin siteyi nasıl kullandığının toplu olarak değerlendirilmesi.
           - **Yurt dışına aktarım:** Avrupa Komisyonu'nun Rusya için verdiği bir yeterlilik kararı yoktur. Uygun güvenceler de bulunmaz. Bu nedenle veriler yalnızca GDPR madde 49 fıkra 1 bent (a) uyarınca açık rızanızla aktarılır. Kamu makamlarının verilere erişebileceğini ve etkili bir hukuki başvuru yolunuzun bulunmayabileceğini bilmeniz gerekir.
           - **Sağlayıcıdaki saklama süresi:** Yandex'in kendi koşullarına ve gizlilik politikasına göre belirlenir.
           - **Sağlayıcının gizlilik bildirimi:** [Yandex gizlilik politikası]({{YANDEX_PRIVACY_URL}})
@@ -542,7 +542,7 @@ translations:
         layout: prose
         heading: Pazarlama
         intro: |
-          Pazarlama hizmetlerinin amacı başkadır. Bir reklamın ziyarete ya da talebe dönüşüp dönüşmediğini ölçer, burada yaptığınız ziyarete uygun reklamları size başka sitelerde ve sosyal ağlarda gösterirler. Bunun için tanımlayıcıları pek çok site arasında birbirine bağlarlar. Bu kategorideki dört hizmetin tümü ancak “Pazarlama” kategorisine onay vermenizden sonra yüklenir.
+          Pazarlama hizmetlerinin amacı başkadır. Bu hizmetler, bir reklamın ziyarete ya da talebe dönüşüp dönüşmediğini ölçer ve burada yaptığınız ziyarete uygun reklamları size başka sitelerde ve sosyal ağlarda gösterir. Bunun için tanımlayıcıları pek çok site arasında birbirine bağlarlar. Bu kategorideki dört hizmetin tümü ancak “Pazarlama” kategorisine onay vermenizden sonra yüklenir.
       - id: meta-pixel
         layout: table
         heading: Meta Pikseli (Facebook ve Instagram)
@@ -623,12 +623,12 @@ translations:
             text: İlk ziyaretinizde ekranın alt kenarından bir bildirim kayarak açılır. Bildirimi tümüyle klavyeyle kullanabilir, bildirim açıkken sayfayı okumayı sürdürebilirsiniz.
           - title: İki eşit düğme
             text: “Tümünü kabul et” ve “Tümünü reddet” düğmeleri aynı boyutta ve aynı görünümdedir. İkisine de aynı kolaylıkla ulaşırsınız. Reddetmek size fazladan tek bir tıklamaya bile mal olmaz.
-          - title: “Ayarlar” ile ince denetim
+          - title: “Ayarlar” ile ayrıntılı denetim
             text: “Ayarlar” bölümünde “Analiz” ve “Pazarlama” kategorilerini tek tek açıp kapatabilirsiniz. “Kesinlikle gerekli” kategorisi her zaman açıktır. Diğer bütün anahtarlar başlangıçta kapalı konumdadır.
           - title: Seçiminiz saklanır
             text: Tarayıcınız kararınızı 12 ay boyunca cihazınızın yerel depolama alanında saklar. Bu sürenin sonunda size yeniden sorarız.
           - title: Ancak o zaman yüklenir
-            text: Bir hizmet yalnızca kategorisine onay verdikten sonra yüklenir. Bugün site, onay verseniz bile burada anlatılan hizmetlerin hiçbirini yüklemez.
+            text: Bir hizmet, ancak siz o hizmetin kategorisine onay verdikten sonra yüklenir. Bugün site, onay verseniz bile burada anlatılan hizmetlerin hiçbirini yüklemez.
       - id: settings
         layout: prose
         heading: Çerez ayarlarını değiştirmek ya da rızanızı geri almak
@@ -653,7 +653,7 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: Bu site bugün çerez kullanıyor mu?
-            text: Hayır. Site bugün yalnızca çerez tercihinizi ve, bir seçim yaptıysanız, tema seçiminizi yerel depolama alanında saklar. Altı hizmetin hiçbiri yüklenmez.
+            text: Hayır. Site bugün yalnızca çerez tercihinizi ve bir seçim yaptıysanız tema seçiminizi yerel depolama alanında saklar. Altı hizmetin hiçbiri yüklenmez.
           - title: Her şeyi reddedersem ne olur?
             text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Her ziyarette size yeniden sormamak için yalnızca reddettiğinizi kaydederiz.
           - title: Politika neden bir Rus hizmetini anlatıyor?

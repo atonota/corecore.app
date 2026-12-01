@@ -17,7 +17,7 @@ translations:
       Telefon: +49 30 1234567, E-Mail: info@example.com
   en-GB:
     status: published
-    title: Imprint
+    title: Legal notice
     summary: "Legal information about the provider of this website: company name, postal address and the quickest ways to reach us."
     body: |
       ### Provider

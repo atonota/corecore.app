@@ -33,14 +33,14 @@ translations:
             text: "Tägliche, verschlüsselte Sicherungen, regelmäßig zur Probe zurückgespielt."
           - title: "Überwachung"
             icon: server
-            text: "Wir sehen eine Störung meist, bevor sie Ihr Team bemerkt."
+            text: "Wir sehen eine Störung meist, bevor Ihr Team sie bemerkt."
           - title: "Monatsbericht"
             icon: chart
             text: "Eine Seite: was lief, was wir verbessert haben, was ansteht."
           - title: "Gesetzliche Werte"
             icon: clock
             text: "Die Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr vor dem ersten Lohnlauf."
-          - title: "Fester Ansprechpartner"
+          - title: "Feste Ansprechperson"
             icon: support
             text: "Ein Name, eine Nummer, ein Mensch, der Ihre Umgebung kennt."
       - id: start
@@ -51,7 +51,7 @@ translations:
           - label: "Angebot anfragen"
             to: page:contact
             query: { intent: sales, service_id: betreuung }
-          - label: "Alle Dienstleistungen"
+          - label: "Alle Dienstleistungen ansehen"
             to: page:services
 
   en-GB:
@@ -75,7 +75,7 @@ translations:
             text: "We install new versions after testing them, outside your working hours."
           - title: "Backups"
             icon: database
-            text: "Daily encrypted backups, restored regularly as a rehearsal."
+            text: "Daily encrypted backups, with regular test restores."
           - title: "Monitoring"
             icon: server
             text: "We usually spot a fault before your team notices it."
@@ -91,7 +91,7 @@ translations:
       - id: start
         layout: cta
         heading: "Calm operations, even after hours"
-        intro: "We agree with you which tasks we take on and which stay with your team. The offer then follows in black and white."
+        intro: "We agree with you which tasks we take on and which stay with your team. We then send you a written quote."
         links:
           - label: "Request a quote"
             to: page:contact

@@ -19,7 +19,7 @@ translations:
       Ein KI-Assistent, der Daten eigenmächtig ändern dürfte, wäre wie ein Praktikant mit Generalschlüssel. Bei {{PRODUCT_NAME}} bekommt der Assistent keinen Schlüssel. Er macht Vorschläge, und jede Aktion, die Daten schreibt, wartet auf die Freigabe einer angemeldeten Person.
 
       ### Der Ablauf in vier Schritten
-      1. Sie bitten den Assistenten um eine Aufgabe.
+      1. Sie geben dem Assistenten eine Aufgabe.
       2. Der Assistent zeigt vorab, welcher Datensatz sich ändern würde und wie.
       3. Sie geben frei oder lehnen ab.
       4. Der Server prüft die Freigabe und führt die Aktion erst dann aus.
@@ -40,7 +40,7 @@ translations:
       An AI assistant that changed data on its own would be like a new intern with a master key. In {{PRODUCT_NAME}}, the assistant gets no key at all. It makes proposals, and every action that writes data waits for approval from a signed-in person.
 
       ### Four steps
-      1. You ask the assistant to do a task.
+      1. You ask the assistant to carry out a task.
       2. The assistant shows in advance which record would change, and how.
       3. You approve or reject.
       4. The server checks the approval and only then runs the action.
@@ -49,7 +49,7 @@ translations:
       The proposal, the decision and the result are logged. A rejected proposal leaves its trace too, so it remains clear afterwards what was suggested and what was turned down.
 
       ### Your permissions apply
-      The assistant works with your permissions, never more. What you may not see stays hidden from the assistant as well.
+      The assistant works with your permissions, never more. Whatever you are not allowed to see stays hidden from the assistant as well.
 
       {{PRODUCT_NAME}} is not available yet. This guide describes how the approval step is being built.
   tr-TR:
@@ -58,7 +58,7 @@ translations:
     title: "AI önerir, siz karar verirsiniz: Onay adım adım nasıl işler?"
     summary: "{{PRODUCT_NAME}} platformunun AI asistanı öneride bulunabilir, ama kendi başına tek bir kaydı bile değiştiremez. Bir isteğin nasıl denetlenmiş bir öneriye dönüştüğünü, son sözü kimin söylediğini ve kayıtta neyin kaldığını anlatıyoruz."
     body: |
-      Veriyi kendi başına değiştirebilen bir AI asistanı, işe yeni başlamış bir stajyere binanın ana anahtarını vermek gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veriye yazan her işlem, oturum açmış bir kişinin onayını bekler.
+      Veriyi kendi başına değiştirebilen bir AI asistanı, işe yeni başlamış bir stajyere binanın ana anahtarını vermek gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler.
 
       ### Dört adımda onay
       1. Asistandan bir iş istersiniz.

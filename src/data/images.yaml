@@ -74,7 +74,7 @@ customers-hero:
   alt:
     de-DE: "Zwei Kolleginnen klatschen sich am Schreibtisch ab."
     en-GB: "Two colleagues give each other a high five at their desk."
-    tr-TR: "İki iş arkadaşı masa başında çak yapıyor."
+    tr-TR: "İki iş arkadaşı masa başında beşlik çakıyor."
   credit:
     provider: unsplash
     photo: two-women-celebrate-success-with-a-high-five-8N0oIGSSNcU
@@ -597,9 +597,9 @@ news-istanbul:
   file: resources/news-istanbul.jpg
   focus: 50% 50%
   alt:
-    de-DE: "Eine Fähre auf dem Bosporus vor der Altstadt von İstanbul."
+    de-DE: "Eine Fähre auf dem Bosporus vor der Altstadt von Istanbul."
     en-GB: "A ferry on the Bosphorus in front of İstanbul's old town."
-    tr-TR: "İstanbul'un tarihi yarımadası önünde Boğaz'da bir vapur."
+    tr-TR: "İstanbul'un tarihî yarımadası önünde Boğaz'da bir vapur."
   credit:
     provider: unsplash
     photo: ferry-crossing-bosphorus-in-istanbul-WA1u0scVLZU
@@ -732,7 +732,7 @@ office-istanbul:
   file: offices/office-istanbul.jpg
   focus: 25% 50%
   alt:
-    de-DE: "Der Galataturm über den Dächern von İstanbul."
+    de-DE: "Der Galataturm über den Dächern von Istanbul."
     en-GB: "The Galata Tower above the rooftops of İstanbul."
     tr-TR: "İstanbul'un çatıları üzerinde Galata Kulesi."
   credit:

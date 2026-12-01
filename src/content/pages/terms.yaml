@@ -7,12 +7,12 @@ translations:
   de-DE:
     status: published
     title: Nutzungsbedingungen
-    summary: Die Bedingungen für die Nutzung dieser Website. Sie stellt {{PRODUCT_NAME}} vor und ist weder ein Angebot noch ein Vertrag.
+    summary: Die Bedingungen für die Nutzung dieser Website. Die Website stellt {{PRODUCT_NAME}} vor und ist weder ein Angebot noch ein Vertrag.
     body: |
-      Diese Bedingungen gelten nur für diese Website. Für das Produkt erscheinen eigene Bedingungen.
+      Diese Bedingungen gelten nur für diese Website. Für das Produkt veröffentlichen wir eigene Bedingungen.
 
       ### Zweck der Website
-      Die Website stellt {{PRODUCT_NAME}} vor. Ihre Angaben sind weder ein Angebot noch ein Vertrag.
+      Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben auf der Website sind weder ein Angebot noch ein Vertrag.
 
       ### Änderungen
       Das Produkt entwickelt sich weiter. Funktionen, Pläne und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
@@ -33,13 +33,13 @@ translations:
       The website presents {{PRODUCT_NAME}}. Its contents are neither an offer nor a contract.
 
       ### Changes
-      The product is still developing. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
+      The product is still in development. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
 
       ### Source code of the website
       The code of this website is released under the MIT licence. You can find it [on GitHub]({{SITE_REPO_URL}}).
 
       ### Other websites
-      This website links to other websites. Their operators are responsible for their contents.
+      This website links to other websites. Their operators are responsible for their content.
   tr-TR:
     status: published
     title: Kullanım koşulları

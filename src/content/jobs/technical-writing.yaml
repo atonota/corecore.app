@@ -5,11 +5,13 @@ image: "office-london"
 order: 6
 demo: true
 date: "2026-11-27"
+level: "mid"
 translations:
   de-DE:
     status: "published"
-    slug: "technische-redaktion-lokalisierung"
-    title: "Technische Redaktion und Lokalisierung (m/w/d)"
+    slug: "mid-level-technical-writer"
+    former_slugs: ["technische-redaktion-lokalisierung"]
+    title: "Mid-Level Technical Writer (m/w/d)"
     summary: "Sie verwandeln Technik in Sätze, die man gern liest, auf Deutsch, Englisch und Türkisch, vom Leitfaden bis zur Fehlermeldung."
     location: "London oder remote"
     team: "Kommunikation"
@@ -17,7 +19,7 @@ translations:
       ### Ihre Aufgaben
       - Sie schreiben Leitfäden, Hilfetexte und Oberflächentexte, die auch beim ersten Lesen sitzen.
       - Sie pflegen das Glossar in drei Sprachen und achten darauf, dass ein Mandant überall Mandant heißt.
-      - Sie arbeiten eng mit Design und Entwicklung zusammen, damit Texte nicht am Ende, sondern von Anfang an mitwachsen.
+      - Sie arbeiten eng mit Design und Entwicklung zusammen, damit Texte nicht erst am Ende entstehen, sondern von Anfang an mitwachsen.
 
       ### Was Sie mitbringen
       - Erfahrung in technischer Redaktion, Lokalisierung oder UX-Writing
@@ -31,8 +33,9 @@ translations:
         heading: "Jetzt bewerben"
   en-GB:
     status: "published"
-    slug: "technical-writer-localisation"
-    title: "Technical writer, localisation"
+    slug: "mid-level-technical-writer"
+    former_slugs: ["technical-writer-localisation"]
+    title: "Mid-level Technical Writer"
     summary: "You turn technology into sentences people enjoy reading, in German, English and Turkish, from the long guide to the shortest error message."
     location: "London or remote"
     team: "Communications"
@@ -54,9 +57,10 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "teknik-yazar-yerellestirme"
-    title: "Teknik yazar ve yerelleştirme uzmanı"
-    summary: "Teknolojiyi okunmaktan keyif alınan cümlelere dönüştürürsünüz. Almanca, İngilizce ve Türkçe, uzun rehberden en kısa hata mesajına kadar."
+    slug: "mid-level-technical-writer"
+    former_slugs: ["teknik-yazar-yerellestirme"]
+    title: "Mid-Level Technical Writer"
+    summary: "Teknolojiyi okunmaktan keyif alınan cümlelere dönüştürürsünüz. Bunu uzun rehberden en kısa hata mesajına kadar Almanca, İngilizce ve Türkçe yaparsınız."
     location: "Londra ya da uzaktan"
     team: "İletişim"
     body: |

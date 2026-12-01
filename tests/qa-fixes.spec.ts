@@ -49,7 +49,7 @@ for (const p of listingPages) {
       await expect(count).toHaveText(expected);
       const gap = await page.evaluate(() => {
         const head = document.querySelector('.page-head .lead-block')!.getBoundingClientRect().bottom;
-        const card = document.querySelector('main :is(.card, table.jobs)')!.getBoundingClientRect().top;
+        const card = document.querySelector('main :is(.chips, .card, table.jobs)')!.getBoundingClientRect().top;
         const probe = document.createElement('div');
         probe.style.paddingTop = matchMedia('(min-width: 60rem)').matches ? 'var(--sp-9)' : 'var(--sp-7)';
         document.body.append(probe);
@@ -243,9 +243,9 @@ test('B. no built file name contains ".."', () => {
 
 test('C. theme button wording matches corecore.dev in all three languages', () => {
   const expected: Record<string, [string, string, string]> = {
-    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Design des Systems verwenden'],
+    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Systemeinstellung verwenden'],
     'en-GB': ['Use the light theme', 'Use the dark theme', 'Use the system theme'],
-    'tr-TR': ['Açık temayı kullanın', 'Koyu temayı kullanın', 'Sistem temasını kullanın'],
+    'tr-TR': ['Açık temayı kullan', 'Koyu temayı kullan', 'Sistem temasını kullan'],
   };
   for (const [l, [light, dark, auto]] of Object.entries(expected)) {
     expect(messages[l]['theme.to_light'], l).toBe(light);
@@ -289,10 +289,11 @@ for (const p of PAGES.filter((x) => x.type !== 'page')) {
 }
 
 // Round 3 (qa/DUZELTME-tur3.md).
-test('round 3, 1. Turkish theme button uses the "siz" form, identical on all three sites', () => {
-  expect(messages['tr-TR']['theme.to_light']).toBe('Açık temayı kullanın');
-  expect(messages['tr-TR']['theme.to_dark']).toBe('Koyu temayı kullanın');
-  expect(messages['tr-TR']['theme.to_auto']).toBe('Sistem temasını kullanın');
+// Voice cycle 1 (orchestrator's decision DUG-2): a button that names the reader's own action uses the bare form.
+test('round 3, 1. Turkish theme button names the reader action in the bare form, identical on all sites', () => {
+  expect(messages['tr-TR']['theme.to_light']).toBe('Açık temayı kullan');
+  expect(messages['tr-TR']['theme.to_dark']).toBe('Koyu temayı kullan');
+  expect(messages['tr-TR']['theme.to_auto']).toBe('Sistem temasını kullan');
 });
 
 test('round 3, 2. Turkish pages join no ideas with a middle dot, slash or arrow', () => {

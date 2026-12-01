@@ -43,7 +43,7 @@ translations:
           - title: "Wer arbeitet bei uns mit?"
             text: "Meist genügen eine Person aus dem Personalwesen, eine aus der IT und eine Führungskraft, die den Alltag kennt."
           - title: "Was passiert nach dem Start?"
-            text: "Zwei Wochen lang bleiben wir eng an Ihrer Seite. Danach können Sie nahtlos in die Betreuung wechseln."
+            text: "Zwei Wochen lang bleiben wir eng an Ihrer Seite. Danach können Sie ohne Unterbrechung in die Betreuung wechseln."
       - id: start
         layout: cta
         heading: "Planen wir Ihren Start"
@@ -52,14 +52,14 @@ translations:
           - label: "Einführung anfragen"
             to: page:contact
             query: { intent: sales, service_id: einfuehrung }
-          - label: "Alle Dienstleistungen"
+          - label: "Alle Dienstleistungen ansehen"
             to: page:services
 
   en-GB:
     status: "published"
     slug: "implementation-and-migration"
     title: "Implementation and migration"
-    summary: "We set up your environment and bring your data across from your current system – carefully, checked and without bringing your operations to a halt."
+    summary: "We set up your environment and bring your data across from your current system – carefully, with every step checked and without bringing your operations to a halt."
     body: |
       A dedicated team plans the rollout with you, from the first inventory to go-live day. We bring master data, leave balances and roles across from your current system.
 
@@ -89,7 +89,7 @@ translations:
           - title: "Who needs to be involved on our side?"
             text: "Usually one person from HR, one from IT and one manager who knows the daily routine."
           - title: "What happens after go-live?"
-            text: "We stay close by for two weeks. After that you can move seamlessly into managed support."
+            text: "We stay close by for two weeks. After that you can move straight into managed support."
       - id: start
         layout: cta
         heading: "Let us plan your start"
@@ -116,7 +116,7 @@ translations:
         heading: "Nasıl ilerliyoruz?"
         items:
           - title: "İnceleme"
-            text: "Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını tek tek haritalarız. Bir ayara ancak bundan sonra dokunuruz."
+            text: "Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını tek tek haritaya dökeriz. Bir ayara ancak bundan sonra dokunuruz."
           - title: "Kurulum"
             text: "Ortamı, rolleri ve onayları şirketinizin gerçekte nasıl çalıştığına göre kurarız. Kâğıt üzerindeki şemaya değil, koridordaki gerçeğe bakarız."
           - title: "Veri aktarımı"

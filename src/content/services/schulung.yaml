@@ -12,11 +12,11 @@ translations:
     status: "published"
     slug: "schulung"
     title: "Schulung"
-    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
+    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratorinnen und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
     body: |
       Wir schulen Ihr Team online oder vor Ort. Keine Schulung dauert länger als zwei Stunden, und geübt wird an Ihren eigenen Daten statt an Lehrbuchfällen.
 
-      Administratoren lernen, Rollen, Freigaben und Berichte zu pflegen. Führungskräfte lernen, einen Antrag in Sekunden zu prüfen und zu entscheiden – auch zwischen zwei Terminen auf dem Smartphone.
+      Administratorinnen und Administratoren lernen, Rollen, Freigaben und Berichte zu pflegen. Führungskräfte lernen, einen Antrag in Sekunden zu prüfen und zu entscheiden – auch zwischen zwei Terminen auf dem Smartphone.
     sections:
       - id: formate
         layout: iconlist
@@ -30,7 +30,7 @@ translations:
           - title: "Für Führungskräfte"
             icon: check
             text: "Anträge prüfen, Vorschläge des Assistenten lesen, sicher freigeben."
-          - title: "Für Administratoren"
+          - title: "Für Administratorinnen und Administratoren"
             icon: key
             text: "Rollen, Berechtigungen, Freigaben und Berichte pflegen."
           - title: "Online"
@@ -50,7 +50,7 @@ translations:
           - label: "Schulung anfragen"
             to: page:contact
             query: { intent: sales, service_id: schulung }
-          - label: "Alle Dienstleistungen"
+          - label: "Alle Dienstleistungen ansehen"
             to: page:services
 
   en-GB:
@@ -90,7 +90,7 @@ translations:
       - id: start
         layout: cta
         heading: "A team that feels sure of itself"
-        intro: "Tell us how many people in which roles should learn. We will propose a plan that fits into your working day."
+        intro: "Tell us how many people in which roles need training. We will propose a plan that fits into your working day."
         links:
           - label: "Request training"
             to: page:contact
@@ -111,7 +111,7 @@ translations:
       - id: formate
         layout: iconlist
         demo: true
-        heading: "Her rol için ayrı biçim"
+        heading: "Her rol için ayrı eğitim"
         intro: "Her grup günlük işinde neye ihtiyaç duyuyorsa onu öğrenir, bir dakika fazlasını değil."
         items:
           - title: "Çalışanlar için"

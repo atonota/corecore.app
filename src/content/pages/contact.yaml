@@ -36,7 +36,7 @@ translations:
         items:
           - id: intent-sales
             title: Vertrieb
-            text: Eine Ansprechperson aus dem Vertrieb meldet sich bei Ihnen. Gemeinsam klären Sie Plan, Umfang und Preis, in verständlichen Worten.
+            text: Eine Ansprechperson aus dem Vertrieb meldet sich bei Ihnen. Gemeinsam klären Sie Tarif, Umfang und Preis, in verständlichen Worten.
           - id: intent-demo
             title: Demo
             text: Wir zeigen Ihnen das Panel in 30 Minuten per Video, an einem Beispiel aus Ihrem Arbeitsalltag. Den Termin wählen Sie.
@@ -45,7 +45,7 @@ translations:
             text: Unser Partnerteam stellt Ihnen die Partnerstufen vor und skizziert die nächsten Schritte.
           - id: intent-supplier
             title: Lieferanten
-            text: Der Einkauf prüft Ihr Angebot und erklärt Ihnen, wie die Aufnahme abläuft.
+            text: Der Einkauf prüft Ihr Angebot und erklärt Ihnen, wie die Aufnahme als Lieferant abläuft.
           - id: intent-media
             title: Presse und Medien
             text: Die Pressestelle beantwortet Ihre Fragen und stellt Bildmaterial bereit.
@@ -77,7 +77,7 @@ translations:
             text: info@example.com
           - title: Phone
             icon: phone
-            text: +49 30 1234567, working days from 9:00 to 18:00
+            text: +49 30 1234567, on working days, 9am to 6pm
           - title: Address
             icon: building
             text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
@@ -88,7 +88,7 @@ translations:
         items:
           - id: intent-sales
             title: Sales
-            text: A contact from our sales team gets in touch. Together you settle plan, scope and price, in plain language.
+            text: Someone from our sales team will get in touch. Together you agree the plan, scope and price, in plain language.
           - id: intent-demo
             title: Demo
             text: We show you the panel in a 30-minute video call, using an example from your own working day. You pick the time.

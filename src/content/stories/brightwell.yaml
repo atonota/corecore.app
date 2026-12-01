@@ -44,7 +44,7 @@ translations:
           - text: "Bei jeder Prüfung kann ich zeigen, wer was wann freigegeben hat. Wir nutzen KI, ohne die Kontrolle abzugeben."
             title: "R. Ashdown"
             image: portrait-ashdown
-            role: "Datenschutzbeauftragte, Brightwell Analytics Ltd."
+            role: "Datenschutzbeauftragte, Brightwell Analytics Ltd. (Demo)"
   en-GB:
     status: "published"
     slug: "brightwell-analytics"
@@ -77,7 +77,7 @@ translations:
           - text: "At every audit I can show who approved what, and when. We use AI without giving up control."
             title: "R. Ashdown"
             image: portrait-ashdown
-            role: "Data Protection Officer, Brightwell Analytics Ltd."
+            role: "Data Protection Officer, Brightwell Analytics Ltd (Demo)"
   tr-TR:
     status: "published"
     slug: "brightwell-analytics"
@@ -110,4 +110,4 @@ translations:
           - text: "Her denetimde kimin neyi ne zaman onayladığını gösterebiliyorum. AI kullanıyoruz ama kontrolü hiçbir an elden bırakmıyoruz."
             title: "R. Ashdown"
             image: portrait-ashdown
-            role: "Veri koruma sorumlusu, Brightwell Analytics Ltd."
+            role: "Veri koruma sorumlusu, Brightwell Analytics Ltd. (Demo)"

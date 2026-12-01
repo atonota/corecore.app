@@ -6,16 +6,16 @@ translations:
   de-DE:
     status: published
     title: "Support: Antworten für heute, Wege für morgen"
-    summary: Wo Sie heute schon Antworten finden und welche Support-Wege für {{PRODUCT_NAME}} geplant sind, sobald das Produkt startet.
+    summary: Wo Sie heute schon Antworten finden und welche Support-Wege wir für den Start von {{PRODUCT_NAME}} planen.
     body: |
-      Ob Konto, Abrechnung oder Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
+      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Support-Anfrage senden
-        intro: Wir antworten werktags von 9 bis 18 Uhr. Kunden im Plan Kurumsal erhalten innerhalb von vier Stunden eine Antwort.
+        intro: Wir antworten werktags von 9 bis 18 Uhr. Im Tarif Kurumsal ist nach dem Start eine Antwort innerhalb von vier Stunden vorgesehen.
       - id: wege
         layout: cards
         heading: Wege, die heute offen sind
@@ -35,7 +35,7 @@ translations:
           - title: Support im Panel
             icon: support
             status: planned
-            text: Nach dem Start eröffnen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Plan.
+            text: Nach dem Start stellen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Plan.
       - id: kanaele
         layout: iconlist
         demo: true
@@ -79,7 +79,7 @@ translations:
         items:
           - title: Kann ich {{PRODUCT_NAME}} schon nutzen?
             text: |
-              Noch nicht. Das Produkt ist noch nicht verfügbar, es wird gerade entwickelt.
+              Noch nicht. Wir entwickeln das Produkt gerade.
 
               Ein Starttermin ist nicht angekündigt. Den Fortschritt verfolgen Sie in der [Roadmap]({{ROADMAP_URL}}).
           - title: Wo werden unsere Daten gespeichert?
@@ -95,7 +95,7 @@ translations:
               Den Anfang macht [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen. CRM und Webshop sind für eine spätere Phase geplant.
           - title: Wie wird der KI-Assistent kontrolliert?
             text: |
-              Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person frei, und der Server prüft diese Freigabe.
+              Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei, und der Server prüft diese Freigabe.
 
               Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr, und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
           - title: Was kosten die Pläne?
@@ -111,7 +111,7 @@ translations:
               Nach der Kündigung wird Ihre Umgebung archiviert. Nach 30 Tagen werden die Sicherungen gelöscht.
           - title: Was ist {{IDENTITY_NAME}}?
             text: |
-              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} wird außerdem als eigenständiges Produkt angeboten.
+              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} soll außerdem als eigenständiges Produkt angeboten werden.
           - title: Kann ich meine eigene Domain nutzen?
             text: |
               Das ist geplant. Zunächst erhält Ihre Umgebung eine Adresse unter der Domain der Plattform. Später verbinden Sie Ihre eigene Domain über einen DNS-Eintrag.
@@ -123,14 +123,14 @@ translations:
     title: "Support: answers for today, channels for tomorrow"
     summary: Where you can find answers today, and which support channels are planned for {{PRODUCT_NAME}} once the product launches.
     body: |
-      Account, billing or technology: our support team will help. Write to us using the form. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
+      Account, billing or technology: once the product launches, our support team will help. Write to us using the form. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Send a support request
-        intro: We answer on working days from 9:00 to 18:00. Customers on the Kurumsal plan receive a reply within four hours.
+        intro: We answer on working days from 9:00 to 18:00. Once the product launches, customers on the Kurumsal plan will receive a reply within four hours.
       - id: wege
         layout: cards
         heading: Channels open today
@@ -215,7 +215,7 @@ translations:
               The assistant works with your permissions, never more, and logs every action. Read more in the [guide to approvals](resource:ai-approval).
           - title: What do the plans cost?
             text: |
-              Prices have not been announced yet. The plans are called Başlangıç, Büyüme and Kurumsal, and there is also a trial. Details are on the [platform plans](product:platform#preise).
+              Prices have not been announced yet. The plans are called Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise), and there is also a trial. Details are on the [platform plans](product:platform#preise) page.
           - title: Is there a trial?
             text: |
               Yes. According to the project documents, the trial lasts 14 days. After that you choose a paid plan.
@@ -235,17 +235,17 @@ translations:
               The [roadmap]({{ROADMAP_URL}}) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
   tr-TR:
     status: published
-    title: "Destek: Bugünün yanıtları, yarının yolları"
-    summary: Bugün yanıtları nerede bulabileceğinizi ve ürün yayına girdiğinde {{PRODUCT_NAME}} için hangi destek yollarının planlandığını burada bulacaksınız.
+    title: "Destek: bugünün yanıtları, yarının yolları"
+    summary: Bugün yanıtları nerede bulabileceğinizi ve ürün yayına girdiğinde {{PRODUCT_NAME}} için hangi destek yollarının planlandığını bu sayfada okuyabilirsiniz.
     body: |
-      Sorunuz ister hesapla, ister faturayla, ister teknik bir konuyla ilgili olsun, destek ekibimiz size yardımcı olur. Bize formdan yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
+      Sorunuz ister teknik bir konuyla, ister bu siteyle ilgili olsun, ekibimiz size yardımcı olur. Bize formdan yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Destek talebi gönderin
-        intro: Hafta içi 09.00 ile 18.00 arasında yanıt veririz. Kurumsal plandaki müşterilerimiz dört saat içinde yanıt alır.
+        intro: Hafta içi 09.00 ile 18.00 arasında yanıt veririz. Kurumsal plandaki müşterilerin dört saat içinde yanıt alması planlanıyor.
       - id: wege
         layout: cards
         heading: Bugün açık olan yollar
@@ -254,7 +254,7 @@ translations:
             icon: open
             text: Teknik sorularınızı GitHub'da herkese açık olarak sorabilirsiniz. Koddaki her değişikliği de orada satır satır izlersiniz.
             link:
-              label: GitHub kuruluşuna gidin
+              label: GitHub sayfamıza gidin
               href: "{{GITHUB_ORG_URL}}"
           - title: Bu sitedeki hatalar
             icon: log
@@ -302,7 +302,7 @@ translations:
           - [İlk yanıt, 2 iş günü, 1 iş günü, 4 saat]
           - [Telefonla destek, "no", "partial", "yes"]
           - [Sabit muhatap, "no", "no", "yes"]
-          - [Eşlik edilen güncellemeler, "no", "partial", "yes"]
+          - [Rehberli güncellemeler, "no", "partial", "yes"]
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
@@ -319,7 +319,7 @@ translations:
               Her şirketin verisi kendi veritabanında durur.
           - title: "{{PRODUCT_NAME}} açık kaynak mı?"
             text: |
-              Evet. Kendi kodumuz MIT lisansıyla yayımlanır. Üzerine kurulduğumuz yazılımların kendi lisansları vardır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
+              Evet. Kendi kodumuz MIT lisansıyla yayımlanır. Ürünümüzün üzerine kurulduğu yazılımların kendi lisansları vardır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
           - title: Hangi uygulamalar olacak?
             text: |
               İlk adımı insan kaynakları için geliştirilen [{{FIRST_APP_NAME}}](product:hrms-tr) uygulaması atıyor. CRM ve Webshop sonraki bir aşama için planlandı.
@@ -341,7 +341,7 @@ translations:
               Ayrıldığınızda siteniz arşivlenir. Yedekler 30 gün sonra silinir.
           - title: "{{IDENTITY_NAME}} nedir?"
             text: |
-              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. {{PRODUCT_NAME}} platformundaki bütün uygulamalara {{IDENTITY_NAME}} ile giriş yaparsınız. {{IDENTITY_NAME}} ayrıca bağımsız bir ürün olarak da sunulacak.
+              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. {{PRODUCT_NAME}} platformundaki bütün uygulamalara {{IDENTITY_NAME}} ile giriş yaparsınız. {{IDENTITY_NAME}} bağımsız bir ürün olarak da sunulacak.
           - title: Kendi alan adımı kullanabilir miyim?
             text: |
               Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Daha sonra bir DNS kaydıyla kendi alan adınızı bağlayabilirsiniz.

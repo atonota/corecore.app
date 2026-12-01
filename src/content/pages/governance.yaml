@@ -9,7 +9,7 @@ translations:
     title: Unternehmensführung
     summary: Wer bei der Musterfirma GmbH entscheidet, wer kontrolliert und welche Regeln für alle gelten, vom Beirat bis zum neuesten Teammitglied.
     body: |
-      Vertrauen entsteht dort, wo Zuständigkeiten klar sind und Regeln offen liegen. Hier sehen Sie, wer entscheidet, wer kontrolliert und welche Richtlinien gelten.
+      Vertrauen entsteht dort, wo Zuständigkeiten klar sind und Regeln offenliegen. Hier sehen Sie, wer entscheidet, wer kontrolliert und welche Richtlinien gelten.
     sections:
       - id: gremien
         layout: team
@@ -37,8 +37,8 @@ translations:
           Mit der Beteiligung von {{INVESTOR_NAME}} ist der Beirat gewachsen, nicht aber sein Auftrag. Selin Arıkan, Managing Partner der Holding, berät dort gemeinsam mit zwei unabhängigen Mitgliedern. Den Vorsitz führt weiterhin Dr. Jonas Feld.
 
           - **Berichte:** Monatlich erhält der Beirat einen kurzen Kennzahlenbericht, vierteljährlich einen ausführlichen Bericht zu Produkt, Finanzen und Risiken.
-          - **Informationsrechte:** Die Holding sieht Jahresabschluss, Budget, Planung und alle Prüfberichte zur Sicherheit.
-          - **Grenzen:** Lizenz, Roadmap und technische Entscheidungen bleiben beim Team. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
+          - **Informationsrechte:** Die Holding erhält Einsicht in Jahresabschluss, Budget, Planung und alle Prüfberichte zur Sicherheit.
+          - **Grenzen:** Lizenz, Roadmap und technische Entscheidungen bleiben bei uns. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
 
           Die ganze Geschichte der Beteiligung erzählt die Seite [Investor Relations](page:investors).
         links:
@@ -76,7 +76,7 @@ translations:
             role: Managing Director
           - title: Emre Kaya
             image: portrait-kaya
-            role: Managing Director, Technology
+            role: Chief Technology Officer
           - title: Dr Jonas Feld
             image: portrait-feld
             role: Chair of the Advisory Board
@@ -90,10 +90,10 @@ translations:
         demo: true
         heading: The {{INVESTOR_NAME}} seat on the advisory board
         intro: |
-          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding, advises alongside two independent members. Dr Jonas Feld remains chair.
+          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding company, advises alongside two independent members. Dr Jonas Feld remains chair.
 
           - **Reports:** each month the board receives a short set of key figures, and each quarter a full report on product, finances and risks.
-          - **Information rights:** the holding sees the annual accounts, budget, plans and every security audit report.
+          - **Information rights:** the holding company sees the annual accounts, budget, plans and every security audit report.
           - **Limits:** licence, roadmap and technical decisions stay with the team. Only a few questions named in the contract need the board's consent.
 
           The full story of the investment is told on the [investor relations](page:investors) page.
@@ -112,7 +112,7 @@ translations:
             text: We accept no gifts worth more than €50. Anyone who sees a conflict of interest declares it before making a decision.
           - title: Whistleblower protection
             icon: privacy
-            text: Anyone who notices wrongdoing can report it in confidence and, if they wish, anonymously. Nobody suffers a disadvantage for raising a concern in good faith.
+            text: Anyone who notices wrongdoing can report it in confidence and, if they wish, anonymously. Nobody is penalised for raising a concern in good faith.
             link:
               label: Go to the speak-up page
               to: page:speak_up
@@ -154,7 +154,7 @@ translations:
 
           Yatırımın bütün hikâyesini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
         links:
-          - label: Yatırımcı ilişkilerine gidin
+          - label: Yatırımcı ilişkileri sayfasına gidin
             to: page:investors
       - id: richtlinien
         layout: cards

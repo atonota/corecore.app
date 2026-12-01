@@ -40,7 +40,7 @@ translations:
     status: "published"
     slug: "leave-with-approval"
     title: "Leave with approval"
-    summary: "Leave requests that no longer vanish into inboxes and in-trays, but are approved cleanly and logged."
+    summary: "Leave requests that no longer vanish into inboxes and in-trays, but are approved properly and logged."
     metric:
       value: "-70%"
       label: "Handling time per leave request"
