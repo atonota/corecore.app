@@ -116,8 +116,8 @@ test.describe('focus mode', () => {
     test.skip(browserName !== 'chromium', 'forced-colors emulation is available in Chromium only');
     await page.emulateMedia({ forcedColors: 'active' });
     await open(page, 'de');
-    // Before Tab: a focused control has no outline.
-    await page.locator('#theme-button').focus();
+    // Before Tab: a focused control has no outline. The logo link is visible at every width.
+    await page.locator('.brand').focus();
     const before = await focusStyle(page);
     expect(before!.outlineStyle === 'none' || before!.outlineWidth === 0).toBe(true);
     await page.keyboard.press('Tab');
