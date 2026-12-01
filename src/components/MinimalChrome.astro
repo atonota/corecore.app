@@ -12,7 +12,7 @@ interface Props {
 const { part } = Astro.props;
 const model = await getModel();
 const homes = LOCALES.map((l) => ({ ...l, route: model.get('page:home', l.code)! }));
-const label = LOCALES.map((l) => t(l.code, 'header.language')).join(' · ');
+const label = LOCALES.map((l) => t(l.code, 'header.language')).join(', ');
 const year = new Date().getUTCFullYear();
 ---
 
