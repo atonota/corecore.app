@@ -97,7 +97,7 @@ translations:
           - title: "Can the AI act on its own in the CRM?"
             text: "No. The platform's ground rule applies here too: the assistant proposes, a signed-in person approves, and every action goes into the log."
           - title: "Can I have a say now?"
-            text: "Gladly. Requirements and the roadmap are public, and we welcome your ideas for a CRM through the contact form."
+            text: "Yes, please do. Requirements and the roadmap are public, and we welcome your ideas for a CRM through the contact form."
       - id: start
         layout: cta
         heading: "A CRM shaped around your sales team"
@@ -155,7 +155,7 @@ translations:
         heading: "Satış ekibinize göre biçimlenen bir CRM"
         intro: "Satış ekibinizin bugün nasıl çalıştığını ve fırsatların nerede elden kaçtığını anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
         links:
-          - label: "İsteklerinizi iletin"
+          - label: "İsteklerimi ilet"
             to: page:contact
             query: { intent: general, product_id: crm }
           - label: "Bütün ürünler"

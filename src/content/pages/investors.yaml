@@ -92,6 +92,21 @@ translations:
           - title: Sicherheit und Nachweise
             icon: shield
             text: "**10 %** finanzieren unabhängige Prüfungen, Penetrationstests und die Vorbereitung auf Zertifizierungen. Vertrauen soll man nachlesen können."
+      - id: zeile-fuer-zeile
+        layout: band
+        align: split
+        image: office-london
+        heading: "Prüfen Sie uns, Zeile für Zeile"
+        intro: "Gute Beteiligungen halten einer genauen Prüfung stand. Unser Code, unsere Anforderungen und unsere Roadmap liegen offen. Für alles Weitere stehen wir Ihnen persönlich Rede und Antwort."
+        items:
+          - value: "MIT"
+            title: "Lizenz unseres eigenen Codes, öffentlich einsehbar"
+        links:
+          - label: "Gespräch anfragen"
+            to: page:contact
+            query: { intent: general }
+          - label: "Trust Center besuchen"
+            to: page:trust
       - id: beziehung
         layout: cards
         heading: Drei Namen, ein Bogen
@@ -290,6 +305,21 @@ translations:
           - title: Security and evidence
             icon: shield
             text: "**10%** pays for independent audits, penetration tests and preparation for certification. Trust should be something you can read up on."
+      - id: zeile-fuer-zeile
+        layout: band
+        align: split
+        image: office-london
+        heading: "Examine us, line by line"
+        intro: "Sound investments withstand close scrutiny. Our code, our requirements and our roadmap are open to all. For everything else, we will answer your questions in person."
+        items:
+          - value: "MIT"
+            title: "licence for our own code, open to inspection"
+        links:
+          - label: "Request a conversation"
+            to: page:contact
+            query: { intent: general }
+          - label: "Visit the trust centre"
+            to: page:trust
       - id: beziehung
         layout: cards
         heading: Three names, one arch
@@ -410,7 +440,7 @@ translations:
 
       [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi bu soruyu sormakla yetinmedi, cevabını finanse etmeye karar verdi. Holding, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} ürününe yatırım yaptı. Aynı turda, insanların {{PRODUCT_NAME}} platformuna giriş yaptığı, Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de ortak oldu.
 
-      Müşteriler açısından bunun anlamı açık: Açık temelin arkasında çeyrek dönemleri değil, yılları düşünen bir sermaye duruyor. Bu sayfada {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını, paranın nereye gittiğini ve denetimle güvenin nasıl düzenlendiğini bulacaksınız.
+      Müşteriler için bunun anlamı net: Açık temelin arkasında çeyrek dönemleri değil, yılları düşünen bir sermaye duruyor. Bu sayfada {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını, paranın nereye gittiğini ve denetimle güvenin nasıl düzenlendiğini bulacaksınız.
     sections:
       - id: kennzahlen
         layout: stats
@@ -429,7 +459,7 @@ translations:
         layout: bento
         demo: true
         heading: "{{INVESTOR_NAME}} kimdir?"
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), açık ve Avrupa odaklı yazılım temelleri kuran ve bu temellere yatırım yapan bir holdingdir. Manşetlere değil, öze yatırım yapar: okunabilen kod, kalıcı ekipler ve on yıl sonra da yük taşıyabilecek ürünler."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), açık ve Avrupa odaklı yazılım temelleri kuran ve bu temellere yatırım yapan bir holdingdir. Manşetlerin değil, özün peşindedir: okunabilen kod, kalıcı ekipler ve on yıl sonra da yük taşıyabilecek ürünler."
         items:
           - title: Uzun soluklu bir holding
             icon: building
@@ -488,16 +518,31 @@ translations:
           - title: Güvenlik ve kanıt
             icon: shield
             text: "**%10** bağımsız denetimleri, sızma testlerini ve sertifikalara hazırlığı finanse ediyor. Güvenin okunup doğrulanabilir olması gerekir."
+      - id: zeile-fuer-zeile
+        layout: band
+        align: split
+        image: office-london
+        heading: "Bizi satır satır inceleyin"
+        intro: "İyi bir ortaklık yakından incelemeye dayanır. Kodumuz, gereksinimlerimiz ve yol haritamız herkese açık. Geri kalan her soruyu da yüz yüze yanıtlamaya hazırız."
+        items:
+          - value: "MIT"
+            title: "Kendi kodumuzun lisansı, herkesin incelemesine açık"
+        links:
+          - label: "Görüşme iste"
+            to: page:contact
+            query: { intent: general }
+          - label: "Güven merkezini aç"
+            to: page:trust
       - id: beziehung
         layout: cards
-        heading: Üç ad, tek kemer
+        heading: Üç ad, tek çatı
         intro: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} arasındaki bağ üç cümleyle anlatılabilir. Her cümlenin ardında bilinçli bir karar yatıyor."
         items:
           - title: "{{INVESTOR_NAME}}"
             icon: building
             text: Holding, iki ürünün de ortağıdır. Finanse eder, yol gösterir ve iki yolun aynı yere çıkmasını gözetir.
             link:
-              label: "{{INVESTOR_NAME}} sitesine gidin"
+              label: "{{INVESTOR_NAME}} sitesine git"
               href: "{{INVESTOR_URL}}"
           - title: "{{PRODUCT_NAME}}"
             icon: layers
@@ -509,13 +554,13 @@ translations:
             icon: key
             text: Projenin Keycloak tabanlı giriş ürünüdür. Frappe tarafı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır.
             link:
-              label: "{{IDENTITY_NAME}} sitesine gidin"
+              label: "{{IDENTITY_NAME}} sitesine git"
               href: "{{IDENTITY_SITE_URL}}"
       - id: zeitleiste
         layout: timeline
         demo: true
         heading: Yatırıma giden yol
-        intro: İlk sohbetten ilk rapora uzanan duraklar. Bu ortaklık bir gecede kurulmadı.
+        intro: İlk görüşmeten ilk rapora uzanan duraklar. Bu ortaklık bir gecede kurulmadı.
         items:
           - date: "2026-07-09"
             title: İlk sohbet
@@ -530,7 +575,7 @@ translations:
             title: Kapanış ve duyuru
             text: Sermaye hesaba geçti ve yatırım kamuoyuna duyuruldu.
             link:
-              label: Haberi okuyun
+              label: Haberi oku
               to: news_item:news-investor
           - date: "2026-12-10"
             title: Genişleyen danışma kurulunun ilk toplantısı
@@ -596,5 +641,5 @@ translations:
             to: page:contact
             query:
               intent: general
-          - label: "{{INVESTOR_NAME}} holdingini tanıyın"
+          - label: "{{INVESTOR_NAME}} holdingine göz at"
             href: "{{INVESTOR_URL}}"

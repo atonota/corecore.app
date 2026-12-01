@@ -168,7 +168,7 @@
   "detail.published": "{date} tarihinde yayımlandı",
   "detail.modified": "{date} tarihinde güncellendi",
   "detail.author": "{product} ekibi hazırladı",
-  "card.more": "Ayrıntıları oku",
+  "card.more": "Ayrıntıları okuyunı oku",
   "card.read": "Devamını oku",
   "card.featured": "Öne çıkan",
   "news.latest": "Son haber",
@@ -213,12 +213,14 @@
   "consent.always_on": "Her zaman açık",
   "combo.hint": "Lütfen seçin",
   "moved.title": "Bu sayfa taşındı",
-  "moved.text": "„{page}“ sayfasının adresi değişti.",
+  "moved.text": "“{page}” sayfasının adresi değişti.",
   "moved.link": "Yeni sayfaya git",
   "jobs.level": "Seviye",
   "level.junior": "Junior",
   "level.mid": "Mid-Level",
   "level.senior": "Kıdemli",
   "level.lead": "Lead",
-  "filter.level": "Seviyeye göre süz"
+  "filter.level": "Seviyeye göre süz",
+  "toc.title": "Bu sayfada",
+  "toc.aside": "İçindekiler ve sonraki adım"
 }

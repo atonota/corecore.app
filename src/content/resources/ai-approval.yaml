@@ -58,7 +58,7 @@ translations:
     title: "AI önerir, siz karar verirsiniz: Onay adım adım nasıl işler?"
     summary: "{{PRODUCT_NAME}} platformunun AI asistanı öneride bulunabilir, ama kendi başına tek bir kaydı bile değiştiremez. Bir isteğin nasıl denetlenmiş bir öneriye dönüştüğünü, son sözü kimin söylediğini ve kayıtta neyin kaldığını anlatıyoruz."
     body: |
-      Veriyi kendi başına değiştirebilen bir AI asistanı, işe yeni başlamış bir stajyere binanın ana anahtarını vermek gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler.
+      Veriyi kendi başına değiştirebilen bir AI asistanı, binanın ana anahtarı eline verilmiş, işe yeni başlamış bir stajyer gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler.
 
       ### Dört adımda onay
       1. Asistandan bir iş istersiniz.

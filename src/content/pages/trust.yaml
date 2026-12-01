@@ -89,7 +89,7 @@ translations:
           - title: KVKK-Programm
             icon: privacy
             status: progress
-            text: Mit jedem Kunden schließen wir einen Vertrag zur Datenverarbeitung. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
+            text: Mit jedem Kunden schließen wir künftig einen Vertrag zur Auftragsverarbeitung. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
           - title: Speicherort der Daten
             icon: server
             status: progress
@@ -110,6 +110,16 @@ translations:
             icon: trash
             status: progress
             text: Wenn Sie gehen, wird Ihre Umgebung zuerst archiviert. Nach Ablauf der vertraglichen Frist – laut Projektentscheidung 30 Tage – werden die Sicherungen gelöscht. Eine signierte Bestätigung belegt die Löschung.
+      - id: datenschutzfragen
+        layout: band
+        align: center
+        image: guide-data
+        heading: "Ihre Datenschutzfragen verdienen genaue Antworten"
+        intro: "Ihre Datenschutzbeauftragten wollen es schwarz auf weiß? Gut so. Schicken Sie uns ihre Fragen, und wir antworten mit Verträgen, Verzeichnissen und dem ehrlichen Stand jeder Maßnahme."
+        links:
+          - label: "Frage zum Datenschutz stellen"
+            to: page:contact
+            query: { intent: general }
       - id: kontinuitaet
         layout: cards
         heading: Betrieb und Support
@@ -126,7 +136,7 @@ translations:
           - title: Support-Stufen
             icon: support
             status: planned
-            text: Wie schnell Sie eine Antwort erhalten, richtet sich nach Ihrem Plan. Arbeitszeiten und Feiertage in der Türkei werden dabei berücksichtigt.
+            text: Wie schnell Sie eine Antwort erhalten, richtet sich nach Ihrem Tarif. Arbeitszeiten und Feiertage in der Türkei werden dabei berücksichtigt.
           - title: Support-Zugang nur mit Zustimmung
             icon: key
             status: planned
@@ -143,7 +153,7 @@ translations:
           - title: Sichere Kontoverknüpfung
             icon: link
             status: progress
-            text: Eine übereinstimmende E-Mail-Adresse allein reicht nie aus, um ein externes Konto zu verknüpfen. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut seine Identität.
+            text: Eine übereinstimmende E-Mail-Adresse allein reicht nie aus, um ein externes Konto zu verknüpfen. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut die eigene Identität.
           - title: Getrennte Ressourcen
             icon: database
             status: planned
@@ -248,7 +258,7 @@ translations:
           - title: Permissions on the server
             icon: people
             status: ready
-            text: Each person sees only the records they are entitled to see . The server decides, not the screen. Hiding a button does not count as a permission.
+            text: Each person sees only the records they are entitled to see. The server decides, not the screen. Hiding a button does not count as a permission.
           - title: Sessions with limits
             icon: log
             status: progress
@@ -303,6 +313,16 @@ translations:
             icon: trash
             status: progress
             text: If you leave, your site is archived first. Once the contractual period ends – 30 days, under the project decision – the backups are deleted. A signed confirmation proves the deletion.
+      - id: datenschutzfragen
+        layout: band
+        align: center
+        image: guide-data
+        heading: "Your data protection questions deserve precise answers"
+        intro: "Your data protection officer wants it in black and white? Quite right. Send us their questions, and we will reply with contracts, records and the honest status of every measure."
+        links:
+          - label: "Ask about data protection"
+            to: page:contact
+            query: { intent: general }
       - id: kontinuitaet
         layout: cards
         heading: Service continuity and support
@@ -315,7 +335,7 @@ translations:
           - title: Tested restores
             icon: layers
             status: progress
-            text: A backup is only as good as its restore. That is why we test restoring from a backup regularly.
+            text: A backup is only as good as its restore. That is why we test our restores regularly.
           - title: Support levels
             icon: support
             status: planned
@@ -398,7 +418,7 @@ translations:
     sections:
       - id: stand
         layout: legend
-        heading: Durum etiketleri nasıl okunur?
+        heading: Durum etiketlerini nasıl okurum?
       - id: lage
         layout: statusboard
         demo: true
@@ -453,7 +473,7 @@ translations:
           - title: Denetim kayıtları
             icon: log
             status: progress
-            text: Kayıtlarda yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanacak.
+            text: Verilerde yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçecek. Etkinlik ve erişim kayıtları 365 gün saklanacak.
           - title: Deneme ortamları
             icon: server
             status: progress
@@ -461,11 +481,11 @@ translations:
       - id: schwachstellen
         layout: links
         heading: Güvenlik açığı bildirin
-        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın gizli bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
+        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın özel bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
         links:
-          - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildirin"
+          - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildir"
             href: "{{SECURITY_REPORT_URL}}"
-          - label: "{{IDENTITY_NAME}} ürünündeki bir açığı bildirin"
+          - label: "{{IDENTITY_NAME}} ürünündeki bir açığı bildir"
             href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
@@ -496,6 +516,16 @@ translations:
             icon: trash
             status: progress
             text: Ayrılmaya karar verirseniz siteniz önce arşivlenir. Sözleşmedeki süre dolunca yedekler silinir. Proje kararına göre bu süre 30 gündür. İmzalı bir onay belgesi silme işlemini kanıtlar.
+      - id: datenschutzfragen
+        layout: band
+        align: center
+        image: guide-data
+        heading: "Veri koruma sorularınız net yanıtları hak ediyor"
+        intro: "Veri koruma sorumlunuz her şeyi yazılı görmek mi istiyor? Çok haklı. Sorularını bize iletin. Sözleşmeler, kayıtlar ve her önlemin dürüst durumuyla yanıt verelim."
+        links:
+          - label: "Veri koruma hakkında soru gönder"
+            to: page:contact
+            query: { intent: general }
       - id: kontinuitaet
         layout: cards
         heading: Hizmet sürekliliği ve destek
@@ -569,16 +599,16 @@ translations:
         heading: Veri işleme ve alt veri işleyenler
         intro: Veri işleme sözleşmesini ve alt veri işleyenlerin güncel listesini burada, yazılı olarak bulabilirsiniz.
         links:
-          - label: Veri işleme sözleşmesini okuyun
+          - label: Veri işleme sözleşmesini oku
             to: page:data_processing
-          - label: Alt veri işleyenleri görün
+          - label: Alt veri işleyenleri gör
             to: page:subprocessors
       - id: website
         layout: prose
         heading: Bu web sitesi
         intro: Bu site çerez kullanmaz. Ziyaretçileri izlemez, kişisel veri toplamaz. Site, GitHub Pages üzerinden yayımlanır.
         links:
-          - label: Gizlilik bildirimini okuyun
+          - label: Gizlilik bildirimini oku
             to: page:privacy
-          - label: Bütün gereksinimleri görün
+          - label: Bütün gereksinimleri gör
             href: "{{REQUIREMENTS_URL}}"

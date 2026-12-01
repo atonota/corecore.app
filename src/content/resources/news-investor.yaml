@@ -28,7 +28,7 @@ translations:
       - **Sicherheit und Nachweise (10 %):** unabhängige Prüfungen, Penetrationstests und die Vorbereitung auf Zertifizierungen.
 
       ### Stimmen
-      „Wir hätten schneller wachsen können, mit ungeduldigerem Geld. Wir wollten aber Partner, die verstehen, warum wir zuerst die Tests schreiben und dann den Code“, sagt Lena Brandt, Geschäftsführerin von {{PRODUCT_NAME}}. „Mit {{INVESTOR_NAME}} haben wir Kapital gefunden, das den gleichen langen Atem hat wie unser Fundament.“
+      „Wir hätten schneller wachsen können, mit ungeduldigerem Geld. Wir wollten aber Partner, die verstehen, warum wir zuerst die Tests schreiben und dann den Code“, sagt Lena Brandt, Geschäftsführerin von {{PRODUCT_NAME}}. „Mit {{INVESTOR_NAME}} haben wir Kapital gefunden, das denselben langen Atem mitbringt, den unser Fundament braucht.“
 
       „Wir haben nicht nach dem lautesten Pitch gesucht, sondern nach Code, der auch in zehn Jahren noch lesbar ist“, sagt Selin Arıkan, Managing Partner bei {{INVESTOR_NAME}}. „Bei {{PRODUCT_NAME}} und {{IDENTITY_NAME}} haben wir ihn gefunden, und dazu ein Team, das lieber erklärt als verspricht.“
 
@@ -68,10 +68,10 @@ translations:
     title: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu"
     summary: "{{INVESTOR_NAME}} holdingi {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine yatırım yaptı. Sermaye ürünü, ekibi ve üç pazara açılan yolu güçlendiriyor."
     body: |
-      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu {{PRODUCT_NAME}} şirketine ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon €. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
+      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu {{PRODUCT_NAME}} şirketine ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon avro. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
 
       ### Başlangıç noktası
-      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde durur, kurallar küçük puntolu satırlarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
+      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde tutulur, kurallar küçük puntolu satırlarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
 
       ### Sermaye nereye akıyor?
       - **Ürün (%45):** Platform çekirdeği, panel, AI önerilerinin onayı ve ilk uygulama {{FIRST_APP_NAME}}. Sırayı yol haritasındaki bağımlılıklar belirliyor.

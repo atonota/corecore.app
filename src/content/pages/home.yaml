@@ -33,7 +33,7 @@ translations:
           - title: KI, die um Erlaubnis fragt
             icon: assistant
             status: progress
-            text: Der Assistent bereitet vor, ordnet und schlägt vor. Ausgeführt wird erst, wenn eine Person zustimmt, und jede Aktion landet im Prüfprotokoll.
+            text: Der Assistent bereitet vor, ordnet und macht Vorschläge. Ausgeführt wird erst, wenn eine Person zustimmt, und jede Aktion landet im Prüfprotokoll.
           - title: Zuerst für das Smartphone
             icon: phone
             status: progress
@@ -69,6 +69,18 @@ translations:
         layout: products
         heading: Produkte
         intro: Den Anfang macht {{FIRST_APP_NAME}}, die Anwendung für das Personalwesen. Sie läuft auf der {{PRODUCT_NAME}}-Plattform, und weitere Anwendungen sind auf derselben Grundlage geplant.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "Ein Panel, in dem Ihr Arbeitstag Platz hat"
+        intro: "Stellen Sie sich einen Montagmorgen ohne fünf Anmeldungen vor: Urlaubsanträge, Kundenakten und Bestellungen öffnen sich am selben Ort. Wir zeigen Ihnen, wie weit dieses Bild heute schon trägt."
+        links:
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Plattform entdecken"
+            to: product:platform
       - id: ablauf
         layout: steps
         heading: So soll es funktionieren
@@ -77,7 +89,7 @@ translations:
           - title: Ihr Unternehmen erhält einen eigenen Bereich
             text: Jedes Unternehmen bekommt eine eigene Umgebung mit eigener Datenbank. Ihre Daten bleiben unter sich und vermischen sich nie mit denen anderer Firmen.
           - title: Ihr Team meldet sich sicher an
-            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein einziges Konto öffnet jede Anwendung, und eine zweite Anmeldung, die man vergessen könnte, gibt es nicht mehr.
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein einziges Konto öffnet jede Anwendung, und ein zweites Passwort, das man vergessen könnte, gibt es nicht mehr.
           - title: Sie schalten Ihre Anwendungen ein
             text: Den Anfang macht {{FIRST_APP_NAME}}. Rollen und Berechtigungen legen fest, wer was sehen und ändern darf, bis hinunter zum einzelnen Feld.
           - title: Sie arbeiten im Panel, der Assistent arbeitet zu
@@ -152,7 +164,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: Beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe.
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe."
         items:
           - title: Başlangıç (Einstieg)
             price: 19
@@ -203,6 +215,21 @@ translations:
         layout: solutions
         heading: Lösungen
         intro: Diese Anwendungsfälle zeigen, wofür die Produkte gedacht sind – vom Urlaubsantrag in der Lagerhalle bis zur KI-Aktion, die auf eine Freigabe wartet.
+      - id: eigene-daten
+        layout: band
+        align: split
+        image: trust-hero
+        heading: "Ihre Daten wohnen unter einem eigenen Dach"
+        intro: "Jedes Unternehmen erhält eine eigene Datenbank auf Servern von Hetzner, vorgesehen in Deutschland und Finnland. Im Trust Center sehen Sie, wie weit jede einzelne Schutzmaßnahme gediehen ist."
+        items:
+          - value: "1"
+            title: "Datenbank pro Unternehmen, mit niemandem geteilt"
+        links:
+          - label: "Trust Center besuchen"
+            to: page:trust
+          - label: "Mit unserem Team sprechen"
+            to: page:contact
+            query: { intent: general }
       - id: fragen
         layout: faq
         heading: Häufige Fragen
@@ -218,7 +245,7 @@ translations:
           - title: Wie meldet sich mein Team an?
             text: Über {{IDENTITY_NAME}}, das auf Keycloak aufbauende Identitätsprodukt des Projekts. Die Anmeldung folgt dem offenen Standard OIDC, deshalb lässt sich der Anbieter bei Bedarf austauschen.
           - title: Was kostet {{PRODUCT_NAME}}?
-            text: "Es gibt drei Tarife: Başlangıç, Büyüme und Kurumsal, dazu eine kostenlose Testphase. Abgerechnet wird in Euro, und die Sprache der Website ändert keinen Preis. Die Einzelheiten finden Sie unter [Pläne und Preise](product:platform#preise)."
+            text: "Es gibt drei Tarife: Başlangıç, Büyüme und Kurumsal, dazu eine kostenlose Testphase. Abgerechnet wird in Euro, und die Sprache der Website ändert keinen Preis. Die Einzelheiten finden Sie unter [Tarife und Preise](product:platform#preise)."
       - id: ressourcen
         layout: resources
         heading: Leitfäden
@@ -267,7 +294,7 @@ translations:
           - title: Phones first
             icon: phone
             status: progress
-            text: Every screen is designed for the shift lead to use between two rounds of the warehouse. Tablet and desk come afterwards.
+            text: Every screen is designed for the shift lead to use between rounds on the warehouse floor. Tablets and desktop screens come later.
           - title: At home in Türkiye
             icon: local
             status: progress
@@ -299,6 +326,18 @@ translations:
         layout: products
         heading: Products
         intro: First comes {{FIRST_APP_NAME}}, the application for human resources. It runs on the {{PRODUCT_NAME}} platform, and further applications are planned on the same foundation.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "One panel with room for your working day"
+        intro: "Picture a Monday morning without five separate sign-ins: leave requests, customer files and orders all open in the same place. We will show you how much of that picture is already a reality."
+        links:
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Explore the platform"
+            to: product:platform
       - id: ablauf
         layout: steps
         heading: How it is meant to work
@@ -382,7 +421,7 @@ translations:
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: Start with a free 14-day trial, with no credit card and no commitment. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same.
+        intro: "**Provisional prices.** The final price list has not been published yet. Start with a free 14-day trial, with no credit card and no commitment. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same."
         items:
           - title: Başlangıç (Starter)
             price: 19
@@ -433,6 +472,21 @@ translations:
         layout: solutions
         heading: Solutions
         intro: These use cases show what the products are for, from the leave request on the warehouse floor to the AI action that waits for approval.
+      - id: eigene-daten
+        layout: band
+        align: split
+        image: trust-hero
+        heading: "Your data stays under your own roof"
+        intro: "Every company gets its own database on Hetzner servers, planned in Germany and Finland. In the trust centre you can see how far each safeguard has come."
+        items:
+          - value: "1"
+            title: "database per company, shared with no one"
+        links:
+          - label: "Visit the trust centre"
+            to: page:trust
+          - label: "Talk to our team"
+            to: page:contact
+            query: { intent: general }
       - id: fragen
         layout: faq
         heading: Frequently asked questions
@@ -498,7 +552,7 @@ translations:
             icon: phone
             status: progress
             text: Her ekran, iki depo turu arasında telefonuna göz atan vardiya amiri düşünülerek çizilir. Tablet ve masa başı sonra gelir.
-          - title: Türkiye'de kendi evinde
+          - title: Türkiye'nin kurallarıyla
             icon: local
             status: progress
             text: Türk bordro ve izin mevzuatı, Türkçe giriş ekranları, KVKK'ya uygun veri koruma. Yerel kurallar burada yolun başlangıç noktasıdır.
@@ -529,13 +583,25 @@ translations:
         layout: products
         heading: Ürünler
         intro: İlk adımı insan kaynakları için geliştirilen {{FIRST_APP_NAME}} uygulaması atıyor. Bu uygulama {{PRODUCT_NAME}} platformu üzerinde çalışır. Aynı temel üzerinde başka uygulamalar da planlanıyor.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "Bütün iş gününüzü bir araya getiren tek panel"
+        intro: "Beş ayrı girişin olmadığı bir pazartesi sabahı düşünün. İzin talepleri, müşteri dosyaları ve siparişler aynı yerde açılıyor. Bu resmin bugün ne kadarının gerçek olduğunu size açıkça gösterelim."
+        links:
+          - label: "Tanıtım iste"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Platformu incele"
+            to: product:platform
       - id: ablauf
         layout: steps
         heading: Nasıl işleyecek?
         intro: İlk günden telefondaki ilk onaya kadar dört sakin adım var. Bu yolda kimsenin bir sunucuya elini sürmesi gerekmez.
         items:
           - title: Şirketinize ayrı bir alan açılır
-            text: Her şirketin kendi sitesi ve kendi veritabanı olur. Kayıtlarınız kendi yerinde durur, başka bir şirketin verisine asla karışmaz.
+            text: Her şirketin kendi sitesi ve kendi veritabanı olur. Kayıtlarınız size ayrılan yerde durur, başka bir şirketin verisine asla karışmaz.
           - title: Ekibiniz güvenle giriş yapar
             text: Giriş, projenin kimlik ürünü olan {{IDENTITY_NAME}} üzerinden yapılır. Tek bir hesap bütün uygulamaların kapısını açar. Unutulan ikinci parola derdi de geride kalır.
           - title: Uygulamalarınızı açarsınız
@@ -586,7 +652,7 @@ translations:
             status: progress
             text: Türkiye'nin kişisel verileri koruma kanunu ürünü en baştan biçimlendiriyor. Bir KVKK programı da hazırlanıyor.
         links:
-          - label: Güven merkezine gidin
+          - label: Güven merkezine git
             to: page:trust
       - id: stimmen
         layout: quotes
@@ -612,7 +678,7 @@ translations:
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: Ürün açıldığında 14 günlük ücretsiz denemeyle başlayabilirsiniz. Kredi kartı istemiyoruz, sizi hiçbir taahhüde de bağlamıyoruz. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez.
+        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Ürün açıldığında 14 günlük ücretsiz denemeyle başlayabilirsiniz. Kredi kartı istemiyoruz, sizi hiçbir taahhüde de bağlamıyoruz. Bütün fiyatlar avro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez."
         items:
           - title: Başlangıç
             price: 19
@@ -625,7 +691,7 @@ translations:
               - 10 GB dosya alanı
               - E-postayla destek
             link:
-              label: Tanıtım isteyin
+              label: Tanıtım iste
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Büyüme
@@ -640,7 +706,7 @@ translations:
               - 100 GB dosya alanı
               - E-posta ve telefonla destek
             link:
-              label: Tanıtım isteyin
+              label: Tanıtım iste
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Kurumsal
@@ -653,7 +719,7 @@ translations:
               - Rehberli kurulum ve eğitim
               - Veri işleme sözleşmesi
             link:
-              label: Teklif isteyin
+              label: Teklif iste
               to: page:contact
               query: { intent: sales, product_id: platform }
         links:
@@ -663,6 +729,21 @@ translations:
         layout: solutions
         heading: Çözümler
         intro: Depodaki izin talebinden onay bekleyen AI işlemine kadar, bu kullanım örnekleri ürünlerin ne için tasarlandığını gösteriyor.
+      - id: eigene-daten
+        layout: band
+        align: split
+        image: trust-hero
+        heading: "Verileriniz kendi çatınızın altında kalır"
+        intro: "Her şirket, Hetzner sunucularında kendine ait bir veritabanı alır. Sunucular için Almanya ve Finlandiya'yı planlıyoruz. Hangi korumanın ne kadar ilerlediğini güven merkezinde görebilirsiniz."
+        items:
+          - value: "1"
+            title: "şirket başına veritabanı, kimseyle paylaşılmaz"
+        links:
+          - label: "Güven merkezini aç"
+            to: page:trust
+          - label: "Ekibimizle görüşün"
+            to: page:contact
+            query: { intent: general }
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
@@ -688,8 +769,8 @@ translations:
         heading: "{{PRODUCT_NAME}} platformunu kendi iş gününüzde görün"
         intro: Bugün işin nerede takıldığını anlatın. İzin talebinde mi, onayda mı, yoksa beş ayrı programda arama yaparken mi? Panelin buna nasıl yanıt verdiğini gösterelim. Bugün neyin hazır olduğunu da açıkça söyleyelim.
         links:
-          - label: Tanıtım isteyin
+          - label: Tanıtım iste
             to: page:contact
             query: { intent: demo }
-          - label: Ürünlere göz atın
+          - label: Ürünlere göz at
             to: page:products

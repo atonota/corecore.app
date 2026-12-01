@@ -18,7 +18,7 @@ translations:
           - title: SDK
             text: Ein Werkzeugsatz, mit dem Entwicklerinnen und Entwickler eigene Anwendungen bauen. Man stellt ihn sich am besten als gut sortierte Werkstatt vor, nicht als fertiges Möbelstück.
           - title: Wer nutzt es?
-            text: Unser Team und externe Entwicklerinnen und Entwickler arbeiten mit dem Werkzeugsatz. Sie selbst nutzen die Anwendungen, die daraus entstehen.
+            text: Unser Team und externe Entwicklerinnen und Entwickler arbeiten mit dem Werkzeugsatz. Ihr Betrieb nutzt die Anwendungen, die daraus entstehen.
           - title: Warum der Name?
             text: Das englische Wort „core“ bedeutet Kern. Der Name steht für ein solides Fundament, Schicht um Schicht gebaut.
       - id: zahlen
@@ -71,6 +71,18 @@ translations:
           - title: Ein gemeinsamer Kern
             icon: database
             text: Jede Firmenumgebung erhält dieselbe Kernanwendung. Sie trägt Identität, Berechtigungen und Menüs – das Rückgrat, an dem alles Weitere hängt.
+      - id: woran-wir-bauen
+        layout: band
+        align: end
+        image: job-design
+        heading: "Sehen Sie, woran wir gerade bauen"
+        intro: "Zwischen Skizze und fertiger Ansicht liegen viele Entwürfe. Wir zeigen Ihnen den heutigen Stand der Plattform, ehrlich gekennzeichnet, und hören genau hin, was Ihr Betrieb davon wirklich braucht."
+        links:
+          - label: "Plattform entdecken"
+            to: product:platform
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo }
       - id: zwei-produkte
         layout: facts
         heading: Zwei Produkte, bewusst verbunden
@@ -104,7 +116,7 @@ translations:
       - id: lizenzen
         layout: table
         heading: Open Source und Lizenzen
-        intro: Der eigene Code steht unter der MIT-Lizenz. Die Software, auf der er aufbaut, behält ihre eigenen Lizenzen.
+        intro: Unser eigener Code steht unter der MIT-Lizenz. Die Software, auf der er aufbaut, behält ihre eigenen Lizenzen.
         columns: [Software, Lizenz]
         rows:
           - ["{{PRODUCT_NAME}} (eigener Code)", MIT]
@@ -165,9 +177,26 @@ translations:
           - date: "2026-11-23"
             text: Wir prüfen den Stand aller Pflichtanforderungen der MVP-Phasen.
           - date: "2026-11-27"
-            text: Wir aktualisieren den Stand, sobald weitere Arbeiten abgeschlossen sind.
+            text: Wir aktualisieren die Statusangaben, sobald weitere Arbeiten abgeschlossen sind.
           - date: "2026-11-30"
             text: Wir legen Struktur und Sprachen der drei Websites fest. Deutsch ist die erste Sprache.
+      - id: mitbauen
+        layout: band
+        demo: true
+        align: split
+        image: careers-hero
+        heading: "Bauen Sie das Fundament mit uns"
+        intro: "Wir suchen Menschen, die gründlich denken und gern erklären. Wenn Sie lieber an einem offenen Fundament arbeiten als an der nächsten Blackbox, sollten wir uns kennenlernen."
+        items:
+          - text: "Bei uns liegt jede Entscheidung offen. Das macht die Arbeit nicht leichter, aber deutlich ehrlicher."
+            title: "Emre Kaya"
+            role: "Technischer Leiter"
+        links:
+          - label: "Offene Stellen ansehen"
+            to: page:careers
+          - label: "Schreiben Sie uns"
+            to: page:contact
+            query: { intent: general }
       - id: phasen
         layout: facts
         heading: Roadmap nach Abhängigkeiten
@@ -260,6 +289,18 @@ translations:
           - title: A shared core
             icon: database
             text: Every company site gets the same core application. It carries identity, permissions and menus, the backbone everything else hangs on.
+      - id: woran-wir-bauen
+        layout: band
+        align: end
+        image: job-design
+        heading: "See what we are building right now"
+        intro: "Many drafts lie between a sketch and a finished screen. We will show you where the platform stands today, honestly labelled, and listen to what your business truly needs from it."
+        links:
+          - label: "Explore the platform"
+            to: product:platform
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo }
       - id: zwei-produkte
         layout: facts
         heading: Two products, linked by design
@@ -271,7 +312,7 @@ translations:
           - title: The link
             text: The Frappe part of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}. The two products hold each other up, like the two halves of an arch.
           - title: Replaceable sign-in
-            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in uses the open OIDC standard, the provider can be replaced."
+            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in follows the open OIDC standard, the provider can be replaced."
         links:
           - label: Visit the {{IDENTITY_NAME}} site
             href: "{{IDENTITY_SITE_URL}}"
@@ -357,6 +398,23 @@ translations:
             text: The status is updated after more work is merged.
           - date: "2026-11-30"
             text: The structure and the languages of the three websites are decided. German comes first.
+      - id: mitbauen
+        layout: band
+        demo: true
+        align: split
+        image: careers-hero
+        heading: "Build the foundation with us"
+        intro: "We are looking for people who think things through and enjoy explaining. If you would rather work on an open foundation than on the next black box, we should meet."
+        items:
+          - text: "Every decision here is out in the open. It does not make the work easier, but it makes it far more honest."
+            title: "Emre Kaya"
+            role: "Chief Technology Officer"
+        links:
+          - label: "See open positions"
+            to: page:careers
+          - label: "Write to us"
+            to: page:contact
+            query: { intent: general }
       - id: phasen
         layout: facts
         heading: Roadmap by dependency
@@ -449,6 +507,18 @@ translations:
           - title: Ortak bir çekirdek
             icon: database
             text: Her şirket sitesine aynı çekirdek uygulama kurulur. Kimlik, yetki ve menü bilgisini bu uygulama taşır. Geri kalan her şey bu omurgaya bağlanır.
+      - id: woran-wir-bauen
+        layout: band
+        align: end
+        image: job-design
+        heading: "Şu anda neler geliştirdiğimizi görün"
+        intro: "Bir eskizle bitmiş bir ekran arasında sayısız taslak vardır. Platformun bugünkü durumunu dürüst etiketleriyle gösterelim, işletmenizin ondan gerçekten neye ihtiyaç duyduğunu da dinleyelim."
+        links:
+          - label: "Platformu incele"
+            to: product:platform
+          - label: "Tanıtım iste"
+            to: page:contact
+            query: { intent: demo }
       - id: zwei-produkte
         layout: facts
         heading: Bilinçli olarak birbirine bağlanan iki ürün
@@ -462,7 +532,7 @@ translations:
           - title: Değiştirilebilir giriş
             text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} ürününü kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
         links:
-          - label: "{{IDENTITY_NAME}} sitesine gidin"
+          - label: "{{IDENTITY_NAME}} sitesine git"
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
@@ -475,9 +545,9 @@ translations:
 
           {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını ve ortaklığın nasıl yönetildiğini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
         links:
-          - label: Yatırımcı ilişkileri sayfasına gidin
+          - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors
-          - label: "{{INVESTOR_NAME}} sitesine gidin"
+          - label: "{{INVESTOR_NAME}} sitesine git"
             href: "{{INVESTOR_URL}}"
       - id: lizenzen
         layout: table
@@ -546,6 +616,23 @@ translations:
             text: Tamamlanan yeni işler birleştirildikten sonra durumlar güncellendi.
           - date: "2026-11-30"
             text: Üç web sitesinin yapısı ve dilleri belirlendi. İlk dil Almanca oldu.
+      - id: mitbauen
+        layout: band
+        demo: true
+        align: split
+        image: careers-hero
+        heading: "Bu temeli bizimle birlikte kurun"
+        intro: "Derinlemesine düşünen ve anlatmayı seven insanlar arıyoruz. Bir sonraki kara kutu yerine açık bir temel üzerinde çalışmayı tercih ediyorsanız, tanışmalıyız."
+        items:
+          - text: "Burada her karar herkesin gözü önünde alınır. Bu, işi kolaylaştırmıyor ama çok daha dürüst kılıyor."
+            title: "Emre Kaya"
+            role: "Teknoloji direktörü"
+        links:
+          - label: "Açık pozisyonları gör"
+            to: page:careers
+          - label: "Bize yazın"
+            to: page:contact
+            query: { intent: general }
       - id: phasen
         layout: facts
         heading: Bağımlılıklara göre yol haritası
@@ -568,5 +655,5 @@ translations:
           - title: P7 {{IDENTITY_NAME}} ürünü
             text: P1 ve P2'den sonra başlar.
         links:
-          - label: Yol haritasının tamamını görün
+          - label: Yol haritasının tamamını gör
             href: "{{ROADMAP_URL}}"

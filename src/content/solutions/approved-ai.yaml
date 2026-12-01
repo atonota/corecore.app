@@ -76,7 +76,7 @@ translations:
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Üç adımda yaklaşım"
+        heading: "Üç adımda çözüm"
         items:
           - title: "Öneri"
             text: "Asistan, hiçbir şey olmadan önce hangi kaydın nasıl değişeceğini gösterir. Önünüze bir taslak koyar ve kararı size bırakır."

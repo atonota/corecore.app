@@ -154,7 +154,7 @@ translations:
 
           Yatırımın bütün hikâyesini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
         links:
-          - label: Yatırımcı ilişkileri sayfasına gidin
+          - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors
       - id: richtlinien
         layout: cards
@@ -170,5 +170,5 @@ translations:
             icon: privacy
             text: Bir usulsüzlük fark eden herkes, bunu gizlilik içinde ve isterse adını vermeden bildirebilir. İyi niyetle bildirimde bulunan hiç kimse bu yüzden zarar görmez.
             link:
-              label: Etik bildirim sayfasına gidin
+              label: Etik bildirim sayfasına git
               to: page:speak_up

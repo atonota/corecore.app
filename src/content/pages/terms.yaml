@@ -15,7 +15,7 @@ translations:
       Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben auf der Website sind weder ein Angebot noch ein Vertrag.
 
       ### Änderungen
-      Das Produkt entwickelt sich weiter. Funktionen, Pläne und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
+      Das Produkt entwickelt sich weiter. Funktionen, Tarife und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
 
       ### Quellcode der Website
       Der Code dieser Website steht unter der MIT-Lizenz. Sie finden ihn [auf GitHub]({{SITE_REPO_URL}}).

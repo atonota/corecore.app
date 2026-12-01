@@ -79,7 +79,7 @@ translations:
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Üç adımda yaklaşım"
+        heading: "Üç adımda çözüm"
         items:
           - title: "Önce telefon"
             text: "Çalışanlar taleplerini kendi telefonlarından, molada ya da eve dönerken açar. İnsan kaynakları ofisinin kapısını aşındırmak tarihe karışır."

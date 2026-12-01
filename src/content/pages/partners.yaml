@@ -69,6 +69,18 @@ translations:
           - [Gemeinsame Kundentermine, "partial", "yes", "yes"]
           - [Zugang zu Vorabversionen, "no", "partial", "yes"]
           - [Roadmap-Termine mit dem Entwicklungsteam, "no", "no", "yes"]
+      - id: erfahrung-angebot
+        layout: band
+        align: start
+        image: news-partners
+        heading: "Aus Ihrer Erfahrung wird ein Angebot"
+        intro: "Sie kennen Ihre Kunden, ihre Abläufe und ihre Sorgen. Wir liefern das offene Fundament darunter. Loten wir gemeinsam aus, welche Partnerstufe zu Ihrem Haus passt."
+        links:
+          - label: "Partnerschaft anfragen"
+            to: page:contact
+            query: { intent: partnership }
+          - label: "Plattform entdecken"
+            to: product:platform
       - id: weg
         layout: steps
         heading: Ihr Weg zur Partnerschaft
@@ -142,7 +154,7 @@ translations:
         intro: Each level builds on the one before. You can move up whenever your business calls for it.
         columns: [Benefit, Referral, Implementation, Technology]
         rows:
-          - [Reward, "10% commission", "20% discount", Tailored]
+          - [Reward, "10% commission", "20% discount", By arrangement]
           - [Sales material in three languages, "yes", "yes", "yes"]
           - [A named contact, "yes", "yes", "yes"]
           - [Training with a certificate, "no", "yes", "yes"]
@@ -150,6 +162,18 @@ translations:
           - [Joint customer meetings, "partial", "yes", "yes"]
           - [Access to preview releases, "no", "partial", "yes"]
           - [Roadmap sessions with the engineering team, "no", "no", "yes"]
+      - id: erfahrung-angebot
+        layout: band
+        align: start
+        image: news-partners
+        heading: "Turn your expertise into a service"
+        intro: "You know your clients, their workflows and their worries. We provide the open foundation beneath them. Let us explore together which partner level suits your firm."
+        links:
+          - label: "Enquire about partnership"
+            to: page:contact
+            query: { intent: partnership }
+          - label: "Explore the platform"
+            to: product:platform
       - id: weg
         layout: steps
         heading: Your path to partnership
@@ -171,7 +195,7 @@ translations:
     title: "İş ortağımız olun: sizin müşterileriniz, bizim temelimiz"
     summary: Kurulum yapan, eklenti geliştiren ya da bizi başkalarına öneren şirketler için {{PRODUCT_NAME}} iş ortaklığının düzeyleri, avantajları ve başvuru yolu.
     body: |
-      İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size özel bir muhatapla yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
+      İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size ayrılmış bir irtibat kişisiyle yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
     sections:
       - id: gruende
         layout: iconlist
@@ -182,7 +206,7 @@ translations:
             title: Açık temel
             text: Kod açıktır. Kimsenin sizden saklayamayacağı ya da kilit altına alamayacağı bir temel üzerine kurarsınız.
           - icon: learn
-            title: Kalıcı eğitim
+            title: Akılda kalan eğitim
             text: Ekibiniz ürünü slaytlarla değil, gerçek örneklerle öğrenir.
           - icon: handshake
             title: Size ayrılmış irtibat kişisi
@@ -197,7 +221,7 @@ translations:
         layout: pricing
         heading: Ortaklık düzeyleri
         items:
-          - title: Öneri ortağı
+          - title: Yönlendirme ortağı
             value: "%10 komisyon"
             text: |
               - Size özel bir bağlantıyla müşteri yönlendirme
@@ -225,17 +249,29 @@ translations:
         rows:
           - [Kazanç, "%10 komisyon", "%20 indirim", Anlaşmaya göre]
           - [Üç dilde satış materyali, "yes", "yes", "yes"]
-          - [Sabit muhatap, "yes", "yes", "yes"]
+          - [Size ayrılmış irtibat kişisi, "yes", "yes", "yes"]
           - [Sertifikalı eğitim, "no", "yes", "yes"]
           - [Tanıtımlar için ayrı test ortamı, "no", "yes", "yes"]
           - [Ortak müşteri görüşmeleri, "partial", "yes", "yes"]
           - [Ön sürümlere erişim, "no", "partial", "yes"]
           - [Geliştirme ekibiyle yol haritası görüşmeleri, "no", "no", "yes"]
+      - id: erfahrung-angebot
+        layout: band
+        align: start
+        image: news-partners
+        heading: "Deneyiminizi bir teklife dönüştürün"
+        intro: "Müşterilerinizi, iş akışlarını ve kaygılarını siz tanıyorsunuz. Biz de bunların altındaki açık temeli sağlıyoruz. Hangi iş ortaklığı düzeyinin size uyduğunu birlikte keşfedelim."
+        links:
+          - label: "Ortaklık için başvur"
+            to: page:contact
+            query: { intent: partnership }
+          - label: "Platformu incele"
+            to: product:platform
       - id: weg
         layout: steps
         heading: İş ortaklığına giden yol
         items:
-          - title: Talep gönderin
+          - title: Başvuru
             text: Şirketinizi ve müşterilerinizi birkaç cümleyle anlatın. Başlangıç için bu kadarı yeter.
           - title: Görüşme
             text: İlk görüşmede size en uygun düzeyi birlikte belirleriz.
@@ -244,6 +280,6 @@ translations:
           - title: Başlangıç
             text: Deneme ortamınızı, malzemelerinizi ve size özel muhatabınızı alırsınız. Sonra sıra ilk müşterinize gelir.
         links:
-          - label: Ortaklık için başvurun
+          - label: Ortaklık için başvur
             to: page:contact
             query: { intent: partnership }

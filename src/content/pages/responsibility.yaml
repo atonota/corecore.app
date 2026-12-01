@@ -57,6 +57,18 @@ translations:
           - icon: globe
             title: Drei Sprachen von Anfang an
             text: Deutsch, Englisch und Türkisch sind gleichwertig, keine Sprache ist eine Übersetzung zweiter Klasse.
+      - id: nachpruefbar
+        layout: band
+        align: end
+        image: report-mittelstand
+        heading: "Verantwortung, die man nachprüfen kann"
+        intro: "Grundsätze an der Wand kosten nichts. Darum legen wir offen, wie wir mit Daten, Code und Menschen umgehen, und lassen uns an jedem Satz messen."
+        links:
+          - label: "Trust Center besuchen"
+            to: page:trust
+          - label: "Mit uns sprechen"
+            to: page:contact
+            query: { intent: general }
       - id: meilensteine
         layout: timeline
         demo: true
@@ -127,6 +139,18 @@ translations:
           - icon: globe
             title: Three languages from day one
             text: German, English and Turkish stand as equals. No language is a second-class translation.
+      - id: nachpruefbar
+        layout: band
+        align: end
+        image: report-mittelstand
+        heading: "Responsibility you can check for yourself"
+        intro: "Principles on a wall cost nothing. So we set out how we handle data, code and people, and invite you to hold us to every sentence."
+        links:
+          - label: "Visit the trust centre"
+            to: page:trust
+          - label: "Talk to us"
+            to: page:contact
+            query: { intent: general }
       - id: meilensteine
         layout: timeline
         demo: true
@@ -134,7 +158,7 @@ translations:
         items:
           - date: "2026-03-02"
             title: Green electricity for the Berlin office
-            text: Our electricity contract now runs entirely on renewable sources.
+            text: Our electricity now comes entirely from renewable sources.
           - date: "2026-06-18"
             title: First review with screen reader users
             text: Five people who work with a screen reader every day reviewed our designs. Every one of their suggestions has been implemented.
@@ -192,11 +216,23 @@ translations:
             title: Hafif sayfalar
             text: Göndermediğimiz her kilobayt hem elektrikten hem sabırdan tasarruf sağlar.
           - icon: open
-            title: Geri vermek
+            title: Açık kaynağa katkı
             text: Açık yazılımda yaptığımız iyileştirmeler, üzerine inşa ettiğimiz projelere geri döner.
           - icon: globe
             title: İlk günden üç dil
             text: Almanca, İngilizce ve Türkçe eşit değerdedir. Hiçbir dil ikinci sınıf bir çeviri değildir.
+      - id: nachpruefbar
+        layout: band
+        align: end
+        image: report-mittelstand
+        heading: "Denetleyebileceğiniz bir sorumluluk"
+        intro: "Duvarda asılı ilkeler hiçbir şey ifade etmez. Bu yüzden verilere, koda ve insanlara nasıl davrandığımızı açıkça anlatıyoruz. Yazdığımız her cümlenin hesabını vermeye hazırız."
+        links:
+          - label: "Güven merkezini aç"
+            to: page:trust
+          - label: "Bize ulaşın"
+            to: page:contact
+            query: { intent: general }
       - id: meilensteine
         layout: timeline
         demo: true
@@ -210,7 +246,7 @@ translations:
             text: Her gün ekran okuyucuyla çalışan beş kişi tasarımlarımızı inceledi. Önerilerinin hepsi uygulandı.
           - date: "2026-09-24"
             title: Açık bir projeye ilk katkı
-            text: Ekibimizden çıkan bir iyileştirme, üzerine inşa ettiğimiz açık yazılıma katkı olarak geri verildi.
+            text: Ekibimizden çıkan bir iyileştirme, üzerine kurduğumuz açık yazılıma katkı olarak geri verildi.
           - date: "2026-11-12"
             title: İzleme çerezi olmayan siteler
             text: Üç sitemiz de izleme aracı olmadan çalışıyor. Ölçüm ancak açık onayla yapılabilir, bugün ise hiç yapılmıyor.

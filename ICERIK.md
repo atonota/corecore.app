@@ -236,3 +236,46 @@ Her sayfa arama motorları ve sosyal ağlar için ek bilgi taşır. Bu bilgiyi s
 - Uygulama simgeleri `public/icons` klasöründedir. Marka renkleri değişirse `npm run icons` komutunu çalıştırın. Renkler `src/data/brand-colors.mjs` dosyasındadır.
 
 Müşteri sözleri için puan ya da yıldız bilgisi üretilmez. Bu sözler bugün örnek içeriktir.
+
+## Hareket ve kaydırma
+
+Sitedeki hareketler sakin ve kısadır. Yalnız konum ve saydamlık değişir. Bu yüzden sayfa düzeni kaymaz.
+
+- Kartlardaki ve sayfa başlarındaki fotoğraflar kaydırırken çerçevenin içinde yavaşça yukarı kayar.
+- Bölümler ve kartlar ekrana ilk girişte hafifçe yükselir ve belirir.
+- Fare bir kartın üstüne gelince kart biraz yükselir. Kartın fotoğrafı da biraz büyür.
+- Ziyaretçi "hareketi azalt" ayarını açtıysa bu hareketlerin hiçbiri çalışmaz.
+- JavaScript kapalıysa bütün içerik baştan görünür.
+
+Hareket ayarları `src/styles/motion.css` dosyasındadır.
+
+### Fotoğraflı geniş bantlar
+
+Bazı bölümler ekranın tamamını kaplayan bir fotoğrafla gelir. Fotoğrafın üstünde koyu bir katman, bir başlık, kısa bir metin ve bir düğme vardır. Fotoğraf kaydırırken sayfadan daha yavaş hareket eder.
+
+Bu bantlar şu sayfalarda vardır:
+
+- Ana sayfada iki bant vardır.
+- Şirket sayfasında iki bant vardır.
+- Ürünler, hizmetler, çözümler, müşteri hikâyeleri, kaynaklar, haberler, kariyer, yatırımcı ilişkileri, güven merkezi, iş ortaklığı, sorumluluk ve destek sayfalarında birer bant vardır.
+- Bütün ayrıntı sayfaları bir bantla biter. Örneğin ürün, hizmet, çözüm, müşteri hikâyesi, kaynak, haber ve iş ilanı sayfaları böyledir.
+
+Bant bir sayfa kaydında `layout: band` bölümüdür. Bölümün `image` alanı fotoğrafı seçer. `align` alanı metnin yerini seçer. Değerler `start`, `end`, `center` ve `split` olabilir. `split` değeri yanına kısa bir rakam ya da bir söz koyar.
+
+Aynı fotoğrafı bir sayfada iki kez kullanmayın.
+
+### Kaydırırken yerinde kalan parçalar
+
+Geniş ekranlarda bazı parçalar okurken görünür kalır. Telefonda bu parçalar normal akışta durur.
+
+Denetlenen sayfalar ve parçalar şunlardır:
+
+- Kaynak, haber, müşteri hikâyesi, ürün, hizmet, çözüm ve iş ilanı sayfalarında yan sütun yerinde kalır. Yan sütunda "Bu sayfada" listesi ve iletişim düğmesi vardır.
+- Yasal sayfalarda da aynı yan sütun vardır. Örneğin çerez politikası ve gizlilik bildirimi böyledir.
+- Bu uzun sayfalarda pencerenin üstünde ince bir okuma çubuğu vardır. Çubuk ne kadar okunduğunu gösterir.
+- Sık sorulan sorular bölümünde başlık, sorular kayarken yerinde kalır.
+
+Şu yerlerde yerinde kalan bir parça kullanılmadı:
+
+- Ürünler sayfasındaki fiyat bölümü kısadır. Bu yüzden plan kartları normal akışta durur.
+- Liste sayfalarında kartlar ızgara biçimindedir. Yan sütun yoktur.

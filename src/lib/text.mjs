@@ -81,7 +81,7 @@ export function renderInline(text, resolve) {
  * Block markup, read line by line: "### " lines are sub-headings, runs of "- " or "1. " lines are lists,
  * other consecutive lines form one paragraph. Blank lines end a paragraph or list.
  */
-export function renderRich(text, resolve, { headingLevel = 3 } = {}) {
+export function renderRich(text, resolve, { headingLevel = 3, ids = null } = {}) {
   if (!text) return '';
   const out = [];
   let para = [];
@@ -107,7 +107,10 @@ export function renderRich(text, resolve, { headingLevel = 3 } = {}) {
     if (heading) {
       flushPara();
       flushList();
-      out.push(`<h${headingLevel}>${renderInline(heading[1], resolve)}</h${headingLevel}>`);
+      // ids: a list that collects { id, text } for a table of contents; headings get stable ids.
+      const id = ids ? `abschnitt-${ids.length + 1}` : null;
+      if (ids) ids.push({ id, text: plain(heading[1]) });
+      out.push(`<h${headingLevel}${id ? ` id="${id}"` : ''}>${renderInline(heading[1], resolve)}</h${headingLevel}>`);
     } else if (bullet || numbered) {
       flushPara();
       const tag = bullet ? 'ul' : 'ol';

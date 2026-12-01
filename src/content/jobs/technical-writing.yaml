@@ -59,8 +59,8 @@ translations:
     status: "published"
     slug: "mid-level-technical-writer"
     former_slugs: ["teknik-yazar-yerellestirme"]
-    title: "Mid-Level Technical Writer"
-    summary: "Teknolojiyi okunmaktan keyif alınan cümlelere dönüştürürsünüz. Bunu uzun rehberden en kısa hata mesajına kadar Almanca, İngilizce ve Türkçe yaparsınız."
+    title: "Mid-Level Teknik Yazar"
+    summary: "Teknolojiyi okuması keyifli cümlelere dönüştürürsünüz. Bunu uzun rehberden en kısa hata mesajına kadar Almanca, İngilizce ve Türkçe yaparsınız."
     location: "Londra ya da uzaktan"
     team: "İletişim"
     body: |

@@ -12,6 +12,7 @@ import Form from './Form.astro';
 import Icon from './Icon.astro';
 import Status from './Status.astro';
 import Mark from './blocks/Mark.astro';
+import PhotoBand from './blocks/PhotoBand.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate, formatPrice } from '../i18n/format.mjs';
 import { getModel, resolver, linkHref, type Route } from '../lib/site';
@@ -51,14 +52,28 @@ let records: Route[] = computedType ? model.children(computedType, locale) : [];
 if (limit) records = records.slice(0, limit);
 const hidden = computedType && records.length === 0;
 // Blocks that carry their heading inside (call-to-action band) or only for screen readers (pull quote).
-const innerHeading = section.layout === 'cta';
+const innerHeading = section.layout === 'cta' || section.layout === 'band';
 const quietHeading = afterHead || section.layout === 'pullquote';
 const MARKS = new Set(['yes', 'no', 'partial']);
 const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
 ---
 
 {
-  !hidden && (
+  section.layout === 'band' && section.image ? (
+    <section class="section section--band" id={section.id} aria-labelledby={titleId} data-demo={section.demo ? '' : undefined}>
+      <PhotoBand
+        image={section.image}
+        locale={locale}
+        align={section.align}
+        headingId={titleId}
+        heading={fill(section.heading)}
+        intro={section.intro ? rich(section.intro) : undefined}
+        actions={(section.links ?? []).map((l: any) => ({ label: fill(l.label), href: linkHref(model, locale, l) }))}
+        stat={section.align === 'split' && items[0]?.value ? { value: fill(items[0].value), label: fill(items[0].title) } : undefined}
+        quote={section.align === 'split' && items[0]?.text && !items[0]?.value ? { text: fill(items[0].text), name: fill(items[0].title), role: items[0].role ? fill(items[0].role) : undefined } : undefined}
+      />
+    </section>
+  ) : !hidden && (
     <section
       class:list={['section', tint && 'section--tint', `section--${section.layout}`, afterHead && 'section--after-head']}
       id={section.id}

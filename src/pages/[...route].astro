@@ -6,6 +6,8 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Photo from '../components/Photo.astro';
 import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
+import PhotoBand from '../components/blocks/PhotoBand.astro';
+import TocScript from '../components/TocScript.astro';
 import { FOOTER, LOCALES } from '../data/registry.mjs';
 import { t, tp } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
@@ -103,6 +105,27 @@ const LAYOUT_OF: Record<string, string> = {
 };
 // Only when the list is the first section; a page that opens with another block keeps the list's heading.
 const firstListIndex = listingType && sections[0]?.layout === LAYOUT_OF[listingType] ? 0 : -1;
+
+// Reading layout (HAREKET.md section 5): detail and legal pages put the body text next to a sticky aside
+// with a table of contents (body headings and section headings) and a short summary with the next step.
+const reading = (isDetail || !!record.legal) && !!tr.body;
+const tocBody: { id: string; text: string }[] = [];
+const bodyHtml = tr.body ? renderRich(tr.body, resolve, { headingLevel: 2, ids: reading ? tocBody : null }) : '';
+const toc = reading
+  ? [...tocBody, ...sections.filter((s) => s.heading && !['form', 'band', 'cta'].includes(s.layout)).map((s) => ({ id: s.id, text: plain(s.heading) }))]
+  : [];
+
+// Detail pages end with a photo band; its photo is never the page's own photo.
+const BAND_PHOTO: Record<string, string> = {
+  product: 'office-london',
+  service: 'office-istanbul',
+  solution: 'partners-hero',
+  customer_story: 'contact-hero',
+  resource: 'support-hero',
+  news_item: 'company-hero',
+  job: 'careers-hero',
+};
+const BAND_ALIGN: Record<string, 'start' | 'end' | 'center'> = { product: 'start', service: 'end', solution: 'center', customer_story: 'end', resource: 'start', news_item: 'center', job: 'end' };
 
 // Articles (resources, news, customer stories) show when they were published and changed, and who wrote them.
 const byline = isArticle(route) ? routeDates(route) : null;
@@ -212,9 +235,48 @@ const nextTint = () => tintIndex++ % 2 === 1;
   {
     tr.body && !listingType && (
       <section class:list={['section', 'section--body', nextTint() && 'section--tint', isDetail && 'section--after-head']} aria-label={plain(tr.title)} data-demo={record.demo ? '' : undefined}>
-        <div class="wrap">
-          <div class="prose" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />
-        </div>
+        {reading ? (
+          <div class="wrap reading">
+            <div class="prose" set:html={bodyHtml} />
+            <aside class="reading-aside" aria-label={t(locale, 'toc.aside')}>
+              {toc.length >= 2 && (
+                <nav class="toc" aria-labelledby="toc-title">
+                  <p class="toc-title" id="toc-title">
+                    {t(locale, 'toc.title')}
+                  </p>
+                  <ol role="list">
+                    {toc.map((h) => (
+                      <li>
+                        <a class="toc-link" href={`#${h.id}`}>
+                          {h.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
+              )}
+              {contact && !route.system && (
+                <div class="summary-card">
+                  {tr.metric && (
+                    <p class="head-metric">
+                      <strong>{fill(tr.metric.value)}</strong>
+                      <span>{fill(tr.metric.label)}</span>
+                    </p>
+                  )}
+                  <p>{t(locale, 'detail.cta_text')}</p>
+                  <a class="btn btn-primary" href={href(contact, contactQuery)}>
+                    {t(locale, 'header.primary_action')}
+                  </a>
+                </div>
+              )}
+            </aside>
+            {toc.length >= 2 && <TocScript />}
+          </div>
+        ) : (
+          <div class="wrap">
+            <div class="prose" set:html={bodyHtml} />
+          </div>
+        )}
       </section>
     )
   }
@@ -302,7 +364,26 @@ const nextTint = () => tintIndex++ % 2 === 1;
   }
 
   {
-    (isDetail || route.system) && (
+    isDetail && contact && (
+      <section class="section section--band" aria-labelledby="cta-title">
+        <PhotoBand
+          image={BAND_PHOTO[route.type] === record.image ? 'office-berlin' : BAND_PHOTO[route.type]}
+          locale={locale}
+          align={BAND_ALIGN[route.type]}
+          headingId="cta-title"
+          heading={t(locale, 'detail.cta_title')}
+          intro={`<p>${t(locale, 'detail.cta_text')}</p>`}
+          actions={[
+            { label: t(locale, 'header.primary_action'), href: href(contact, contactQuery) },
+            ...(parent ? [{ label: t(locale, 'detail.back', { page: pageLabel(parent) }), href: href(parent), className: 'back-link' }] : []),
+          ]}
+        />
+      </section>
+    )
+  }
+
+  {
+    route.system && (
       <section class="section cta-band" aria-labelledby="cta-title">
         <div class="wrap cta-inner">
           <div class="cta-text">

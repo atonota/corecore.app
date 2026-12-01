@@ -141,7 +141,7 @@ translations:
         heading: "Başlangıcınızı birlikte planlayalım"
         intro: "İlk görüşme, taşınmanın gerçekte ne kadar büyük olduğunu gösterir. Ardından kapsamı belli, fiyatı sabit bir plan alırsınız."
         links:
-          - label: "Kurulum isteyin"
+          - label: "Kurulum iste"
             to: page:contact
             query: { intent: sales, service_id: einfuehrung }
           - label: "Bütün hizmetler"

@@ -100,7 +100,7 @@ translations:
         layout: steps
         heading: Kabul süreci
         items:
-          - title: Teklif gönderin
+          - title: Teklif
             text: Hizmetinizi iletişim formu üzerinden anlatın. Referanslarınızı da eklerseniz seviniriz.
           - title: İnceleme
             text: Satın alma ekibi teklifinizi, belgelerinizi ve sözleşme taslaklarını özenle inceler. Sorusu olursa size döner.
@@ -109,6 +109,6 @@ translations:
           - title: Birlikte çalışma
             text: Yılda bir kez masaya oturur, iş birliğimizi birlikte değerlendiririz. Bu değerlendirmede iki taraf da sözünü açıkça söyler.
         links:
-          - label: Teklif gönderin
+          - label: Teklif gönder
             to: page:contact
             query: { intent: supplier }

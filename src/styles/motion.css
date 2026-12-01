@@ -1,0 +1,522 @@
+/*
+ * Motion design (HAREKET.md, round 4 batch 3). Only transform and opacity move, so there is no layout shift.
+ * Motion tokens live here next to the rules that use them; the shared contract tokens (--ease, --dur-fast,
+ * --dur) stay in tokens.css. Reduced motion switches parallax, reveal and zoom off.
+ */
+:root {
+  /* Named exception to the easing contract: scroll-linked progress maps linearly to the scroll position
+     (it is a position, not a timed state change). Used only by the view-timeline keyframes below. */
+  --ease-scroll: linear;
+  --parallax-scale: 1.12;
+  --parallax-travel: 5%;
+  --reveal-shift: 1.25rem;
+  --reveal-range: 35%;
+  --zoom-hover: 1.04;
+  --header-compact-pad: var(--sp-1);
+}
+
+/* =====================================================================
+   Batch 3: motion design (HAREKET.md). Only transform and opacity move.
+   Tokens: --ease (the contract), --ease-scroll (named exception, below),
+   --parallax-*, --reveal-*, --stagger. Reduced motion switches all of it off.
+   ===================================================================== */
+
+/* Masks clip instead of hiding: overflow: hidden would make each mask a scroll container, and a
+   view() timeline would then follow that (never scrolling) box instead of the page. */
+:is(.band, .band-media, .card, .card-media, .hero-media, .page-head-media, .bento-item, .bento-media, .cta-box, .cta-box-media) {
+  overflow: clip;
+}
+
+/* ---------- 1. Scroll-driven parallax inside a fixed mask ----------
+   Named exception to the easing contract: scroll-linked progress is a position mapping, not a timed
+   state change, so it maps linearly to the scroll position (--ease-scroll = linear). Everything else
+   keeps --ease. Without support or with reduced motion the photo is static and fully visible. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :is(.card-media, .hero-media, .page-head-media, .bento-media, .cta-box-media) .photo {
+      animation: parallax-rise 1ms var(--ease-scroll) both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+
+@keyframes parallax-rise {
+  from {
+    transform: translateY(var(--parallax-travel)) scale(var(--parallax-scale));
+  }
+
+  to {
+    transform: translateY(calc(var(--parallax-travel) * -1)) scale(var(--parallax-scale));
+  }
+}
+
+/* ---------- 2. Reveal on entering the viewport ----------
+   Visible by default. The start state applies only with JavaScript (html[data-js]) and support for
+   view timelines, so nothing stays hidden without them. Each element rises once as it enters. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-js] :is(.section-head, .card, .bento-item, .stat, .iconlist-item, .plan, .step, .status-tile, .cert, .quote, .pullquote, .timeline-item, .cta-box, .logo-word, .sitemap-group) {
+      animation: reveal-rise 1ms var(--ease) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry var(--reveal-range);
+    }
+  }
+}
+
+/* The rise uses the separate translate property, so the hover lift (transform) still works afterwards. */
+@keyframes reveal-rise {
+  from {
+    opacity: 0;
+    translate: 0 var(--reveal-shift);
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* ---------- 3. Micro-interactions ---------- */
+/* Cards lift on hover and keyboard focus; the photo zooms gently inside its mask. Both ways animate. */
+.card:focus-within {
+  box-shadow: var(--sh-3);
+  transform: translateY(-2px);
+}
+
+.card-media picture,
+.bento-media picture {
+  transition: transform var(--dur) var(--ease);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:is(:hover, :focus-within) .card-media picture {
+    transform: scale(var(--zoom-hover));
+  }
+}
+
+/* Buttons: a small press, released smoothly. */
+.btn {
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* ---------- 6. Full-width photo band (PhotoBand.astro) ----------
+   The overlay keeps text at AA contrast on any photo, in both themes: the band always uses light text
+   on a dark scrim (--c-on-photo*), so it reads the same in light and dark. */
+:root {
+  --c-on-photo: #f2f7f5;
+  --c-on-photo-2: #d4e0db;
+  --c-on-photo-accent: #6fe3c1;
+  --band-scrim: rgb(4 20 16 / 0.72);
+  --band-scrim-center: rgb(4 20 16 / 0.74);
+  --band-min-height: 26rem;
+}
+
+.section--band {
+  padding-block: 0;
+}
+
+.band {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-block-size: var(--band-min-height);
+  overflow: clip;
+  background: var(--c-inverse-bg);
+  color: var(--c-on-photo);
+}
+
+.band-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: clip;
+}
+
+.band-media picture {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--band-scrim);
+}
+
+.band--center::before {
+  background: var(--band-scrim-center);
+}
+
+.band-inner {
+  display: grid;
+  gap: var(--sp-6);
+  padding-block: var(--sp-8);
+}
+
+.band-text {
+  display: grid;
+  gap: var(--sp-4);
+  max-inline-size: 38rem;
+}
+
+.band h2 {
+  color: var(--c-on-photo);
+  font-size: var(--fs-h2);
+}
+
+.band-intro {
+  display: grid;
+  gap: var(--sp-3);
+  color: var(--c-on-photo-2);
+  font-size: var(--fs-lead);
+}
+
+.band a:not(.btn) {
+  color: var(--c-on-photo-accent);
+}
+
+.btn-on-photo {
+  background: rgb(242 247 245 / 0.14);
+  color: var(--c-on-photo);
+}
+
+.btn-on-photo:hover,
+.btn-on-photo:active {
+  background: rgb(242 247 245 / 0.24);
+  color: var(--c-on-photo);
+}
+
+:is(html[data-kbd], html:not([data-js])) .band :focus-visible {
+  box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-on-photo-accent);
+}
+
+.band-aside {
+  display: grid;
+  align-content: center;
+}
+
+.band-stat {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.band-stat strong {
+  color: var(--c-on-photo-accent);
+  font-size: clamp(2.5rem, 1.8rem + 3vw, 4rem);
+  font-weight: var(--fw-heavy);
+  line-height: var(--lh-head);
+  letter-spacing: -0.02em;
+}
+
+.band-stat span,
+.band-quote figcaption span {
+  color: var(--c-on-photo-2);
+}
+
+.band-quote {
+  display: grid;
+  gap: var(--sp-4);
+  margin: 0;
+}
+
+.band-quote blockquote {
+  margin: 0;
+  color: var(--c-on-photo);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  line-height: 1.35;
+}
+
+.band-quote figcaption {
+  display: grid;
+}
+
+@media (min-width: 60rem) {
+  .band-inner {
+    padding-block: var(--sp-9);
+  }
+
+  .band--end .band-text {
+    justify-self: end;
+  }
+
+  .band--center .band-text {
+    justify-self: center;
+    text-align: center;
+  }
+
+  .band--center .actions {
+    justify-content: center;
+  }
+
+  .band--split .band-inner {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    column-gap: var(--sp-8);
+  }
+}
+
+/* Window parallax (HAREKET.md 6a): the photo stays fixed in the viewport while the band scrolls over it.
+   The band clips it (clip-path), the overlay and text scroll normally. A small script marks bands that are
+   near the viewport (data-near), so the photo keeps loading lazily: until then it simply covers the band.
+   With reduced motion or without clip-path support the photo stays inside the band (no effect). */
+@supports (clip-path: inset(0)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .band {
+      clip-path: inset(0);
+    }
+
+    .band[data-near] .band-media {
+      position: fixed;
+      inset: 0;
+      block-size: 100vh;
+      block-size: 100lvh;
+    }
+  }
+}
+
+/* ---------- 7. Animated logo (Wordmark.astro) ----------
+   Plays once on load (under 5 seconds) and on hover or focus of the logo link; the final frame is the logo.
+   Only transform and opacity move. Reduced motion and no JavaScript show the still logo. */
+:root {
+  --logo-stagger: 40ms;
+}
+
+.wm-letter {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wordmark.is-playing .mark-outer {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: logo-outer var(--dur) var(--ease) both;
+  }
+
+  .wordmark.is-playing .mark-inner {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: logo-inner calc(var(--dur) * 2) var(--ease) var(--dur-fast) both;
+  }
+
+  .wordmark.is-playing .wm-letter {
+    animation: logo-letter var(--dur) var(--ease) calc(var(--dur-fast) + var(--i) * var(--logo-stagger)) both;
+  }
+}
+
+@keyframes logo-outer {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes logo-inner {
+  from {
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.3);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes logo-letter {
+  from {
+    opacity: 0;
+    transform: translateY(0.35em);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- 8. One soft scrim behind every overlay ----------
+   Header dropdowns and the menu, form dropdowns and the consent settings dim and blur the page behind
+   them. The header (z-index 5), the open form field and the consent banner stay sharp above it. */
+:root {
+  --scrim-blur: 2px;
+  --scrim-color: rgb(0 0 0 / 0.2);
+  --z-scrim: 4;
+}
+
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-scrim);
+  background: var(--scrim-color);
+  -webkit-backdrop-filter: blur(var(--scrim-blur));
+  backdrop-filter: blur(var(--scrim-blur));
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--dur) var(--ease),
+    visibility var(--dur) var(--ease);
+}
+
+body:has(#menu-button[aria-expanded='true'], .site-header .sub-toggle[aria-expanded='true'], .combo-button[aria-expanded='true'], .consent[data-open] .consent-categories:not([hidden])) .scrim {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity var(--dur) var(--ease),
+    visibility 0s var(--ease);
+}
+
+/* The open form dropdown sits above the scrim. */
+.combo:has(.combo-button[aria-expanded='true']) {
+  z-index: calc(var(--z-scrim) + 1);
+}
+
+/* ---------- 5. Sticky reading layout and reading progress ---------- */
+:root {
+  --sticky-top: var(--sp-5);
+  --aside-width: 19rem;
+}
+
+.reading {
+  display: grid;
+  gap: var(--sp-6);
+}
+
+.reading-aside {
+  display: grid;
+  align-content: start;
+  gap: var(--sp-5);
+}
+
+.toc {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.toc-title {
+  color: var(--c-ink-2);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-strong);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.toc ol {
+  display: grid;
+  border-inline-start: 2px solid var(--c-line);
+}
+
+.toc-link {
+  display: grid;
+  grid-template-columns: minmax(0, max-content);
+  align-content: center;
+  min-block-size: var(--hit);
+  margin-inline-start: -2px;
+  padding-inline-start: var(--sp-4);
+  border-inline-start: 2px solid transparent;
+  color: var(--c-ink-2);
+  text-decoration: none;
+  transition:
+    color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.toc-link:hover {
+  color: var(--c-ink);
+}
+
+.toc-link[aria-current='location'] {
+  border-inline-start-color: var(--c-accent);
+  color: var(--c-ink);
+  font-weight: var(--fw-strong);
+}
+
+.summary-card {
+  display: grid;
+  gap: var(--sp-3);
+  padding: var(--card-pad);
+  border-radius: var(--card-radius);
+  background: var(--c-surface);
+  box-shadow: var(--sh-1);
+}
+
+.section--tint .summary-card {
+  background: var(--c-bg);
+}
+
+.summary-card .btn {
+  justify-self: start;
+}
+
+/* Wide and tall enough: the aside sits beside the text and stays in view while the text scrolls; it stops
+   at the end of its section. On phones, short landscape screens and at large text it simply follows. */
+@media (min-width: 64rem) and (min-height: 40rem) {
+  .reading {
+    grid-template-columns: minmax(0, 1fr) var(--aside-width);
+    column-gap: var(--sp-8);
+    align-items: start;
+  }
+
+  .reading-aside {
+    position: sticky;
+    inset-block-start: var(--sticky-top);
+    max-block-size: calc(100vh - 2 * var(--sticky-top));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+html {
+  scroll-padding-block-start: var(--sp-6);
+}
+
+/* A thin bar at the top of the window shows how far a long page has been read (decorative). */
+.reading-progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body:has(.reading) .reading-progress {
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline: 0;
+      z-index: 15;
+      display: block;
+      block-size: var(--focus-bar);
+      background: var(--c-primary);
+      transform-origin: 0 50%;
+      animation: reading-progress 1ms var(--ease-scroll) both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@keyframes reading-progress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}

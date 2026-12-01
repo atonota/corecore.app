@@ -36,6 +36,18 @@ translations:
             title: M. Hartmann
             image: portrait-hartmann
             role: Leiterin Personal, Nordlicht Logistik GmbH
+      - id: wo-gearbeitet-wird
+        layout: band
+        align: start
+        image: solution-manufacturing
+        heading: "Von der Werkhalle direkt ins Panel"
+        intro: "Unsere Geschichten spielen dort, wo gearbeitet wird: an Werkbänken, zwischen Regalen, hinter Ladentheken. Zeigen Sie uns Ihren Betrieb, und wir zeigen Ihnen, wie {{PRODUCT_NAME}} darin aussehen würde."
+        links:
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Plattform entdecken"
+            to: product:platform
       - id: marken
         layout: logos
         demo: true
@@ -90,6 +102,18 @@ translations:
             title: M. Hartmann
             image: portrait-hartmann
             role: Head of HR, Nordlicht Logistik GmbH (Demo)
+      - id: wo-gearbeitet-wird
+        layout: band
+        align: start
+        image: solution-manufacturing
+        heading: "From the shop floor straight into the panel"
+        intro: "Our stories take place where the work gets done: at workbenches, between shelves, behind shop counters. Show us your business, and we will show you how {{PRODUCT_NAME}} would look inside it."
+        links:
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Explore the platform"
+            to: product:platform
       - id: marken
         layout: logos
         demo: true
@@ -144,6 +168,18 @@ translations:
             title: M. Hartmann
             image: portrait-hartmann
             role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
+      - id: wo-gearbeitet-wird
+        layout: band
+        align: start
+        image: solution-manufacturing
+        heading: "Atölyeden doğrudan panele"
+        intro: "Hikâyelerimiz işin yapıldığı yerde geçer: tezgâh başında, raf aralarında, dükkân kasalarının ardında. İşletmenizi bize gösterin, {{PRODUCT_NAME}} platformunun orada nasıl görüneceğini biz de size gösterelim."
+        links:
+          - label: "Tanıtım iste"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Platformu incele"
+            to: product:platform
       - id: marken
         layout: logos
         demo: true
@@ -161,8 +197,8 @@ translations:
         heading: Sonraki bölümü siz yazın
         intro: Bu hikâyelerin her biri bir sohbetle ve artık kimsenin katlanmak istemediği bir sorunla başladı. Sizinkini bize anlatın.
         links:
-          - label: Tanıtım isteyin
+          - label: Tanıtım iste
             to: page:contact
             query: { intent: demo }
-          - label: Çözümleri inceleyin
+          - label: Çözümleri incele
             to: page:solutions

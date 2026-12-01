@@ -8,7 +8,7 @@ translations:
     title: "Support: Antworten für heute, Wege für morgen"
     summary: Wo Sie heute schon Antworten finden und welche Support-Wege wir für den Start von {{PRODUCT_NAME}} planen.
     body: |
-      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
+      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Solange es noch eine Vorschau ist, erreichen Sie uns per E-Mail. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
     sections:
       - id: anfrage
         layout: form
@@ -35,7 +35,7 @@ translations:
           - title: Support im Panel
             icon: support
             status: planned
-            text: Nach dem Start stellen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Plan.
+            text: Nach dem Start stellen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Tarif.
       - id: kanaele
         layout: iconlist
         demo: true
@@ -50,7 +50,7 @@ translations:
             text: support@example.com für alles, was nicht in ein Formular passt.
           - icon: phone
             title: Telefon
-            text: +49 30 1234567, werktags von 9 bis 18 Uhr, für Kunden in den Plänen Büyüme und Kurumsal.
+            text: +49 30 1234567, werktags von 9 bis 18 Uhr, für Kunden in den Tarifen Büyüme und Kurumsal.
           - icon: learn
             title: Wissensdatenbank
             text: Anleitungen und Antworten zum Nachlesen, auch um sechs Uhr morgens.
@@ -60,11 +60,23 @@ translations:
           - icon: clock
             title: Statusseite
             text: Störungen und Wartungsfenster auf einen Blick, bevor Sie danach fragen müssen.
+      - id: passende-betreuung
+        layout: band
+        align: center
+        image: service-care
+        heading: "Die Betreuung, die zu Ihrem Betrieb passt"
+        intro: "Manche Teams brauchen nur eine kurze Antwort, andere eine feste Ansprechperson. Erzählen Sie uns, wie Ihr Alltag aussieht, und wir empfehlen den Tarif, der wirklich trägt."
+        links:
+          - label: "Beratung anfragen"
+            to: page:contact
+            query: { intent: sales }
+          - label: "Betreuung und Wartung ansehen"
+            to: service:betreuung
       - id: stufen
         layout: comparison
         demo: true
-        heading: Support je Plan
-        intro: Wie schnell und auf welchem Weg Sie Hilfe erhalten, richtet sich nach Ihrem Plan. Die Werte sind Vorschläge und noch nicht vertraglich festgelegt.
+        heading: Support je Tarif
+        intro: Wie schnell und auf welchem Weg Sie Hilfe erhalten, richtet sich nach Ihrem Tarif. Die Werte sind Vorschläge und noch nicht vertraglich festgelegt.
         columns: [Leistung, Başlangıç, Büyüme, Kurumsal]
         rows:
           - [Anfragen im Panel, "yes", "yes", "yes"]
@@ -98,12 +110,12 @@ translations:
               Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei, und der Server prüft diese Freigabe.
 
               Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr, und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
-          - title: Was kosten die Pläne?
+          - title: Was kosten die Tarife?
             text: |
-              Die Preise sind noch nicht veröffentlicht. Die Pläne heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Plänen der Plattform](product:platform#preise).
+              Es gibt vorläufige Preise. Die endgültige Preisliste ist noch nicht veröffentlicht. Die Tarife heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Tarifen der Plattform](product:platform#preise).
           - title: Gibt es eine Testphase?
             text: |
-              Ja. Laut Projektunterlagen dauert die Testphase 14 Tage. Danach wählen Sie einen kostenpflichtigen Plan.
+              Ja. Laut Projektunterlagen dauert die Testphase 14 Tage. Danach wählen Sie einen kostenpflichtigen Tarif.
           - title: Was passiert mit meinen Daten, wenn ich kündige?
             text: |
               Sie sollen Ihre Daten als verschlüsselte Sicherung herunterladen können. Diese Funktion ist geplant.
@@ -130,7 +142,7 @@ translations:
         form: support
         demo: true
         heading: Send a support request
-        intro: We answer on working days from 9:00 to 18:00. Once the product launches, customers on the Kurumsal plan will receive a reply within four hours.
+        intro: We answer on working days from 9am to 6pm. Once the product launches, customers on the Kurumsal plan will receive a reply within four hours.
       - id: wege
         layout: cards
         heading: Channels open today
@@ -165,7 +177,7 @@ translations:
             text: support@example.com for anything that will not fit into a form.
           - icon: phone
             title: Telephone
-            text: +49 30 1234567, on working days from 9:00 to 18:00, for customers on the Büyüme and Kurumsal plans.
+            text: +49 30 1234567, on working days from 9am to 6pm, for customers on the Büyüme and Kurumsal plans.
           - icon: learn
             title: Knowledge base
             text: Guides and answers to look up, even at six in the morning.
@@ -175,6 +187,18 @@ translations:
           - icon: clock
             title: Status page
             text: Incidents and maintenance windows at a glance, before you have to ask.
+      - id: passende-betreuung
+        layout: band
+        align: center
+        image: service-care
+        heading: "Support that fits the way you work"
+        intro: "Some teams need only a quick answer, others a dedicated contact. Tell us what your working day looks like, and we will recommend the plan that genuinely fits."
+        links:
+          - label: "Ask for advice"
+            to: page:contact
+            query: { intent: sales }
+          - label: "See managed support"
+            to: service:betreuung
       - id: stufen
         layout: comparison
         demo: true
@@ -215,7 +239,7 @@ translations:
               The assistant works with your permissions, never more, and logs every action. Read more in the [guide to approvals](resource:ai-approval).
           - title: What do the plans cost?
             text: |
-              Prices have not been announced yet. The plans are called Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise), and there is also a trial. Details are on the [platform plans](product:platform#preise) page.
+              The prices are provisional. The final price list has not been published yet. The plans are called Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise), and there is also a trial. Details are on the [platform plans](product:platform#preise) page.
           - title: Is there a trial?
             text: |
               Yes. According to the project documents, the trial lasts 14 days. After that you choose a paid plan.
@@ -238,7 +262,7 @@ translations:
     title: "Destek: bugünün yanıtları, yarının yolları"
     summary: Bugün yanıtları nerede bulabileceğinizi ve ürün yayına girdiğinde {{PRODUCT_NAME}} için hangi destek yollarının planlandığını bu sayfada okuyabilirsiniz.
     body: |
-      Sorunuz ister teknik bir konuyla, ister bu siteyle ilgili olsun, ekibimiz size yardımcı olur. Bize formdan yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
+      Sorunuz ister teknik bir konuyla, ister bu siteyle ilgili olsun, ekibimiz size yardımcı olur. Bize e-postayla yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
     sections:
       - id: anfrage
         layout: form
@@ -254,13 +278,13 @@ translations:
             icon: open
             text: Teknik sorularınızı GitHub'da herkese açık olarak sorabilirsiniz. Koddaki her değişikliği de orada satır satır izlersiniz.
             link:
-              label: GitHub sayfamıza gidin
+              label: GitHub sayfasına git
               href: "{{GITHUB_ORG_URL}}"
           - title: Bu sitedeki hatalar
             icon: log
             text: Bu sitede bir şey takılırsa, sorunu sitenin kod deposunda bildirin. Her bildirim siteyi biraz daha iyi yapar.
             link:
-              label: Hata bildirin
+              label: Hata bildir
               href: "{{SITE_ISSUES_URL}}"
           - title: Panelden destek
             icon: support
@@ -290,6 +314,18 @@ translations:
           - icon: clock
             title: Durum sayfası
             text: Arızalar ve bakım saatleri, siz sormak zorunda kalmadan tek bakışta.
+      - id: passende-betreuung
+        layout: band
+        align: center
+        image: service-care
+        heading: "İşletmenize uyan destek"
+        intro: "Bazı ekipler yalnızca kısa bir yanıta ihtiyaç duyar, bazılarıysa kendilerine ayrılmış bir irtibat kişisine. İş gününüzün nasıl geçtiğini anlatın, size gerçekten uyacak planı önerelim."
+        links:
+          - label: "Danışmanlık iste"
+            to: page:contact
+            query: { intent: sales }
+          - label: "Bakım ve desteği incele"
+            to: service:betreuung
       - id: stufen
         layout: comparison
         demo: true
@@ -301,7 +337,7 @@ translations:
           - [E-postayla destek, "yes", "yes", "yes"]
           - [İlk yanıt, 2 iş günü, 1 iş günü, 4 saat]
           - [Telefonla destek, "no", "partial", "yes"]
-          - [Sabit muhatap, "no", "no", "yes"]
+          - [Size ayrılmış irtibat kişisi, "no", "no", "yes"]
           - [Rehberli güncellemeler, "no", "partial", "yes"]
       - id: fragen
         layout: faq
@@ -330,7 +366,7 @@ translations:
               Asistan hiçbir zaman sizin yetkilerinizin ötesine geçmez ve her işlemi kayda geçirir. Ayrıntıları [onay rehberinde](resource:ai-approval) bulabilirsiniz.
           - title: Planların fiyatı ne kadar?
             text: |
-              Fiyatlar henüz açıklanmadı. Planların adları Başlangıç, Büyüme ve Kurumsal. Bunlara bir deneme dönemi ekleniyor. Ayrıntılar [platform planlarında](product:platform#preise) yer alır.
+              Fiyatlar geçicidir. Kesin fiyat listesi henüz yayımlanmadı. Planların adları Başlangıç, Büyüme ve Kurumsal. Bunlara bir deneme dönemi ekleniyor. Ayrıntılar [platform planlarında](product:platform#preise) yer alır.
           - title: Deneme süresi olacak mı?
             text: |
               Evet. Proje belgelerine göre deneme süresi 14 gündür. Deneme bitince ücretli bir plan seçersiniz.
@@ -345,6 +381,6 @@ translations:
           - title: Kendi alan adımı kullanabilir miyim?
             text: |
               Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Daha sonra bir DNS kaydıyla kendi alan adınızı bağlayabilirsiniz.
-          - title: Gelişmeyi nasıl izleyebilirim?
+          - title: Gelişmeleri nasıl izleyebilirim?
             text: |
               [Yol haritası]({{ROADMAP_URL}}) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [GitHub]({{GITHUB_ORG_URL}}) üzerinde görebilirsiniz.

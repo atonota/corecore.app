@@ -64,6 +64,8 @@ test('axe with a desktop dropdown open and with form errors shown', async ({ pag
     await open(page, 'en-gb/contact');
     await page.locator('.lang-item .sub-toggle').click();
     expect(await scan(page, `${scheme} dropdown`)).toEqual([]);
+    // Round 4: an open dropdown lays a scrim over the page; close it before using the form.
+    await page.keyboard.press('Escape');
     await page.locator('main form[data-form] button[type="submit"]').click();
     await expect(page.locator('.form-summary')).toBeVisible();
     expect(await scan(page, `${scheme} errors`)).toEqual([]);

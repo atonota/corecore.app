@@ -50,7 +50,7 @@ translations:
     body: |
       Bir lokanta düşünün. Konuklar salonda oturur, yemek mutfakta pişer, her sipariş de servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur, kendi başına bir web uygulamasıdır. Sunucu mutfaktır. Servis penceresinin adı API'dir ve ikisi yalnız bu pencereden konuşur. İngilizcede bu yapıya “headless” denir.
 
-      ### Size ne kazandırır?
+      ### Bana ne kazandırır?
       - Panel, sunucudan daha hızlı gelişebilir.
       - Aynı API sizin programlarınıza da açıktır.
       - Listeler ve formlar belge tanımlarından üretilir. Bu yüzden yeni bir alan, ekran yeniden kurulmadan panelde belirir.

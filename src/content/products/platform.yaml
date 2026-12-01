@@ -82,8 +82,8 @@ translations:
       - id: preise
         layout: pricing
         demo: true
-        heading: Pläne und Preise
-        intro: "Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch: Der Preis bleibt derselbe."
+        heading: Tarife und Preise
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch: Der Preis bleibt derselbe."
         items:
           - title: Testphase
             price: 0
@@ -158,7 +158,7 @@ translations:
           - title: One panel
             icon: panel
             status: progress
-            text: All applications open in the same panel. The side menu is built from the installed applications . Add one, and it appears there.
+            text: All applications open in the same panel. The side menu is built from the installed applications. Add one, and it appears there.
           - title: Lists and views
             icon: log
             status: progress
@@ -178,7 +178,7 @@ translations:
           - title: Approval by a person
             icon: key
             status: ready
-            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval . Without it, nothing happens.
+            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval. Without it, nothing happens.
           - title: Action log
             icon: log
             status: progress
@@ -194,7 +194,7 @@ translations:
           - title: Multilingual
             icon: local
             status: progress
-            text: All interface text comes from translation files, so nothing is hard-wired. Turkish is the first language.
+            text: All interface text comes from translation files, so nothing is hard-wired. Turkish comes first.
       - id: integrationen
         layout: cards
         heading: Integrations and compatibility
@@ -215,7 +215,7 @@ translations:
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same.
+        intro: "**Provisional prices.** The final price list has not been published yet. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same."
         items:
           - title: Trial
             price: 0
@@ -307,7 +307,7 @@ translations:
             icon: assistant
             status: progress
             text: Asistan panelin yan tarafında açılır. Hiçbir şey olmadan önce, hangi kaydın nasıl değişeceğini size gösterir.
-          - title: Kişi onayı
+          - title: İnsan onayı
             icon: key
             status: ready
             text: Veri yazan her AI işlemi, giriş yapmış bir kişinin onayını bekler. Bu onayı sunucu denetler. Onay yoksa hiçbir şey olmaz.
@@ -315,7 +315,7 @@ translations:
             icon: log
             status: progress
             text: Asistanın attığı her adım kayda geçer. Reddedilen öneriler de bu kayıtta yerini alır.
-          - title: Yardım ve turlar
+          - title: Yardım ve tanıtım turları
             icon: signpost
             status: planned
             text: Her sayfanın kendi yardım metni olacak. Bir sayfayı ilk kez açtığınızda kısa bir tur, önemli olanı size adım adım gösterecek.
@@ -347,7 +347,7 @@ translations:
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez.
+        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez."
         items:
           - title: Deneme
             price: 0
@@ -377,7 +377,7 @@ translations:
               - Destekte dört saat içinde yanıt
               - Operatörler için ikinci kişi onayı
             link:
-              label: Teklif isteyin
+              label: Teklif iste
               to: page:contact
               query: { intent: sales, product_id: platform }
       - id: fragen
@@ -395,7 +395,7 @@ translations:
         heading: Paneli kendi gözlerinizle görün
         intro: Kısa bir tanıtımda platformun bugünkü durumunu gösteriyoruz. Slayt yağmuru da, süslenmiş ekranlar da yok. Hâlâ büyüyen ne varsa adını açıkça koyuyoruz.
         links:
-          - label: Tanıtım isteyin
+          - label: Tanıtım iste
             to: page:contact
             query: { intent: demo, product_id: platform }
           - label: Bütün ürünler

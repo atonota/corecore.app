@@ -34,6 +34,18 @@ translations:
           - icon: heart
             title: Menschen vor Prozessen
             text: Wir bauen Software für Menschen am Rolltor und an der Maschine. Deshalb behandeln wir auch einander so, wie wir behandelt werden möchten.
+      - id: initiativ
+        layout: band
+        align: start
+        image: company-hero
+        heading: "Ihre Stelle ist noch nicht ausgeschrieben?"
+        intro: "Gute Leute kommen selten genau dann, wenn eine Anzeige online geht. Erzählen Sie uns, was Sie können und was Sie antreibt. Wir melden uns, sobald es passt."
+        links:
+          - label: "Schreiben Sie uns"
+            to: page:contact
+            query: { intent: general }
+          - label: "Unternehmen kennenlernen"
+            to: page:company
       - id: vorteile
         layout: iconlist
         demo: true
@@ -50,7 +62,7 @@ translations:
             title: Zeit und Geld zum Lernen
             text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen, dazu vier Lerntage ohne Meetings.
           - icon: open
-            title: Arbeit, die man zeigen kann
+            title: Arbeit mit Ihrer Handschrift
             text: Ihr Code ist öffentlich und trägt Ihren Namen. Was Sie hier bauen, können Sie jedem zeigen, der danach fragt.
           - icon: laptop
             title: Ausstattung nach Wahl
@@ -93,7 +105,7 @@ translations:
           - title: Muss ich Deutsch sprechen?
             text: Nicht für jede Stelle. Unsere Arbeitssprache ist Englisch, viele Kunden sprechen Deutsch oder Türkisch. In jeder Ausschreibung steht, welche Sprachen die Rolle braucht.
           - title: Kann ich vollständig remote arbeiten?
-            text: Ja, solange Sie in einer Zeitzone zwischen London und İstanbul leben. Unsere Büros in Berlin, London und Istanbul stehen Ihnen trotzdem jederzeit offen.
+            text: Ja, solange Sie in einer Zeitzone zwischen London und Istanbul leben. Unsere Büros in Berlin, London und Istanbul stehen Ihnen trotzdem jederzeit offen.
           - title: Wie läuft die bezahlte Praxisaufgabe ab?
             text: Sie erhalten eine kleine Aufgabe aus unserem Alltag und bis zu vier Stunden Zeit, die wir Ihnen vergüten. Danach sprechen wir gemeinsam über Ihre Lösung, nicht über Fehler.
           - title: Stellen Sie auch Berufseinsteigerinnen und -einsteiger ein?
@@ -130,6 +142,18 @@ translations:
           - icon: heart
             title: People before processes
             text: We build software for people at the loading bay and on the shop floor. So we treat one another as we would wish to be treated.
+      - id: initiativ
+        layout: band
+        align: start
+        image: company-hero
+        heading: "Can't see your role advertised?"
+        intro: "Good people rarely turn up just as an advert goes live. Tell us what you can do and what drives you. We will be in touch when the fit is right."
+        links:
+          - label: "Write to us"
+            to: page:contact
+            query: { intent: general }
+          - label: "Get to know us"
+            to: page:company
       - id: vorteile
         layout: iconlist
         demo: true
@@ -191,7 +215,7 @@ translations:
           - title: Can I work fully remotely?
             text: Yes, as long as you live in a time zone between London and İstanbul. Our offices in Berlin, London and İstanbul are still open to you whenever you like.
           - title: How does the paid practical task work?
-            text: You receive a small task from our day-to-day work and up to four hours, which we pay for. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
+            text: You receive a small task from our day-to-day work and up to four paid hours to work on it. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
           - title: Do you hire people early in their careers?
             text: Yes. What counts is how you think and learn. Newcomers get a dedicated buddy for their first months.
           - title: Can I send a speculative application?
@@ -226,6 +250,18 @@ translations:
           - icon: heart
             title: Süreçlerden önce insanlar
             text: Yazılımı yükleme rampasındaki ve makine başındaki insanlar için yapıyoruz. Birbirimize de kendimize davranılmasını istediğimiz gibi davranırız.
+      - id: initiativ
+        layout: band
+        align: start
+        image: company-hero
+        heading: "Aradığınız pozisyon henüz ilan edilmedi mi?"
+        intro: "İyi insanlar nadiren tam ilan yayımlandığı anda çıkagelir. Neler yapabildiğinizi ve sizi neyin harekete geçirdiğini anlatın. Uygun bir yer açıldığında size haber verelim."
+        links:
+          - label: "Bize yazın"
+            to: page:contact
+            query: { intent: general }
+          - label: "Şirket sayfasına git"
+            to: page:company
       - id: vorteile
         layout: iconlist
         demo: true
@@ -259,7 +295,7 @@ translations:
       - id: stimme
         layout: pullquote
         demo: true
-        heading: Ekipten
+        heading: Ekipten bir ses
         items:
           - text: "Burada kimse kaç saat çevrim içi kaldığımı sormuyor. Çözümün ayakta durup durmadığını soruyorlar, sonra da onu birlikte sınamak için zaman ayırıyoruz. Böylesi bir sükûneti daha önce hiçbir yerde yaşamamıştım."
             title: Sophie Wren
@@ -269,7 +305,7 @@ translations:
         layout: steps
         heading: Başvuru nasıl ilerler?
         items:
-          - title: Başvurunuzu gönderin
+          - title: Başvuru
             text: Profilinizi ilan sayfasındaki formla bize iletin. Bir ön yazı eklerseniz seviniriz, ama zorunlu değil.
           - title: Tanışma
             text: Ekipten iki kişiyle 45 dakikalık bir sohbet yaparsınız. Bu görüşmede siz de bize, bizim size sorduğumuz kadar soru sorarsınız.

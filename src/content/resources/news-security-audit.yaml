@@ -21,7 +21,7 @@ translations:
     status: "published"
     slug: "security-review-completed"
     title: "Independent security review completed"
-    summary: "For three weeks an independent team of testers tried to outwit the platform’s sign-in, permissions and logs. The outcome in this demo scenario: every critical finding has been fixed."
+    summary: "For three weeks an independent team of testers tried to outwit the platform's sign-in, permissions and logs. The outcome in this demo scenario: every critical finding has been fixed."
     body: |
       The testers attacked the platform as an outsider would, only with permission and a written record. Every critical finding has been fixed, and the rest are scheduled. More in the [trust centre](page:trust).
   tr-TR:

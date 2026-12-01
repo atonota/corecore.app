@@ -14,6 +14,15 @@ translations:
       - id: alle
         layout: news
         heading: Alle Meldungen
+      - id: hinter-den-meldungen
+        layout: band
+        align: center
+        image: governance-hero
+        heading: "Hinter jeder Meldung steht eine Entscheidung"
+        intro: "Wer verstehen will, warum wir so bauen und wer uns dabei trägt, findet bei Investor Relations die Zahlen, die Gremien und die Regeln, nach denen wir entscheiden."
+        links:
+          - label: "Zu Investor Relations"
+            to: page:investors
       - id: pressefakten
         layout: facts
         demo: true
@@ -50,6 +59,15 @@ translations:
       - id: alle
         layout: news
         heading: All news
+      - id: hinter-den-meldungen
+        layout: band
+        align: center
+        image: governance-hero
+        heading: "Behind every announcement lies a decision"
+        intro: "If you want to understand why we build as we do and who backs us, investor relations sets out the figures, the boards and the rules by which we decide."
+        links:
+          - label: "Go to investor relations"
+            to: page:investors
       - id: pressefakten
         layout: facts
         demo: true
@@ -86,6 +104,15 @@ translations:
       - id: alle
         layout: news
         heading: Bütün haberler
+      - id: hinter-den-meldungen
+        layout: band
+        align: center
+        image: governance-hero
+        heading: "Her haberin ardında bir karar var"
+        intro: "Neden bu yolu seçtiğimizi ve bize kimin destek olduğunu merak ediyorsanız, yatırımcı ilişkileri sayfası rakamları, kurulları ve karar verirken uyduğumuz kuralları anlatır."
+        links:
+          - label: "Yatırımcı ilişkileri sayfasına git"
+            to: page:investors
       - id: pressefakten
         layout: facts
         demo: true
@@ -105,9 +132,9 @@ translations:
       - id: presse
         layout: cta
         heading: Hakkımızda mı yazıyorsunuz?
-        intro: İster röportaj, ister arka plan görüşmesi ya da baskı kalitesinde görsel isteyin, basın ekibimiz bir iş günü içinde size yanıt verir.
+        intro: Röportaj, arka plan görüşmesi ya da baskı kalitesinde görsel için basın ekibimiz bir iş günü içinde size yanıt verir.
         links:
-          - label: Basın talebi gönderin
+          - label: Basın talebi gönder
             to: page:contact
             query: { intent: media }
           - label: Şirketimizi tanıyın

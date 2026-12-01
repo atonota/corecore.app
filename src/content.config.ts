@@ -49,7 +49,7 @@ const section = z.object({
     'cards', 'steps', 'facts', 'prose', 'faq', 'legend', 'links', 'table', 'stats', 'logos', 'quotes', 'pricing', 'team',
     'products', 'services', 'solutions', 'stories', 'resources', 'news', 'jobs', 'form',
     // Round 4 components: each is built once in src/components/blocks and styled with tokens.
-    'bento', 'tabs', 'timeline', 'comparison', 'iconlist', 'cta', 'pullquote', 'statusboard', 'certificates',
+    'bento', 'tabs', 'timeline', 'comparison', 'iconlist', 'cta', 'pullquote', 'statusboard', 'certificates', 'band',
   ]),
   /** Invented demo content that the owner must replace before publishing. */
   demo: z.boolean().optional(),
@@ -58,7 +58,9 @@ const section = z.object({
   heading: z.string(),
   intro: z.string().optional(),
   items: z.array(item).optional(),
-  /** Optional photo for blocks that carry one (cta, pullquote, tabs). */
+  /** Photo band: where the text sits on the photo; "split" adds a stat or quote from the first item. */
+  align: z.enum(['start', 'end', 'center', 'split']).optional(),
+  /** Optional photo for blocks that carry one (cta, pullquote, tabs, band). */
   image: z.string().regex(/^[a-z0-9-]+$/).optional(),
   /** Table and comparison layouts: header row and body rows. In a comparison, the cells "yes", "no" and "partial" become icons. */
   columns: z.array(z.string()).optional(),

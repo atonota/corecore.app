@@ -30,6 +30,18 @@ translations:
             text: Kurze Einheiten mit Ihren eigenen Daten. Führungskräfte entscheiden danach in Sekunden über einen Antrag, auch auf dem Smartphone.
           - title: Betreuung
             text: Updates, Sicherungen und Überwachung übernehmen wir. Sie erhalten jeden Monat einen kurzen Bericht und eine feste Ansprechperson.
+      - id: nach-dem-start
+        layout: band
+        align: center
+        image: support-hero
+        heading: "Wir bleiben, wenn der Alltag beginnt"
+        intro: "Nach dem Start lassen wir Sie nicht allein. Unser Betreuungsteam soll Ihre Einrichtung kennen, in Ihrer Sprache antworten und eingreifen, bevor aus einer Kleinigkeit ein Stillstand wird."
+        links:
+          - label: "Gespräch vereinbaren"
+            to: page:contact
+            query: { intent: sales }
+          - label: "Betreuung und Wartung ansehen"
+            to: service:betreuung
       - id: inklusive
         layout: iconlist
         demo: true
@@ -99,6 +111,18 @@ translations:
             text: Short sessions using your own data. Afterwards, managers decide on a request in seconds, even on a phone.
           - title: Managed support
             text: We take care of updates, backups and monitoring. Every month you receive a short report, and you always have a named contact.
+      - id: nach-dem-start
+        layout: band
+        align: center
+        image: support-hero
+        heading: "We stay when everyday work begins"
+        intro: "We do not leave you alone after go-live. Our support team is meant to know your set-up, answer in your language and step in before a small snag becomes a standstill."
+        links:
+          - label: "Arrange a conversation"
+            to: page:contact
+            query: { intent: sales }
+          - label: "See managed support"
+            to: service:betreuung
       - id: inklusive
         layout: iconlist
         demo: true
@@ -161,13 +185,25 @@ translations:
           - title: İlk görüşme
             text: Bir saat, bir ekran ve sizin sorularınız. Bir şey önermeden önce dinleriz. Ürünün bugün neler yapabildiğini de açıkça söyleriz.
           - title: Keşif
-            text: Ekibinizle aynı masaya oturur, süreçlerin, rollerin ve veri kaynaklarının haritasını çıkarırız. Sonunda kapsamı belli, fiyatı sabit kısa bir plan çıkar.
+            text: Ekibinizle aynı masaya oturur, süreçlerin, rollerin ve veri kaynaklarının haritasını çıkarırız. Sonunda elinizde kapsamı belli, fiyatı sabit kısa bir plan olur.
           - title: Kurulum
             text: Size ayrılmış bir ekip ortamınızı kurar, verilerinizi taşır ve sizinle birlikte örnek örnek kontrol eder.
           - title: Eğitim
             text: Kendi verilerinizle kısa oturumlar. Yöneticiler bundan sonra bir talebi saniyeler içinde, telefondan bile karara bağlar.
           - title: Bakım ve destek
             text: Güncellemeleri, yedekleri ve izlemeyi biz üstleniriz. Her ay kısa bir rapor alırsınız ve her zaman adıyla bildiğiniz bir muhatabınız olur.
+      - id: nach-dem-start
+        layout: band
+        align: center
+        image: support-hero
+        heading: "Günlük iş başladığında da yanınızdayız"
+        intro: "Canlıya geçtikten sonra sizi yalnız bırakmayız. Destek ekibimiz kurulumunuzu tanıyacak, sizin dilinizde yanıt verecek ve küçük bir aksaklık işi durdurmadan devreye girecek."
+        links:
+          - label: "Görüşme ayarla"
+            to: page:contact
+            query: { intent: sales }
+          - label: "Bakım ve desteği incele"
+            to: service:betreuung
       - id: inklusive
         layout: iconlist
         demo: true
@@ -183,7 +219,7 @@ translations:
           - title: Denetlenmiş veri
             icon: check
             text: Her veri aktarımı sizinle birlikte örnekler üzerinden kontrol edilir.
-          - title: Kendi örneğinizle öğrenme
+          - title: Kendi verilerinizle eğitim
             icon: learn
             text: Eğitimde ders kitabı örnekleri değil, sizin kendi verileriniz kullanılır.
           - title: Belgeler
@@ -206,8 +242,8 @@ translations:
         heading: Bize işletmenizi anlatın
         intro: İlk görüşme ücretsizdir ve sizi hiçbir şeye bağlamaz. Görüşmenin sonunda hangi hizmetin gerçekten işinize yarayacağını, hangisini gönül rahatlığıyla atlayabileceğinizi bilirsiniz.
         links:
-          - label: Görüşme ayarlayın
+          - label: Görüşme ayarla
             to: page:contact
             query: { intent: sales }
-          - label: Ürünlere göz atın
+          - label: Ürünlere göz at
             to: page:products

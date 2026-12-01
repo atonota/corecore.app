@@ -50,6 +50,23 @@ translations:
           - icon: heart
             title: Gesundheit und Soziales
             text: Einrichtungen, in denen Dienstpläne über Menschen entscheiden und Datenschutz keine Kür ist.
+      - id: zwischen-regalen
+        layout: band
+        demo: true
+        align: split
+        image: story-nordlicht
+        heading: "Wenn der Antrag schneller ist als der Gabelstapler"
+        intro: "Lösungen bewähren sich nicht im Prospekt, sondern zwischen Regalreihen und Schichtwechseln. Erzählen Sie uns, wo es bei Ihnen hakt, und wir zeigen Ihnen, welche Lösung darauf antwortet."
+        items:
+          - text: "Ich gebe einen Urlaubsantrag frei, während ich die nächste Palette prüfe. Früher hat mich das einen halben Vormittag gekostet."
+            title: "J. Petersen"
+            role: "Schichtleiter, Nordlicht Logistik GmbH (Demo)"
+        links:
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Kundengeschichte lesen"
+            to: customer_story:nordlicht
       - id: weg
         layout: steps
         demo: true
@@ -123,6 +140,23 @@ translations:
           - icon: heart
             title: Health and social care
             text: Organisations where rotas shape people's lives and data protection is never optional.
+      - id: zwischen-regalen
+        layout: band
+        demo: true
+        align: split
+        image: story-nordlicht
+        heading: "When the request moves faster than the forklift"
+        intro: "Solutions prove themselves not in a brochure but between racking aisles and shift changes. Tell us where things stick for you, and we will show you which solution fits."
+        items:
+          - text: "I approve a leave request while I check the next pallet. It used to cost me half a morning."
+            title: "J. Petersen"
+            role: "Shift Lead, Nordlicht Logistik GmbH (Demo)"
+        links:
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Read the customer story"
+            to: customer_story:nordlicht
       - id: weg
         layout: steps
         demo: true
@@ -196,6 +230,23 @@ translations:
           - icon: heart
             title: Sağlık ve sosyal hizmetler
             text: Nöbet çizelgelerinin insanların hayatına yön verdiği ve veri korumanın asla isteğe bağlı olmadığı kurumlar.
+      - id: zwischen-regalen
+        layout: band
+        demo: true
+        align: split
+        image: story-nordlicht
+        heading: "Talep forkliftten hızlı ilerlediğinde"
+        intro: "Çözümler broşürde değil, raf aralarında ve vardiya değişimlerinde kendini kanıtlar. İşin sizde nerede takıldığını anlatın, hangi çözümün buna yanıt verdiğini size gösterelim."
+        items:
+          - text: "Bir sonraki paleti kontrol ederken izin talebini onaylıyorum. Eskiden bu iş yarım sabahımı alırdı."
+            title: "J. Petersen"
+            role: "Vardiya amiri, Nordlicht Logistik GmbH (Demo)"
+        links:
+          - label: "Tanıtım iste"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Müşteri hikâyesini oku"
+            to: customer_story:nordlicht
       - id: weg
         layout: steps
         demo: true
@@ -220,5 +271,5 @@ translations:
           - label: Ekibimizle konuşun
             to: page:contact
             query: { intent: sales }
-          - label: Müşteri hikâyelerini okuyun
+          - label: Müşteri hikâyelerini oku
             to: page:customers

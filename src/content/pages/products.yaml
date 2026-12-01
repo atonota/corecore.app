@@ -63,6 +63,18 @@ translations:
             icon: globe
             status: progress
             text: Jeder Text der Oberfläche stammt aus einer Sprachliste. Türkisch kommt zuerst, Deutsch und Englisch sind vorgesehen.
+      - id: mitwachsen
+        layout: band
+        align: end
+        image: home-hero
+        heading: "Ein Fundament, das mit Ihnen wächst"
+        intro: "Den Anfang macht das Personalwesen. Kundenpflege und Verkauf sollen auf dieselbe Grundlage ziehen, ohne neue Passwörter und ohne neue Einarbeitung. Lassen Sie sich zeigen, wie das aussieht."
+        links:
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Plattform ansehen"
+            to: product:platform
       - id: spaeter
         layout: prose
         heading: Was später folgt
@@ -77,7 +89,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorab gibt es eine kostenlose Testphase von 14 Tagen.
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorab gibt es eine kostenlose Testphase von 14 Tagen."
         items:
           - title: Başlangıç (Einstieg)
             price: 19
@@ -205,6 +217,18 @@ translations:
             icon: globe
             status: progress
             text: Every interface text comes from a language list. Turkish comes first, with German and English intended to follow.
+      - id: mitwachsen
+        layout: band
+        align: end
+        image: home-hero
+        heading: "A foundation that grows with you"
+        intro: "It all begins with human resources. Customer care and sales are meant to move onto the same foundation, with no new passwords and no fresh training. Let us show you what that looks like."
+        links:
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo }
+          - label: "View the platform"
+            to: product:platform
       - id: spaeter
         layout: prose
         heading: What follows later
@@ -219,7 +243,7 @@ translations:
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: A plan covers the platform and the applications it names. All prices in euros per person per month, excluding VAT, and identical in every language. A free 14-day trial comes first.
+        intro: "**Provisional prices.** The final price list has not been published yet. A plan covers the platform and the applications it names. All prices in euros per person per month, excluding VAT, and identical in every language. A free 14-day trial comes first."
         items:
           - title: Başlangıç (Starter)
             price: 19
@@ -270,7 +294,7 @@ translations:
           - title: Do I have to use every product?
             text: No. The platform is the foundation, and you switch on only the applications you actually need. Add one later and it appears in the same panel and the same side menu.
           - title: How does the platform differ from an application?
-            text: The platform takes care of sign-in, permissions, logging, AI approvals and the interface. An application such as {{FIRST_APP_NAME}} brings the domain knowledge, such as leave types or payroll rules.
+            text: The platform takes care of sign-in, permissions, logging, AI approvals and the interface. An application such as {{FIRST_APP_NAME}} brings the domain knowledge, for example leave types or payroll rules.
           - title: When will CRM and Webshop arrive?
             text: Both belong to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies.
           - title: Which licences apply?
@@ -347,6 +371,18 @@ translations:
             icon: globe
             status: progress
             text: Ekrandaki her metin bir dil listesinden gelir. İlk sırada Türkçe var, Almanca ve İngilizce de öngörülüyor.
+      - id: mitwachsen
+        layout: band
+        align: end
+        image: home-hero
+        heading: "Sizinle birlikte büyüyen bir temel"
+        intro: "Yolculuk insan kaynaklarıyla başlıyor. Müşteri ilişkileri ve satış da yeni parola ya da yeniden eğitim gerektirmeden aynı temelin üzerine taşınacak. Bunun neye benzediğini size gösterelim."
+        links:
+          - label: "Tanıtım iste"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Platformu incele"
+            to: product:platform
       - id: spaeter
         layout: prose
         heading: Sırada neler var?
@@ -355,13 +391,13 @@ translations:
 
           Sırayı takvim değil, bağımlılıklar belirler. P5 aşaması ancak ilk uygulama ve ticari katman tamamlandığında başlar.
         links:
-          - label: Yol haritasını görün
+          - label: Yol haritasını gör
             href: "{{ROADMAP_URL}}"
       - id: preise
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: Her plan, platformu ve planda adı geçen uygulamaları kapsar. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir ve fiyat her dilde aynıdır. Ürün açıldığında önce 14 günlük ücretsiz bir deneme sizi bekleyecek.
+        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Her plan, platformu ve planda adı geçen uygulamaları kapsar. Bütün fiyatlar avro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir ve fiyat her dilde aynıdır. Ürün açıldığında önce 14 günlük ücretsiz bir deneme sizi bekleyecek."
         items:
           - title: Başlangıç
             price: 19
@@ -374,7 +410,7 @@ translations:
               - 10 GB dosya alanı
               - E-postayla destek
             link:
-              label: Tanıtım isteyin
+              label: Tanıtım iste
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Büyüme
@@ -389,7 +425,7 @@ translations:
               - 100 GB dosya alanı
               - E-posta ve telefonla destek
             link:
-              label: Tanıtım isteyin
+              label: Tanıtım iste
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Kurumsal
@@ -402,7 +438,7 @@ translations:
               - Rehberli kurulum ve eğitim
               - Veri işleme sözleşmesi
             link:
-              label: Teklif isteyin
+              label: Teklif iste
               to: page:contact
               query: { intent: sales, product_id: platform }
       - id: fragen
@@ -424,8 +460,8 @@ translations:
         heading: Bana hangi ürün uyar?
         intro: İşletmenizi bize iki üç cümleyle anlatın. Nereden başlamanın mantıklı olduğunu gösterelim. Bugün neyin hazır olduğunu, neyin hâlâ büyüdüğünü de açıkça söyleyelim.
         links:
-          - label: Tanıtım isteyin
+          - label: Tanıtım iste
             to: page:contact
             query: { intent: demo }
-          - label: Hizmetlere göz atın
+          - label: Hizmetlere göz at
             to: page:services

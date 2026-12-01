@@ -85,7 +85,7 @@ translations:
     summary: "Ekip rutin işleri AI asistanına bırakmak istiyordu, veri koruma sorumlusu ise kanıt. Brightwell Analytics ikisine birden nasıl ulaştı, her kararı da nasıl kendi elinde tuttu?"
     metric:
       value: "12 saat"
-      label: "Haftada kazanılan rutin iş zamanı"
+      label: "Rutin işlerden haftada kazanılan zaman"
     body: |
       ### Başlangıç
       Ekip, ana verileri temizlemek ve raporları hazırlamak gibi rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu ise kontrolün elden bırakılmamasında ve eksiksiz bir denetim izinde ısrar ediyordu.

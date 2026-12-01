@@ -57,7 +57,7 @@ translations:
         heading: "The approach in three steps"
         items:
           - title: "One panel"
-            text: "Branches, CRM and Webshop open in the same panel. CRM and Webshop are planned and join as soon as they are available."
+            text: "Branches, CRM and Webshop open in the same panel. CRM and Webshop are planned and will join as soon as they are available."
           - title: "Clear permissions"
             text: "Each branch sees only its own data. Head office sees the whole picture."
           - title: "Connection"
@@ -79,7 +79,7 @@ translations:
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Üç adımda yaklaşım"
+        heading: "Üç adımda çözüm"
         items:
           - title: "Tek panel"
             text: "Şubeler aynı panelde çalışır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."

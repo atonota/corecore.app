@@ -75,7 +75,8 @@ test('detail pages link back to their listing; relations show on both sides', as
     const html = await (await request.get(p.url)).text();
     const route = model.get(p.key, p.locale);
     const parent = model.get(route.parentKey, p.locale);
-    expect(html, `${p.url} back link`).toContain(`class="btn btn-secondary back-link" href="${SITE_BASE}${parent.url}"`);
+    // Round 4: the back link sits in the closing photo band.
+    expect(html, `${p.url} back link`).toContain(`back-link" href="${SITE_BASE}${parent.url}"`);
     const rel = model.related(route);
     for (const list of Object.values(rel) as any[]) {
       for (const other of list) expect(html, `${p.url} -> ${other.url}`).toContain(`href="${SITE_BASE}${other.url}"`);

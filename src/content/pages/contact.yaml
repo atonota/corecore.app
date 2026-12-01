@@ -157,5 +157,5 @@ translations:
             title: Genel sorular
             text: Sorunuzu, en iyi yanıtı verebilecek kişiye iletiriz. Destek konuları için lütfen destek sayfasını kullanın.
             link:
-              label: Destek sayfasına gidin
+              label: Destek sayfasına git
               to: page:support

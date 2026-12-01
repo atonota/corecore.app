@@ -94,7 +94,7 @@
   "contact.context_item": "You are asking about: {title}.",
   "contact.context_none": "Choose a topic below. Each topic names the channel that is open today.",
   "notfound.title": "Page not found",
-  "notfound.text": "This address does not exist on the site. The address may have been mistyped.",
+  "notfound.text": "This page does not exist on the site. The address may have been mistyped.",
   "notfound.home": "Go to the home page",
   "redirect.title": "Redirecting to the German home page",
   "redirect.text": "You are being sent to the German home page.",
@@ -220,5 +220,7 @@
   "level.mid": "Mid-level",
   "level.senior": "Senior",
   "level.lead": "Lead",
-  "filter.level": "Filter by level"
+  "filter.level": "Filter by level",
+  "toc.title": "On this page",
+  "toc.aside": "Contents and next step"
 }

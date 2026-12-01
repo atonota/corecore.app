@@ -1,0 +1,84 @@
+---
+// Full-width photo band (HAREKET.md section 6): a photo behind a dark overlay, a heading, one paragraph
+// and one or two buttons. The photo moves more slowly than the page (scroll-driven, motion.css), and
+// stays still with reduced motion or without support. Layouts: text at the start, at the end, centred,
+// or split with a short stat or quote. Text on the overlay keeps AA contrast in both themes.
+import Photo from '../Photo.astro';
+
+interface Props {
+  image: string;
+  locale: string;
+  align?: 'start' | 'end' | 'center' | 'split';
+  headingId: string;
+  /** Heading level: h2 inside a page, the visible heading of the section. */
+  heading: string;
+  intro?: string;
+  actions?: { label: string; href: string; className?: string }[];
+  stat?: { value: string; label: string };
+  quote?: { text: string; name: string; role?: string };
+}
+const { image, locale, align = 'start', headingId, heading, intro, actions = [], stat, quote } = Astro.props;
+---
+
+<div class:list={['band', `band--${align}`]}>
+  <div class="band-media" aria-hidden="true">
+    <Photo id={image} locale={locale} variant="band" decorative />
+  </div>
+  <div class="wrap band-inner">
+    <div class="band-text">
+      <h2 id={headingId}>{heading}</h2>
+      {intro && <div class="band-intro" set:html={intro} />}
+      {
+        actions.length > 0 && (
+          <ul class="actions" role="list">
+            {actions.map((a, i) => (
+              <li>
+                <a class:list={['btn', i === 0 ? 'btn-primary' : 'btn-on-photo', a.className]} href={a.href}>
+                  {a.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </div>
+    {
+      align === 'split' && (stat || quote) && (
+        <div class="band-aside">
+          {stat && (
+            <p class="band-stat">
+              <strong>{stat.value}</strong>
+              <span>{stat.label}</span>
+            </p>
+          )}
+          {quote && (
+            <figure class="band-quote">
+              <blockquote>
+                <p>{quote.text}</p>
+              </blockquote>
+              <figcaption>
+                <strong>{quote.name}</strong>
+                {quote.role && <span>{quote.role}</span>}
+              </figcaption>
+            </figure>
+          )}
+        </div>
+      )
+    }
+  </div>
+</div>
+
+<script>
+  // Window parallax: a band near the viewport gets data-near, and its photo becomes fixed (motion.css).
+  // Before that the photo stays inside the band, so it loads lazily like any other photo below the fold.
+  const bands = Array.from(document.querySelectorAll<HTMLElement>('.band'));
+  if (bands.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) e.target.toggleAttribute('data-near', e.isIntersecting);
+      },
+      { rootMargin: '50% 0px' },
+    );
+    for (const b of bands) observer.observe(b);
+  }
+</script>

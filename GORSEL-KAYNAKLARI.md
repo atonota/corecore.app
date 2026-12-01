@@ -227,7 +227,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Mid-Level Customer Success Uzmanı (Türkiye)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Mid-Level Customer Success Yöneticisi (Türkiye)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## jobs/job-design.jpg
@@ -238,7 +238,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Amélie Mourichon, https://unsplash.com/@amayli
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Mid-Level Product Designer“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Mid-Level Ürün Tasarımcısı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## jobs/job-frontend.jpg
@@ -282,7 +282,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Alexander Pemberton, https://unsplash.com/@socios
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında. „Mid-Level Technical Writer“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında. „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## people/portrait-aksoy.jpg
@@ -377,7 +377,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Brooke Balentine, https://unsplash.com/@brookebalentine
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfası, „Ekipten“ bölümü, Sophie Wren yanında. „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
+- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfası, „Ekipten bir ses“ bölümü, Sophie Wren yanında. „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 

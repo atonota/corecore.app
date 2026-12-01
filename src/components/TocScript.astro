@@ -1,0 +1,26 @@
+---
+// Marks the table-of-contents link of the section being read (aria-current="location").
+---
+
+<script>
+  // Table of contents: the link of the section being read carries aria-current="location".
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.toc a'));
+  if (links.length) {
+    const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter((el): el is HTMLElement => !!el);
+    const mark = (id: string) => {
+      for (const a of links) {
+        if (a.hash.slice(1) === id) a.setAttribute('aria-current', 'location');
+        else a.removeAttribute('aria-current');
+      }
+    };
+    for (const a of links) a.addEventListener('click', () => mark(a.hash.slice(1)));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) mark(visible[0].target.id);
+      },
+      { rootMargin: '0px 0px -70% 0px' },
+    );
+    for (const t of targets) observer.observe(t);
+  }
+</script>

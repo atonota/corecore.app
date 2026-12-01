@@ -78,7 +78,7 @@ translations:
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Üç adımda yaklaşım"
+        heading: "Üç adımda çözüm"
         items:
           - title: "Panelden talep"
             text: "Çalışanlar talebi panelden, gerekirse telefonlarından açar. Hiçbir formun artık elden ele dolaşması gerekmez."

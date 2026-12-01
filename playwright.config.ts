@@ -34,6 +34,9 @@ export default defineConfig({
     baseURL: BASE_URL,
     trace: 'retain-on-failure',
     storageState: CONSENT_STATE,
+    // Round 4 batch 3: parallax and reveal follow the scroll position. Layout, contrast and overlap checks
+    // read the settled page, so every test runs with reduced motion; tests/motion.spec.ts switches it back on.
+    reducedMotion: 'reduce',
     screenshot: 'only-on-failure',
   },
   webServer: [

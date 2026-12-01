@@ -30,6 +30,18 @@ translations:
           - icon: learn
             title: Artikel
             text: Hintergründe und Gedanken zu offener Software, Personalwesen und Arbeit mit KI.
+      - id: offene-frage
+        layout: band
+        align: end
+        image: contact-hero
+        heading: "Ihre Frage steht in keinem Leitfaden?"
+        intro: "Manche Antworten passen auf keine Seite, weil sie von Ihrem Betrieb abhängen. Schreiben Sie uns. Wir antworten mit dem, was wir wissen, und sagen ehrlich, was noch ungeklärt ist."
+        links:
+          - label: "Schreiben Sie uns"
+            to: page:contact
+            query: { intent: general }
+          - label: "Zum Support"
+            to: page:support
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
@@ -66,6 +78,18 @@ translations:
           - icon: learn
             title: Articles
             text: Background and reflections on open software, HR and working alongside AI.
+      - id: offene-frage
+        layout: band
+        align: end
+        image: contact-hero
+        heading: "Can't find your answer in our guides?"
+        intro: "Some answers will not fit on any page, because they depend on your business. Write to us. We will answer with what we know and say honestly what is still unresolved."
+        links:
+          - label: "Write to us"
+            to: page:contact
+            query: { intent: general }
+          - label: "Go to support"
+            to: page:support
       - id: dokumentation
         layout: links
         heading: Technical documentation
@@ -102,12 +126,24 @@ translations:
           - icon: learn
             title: Makaleler
             text: Açık yazılım, insan kaynakları ve AI ile çalışmak üzerine arka plan yazıları ve düşünceler.
+      - id: offene-frage
+        layout: band
+        align: end
+        image: contact-hero
+        heading: "Sorunuzun yanıtı hiçbir rehberde yok mu?"
+        intro: "Bazı yanıtlar işletmenize bağlı olduğu için hiçbir sayfaya sığmaz. Bize yazın. Bildiklerimizle yanıt verelim, henüz netleşmeyen noktaları da açıkça söyleyelim."
+        links:
+          - label: "Bize yazın"
+            to: page:contact
+            query: { intent: general }
+          - label: "Destek sayfasına git"
+            to: page:support
       - id: dokumentation
         layout: links
         heading: Teknik belgeler
         intro: Gereksinimler, kararlar ve yol haritası projenin herkese açık sitesinde gözler önünde duruyor. Yapı taşlarının teknik olarak birbirine nasıl kenetlendiğini ise geliştirici sitesi anlatıyor.
         links:
-          - label: Proje belgelerini açın
+          - label: Proje belgelerini aç
             href: "{{GUIDELINE_URL}}"
-          - label: Geliştirici sitesine gidin
+          - label: Geliştirici sitesine git
             href: "{{DEV_SITE_URL}}"

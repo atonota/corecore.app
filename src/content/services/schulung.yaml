@@ -12,7 +12,7 @@ translations:
     status: "published"
     slug: "schulung"
     title: "Schulung"
-    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratorinnen und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
+    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte sowie Administratorinnen und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
     body: |
       Wir schulen Ihr Team online oder vor Ort. Keine Schulung dauert länger als zwei Stunden, und geübt wird an Ihren eigenen Daten statt an Lehrbuchfällen.
 
@@ -137,7 +137,7 @@ translations:
         heading: "Kendine güvenen bir ekip"
         intro: "Hangi rolde kaç kişinin öğreneceğini bize söyleyin. İş gününüze uyan bir plan önerelim."
         links:
-          - label: "Eğitim isteyin"
+          - label: "Eğitim iste"
             to: page:contact
             query: { intent: sales, service_id: schulung }
           - label: "Bütün hizmetler"

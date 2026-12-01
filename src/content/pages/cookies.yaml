@@ -97,7 +97,7 @@ translations:
         columns: ["Cookie", "Zweck", "Speicherdauer", "Anbieter"]
         rows:
           - ["_ga", "Unterscheidet Besucher anhand einer zufällig erzeugten Kennung", "2 Jahre", "Google, Erstanbieter-Cookie"]
-          - ["_ga_<ID>", "Speichert den Sitzungsstatus für diese Website. <ID> steht für die Kennung des Datenstroms", "2 Jahre", "Google, Erstanbieter-Cookie"]
+          - ["_ga_<ID>", "Speichert den Sitzungsstatus für diese Website (<ID> steht für die Kennung des Datenstroms)", "2 Jahre", "Google, Erstanbieter-Cookie"]
       - id: marketing
         layout: prose
         heading: Marketing
@@ -542,7 +542,7 @@ translations:
         layout: prose
         heading: Pazarlama
         intro: |
-          Pazarlama hizmetlerinin amacı başkadır. Bu hizmetler, bir reklamın ziyarete ya da talebe dönüşüp dönüşmediğini ölçer ve burada yaptığınız ziyarete uygun reklamları size başka sitelerde ve sosyal ağlarda gösterir. Bunun için tanımlayıcıları pek çok site arasında birbirine bağlarlar. Bu kategorideki dört hizmetin tümü ancak “Pazarlama” kategorisine onay vermenizden sonra yüklenir.
+          Pazarlama hizmetlerinin amacı başkadır. Bu hizmetler, bir reklamın ziyarete ya da talebe dönüşüp dönüşmediğini ölçer ve burada yaptığınız ziyarete uygun reklamları size başka sitelerde ve sosyal ağlarda gösterir. Bunun için tanımlayıcıları pek çok site arasında birbirine bağlar. Bu kategorideki dört hizmetin tümü ancak “Pazarlama” kategorisine onay vermenizden sonra yüklenir.
       - id: meta-pixel
         layout: table
         heading: Meta Pikseli (Facebook ve Instagram)
@@ -631,7 +631,7 @@ translations:
             text: Bir hizmet, ancak siz o hizmetin kategorisine onay verdikten sonra yüklenir. Bugün site, onay verseniz bile burada anlatılan hizmetlerin hiçbirini yüklemez.
       - id: settings
         layout: prose
-        heading: Çerez ayarlarını değiştirmek ya da rızanızı geri almak
+        heading: Çerez ayarlarımı nasıl değiştiririm, rızamı nasıl geri alırım?
         intro: |
           Kararınız hiçbir zaman kesin değildir. Her sayfanın alt bölümündeki “Çerez ayarları” bağlantısı bildirimi dilediğiniz an yeniden açar. Orada verdiğiniz rızayı tümüyle ya da tek tek kategoriler için geri alabilir, daha önce reddettiğiniz kategorilere sonradan izin verebilirsiniz. Rızayı geri almak, rıza vermek kadar kolaydır.
 
@@ -653,7 +653,7 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: Bu site bugün çerez kullanıyor mu?
-            text: Hayır. Site bugün yalnızca çerez tercihinizi ve bir seçim yaptıysanız tema seçiminizi yerel depolama alanında saklar. Altı hizmetin hiçbiri yüklenmez.
+            text: Hayır. Site bugün yalnızca çerez tercihinizi ve bir tema seçtiyseniz o temayı yerel depolama alanında saklar. Altı hizmetin hiçbiri yüklenmez.
           - title: Her şeyi reddedersem ne olur?
             text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Her ziyarette size yeniden sormamak için yalnızca reddettiğinizi kaydederiz.
           - title: Politika neden bir Rus hizmetini anlatıyor?

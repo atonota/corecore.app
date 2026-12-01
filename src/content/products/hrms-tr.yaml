@@ -251,8 +251,8 @@ translations:
         heading: "Telefona sığan insan kaynakları"
         intro: "Bir izin talebinin {{FIRST_APP_NAME}} içinde nasıl yol aldığını görmek ister misiniz? Bugünkü durumu gösterelim, şirketinizde geçerli kuralları da dinleyelim."
         links:
-          - label: "Tanıtım isteyin"
+          - label: "Tanıtım iste"
             to: page:contact
             query: { intent: demo, product_id: hrms-tr }
-          - label: "Kurulum hizmetine göz atın"
+          - label: "Kurulum hizmetine göz at"
             to: service:einfuehrung

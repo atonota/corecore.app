@@ -10,20 +10,20 @@ translations:
   de-DE:
     status: "published"
     slug: "mid-level-full-stack-entwickler"
-    title: "Mid-Level Full-stack-Entwickler (Python, React) (m/w/d)"
+    title: "Mid-Level Full-Stack-Entwickler (Python, React) (m/w/d)"
     summary: "Sie bauen Funktionen vom Datenmodell bis zur Schaltfläche, in Python auf dem Server und in React im Panel, mit Tests auf beiden Seiten."
     location: "Istanbul oder remote"
     team: "Entwicklung"
     body: |
       ### Ihre Aufgaben
-      - Sie entwickeln Funktionen durchgehend: Datenmodell, API und Oberfläche im Panel.
-      - Sie schreiben zuerst den Test, dann den Code, der ihn bestehen lässt.
+      - Sie entwickeln Funktionen von Anfang bis Ende: Datenmodell, API und Oberfläche im Panel.
+      - Sie schreiben zuerst den Test, dann den Code, der ihn grün werden lässt.
       - Sie arbeiten eng mit Produktdesign und Kundenerfolg zusammen und zeigen früh, was entsteht.
 
       ### Was Sie mitbringen
-      - Zwei bis vier Jahre Erfahrung mit Python und mit React und TypeScript
+      - Zwei bis vier Jahre Erfahrung mit Python sowie mit React und TypeScript
       - Erfahrung mit Frappe ist ein starkes Plus, aber keine Voraussetzung
-      - Gutes Deutsch oder Englisch, Türkisch ist ein Plus
+      - Gutes Deutsch oder Englisch, Türkischkenntnisse sind willkommen
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -41,12 +41,12 @@ translations:
       ### Your tasks
       - You build features end to end: data model, API and the screen in the panel.
       - You write the test first, then the code that makes it pass.
-      - You work closely with product design and customer success and show early what is taking shape.
+      - You work closely with product design and customer success and show your work early, while it is still taking shape.
 
       ### What you bring
-      - Two to four years of experience with Python and with React and TypeScript
+      - Two to four years' experience with Python, React and TypeScript
       - Experience with Frappe is a strong plus, though not a requirement
-      - Good German or English, with Turkish a welcome plus
+      - Good German or English; Turkish is an advantage
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -62,17 +62,17 @@ translations:
     team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
-      - Özellikleri baştan sona geliştirirsiniz: veri modeli, API ve paneldeki ekran.
+      - Bir özelliğin veri modelini, API'sini ve paneldeki ekranını tek elden geliştirirsiniz.
       - Önce testi, sonra o testi geçen kodu yazarsınız.
       - Ürün tasarımı ve müşteri başarısı ekipleriyle yakın çalışır, ortaya çıkanı erkenden gösterirsiniz.
 
-      ### Aradığımız deneyim
-      - Python ile React ve TypeScript üzerinde iki ila dört yıllık deneyim
+      ### Aradığımız nitelikler
+      - Python, React ve TypeScript ile iki ila dört yıllık deneyim
       - Frappe deneyimi güçlü bir artıdır ama şart değildir
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bir artıdır
+      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
     sections:
       - id: "bewerbung"
         layout: "form"
         form: "application"
         demo: true
-        heading: "Başvurun"
+        heading: "Hemen başvurun"

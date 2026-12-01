@@ -220,5 +220,7 @@
   "level.mid": "Mid-Level",
   "level.senior": "Senior",
   "level.lead": "Lead",
-  "filter.level": "Nach Stufe filtern"
+  "filter.level": "Nach Stufe filtern",
+  "toc.title": "Auf dieser Seite",
+  "toc.aside": "Inhalt und nächster Schritt"
 }

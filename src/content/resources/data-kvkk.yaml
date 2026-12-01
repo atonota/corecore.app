@@ -33,7 +33,7 @@ translations:
     status: "published"
     slug: "your-data-and-kvkk"
     title: "Where your data lives, and what Türkiye's KVKK says about it"
-    summary: "In Germany and Finland, each company in a database of its own: this is how {{PRODUCT_NAME}} will store your data. What the Turkish data protection law KVKK requires, and how the KVKK programme responds."
+    summary: "In Germany and Finland, each company in a database of its own: this is how {{PRODUCT_NAME}} will store your data. You will also learn what the Turkish data protection law KVKK requires, and how the KVKK programme responds."
     body: |
       KVKK is the Turkish law on the protection of personal data. Anyone who knows the European GDPR will recognise many of its principles. {{PRODUCT_NAME}} is being designed around it.
 

@@ -6,7 +6,7 @@ translations:
   de-DE:
     status: published
     title: Danke für Ihr Interesse
-    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Schreiben Sie uns bis dahin bitte per E-Mail."
+    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Bis es angeschlossen ist, schreiben Sie uns bitte per E-Mail."
     body: |
       Die Formulare dieser Website sind noch nicht angeschlossen. Ihre Eingaben haben Ihr Gerät nicht verlassen, und bei uns ist keine Nachricht angekommen.
 
@@ -26,4 +26,4 @@ translations:
     body: |
       Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
 
-      Bize bugün ulaşmak isterseniz lütfen info@example.com adresine yazın. Formlar bağlandığında talebiniz doğrudan ekibimize ulaşacak.
+      Bize bugün ulaşmak isterseniz lütfen info@example.com adresine yazın. Formlar bağlandığında talebiniz doğrudan ekibimize gidecek.

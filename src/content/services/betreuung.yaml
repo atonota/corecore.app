@@ -127,10 +127,10 @@ translations:
           - title: "Aylık rapor"
             icon: chart
             text: "Tek sayfa: neler çalıştı, neyi iyileştirdik, sırada ne var."
-          - title: "Yasal değerler"
+          - title: "Yasal oranlar ve tutarlar"
             icon: clock
             text: "{{FIRST_APP_NAME}} uygulamasındaki değerleri her yıl, ilk bordro hesabından önce güncelleriz."
-          - title: "Adıyla bilinen muhatap"
+          - title: "Size ayrılmış irtibat kişisi"
             icon: support
             text: "Tek bir isim, tek bir numara ve ortamınızı tanıyan tek bir insan."
       - id: start
@@ -138,7 +138,7 @@ translations:
         heading: "Mesai bittikten sonra da sakin bir işleyiş"
         intro: "Hangi işleri bizim üstleneceğimizi, hangilerinin ekibinizde kalacağını birlikte konuşalım. Ardından teklifimiz açık seçik önünüzde olur."
         links:
-          - label: "Teklif isteyin"
+          - label: "Teklif iste"
             to: page:contact
             query: { intent: sales, service_id: betreuung }
           - label: "Bütün hizmetler"

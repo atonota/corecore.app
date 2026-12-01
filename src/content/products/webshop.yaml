@@ -63,7 +63,7 @@ translations:
     title: Webshop
     summary: Sell online, with a catalogue, a basket and orders in the same panel as every other application. Planned for phase P5.
     body: |
-      The Webshop is an application for selling online: your company's shop window onto the street. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
+      The Webshop is an application for selling online: your company's shop window onto the street. Like the CRM, it is planned for phase P5 and will be switched on as a separate application.
     sections:
       - id: "was-ist"
         layout: "prose"
@@ -97,7 +97,7 @@ translations:
           - title: "Can the AI change prices or orders?"
             text: "Not without you. The assistant can propose changes, but they run only after approval from a signed-in person."
           - title: "Can I have a say now?"
-            text: "Gladly. Requirements and the roadmap are public, and we welcome your ideas for a webshop through the contact form."
+            text: "Yes, please do. Requirements and the roadmap are public, and we welcome your ideas for a webshop through the contact form."
       - id: start
         layout: cta
         heading: "Your shop window, wired to the stockroom"
@@ -134,7 +134,7 @@ translations:
             icon: log
             status: planned
             text: Siparişler, fatura ve kargo durumlarıyla birlikte doğrudan panele düşer. Kimsenin onları elle bir yerden bir yere aktarması gerekmez.
-          - title: Euro ile ödeme
+          - title: Avro ile ödeme
             icon: transfer
             status: planned
             text: Kartla ödeme ve havale planlandı. Her tutar euro üzerinden hesaplanır.
@@ -155,7 +155,7 @@ translations:
         heading: "Deponuza bağlı bir vitrin"
         intro: "Bugün internetten satış yapıyor musunuz, yoksa başlamak mı istiyorsunuz? Bize anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
         links:
-          - label: "İsteklerinizi iletin"
+          - label: "İsteklerimi ilet"
             to: page:contact
             query: { intent: general, product_id: webshop }
           - label: "Bütün ürünler"
