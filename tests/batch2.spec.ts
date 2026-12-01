@@ -40,16 +40,27 @@ test.describe('checkbox', () => {
       const before = await box.evaluate((el) => getComputedStyle(el).backgroundColor);
       await label.click();
       await expect(row.locator('input')).toBeChecked();
-      await page.waitForTimeout(50);
-      const after = await box.evaluate((el) => ({ bg: getComputedStyle(el).backgroundColor, dash: getComputedStyle(el.querySelector('svg')!).strokeDashoffset }));
-      expect(after.bg).not.toBe(before);
-      expect(parseFloat(after.dash)).toBe(0);
+      // The colour and the check mark change through a short transition. On a busy runner WebKit can report the
+      // start value for longer than a fixed wait, so wait for the settled state instead.
+      await expect.poll(() => box.evaluate((el) => getComputedStyle(el).backgroundColor)).not.toBe(before);
+      await expect.poll(() => box.evaluate((el) => parseFloat(getComputedStyle(el.querySelector('svg')!).strokeDashoffset))).toBe(0);
       // Hover changes the border colour; it reverses.
+      // Uncheck, move the pointer away and read the border once it has stopped changing.
       await label.click();
-      const idle = await box.evaluate((el) => getComputedStyle(el).borderTopColor);
+      await expect(row.locator('input')).not.toBeChecked();
+      await page.mouse.move(0, 0);
+      const border = () => box.evaluate((el) => getComputedStyle(el).borderTopColor);
+      let idle = await border();
+      await expect
+        .poll(async () => {
+          const previous = idle;
+          await page.waitForTimeout(100);
+          idle = await border();
+          return idle === previous;
+        })
+        .toBe(true);
       await row.hover();
-      await page.waitForTimeout(50);
-      expect(await box.evaluate((el) => getComputedStyle(el).borderTopColor)).not.toBe(idle);
+      await expect.poll(border).not.toBe(idle);
     });
   }
 
