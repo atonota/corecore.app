@@ -12,7 +12,7 @@ translations:
     slug: "junior-frontend-entwickler"
     former_slugs: ["frontend-entwicklerin-oder-entwickler"]
     title: "Junior Frontend-Entwickler (React, TypeScript) (m/w/d)"
-    summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
+    summary: "Sie bauen das Panel mit React und einem Designsystem, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
     location: "Berlin oder remote"
     team: "Entwicklung"
     body: |
@@ -35,7 +35,7 @@ translations:
     slug: "junior-frontend-developer"
     former_slugs: ["frontend-developer"]
     title: "Junior Frontend Developer (React, TypeScript)"
-    summary: "You build the panel with React and Ant Design, for the phone first and then for every larger screen."
+    summary: "You build the panel with React and a design system, for the phone first and then for every larger screen."
     location: "Berlin or remote"
     team: "Engineering"
     body: |
@@ -58,7 +58,7 @@ translations:
     slug: "junior-frontend-gelistirici"
     former_slugs: ["on-yuz-gelistirici"]
     title: "Junior Frontend Geliştirici (React, TypeScript)"
-    summary: "Paneli React ve Ant Design ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
+    summary: "Paneli React ve bir tasarım sistemi ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
     location: "Berlin ya da uzaktan"
     team: "Yazılım geliştirme"
     body: |

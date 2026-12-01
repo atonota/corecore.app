@@ -5,7 +5,8 @@
 // Usage:
 //   node scripts/white-label-guard.mjs                 scan dist, dist-pseudo, public and the src copy and code
 //   node scripts/white-label-guard.mjs <dir|file>...   scan the given paths
-//   node scripts/white-label-guard.mjs --hash <term>   print the hash line for a new term (keep the term itself out of the repo)
+//   node scripts/white-label-guard.mjs --hash <term>   print the hash for a new term or phrase (lowercase, words joined
+//                                                      by one space; keep the term itself out of the repo)
 //
 // A hit prints the family, the file and the matching word, and the script exits with code 1.
 import { createHash } from 'node:crypto';
@@ -20,6 +21,8 @@ export const sha = (s) => createHash('sha256').update(s).digest('hex');
 
 const FAMILY = new Map();
 for (const [family, hashes] of Object.entries(DATA.families)) for (const h of hashes) FAMILY.set(h, family);
+const PHRASE = new Map();
+for (const [family, hashes] of Object.entries(DATA.phrases ?? {})) for (const h of hashes) PHRASE.set(h, family);
 const LENGTHS = [...new Set(DATA.substringLengths)].sort((a, b) => a - b);
 
 // Crawler user-agent names stay in robots.txt and ai.txt: they block crawlers and say nothing about the stack.
@@ -42,9 +45,24 @@ function words(text) {
   return out;
 }
 
-/** Families found in a text, with the word that matched. */
+/** Two- and three-word phrases (any script), for names that are ordinary words on their own. */
+function phrases(text) {
+  const w = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const out = new Set();
+  for (let i = 0; i < w.length; i++) {
+    if (i + 1 < w.length) out.add(`${w[i]} ${w[i + 1]}`);
+    if (i + 2 < w.length) out.add(`${w[i]} ${w[i + 1]} ${w[i + 2]}`);
+  }
+  return out;
+}
+
+/** Families found in a text, with the word or phrase that matched. */
 export function findBanned(text, { skipFamily } = {}) {
   const hits = [];
+  for (const p of phrases(text)) {
+    const f = PHRASE.get(sha(p));
+    if (f && f !== skipFamily) hits.push({ family: f, word: p });
+  }
   for (const w of words(text)) {
     const whole = FAMILY.get(sha(w));
     if (whole && whole !== skipFamily) {
