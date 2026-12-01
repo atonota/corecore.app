@@ -27,9 +27,9 @@ translations:
   tr-TR:
     status: published
     title: Hizmetler
-    summary: "{{PRODUCT_NAME}} için kurulum, eğitim, bakım ve entegrasyon hizmetleri."
+    summary: "{{PRODUCT_NAME}} platformu için kurulum, eğitim, bakım ve entegrasyon hizmetleri. Bu hizmetleri, tek bir ayara dokunmadan önce işinizi anlamak isteyen bir ekip veriyor."
     body: |
-      Ekibimiz ilk görüşmeden günlük kullanıma kadar yanınızdadır. Her hizmet {{PRODUCT_NAME}} ürünlerine göre hazırlanır.
+      İyi bir yazılım, tek başına kimsenin iş gününü değiştirmez. Ekibimiz ilk görüşmeden günlük işleyişe kadar yanınızda durur. Her hizmetimiz {{PRODUCT_NAME}} ürünlerine göre biçimlenir.
     sections:
       - id: alle
         layout: services

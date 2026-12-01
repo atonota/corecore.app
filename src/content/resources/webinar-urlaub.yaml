@@ -43,13 +43,13 @@ translations:
     status: "published"
     slug: "web-semineri-izin-talepleri"
     title: "Web semineri: izin taleplerini on dakikada kurun"
-    summary: "Soru cevaplı canlı gösterim. Çevrim içi, 45 dakika."
+    summary: "Çevrim içi, 45 dakikalık canlı bir gösterim. İzin türlerini, onay adımlarını ve rolleri gözünüzün önünde kuruyor, ardından sorularınızı yanıtlıyoruz."
     body: |
-      Bu seminerde izin türlerini, onayları ve rolleri on dakikada nasıl kuracağınızı gösteriyoruz.
+      Üç gün evrak sepetinde bekleyen kâğıt izin formunun devri kapandı. Bu seminerde izin türlerini, onay adımlarını ve rolleri kronometre önünde, on dakikada canlı kuruyoruz.
 
       ### Akış
-      - Panelde gösterim
-      - AI asistanıyla onay
-      - Sorular
+      - Panelde canlı gösterim
+      - AI asistanı önerir, bir kişi onaylar
+      - Soru cevap bölümü
 
-      Katılım ücretsizdir. [İletişim sayfasından](page:contact) kayıt olun.
+      Katılım ücretsizdir. Kaydınızı [iletişim sayfasından](page:contact) yapabilirsiniz.

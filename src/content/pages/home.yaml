@@ -299,52 +299,52 @@ translations:
             href: "{{GITHUB_ORG_URL}}"
   tr-TR:
     status: published
-    title: Şirket uygulamalarınız tek panelde
-    summary: "{{PRODUCT_NAME}}, şirketinizin uygulamalarını tek panelde toplar. Panel önce telefon için tasarlanır. AI asistanı iş önerir. Her adımı bir kişi onaylar."
+    title: Bütün şirketiniz tek panelde. Son söz her zaman sizde.
+    summary: "{{PRODUCT_NAME}} platformu, şirketinizin uygulamalarını tek bir panelde buluşturur ve bu paneli önce cebinizdeki telefon için tasarlar. AI asistanı bir sonraki adımı önerir. Bir insan onay vermeden tek bir adım bile atılmaz."
     sections:
       - id: stand
         layout: legend
-        heading: Ürünün bugünkü durumu
+        heading: Bugün nerede duruyoruz?
         intro: |
-          {{PRODUCT_NAME}} henüz kullanıma açık değil. Proje ekibi ürünün temelini ve ilk uygulamayı geliştiriyor.
+          {{PRODUCT_NAME}} henüz kullanıma açık değil. Şu sıralar ürünün temeli ve ilk uygulaması katman katman, herkesin gözü önünde kuruluyor.
 
-          Bu sitede her özelliğin yanında bir durum etiketi var. Etiketler size bugünkü durumu dürüstçe anlatır.
+          Bu yüzden sitedeki her özelliğin yanında küçük bir etiket duruyor. Böylece her satırda bugünü mü, yoksa henüz yolda olan bir hedefi mi okuduğunuzu bir bakışta anlarsınız.
       - id: nutzen
         layout: cards
-        heading: "{{PRODUCT_NAME}} size ne sunacak?"
-        intro: Aşağıdaki maddeler ürünün temel fikirlerini anlatır. Her maddenin bugünkü durumu yanında yazar.
+        heading: "{{PRODUCT_NAME}} platformu neyi hedefliyor?"
+        intro: Ürünü altı temel fikir taşıyor. Her birinin yanına, bugün ne kadar yol aldığını dürüstçe yazdık.
         items:
-          - title: Tek panel
+          - title: Her şey tek panelde
             icon: panel
             status: progress
-            text: Şirketinizin uygulamaları aynı panelde çalışır. Listeler, formlar ve raporlar aynı düzende görünür. Ekibiniz yalnız bir ekranı öğrenir.
-          - title: Türkiye için hazırlanır
+            text: Uygulamalarınız aynı panelde açılır. Listeler, formlar ve raporlar nereye giderseniz gidin aynı düzeni izler. Bir ekranı öğrenen, hepsini öğrenmiş olur.
+          - title: Türkiye'nin kurallarıyla
             icon: local
             status: progress
-            text: İlk uygulama Türkiye'deki bordro ve izin kurallarına göre hazırlanıyor. Giriş ekranları önce Türkçe hazırlanıyor.
+            text: İlk uygulama, Türkiye'deki bordro ve izin kurallarına göre hazırlanıyor. Giriş ekranları da önce Türkçe konuşuyor. Yerel mevzuat burada sonradan eklenen bir yama değil, yolun başladığı yer.
           - title: Önce telefon
             icon: phone
             status: progress
-            text: Ekranlar önce telefon için tasarlanır. Sonra tablet ve bilgisayar ekranına genişler.
+            text: Her görünüm önce küçük ekran için tasarlanır. Aklımızdaki kişi, iki depo turu arasında telefonuna kısaca göz atan vardiya amiridir. Görünüm tablete ve bilgisayara ancak bundan sonra genişler.
           - title: Onay bekleyen AI asistanı
             icon: assistant
             status: progress
-            text: AI, yapay zekâ demektir. AI asistanı size bir iş önerir. Öneri, bir kişi onaylamadan çalışmaz. Her işlem kayda geçer.
-          - title: KVKK'ya dikkat
+            text: AI asistanı bir iş adımı önerir, o kadar. Adım ancak bir kişi onay verdiğinde çalışır. Her işlem kayda geçer.
+          - title: KVKK'ya göre veri koruma
             icon: privacy
             status: progress
-            text: KVKK, kişisel verileri koruma kanunudur. Ürün bu kanuna göre tasarlanır. KVKK programı hazırlanıyor.
+            text: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Ürün, sonradan yamanmak yerine en baştan bu kanunu gözeterek tasarlanıyor. Bir KVKK programı da hazırlanıyor.
           - title: Açık kaynak
             icon: open
-            text: "{{PRODUCT_NAME}} kodu MIT lisansıyla açıktır. Kodu herkes okuyabilir. Proje belgeleri de herkese açıktır."
+            text: "{{PRODUCT_NAME}} platformunun kendi kodu MIT lisansıyla yayımlanır ve herkes okuyabilir. Gereksinimler, kararlar ve yol haritası da ortada. Bize inanmak zorunda değilsiniz, gidip kendiniz bakabilirsiniz."
       - id: produkte
         layout: products
         heading: Ürünler
-        intro: İlk uygulama {{FIRST_APP_NAME}} olacak. {{FIRST_APP_NAME}}, insan kaynakları uygulamasıdır. Uygulama {{PRODUCT_NAME}} platformunda çalışır.
+        intro: İlk adımı insan kaynakları için geliştirilen {{FIRST_APP_NAME}} uygulaması atıyor. Bu uygulama {{PRODUCT_NAME}} platformu üzerinde çalışır. Aynı temel üzerinde başka uygulamalar da planlanıyor.
       - id: kunden
         layout: logos
         demo: true
-        heading: Bizimle plan yapan şirketler
+        heading: Şimdiden bizimle plan yapan şirketler
         items:
           - title: Nordlicht Logistik
           - title: Atlas Ölçüm
@@ -358,7 +358,7 @@ translations:
         heading: Rakamlarla
         items:
           - value: "12"
-            title: pilot şirket paneli test ediyor
+            title: pilot şirket paneli günlük işlerinde deniyor
           - value: "-%70"
             title: izin talebi başına işlem süresi
           - value: "3"
@@ -366,13 +366,13 @@ translations:
       - id: stimmen
         layout: quotes
         demo: true
-        heading: Pilot müşteriler ne diyor?
+        heading: Pilot dönemden sesler
         items:
-          - text: Vardiya sorumlularımız artık telefondan karar veriyor. Bu bize her gün zaman kazandırıyor.
+          - text: Eskiden bir izin formu üç gün boyunca bir sepette beklerdi. Bugün vardiya amirlerimiz, sabahın ilk kamyonu rampaya yanaşmadan kararı telefonlarından veriyor.
             title: M. Hartmann
             image: portrait-hartmann
             role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH
-          - text: Kontrolü bırakmadan AI kullanıyoruz.
+          - text: Ön hazırlığı asistan yapıyor, son söz bizde kalıyor. AI asistanını tam da böyle kullanmak istiyorduk.
             title: R. Ashdown
             image: portrait-ashdown
             role: Veri koruma sorumlusu, Brightwell Analytics Ltd.
@@ -381,36 +381,36 @@ translations:
         heading: Müşteri hikâyeleri
       - id: ablauf
         layout: steps
-        heading: Nasıl çalışacak?
-        intro: Ürün açıldığında başlangıç üç adımdan oluşacak.
+        heading: Nasıl işleyecek?
+        intro: Ürün yayına girdiğinde her şey üç adımla başlayacak.
         items:
           - title: Şirketinize ayrı bir alan açılır
-            text: Her şirkete ayrı bir site ve ayrı bir veritabanı açılır. Verileriniz başka şirketlerin verisiyle karışmaz.
+            text: Her şirket kendi sitesine ve kendi veritabanına sahip olur. Kayıtlarınız kendi yerinde durur, başka bir şirketin verisine asla karışmaz.
           - title: Ekibiniz güvenle giriş yapar
-            text: Giriş, {{IDENTITY_NAME}} ile yapılır. {{IDENTITY_NAME}}, projenin kimlik ürünüdür. Ekibiniz tek hesapla bütün uygulamalara girer.
-          - title: Uygulamaları panelden kullanırsınız
-            text: Uygulamalar aynı panelde açılır. AI asistanı iş önerir. Son kararı her zaman bir kişi verir.
+            text: Giriş, projenin kimlik ürünü olan {{IDENTITY_NAME}} üzerinden yapılır. Tek bir hesap bütün uygulamaların kapısını açar.
+          - title: Panelde çalışırsınız
+            text: Bütün uygulamalar aynı panelde açılır. AI asistanı zemini hazırlar ve önerilerde bulunur. Kararı ise her zaman bir insan verir.
       - id: sicherheit
         layout: cards
-        heading: Güvenlik ve KVKK
-        intro: Güvenlik ürünün temelindedir. Aşağıda dört temel kural var.
+        heading: Güvenlik ve veri koruma
+        intro: Güvenliği sonradan vidalanan bir parça gibi görmüyoruz, onu temelin harcına katıyoruz. İşte dört temel kural.
         items:
           - title: Her şirkete ayrı veritabanı
             icon: database
             status: progress
-            text: Her şirketin verisi kendi veritabanında durur.
+            text: Her şirketin verisi kendi veritabanında durur. Hiçbir tablo başka bir şirketle paylaşılmaz.
           - title: "{{IDENTITY_NAME}} ile giriş"
             icon: key
             status: ready
-            text: Giriş, {{IDENTITY_NAME}} üzerinden yapılır. Şirket sitelerinde ayrı parola girişi kapalıdır.
+            text: Giriş {{IDENTITY_NAME}} üzerinden yapılır. Şirket sitelerinde yerel parolayla giriş kapalıdır. Böylece pek çok yan kapı yerine tek bir ana kapı kalır.
           - title: Veriler Hetzner sunucularında
             icon: server
             status: progress
-            text: Platform verileri Hetzner sunucularında tutulur. Hetzner, bir barındırma şirketidir.
-          - title: İşlem kayıtları
+            text: Platform verileri, bir barındırma şirketi olan Hetzner'in sunucularında tutulur. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor.
+          - title: Kayıt altındaki işlemler
             icon: log
             status: progress
-            text: Önemli işlemler kayda geçer. Kimin neyi değiştirdiği sonradan görülür.
+            text: Önemli değişiklikler kayda geçer. Kim, neyi, ne zaman değiştirdi? İşlem kaydı bu sorunun yanıtını açık seçik saklar.
         links:
           - label: Güven merkezine gidin
             to: page:trust
@@ -419,24 +419,24 @@ translations:
         demo: true
         heading: Planlar ve fiyatlar
         intro: |
-          14 günlük ücretsiz denemeyle başlayın. Sonra Başlangıç, Büyüme ve Kurumsal planlarından birini seçin.
+          14 günlük ücretsiz denemeyle başlayın. Kredi kartı istemiyoruz, sizi hiçbir taahhüde de bağlamıyoruz. Deneme bitince Başlangıç, Büyüme ve Kurumsal planlarından birini seçersiniz.
 
-          **Kişi başına aylık €19 fiyatla başlar.** Bütün fiyatlar euro cinsindendir.
+          **Fiyatlar kişi başına aylık 19 € ile başlıyor.** Bütün fiyatlar euro cinsindendir.
         links:
-          - label: Planları inceleyin
+          - label: Planları karşılaştırın
             to: product:platform#preise
       - id: loesungen
         layout: solutions
         heading: Çözümler
-        intro: Bu kullanım örnekleri ürünlerin ne işe yarayacağını gösterir.
+        intro: Depo zeminindeki izin talebinden onay bekleyen AI işlemine kadar, bu kullanım örnekleri ürünlerin ne için tasarlandığını gösteriyor.
       - id: ressourcen
         layout: resources
         heading: Rehberler
-        intro: Kısa rehberler temel fikirleri sade bir dille anlatır.
+        intro: Kısa rehberler temel fikirleri açık bir dille anlatır. Her biri, çayınız soğumadan okunup biter.
       - id: verfolgen
         layout: links
         heading: Gelişmeyi izleyin
-        intro: Ürün henüz kullanıma açık değil. Proje belgeleri ve kaynak kodu herkese açıktır.
+        intro: Ürün henüz kullanıma açık değil. Yine de hiçbir şey kapalı kapılar ardında olmuyor, çünkü proje belgeleri ve kaynak kodu herkese açık.
         links:
           - label: Yol haritasını görün
             href: "{{ROADMAP_URL}}"

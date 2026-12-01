@@ -50,21 +50,21 @@ translations:
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
-    summary: "{{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesinin temel kuralları."
+    summary: "{{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesinin temel kuralları: talimatlar, güvenlik önlemleri ve sözleşme sona erdiğinde verilerin silinmesi."
     body: |
       ### Konu
-      Musterfirma GmbH, müşterileri adına kişisel veri işler. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak için yapar.
+      Musterfirma GmbH, müşterileri adına kişisel veri işler. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak amacıyla yapar.
 
       ### Talimatlar
-      Verileri yalnız sizin yazılı talimatınızla işleriz. Paneldeki ayarlarınız talimat sayılır.
+      Verileri yalnız sizin belgelenmiş talimatlarınıza göre işleriz. Paneldeki ayarlarınız da talimat sayılır.
 
       ### Teknik ve idari önlemler
-      - Her müşteriye ayrı veritabanı
-      - Ayrı bir depoda şifreli yedekler
-      - Erişimlerin ve değişikliklerin kayda geçmesi
+      - Her müşteri için ayrı bir veritabanı
+      - Ayrı bir depolama alanında şifrelenmiş yedekler
+      - Erişimlerin ve değişikliklerin kayda alınması
 
       ### Alt veri işleyenler
-      Güncel liste [Alt veri işleyenler](page:subprocessors) sayfasında yer alır. Değişiklikleri 30 gün önceden bildiririz.
+      Güncel liste [Alt veri işleyenler](page:subprocessors) sayfasındadır. Değişiklikleri size 30 gün önceden bildiririz.
 
       ### Sözleşmenin sona ermesi
-      Sözleşme bitince sitenizi arşivleriz. 30 gün sonra yedekleri siler ve silmeyi yazılı olarak doğrularız.
+      Sözleşme sona erdiğinde sitenizi arşivleriz. 30 gün sonra yedekleri siler ve silme işlemini size yazılı olarak doğrularız.

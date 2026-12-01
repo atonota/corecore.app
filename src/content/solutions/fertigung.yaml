@@ -60,21 +60,21 @@ translations:
     status: "published"
     slug: "uretim"
     title: "Üretim"
-    summary: "Üretim şirketleri için vardiya, izin planlama ve onaylar."
+    summary: "Çalışanların çoğunun masa başında değil, makine başında olduğu fabrikalar için vardiya, izin planlama ve onaylar."
     body: |
       ### Kimler için?
-      Vardiyalı çalışan ve çalışanlarının çoğu bilgisayar başında olmayan fabrikalar için.
+      Vardiyalı çalışan ve çalışanlarının çoğunun kendine ait bir bilgisayarı olmayan fabrikalar için.
 
       ### Sorun
-      İzinler ve vardiyalar kâğıtta planlanır. Darboğazlar ancak iş işten geçince fark edilir.
+      İzinler ve vardiyalar kâğıt üzerinde planlanır ve kart okutma cihazının yanındaki panoya asılır. Darboğazlar ancak sabahın altısına yirmi kala bir hat başında kimse yokken ortaya çıkar.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Yaklaşım"
+        heading: "Üç adımda yaklaşım"
         items:
           - title: "Önce telefon"
-            text: "Çalışanlar taleplerini kendi telefonlarından açar."
+            text: "Çalışanlar taleplerini kendi telefonlarından, molada ya da eve dönerken açar. İnsan kaynakları ofisinin kapısını aşındırmak tarihe karışır."
           - title: "Vardiyaya göre onay"
-            text: "Vardiya sorumluları onaydan önce darboğazları görür."
+            text: "Vardiya amirleri onay vermeden önce darboğazları görür. Sabah vardiyası zaten bir kişi eksikse panel bunu hemen gösterir."
           - title: "Genel bakış"
-            text: "Fabrika yönetimi bütün izinleri tek bakışta görür."
+            text: "Fabrika yönetimi bütün izinleri hat hat, hafta hafta tek bakışta görür."

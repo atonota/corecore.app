@@ -43,18 +43,18 @@ translations:
   tr-TR:
     status: published
     title: Kullanım koşulları
-    summary: Bu siteyi kullanma koşulları.
+    summary: Bu sitenin kullanım koşulları. Site {{PRODUCT_NAME}} ürününü tanıtır. Sitedeki bilgiler bir teklif ya da sözleşme değildir.
     body: |
-      Bu koşullar yalnız bu site için geçerlidir. Ürün için ayrı kullanım koşulları yayımlanacak.
+      Bu koşullar yalnız bu site için geçerlidir. Ürün için ayrı koşullar yayımlanacak.
 
       ### Sitenin amacı
       Bu site {{PRODUCT_NAME}} ürününü tanıtır. Sitedeki bilgiler bir teklif ya da sözleşme değildir.
 
-      ### Bilgilerin değişmesi
-      Ürün geliştikçe bu sitedeki bilgiler değişebilir. Özellikler, planlar ve durumlar güncellenebilir. Bir özelliğin bugünkü durumu yanındaki etikette yazar.
+      ### Değişiklikler
+      Ürün gelişmeye devam ediyor. Bu yüzden sitedeki özellikler, planlar ve durumlar değişebilir. Bir özelliğin bugün hangi aşamada olduğunu yanındaki durum etiketi gösterir.
 
       ### Sitenin kaynak kodu
-      Sitenin kaynak kodu MIT lisansıyla açıktır. Kod [GitHub'da]({{SITE_REPO_URL}}) yer alır.
+      Bu sitenin kodu MIT lisansıyla yayımlanır. Kodu [GitHub'da]({{SITE_REPO_URL}}) bulabilirsiniz.
 
       ### Başka siteler
-      Bu sitede başka sitelere bağlantılar var. O sitelerin içeriği kendi sahiplerinin sorumluluğundadır.
+      Bu site başka sitelere bağlantı verir. O sitelerin içeriğinden kendi işletmecileri sorumludur.

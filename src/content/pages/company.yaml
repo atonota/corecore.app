@@ -327,81 +327,81 @@ translations:
             href: "{{ROADMAP_URL}}"
   tr-TR:
     status: published
-    title: Açık kaynak bir yazılım temeli
-    summary: "{{PRODUCT_NAME}} nedir, neyin üzerine kurulur, ekip nasıl çalışır ve şimdiye kadar hangi adımlar atıldı?"
+    title: İşletme yazılımları için açık bir temel
+    summary: Bu sayfada {{PRODUCT_NAME}} platformunun ne olduğunu, hangi sağlam omuzlarda yükseldiğini, ekibin hangi kurallarla çalıştığını ve şimdiye dek geride kalan kilometre taşlarını bulacaksınız.
     sections:
       - id: ueberblick
         layout: facts
         heading: "{{PRODUCT_NAME}} nedir?"
-        intro: "{{PRODUCT_NAME}} bir SaaS SDK'dır. Bu iki terimi aşağıda açıklıyoruz."
+        intro: "{{PRODUCT_NAME}} kısaca bir SaaS SDK olarak tanımlanır. Bu iki kısaltma anlattığından fazlasını saklıyor, o yüzden onları burada açık sözlerle çözüyoruz."
         items:
           - title: SaaS
-            text: İnternet üzerinden abonelikle kullanılan yazılım demektir. Kurulum yapmazsınız.
+            text: İnternet üzerinden abonelikle kullandığınız yazılımlara SaaS denir. Kendiniz hiçbir şey kurmazsınız, güncellemeleri sağlayıcı üstlenir.
           - title: SDK
-            text: Yazılımcıların kendi uygulamalarını kurduğu araç takımıdır.
+            text: Yazılımcıların kendi uygulamalarını kurarken kullandığı araç takımıdır. Onu hazır bir mobilyadan çok, rafları düzenli, donanımı eksiksiz bir atölye gibi düşünün.
           - title: Kimler kullanır?
-            text: Bu araç takımını proje ekibi ve dış geliştiriciler kullanır. Siz, bu temel üzerinde çalışan uygulamaları kullanırsınız.
-          - title: Adın anlamı ne?
-            text: İngilizcede "core" çekirdek demektir. Ad, sağlam ve katmanlı bir temeli anlatır.
+            text: Araç takımıyla proje ekibi ve dış geliştiriciler çalışır. Siz ise bu atölyede doğan uygulamaları kullanırsınız.
+          - title: Adı nereden geliyor?
+            text: İngilizcedeki “core” kelimesi çekirdek demektir. Ad, katman katman yükselen sağlam bir temeli anlatır.
       - id: arbeitsweise
         layout: cards
         heading: Nasıl çalışıyoruz?
-        intro: Ürün üzerindeki her iş bu kurallara uyar.
+        intro: Büyük ya da küçük, ürün üzerindeki her iş bu kurallara uyar.
         items:
           - title: Açık kaynak
             icon: open
-            text: Kendi kodumuz MIT lisansıyla açıktır. Proje belgeleri, kararlar ve yol haritası herkese açıktır.
+            text: Kendi kodumuz MIT lisansıyla yayımlanır. Proje belgeleri, kararlar ve yol haritası herkese açıktır. Bir şeyin neden öyle yapıldığını merak eden, gerekçesini okuyabilir.
           - title: Önce test
             icon: log
-            text: Her yeni davranış için önce bir test yazılır. Kod bundan sonra yazılır.
+            text: Her yeni davranış, önce başarısız olan bir testle başlar. O testi geçiren kod ancak bundan sonra yazılır.
           - title: Önce Türkçe
             icon: local
-            text: İlk uygulama Türkiye'deki kurallara uyar. Ekranlar önce Türkçe hazırlanır.
+            text: İlk uygulama Türkiye'deki kurallara göre yazılıyor. Ekranlar önce Türkçe hazırlanır, diğer diller ardından gelir.
           - title: Önce telefon
             icon: phone
-            text: Her ekran önce 320 piksel genişlikte tasarlanır. Bu, küçük bir telefon ekranıdır.
-          - title: AI işinden önce onay
+            text: Her arayüz önce 320 piksel genişlikte, yani küçük bir telefon ekranı kadar dar bir alanda tasarlanır. Orada sorunsuz çalıştıktan sonra genişler.
+          - title: Önce onay, sonra AI
             icon: assistant
-            text: Bir AI işlemi, bir kişi onaylamadan çalışmaz. Onayı sunucu denetler.
+            text: AI asistanının önerdiği bir işlem, ancak bir kişi onay verdikten sonra çalışır. Bu onayı sunucunun kendisi denetler.
       - id: grundlage
         layout: cards
         heading: Neyin üzerine kurulu?
-        intro: "{{PRODUCT_NAME}}, denenmiş açık kaynak yazılımlar üzerine kurulur."
+        intro: "{{PRODUCT_NAME}} platformu, kendini kanıtlamış açık kaynak yazılımların omuzlarında yükseliyor."
         items:
           - title: Frappe ve ERPNext
             icon: layers
-            text: Frappe, açık kaynak bir uygulama çatısıdır. ERPNext, Frappe ile yazılmış bir işletme yazılımıdır. {{PRODUCT_NAME}}, ikisinin de 16. sürümünü kullanır.
+            text: Frappe, uygulama geliştirmek için açık kaynak bir çatıdır. ERPNext ise Frappe üzerinde yükselen bir işletme yazılımıdır. {{PRODUCT_NAME}} platformu ikisinin de 16. sürümünü kullanır.
           - title: Press
             icon: server
-            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete ayrı bir site ve veritabanı açar.
-          - title: Ayrı panel
+            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veritabanıyla birlikte ayrı bir site açar.
+          - title: Ayrı bir panel
             icon: panel
-            text: Panel ayrı bir web uygulamasıdır. Sunucuyla yalnız API üzerinden konuşur. API, iki yazılımın birbiriyle konuştuğu kapıdır.
-          - title: Ortak çekirdek uygulama
+            text: Panel, başlı başına bir web uygulamasıdır. Sunucuyla yalnız API üzerinden, yani iki yazılımın birbiriyle konuştuğu arayüzden haberleşir. Listeleri ve formları verinin kendi tanımından yola çıkarak kendisi kurar.
+          - title: Ortak bir çekirdek
             icon: database
-            text: Her şirket sitesine aynı çekirdek uygulama kurulur. Bu uygulama kimlik, yetki ve menü bilgisini taşır.
+            text: Her şirket sitesine aynı çekirdek uygulama kurulur. Kimlik, yetki ve menü bilgisini bu uygulama taşır. Geri kalan her şey bu omurgaya bağlanır.
       - id: zwei-produkte
         layout: facts
-        heading: "İki ürün: {{PRODUCT_NAME}} ve {{IDENTITY_NAME}}"
+        heading: Bilerek birbirine bağlanan iki ürün
         items:
           - title: "{{PRODUCT_NAME}}"
-            text: Şirket uygulamalarının temelidir. Girişi {{IDENTITY_NAME}} ürününden alır.
+            text: Şirket uygulamalarının temelidir. Giriş hizmetini {{IDENTITY_NAME}} ürününden alır.
           - title: "{{IDENTITY_NAME}}"
-            text: Projenin kimlik ürünüdür. Keycloak adlı açık kaynak kimlik sunucusuna dayanır.
+            text: Projenin kimlik ürünüdür. Açık kaynak bir kimlik sunucusu olan Keycloak'a dayanır.
           - title: Bağlantı
-            text: "{{IDENTITY_NAME}} ürününün Frappe tarafı {{PRODUCT_NAME}} ile yazılır."
+            text: "{{IDENTITY_NAME}} ürününün Frappe tarafı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır."
           - title: Değiştirilebilir giriş
-            text: "{{PRODUCT_NAME}} varsayılan olarak {{IDENTITY_NAME}} kullanır. OIDC standardı sayesinde giriş sağlayıcısı değiştirilebilir."
+            text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
         links:
           - label: "{{IDENTITY_NAME}} sitesine gidin"
             href: "{{IDENTITY_SITE_URL}}"
       - id: lizenzen
         layout: table
         heading: Açık kaynak ve lisanslar
-        intro: "{{PRODUCT_NAME}} kendi kodunu MIT lisansıyla açar. Kullandığı yazılımların kendi lisansları vardır."
+        intro: Kendi kodumuz MIT lisansıyla yayımlanır. Üzerine kurulduğumuz yazılımlar ise kendi lisanslarını korur.
         columns: [Yazılım, Lisans]
         rows:
-          - ["{{PRODUCT_NAME}} kendi kodu", MIT]
+          - ["{{PRODUCT_NAME}} (kendi kodumuz)", MIT]
           - ["{{FIRST_APP_NAME}}", GPL-3.0]
           - [Frappe, MIT]
           - [ERPNext, GPL-3.0]
@@ -417,7 +417,7 @@ translations:
         layout: team
         demo: true
         heading: Yönetim ekibi
-        intro: Küçük bir ekibiz. İşletme yazılımı, güvenlik ve insan kaynakları alanında deneyimliyiz.
+        intro: İşletme yazılımında, güvenlikte ve insan kaynaklarında uzun yıllar biriktirmiş küçük bir ekibiz. Bir şeyi enine boyuna anlatmaya da her zaman sabrımız var.
         items:
           - title: Lena Brandt
             image: portrait-brandt
@@ -427,15 +427,15 @@ translations:
             role: Teknoloji direktörü
           - title: Sophie Wren
             image: portrait-wren
-            role: Ürün yöneticisi
+            role: Ürün direktörü
           - title: Deniz Aksoy
             image: portrait-aksoy
-            role: Müşteri başarısı yöneticisi
+            role: Müşteri başarısı direktörü
       - id: standorte
         layout: cards
         demo: true
         heading: Ofisler
-        intro: Dağıtık çalışırız. Üç ofiste düzenli olarak bir araya geliriz.
+        intro: Üç saat dilimine yayılmış, dağıtık bir ekip olarak çalışıyoruz. Düzenli olarak üç ofiste bir araya geliyoruz.
         items:
           - title: Berlin
             image: office-berlin
@@ -451,38 +451,38 @@ translations:
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
         layout: facts
-        heading: Şimdiye kadarki adımlar
-        intro: Burada yalnız proje belgelerindeki tarihli bilgiler yer alır.
+        heading: Şimdiye kadarki kilometre taşları
+        intro: Bu listede yalnız proje belgeleriyle kanıtlanabilen tarihler yer alır.
         items:
           - date: "2026-10-08"
             text: Açık proje belgelerinin ilk kayıtları yazıldı.
           - date: "2026-11-23"
-            text: Ekip, MVP aşamalarındaki bütün zorunlu maddelerin durumunu denetledi.
+            text: Ekip, ilk kullanılabilir sürümü (MVP) oluşturan aşamalardaki bütün zorunlu gereksinimlerin durumunu tek tek gözden geçirdi.
           - date: "2026-11-27"
-            text: Yeni işler birleşince durumlar güncellendi.
+            text: Tamamlanan yeni işler birleştirildikten sonra durumlar güncellendi.
           - date: "2026-11-30"
-            text: Üç web sitesinin yapısı ve dilleri belirlendi. İlk dil Almancadır.
+            text: Üç web sitesinin yapısı ve dilleri belirlendi. İlk dil Almanca oldu.
       - id: phasen
         layout: facts
-        heading: Bağımlılığa göre yol haritası
-        intro: Proje sekiz aşamadan oluşur. Aşamaların sırasını tarih değil bağımlılık belirler.
+        heading: Bağımlılıklara göre yol haritası
+        intro: Proje sekiz aşamaya ayrılıyor. Sırayı takvim değil, bağımlılıklar belirliyor. Bir aşama ancak temeli hazır olduğunda başlar.
         items:
           - title: P0 Altyapı
-            text: Önce gelir.
+            text: İlk o gelir. Geri kalan her şey onun üzerinde durur.
           - title: P1 Platform çekirdeği
-            text: P0 bitince başlar.
+            text: P0'dan sonra başlar.
           - title: P2 Ticari katman
-            text: P0 bitince başlar. P1 içindeki giriş adımını da bekler.
+            text: P0'dan sonra başlar. Ayrıca P1'deki giriş adımını bekler.
           - title: P3 AI
-            text: P1 bitince başlar.
+            text: P1'den sonra başlar.
           - title: "P4 İlk uygulama: {{FIRST_APP_NAME}}"
-            text: P1 bitince başlar.
+            text: P1'den sonra başlar.
           - title: P5 CRM ve Webshop
-            text: P2 ve P4 bitince başlar.
+            text: P2 ve P4'ten sonra başlar.
           - title: P6 Operasyon düzlemi
-            text: P2 bitince başlar.
+            text: P2'den sonra başlar.
           - title: P7 {{IDENTITY_NAME}} ürünü
-            text: P1 ve P2 bitince başlar.
+            text: P1 ve P2'den sonra başlar.
         links:
-          - label: Yol haritasının tamamı
+          - label: Yol haritasının tamamını görün
             href: "{{ROADMAP_URL}}"

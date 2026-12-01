@@ -27,7 +27,7 @@ translations:
   tr-TR:
     status: "published"
     slug: "panelin-ilk-on-gosterimi"
-    title: "Panelin ilk ön gösterimi"
-    summary: "Pilot programındaki müşteriler paneli ilk kez gördü."
+    title: "İlk ön gösterim: On iki pilot şirket paneli denedi"
+    summary: "Kapalı bir ön gösterimde on iki pilot şirket paneli ilk kez eline aldı. Listeleri, formları ve AI önerilerinin onayını denediler. Geri bildirimleri doğrudan sonraki sürümlere işleniyor."
     body: |
-      Kapalı bir ön gösterimde on iki pilot şirket paneli test etti. Geri bildirimleri sonraki sürümlere doğrudan yansıyacak.
+      Panel iki hafta boyunca on iki pilot şirketin gündelik işinde çalıştı. En çok övgüyü telefondaki görünüm topladı. En çok istenen şey ise listelerde daha fazla filtre oldu.

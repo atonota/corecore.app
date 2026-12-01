@@ -51,22 +51,22 @@ translations:
   tr-TR:
     status: published
     title: Etik bildirim
-    summary: Kural ihlallerini gizli ve isterseniz adsız bildirin. Bildiriminizin nasıl işlendiğini görün.
+    summary: Bazen bir şeylerin ters gittiğini tek bir kişi görür. Usulsüzlükleri burada gizlilik içinde, isterseniz adınızı vermeden bildirebilir, bildiriminizin sonra nasıl ele alındığını da öğrenebilirsiniz.
     body: |
-      Yasalara ya da davranış kurallarımıza aykırı bir durum mu gördünüz? Burada bildirin. İyi niyetle bildirimde bulunan hiç kimse zarar görmez.
+      Yasalara ya da davranış kurallarımıza aykırı bir durumla mı karşılaştınız? O hâlde burada bildirin. İyi niyetle bildirimde bulunan hiç kimse bu yüzden zarar görmez. Bu kuralın istisnası yoktur.
     sections:
       - id: ablauf
         layout: steps
-        heading: Bildiriminiz nasıl işlenir?
+        heading: Bildiriminiz nasıl ele alınır?
         items:
           - title: Alındı bilgisi
-            text: Bildiriminizi aldığımızı yedi gün içinde bildiririz.
+            text: Bildiriminizin bize ulaştığını yedi gün içinde doğrularız. Böylece bildiriminizin bir gelen kutusunda tozlanmadığını bilirsiniz.
           - title: İnceleme
-            text: Bağımsız bir birim bildirimi gizli olarak inceler.
+            text: Bağımsız bir birim bildirimi gizlilik içinde inceler. Konuyu yalnız aydınlatılması için gerçekten gereken kişiler öğrenir.
           - title: Geri bildirim
-            text: Üç ay içinde alınan önlemler hakkında bilgi alırsınız.
+            text: Üç ay içinde alınan önlemler hakkında size bilgi veririz. İnceleme daha uzun sürerse nedenini açıkça söyleriz.
       - id: meldung
         layout: form
         form: speak_up
         heading: Bildirimde bulunun
-        intro: Adınızı verip vermemeye siz karar verirsiniz. E-posta adresini yalnız size soru sormak için isteriz.
+        intro: Adınızı verip vermemeye yalnız siz karar verirsiniz. E-posta adresinize yalnız size ek soru sormamız ya da yanıt vermemiz gerekirse ihtiyaç duyarız.

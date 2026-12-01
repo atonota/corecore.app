@@ -109,10 +109,10 @@ translations:
               to: page:support
   tr-TR:
     status: published
-    title: İletişim
-    summary: Satış, tanıtım, iş ortaklığı ve diğer sorularınız için ekibimizle görüşün.
+    title: Gelin, konuşalım
+    summary: Konu satış, tanıtım, iş ortaklığı ya da {{PRODUCT_NAME}} hakkında bambaşka bir soru olabilir. Talebiniz her durumda burada doğru insanlara ulaşır.
     body: |
-      Konunuzu seçin. Form, konuya uygun alanları gösterir. Genellikle bir iş günü içinde yanıt veririz.
+      Önce konunuzu seçin. Form, yalnız o konuya ait alanları önünüze getirir. Genellikle bir iş günü içinde yanıt veririz.
     sections:
       - id: formular
         layout: form
@@ -136,26 +136,26 @@ translations:
       - id: anliegen
         layout: cards
         demo: true
-        heading: Talebinize ne olur?
+        heading: Talebiniz bize ulaşınca ne olur?
         items:
           - id: intent-sales
             title: Satış
-            text: Satış ekibinden bir kişi size ulaşır. Plan, kapsam ve fiyatı birlikte konuşursunuz.
+            text: Satış ekibimizden bir kişi sizinle iletişime geçer. Planı, kapsamı ve fiyatı birlikte, anlaşılır bir dille netleştirirsiniz.
           - id: intent-demo
             title: Tanıtım
-            text: Paneli size 30 dakikalık bir görüntülü görüşmede gösteririz. Saati siz seçersiniz.
+            text: Paneli 30 dakikalık bir görüntülü görüşmede, kendi iş gününüzden alınmış bir örnek üzerinde gösteririz. Saati siz seçersiniz.
           - id: intent-partnership
             title: İş ortaklığı
-            text: İş ortaklığı ekibimiz ortaklık düzeylerini ve sonraki adımları anlatır.
+            text: İş ortaklığı ekibimiz size ortaklık düzeylerini tanıtır ve sonraki adımların taslağını birlikte çizer.
           - id: intent-supplier
             title: Tedarikçiler
-            text: Satın alma ekibi teklifinizi inceler. Kabul sürecini size anlatır.
+            text: Satın alma ekibi teklifinizi inceler ve kabul sürecinin nasıl işlediğini size anlatır.
           - id: intent-media
             title: Basın ve medya
-            text: Basın ekibi sorularınızı yanıtlar ve görsel gönderir.
+            text: Basın ofisimiz sorularınızı yanıtlar ve ihtiyaç duyduğunuz görselleri sağlar.
           - id: intent-general
             title: Genel sorular
-            text: Sorunuzu doğru kişiye iletiriz. Destek için lütfen destek sayfasını kullanın.
+            text: Sorunuzu, en iyi yanıtı verebilecek kişiye iletiriz. Destek konuları için lütfen destek sayfasını kullanın.
             link:
               label: Destek sayfasına gidin
               to: page:support

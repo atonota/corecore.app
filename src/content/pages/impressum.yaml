@@ -46,19 +46,19 @@ translations:
   tr-TR:
     status: published
     title: Künye
-    summary: Bu sitenin sağlayıcısı hakkında yasal bilgiler.
+    summary: "Bu sitenin sağlayıcısına ilişkin yasal bilgiler: adres, temsil, iletişim ve sicil kaydı."
     body: |
       ### Sağlayıcı
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
 
-      ### Temsil eden
+      ### Temsile yetkili
       Lena Brandt, genel müdür
 
       ### İletişim
       Telefon: +49 30 1234567, e-posta: info@example.com
 
       ### Ticaret sicili
-      Musterstadt yerel mahkemesi, HRB 12345
+      Sicil mahkemesi: Musterstadt Yerel Mahkemesi (Amtsgericht), sicil numarası: HRB 12345
 
       ### KDV kimlik numarası
       DE123456789

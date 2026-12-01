@@ -52,16 +52,16 @@ translations:
     status: "published"
     slug: "urun-tasarimcisi"
     title: "Ürün tasarımcısı"
-    summary: "Panel ve uygulamalar için üç dilde sade akışlar tasarlarsınız."
+    summary: "Panel ve uygulamalar için, üç dilde ve önce en küçük ekranı düşünerek berrak akışlar tasarlarsınız."
     location: "Uzaktan"
     body: |
       ### Görevleriniz
-      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
-      - Önce testi, sonra kodu yazarsınız.
-      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+      - Bir vardiya amirinin tek eliyle kullanabileceği akışlar tasarlarsınız.
+      - Her taslağı Almanca, İngilizce ve Türkçe sınarsınız, çünkü Almanca bir kelime çoğu zaman iki kat yer ister.
+      - Fikirlerinizi tek satır kod yazılmadan önce gerçek insanlarla denersiniz.
 
       ### Aradığımız nitelikler
-      - Benzer bir alanda deneyim
+      - İşletme yazılımı çalışmalarını da içeren bir portfolyo
       - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
     sections:
       - id: "bewerbung"

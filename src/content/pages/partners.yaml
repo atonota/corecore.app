@@ -98,10 +98,10 @@ translations:
             query: { intent: partnership }
   tr-TR:
     status: published
-    title: İş ortaklığı
-    summary: "{{PRODUCT_NAME}} iş ortaklığı düzeyleri, avantajları ve başvuru yolu."
+    title: "İş ortağımız olun: Sizin müşterileriniz, bizim temelimiz"
+    summary: Kurulum yapan, eklenti geliştiren ya da bizi başkalarına öneren şirketler için {{PRODUCT_NAME}} iş ortaklığının düzeyleri, avantajları ve başvuru yolu.
     body: |
-      İş ortakları {{PRODUCT_NAME}} ürününü müşterilerine kurar, eklenti geliştirir ya da bizi önerir. Size eğitim, tanıtım malzemesi ve sabit bir muhatap sunarız.
+      İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size özel bir muhatapla yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
     sections:
       - id: stufen
         layout: pricing
@@ -112,31 +112,33 @@ translations:
             text: |
               - Kişisel bir bağlantıyla öneri
               - Üç dilde satış malzemesi
+              - Her müşterinin ilk on iki ayı için komisyon
           - title: Kurulum ortağı
             value: "%20 indirim"
             featured: true
             text: |
               - Ekibiniz için sertifikalı eğitim
-              - Size ait bir deneme ortamı
-              - Ortak müşteri görüşmeleri
+              - Tanıtımlar için size ait bir deneme ortamı
+              - Ekibimizle ortak müşteri görüşmeleri
           - title: Teknoloji ortağı
-            value: Size özel
+            value: Anlaşmaya göre
             text: |
               - Ön sürümlere erişim
               - Ortak yol haritası toplantıları
+              - Geliştirme ekibiyle doğrudan teknik fikir alışverişi
       - id: weg
         layout: steps
         heading: İş ortaklığına giden yol
         items:
           - title: Talep gönderin
-            text: Şirketinizi ve müşterilerinizi anlatırsınız.
+            text: Şirketinizi ve müşterilerinizi birkaç cümleyle anlatın. Başlangıç için bu kadarı yeter.
           - title: Görüşme
-            text: Hangi düzeyin uygun olduğunu birlikte belirleriz.
+            text: İlk görüşmede size en uygun düzeyi birlikte belirleriz.
           - title: Eğitim
-            text: Ekibiniz ürünü ve kurulumu öğrenir.
+            text: Ekibiniz ürünü tanır ve kurulumu gerçek bir örnek üzerinde prova eder.
           - title: Başlangıç
-            text: Deneme ortamı, malzeme ve bir muhatap alırsınız.
+            text: Deneme ortamınızı, malzemelerinizi ve size özel muhatabınızı alırsınız. Sonra sıra ilk müşterinize gelir.
         links:
-          - label: İş ortaklığı için yazın
+          - label: Ortaklık için başvurun
             to: page:contact
             query: { intent: partnership }

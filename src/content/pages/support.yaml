@@ -161,79 +161,79 @@ translations:
               The [roadmap]({{ROADMAP_URL}}) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
   tr-TR:
     status: published
-    title: Destek
-    summary: Bugün yanıtları nerede bulursunuz? {{PRODUCT_NAME}} için hangi destek yolları planlandı?
+    title: "Destek: Bugünün yanıtları, yarının yolları"
+    summary: Bugün yanıtları nerede bulabileceğinizi ve ürün yayına girdiğinde {{PRODUCT_NAME}} için hangi destek yollarının planlandığını burada bulacaksınız.
     body: |
-      Destek ekibimiz hesap, fatura ve teknik konularda size yardım eder. Bize formdan yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz.
+      Sorunuz ister hesapla, ister faturayla, ister teknik bir konuyla ilgili olsun, destek ekibimiz size yardımcı olur. Bize formdan yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Destek talebi gönderin
-        intro: Hafta içi 09.00 ile 18.00 arasında yanıt veririz. Kurumsal plandaki müşteriler dört saat içinde yanıt alır.
+        intro: Hafta içi 09.00 ile 18.00 arasında yanıt veririz. Kurumsal plandaki müşterilerimiz dört saat içinde yanıt alır.
       - id: wege
         layout: cards
         heading: Bugün açık olan yollar
         items:
           - title: Teknik sorular
             icon: open
-            text: Teknik sorularınızı GitHub'da herkese açık olarak sorabilirsiniz. Koddaki bütün değişiklikler de orada görünür.
+            text: Teknik sorularınızı GitHub'da herkese açık olarak sorabilirsiniz. Koddaki her değişikliği de orada satır satır izlersiniz.
             link:
               label: GitHub kuruluşuna gidin
               href: "{{GITHUB_ORG_URL}}"
-          - title: Bu sitedeki sorunlar
+          - title: Bu sitedeki hatalar
             icon: log
-            text: Bu sitede bir şey çalışmazsa sorunu sitenin kod deposunda bildirin.
+            text: Bu sitede bir şey takılırsa, sorunu sitenin kod deposunda bildirin. Her bildirim siteyi biraz daha iyi yapar.
             link:
-              label: Sorun bildirin
+              label: Hata bildirin
               href: "{{SITE_ISSUES_URL}}"
           - title: Panelden destek
             icon: support
             status: planned
-            text: Ürün açılınca talepleri panelden açacaksınız. Yanıt süreleri planınıza göre belirlenecek.
+            text: Ürün yayına girdikten sonra destek taleplerini doğrudan panelden, yani sorunun doğduğu yerden açacaksınız. Yanıt süreleri planınıza göre belirlenecek.
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
           - title: "{{PRODUCT_NAME}} şu anda kullanılabilir mi?"
             text: |
-              Hayır. Ürün henüz kullanıma açık değil. Ürün şu anda geliştiriliyor.
+              Henüz değil. Ürün şu anda geliştiriliyor ve kullanıma açık değil.
 
-              Açılış tarihi açıklanmadı. Gelişmeyi [yol haritasından]({{ROADMAP_URL}}) izleyebilirsiniz.
+              Bir açılış tarihi duyurulmadı. Gelişmeyi [yol haritasından]({{ROADMAP_URL}}) izleyebilirsiniz.
           - title: Verilerimiz nerede tutulacak?
             text: |
-              Platform verileri Almanya ve Finlandiya'daki Hetzner sunucularında tutulacak. KVKK'ya göre bu, yurt dışına veri aktarımıdır.
+              Platform verilerinin Almanya ve Finlandiya'daki Hetzner sunucularında tutulması planlanıyor. KVKK'ya göre bu, yurt dışına veri aktarımı sayılır.
 
               Her şirketin verisi kendi veritabanında durur.
           - title: "{{PRODUCT_NAME}} açık kaynak mı?"
             text: |
-              Evet. Kendi kodumuz MIT lisansıyla açıktır. Kullandığımız yazılımların kendi lisansları vardır. Liste [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
+              Evet. Kendi kodumuz MIT lisansıyla yayımlanır. Üzerine kurulduğumuz yazılımların kendi lisansları vardır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
           - title: Hangi uygulamalar olacak?
             text: |
-              İlk uygulama [{{FIRST_APP_NAME}}](product:hrms-tr) olacak. Bu uygulama insan kaynakları içindir. CRM ve Webshop sonraki bir aşamada planlandı.
+              İlk adımı insan kaynakları için geliştirilen [{{FIRST_APP_NAME}}](product:hrms-tr) uygulaması atıyor. CRM ve Webshop sonraki bir aşama için planlandı.
           - title: AI asistanı nasıl denetleniyor?
             text: |
-              AI asistanı yalnız iş önerir. Bir kayıt değişecekse önce bir kişi onay verir. Onayı sunucu denetler.
+              Asistan yalnız öneride bulunur. Bir kayıt değişmeden önce bir kişi onay verir ve sunucu bu onayı denetler.
 
-              Asistan sizin yetkinizle çalışır. Her işlemi kayda geçer. Ayrıntılar [onay rehberinde](resource:ai-approval) yer alır.
+              Asistan hiçbir zaman sizin yetkilerinizin ötesine geçmez ve her işlemi kayda geçirir. Ayrıntıları [onay rehberinde](resource:ai-approval) bulabilirsiniz.
           - title: Planların fiyatı ne kadar?
             text: |
-              Fiyatlar henüz açıklanmadı. Planların adları Başlangıç, Büyüme ve Kurumsal. Bir deneme planı da var. Ayrıntılar [platform planlarında](product:platform#preise) yer alır.
+              Fiyatlar henüz açıklanmadı. Planların adları Başlangıç, Büyüme ve Kurumsal. Bunlara bir deneme dönemi ekleniyor. Ayrıntılar [platform planlarında](product:platform#preise) yer alır.
           - title: Deneme süresi olacak mı?
             text: |
-              Evet. Proje belgelerine göre deneme 14 gün sürer. Deneme bitince ücretli bir plan seçersiniz.
+              Evet. Proje belgelerine göre deneme süresi 14 gündür. Deneme bitince ücretli bir plan seçersiniz.
           - title: Ayrılırsam verilerime ne olur?
             text: |
-              Verinizi şifreli bir yedek olarak indirebileceksiniz. Bu özellik planlandı.
+              Verilerinizi şifrelenmiş bir yedek olarak indirebilmeniz amaçlanıyor. Bu özellik planlandı.
 
-              Ayrılınca siteniz önce arşivlenir. 30 gün sonra yedekler silinir.
+              Ayrıldığınızda siteniz arşivlenir. Yedekler 30 gün sonra silinir.
           - title: "{{IDENTITY_NAME}} nedir?"
             text: |
-              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. {{PRODUCT_NAME}} uygulamalarına {{IDENTITY_NAME}} ile girersiniz. {{IDENTITY_NAME}} ayrıca bağımsız bir ürün olarak da sunulacak.
+              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. {{PRODUCT_NAME}} platformundaki bütün uygulamalara {{IDENTITY_NAME}} ile giriş yaparsınız. {{IDENTITY_NAME}} ayrıca bağımsız bir ürün olarak da sunulacak.
           - title: Kendi alan adımı kullanabilir miyim?
             text: |
-              Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Sonra sitenizi kendi alan adınıza bağlarsınız. Bunun için alan adınızda bir DNS kaydı tanımlarsınız.
+              Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Daha sonra bir DNS kaydıyla kendi alan adınızı bağlayabilirsiniz.
           - title: Gelişmeyi nasıl izleyebilirim?
             text: |
-              [Yol haritası]({{ROADMAP_URL}}) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. [GitHub]({{GITHUB_ORG_URL}}) kaynak kodu gösterir.
+              [Yol haritası]({{ROADMAP_URL}}) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [GitHub]({{GITHUB_ORG_URL}}) üzerinde görebilirsiniz.

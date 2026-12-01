@@ -26,9 +26,9 @@ translations:
   tr-TR:
     status: published
     title: Çözümler
-    summary: "{{PRODUCT_NAME}} ürününün hangi ihtiyaçlar için hazırlandığını anlatan kullanım örnekleri."
+    summary: "{{PRODUCT_NAME}} platformunun hangi gündelik ihtiyaçlar için düşünüldüğünü anlatan kullanım örnekleri. Her birinin yanında, onu taşıyan ürünler yer alıyor."
     body: |
-      Bir çözüm, şirketinizdeki somut bir ihtiyacı anlatır. Çözüm, bu ihtiyaç için hangi ürünlerin hazırlandığını gösterir. Ürünlerin bugünkü durumu da yazar.
+      Bir çözüm yazılımla değil, şirketinizdeki somut bir ihtiyaçla başlar. Her çözüm sayfası, bu ihtiyaç için hangi ürünlerin düşünüldüğünü ve bu ürünlerin bugün ne kadar yol aldığını gösterir.
     sections:
       - id: alle
         layout: solutions

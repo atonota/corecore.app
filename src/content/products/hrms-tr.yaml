@@ -89,39 +89,39 @@ translations:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: Türkiye için insan kaynakları uygulaması. İlk parçası onay akışlı izin talepleridir.
+    summary: Türkiye'deki şirketler için insan kaynakları uygulaması. İlk parçası, onaya kadar açık ve belli bir yol izleyen izin talebidir.
     body: |
-      {{FIRST_APP_NAME}}, çalışan, izin ve bordro işlerini bir arada tutar. Uygulama Türkiye'deki kurallara göre hazırlanır. Uygulama Frappe HRMS üzerine kurulur. Frappe HRMS, açık kaynak bir insan kaynakları uygulamasıdır. {{FIRST_APP_NAME}} GPL-3.0 lisansı ile açıktır.
+      {{FIRST_APP_NAME}} uygulaması çalışanları, izinleri ve bordroyu tek bir çatı altında toplar ve Türkiye'deki kurallara göre çalışır. Açık kaynaklı bir insan kaynakları uygulaması olan Frappe HRMS üzerine kuruluyor. Uygulama, GPL-3.0 lisansı altında açık kaynaktır.
     sections:
       - id: urlaub
         layout: steps
         heading: "İlk parça: izin talepleri"
-        intro: İzin talepleri bir onay akışı ile çalışır.
+        intro: Her izin talebi aynı açık yolu üç adımda yürür.
         items:
           - title: Talep
-            text: Çalışan panelden bir izin talebi açar.
+            text: Çalışan izin talebini panelden açar. Bunu masasının başında da yapabilir, yoldayken telefonundan da.
           - title: Yönlendirme
-            text: Talep, çalışanın yöneticisine gider.
+            text: Talep doğrudan çalışanın yöneticisine gider. Kimsenin onu elden ele taşıması gerekmez.
           - title: Karar
-            text: Yönetici talebi onaylar ya da reddeder. AI asistanı onayı hazırlayabilir. Kararı yönetici verir.
+            text: Yönetici talebi onaylar ya da reddeder. AI asistanı onayı hazırlayabilir, ama son söz her zaman yöneticinindir.
       - id: umfang
         layout: prose
         heading: Planlanan kapsam
         intro: |
-          Uygulama Türkiye'deki kurallara göre hazırlanıyor. Kapsamda şu işler var:
+          Uygulama, Türkiye'deki mevzuatın etrafında kuruluyor. Plan şu konuları kapsıyor:
 
-          - SGK primleri, gelir vergisi ve damga vergisi ile bordro
-          - Kıdem ve ihbar hesapları
-          - Yıllık izin hakkı, Türkçe izin türleri ve resmi tatiller
+          - SGK primleri, gelir vergisi ve damga vergisiyle bordro
+          - Kıdem tazminatı ve ihbar süreleri
+          - Yıllık izin, Türkiye'ye özgü izin türleri ve resmî tatiller
           - Organizasyon şeması
-          - e-Bildirge için dışa aktarma hazırlığı
+          - Sosyal güvenlik bildirim portalı e-Bildirge için dışa aktarma hazırlığı
 
-          Mevzuat değerleri her yıl güncellenecek. Bir mali müşavir bu değerleri kontrol edecek.
+          Yasal değerler her yıl değişir. Bu yüzden değerler her yıl güncellenecek, bir mali müşavir de bu değerleri kontrol edecek.
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
-          - title: "{{FIRST_APP_NAME}} hangi ülkeler için?"
-            text: Türkiye'deki şirketler için. Bordro ve izin kuralları Türkiye'deki mevzuata uyar.
-          - title: Uygulamanın bugünkü durumu ne?
-            text: Uygulama geliştiriliyor. İzin talepleri ilk sırada.
+          - title: "{{FIRST_APP_NAME}} hangi ülke için düşünüldü?"
+            text: Türkiye'deki şirketler için. Bordro ve izin kuralları Türk mevzuatını izler.
+          - title: Uygulama bugün ne durumda?
+            text: Uygulama geliştiriliyor. İlk sırada izin talepleri var, diğer parçalar onların ardından gelecek.

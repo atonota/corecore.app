@@ -57,21 +57,21 @@ translations:
     status: "published"
     slug: "kurulum-ve-veri-aktarimi"
     title: "Kurulum ve veri aktarımı"
-    summary: "Ortamınızı kurarız. Verilerinizi eski sisteminizden aktarırız."
+    summary: "Ortamınızı kurar, verilerinizi bugünkü sisteminizden taşırız. Bunu özenle, her adımı denetleyerek ve işlerinizi bir gün bile durdurmadan yaparız."
     body: |
-      Sabit bir ekip kurulumu sizinle birlikte planlar. Ana verileri, izin bakiyelerini ve rolleri eski sisteminizden aktarırız.
+      Size ayrılmış bir ekip, ilk envanterden canlıya geçiş gününe kadar bütün yolu sizinle birlikte planlar. Ana verileri, izin bakiyelerini ve rolleri bugünkü sisteminizden taşırız.
 
-      Kullanıma geçtikten sonra iki hafta boyunca yakından destek veririz.
+      Canlıya geçtikten sonra sizi yalnız bırakmayız. İki hafta boyunca ekibinizin hemen yanında oluruz.
     sections:
       - id: "ablauf"
         layout: "steps"
-        heading: "Adımlar"
+        heading: "Nasıl ilerliyoruz?"
         items:
           - title: "İnceleme"
-            text: "Süreçleri, rolleri ve veri kaynaklarını çıkarırız."
+            text: "Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını tek tek haritalarız. Bir ayara ancak bundan sonra dokunuruz."
           - title: "Kurulum"
-            text: "Ortamı, rolleri ve onayları kurarız."
+            text: "Ortamı, rolleri ve onayları şirketinizin gerçekte nasıl çalıştığına göre kurarız. Kâğıt üzerindeki şemaya değil, koridordaki gerçeğe bakarız."
           - title: "Veri aktarımı"
-            text: "Verilerinizi aktarır ve sizinle birlikte kontrol ederiz."
+            text: "Verilerinizi taşır, sizinle birlikte örnek örnek kontrol ederiz. Tek bir izin bakiyesinin bile yolda kaybolmasını istemeyiz."
           - title: "Kullanıma geçiş"
-            text: "Ekibiniz panelde çalışır. Biz ulaşılabilir kalırız."
+            text: "Ekibiniz artık panelde çalışır. İlk hafta sorular doğarsa sesinizi duyacak kadar yakınınızda oluruz."

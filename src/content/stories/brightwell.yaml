@@ -76,17 +76,17 @@ translations:
     status: "published"
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: açık kurallarla AI"
-    summary: "Bir analiz şirketi AI asistanını kullanıyor ve her kararı kendi elinde tutuyor."
+    summary: "Ekip rutin işleri AI asistanına bırakmak istiyordu, veri koruma sorumlusu ise kanıt. Brightwell Analytics ikisine birden nasıl ulaştı, her kararı da nasıl kendi elinde tuttu?"
     body: |
       ### Başlangıç
-      Ekip, rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu kontrol ve kanıt istiyordu.
+      Ekip, ana verileri temizlemek ve raporları hazırlamak gibi rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu ise kontrolün elden bırakılmamasında ve eksiksiz bir denetim izinde ısrar ediyordu.
 
       ### Yaklaşım
-      Asistan değişiklikleri hazırlar. Her değişiklik onay ister ve kayda geçer.
+      Değişiklikleri asistan hazırlıyor, bir insan onaylıyor. Her karar kayda geçiyor, her ret de.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Sonuçlar"
+        heading: "Neler değişti?"
         items:
           - value: "%100"
             title: "kayda geçen AI işlemi"
@@ -96,9 +96,9 @@ translations:
             title: "onaysız değişiklik"
       - id: "stimme"
         layout: "quotes"
-        heading: "Müşterinin sözü"
+        heading: "Kendi sözleriyle"
         items:
-          - text: "Kontrolü bırakmadan AI kullanıyoruz."
+          - text: "Her denetimde kimin neyi ne zaman onayladığını gösterebiliyorum. AI kullanıyoruz ama kontrolü hiçbir an elden bırakmıyoruz."
             title: "R. Ashdown"
             image: portrait-ashdown
             role: "Veri koruma sorumlusu, Brightwell Analytics Ltd."

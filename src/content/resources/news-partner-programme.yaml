@@ -26,7 +26,7 @@ translations:
   tr-TR:
     status: "published"
     slug: "is-ortakligi-programi-basladi"
-    title: "İş ortaklığı programı başladı"
-    summary: "Danışmanlık şirketleri artık iş ortağımız olabilir."
+    title: "Danışmanlık şirketleri için iş ortaklığı programı başladı"
+    summary: "{{PRODUCT_NAME}} platformunu müşterilerine kuran danışmanlık şirketleri artık iş ortağımız olabilir. Eğitim, tanıtım malzemesi ve adı belli bir muhatap alıyorlar. Böylece her kurulum sağlam bir zemine oturuyor."
     body: |
-      Yeni iş ortaklığı programıyla {{PRODUCT_NAME}} ürününü müşterilerine kuran danışmanlık şirketlerini destekliyoruz. Ayrıntılar [iş ortaklığı sayfasında](page:partners) yer alır.
+      En iyi kurulumlar müşteriye yakın yerde, çoğu zaman müşterinin kendi toplantı masasında olgunlaşır. Bu yüzden {{PRODUCT_NAME}} platformunu müşterilerine kuran danışmanlık şirketlerini artık destekliyoruz. Düzeyleri ve olanakları [iş ortaklığı sayfasında](page:partners) bulabilirsiniz.

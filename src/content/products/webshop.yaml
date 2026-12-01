@@ -59,9 +59,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Katalog, sepet ve siparişlerle internetten satış yapın. P5 aşamasında planlandı.
+    summary: Katalog, sepet ve siparişlerle internetten satış, diğer bütün uygulamalarla aynı panelde. P5 aşaması için planlandı.
     body: |
-      Webshop, internet üzerinden satış uygulamasıdır. CRM gibi P5 aşamasında planlandı. Ayrı bir uygulama olarak etkinleştirilecek.
+      Webshop, internetten satış yapmanızı sağlayan bir uygulamadır. Onu şirketinizin sokağa bakan vitrini gibi düşünebilirsiniz. CRM gibi o da P5 aşaması için planlandı ve ayrı bir uygulama olarak açılacak.
     sections:
       - id: funktionen
         layout: cards
@@ -71,12 +71,12 @@ translations:
           - title: Ürün kataloğu
             icon: shop
             status: planned
-            text: Ürünleri, görselleri ve fiyatları tek yerden yönetin.
+            text: Ürünleri, görselleri ve fiyatları tek bir yerden yönetin. Yaptığınız bir değişiklik, ürünün göründüğü her yerde anında yerini bulur.
           - title: Siparişler
             icon: log
             status: planned
-            text: Siparişler fatura ve kargo durumuyla doğrudan panele düşer.
+            text: Siparişler, fatura ve kargo durumlarıyla birlikte doğrudan panele düşer. Kimsenin onları elle bir yerden bir yere aktarması gerekmez.
           - title: Euro ile ödeme
             icon: transfer
             status: planned
-            text: Kartla ödeme ve havale planlandı.
+            text: Kartla ödeme ve havale planlandı. Her tutar euro üzerinden hesaplanır.

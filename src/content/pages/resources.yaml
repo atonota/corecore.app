@@ -44,9 +44,9 @@ translations:
   tr-TR:
     status: published
     title: Kaynaklar
-    summary: "{{PRODUCT_NAME}} hakkında sade dilde rehberler ve teknik belgelere giden yol."
+    summary: "{{PRODUCT_NAME}} platformunun nasıl tasarlandığını ve nasıl kurulduğunu sade bir dille anlatan rehberler. Daha derine inmek isteyenler için de teknik belgelere uzanan kısa bir yol."
     body: |
-      Bu sayfada {{PRODUCT_NAME}} hakkında rehberler, makaleler ve raporlar yer alır. Bugün rehberler var. Diğer türler, gerçek içerik hazır olunca eklenecek.
+      Verileriniz nerede duruyor? Kim neyi değiştirebilir? Kimse başında değilken yapay zekâ ne yapıyor? Rehberlerimiz bu soruları jargona boğmadan yanıtlıyor. Yanlarında {{PRODUCT_NAME}} platformu üzerine makaleler, raporlar ve etkinlikler de bulacaksınız.
     sections:
       - id: alle
         layout: resources
@@ -54,7 +54,7 @@ translations:
       - id: dokumentation
         layout: links
         heading: Teknik belgeler
-        intro: Gereksinimler, kararlar ve yol haritası projenin açık yönerge sitesinde yer alır. Teknik ayrıntıları geliştirici sitesi anlatır.
+        intro: Gereksinimler, kararlar ve yol haritası projenin herkese açık sitesinde gözler önünde duruyor. Yapı taşlarının teknik olarak birbirine nasıl kenetlendiğini ise geliştirici sitesi anlatıyor.
         links:
           - label: Proje belgelerini açın
             href: "{{GUIDELINE_URL}}"

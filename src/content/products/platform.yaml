@@ -243,56 +243,56 @@ translations:
     status: published
     slug: platform
     title: "{{PRODUCT_NAME}} platformu"
-    summary: Şirketinizin bütün uygulamaları için tek panel. Roller, raporlar ve onay bekleyen bir AI asistanı içerir.
+    summary: Şirketinizdeki bütün uygulamalar için tek bir panel. Roller, raporlar ve öneride bulunan ama ancak siz onay verince harekete geçen bir AI asistanı da bu panelde.
     body: |
-      Birçok şirket ayrı ayrı programlarla çalışır. Her programın ayrı girişi ve ayrı kullanımı vardır. {{PRODUCT_NAME}} platformu uygulamaları tek bir panelde toplar.
+      Pek çok şirket, yamalı bir bohça gibi birbirine eklenmiş programlarla çalışır. Her programın kendi girişi, kendi alışkanlıkları vardır. {{PRODUCT_NAME}} platformu bu uygulamaları ortak bir panelde bir araya getirir.
 
-      Listeler ve formlar belge tanımlarından üretilir. Belge tanımı, bir kaydın hangi alanlardan oluştuğunu anlatır. Bu yüzden her uygulama aynı düzende görünür.
+      Listeler ve formlar belge tanımlarından oluşur. Belge tanımı, bir kaydın hangi alanlardan oluştuğunu anlatır. Panel de ekranı bu tanıma bakarak kurar. Her uygulamanın aynı biçimde görünmesi ve aynı biçimde davranması bundandır.
     sections:
       - id: funktionen
         layout: cards
-        heading: Özellikler
+        heading: Yeteneklere kısa bir bakış
         items:
           - title: Tek panel
             icon: panel
             status: progress
-            text: Bütün uygulamalar aynı panelde açılır. Yan menü, kurduğunuz uygulamalara göre kendiliğinden oluşur.
+            text: Bütün uygulamalar aynı panelde açılır. Yan menü, kurulu uygulamalardan kendiliğinden oluşur. Yeni bir uygulama eklediğinizde menüde onun yeri de hazırdır.
           - title: Listeler ve görünümler
             icon: log
             status: progress
-            text: Listelerde kayıtları süzebilir, sıralayabilir ve sayfa sayfa gezebilirsiniz. Görünümünüzü kaydedebilir, listeyi dosya olarak dışa aktarabilirsiniz.
+            text: Listeleri süzebilir, sıralayabilir ve sayfa sayfa gezebilirsiniz. Sık kullandığınız görünümleri kaydedebilir, listeleri dosya olarak dışa aktarabilirsiniz.
           - title: Roller ve yetkiler
             icon: people
             status: ready
-            text: Her kullanıcı yalnız yetkisi olan kayıtları görür. Sunucu her yetkiyi denetler. Tek tek alanları da denetler.
+            text: Her kişi yalnızca görmesine izin verilen bilgiyi görür. Sunucu her yetkiyi, tek tek alanlara varıncaya dek denetler.
           - title: Raporlar ve panolar
             icon: chart
             status: planned
-            text: Raporlar süzgeçlerle çalışacak. Panolarda grafikler ve sayı kartları olacak. Belgeleri PDF olarak yazdırabileceksiniz.
+            text: Süzgeçli raporlar, grafiklerle ve temel sayılarla dolu panolar, PDF olarak alınabilen baskı görünümleri planlandı. Böylece veriler, üzerine konuşulabilen bir resme dönüşecek.
           - title: AI asistanı
             icon: assistant
             status: progress
-            text: Asistan panelin yanında açılır. Hangi kaydın nasıl değişeceğini önceden gösterir.
+            text: Asistan panelin yan tarafında açılır. Hiçbir şey olmadan önce, hangi kaydın nasıl değişeceğini size gösterir.
           - title: Kişi onayı
             icon: key
             status: ready
-            text: Veri değiştiren her AI işlemi, oturum açmış bir kişinin onayını bekler. Onayı sunucu denetler.
+            text: Veri yazan her AI işlemi, oturum açmış bir kişinin onayını bekler. Bu onayı sunucu denetler. Onay yoksa hiçbir şey olmaz.
           - title: İşlem kaydı
             icon: log
             status: progress
-            text: Asistanın her işlemi kayda geçer. Reddedilen öneriler de kayda geçer.
+            text: Asistanın attığı her adım kayda geçer. Reddedilen öneriler de bu kayıtta yerini alır.
           - title: Yardım ve turlar
             icon: signpost
             status: planned
-            text: Her sayfada bir yardım paneli olacak. Bir sayfaya ilk girişte kısa bir tur açılacak.
+            text: Her sayfanın kendi yardım metni olacak. Bir sayfayı ilk kez açtığınızda kısa bir tur, önemli olanı size adım adım gösterecek.
           - title: Veri aktarma
             icon: transfer
             status: planned
-            text: Var olan verilerinizi dosyadan içeri alabileceksiniz. Verinizin tamamını şifreli bir yedek olarak indirebileceksiniz.
+            text: Var olan verilerinizi dosyalardan içeri alabileceksiniz. Verilerinizin tamamını da şifreli bir yedek olarak indirebileceksiniz.
           - title: Çok dilli yapı
             icon: local
             status: progress
-            text: Ekrandaki her metin bir dil listesinden gelir. İlk dil Türkçedir.
+            text: Ekrandaki her metin bir dil listesinden gelir, hiçbiri koda gömülü değildir. İlk dil Türkçedir.
       - id: integrationen
         layout: cards
         heading: Entegrasyonlar ve uyumluluk
@@ -300,20 +300,20 @@ translations:
           - title: OIDC ile giriş
             icon: key
             status: ready
-            text: Varsayılan olarak {{IDENTITY_NAME}} ile giriş yaparsınız. OIDC sayesinde giriş sağlayıcısı değiştirilebilir.
+            text: Varsayılan olarak {{IDENTITY_NAME}} ile giriş yaparsınız. Giriş, bu iş için kullanılan açık standart OIDC üzerinden çalışır. Bu sayede giriş sağlayıcısı değiştirilebilir.
           - title: Frappe ve ERPNext 16
             icon: layers
             status: progress
-            text: Platform, Frappe 16 ve ERPNext 16 üzerine kurulur. Press, siteleri, planları ve faturaları yönetir.
+            text: Platform, Frappe 16 ve ERPNext 16 adlı iki açık sistemin üzerine kuruluyor. Siteleri, planları ve faturaları Press yönetir.
           - title: Açık API
             icon: link
             status: progress
-            text: Panel, sunucuyla yalnız API üzerinden konuşur. Aynı API kendi programlarınıza da açıktır.
+            text: Panel, sunucuyla yalnızca API üzerinden konuşur. Aynı API, sizin kendi programlarınıza da açıktır.
       - id: preise
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: Bütün fiyatlar euro cinsindendir. Fiyatlar kişi başına ve aylıktır. KDV fiyata dahil değildir. Dil seçimi fiyatı değiştirmez.
+        intro: Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez.
         items:
           - title: Deneme
             price: 0
@@ -323,23 +323,23 @@ translations:
               - Ödeme bilgisi gerekmez
           - title: Başlangıç
             price: 19
-            value: kişi başına aylık
+            value: kişi başına, aylık
             text: |
-              - {{FIRST_APP_NAME}} izin ve onaylar
+              - İzin ve onaylarıyla {{FIRST_APP_NAME}} uygulaması
               - 10 GB dosya alanı
-              - E-posta ile destek
+              - E-postayla destek
           - title: Büyüme
             price: 39
-            value: kişi başına aylık
+            value: kişi başına, aylık
             featured: true
             text: |
               - Bütün uygulamalar
-              - Onaylı AI asistanı
+              - Onay bekleyen AI asistanı
               - 100 GB dosya alanı
           - title: Kurumsal
-            value: Fiyat için teklif alın
+            value: Fiyat teklif üzerine
             text: |
-              - Ayrı ortam ya da ayrı sunucu
+              - Ayrı bir ortam ya da size ayrılmış bir sunucu
               - Destekte dört saat içinde yanıt
               - Operatörler için ikinci kişi onayı
             link:
@@ -351,8 +351,8 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: Bir şey kurmam gerekir mi?
-            text: Hayır. Panel tarayıcıda çalışır. Telefonda, tablette ve bilgisayarda kullanılır.
-          - title: Platform şirketlerin verisini nasıl ayırır?
-            text: Her şirkete ayrı bir site ve ayrı bir veritabanı açılır.
+            text: Hayır. Panel tarayıcıda çalışır. Telefonda da tablette ve bilgisayarda olduğu kadar rahat kullanılır.
+          - title: Platform şirketlerin verilerini nasıl ayırır?
+            text: Her şirket, kendi veritabanıyla birlikte kendine ait bir site alır. Farklı müşterilerin verileri hiçbir zaman aynı veritabanını paylaşmaz.
           - title: AI benim onayım olmadan veri değiştirebilir mi?
-            text: Hayır. Veri değiştiren her işlem bir kişinin onayını bekler. Sunucu, onaysız işlemleri reddeder.
+            text: Hayır. Veri yazan her işlem bir kişinin onayını bekler. Sunucu, onayı olmayan işlemleri geri çevirir.

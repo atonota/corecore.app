@@ -85,9 +85,9 @@ translations:
   tr-TR:
     status: published
     title: Kurumsal yönetim
-    summary: Musterfirma GmbH'nin kurulları, sorumlulukları ve politikaları.
+    summary: Musterfirma GmbH bünyesinde kim karar veriyor, kim denetliyor ve danışma kurulundan ekibe en son katılan arkadaşımıza kadar herkes hangi kurallara uyuyor?
     body: |
-      Açık sorumluluklar ve açık kurallar güven sağlar. Burada kimin karar verdiğini ve hangi politikaların geçerli olduğunu görürsünüz.
+      Güven, sorumlulukların net, kuralların da herkesin gözü önünde olduğu yerde filizlenir. Bu sayfada kimin karar verdiğini, kimin denetlediğini ve hangi ilkelerin geçerli olduğunu görebilirsiniz.
     sections:
       - id: gremien
         layout: team
@@ -98,7 +98,7 @@ translations:
             role: Genel müdür
           - title: Emre Kaya
             image: portrait-kaya
-            role: Teknoloji genel müdürü
+            role: Teknolojiden sorumlu genel müdür
           - title: Dr. Jonas Feld
             image: portrait-feld
             role: Danışma kurulu başkanı
@@ -107,17 +107,17 @@ translations:
             role: Veri koruma sorumlusu
       - id: richtlinien
         layout: cards
-        heading: Politikalar
+        heading: Herkes için geçerli ilkeler
         items:
           - title: Davranış kuralları
             icon: people
-            text: Adil, saygılı ve yasalara uygun davranış kuralları.
+            text: Adil, saygılı ve yasalara bağlı. Davranış kuralları birbirimize, müşterilerimize ve tedarikçilerimize nasıl davrandığımızı anlatır. Kurallar istisna tanımaz, yönetim de onlara uyar.
           - title: Yolsuzlukla mücadele
             icon: key
-            text: 50 € üzerinde hediye kabul edilmez. Çıkar çatışmaları için açık kurallar vardır.
+            text: Değeri 50 € üzerindeki hediyeleri kabul etmiyoruz. Bir çıkar çatışması gören herkes, karar vermeden önce bunu açıkça bildirir.
           - title: Bildirimde bulunanların korunması
             icon: privacy
-            text: Bildirimler gizli ve isterseniz adsız yapılabilir.
+            text: Bir usulsüzlük fark eden herkes, bunu gizlilik içinde ve isterse adını vermeden bildirebilir. İyi niyetle bildirimde bulunan hiç kimse bu yüzden zarar görmez.
             link:
               label: Etik bildirim sayfasına gidin
               to: page:speak_up

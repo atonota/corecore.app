@@ -45,15 +45,17 @@ translations:
   tr-TR:
     status: "published"
     slug: "sunucudan-ayri-panel"
-    title: "Sunucudan ayrı çalışan panel şirketiniz için ne anlama gelir?"
-    summary: "Panel sunucudan ayrı çalışır. Bunun anlamını ve size yararını anlatıyoruz."
+    title: "“Headless” nedir? Panel ile sunucu neden ayrı çalışır?"
+    summary: "{{PRODUCT_NAME}} platformunda, üzerinde çalıştığınız ekranlar ile arkadaki sunucu iki ayrı programdır. İkisini yalnız bir API birbirine bağlar. Bunun ne anlama geldiğini, size ne kazandırdığını ve hiç esnemeyen kuralı anlatıyoruz."
     body: |
-      {{PRODUCT_NAME}} panelinde arayüz ve sunucu ayrı programlardır. Panel ayrı bir web uygulamasıdır. Sunucuyla yalnız API üzerinden konuşur. İngilizcede buna "headless" denir.
+      Bir lokanta düşünün. Konuklar salonda oturur, yemek mutfakta pişer, her sipariş de servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur, kendi başına bir web uygulamasıdır. Sunucu mutfaktır. Servis penceresinin adı API'dir ve ikisi yalnız bu pencereden konuşur. İngilizcede bu yapıya "headless" denir.
 
-      ### Size yararı
+      ### Size ne kazandırır?
       - Panel, sunucudan daha hızlı gelişebilir.
-      - Aynı API kendi programlarınıza da açıktır.
-      - Listeler ve formlar belge tanımlarından üretilir. Bu yüzden yeni alanlar ek iş olmadan görünür.
+      - Aynı API sizin programlarınıza da açıktır.
+      - Listeler ve formlar belge tanımlarından üretilir. Bu yüzden yeni bir alan, ekran yeniden kurulmadan panelde belirir.
 
-      ### Değişmeyen kural
-      Her yetkiyi sunucu denetler. Panelde bir düğmeyi gizlemek, sunucudaki denetimin yerini tutmaz.
+      ### Hiç değişmeyen kural
+      Her yetkiyi sunucu denetler. Paneldeki gizli bir düğme bir perdedir, kilit değildir. Sunucudaki denetimin yerini hiçbir zaman tutmaz.
+
+      {{PRODUCT_NAME}} platformu henüz kullanıma açık değil. Bu rehber, yapımı süren panelin nasıl kurulduğunu anlatıyor.

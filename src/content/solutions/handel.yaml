@@ -60,21 +60,21 @@ translations:
     status: "published"
     slug: "perakende"
     title: "Perakende"
-    summary: "Şubeler, müşteri ilişkileri ve internet satışı tek panelde."
+    summary: "Şubeler, müşteri ilişkileri ve internetten satış tek panelde. Böylece çarşıdaki kasa da internet mağazası da aynı müşterileri tanır."
     body: |
       ### Kimler için?
-      Birden çok şubesi ve kendi internet mağazası olan perakendeciler için.
+      Birden çok şubesi ve kendine ait bir internet mağazası olan perakendeciler için.
 
       ### Sorun
-      Müşteri verileri, siparişler ve personel planı ayrı sistemlerde durur.
+      Müşteri verileri, siparişler ve personel planlaması ayrı sistemlerde yaşar. Bir şubenin müdavimleri hakkında bildiklerini internet mağazası hiçbir zaman öğrenmez.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Yaklaşım"
+        heading: "Üç adımda yaklaşım"
         items:
           - title: "Tek panel"
-            text: "Şubeler, CRM ve Webshop aynı panelde açılır."
+            text: "Şubeler, CRM ve Webshop aynı panelde açılır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
           - title: "Düzgün yetkiler"
-            text: "Her şube yalnız kendi verisini görür."
+            text: "Her şube yalnızca kendi verisini görür. Genel merkez ise resmin tamamını görür."
           - title: "Bağlantı"
-            text: "Mevcut kasa sistemleri API üzerinden bağlanır."
+            text: "Var olan kasa sistemleri API üzerinden bağlanır. Kasada olan biten, kısa bir süre sonra panelde görünür."

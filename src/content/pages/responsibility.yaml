@@ -67,30 +67,30 @@ translations:
   tr-TR:
     status: published
     title: Sorumluluklarımız
-    summary: İnsanlara, çevreye ve açık yazılıma karşı sorumluluğumuzu nasıl üstleniyoruz?
+    summary: Yazılımımızla çalışan insanlara, yazılımın harcadığı elektriğe ve üzerinde yükseldiği açık yazılıma karşı sorumluluğumuzu nasıl taşıdığımızı anlatıyoruz.
     body: |
-      Yazılım, insanların çalışma biçimini etkiler. Bu yüzden erişilebilirliğe, tasarruflu işletmeye ve açık paylaşıma önem veririz.
+      Yazılım, insanların gününü nasıl geçirdiğini biçimlendirir ve açılan her sayfa biraz elektrik harcar. Bu yüzden erişilebilirliğe, tasarruflu işletmeye ve açık paylaşıma özen gösteriyoruz.
     sections:
       - id: zahlen
         layout: stats
         heading: 2026 hedeflerimiz
         items:
           - value: "%100"
-            title: Ofislerimizde yenilenebilir kaynaklardan elektrik
+            title: Ofislerimiz için yenilenebilir kaynaklardan elektrik
           - value: "0"
             title: Sitelerimizde izleme çerezi
           - value: "3"
-            title: Her ekran için dil sayısı
+            title: Her ekran için dil
       - id: felder
         layout: cards
-        heading: Çalışma alanları
+        heading: Odaklandığımız alanlar
         items:
           - title: Erişilebilirlik
             icon: people
-            text: Ekranlarımız WCAG 2.2 AA düzeyini hedefler. Klavye ve küçük ekranlarla test ederiz.
+            text: Arayüzlerimiz WCAG 2.2 AA ölçütlerini izler. Klavyeyle ve bir avuç içinden pek geniş olmayan ekranlarda test ederiz.
           - title: Tasarruflu işletme
             icon: server
-            text: Hafif sayfalar ve az veri, bizde ve müşterilerimizde enerji tasarrufu sağlar.
+            text: Hafif sayfalar ve küçük veri miktarları hem bizde hem müşterilerimizde enerji tasarrufu sağlar. Damlaya damlaya göl olur. Tasarruf edilen her kilobayt da hesaba girer.
           - title: Açık yazılım
             icon: open
-            text: Üzerine kurduğumuz projelere geliştirmelerimizi geri veririz.
+            text: Yazılımımızı açık projelerin üzerine kuruyor, geliştirmelerimizi onlara geri veriyoruz. Alan, vermeyi de bilmeli.

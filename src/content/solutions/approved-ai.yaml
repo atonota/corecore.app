@@ -56,21 +56,21 @@ translations:
     status: "published"
     slug: "onayli-ai"
     title: "Onaylı AI"
-    summary: "İşi hazırlayan ve onayınızı bekleyen bir AI asistanı."
+    summary: "İşi hazırlayan, neyi değiştireceğini size gösteren ve sonra bir insan karar verene kadar bekleyen bir AI asistanı."
     body: |
       ### Kimler için?
-      Verisinin kontrolünü bırakmadan AI kullanmak isteyen şirketler için.
+      Verilerinin kontrolünü elden bırakmadan AI kullanmak isteyen şirketler için.
 
       ### Sorun
-      Birçok AI aracı veriyi kendi kendine değiştirir. Sonra kimin neye karar verdiği bilinmez.
+      Bazı AI araçları veriyi kendi başlarına değiştirir. Haftalar sonra biri bir kaydın neden farklı göründüğünü sorar ve bu kararı kimin verdiğini kimse söyleyemez.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Yaklaşım"
+        heading: "Üç adımda yaklaşım"
         items:
           - title: "Öneri"
-            text: "Asistan, hangi kaydın nasıl değişeceğini gösterir."
+            text: "Asistan, hiçbir şey olmadan önce hangi kaydın nasıl değişeceğini gösterir. Önünüze bir taslak koyar ve kararı size bırakır."
           - title: "Onay"
-            text: "Oturum açmış bir kişi onaylar. Onayı sunucu denetler."
+            text: "Oturum açmış bir kişi öneriyi inceler, onaylar ya da reddeder. Onayın gerçekten var olup olmadığını sunucu denetler."
           - title: "Kayıt"
-            text: "İşlem, öneri ve kararla birlikte kayda geçer."
+            text: "İşlem, öneri ve kararla birlikte kayda geçer. Reddedilen öneriler de sonradan izlenebilir."

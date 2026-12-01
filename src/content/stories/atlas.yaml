@@ -75,30 +75,30 @@ translations:
   tr-TR:
     status: "published"
     slug: "atlas-olcum"
-    title: "Atlas Ölçüm: darboğazsız vardiya planı"
-    summary: "Bir ölçüm cihazı üreticisi iki fabrikada izinleri ve vardiyaları birlikte planlıyor."
+    title: "Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı"
+    summary: "İki fabrika, iki ayrı vardiya planı ve ancak bir akşam önce fark edilen darboğazlar. Bir ölçüm cihazı üreticisi izinleri ve vardiyaları artık nasıl birlikte planlıyor?"
     body: |
       ### Başlangıç
-      İki fabrika vardiyaları ayrı ayrı planlıyordu. Darboğazlar çoğu zaman bir gün önce fark ediliyordu.
+      İki fabrika vardiyalarını ayrı ayrı, her biri kendi tablosunda planlıyordu. Darboğazlar çoğu zaman ancak bir akşam önce gün yüzüne çıkıyordu.
 
       ### Yaklaşım
-      40 vardiya sorumlusu eğitim aldı. Şimdi iki fabrika aynı panelde çalışıyor.
+      Önce 40 vardiya amiri eğitimden geçti. Artık iki fabrika aynı panelde çalışıyor ve aynı boşlukları aynı anda görüyor.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Sonuçlar"
+        heading: "Neler değişti?"
         items:
           - value: "-%45"
             title: "son dakika vardiya değişikliği"
           - value: "2"
             title: "fabrika tek panelde"
           - value: "40"
-            title: "eğitim alan vardiya sorumlusu"
+            title: "eğitim alan vardiya amiri"
       - id: "stimme"
         layout: "quotes"
-        heading: "Müşterinin sözü"
+        heading: "Kendi sözleriyle"
         items:
-          - text: "Darboğazları artık bir hafta önce görüyoruz."
+          - text: "Eskiden boşlukları bir akşam önce, telaşla telefon üstüne telefon açarak kapatırdık. Şimdi darboğazları bir hafta önceden görüyor, planımızı sakin kafayla yapıyoruz."
             title: "K. Yıldız"
             image: portrait-yildiz
             role: "Fabrika müdürü, Atlas Ölçüm A.Ş."

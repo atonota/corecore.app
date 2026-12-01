@@ -55,19 +55,21 @@ translations:
   tr-TR:
     status: "published"
     slug: "ai-islemleri-nasil-onaylanir"
-    title: "AI işlemleri nasıl onaylanır?"
-    summary: "AI asistanı önerir. Bir kişi karar verir. Onay şöyle işler."
+    title: "AI önerir, siz karar verirsiniz: Onay adım adım nasıl işler?"
+    summary: "{{PRODUCT_NAME}} platformunun AI asistanı öneride bulunabilir, ama kendi başına tek bir kaydı bile değiştiremez. Bir isteğin nasıl denetlenmiş bir öneriye dönüştüğünü, son sözü kimin söylediğini ve kayıtta neyin kaldığını anlatıyoruz."
     body: |
-      {{PRODUCT_NAME}} AI asistanı veriyi kendi kendine değiştiremez. Veri değiştiren her işlem, oturum açmış bir kişinin onayını bekler.
+      Veriyi kendi başına değiştirebilen bir AI asistanı, işe yeni başlamış bir stajyere binanın ana anahtarını vermek gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veriye yazan her işlem, oturum açmış bir kişinin onayını bekler.
 
-      ### Adımlar
+      ### Dört adımda onay
       1. Asistandan bir iş istersiniz.
-      2. Asistan, hangi kaydın nasıl değişeceğini önceden gösterir.
-      3. Siz onaylarsınız ya da reddedersiniz.
-      4. Sunucu onayı denetler ve işlemi yapar.
+      2. Asistan, hangi kaydın nasıl değişeceğini önceden önünüze serer.
+      3. Öneriyi onaylar ya da reddedersiniz.
+      4. Sunucu onayı denetler ve işlemi ancak bundan sonra çalıştırır.
 
-      ### Neler kayda geçer?
-      Öneri, karar ve sonuç kayda geçer. Reddedilen öneriler de kayda geçer.
+      ### Kayıtta ne kalır?
+      Öneri, karar ve sonuç kayda geçer. Reddedilen öneri de iz bırakır. Böylece neyin önerilip neyin geri çevrildiği sonradan da görülür.
 
       ### Sizin yetkiniz geçerlidir
-      Asistan sizin yetkinizle çalışır. Sizin göremediğiniz bir kaydı asistan da göremez.
+      Asistan sizin yetkinizle çalışır, bu yetkinin ötesine geçemez. Sizin göremediğiniz kayıt asistandan da gizli kalır.
+
+      {{PRODUCT_NAME}} platformu henüz kullanıma açık değil. Bu rehber, onay adımının nasıl kurulduğunu anlatıyor.

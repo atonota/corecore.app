@@ -38,14 +38,14 @@ translations:
   tr-TR:
     status: published
     title: Alt veri işleyenler
-    summary: Bu şirketler, Musterfirma GmbH adına {{PRODUCT_NAME}} için veri işler.
+    summary: Bu şirketler, Musterfirma GmbH adına {{PRODUCT_NAME}} için veri işler. Listede her şirketin hangi amaçla ve nerede veri işlediği görünür.
     body: |
-      Yeni alt veri işleyenleri müşterilerimize 30 gün önceden bildiririz.
+      Her yeni alt veri işleyeni müşterilerimize 30 gün önceden bildiririz.
     sections:
       - id: liste
         layout: table
         heading: Güncel liste
-        columns: [Şirket, Amaç, Yer]
+        columns: [Şirket, Amaç, Konum]
         rows:
           - [Hetzner Online GmbH, Platformun barındırılması, Almanya ve Finlandiya]
           - [Postwerk Mail GmbH (Demo), Sistem e-postalarının gönderilmesi, Almanya]

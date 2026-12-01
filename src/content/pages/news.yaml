@@ -27,9 +27,9 @@ translations:
   tr-TR:
     status: published
     title: Haberler
-    summary: "{{PRODUCT_NAME}} projesinden ve şirketinden haberler."
+    summary: "{{PRODUCT_NAME}} dünyasında neler oluyor? Üründen, ekipten ve iş ortaklarımızın çevresinden haberler, sıcağı sıcağına ve lafı dolandırmadan."
     body: |
-      Ürün, ekip ve iş ortaklarımızla ilgili gelişmeleri burada okuyun.
+      Yeni ofisler, yeni iş ortakları, yeni sürümler. Bizde neler olup bittiğini burada okuyabilirsiniz.
     sections:
       - id: alle
         layout: news

@@ -78,10 +78,10 @@ translations:
             query: { intent: supplier }
   tr-TR:
     status: published
-    title: Tedarikçiler
-    summary: Tedarikçileri nasıl seçiyoruz? Hangi koşullar geçerli? Kabul süreci nasıl işler?
+    title: "Tedarikçiler: İki yönlü güven"
+    summary: Tedarikçileri nasıl seçtiğimizi, hangi koşulların geçerli olduğunu ve ilk tekliften imzalı sözleşmeye kadar kabul sürecinin nasıl işlediğini burada bulabilirsiniz.
     body: |
-      Veri korumaya, güvenliğe ve adil çalışma koşullarına önem veren tedarikçilerle çalışırız.
+      Veri korumayı, güvenliği ve adil çalışma koşullarını ciddiye alan tedarikçilerle çalışırız. Çünkü müşterilerimizin bize duyduğu güven, sizin kapınıza kadar uzanır.
     sections:
       - id: anforderungen
         layout: cards
@@ -89,25 +89,25 @@ translations:
         items:
           - title: Veri koruma
             icon: privacy
-            text: Kişisel veri işleyen her tedarikçi bir veri işleme sözleşmesi imzalar.
+            text: Bizim adımıza kişisel veri işleyen her tedarikçi, bir veri işleme sözleşmesi imzalar. Bu sözleşme olmadan tek bir kayıt bile el değiştirmez.
           - title: Güvenlik
             icon: key
-            text: Güvenlik belgelerini inceleriz. Bir olay olursa 24 saat içinde bildirilmesini isteriz.
+            text: İş birliği başlamadan önce güvenlik belgelerinizi inceleriz. Bir güvenlik olayını 24 saat içinde bize bildirmenizi bekleriz.
           - title: Davranış kuralları
             icon: people
-            text: Bütün tedarikçiler adil çalışma için davranış kurallarımızı kabul eder.
+            text: Bütün tedarikçiler, adil çalışmaya ilişkin davranış kurallarımızı kabul eder. Bu kurallar hem kendi çalışanlarınız hem de alt yüklenicileriniz için geçerlidir.
       - id: aufnahme
         layout: steps
         heading: Kabul süreci
         items:
           - title: Teklif gönderin
-            text: Hizmetinizi iletişim formuyla anlatın.
+            text: Hizmetinizi iletişim formu üzerinden anlatın. Referanslarınızı da eklerseniz seviniriz.
           - title: İnceleme
-            text: Satın alma ekibi teklifi, belgeleri ve sözleşmeleri inceler.
+            text: Satın alma ekibi teklifinizi, belgelerinizi ve sözleşme taslaklarını özenle inceler. Sorusu olursa size döner.
           - title: Sözleşme
-            text: Çerçeve sözleşmeyi ve gerekirse veri işleme sözleşmesini imzalarız.
+            text: Bir çerçeve sözleşme imzalarız. Gerekiyorsa buna bir veri işleme sözleşmesi de eklenir.
           - title: Birlikte çalışma
-            text: Yılda bir kez iş birliğini birlikte değerlendiririz.
+            text: Yılda bir kez masaya oturur, iş birliğimizi birlikte değerlendiririz. Bu değerlendirmede iki taraf da sözünü açıkça söyler.
         links:
           - label: Teklif gönderin
             to: page:contact

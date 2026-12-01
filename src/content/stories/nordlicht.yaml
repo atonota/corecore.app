@@ -76,30 +76,30 @@ translations:
   tr-TR:
     status: "published"
     slug: "nordlicht-lojistik"
-    title: "Nordlicht Logistik: izin günler yerine dakikalar içinde"
-    summary: "480 çalışanı olan bir lojistik şirketi kâğıt formların yerine panelde onayı kullanıyor."
+    title: "Nordlicht Logistik: izinler artık günlerde değil, dakikalarda"
+    summary: "Üç depo, 480 çalışan ve evrak sepetlerinde günlerce bekleyen izin formları. Nordlicht Logistik kâğıdı nasıl bıraktı ve onayları nasıl panele taşıdı?"
     body: |
       ### Başlangıç
-      İzin talepleri kâğıtla ve e-postayla yürüyordu. Üç depodaki yöneticiler genel durumu göremiyordu.
+      İzin talepleri üç depo arasında kâğıt üzerinde yol alıyordu. Kimi formlar evrak sepetlerinde günlerce bekliyordu ve yöneticiler çoktan ipin ucunu kaçırmıştı.
 
       ### Yaklaşım
-      Ekip, {{FIRST_APP_NAME}} uygulamasını altı haftada kurdu. Bütün izin bakiyeleri aktarıldı.
+      Ekip altı hafta içinde {{FIRST_APP_NAME}} uygulamasını devreye aldı ve bütün izin bakiyelerini yeni sisteme taşıdı. Vardiya amirleri artık kararlarını yükleme rampasında, iki kamyonun arasında veriyor.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Sonuçlar"
+        heading: "Neler değişti?"
         items:
           - value: "-%70"
             title: "Talep başına işlem süresi"
           - value: "480"
-            title: "Paneli kullanan çalışan"
+            title: "Panelde çalışan kişi"
           - value: "6 hafta"
-            title: "kullanıma geçişe kadar"
+            title: "karardan canlıya geçişe kadar"
       - id: "stimme"
         layout: "quotes"
-        heading: "Müşterinin sözü"
+        heading: "Kendi sözleriyle"
         items:
-          - text: "Vardiya sorumlularımız artık telefondan karar veriyor. Bu bize her gün zaman kazandırıyor."
+          - text: "Eskiden elimde bir deste formla depoyu baştan başa dolaşırdım. Şimdi vardiya amirlerimiz kararı telefonlarından veriyor, çoğu zaman da çayları soğumadan."
             title: "M. Hartmann"
             image: portrait-hartmann
             role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH"

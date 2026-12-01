@@ -61,27 +61,27 @@ translations:
   tr-TR:
     status: published
     title: Gizlilik bildirimi
-    summary: Bu site hangi verileri işler? Site çerez kullanmaz ve ziyaretçileri izlemez.
+    summary: Bu site hangi verileri işler, hangilerini işlemez? Site çerez kullanmaz, ziyaretçileri izlemez ve başka şirketlerin betiklerini yüklemez.
     body: |
-      Bu metin yalnız bu siteyi anlatır. {{PRODUCT_NAME}} ürünü için ayrı bir gizlilik metni yayımlanacak.
+      Bu bildirim yalnız bu siteyi kapsar. {{PRODUCT_NAME}} ürünü için ayrı bir gizlilik bildirimi yayımlanacak.
 
-      ### Bu site hangi bilgileri toplar?
+      ### Bu site hangi verileri toplar?
       - Site çerez kullanmaz.
       - Site ziyaretçi sayacı ya da analiz aracı kullanmaz.
       - Site reklam göstermez.
       - Site başka şirketlerin betiklerini yüklemez.
 
       ### Formlar
-      Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bu iş bitince bilgileri sileriz.
+      Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bilgiler bu amaç için artık gerekli olmadığında onları sileriz.
 
       ### Yazı tipleri
-      Sitedeki yazı tipleri bu sitenin kendi dosyalarıdır. Tarayıcınız yazı tipi için başka bir şirkete bağlanmaz.
+      Yazı tipi dosyaları bu sitenin kendi dosyaları arasında yer alır. Tarayıcınız yazı tiplerini yüklemek için başka bir şirkete bağlanmaz.
 
       ### Tema seçimi
-      Açık ya da koyu temayı seçerseniz seçiminiz tarayıcınızda saklanır. Bu bilgi bize gönderilmez. Seçimi silmek için tarayıcınızın site verilerini temizleyebilirsiniz.
+      Açık ya da koyu temayı seçerseniz tarayıcınız bu seçimi cihazınızda saklar. Bu bilgi bize gönderilmez. Bilgiyi silmek için tarayıcınızdaki site verilerini temizleyebilirsiniz.
 
-      ### Siteyi barındıran hizmet
-      Bu site GitHub Pages üzerinde yayımlanır. GitHub, siteyi sunarken IP adresinizi güvenlik için kaydedebilir. Ayrıntılar için [GitHub gizlilik bildirimini]({{GITHUB_PRIVACY_URL}}) okuyun.
+      ### Barındırma
+      Site GitHub Pages üzerinden yayımlanır. GitHub bu sırada IP adresinizi güvenlik amacıyla kayda alabilir. Ayrıntılar [GitHub gizlilik bildiriminde]({{GITHUB_PRIVACY_URL}}) yer alır.
 
       ### Veri sorumlusu
-      Veri sorumlusunun bilgileri [künyede](page:impressum) yer alır.
+      Veri sorumlusuna ilişkin bilgiler [künyede](page:impressum) yer alır.

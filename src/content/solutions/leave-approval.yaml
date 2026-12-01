@@ -58,21 +58,21 @@ translations:
     status: "published"
     slug: "onayli-izin-yonetimi"
     title: "Onaylı izin yönetimi"
-    summary: "Düzgün onaylanan ve kayda geçen izin talepleri."
+    summary: "Artık e-posta kutularında ve evrak sepetlerinde kaybolmayan, düzgünce onaylanıp kayda geçen izin talepleri."
     body: |
       ### Kimler için?
-      İzinleri bugün e-posta ya da tabloyla yöneten insan kaynakları ekipleri ve yöneticiler için.
+      İzinleri hâlâ e-postayla, tabloyla ya da kâğıt formla yöneten insan kaynakları ekipleri ve yöneticiler için.
 
       ### Sorun
-      Talepler kaybolur. Kimse güncel durumu görmez. Yıl sonunda izin bakiyeleri tutmaz.
+      Bir talep günlerce bir evrak sepetinde bekler, bir başkası e-posta kutusunda iz bırakmadan kaybolur. Güncel durumu kimse göremez ve yıl sonunda izin bakiyeleri bir türlü tutmaz.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Yaklaşım"
+        heading: "Üç adımda yaklaşım"
         items:
           - title: "Panelden talep"
-            text: "Çalışan talebini telefondan açar."
+            text: "Çalışanlar talebi panelden, gerekirse telefonlarından açar. Hiçbir formun artık elden ele dolaşması gerekmez."
           - title: "Onay"
-            text: "Yönetici karar verir. AI asistanı onayı hazırlayabilir."
+            text: "Kararı yönetici verir. AI asistanı onayı hazırlayabilir, ama son söz her zaman bir insanındır."
           - title: "Kayıt"
-            text: "Her karar kayda geçer. Karar sonradan izlenebilir."
+            text: "Her karar kayda geçer. Kimin neye ne zaman karar verdiği sonradan izlenebilir."

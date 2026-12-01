@@ -27,9 +27,9 @@ translations:
   tr-TR:
     status: published
     title: Müşteri hikâyeleri
-    summary: "Şirketler {{PRODUCT_NAME}} ile işlerini nasıl kolaylaştırıyor?"
+    summary: "Üç şirket, üç ayrı başlangıç noktası ve tek bir ortak payda: {{PRODUCT_NAME}} platformuyla daha az kâğıt, daha net kararlar ve ölçülebilir biçimde daha iyi işleyen süreçler."
     body: |
-      Müşterilerimizin hangi sorunu çözmek istediğini okuyun. Nasıl ilerlediklerini ve neyin ölçülebilir biçimde değiştiğini görün.
+      Her hikâye, artık kimsenin katlanmak istemediği bir sorunla başlar. Müşterilerimizin bu sorunlara nasıl yaklaştığını ve neyin ölçülebilir biçimde değiştiğini okuyun.
     sections:
       - id: alle
         layout: stories

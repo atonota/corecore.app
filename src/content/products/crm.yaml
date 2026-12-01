@@ -59,9 +59,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Müşteriler, kişiler ve satış fırsatları aynı panelde. P5 aşamasında planlandı.
+    summary: Müşteriler, kişiler ve satış fırsatları, diğer bütün uygulamalarla aynı panelde. P5 aşaması için planlandı.
     body: |
-      CRM, müşteri ilişkileri yönetimi demektir. Uygulama P5 aşamasında planlandı. Bu aşama, ilk uygulama ve ticari katman bitince başlar.
+      CRM, müşteri ilişkileri yönetimi demektir. Bir şirketin her görüşmeyi, her teklifi ve açıkta bekleyen her fırsatı hatırlayan belleğidir. Uygulama P5 aşaması için planlandı. Bu aşama, ilk uygulama ve ticari katman tamamlandığında başlar.
     sections:
       - id: funktionen
         layout: cards
@@ -71,12 +71,12 @@ translations:
           - title: Satış fırsatları
             icon: funnel
             status: planned
-            text: Her fırsatı ilk görüşmeden satışa kadar izleyin.
+            text: Her fırsatı ilk el sıkışmadan imzalı sözleşmeye kadar izleyin. Hangi fırsatın nerede durduğunu tek bakışta görürsünüz.
           - title: Teklifler
             icon: log
             status: planned
-            text: Teklifleri doğrudan fırsat kaydından hazırlayın.
+            text: Teklifi doğrudan fırsat kaydından hazırlayın. Kişi, kalemler ve koşullar önceden doldurulmuş olarak karşınıza gelir.
           - title: Görevler ve toplantılar
             icon: signpost
             status: planned
-            text: AI asistanı sonraki görevleri önerir. Siz onaylarsınız.
+            text: AI asistanı sonraki görevleri ve toplantıları önerir. Takvime bir şey düşmeden önce onayı siz verirsiniz.

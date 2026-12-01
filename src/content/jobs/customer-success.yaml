@@ -52,17 +52,17 @@ translations:
     status: "published"
     slug: "musteri-basarisi-turkiye"
     title: "Müşteri başarısı uzmanı (Türkiye)"
-    summary: "Türkiye'deki müşterilere kurulumdan günlük kullanıma kadar eşlik edersiniz."
+    summary: "Türkiye'deki müşterilere ilk görüşmeden kuruluma, oradan da günlük kullanıma kadar yol arkadaşlığı edersiniz."
     location: "İstanbul"
     body: |
       ### Görevleriniz
-      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
-      - Önce testi, sonra kodu yazarsınız.
-      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+      - Yeni müşterilere, boş bir panelden ilk onaylanan talebe kadar bütün kurulum boyunca rehberlik edersiniz.
+      - Bir şey takıldığında dinler, sorunu ürün ekibine anlaşılır biçimde aktarırsınız.
+      - Sabahın altısında bile kolayca anlaşılan kılavuzlar yazarsınız.
 
       ### Aradığımız nitelikler
-      - Benzer bir alanda deneyim
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+      - Müşteri desteği, insan kaynakları ya da yazılım kurulumu alanında deneyim
+      - Çok iyi düzeyde Türkçe, ayrıca iyi düzeyde Almanca ya da İngilizce
     sections:
       - id: "bewerbung"
         layout: "form"

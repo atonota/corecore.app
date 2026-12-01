@@ -31,8 +31,8 @@ translations:
     status: "published"
     slug: "bakim-ve-destek"
     title: "Bakım ve destek"
-    summary: "Ortamınızı güncel tutarız, çalışmasını izleriz ve sorularınıza yardım ederiz."
+    summary: "Ortamınızı güncel tutar, işleyişini gözetir, bir soru çıktığında yanınızda oluruz. Siz de asıl işinize dönersiniz."
     body: |
-      Bakım hizmetiyle güncellemeleri, yedekleri ve izlemeyi biz üstleniriz. Her ay kısa bir rapor alırsınız.
+      Bakım ve destek hizmetinde güncellemeler, yedekler ve izleme bizim işimizdir. Ofisinizin ışıkları çoktan söndüğünde bile bu işler sürer. Her ay kısa bir rapor alırsınız.
 
-      {{FIRST_APP_NAME}} içindeki mevzuat değerlerini her yıl sizin için güncelleriz.
+      {{FIRST_APP_NAME}} uygulamasındaki yasal değerleri her yıl, ilk bordro hesabı onlara ihtiyaç duymadan önce sizin için güncelleriz.

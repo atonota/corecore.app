@@ -30,8 +30,8 @@ translations:
     status: "published"
     slug: "entegrasyonlar"
     title: "Entegrasyonlar"
-    summary: "{{PRODUCT_NAME}} ürününü açık API üzerinden mevcut sistemlerinize bağlarız."
+    summary: "{{PRODUCT_NAME}} platformunu açık API üzerinden zaten kullandığınız sistemlere bağlarız. Böylece veriler elle yeniden yazılmaz, kendi yolunda akar."
     body: |
-      Birçok şirket muhasebe, mesai takibi ya da kendi portalını kullanır. Bu sistemleri açık API üzerinden panele bağlarız.
+      Neredeyse hiçbir şirket sıfırdan başlamaz. Muhasebe, mesai takibi ya da şirket içi bir portal zaten çalışıyordur. Biz bunları açık API üzerinden panele bağlarız. Böylece kimse bir ekrandaki rakamları öbür ekrana kopyalamak zorunda kalmaz.
 
-      Her entegrasyonun testleri ve kısa bir belgesi olur.
+      Her entegrasyon, testleri ve kısa bir belgesiyle birlikte teslim edilir.

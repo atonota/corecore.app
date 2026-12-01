@@ -39,16 +39,16 @@ translations:
   tr-TR:
     status: published
     title: Çerez politikası
-    summary: Bu site çerez kullanmaz. Bu yüzden sitede çerez onay kutusu yok.
+    summary: Bu site çerez kullanmaz. Bu yüzden sizden onay isteyen bir çerez penceresi de göstermez.
     body: |
       ### Çerez nedir?
-      Çerez, bir sitenin tarayıcınıza bıraktığı küçük bir dosyadır. Siteler çerezle ziyaretçiyi tanıyabilir.
+      Çerez, bir sitenin tarayıcınıza bıraktığı küçük bir dosyadır. Site, çerez sayesinde ziyaretçisini yeniden tanıyabilir.
 
       ### Bu site çerez kullanır mı?
-      Hayır. Bu site çerez kullanmaz. Bu yüzden sitede çerez onay kutusu yok. Site analiz, reklam ya da sosyal medya çerezi de kullanmaz.
+      Hayır. Bu site çerez kullanmaz. Bu yüzden sitede çerez onay penceresi yoktur. Site analiz, reklam ya da sosyal medya çerezi de kullanmaz.
 
-      ### Tarayıcıda saklanan tek bilgi
-      Tema seçiminizi tarayıcınız saklar. Bu bilgi bir çerez değildir. Bilgi bize gönderilmez. Tema seçmezseniz hiçbir bilgi saklanmaz.
+      ### Saklanan tek bilgi
+      Tarayıcınız tema seçiminizi cihazınızda saklar. Bu bir çerez değildir ve bilgi bize gönderilmez. Bir seçim yapmazsanız hiçbir şey saklanmaz.
 
-      ### Ürün için çerezler
-      {{PRODUCT_NAME}} ürünü giriş için oturum çerezleri kullanacak. Bunun için ayrı bir metin yayımlanacak. Bir rıza tercih merkezi de planlandı. Bu merkezde "Kabul et" ve "Reddet" seçenekleri eşit ağırlıkta olacak.
+      ### Üründeki çerezler
+      {{PRODUCT_NAME}} ürünü, oturum açmak için oturum çerezlerine ihtiyaç duyacak. Bu çerezler için ayrı bir metin yayımlanacak. Rızaları yönetmek için bir ayar sayfası da planlandı. Bu sayfada "Kabul et" ve "Reddet" seçenekleri eşit ağırlıkta olacak.

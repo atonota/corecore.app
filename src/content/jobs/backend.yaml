@@ -52,16 +52,16 @@ translations:
     status: "published"
     slug: "arka-uc-gelistirici-frappe"
     title: "Arka uç geliştirici (Frappe)"
-    summary: "Frappe ve ERPNext üzerinde uygulamalar ve API geliştirirsiniz."
+    summary: "Frappe ve ERPNext üzerinde, her şirket sitesinin dayandığı temeli oluşturan uygulamaları ve API'leri geliştirirsiniz."
     location: "İstanbul ya da uzaktan"
     body: |
       ### Görevleriniz
-      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
-      - Önce testi, sonra kodu yazarsınız.
-      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+      - Frappe ve ERPNext 16 üzerinde uygulamalar ve API'ler geliştirirsiniz.
+      - Önce testi, ardından o testi geçiren kodu yazarsınız.
+      - Kararlarınızı, yazılımcı olmayanların da rahatça izleyebileceği bir açıklıkla anlatırsınız.
 
       ### Aradığımız nitelikler
-      - Benzer bir alanda deneyim
+      - Python ve ilişkisel veritabanlarıyla birkaç yıllık deneyim
       - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
     sections:
       - id: "bewerbung"

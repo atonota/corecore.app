@@ -46,20 +46,20 @@ translations:
   tr-TR:
     status: published
     title: Ürünler
-    summary: "{{PRODUCT_NAME}} ürünleri ve bugünkü durumları. İlk uygulama {{FIRST_APP_NAME}} olacak."
+    summary: "Tek platform, tek panel ve birkaç uygulama. Her birinin bugün ne kadar yol aldığı yanında açıkça yazıyor. İlk uygulamanın adı {{FIRST_APP_NAME}}."
     body: |
-      Bütün uygulamalar aynı platformda çalışır. Uygulamalar aynı panelde açılır. Her ürünün yanında bugünkü durumu yazar.
+      Bütün uygulamalar aynı platformun üzerinde çalışır ve aynı panelde açılır. Birini tanıyan, ötekinde de kendini hemen evinde hisseder. Her ürünün yanında bugünkü durumu yazar.
     sections:
       - id: alle
         layout: products
-        heading: Bütün ürünler
+        heading: Bütün ürünlere bir bakış
       - id: spaeter
         layout: prose
-        heading: Sonra gelecekler
+        heading: Sırada neler var?
         intro: |
-          CRM ve Webshop, P5 aşamasında planlandı. CRM, müşteri ilişkileri yönetimi demektir. Webshop, internet üzerinden satış uygulamasıdır.
+          CRM ve Webshop, P5 aşaması için planlandı. CRM, müşteri ilişkileri yönetimi demektir. Müşteriler, kişiler ve satış fırsatları tek bir yerde buluşur. Webshop ise internetten satış yapmanızı sağlayan bir uygulamadır.
 
-          P5 aşaması iki işin bitmesini bekler. İlk uygulama ve ticari katman tamamlanmalı.
+          Sırayı takvim değil, bağımlılıklar belirler. P5 aşaması ancak ilk uygulama ve ticari katman tamamlandığında başlar.
         links:
           - label: Yol haritasını görün
             href: "{{ROADMAP_URL}}"

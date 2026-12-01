@@ -76,36 +76,36 @@ translations:
             text: You receive an answer within one week, even when it is a no. If you wish, we will tell you honestly why.
   tr-TR:
     status: published
-    title: Kariyer
-    summary: Şirketler için açık yazılımı bizimle geliştirin. Açık pozisyonlar, çalışma biçimimiz ve başvuru adımları.
+    title: "Kariyer: İmzanızı taşıyan işler"
+    summary: Şirketler için açık yazılımı bizimle birlikte geliştirin. Bu sayfada açık pozisyonları, çalışma biçimimizi ve başvurunuzun her adımını bulacaksınız.
     body: |
-      Şirket yazılımları için açık bir temel kuruyoruz. Özenle çalışan ve anlatmayı seven kişiler arıyoruz.
+      İşletme yazılımları için açık bir temel kuruyoruz. Bunun için özenle çalışan, anlatmaktan keyif alan ve bir kez eksik sormaktansa bir kez fazla sormayı yeğleyen insanlar arıyoruz.
     sections:
       - id: stellen
         layout: jobs
         heading: Açık pozisyonlar
       - id: vorteile
         layout: cards
-        heading: Neler sunuyoruz?
+        heading: Size neler sunuyoruz?
         items:
           - title: Önce uzaktan çalışma
             icon: phone
-            text: İyi çalıştığınız yerden çalışırsınız. Bütün ekip yılda iki kez buluşur.
+            text: En iyi fikirlerin aklınıza geldiği yerden çalışın. Burası Eskişehir'deki mutfak masanız da olabilir, Kadıköy'de bir kafe de. Bütün ekip yılda iki kez aynı yerde buluşur.
           - title: Öğrenmeye zaman
             icon: layers
-            text: Herkesin kurs, kitap ve konferans için yıllık bir bütçesi var.
-          - title: Açık çalışma
+            text: Herkese kurslar, kitaplar ve konferanslar için yıllık 1.500 € bütçe ayrılır. Buna, kimsenin sizi toplantıya çağıramayacağı dört öğrenme günü eklenir.
+          - title: Açıkta yapılan iş
             icon: open
-            text: Kodunuz herkese açıktır. Çalışmanızı bütün dünyaya gösterirsiniz.
+            text: Kodunuz herkese açıktır ve adınızı taşır. Burada ne inşa ederseniz, soran herkese gösterebilirsiniz.
       - id: ablauf
         layout: steps
         heading: Başvuru nasıl ilerler?
         items:
           - title: Başvurunuzu gönderin
-            text: Profilinizi ilan sayfasındaki formla gönderin.
+            text: Profilinizi ilan sayfasındaki formla bize iletin. Bir ön yazı eklerseniz seviniriz, ama zorunlu değil.
           - title: Tanışma
-            text: Ekiple 45 dakikalık bir görüşme yaparsınız.
+            text: Ekipten iki kişiyle 45 dakikalık bir sohbet yaparsınız. Bu görüşmede siz de bize, bizim size sorduğumuz kadar soru sorarsınız.
           - title: Uygulama görevi
-            text: Günlük işten küçük ve ücretli bir görev yaparsınız.
+            text: Tahtada çözülecek bir bilmece değil, gerçek iş hayatından alınmış küçük ve ücretli bir görev verilir. Ardından çözümünüzü birlikte konuşuruz.
           - title: Karar
-            text: Bir hafta içinde yanıt alırsınız.
+            text: Yanıt olumsuz olsa bile bir hafta içinde haber alırsınız. İsterseniz nedenini de açıkça söyleriz.

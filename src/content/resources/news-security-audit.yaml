@@ -27,7 +27,7 @@ translations:
   tr-TR:
     status: "published"
     slug: "guvenlik-denetimi-tamamlandi"
-    title: "Güvenlik denetimi tamamlandı"
-    summary: "Bağımsız bir ekip platformu denetledi."
+    title: "Bağımsız güvenlik denetimi tamamlandı"
+    summary: "Bağımsız bir denetim ekibi üç hafta boyunca platformun giriş adımını, yetkilerini ve kayıtlarını alt etmeye çalıştı. Sonuç: Kritik bulguların hepsi giderildi."
     body: |
-      Bağımsız bir ekip girişi, yetkileri ve kayıtları test etti. Kritik bulguların hepsi giderildi. Ayrıntılar [güven merkezinde](page:trust) yer alır.
+      Denetim ekibi platforma dışarıdan gelen bir saldırgan gibi yüklendi, tek bir farkla: Her adım izinliydi ve kayda geçti. Kritik bulguların hepsi giderildi, kalanlar da iş planına alındı. Ayrıntıları [güven merkezinde](page:trust) bulabilirsiniz.

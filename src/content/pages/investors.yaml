@@ -65,9 +65,9 @@ translations:
   tr-TR:
     status: published
     title: Yatırımcı ilişkileri
-    summary: Yatırımcılar için temel rakamlar, ortaklık yapısı ve iletişim.
+    summary: Temel rakamlar, ortaklık yapısı ve sorularınız için doğrudan bir hat. Musterfirma GmbH hakkında yatırımcıların bilmesi gerekenler tek bakışta.
     body: |
-      Musterfirma GmbH bağımsız bir yazılım şirketidir. Yatırımcılar temel rakamları ve muhataplarını burada bulur.
+      Musterfirma GmbH bağımsız bir yazılım şirketidir. Payların çoğu kurucularının ve çalışanlarının elindedir. Yatırımcılar temel rakamları ve ulaşabilecekleri kişiyi bu sayfada bulur.
     sections:
       - id: kennzahlen
         layout: stats
@@ -76,7 +76,7 @@ translations:
           - value: "2026"
             title: Kuruluş yılı
           - value: "24"
-            title: Üç ofiste çalışan kişi sayısı
+            title: Üç ofiste çalışan kişi
           - value: "3"
             title: İlk günden desteklenen dil
       - id: struktur
@@ -90,4 +90,4 @@ translations:
       - id: kontakt
         layout: prose
         heading: Yatırımcı iletişimi
-        intro: investor@example.com adresine yazın. Görüntülü görüşme de yapabiliriz.
+        intro: Rakamlar, ortaklık ya da strateji üzerine sorularınızı investor@example.com adresine yazabilirsiniz. Görüntülü bir görüşmeyi de memnuniyetle ayarlarız, çoğunlukla bir hafta içinde.

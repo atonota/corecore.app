@@ -53,19 +53,21 @@ translations:
   tr-TR:
     status: "published"
     slug: "verileriniz-ve-kvkk"
-    title: "Verileriniz ve KVKK"
-    summary: "Verileriniz nerede durur, nasıl ayrılır ve KVKK ne ister?"
+    title: "Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?"
+    summary: "Almanya ve Finlandiya'daki sunucularda, her şirket kendi veritabanında: {{PRODUCT_NAME}} platformu verilerinizi böyle saklar. Türkiye'nin veri koruma kanunu KVKK'nın ne istediğini ve KVKK programının buna nasıl karşılık verdiğini burada okuyabilirsiniz."
     body: |
-      KVKK, Kişisel Verilerin Korunması Kanunudur. {{PRODUCT_NAME}} bu kanuna göre tasarlanır.
+      KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Avrupa'daki GDPR kurallarını bilen biri, KVKK'da pek çok tanıdık ilkeyle karşılaşır. {{PRODUCT_NAME}} platformu bu kanuna göre tasarlanıyor.
 
-      ### Veriler nerede durur?
-      Platform verileri Almanya ve Finlandiya'daki Hetzner sunucularında tutulur. KVKK'ya göre bu, yurt dışına veri aktarımıdır. KVKK programı bu aktarımı düzenler.
+      ### Veriler nerede duruyor?
+      Platform verileri, Hetzner'in Almanya ve Finlandiya'daki sunucularında tutulur. KVKK açısından bu, yurt dışına veri aktarımı sayılır. KVKK programı da tam olarak bu aktarımı düzenler.
 
-      ### Veriler nasıl ayrılır?
-      Her şirketin kendi sitesi ve kendi veritabanı vardır.
+      ### Veriler birbirinden nasıl ayrılıyor?
+      Her şirketin kendi sitesi ve kendi veritabanı vardır. Verileriniz başka bir müşterinin verileriyle aynı tabloyu hiçbir zaman paylaşmaz.
 
-      ### Program neleri kapsar?
-      - Her müşteriyle bir veri işleme sözleşmesi
-      - VERBİS kaydı
-      - Yurt dışındaki bütün alıcıların listesi
-      - Bir veri ihlalinde ilk 72 saatte yapılacak işlerin planı
+      ### Program neleri kapsıyor?
+      - Her müşteriyle imzalanan bir veri işleme sözleşmesi
+      - Veri sorumluları sicili VERBİS'e kayıt
+      - Yurt dışındaki bütün veri alıcılarının listesi
+      - Bir veri ihlalinin ardından ilk 72 saat için bir eylem planı
+
+      {{PRODUCT_NAME}} platformu henüz kullanıma açık değil. Bu rehber, verilerinizi koruma planını anlatıyor.

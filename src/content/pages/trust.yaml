@@ -292,141 +292,141 @@ translations:
   tr-TR:
     status: published
     title: Güven merkezi
-    summary: "{{PRODUCT_NAME}} güvenlik, veri koruma ve işletme konularına nasıl yaklaşır? Her maddenin bugünkü durumu yanında yazar."
+    summary: "{{PRODUCT_NAME}} platformu güvenliğe, veri korumaya ve işletmeye nasıl yaklaşıyor? Her maddeyi, bugün gerçekte bulunduğu durumla birlikte burada tek tek okuyabilirsiniz."
     body: |
-      Bu maddeler proje belgelerindeki gereksinimlerdir. Ürün henüz canlı değil. Bu yüzden hiçbir madde bir sertifika ya da denetim sonucu değildir.
+      Güven, büyük sözlerle değil, denetlenebilir bilgilerle kurulur. Durum etiketi taşıyan her madde, proje belgelerinde yazılı bir gereksinimdir. Ürün henüz canlıya çıkmadı. Bu yüzden aşağıdaki maddelerin hiçbiri bir sertifika ya da denetim sonucu değildir.
     sections:
       - id: stand
         layout: legend
-        heading: Durum etiketleri ne anlatır?
+        heading: Durum etiketleri nasıl okunur?
       - id: sicherheit
         layout: cards
         heading: Bilgi güvenliği
-        intro: Giriş, yetkiler ve kayıtlar güvenliğin temelidir.
+        intro: "Her şey üç soruyla başlar: Kim giriş yapıyor, kim neyi görüyor, neler kayda geçiyor?"
         items:
           - title: "{{IDENTITY_NAME}} ile giriş"
             icon: key
             status: ready
-            text: Parolanızı yalnız giriş ekranına yazarsınız. Uygulamalar parolayı görmez. Şirket sitelerindeki yerel parola girişi kapalıdır.
-          - title: Yetkiyi sunucu denetler
+            text: Parolanızı yalnızca giriş sayfasına yazarsınız, başka hiçbir yere değil. Uygulamalar parolanızı hiçbir zaman görmez. Şirketlere ait sitelerde yerel parolayla giriş kapalıdır.
+          - title: Yetkiyi sunucu belirler
             icon: people
             status: ready
-            text: Her kullanıcı yalnız yetkisi olan kayıtları görür. Bunu sunucu denetler. Ekranda bir düğmeyi gizlemek yetki sayılmaz.
-          - title: Oturum sınırları
+            text: Her kişi yalnızca görmeye yetkili olduğu kayıtları görür. Bu kararı ekran değil, sunucu verir. Ekrandan bir düğmeyi gizlemek yetki sayılmaz.
+          - title: Sınırları belli oturumlar
             icon: log
             status: progress
-            text: Oturum, bir saat işlem yapılmazsa kapanır. Bir oturum en çok 24 saat sürer. Art arda hatalı giriş denemeleri sınırlanır.
+            text: Bir saat boyunca hiçbir işlem yapılmazsa oturum kendiliğinden kapanır. Hiçbir oturum 24 saatten uzun sürmez. Art arda gelen hatalı giriş denemeleri de sınırlanır.
           - title: Güçlü giriş
             icon: key
             status: progress
-            text: Geçiş anahtarı ve iki adımlı doğrulama hazırlanıyor. Geçiş anahtarı, parolasız bir giriş yöntemidir. Kimliğinizi cihazınız doğrular.
+            text: Geçiş anahtarı ve iki adımlı doğrulama üzerinde çalışıyoruz. Geçiş anahtarı parolanın yerini alır. Kimliğinizi o zaman kendi cihazınız doğrular.
           - title: Denetim kayıtları
             icon: log
             status: progress
-            text: Kayıtlardaki değişiklikler ve AI işlemleri kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanır.
+            text: Kayıtlarda yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçer. Etkinlik ve erişim kayıtları 365 gün saklanır.
           - title: Deneme ortamları
             icon: server
             status: progress
-            text: Her değişiklik canlı ortama çıkmadan önce üç deneme ortamından geçer. Bu ortamların adları alpha, beta ve rc'dir.
+            text: Hiçbir değişiklik doğrudan canlı ortama çıkmaz. Her değişiklik önce alpha, beta ve rc adlı üç deneme ortamından geçer.
       - id: datenschutz
         layout: cards
         heading: Veri koruma
-        intro: KVKK, kişisel verileri koruma kanunudur. KVKK programı şu işleri kapsar.
+        intro: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Bu kanun için kurduğumuz program aşağıdaki maddeleri kapsıyor.
         items:
           - title: KVKK programı
             icon: privacy
             status: progress
-            text: Her müşteriyle bir veri işleme sözleşmesi yapılacak. VERBİS kaydı ve veri envanteri hazırlanacak. Bir veri ihlalinde ilk 72 saatte yapılacak işler yazılı olacak.
+            text: Her müşteriyle bir veri işleme sözleşmesi imzalanacak. Programa VERBİS kaydı ve bir veri envanteri de dâhil. Bir veri ihlalinden sonraki ilk 72 saatte yapılacak işler de yazılı bir plana bağlanıyor.
           - title: Verinin yeri
             icon: server
             status: progress
-            text: Platform verileri Almanya ve Finlandiya'daki Hetzner sunucularında tutulur. KVKK'ya göre bu, yurt dışına veri aktarımıdır. KVKK programı bu aktarımı ele alır.
+            text: Platform verileri, Hetzner'in Almanya ve Finlandiya'daki sunucularında tutulur. KVKK'ya göre bu bir yurt dışı aktarımıdır. Program bu aktarımı da tam olarak böyle ele alır.
           - title: AI'dan önce maskeleme
             icon: assistant
             status: progress
-            text: Veri dış bir AI modeline gitmeden önce kişisel bilgiler maskelenir. Örneğin TC kimlik numarası ve IBAN gönderilmez.
+            text: Veriler dışarıdaki bir AI modeline ulaşmadan önce kişisel bilgiler maskelenir. T.C. kimlik numaraları ve IBAN'lar böyle bir modele hiçbir zaman gönderilmez.
           - title: İlk girişte aydınlatma
             icon: log
             status: planned
-            text: Panele ilk girişte aydınlatma metni gösterilecek. Onaylar sürüm bilgisiyle saklanacak.
+            text: Paneli ilk kez açtığınızda karşınıza bir aydınlatma metni çıkacak. Her onay, onaylanan metnin sürümüyle birlikte saklanacak.
           - title: Veriyi dışa aktarma
             icon: transfer
             status: planned
-            text: Verinizin tamamını panelden şifreli bir yedek olarak indirebileceksiniz.
+            text: Verilerinizin tamamını şifreli bir yedek olarak panelden indirebileceksiniz.
           - title: Ayrılma ve silme
             icon: trash
             status: progress
-            text: Ayrılırsanız siteniz önce arşivlenir. Sözleşmedeki süre bitince yedekler silinir. Proje kararına göre bu süre 30 gündür. Silme işlemi imzalı bir belgeyle doğrulanır.
+            text: Ayrılmaya karar verirseniz siteniz önce arşivlenir. Sözleşmedeki süre dolunca yedekler silinir. Proje kararına göre bu süre 30 gündür. İmzalı bir onay belgesi silme işlemini kanıtlar.
       - id: kontinuitaet
         layout: cards
         heading: Hizmet sürekliliği ve destek
-        intro: Yedekler, geri yükleme ve günlük işletme için destek.
+        intro: Bir gün bir şeyler ters gidebilir. Yedekler, geri yükleme ve destek, o gün için önceden alınmış önlemlerdir.
         items:
-          - title: Şifreli yedek
+          - title: Şifreli yedekler
             icon: layers
             status: progress
-            text: Yedekler her gün şifreli olarak ayrı bir depoya alınır.
+            text: Her gün şifreli bir yedek alınır ve ayrı bir depoda saklanır.
           - title: Denenmiş geri yükleme
             icon: layers
             status: progress
-            text: Yedekten geri yükleme düzenli olarak denenir.
+            text: Bir yedek, ancak ondan geri dönebildiğiniz kadar değerlidir. Bu yüzden yedekten geri yükleme düzenli olarak prova edilir.
           - title: Destek düzeyleri
             icon: support
             status: planned
-            text: Destek yanıt süreleri plana göre belirlenecek. Türkiye'deki çalışma saatleri ve resmi tatiller hesaba katılacak.
+            text: Ne kadar hızlı yanıt alacağınızı planınız belirleyecek. Türkiye'deki çalışma saatleri ve resmî tatiller de hesaba katılacak.
           - title: Onaylı destek erişimi
             icon: key
             status: planned
-            text: Destek ekibi sitenize yalnız sizin onayınızla ve belli bir süre için girer. Her erişim, nedeniyle birlikte kayda geçer.
+            text: Destek ekibi sitenize yalnızca sizin onayınızla ve belirli bir süre için girer. Her erişim, gerekçesiyle birlikte kayda geçer.
       - id: organisationen
         layout: cards
         heading: Büyük kuruluşlar için
-        intro: Bu maddeler proje belgelerinde yer alıyor. Hiçbiri bugün bir sözleşme maddesi değildir.
+        intro: Bu maddeler proje belgelerinde yazılı. Bugün hiçbiri bir sözleşme maddesi değil.
         items:
           - title: Zorunlu kurumsal giriş
             icon: building
             status: progress
-            text: Kuruluşunuz kurumsal girişi zorunlu yapabilecek. Bu durumda çalışanlar kişisel hesapla bu kuralı aşamaz.
+            text: Kuruluşunuz, kurumsal hesapla girişi zorunlu hâle getirebilecek. O zaman kimse bu kuralı kişisel bir hesapla aşamaz.
           - title: Güvenli hesap bağlama
             icon: link
             status: progress
-            text: Bir dış hesap, e-posta adresi aynı diye kendiliğinden bağlanmaz. Kullanıcı yeni bir bağ eklerken kimliğini yeniden doğrular.
+            text: Bir dış hesap, yalnızca e-posta adresi aynı diye hiçbir zaman bağlanmaz. Yeni bir bağlantı ekleyen kişi, önce kimliğini yeniden doğrular.
           - title: Ayrılmış kaynaklar
             icon: database
             status: planned
-            text: Hassas veriler için üç kademe planlandı. Kademeler ortak altyapı, ayrı uygulama ortamı ve ayrı sunucudur.
+            text: Hassas veriler için üç kademe planlandı. Bu kademeler ortak altyapı, ayrı bir uygulama ortamı ve size ayrılmış bir sunucudur.
           - title: İkinci kişi onayı
             icon: people
             status: planned
-            text: Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek. Günlük bir denetim raporu bu işlemleri özetleyecek.
+            text: Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek. Günlük bir denetim raporu bu işlemleri bir araya getirecek.
       - id: zertifikate
         layout: cards
         demo: true
         heading: Sertifikalar ve belgeler
-        intro: Bağımsız denetimler süreçlerimizi doğrular. Müşteriler raporları talep edebilir.
+        intro: Bağımsız denetçiler süreçlerimizi düzenli aralıklarla mercek altına alır. Müşterilerimiz raporların tamamını talep üzerine alabilir.
         items:
           - title: ISO/IEC 27001 (Demo)
             icon: key
-            text: Platformun geliştirilmesi ve işletilmesi için bilgi güvenliği yönetim sistemi.
+            text: Platformun hem geliştirilmesini hem de işletilmesini kapsayan, sertifikalı bir bilgi güvenliği yönetim sistemi.
           - title: ISO/IEC 27701 (Demo)
             icon: privacy
-            text: Kişisel verilerin korunması için ek standart.
+            text: Gizlilik için genişletilmiş standart. Kişisel verilerin nasıl işlendiğini ve nasıl korunduğunu düzenler.
           - title: Sızma testi 2026 (Demo)
             icon: log
-            text: Bağımsız bir ekip her yıl test yapar. Kritik bulguların hepsi giderildi.
+            text: Bağımsız bir ekip yılda bir kez platforma bilerek saldırır. Son turda çıkan kritik bulguların tamamı giderildi.
       - id: vertraege
         layout: links
         heading: Veri işleme ve alt veri işleyenler
-        intro: Veri işleme sözleşmesi ve güncel alt veri işleyenler listesi burada yer alır.
+        intro: Veri işleme sözleşmesini ve alt veri işleyenlerin güncel listesini burada, yazılı olarak bulabilirsiniz.
         links:
-          - label: Veri işleme sözleşmesi
+          - label: Veri işleme sözleşmesini okuyun
             to: page:data_processing
-          - label: Alt veri işleyenler
+          - label: Alt veri işleyenleri görün
             to: page:subprocessors
       - id: website
         layout: prose
         heading: Bu web sitesi
-        intro: Bu site çerez kullanmaz. Ziyaretçileri izlemez ve kişisel veri toplamaz. Site, GitHub Pages üzerinden yayımlanır.
+        intro: Bu site çerez kullanmaz. Ziyaretçileri izlemez, kişisel veri toplamaz. Site, GitHub Pages üzerinden yayımlanır.
         links:
           - label: Gizlilik bildirimini okuyun
             to: page:privacy

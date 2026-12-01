@@ -30,8 +30,8 @@ translations:
     status: "published"
     slug: "egitim"
     title: "Eğitim"
-    summary: "Çalışanlar, yöneticiler ve sistem yöneticileri için kısa ve uygulamalı eğitimler."
+    summary: "Çalışanlar, yöneticiler ve sistem yöneticileri için kısa, uygulamalı eğitimler. Uydurma örneklerle değil, sizin kendi verilerinizle."
     body: |
-      Ekibinizi çevrim içi ya da yerinde eğitiriz. Her eğitim en çok iki saat sürer. Eğitimde kendi verilerinizle çalışırsınız.
+      Ekibinizi çevrim içi ya da yerinde eğitiriz. Hiçbir oturum iki saatten uzun sürmez. Katılımcılar ders kitabı örnekleriyle değil, sizin kendi verilerinizle alıştırma yapar.
 
-      Sistem yöneticileri rolleri, onayları ve raporları öğrenir. Yöneticiler talepleri hızlı incelemeyi öğrenir.
+      Sistem yöneticileri rolleri, onayları ve raporları yönetmeyi öğrenir. Yöneticiler ise bir talebi inceleyip saniyeler içinde karar vermeyi öğrenir, iki toplantı arasında ellerindeki telefondan bile.

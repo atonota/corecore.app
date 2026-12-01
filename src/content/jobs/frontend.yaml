@@ -51,17 +51,17 @@ translations:
   tr-TR:
     status: "published"
     slug: "on-yuz-gelistirici"
-    title: "Ön yüz geliştirici"
-    summary: "Paneli React ve Ant Design ile, önce telefon için geliştirirsiniz."
+    title: "Ön yüz geliştirici (React)"
+    summary: "Paneli React ve Ant Design ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
     location: "Berlin ya da uzaktan"
     body: |
       ### Görevleriniz
-      - Ekip içinde gerçek müşteri ihtiyaçları üzerinde çalışırsınız.
-      - Önce testi, sonra kodu yazarsınız.
-      - Çalışmanızı açık ve anlaşılır biçimde anlatırsınız.
+      - Biçimini verinin kendisinden alan listeler, formlar ve raporlar geliştirirsiniz.
+      - İşe 320 pikselden başlar, adım adım daha geniş ekranlara doğru ilerlersiniz.
+      - Her görünümün klavyeyle ve ekran okuyucuyla da sorunsuz çalışmasını sağlarsınız.
 
       ### Aradığımız nitelikler
-      - Benzer bir alanda deneyim
+      - React ve erişilebilir arayüzler konusunda deneyim
       - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
     sections:
       - id: "bewerbung"

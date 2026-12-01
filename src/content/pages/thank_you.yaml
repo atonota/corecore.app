@@ -17,7 +17,7 @@ translations:
       Someone from our team will read your message and get back to you as soon as possible.
   tr-TR:
     status: published
-    title: Teşekkürler
-    summary: Mesajınız bize ulaştı.
+    title: Mesajınız için teşekkür ederiz
+    summary: Mesajınız bize sorunsuz ulaştı.
     body: |
-      Mesajınız için teşekkür ederiz. En kısa sürede size dönüş yapacağız.
+      Ekibimizden biri satırlarınızı okuyacak ve en kısa sürede sizinle iletişime geçecek.

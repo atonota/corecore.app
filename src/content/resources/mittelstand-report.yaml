@@ -43,12 +43,14 @@ translations:
   tr-TR:
     status: "draft"
     slug: "orta-olcekli-sirketlerde-dijitallesme-2026"
-    title: "Rapor: orta ölçekli şirketlerde dijitalleşme 2026"
-    summary: "200 orta ölçekli şirketle panel, AI ve veri koruma üzerine yapılan bir anket."
+    title: "Orta ölçekli şirketler 2026: dağınık programlar, AI için net kurallar"
+    summary: "200 orta ölçekli şirkete hangi programlarla çalıştıklarını, onları neyin yavaşlattığını ve AI'dan ne beklediklerini sorduk. Tablo apaçık: birbirinden kopuk çok sayıda program, veri koruma konusunda derin bir kaygı ve yalnız gözetim altında çalışan bir AI."
     body: |
-      Bu rapor için 50 ile 500 arasında çalışanı olan 200 şirkete sorular sorduk.
+      Bu rapor için 50 ile 500 arasında çalışanı olan 200 şirketle konuştuk. Aralarında makine üreticisi de vardı, toptancı da.
 
-      ### Temel bulgular
-      - Şirketlerin %64'ü beşten fazla ayrı program kullanıyor.
+      ### Öne çıkan bulgular
+      - Şirketlerin %64'ü beşten fazla ayrı programla çalışıyor.
       - Şirketlerin %71'i AI'yı yalnız insan onayıyla kullanmak istiyor.
       - Şirketlerin %58'i en büyük engel olarak veri korumayı gösteriyor.
+
+      Kısacası orta ölçekli şirketler AI istiyor, ama dizginleri elden bırakmadan.
