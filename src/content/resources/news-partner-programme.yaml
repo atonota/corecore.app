@@ -1,6 +1,7 @@
 id: "news-partner-programme"
 type: "resource"
 owner: "marketing"
+image: "news-partners"
 order: 3
 kind: "news"
 demo: true

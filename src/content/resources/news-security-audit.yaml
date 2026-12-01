@@ -1,6 +1,7 @@
 id: "news-security-audit"
 type: "resource"
 owner: "marketing"
+image: "news-security"
 order: 4
 kind: "news"
 demo: true

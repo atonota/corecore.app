@@ -1,6 +1,7 @@
 id: governance
 type: page
 owner: management
+image: governance-hero
 demo: true
 translations:
   de-DE:
@@ -15,12 +16,16 @@ translations:
         heading: Geschäftsführung und Beirat
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Geschäftsführerin
           - title: Emre Kaya
+            image: portrait-kaya
             role: Geschäftsführer Technik
           - title: Dr. Jonas Feld
+            image: portrait-feld
             role: Vorsitzender des Beirats
           - title: Ayla Demir
+            image: portrait-demir
             role: Datenschutzbeauftragte
       - id: richtlinien
         layout: cards
@@ -50,12 +55,16 @@ translations:
         heading: Management and advisory board
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Managing Director
           - title: Emre Kaya
+            image: portrait-kaya
             role: Managing Director, Technology
           - title: Dr Jonas Feld
+            image: portrait-feld
             role: Chair of the Advisory Board
           - title: Ayla Demir
+            image: portrait-demir
             role: Data Protection Officer
       - id: richtlinien
         layout: cards
@@ -85,12 +94,16 @@ translations:
         heading: Yönetim ve danışma kurulu
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Genel müdür
           - title: Emre Kaya
+            image: portrait-kaya
             role: Teknoloji genel müdürü
           - title: Dr. Jonas Feld
+            image: portrait-feld
             role: Danışma kurulu başkanı
           - title: Ayla Demir
+            image: portrait-demir
             role: Veri koruma sorumlusu
       - id: richtlinien
         layout: cards

@@ -1,6 +1,7 @@
 id: "schulung"
 type: "service"
 owner: "services-team"
+image: service-training
 order: 2
 demo: true
 stage: "planned"

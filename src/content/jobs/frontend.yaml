@@ -1,6 +1,7 @@
 id: "frontend"
 type: "job"
 owner: "people-team"
+image: "job-frontend"
 order: 1
 demo: true
 date: "2026-11-20"

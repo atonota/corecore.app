@@ -1,6 +1,7 @@
 id: "brightwell"
 type: "customer_story"
 owner: "marketing"
+image: "story-brightwell"
 order: 3
 demo: true
 customer: "Brightwell Analytics Ltd."
@@ -39,6 +40,7 @@ translations:
         items:
           - text: "Wir nutzen KI, ohne die Kontrolle abzugeben."
             title: "R. Ashdown"
+            image: portrait-ashdown
             role: "Datenschutzbeauftragte, Brightwell Analytics Ltd."
   en-GB:
     status: "published"
@@ -68,6 +70,7 @@ translations:
         items:
           - text: "We use AI without giving up control."
             title: "R. Ashdown"
+            image: portrait-ashdown
             role: "Data Protection Officer, Brightwell Analytics Ltd."
   tr-TR:
     status: "published"
@@ -97,4 +100,5 @@ translations:
         items:
           - text: "Kontrolü bırakmadan AI kullanıyoruz."
             title: "R. Ashdown"
+            image: portrait-ashdown
             role: "Veri koruma sorumlusu, Brightwell Analytics Ltd."

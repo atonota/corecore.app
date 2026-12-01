@@ -1,6 +1,7 @@
 id: "headless"
 type: "resource"
 owner: "marketing"
+image: "guide-headless"
 order: 1
 kind: "guide"
 product_ids:

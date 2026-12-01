@@ -1,6 +1,7 @@
 id: "design"
 type: "job"
 owner: "people-team"
+image: "job-design"
 order: 3
 demo: true
 date: "2026-11-14"

@@ -36,6 +36,8 @@ const item = z.object({
   price: z.number().optional(),
   /** Pricing: marks the highlighted plan. */
   featured: z.boolean().optional(),
+  /** Photo id from src/data/images.yaml (people, quotes, offices). Same id in every locale. */
+  image: z.string().regex(/^[a-z0-9-]+$/).optional(),
 });
 
 const section = z.object({
@@ -78,6 +80,8 @@ const base = {
   order: z.number().optional(),
   /** Invented demo record that the owner must replace before publishing. */
   demo: z.boolean().default(false),
+  /** Photo id from src/data/images.yaml: page hero, detail hero and card picture. */
+  image: z.string().regex(/^[a-z0-9-]+$/).optional(),
   translations,
 };
 

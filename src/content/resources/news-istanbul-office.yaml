@@ -1,6 +1,7 @@
 id: "news-istanbul-office"
 type: "resource"
 owner: "marketing"
+image: "news-istanbul"
 order: 2
 kind: "news"
 demo: true

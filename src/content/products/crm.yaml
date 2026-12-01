@@ -1,6 +1,7 @@
 id: crm
 type: product
 owner: product-owner
+image: product-crm
 order: 3
 stage: planned
 translations:

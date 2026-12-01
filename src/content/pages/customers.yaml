@@ -1,6 +1,7 @@
 id: customers
 type: page
 owner: marketing
+image: customers-hero
 demo: true
 translations:
   de-DE:

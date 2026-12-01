@@ -1,6 +1,7 @@
 id: "webinar-urlaub"
 type: "resource"
 owner: "marketing"
+image: "event-webinar"
 order: 6
 kind: "event"
 demo: true

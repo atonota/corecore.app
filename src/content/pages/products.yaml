@@ -1,6 +1,7 @@
 id: products
 type: page
 owner: product-owner
+image: products-hero
 translations:
   de-DE:
     status: published

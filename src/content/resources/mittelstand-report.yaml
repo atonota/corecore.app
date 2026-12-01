@@ -1,6 +1,7 @@
 id: "mittelstand-report"
 type: "resource"
 owner: "marketing"
+image: "report-mittelstand"
 order: 5
 kind: "report"
 demo: true

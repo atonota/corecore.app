@@ -1,6 +1,7 @@
 id: "customer-success"
 type: "job"
 owner: "people-team"
+image: "job-customer-success"
 order: 4
 demo: true
 date: "2026-11-06"

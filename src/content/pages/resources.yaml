@@ -1,6 +1,7 @@
 id: resources
 type: page
 owner: product-owner
+image: resources-hero
 translations:
   de-DE:
     status: published

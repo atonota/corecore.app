@@ -1,6 +1,7 @@
 id: "betreuung"
 type: "service"
 owner: "services-team"
+image: service-care
 order: 3
 demo: true
 stage: "planned"

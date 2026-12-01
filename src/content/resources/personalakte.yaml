@@ -1,6 +1,7 @@
 id: "personalakte"
 type: "resource"
 owner: "marketing"
+image: "article-personnel-file"
 order: 4
 kind: "article"
 demo: true

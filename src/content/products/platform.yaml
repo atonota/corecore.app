@@ -1,6 +1,7 @@
 id: platform
 type: product
 owner: product-owner
+image: product-platform
 order: 1
 stage: progress
 translations:

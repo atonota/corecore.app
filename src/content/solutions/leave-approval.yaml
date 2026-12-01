@@ -1,6 +1,7 @@
 id: "leave-approval"
 type: "solution"
 owner: "product-owner"
+image: solution-leave
 order: 1
 kind: "use_case"
 product_ids:

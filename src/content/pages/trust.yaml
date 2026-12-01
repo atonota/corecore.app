@@ -1,6 +1,7 @@
 id: trust
 type: page
 owner: security-lead
+image: trust-hero
 translations:
   de-DE:
     status: published

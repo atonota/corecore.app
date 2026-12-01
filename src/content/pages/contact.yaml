@@ -1,6 +1,7 @@
 id: contact
 type: page
 owner: sales-lead
+image: contact-hero
 translations:
   de-DE:
     status: published

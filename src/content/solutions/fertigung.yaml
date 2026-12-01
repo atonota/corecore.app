@@ -1,6 +1,7 @@
 id: "fertigung"
 type: "solution"
 owner: "product-owner"
+image: solution-manufacturing
 order: 3
 kind: "industry"
 product_ids:

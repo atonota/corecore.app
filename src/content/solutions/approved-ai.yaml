@@ -1,6 +1,7 @@
 id: "approved-ai"
 type: "solution"
 owner: "product-owner"
+image: solution-ai
 order: 2
 kind: "use_case"
 product_ids:

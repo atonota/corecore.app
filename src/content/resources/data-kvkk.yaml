@@ -1,6 +1,7 @@
 id: "data-kvkk"
 type: "resource"
 owner: "marketing"
+image: "guide-data"
 order: 3
 kind: "guide"
 product_ids:

@@ -1,6 +1,7 @@
 id: "einfuehrung"
 type: "service"
 owner: "services-team"
+image: service-rollout
 order: 1
 demo: true
 stage: "planned"

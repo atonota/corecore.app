@@ -1,6 +1,7 @@
 id: company
 type: page
 owner: product-owner
+image: company-hero
 translations:
   de-DE:
     status: published
@@ -97,12 +98,16 @@ translations:
         intro: Ein kleines Team mit Erfahrung in Unternehmenssoftware, Sicherheit und Personalwesen.
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Geschäftsführerin
           - title: Emre Kaya
+            image: portrait-kaya
             role: Technischer Leiter
           - title: Sophie Wren
+            image: portrait-wren
             role: Leiterin Produkt
           - title: Deniz Aksoy
+            image: portrait-aksoy
             role: Leiter Kundenerfolg
       - id: standorte
         layout: cards
@@ -111,12 +116,15 @@ translations:
         intro: Wir arbeiten verteilt und treffen uns regelmäßig an drei Standorten.
         items:
           - title: Berlin
+            image: office-berlin
             icon: building
             text: Musterstraße 1, 12345 Musterstadt
           - title: İstanbul
+            image: office-istanbul
             icon: building
             text: Örnek Caddesi 1, 34000 Örnekşehir
           - title: London
+            image: office-london
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
@@ -251,12 +259,16 @@ translations:
         intro: A small team with experience in business software, security and human resources.
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Managing Director
           - title: Emre Kaya
+            image: portrait-kaya
             role: Chief Technology Officer
           - title: Sophie Wren
+            image: portrait-wren
             role: Head of Product
           - title: Deniz Aksoy
+            image: portrait-aksoy
             role: Head of Customer Success
       - id: standorte
         layout: cards
@@ -265,12 +277,15 @@ translations:
         intro: We work as a distributed team and meet regularly at three offices.
         items:
           - title: Berlin
+            image: office-berlin
             icon: building
             text: Musterstraße 1, 12345 Musterstadt
           - title: İstanbul
+            image: office-istanbul
             icon: building
             text: Örnek Caddesi 1, 34000 Örnekşehir
           - title: London
+            image: office-london
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
@@ -405,12 +420,16 @@ translations:
         intro: Küçük bir ekibiz. İşletme yazılımı, güvenlik ve insan kaynakları alanında deneyimliyiz.
         items:
           - title: Lena Brandt
+            image: portrait-brandt
             role: Genel müdür
           - title: Emre Kaya
+            image: portrait-kaya
             role: Teknoloji direktörü
           - title: Sophie Wren
+            image: portrait-wren
             role: Ürün yöneticisi
           - title: Deniz Aksoy
+            image: portrait-aksoy
             role: Müşteri başarısı yöneticisi
       - id: standorte
         layout: cards
@@ -419,12 +438,15 @@ translations:
         intro: Dağıtık çalışırız. Üç ofiste düzenli olarak bir araya geliriz.
         items:
           - title: Berlin
+            image: office-berlin
             icon: building
             text: Musterstraße 1, 12345 Musterstadt
           - title: İstanbul
+            image: office-istanbul
             icon: building
             text: Örnek Caddesi 1, 34000 Örnekşehir
           - title: Londra
+            image: office-london
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine

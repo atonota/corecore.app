@@ -1,6 +1,7 @@
 id: "atlas"
 type: "customer_story"
 owner: "marketing"
+image: "story-atlas"
 order: 2
 demo: true
 customer: "Atlas Ölçüm A.Ş."
@@ -39,6 +40,7 @@ translations:
         items:
           - text: "Wir sehen Engpässe jetzt eine Woche früher."
             title: "K. Yıldız"
+            image: portrait-yildiz
             role: "Werksleiter, Atlas Ölçüm A.Ş."
   en-GB:
     status: "published"
@@ -68,6 +70,7 @@ translations:
         items:
           - text: "We now see bottlenecks a week earlier."
             title: "K. Yıldız"
+            image: portrait-yildiz
             role: "Plant Manager, Atlas Ölçüm A.Ş."
   tr-TR:
     status: "published"
@@ -97,4 +100,5 @@ translations:
         items:
           - text: "Darboğazları artık bir hafta önce görüyoruz."
             title: "K. Yıldız"
+            image: portrait-yildiz
             role: "Fabrika müdürü, Atlas Ölçüm A.Ş."

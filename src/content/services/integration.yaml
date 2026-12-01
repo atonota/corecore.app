@@ -1,6 +1,7 @@
 id: "integration"
 type: "service"
 owner: "services-team"
+image: service-integration
 order: 4
 demo: true
 stage: "planned"

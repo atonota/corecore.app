@@ -1,6 +1,7 @@
 id: "ai-approval"
 type: "resource"
 owner: "marketing"
+image: "guide-ai-approval"
 order: 2
 kind: "guide"
 product_ids:

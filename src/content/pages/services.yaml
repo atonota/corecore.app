@@ -1,6 +1,7 @@
 id: services
 type: page
 owner: marketing
+image: services-hero
 demo: true
 translations:
   de-DE:

@@ -1,6 +1,7 @@
 id: "nordlicht"
 type: "customer_story"
 owner: "marketing"
+image: "story-nordlicht"
 order: 1
 demo: true
 customer: "Nordlicht Logistik GmbH"
@@ -40,6 +41,7 @@ translations:
         items:
           - text: "Unsere Schichtleitungen entscheiden jetzt auf dem Smartphone. Das spart jeden Tag Zeit."
             title: "M. Hartmann"
+            image: portrait-hartmann
             role: "Leiterin Personal, Nordlicht Logistik GmbH"
   en-GB:
     status: "published"
@@ -69,6 +71,7 @@ translations:
         items:
           - text: "Our shift leads now decide on their phones. That saves time every single day."
             title: "M. Hartmann"
+            image: portrait-hartmann
             role: "Head of HR, Nordlicht Logistik GmbH"
   tr-TR:
     status: "published"
@@ -98,4 +101,5 @@ translations:
         items:
           - text: "Vardiya sorumlularımız artık telefondan karar veriyor. Bu bize her gün zaman kazandırıyor."
             title: "M. Hartmann"
+            image: portrait-hartmann
             role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH"

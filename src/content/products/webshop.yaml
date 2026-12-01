@@ -1,6 +1,7 @@
 id: webshop
 type: product
 owner: product-owner
+image: product-webshop
 order: 4
 stage: planned
 translations:

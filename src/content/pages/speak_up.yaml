@@ -1,6 +1,7 @@
 id: speak_up
 type: page
 owner: compliance
+image: speak-up-hero
 demo: true
 translations:
   de-DE:

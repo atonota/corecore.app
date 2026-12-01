@@ -1,6 +1,7 @@
 id: support
 type: page
 owner: product-owner
+image: support-hero
 translations:
   de-DE:
     status: published

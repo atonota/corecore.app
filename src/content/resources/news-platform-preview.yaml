@@ -1,6 +1,7 @@
 id: "news-platform-preview"
 type: "resource"
 owner: "marketing"
+image: "news-preview"
 order: 1
 kind: "news"
 demo: true

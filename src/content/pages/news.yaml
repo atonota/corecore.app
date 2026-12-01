@@ -1,6 +1,7 @@
 id: news
 type: page
 owner: marketing
+image: news-hero
 demo: true
 translations:
   de-DE:

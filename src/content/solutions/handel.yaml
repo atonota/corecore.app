@@ -1,6 +1,7 @@
 id: "handel"
 type: "solution"
 owner: "product-owner"
+image: solution-retail
 order: 4
 kind: "industry"
 product_ids:

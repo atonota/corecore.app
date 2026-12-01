@@ -1,6 +1,7 @@
 id: home
 type: page
 owner: product-owner
+image: home-hero
 translations:
   de-DE:
     status: published
@@ -75,9 +76,11 @@ translations:
         items:
           - text: Unsere Schichtleitungen entscheiden jetzt auf dem Smartphone. Das spart jeden Tag Zeit.
             title: M. Hartmann
+            image: portrait-hartmann
             role: Leiterin Personal, Nordlicht Logistik GmbH
           - text: Wir nutzen KI, ohne die Kontrolle abzugeben.
             title: R. Ashdown
+            image: portrait-ashdown
             role: Datenschutzbeauftragte, Brightwell Analytics Ltd.
       - id: geschichten
         layout: stories
@@ -220,9 +223,11 @@ translations:
         items:
           - text: Our shift leads now decide on their phones. That saves time every single day.
             title: M. Hartmann
+            image: portrait-hartmann
             role: Head of HR, Nordlicht Logistik GmbH
           - text: We use AI without giving up control.
             title: R. Ashdown
+            image: portrait-ashdown
             role: Data Protection Officer, Brightwell Analytics Ltd.
       - id: geschichten
         layout: stories
@@ -365,9 +370,11 @@ translations:
         items:
           - text: Vardiya sorumlularımız artık telefondan karar veriyor. Bu bize her gün zaman kazandırıyor.
             title: M. Hartmann
+            image: portrait-hartmann
             role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH
           - text: Kontrolü bırakmadan AI kullanıyoruz.
             title: R. Ashdown
+            image: portrait-ashdown
             role: Veri koruma sorumlusu, Brightwell Analytics Ltd.
       - id: geschichten
         layout: stories

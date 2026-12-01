@@ -1,6 +1,7 @@
 id: hrms-tr
 type: product
 owner: product-owner
+image: product-hrms
 order: 2
 stage: progress
 translations:

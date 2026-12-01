@@ -1,6 +1,7 @@
 id: suppliers
 type: page
 owner: procurement
+image: suppliers-hero
 demo: true
 translations:
   de-DE:

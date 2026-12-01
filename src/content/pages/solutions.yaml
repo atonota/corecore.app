@@ -1,6 +1,7 @@
 id: solutions
 type: page
 owner: product-owner
+image: solutions-hero
 translations:
   de-DE:
     status: published
