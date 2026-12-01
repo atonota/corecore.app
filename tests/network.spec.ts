@@ -67,6 +67,7 @@ for (const route of ROUTES) {
         js: sum('script', 'gzip') + inlineJs,
         inlineJs,
         font: sum('font', 'raw'),
+        images: sum('image', 'raw'),
         requests: rows.length,
         files: rows.map((r) => `${r.type} ${new URL(r.url).pathname} raw=${r.raw} gzip=${r.gzip}`),
       };
@@ -77,7 +78,7 @@ for (const route of ROUTES) {
       );
       testInfo.annotations.push({
         type: 'network',
-        description: `html=${measured.html} css=${measured.css} js=${measured.js} (inline ${inlineJs}) font=${measured.font} requests=${measured.requests}`,
+        description: `html=${measured.html} css=${measured.css} js=${measured.js} (inline ${inlineJs}) font=${measured.font} images=${measured.images} requests=${measured.requests}`,
       });
 
       expect(measured.html, 'HTML gzip').toBeLessThanOrEqual(BUDGET.html);
@@ -87,8 +88,7 @@ for (const route of ROUTES) {
       // Only the latin and latin-ext Outfit faces may load; no code font on these pages.
       const fonts = rows.filter((r) => r.type === 'font').map((r) => new URL(r.url).pathname);
       for (const f of fonts) expect(f).toMatch(/outfit-latin(-ext)?-wght-normal/);
-      // No raster images on these pages.
-      expect(rows.filter((r) => r.type === 'image' && !/\.svg$/.test(r.url))).toEqual([]);
+      // Photos have their own budget (tests/images.spec.ts); here they only have to come from this site.
     });
   }
 }
