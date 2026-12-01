@@ -34,9 +34,8 @@ test('parallax: the card photo moves upward inside its fixed mask while the fram
   await page.waitForTimeout(100);
   const a = await read();
   await page.evaluate(() => window.scrollBy(0, 300));
-  await page.waitForTimeout(100);
-  const b = await read();
-  expect(b.imgTop).toBeLessThan(a.imgTop);
+  // A busy runner can draw the scroll-driven frame later than 100 ms after the scroll, so wait for it.
+  await expect.poll(async () => (await read()).imgTop).toBeLessThan(a.imgTop);
   // The photo is scaled so that no edge of the mask shows.
   const covered = await card.evaluate((el) => {
     const m = el.querySelector('.card-media')!.getBoundingClientRect();
@@ -195,7 +194,8 @@ test('scrim: header dropdown, form dropdown and phone menu dim and blur the page
   const state = () => scrim.evaluate((el) => ({ opacity: getComputedStyle(el).opacity, filter: getComputedStyle(el).backdropFilter || (getComputedStyle(el) as any).webkitBackdropFilter, bg: getComputedStyle(el).backgroundColor }));
   await page.setViewportSize({ width: 1366, height: 900 });
   await open(page, 'de');
-  expect((await state()).opacity).toBe('0');
+  // WebKit on Linux can still be finishing a fade at load (opacity 0.03 was measured), so wait for the resting state.
+  await expect.poll(async () => (await state()).opacity).toBe('0');
   const toggle = page.locator('.site-header .sub-toggle').first();
   await toggle.click();
   await expect.poll(async () => (await state()).opacity).toBe('1');

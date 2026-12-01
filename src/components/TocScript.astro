@@ -4,31 +4,57 @@
 
 <script>
   // Table of contents: the link of the section being read carries aria-current="location".
+  // The section being read is the last one whose top edge has passed the reading line, 30 % down the viewport.
+  // Sections are whole <section> elements, so the end of the previous section can still be on screen; looking at
+  // the top edges keeps the mark on the section the reader is in.
+  // A click on a link pins that link until the reader scrolls on their own (wheel, touch or a scrolling key),
+  // so the smooth scroll to the target cannot move the mark to a short neighbouring section.
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.toc a'));
   if (links.length) {
-    const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter((el): el is HTMLElement => !!el);
+    const idOf = (a: HTMLAnchorElement) => decodeURIComponent(a.hash.slice(1));
+    const targets = links.map((a) => document.getElementById(idOf(a))).filter((el): el is HTMLElement => !!el);
+    let pinned = false;
     const mark = (id: string) => {
       for (const a of links) {
-        if (a.hash.slice(1) === id) a.setAttribute('aria-current', 'location');
+        if (idOf(a) === id) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');
       }
     };
-    for (const a of links) a.addEventListener('click', () => mark(a.hash.slice(1)));
-    // An observer callback lists only the targets whose state changed. Keep the full set of targets inside the
-    // reading band and mark the first one in document order, so a later section entering the band below does not
-    // take the mark from the section the reader jumped to.
-    const inBand = new Set<Element>();
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) inBand.add(e.target);
-          else inBand.delete(e.target);
-        }
-        const first = targets.find((t) => inBand.has(t));
-        if (first) mark(first.id);
-      },
-      { rootMargin: '0px 0px -70% 0px' },
-    );
-    for (const t of targets) observer.observe(t);
+    const update = () => {
+      if (pinned) return;
+      const line = window.innerHeight * 0.3;
+      let current: HTMLElement | undefined;
+      for (const t of targets) {
+        if (t.getBoundingClientRect().top <= line) current = t;
+        else break;
+      }
+      if (current) mark(current.id);
+    };
+    let queued = false;
+    const schedule = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        update();
+      });
+    };
+    for (const a of links)
+      a.addEventListener('click', () => {
+        pinned = true;
+        mark(idOf(a));
+      });
+    const release = () => {
+      pinned = false;
+    };
+    const scrollKeys = new Set(['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ']);
+    window.addEventListener('wheel', release, { passive: true });
+    window.addEventListener('touchstart', release, { passive: true });
+    window.addEventListener('keydown', (e) => {
+      if (scrollKeys.has(e.key)) release();
+    });
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    update();
   }
 </script>
