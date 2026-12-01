@@ -42,6 +42,15 @@ translations:
             icon: server
             status: progress
             text: "Keine Änderung geht direkt live. Jede durchläuft zuvor drei Testumgebungen: alpha, beta und rc."
+      - id: schwachstellen
+        layout: links
+        heading: Sicherheitslücke melden
+        intro: Wer eine Schwachstelle entdeckt, hilft uns, sie zu schließen, bevor jemand sie ausnutzt. Melden Sie Sicherheitslücken bitte vertraulich über die private Meldefunktion von GitHub und nicht in einem öffentlichen Issue. Ihre Meldung sieht nur das Projektteam.
+        links:
+          - label: Lücke in {{PRODUCT_NAME}} melden
+            href: "{{SECURITY_REPORT_URL}}"
+          - label: Lücke in {{IDENTITY_NAME}} melden
+            href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Datenschutz
@@ -185,6 +194,15 @@ translations:
             icon: server
             status: progress
             text: "No change goes straight to live. Each one first passes through three test environments: alpha, beta and rc."
+      - id: schwachstellen
+        layout: links
+        heading: Report a vulnerability
+        intro: Anyone who finds a weakness helps us close it before someone exploits it. Please report vulnerabilities privately through GitHub’s private reporting rather than in a public issue. Only the project team sees your report.
+        links:
+          - label: Report a vulnerability in {{PRODUCT_NAME}}
+            href: "{{SECURITY_REPORT_URL}}"
+          - label: Report a vulnerability in {{IDENTITY_NAME}}
+            href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Data protection
@@ -328,6 +346,15 @@ translations:
             icon: server
             status: progress
             text: Hiçbir değişiklik doğrudan canlı ortama çıkmaz. Her değişiklik önce alpha, beta ve rc adlı üç deneme ortamından geçer.
+      - id: schwachstellen
+        layout: links
+        heading: Güvenlik açığı bildirin
+        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub’ın gizli bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
+        links:
+          - label: "{{PRODUCT_NAME}} platformundaki açığı bildirin"
+            href: "{{SECURITY_REPORT_URL}}"
+          - label: "{{IDENTITY_NAME}} ürünündeki açığı bildirin"
+            href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Veri koruma

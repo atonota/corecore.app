@@ -1,5 +1,6 @@
 ---
 import Status from './Status.astro';
+import Photo from './Photo.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
 import { href, type Route } from '../lib/site';
@@ -27,8 +28,14 @@ const eyebrow = (r: Route) => {
     routes.map((r) => {
       const rec = r.record as { stage?: 'ready' | 'progress' | 'planned'; date?: string };
       const location = (r.tr as { location?: string }).location;
+      const image = (r.record as { image?: string }).image;
       return (
-        <li class="card" data-demo={(r.record as { demo?: boolean }).demo ? '' : undefined}>
+        <li class:list={['card', image && 'card--media']} data-demo={(r.record as { demo?: boolean }).demo ? '' : undefined}>
+          {image && (
+            <div class="card-media">
+              <Photo id={image} locale={locale} variant="card" decorative />
+            </div>
+          )}
           <div class="card-top">
             <span class="card-eyebrow">{eyebrow(r)}</span>
             {rec.stage && <Status kind={rec.stage} locale={locale} />}

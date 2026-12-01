@@ -1,5 +1,5 @@
 import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, file } from 'astro/loaders';
 
 // Content model from the owner's information architecture. One YAML file per record.
 // Every record has an id that never changes, a type, an owner and one translation per locale
@@ -144,4 +144,30 @@ const jobs = defineCollection({
   schema: z.object({ ...base, type: z.literal('job'), date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }),
 });
 
-export const collections = { pages, products, services, solutions, stories, resources, jobs };
+/**
+ * Photo catalogue (src/data/images.yaml): one entry per file in src/assets/images. Records point to it with `image`.
+ * Credits addresses are built from `credit` by scripts/image-data.mjs, so no third-party URL lives under src/.
+ */
+const images = defineCollection({
+  loader: file('src/data/images.yaml'),
+  schema: z.object({
+    file: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+\.(jpe?g|png|webp)$/),
+    /** object-position that keeps the subject in frame when the photo is cropped. */
+    focus: z.string().regex(/^\d{1,3}% \d{1,3}%$/),
+    alt: z.object({ 'de-DE': z.string().min(1), 'en-GB': z.string().min(1), 'tr-TR': z.string().min(1) }),
+    credit: z.object({
+      provider: z.enum(['unsplash', 'pexels', 'pixabay', 'openverse', 'own']),
+      photo: z.string().optional(),
+      author: z.string().optional(),
+      handle: z.string().optional(),
+      licence: z.enum(['cc0', 'pdm']).optional(),
+      downloaded: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    }),
+    /** A person shown next to a name, quote or role: a stock portrait must be replaced before publishing. */
+    portrait: z.boolean().default(false),
+    /** Required: true for a downloaded photo the owner has not approved; the publish gate blocks until it is false. */
+    demo: z.boolean(),
+  }),
+});
+
+export const collections = { pages, products, services, solutions, stories, resources, jobs, images };

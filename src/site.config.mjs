@@ -29,6 +29,9 @@ export const SITE_ISSUES_URL = `${SITE_REPO_URL}/issues`;
 export const BACKEND_REPO_URL = 'https://github.com/atonota/corecore';
 export const PANEL_REPO_URL = 'https://github.com/atonota/corecore-web';
 export const IDENTITY_REPO_URL = 'https://github.com/atonota/idpass';
+/** Private vulnerability reporting on GitHub (enabled on both repositories, 1 December 2026). */
+export const SECURITY_REPORT_URL = `${BACKEND_REPO_URL}/security/advisories/new`;
+export const IDENTITY_SECURITY_REPORT_URL = `${IDENTITY_REPO_URL}/security/advisories/new`;
 export const GUIDELINE_URL = 'https://karacaismail.github.io/frappesetup/';
 export const ROADMAP_URL = `${GUIDELINE_URL}yol-haritasi/`;
 export const REQUIREMENTS_URL = `${GUIDELINE_URL}gereksinimler/`;
@@ -78,6 +81,8 @@ export const URLS = {
   BACKEND_REPO_URL,
   PANEL_REPO_URL,
   IDENTITY_REPO_URL,
+  SECURITY_REPORT_URL,
+  IDENTITY_SECURITY_REPORT_URL,
   GUIDELINE_URL,
   ROADMAP_URL,
   REQUIREMENTS_URL,

@@ -58,7 +58,7 @@ Sitedeki birçok metin örnektir. Örneğin müşteri adları, kişiler, rakamla
 3. Listedeki her maddeyi gerçek içerikle değiştirin.
 4. Sonra o maddedeki `demo: true` satırını silin.
 
-Listedeki madde sayısı, yayın kontrolünün bulduğu sorun sayısına eşittir. Taslak çevirilerdeki örnek bölümler de listededir.
+Listedeki madde sayısı, yayın kontrolünün bulduğu sorun sayısına eşittir. Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir.
 
 Uydurma şirket adlarının sonunda "(Demo)" yazar. Örneğin "Postwerk Mail GmbH (Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
 
@@ -69,6 +69,53 @@ Durum etiketleri üç dilde şöyledir:
 - "Verfügbar", "Available" ve "Hazır" etiketi kodu yazılmış ve test edilmiş parçayı gösterir.
 - "In Entwicklung", "In development" ve "Geliştiriliyor" etiketi üzerinde çalışılan parçayı gösterir.
 - "Geplant", "Planned" ve "Planlandı" etiketi planlanan parçayı gösterir.
+
+## Metinlerin dili
+
+Sayfa metinleri üç dilde zengin bir dille yazıldı. Bu dillerin sırası Almanca, İngilizce ve Türkçedir. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır.
+
+Türkçe sayfa metinlerinde kısa cümle kuralı uygulanmaz. Hitap her dilde "siz" biçimindedir. Menü adları, düğmeler, form metinleri ve hata mesajları kısa kalır. Fotoğraf açıklamaları da kısa kalır.
+
+Bu rehber ve diğer sahip rehberleri sade Türkçeyle yazılır.
+
+## Fotoğrafları değiştirmek
+
+Sitedeki fotoğraflar ücretsiz bir fotoğraf sitesinden indirildi. Bu site Unsplash'tir. Fotoğrafların hepsi bugün örnek içeriktir. Fotoğrafların listesi `GORSEL-KAYNAKLARI.md` dosyasındadır.
+
+Fotoğraflar `src/assets/images` klasöründedir. Her fotoğrafın bilgisi `src/data/images.yaml` dosyasındadır. Bu bilgiye "katalog kaydı" diyoruz. Örneğin dosya adı, açıklama metni ve kaynak bu kayıttadır.
+
+Bir sayfa fotoğrafı kimliğiyle gösterir. Kimlik, katalog kaydının adıdır. Örneğin ana sayfanın kaydında `image: home-hero` satırı vardır.
+
+Bir fotoğrafı değiştirmek için şu adımları izleyin:
+
+1. Yeni fotoğrafı JPEG, PNG ya da WebP biçiminde hazırlayın.
+2. Fotoğrafın uzun kenarı en çok 2400 piksel olsun.
+3. Fotoğrafı eski fotoğrafla aynı klasöre koyun.
+4. `src/data/images.yaml` dosyasında fotoğrafın kaydını bulun.
+5. `file` alanına yeni dosyanın adını yazın.
+6. `alt` alanına üç dilde kısa bir açıklama yazın. Açıklama fotoğrafta ne olduğunu söyler.
+7. `credit` alanına fotoğrafın kaynağını yazın. Fotoğraf sizinse `provider: own` yazın.
+8. `demo: true` değerini `demo: false` yapın.
+9. `npm run images:credits` komutunu çalıştırın. Bu komut `GORSEL-KAYNAKLARI.md` dosyasını yeniler.
+10. Eski fotoğraf dosyasını silin.
+
+Fotoğraf kırpılırken yüzler görünür kalmalıdır. Bunu `focus` alanı sağlar. Örneğin `50% 20%` yüzü üst tarafta tutar. İlk sayı yatay, ikinci sayı dikey konumdur.
+
+Bir fotoğrafı olduğu gibi tutabilirsiniz. Önce fotoğrafın kaynağını ve lisansını `GORSEL-KAYNAKLARI.md` dosyasında kontrol edin. Sonra `demo: true` değerini `demo: false` yapın. `demo` satırı hiç yoksa yayın kontrolü fotoğrafı onaylanmamış sayar.
+
+### Kişi fotoğrafları neden değişmeli?
+
+Bazı fotoğraflar bir adın, bir sözün ya da bir görevin yanında durur. Örneğin ekip üyeleri ve müşteri sözleri böyledir. Bu fotoğrafların katalog kaydında `portrait: true` satırı vardır.
+
+Bu fotoğraflardaki kişiler gerçek kişilerdir. Ama o adları taşımazlar. O sözleri de söylemediler. Fotoğrafı yanlış bir adla yayımlamak bu kişileri yanıltıcı biçimde gösterir. Fotoğraf sitelerinin kuralları da bunu yasaklar. Örneğin Pexels, kişinin bir ürünü desteklediği izlenimini yasaklar. Unsplash da aynı şeyi önerir.
+
+Bu yüzden kişi fotoğraflarını onaylamayın. Her birini gerçek bir kişinin fotoğrafıyla değiştirin. O kişi fotoğrafın sitede kullanılmasına izin vermiş olmalıdır. Sonra kaydın `credit` alanına `provider: own` yazın. Yayın kontrolü kişi fotoğrafını ancak bundan sonra geçirir.
+
+### Fotoğraflar nasıl gösterilir?
+
+Siteyi derlediğinizde her fotoğraf birkaç boyutta hazırlanır. Tarayıcı ekrana uyan boyutu seçer. Fotoğraflar AVIF ve WebP biçiminde gelir. Eski tarayıcılar JPEG alır.
+
+Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kaydırılınca yüklenir. Bütün fotoğraflar bu siteden gelir. Başka bir siteden fotoğraf istenmez.
 
 ## Şirket bilgilerini doldurmak
 
@@ -103,7 +150,7 @@ Ortak terimler `src/i18n/glossary.json` dosyasındadır. Yeni metin yazarken bu 
 
 `npm run check:publish` komutunu çalıştırın. Bu komut üç durumda hata verir:
 
-- Örnek içerik kaldıysa.
+- Örnek içerik kaldıysa. Onay bekleyen fotoğraflar da örnek içeriktir.
 - Form adresi boşsa.
 - Şirket bilgileri eksikse.
 

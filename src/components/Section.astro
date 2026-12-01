@@ -4,6 +4,7 @@ import Feature from './Feature.astro';
 import StatusLegend from './StatusLegend.astro';
 import RecordCards from './RecordCards.astro';
 import Initials from './Initials.astro';
+import Photo from './Photo.astro';
 import Form from './Form.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate, formatPrice } from '../i18n/format.mjs';
@@ -72,7 +73,7 @@ const hidden = computedType && records.length === 0;
         {section.layout === 'cards' && (
           <div class="grid">
             {items.map((item) => (
-              <Feature title={fill(item.title)} locale={locale} status={item.status} icon={item.icon} id={item.id}>
+              <Feature title={fill(item.title)} locale={locale} status={item.status} icon={item.icon} id={item.id} image={item.image}>
                 <Fragment set:html={rich(item.text)} />
                 {item.link && (
                   <a class="more-link" href={linkHref(model, locale, item.link)}>
@@ -167,7 +168,13 @@ const hidden = computedType && records.length === 0;
                   <p>{fill(item.text)}</p>
                 </blockquote>
                 <figcaption>
-                  <Initials name={item.title} />
+                  {item.image ? (
+                    <span class="avatar avatar--photo">
+                      <Photo id={item.image} locale={locale} variant="avatar" decorative />
+                    </span>
+                  ) : (
+                    <Initials name={item.title} />
+                  )}
                   <span class="quote-person">
                     <strong>{fill(item.title)}</strong>
                     <span>{fill(item.role)}</span>
@@ -181,8 +188,14 @@ const hidden = computedType && records.length === 0;
         {section.layout === 'team' && (
           <ul class="team" role="list">
             {items.map((item) => (
-              <li class="person">
-                <Initials name={item.title} />
+              <li class:list={['person', item.image && 'person--photo']}>
+                {item.image ? (
+                  <div class="person-photo">
+                    <Photo id={item.image} locale={locale} variant="portrait" decorative />
+                  </div>
+                ) : (
+                  <Initials name={item.title} />
+                )}
                 <span class="person-text">
                   <strong>{fill(item.title)}</strong>
                   <span>{fill(item.role)}</span>

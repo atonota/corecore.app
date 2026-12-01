@@ -755,13 +755,6 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   gap: var(--sp-5);
 }
 
-.hero-art {
-  width: 100%;
-  max-width: 30rem;
-  height: auto;
-  justify-self: center;
-}
-
 @media (min-width: 60rem) {
   .hero {
     padding-block: var(--sp-8) var(--sp-9);
@@ -773,40 +766,97 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   }
 }
 
-.art-bg {
-  fill: var(--c-surface-2);
+/* ---------- Photos ----------
+   Site tokens for photo frames. Photos are cropped with object-fit and the focus point of the catalogue,
+   so faces stay in frame at 320 px. No text sits on a photo, so no scrim is needed. */
+:root {
+  --photo-radius: var(--r-lg);
+  --photo-fill: var(--c-surface-3);
+  --ratio-banner: 16 / 9;
+  --ratio-photo: 3 / 2;
+  --ratio-hero: 4 / 3;
+  --ratio-portrait: 4 / 5;
+  --avatar-photo: 3.5rem;
+  --person-photo: 6rem;
 }
 
-.art-surface {
-  fill: var(--c-surface);
+.photo {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
 }
 
-.art-s3 {
-  fill: var(--c-surface-3);
+:is(.hero-media, .page-head-media, .card-media, .feature-media, .person-photo, .avatar--photo) picture {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
 }
 
-.art-ink {
-  fill: var(--c-ink);
+:is(.hero-media, .page-head-media, .card-media, .feature-media, .person-photo) {
+  overflow: hidden;
+  background: var(--photo-fill);
 }
 
-.art-accent {
-  fill: var(--c-accent);
+/* Phones: the photo leads, the headline follows. Wide screens: text on the start side, photo on the end side. */
+.hero-media {
+  order: -1;
+  aspect-ratio: var(--ratio-photo);
+  border-radius: var(--photo-radius);
 }
 
-.art-soft {
-  fill: var(--c-accent-soft);
+.page-head-body {
+  display: grid;
+  gap: var(--sp-5);
 }
 
-.art-teal {
-  fill: var(--c-teal);
+.page-head-text {
+  display: grid;
+  gap: var(--sp-4);
 }
 
-.art-teal-soft {
-  fill: var(--c-teal-soft);
+.page-head-media {
+  order: -1;
+  aspect-ratio: var(--ratio-banner);
+  border-radius: var(--photo-radius);
 }
 
-.art-sun {
-  fill: var(--c-sun);
+/* Short or landscape phones: the photo never takes more than part of the screen height,
+   so the headline stays in the first view. */
+@media (max-width: 59.99rem) {
+  .hero-media,
+  .page-head-media {
+    max-block-size: 40vh;
+    max-block-size: 40svh;
+  }
+}
+
+@media (min-width: 60rem) {
+  .hero-media {
+    order: 0;
+    aspect-ratio: var(--ratio-hero);
+  }
+
+  /* The text column ends level with the photo, so the next section follows one gap below both. */
+  .page-head--media .page-head-body {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: end;
+    gap: var(--sp-7);
+  }
+
+  .page-head-media {
+    order: 0;
+    aspect-ratio: var(--ratio-photo);
+  }
+}
+
+/* Cards: the photo runs to the card edges above the text. */
+:is(.card-media, .feature-media) {
+  margin-block: calc(-1 * var(--sp-5)) var(--sp-2);
+  margin-inline: calc(-1 * var(--sp-5));
+  aspect-ratio: var(--ratio-photo);
+  border-start-start-radius: var(--photo-radius);
+  border-start-end-radius: var(--photo-radius);
 }
 
 /* ---------- Status badges and legend ---------- */
@@ -1466,7 +1516,8 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 .cards {
   display: grid;
   gap: var(--sp-5);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  /* auto-fill keeps the column width when a list has one or two cards, so card photos match their sizes. */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
 }
 
 .card {
@@ -1613,7 +1664,40 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 .team {
   display: grid;
   gap: var(--sp-5);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+/* People: a round photo next to a quote; a portrait next to a name and role. */
+.avatar.avatar--photo {
+  overflow: hidden;
+  inline-size: var(--avatar-photo);
+  block-size: var(--avatar-photo);
+  background: var(--photo-fill);
+}
+
+.person.person--photo {
+  display: grid;
+  grid-template-columns: var(--person-photo) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+.person-photo {
+  aspect-ratio: 1;
+  border-radius: var(--photo-radius);
+}
+
+@media (min-width: 40rem) {
+  .person.person--photo {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    align-content: start;
+    gap: var(--sp-3);
+  }
+
+  .person-photo {
+    aspect-ratio: var(--ratio-portrait);
+  }
 }
 
 /* ---------- Pricing ---------- */

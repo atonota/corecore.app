@@ -1,6 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import Status, { type StatusKind } from './Status.astro';
+import Photo from './Photo.astro';
 
 interface Props {
   title: string;
@@ -8,15 +9,24 @@ interface Props {
   status?: StatusKind;
   icon?: string;
   id?: string;
+  /** Photo id from the catalogue, shown above the card (decorative: the title names the place). */
+  image?: string;
 }
-const { title, locale, status, icon, id } = Astro.props;
+const { title, locale, status, icon, id, image } = Astro.props;
 ---
 
-<article class="feature" id={id}>
+<article class:list={['feature', image && 'feature--media']} id={id}>
   {
-    (icon || status) && (
+    image && (
+      <div class="feature-media">
+        <Photo id={image} locale={locale} variant="card" decorative />
+      </div>
+    )
+  }
+  {
+    ((icon && !image) || status) && (
       <div class="feature-top">
-        {icon && <Icon name={icon} />}
+        {icon && !image && <Icon name={icon} />}
         {status && <Status kind={status} locale={locale} />}
       </div>
     )

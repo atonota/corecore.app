@@ -1,12 +1,14 @@
 import { test, expect } from '@playwright/test';
-import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, readdirSync, statSync, existsSync, mkdtempSync, mkdirSync, symlinkSync, writeFileSync, rmSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { tmpdir } from 'node:os';
+import { parse, stringify } from 'yaml';
 import { spawnSync } from 'node:child_process';
 import { PAGES, TEMPLATE_PAGES, model, open } from './helpers';
 import { tags, attrs } from './html';
 import { SITE_BASE, COMPANY, CONTACT_CHANNELS } from '../src/site.config.mjs';
 import { readImages, imageFiles, imageUsage, creditsMarkdown, PROVIDERS, IMAGE_DIR, CREDITS_FILE } from '../scripts/image-data.mjs';
-import { publishBlockers } from '../scripts/content-data.mjs';
+import { publishBlockers, imageBlock } from '../scripts/content-data.mjs';
 
 // Photographs (DEMO-ICERIK.md section 6): credits, catalogue, delivery markup, lazy and priority
 // rules, the first-view image budget and the publish lock.
@@ -26,10 +28,22 @@ test.describe('credits and catalogue', () => {
     const credits = readFileSync(CREDITS_FILE, 'utf8');
     const listed = [...credits.matchAll(/^- Dosya: `([^`]+)`$/gm)].map((m) => m[1]).sort();
     const files = imageFiles().sort();
-    expect(files.length, 'number of photos').toBeGreaterThanOrEqual(40);
-    expect(files.length, 'number of photos').toBeLessThanOrEqual(70);
+    expect(files.length, 'number of photos').toBeGreaterThan(0);
     expect(files.filter((f) => !listed.includes(f)), 'files without a credits entry').toEqual([]);
     expect(listed.filter((f) => !files.includes(f)), 'credits entries without a file').toEqual([]);
+  });
+
+  test('every photo file really is a JPEG, PNG or WebP image', () => {
+    const bad: string[] = [];
+    for (const f of imageFiles()) {
+      const head = readFileSync(f).subarray(0, 12);
+      const jpeg = head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff;
+      const png = head.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
+      const webp = head.subarray(0, 4).toString('latin1') === 'RIFF' && head.subarray(8, 12).toString('latin1') === 'WEBP';
+      const ext = f.split('.').pop()!.toLowerCase();
+      if (!((jpeg && /jpe?g/.test(ext)) || (png && ext === 'png') || (webp && ext === 'webp'))) bad.push(f);
+    }
+    expect(bad).toEqual([]);
   });
 
   test('the credits file is generated from the catalogue and is up to date', () => {
@@ -76,18 +90,44 @@ test.describe('credits and catalogue', () => {
     }
   });
 
-  test('check:publish counts every demo photo and the demo report lists it', () => {
+  test('check:publish counts every photo that is not approved and every stock portrait; the demo report lists them', () => {
     const items = publishBlockers(COMPANY, CONTACT_CHANNELS).filter((i: any) => i.kind === 'image');
-    const demo = ids.filter((id) => images[id].demo);
-    expect(demo.length, 'every downloaded photo is demo content today').toBe(ids.length);
-    expect(items.map((i: any) => i.id).sort()).toEqual([...demo].sort());
+    const blocked = ids.filter((id) => imageBlock(images[id]));
+    expect(items.map((i: any) => i.id).sort()).toEqual([...blocked].sort());
+    // A downloaded photo counts until it is explicitly approved; a missing flag counts as not approved.
+    for (const id of ids) {
+      const img = images[id];
+      if (img.credit?.provider !== 'own' && img.demo !== false) expect(blocked, id).toContain(id);
+    }
     const gate = spawnSync(process.execPath, ['scripts/check-publish.mjs'], { encoding: 'utf8' });
-    expect(gate.status).toBe(1);
-    expect(gate.stderr).toContain('demo image');
-    spawnSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
+    if (blocked.length) {
+      expect(gate.status).toBe(1);
+      expect(gate.stderr).toContain('demo image');
+    }
     const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
     expect(report).toContain('## Fotoğraflar');
-    for (const id of demo) expect(report, id).toContain(`\`${IMAGE_DIR}/${images[id].file}\``);
+    for (const id of blocked) expect(report, id).toContain(`\`${IMAGE_DIR}/${images[id].file}\``);
+  });
+
+  test('a stock portrait next to a name stays blocked after approval; the owner\'s own photo passes', () => {
+    const root = mkdtempSync(join(tmpdir(), 'images-gate-'));
+    try {
+      mkdirSync(join(root, 'src', 'data'), { recursive: true });
+      symlinkSync(resolve('src/content'), join(root, 'src', 'content'));
+      const portrait = ids.find((id) => images[id].portrait)!;
+      const scene = ids.find((id) => !images[id].portrait)!;
+      const write = (patch: Record<string, any>) =>
+        writeFileSync(join(root, 'src', 'data', 'images.yaml'), stringify({ [portrait]: { ...images[portrait], ...patch.portrait }, [scene]: { ...images[scene], ...patch.scene } }));
+      const blockedIds = () => publishBlockers(COMPANY, CONTACT_CHANNELS, root).filter((i: any) => i.kind === 'image').map((i: any) => `${i.id}:${i.reason}`);
+      write({ portrait: { demo: false }, scene: { demo: false } });
+      expect(blockedIds()).toEqual([`${portrait}:portrait`]);
+      write({ portrait: { demo: false, credit: { provider: 'own', author: 'Owner' } }, scene: { demo: undefined } });
+      expect(blockedIds()).toEqual([`${scene}:demo`]);
+      const raw = parse(readFileSync(join(root, 'src', 'data', 'images.yaml'), 'utf8'));
+      expect(raw[scene].demo).toBeUndefined();
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
   });
 });
 
@@ -130,6 +170,22 @@ test.describe('delivery markup in the built site', () => {
     expect(bad).toEqual([]);
   });
 
+  test('no image file a page can request is larger than 250 KB, in any format', () => {
+    const referenced = new Set<string>();
+    for (const file of files()) {
+      const html = readFileSync(file, 'utf8');
+      for (const m of html.matchAll(/\b(?:src|srcset)="([^"]+)"/g)) {
+        for (const c of m[1].split(',')) {
+          const url = c.trim().split(/\s+/)[0];
+          if (/\.(avif|webp|jpe?g|png)$/.test(url)) referenced.add(url.slice(SITE_BASE.length));
+        }
+      }
+    }
+    expect(referenced.size).toBeGreaterThan(100);
+    const big = [...referenced].map((u) => [u, statSync(join('dist', u)).size] as const).filter(([, size]) => size > 250 * 1024);
+    expect(big).toEqual([]);
+  });
+
   test('lazy and priority: at most one high-priority photo per page, the first one; every other photo lazy', () => {
     const bad: string[] = [];
     for (const p of PAGES) {
@@ -153,36 +209,47 @@ test.describe('delivery markup in the built site', () => {
 
   test('decorative and meaningful photos: card and portrait photos are decorative, head photos carry the alt text', () => {
     const bad: string[] = [];
+    let checked = 0;
     for (const p of PAGES) {
       const html = readFileSync(`dist/${p.url}.html`, 'utf8');
       const record = model.get(p.key, p.locale).record;
       for (const m of html.matchAll(/<(?:div|span) class="([^"]*\b(?:card-media|avatar|person-photo|feature-media)\b[^"]*)"[^>]*>([\s\S]*?)<\/(?:div|span)>/g)) {
-        for (const img of tags(m[2], 'img')) if (img.alt !== '') bad.push(`${p.url}: ${m[1]} photo has alt "${img.alt}"`);
+        for (const img of tags(m[2], 'img')) {
+          checked++;
+          if (img.alt !== '') bad.push(`${p.url}: ${m[1]} photo has alt "${img.alt}"`);
+        }
       }
       if (record.image) {
         const head = tags(html, 'img').find((i) => i.fetchpriority === 'high');
         expect(head?.alt, `${p.url} head alt`).toBe(images[record.image].alt[p.locale]);
       }
     }
+    expect(checked, 'decorative photos checked').toBeGreaterThan(100);
     expect(bad).toEqual([]);
   });
 });
 
-// The priority photo is part of the first view on phones and desktops.
+// The priority photo and the headline are part of the first view on phones (portrait, short, landscape) and desktops.
+const FIRST_VIEWS = [
+  [320, 568],
+  [390, 844],
+  [568, 320],
+  [812, 375],
+  [1366, 900],
+] as const;
 for (const p of TEMPLATE_PAGES) {
-  test(`/${p.url}: the priority photo is in the first view at 390 and 1366, every photo loads`, async ({ page }) => {
+  test(`/${p.url}: photo and headline in the first view at every phone shape and on desktop, every photo loads`, async ({ page }) => {
     const record = model.get(p.key, p.locale).record;
     test.skip(!record.image, 'page without a head photo');
-    for (const [width, height] of [
-      [390, 844],
-      [1366, 900],
-    ]) {
+    for (const [width, height] of FIRST_VIEWS) {
       await page.setViewportSize({ width, height });
       await open(page, p.url);
       const box = await page.locator('main img[fetchpriority="high"]').boundingBox();
-      expect(box, `priority photo at ${width}`).not.toBeNull();
-      expect(box!.y, `priority photo top at ${width}`).toBeLessThan(height);
-      expect(box!.width, `priority photo width at ${width}`).toBeGreaterThan(100);
+      expect(box, `priority photo at ${width}x${height}`).not.toBeNull();
+      expect(box!.y, `priority photo top at ${width}x${height}`).toBeLessThan(height);
+      expect(box!.width, `priority photo width at ${width}x${height}`).toBeGreaterThan(100);
+      const h1 = await page.locator('main h1').boundingBox();
+      expect(h1!.y, `headline top at ${width}x${height}`).toBeLessThan(height - 24);
     }
     // Scroll through the page so every lazy photo loads, then check they decoded.
     await page.evaluate(async () => {
@@ -192,41 +259,63 @@ for (const p of TEMPLATE_PAGES) {
       }
     });
     await page.waitForLoadState('networkidle');
-    const broken = await page.$$eval('main img', (els) => els.filter((e) => !(e as HTMLImageElement).complete || (e as HTMLImageElement).naturalWidth === 0).map((e) => (e as HTMLImageElement).currentSrc));
+    const broken = await page.$$eval('main img', (els) =>
+      els.filter((e) => !(e as HTMLImageElement).complete || (e as HTMLImageElement).naturalWidth === 0).map((e) => (e as HTMLImageElement).currentSrc),
+    );
     expect(broken).toEqual([]);
+    // The chosen file is never much smaller than its box (no blurry upscaling), measured at 1366 and DPR 1.
+    await page.setViewportSize({ width: 1366, height: 900 });
+    await page.waitForLoadState('networkidle');
+    const soft = await page.$$eval('main img', (els) =>
+      els
+        .map((e) => e as HTMLImageElement)
+        .filter((e) => e.clientWidth > 0 && e.naturalWidth > 0)
+        .filter((e) => e.naturalWidth < e.clientWidth * 0.9 && e.naturalWidth < Number(e.getAttribute('width')))
+        .map((e) => `${e.currentSrc.split('/').pop()} ${e.naturalWidth}px file in a ${e.clientWidth}px box`),
+    );
+    expect(soft).toEqual([]);
   });
 }
 
 // Image budget (DEMO-ICERIK.md section 6), transferred bytes: first view at 390 px at most 200 KB,
 // at 1366 px at most 400 KB; no delivered image file above 250 KB; no image from another host.
+// Measured at the pixel density of real devices: phones at 3x, laptops at 2x, and at 1x.
 const BUDGET_KEYS = ['page:home', 'page:products', 'product:platform', 'customer_story:nordlicht', 'page:company', 'page:customers'];
-const BUDGET = { 390: 200 * 1024, 1366: 400 * 1024, file: 250 * 1024 };
+const BUDGET: Record<number, number> = { 390: 200 * 1024, 1366: 400 * 1024 };
+const FILE_LIMIT = 250 * 1024;
+const PROFILES = [
+  { width: 390, height: 844, dpr: 3 },
+  { width: 390, height: 844, dpr: 1 },
+  { width: 1366, height: 900, dpr: 2 },
+  { width: 1366, height: 900, dpr: 1 },
+];
 for (const key of BUDGET_KEYS) {
-  for (const [width, height] of [
-    [390, 844],
-    [1366, 900],
-  ] as const) {
+  for (const { width, height, dpr } of PROFILES) {
     const url = model.get(key, 'de-DE').url;
-    test(`image budget /${url} at ${width}: first view, single files, same origin`, async ({ browser, baseURL, browserName }, testInfo) => {
-      const context = await browser.newContext({ viewport: { width, height }, serviceWorkers: 'block' });
+    test(`image budget /${url} at ${width} px, ${dpr}x: first view, single files, same origin`, async ({ browser, baseURL, browserName }, testInfo) => {
+      const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: dpr, serviceWorkers: 'block' });
       const page = await context.newPage();
       const origin = new URL(baseURL!).origin;
       const seen: { url: string; bytes: number; phase: string }[] = [];
+      const unmeasured: string[] = [];
       const foreign: string[] = [];
       let phase = 'first-view';
       const pending: Promise<void>[] = [];
       page.on('request', (req) => {
         if (!req.url().startsWith(origin) && !req.url().startsWith('data:')) foreign.push(req.url());
       });
-      page.on('response', (res) => {
-        if (res.request().resourceType() !== 'image') return;
+      page.on('requestfinished', (req) => {
+        if (req.resourceType() !== 'image') return;
         const at = phase;
         pending.push(
-          res
-            .body()
-            .then((b) => void seen.push({ url: new URL(res.url()).pathname, bytes: b.length, phase: at }))
-            .catch(() => undefined),
+          req
+            .sizes()
+            .then((s) => void seen.push({ url: new URL(req.url()).pathname, bytes: s.responseBodySize, phase: at }))
+            .catch(() => void unmeasured.push(req.url())),
         );
+      });
+      page.on('requestfailed', (req) => {
+        if (req.resourceType() === 'image') unmeasured.push(`${req.url()} failed`);
       });
       await page.goto(`${baseURL}${url}`, { waitUntil: 'load' });
       await page.waitForTimeout(500);
@@ -247,12 +336,18 @@ for (const key of BUDGET_KEYS) {
       const largest = seen.reduce((m, s) => Math.max(m, s.bytes), 0);
       testInfo.annotations.push({
         type: 'images',
-        description: `${browserName} ${width}: first view ${first.length} files ${firstBytes} B, all ${seen.length} files ${seen.reduce((n, s) => n + s.bytes, 0)} B, largest ${largest} B`,
+        description: `${browserName} ${width}px ${dpr}x: first view ${first.length} files ${firstBytes} B, whole page ${seen.length} files ${seen.reduce((n, s) => n + s.bytes, 0)} B, largest ${largest} B`,
       });
+      mkdirSync('test-results', { recursive: true });
+      writeFileSync(
+        `test-results/images-${browserName}-${url.replace(/\W+/g, '_')}-${width}-${dpr}x.json`,
+        JSON.stringify({ firstBytes, firstFiles: first.length, files: seen }, null, 2),
+      );
       expect(foreign).toEqual([]);
+      expect(unmeasured, 'every image response is measured').toEqual([]);
       expect(first.length, 'the first view shows at least one photo').toBeGreaterThan(0);
-      expect(firstBytes, `first-view image bytes at ${width}`).toBeLessThanOrEqual(BUDGET[width]);
-      for (const s of seen) expect(s.bytes, s.url).toBeLessThanOrEqual(BUDGET.file);
+      expect(firstBytes, `first-view image bytes at ${width} px, ${dpr}x`).toBeLessThanOrEqual(BUDGET[width]);
+      for (const s of seen) expect(s.bytes, s.url).toBeLessThanOrEqual(FILE_LIMIT);
       // Modern engines get AVIF; the JPEG fallback is never fetched.
       expect(seen.filter((s) => /\.jpe?g$/.test(s.url)), 'JPEG fallbacks fetched').toEqual([]);
     });

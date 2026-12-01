@@ -33,6 +33,19 @@ lines.push('', '## Bütünüyle örnek kayıtlar', '');
 for (const i of items.filter((x) => x.kind === 'record')) {
   lines.push(`- **${title(i.data, 'de-DE')}** kaydının tamamı örnektir. Dosya: \`${i.path}\``);
 }
+lines.push(
+  '',
+  '## Fotoğraflar',
+  '',
+  'Bütün fotoğraflar ücretsiz kaynaklardan indirildi. Kaynaklar `GORSEL-KAYNAKLARI.md` dosyasındadır. Her fotoğraf yayından önce onay ister. Fotoğrafı onaylamak için `src/data/images.yaml` dosyasında `demo: true` satırını `demo: false` yapın.',
+  '',
+  'Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Yayın kontrolü bu fotoğrafları ancak `provider: own` yazınca geçer.',
+  '',
+);
+for (const i of items.filter((x) => x.kind === 'image')) {
+  const person = i.reason === 'portrait' ? ' Kişi fotoğrafıdır, değiştirin.' : '';
+  lines.push(`- **${i.id}** fotoğrafı örnektir.${person} Dosya: \`${i.file}\``);
+}
 for (const locale of LOCALES) {
   lines.push('', `## Örnek bölümler: ${locale}`, '');
   for (const i of items.filter((x) => x.kind === 'section' && x.locale === locale)) {

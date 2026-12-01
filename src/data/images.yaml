@@ -1,0 +1,903 @@
+# Photo catalogue: one entry per file in src/assets/images (the id is the key).
+# The content records point to these ids with `image:`. How to replace a photo: ICERIK.md (Turkish).
+# - file: path below src/assets/images
+# - focus: object-position that keeps the subject in frame when the photo is cropped
+# - alt: short description per locale (cards and portraits next to a name are decorative and show no alt)
+# - credit: provider (unsplash, pexels, pixabay, openverse, own), photo page slug, author, author handle, download date
+# - portrait: a person shown next to a name, quote or role (stock portraits must be replaced before publishing)
+# - demo: invented demo content; `npm run check:publish` fails while any photo carries it
+# GORSEL-KAYNAKLARI.md is generated from this file: run `npm run images:credits` after every change.
+
+home-hero:
+  file: heroes/home-hero.jpg
+  focus: 50% 45%
+  alt:
+    de-DE: "Zwei Kollegen besprechen am Laptop eine Idee."
+    en-GB: "Two colleagues talk through an idea at a laptop."
+    tr-TR: "İki iş arkadaşı dizüstü bilgisayar başında bir fikri konuşuyor."
+  credit:
+    provider: unsplash
+    photo: two-colleagues-collaborating-on-a-project-at-a-laptop-tRvuRPE8cr4
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+products-hero:
+  file: heroes/products-hero.jpg
+  focus: 32% 50%
+  alt:
+    de-DE: "Eine Frau arbeitet in einem hellen Büro am Laptop."
+    en-GB: "A woman works on a laptop in a bright office."
+    tr-TR: "Bir kadın aydınlık bir ofiste dizüstü bilgisayarla çalışıyor."
+  credit:
+    provider: unsplash
+    photo: woman-working-on-laptop-in-modern-office-environment--sAOq0b7PFE
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+services-hero:
+  file: heroes/services-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Zwei Männer ordnen Notizzettel an einem Whiteboard."
+    en-GB: "Two men sort sticky notes on a whiteboard."
+    tr-TR: "İki adam beyaz tahtadaki yapışkan notları düzenliyor."
+  credit:
+    provider: unsplash
+    photo: man-in-gray-shirt-facing-sticky-notes-UIpFY1Umamw
+    author: "Sebastien Bonneval"
+    handle: sebastien_bonneval
+    downloaded: "2026-12-01"
+  demo: true
+
+solutions-hero:
+  file: heroes/solutions-hero.jpg
+  focus: 55% 45%
+  alt:
+    de-DE: "Ein Mann und eine Frau arbeiten im Büro gemeinsam an einem Laptop."
+    en-GB: "A man and a woman work together at a laptop in an office."
+    tr-TR: "Bir adam ve bir kadın ofiste aynı dizüstü bilgisayarda çalışıyor."
+  credit:
+    provider: unsplash
+    photo: two-colleagues-collaborating-on-a-project-at-a-desk-UUcgVSq2m3g
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+customers-hero:
+  file: heroes/customers-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Zwei Kolleginnen klatschen sich am Schreibtisch ab."
+    en-GB: "Two colleagues give each other a high five at their desk."
+    tr-TR: "İki iş arkadaşı masa başında çak yapıyor."
+  credit:
+    provider: unsplash
+    photo: two-women-celebrate-success-with-a-high-five-8N0oIGSSNcU
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+resources-hero:
+  file: heroes/resources-hero.jpg
+  focus: 55% 50%
+  alt:
+    de-DE: "Ein aufgeschlagenes Buch und ein Cappuccino auf einem Holztisch."
+    en-GB: "An open book and a cappuccino on a wooden table."
+    tr-TR: "Ahşap masada açık bir kitap ve bir fincan kahve."
+  credit:
+    provider: unsplash
+    photo: cafe-latte-on-table-tVugl_rtvHA
+    author: "Fernando Hernandez"
+    handle: _ferh97
+    downloaded: "2026-12-01"
+  demo: true
+
+company-hero:
+  file: heroes/company-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Ein Team versammelt sich lachend um einen Laptop."
+    en-GB: "A team gathers round a laptop, laughing."
+    tr-TR: "Bir ekip gülerek bir dizüstü bilgisayarın başında toplanmış."
+  credit:
+    provider: unsplash
+    photo: diverse-team-collaborating-around-a-laptop-in-office-yd_RKGH_RH4
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+trust-hero:
+  file: heroes/trust-hero.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Ein langer, heller Gang zwischen Serverschränken in einem Rechenzentrum."
+    en-GB: "A long, bright aisle between server racks in a data centre."
+    tr-TR: "Veri merkezinde sunucu dolapları arasında uzun ve aydınlık bir koridor."
+  credit:
+    provider: unsplash
+    photo: a-long-hallway-with-glass-doors-leading-to-another-room-s0XabTAKvak
+    author: "Paul Hanaoka"
+    handle: plhnk
+    downloaded: "2026-12-01"
+  demo: true
+
+support-hero:
+  file: heroes/support-hero.jpg
+  focus: 45% 40%
+  alt:
+    de-DE: "Zwei Mitarbeiterinnen mit Headset in einem hellen Büro."
+    en-GB: "Two support staff wearing headsets in a bright office."
+    tr-TR: "Aydınlık bir ofiste kulaklık takan iki destek çalışanı."
+  credit:
+    provider: unsplash
+    photo: women-wearing-headsets-in-workspace-mHusyBu4bxM
+    author: "Charanjeet Dhiman"
+    handle: charanjeet_dhiman
+    downloaded: "2026-12-01"
+  demo: true
+
+contact-hero:
+  file: heroes/contact-hero.jpg
+  focus: 50% 45%
+  alt:
+    de-DE: "Zwei Frauen im Gespräch an einem Tisch vor einem großen Fenster."
+    en-GB: "Two women in conversation at a table by a large window."
+    tr-TR: "İki kadın büyük bir pencerenin önündeki masada sohbet ediyor."
+  credit:
+    provider: unsplash
+    photo: two-women-sitting-beside-table-and-talking-LQ1t-8Ms5PY
+    author: "Christina @ wocintechchat.com M"
+    handle: wocintechchat
+    downloaded: "2026-12-01"
+  demo: true
+
+news-hero:
+  file: heroes/news-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Ein aufmerksames Publikum bei einem Vortrag."
+    en-GB: "An attentive audience at a talk."
+    tr-TR: "Bir konuşmayı dikkatle dinleyen kalabalık."
+  credit:
+    provider: unsplash
+    photo: diverse-group-at-professional-seminar-zt6OxRORM2g
+    author: "wes lewis"
+    handle: westhmus
+    downloaded: "2026-12-01"
+  demo: true
+
+careers-hero:
+  file: heroes/careers-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Ein Team feiert am Schreibtisch lachend einen Erfolg."
+    en-GB: "A team celebrates a success at a desk."
+    tr-TR: "Bir ekip masa başında bir başarıyı kutluyor."
+  credit:
+    provider: unsplash
+    photo: diverse-team-celebrating-success-at-office-desk-jPLvaZ06uy0
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+partners-hero:
+  file: heroes/partners-hero.jpg
+  focus: 45% 40%
+  alt:
+    de-DE: "Zwei Geschäftsleute besprechen sich an einem Laptop."
+    en-GB: "Two business people confer over a laptop."
+    tr-TR: "İki iş insanı bir dizüstü bilgisayar başında görüşüyor."
+  credit:
+    provider: unsplash
+    photo: two-businessmen-collaborating-on-a-laptop-n0WOanjDMeA
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+suppliers-hero:
+  file: heroes/suppliers-hero.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Eine Person geht durch einen langen Lagergang mit Kartons in hohen Regalen."
+    en-GB: "A person walks down a long warehouse aisle lined with boxes."
+    tr-TR: "Bir kişi, yüksek raflarında koliler duran uzun bir depo koridorunda yürüyor."
+  credit:
+    provider: unsplash
+    photo: woman-walking-at-the-hallway-vzdFzNNgt1k
+    author: "Sikai Gu"
+    handle: gentle_kay
+    downloaded: "2026-12-01"
+  demo: true
+
+responsibility-hero:
+  file: heroes/responsibility-hero.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Ein Regenbogen über einer Siedlung mit Solaranlagen auf den Dächern."
+    en-GB: "A rainbow over a neighbourhood with solar panels on the roofs."
+    tr-TR: "Çatılarında güneş panelleri olan bir mahallenin üzerinde gökkuşağı."
+  credit:
+    provider: unsplash
+    photo: rainbow-over-a-suburban-neighborhood-with-solar-panels-VNIjztzKF_U
+    author: "Lara John"
+    handle: lara_j
+    downloaded: "2026-12-01"
+  demo: true
+
+governance-hero:
+  file: heroes/governance-hero.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Fünf Menschen beraten an einem Besprechungstisch."
+    en-GB: "Five people in discussion round a meeting table."
+    tr-TR: "Beş kişi bir toplantı masasında görüşüyor."
+  credit:
+    provider: unsplash
+    photo: diverse-business-team-collaborating-in-a-modern-office-_4tpElFQemQ
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+investors-hero:
+  file: heroes/investors-hero.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Ein Besprechungsraum mit Holztisch und Blick über die Stadt."
+    en-GB: "A meeting room with a wooden table and a view over the city."
+    tr-TR: "Ahşap masalı ve şehre bakan bir toplantı odası."
+  credit:
+    provider: unsplash
+    photo: beige-wooden-conference-table-_-KLkj7on_c
+    author: "Dane Deaner"
+    handle: danedeaner
+    downloaded: "2026-12-01"
+  demo: true
+
+speak-up-hero:
+  file: heroes/speak-up-hero.jpg
+  focus: 40% 40%
+  alt:
+    de-DE: "Zwei Kolleginnen im vertrauten Gespräch im Büro."
+    en-GB: "Two colleagues talking in confidence in the office."
+    tr-TR: "İki iş arkadaşı ofiste içtenlikle konuşuyor."
+  credit:
+    provider: unsplash
+    photo: women-laughing-in-office-workspace-JUZlC3G4Y6c
+    author: "Mushvig Niftaliyev"
+    handle: mushvig95
+    downloaded: "2026-12-01"
+  demo: true
+
+product-platform:
+  file: products/product-platform.jpg
+  focus: 50% 45%
+  alt:
+    de-DE: "Eine Frau und ein Mann besprechen an ihren Schreibtischen eine Auswertung."
+    en-GB: "A woman and a man discuss a report at their desks."
+    tr-TR: "Bir kadın ve bir adam masalarında bir raporu konuşuyor."
+  credit:
+    provider: unsplash
+    photo: two-colleagues-discussing-work-at-their-desks-so2ol7Wv0D0
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+product-hrms:
+  file: products/product-hrms.jpg
+  focus: 40% 40%
+  alt:
+    de-DE: "Zwei Frauen im Personalgespräch an einem runden Tisch."
+    en-GB: "Two women in an HR conversation at a round table."
+    tr-TR: "İki kadın yuvarlak bir masada insan kaynakları görüşmesi yapıyor."
+  credit:
+    provider: unsplash
+    photo: two-women-sitting-on-chair-eF7HN40WbAQ
+    author: "Christina @ wocintechchat.com M"
+    handle: wocintechchat
+    downloaded: "2026-12-01"
+  demo: true
+
+product-crm:
+  file: products/product-crm.jpg
+  focus: 55% 40%
+  alt:
+    de-DE: "Ein Mann telefoniert lächelnd an seinem Laptop."
+    en-GB: "A man smiles as he takes a call at his laptop."
+    tr-TR: "Bir adam dizüstü bilgisayarının başında gülümseyerek telefonla konuşuyor."
+  credit:
+    provider: unsplash
+    photo: man-using-smartphone-on-chair-8YG31Xn4dSw
+    author: "bruce mars"
+    handle: brucemars
+    downloaded: "2026-12-01"
+  demo: true
+
+product-webshop:
+  file: products/product-webshop.jpg
+  focus: 55% 40%
+  alt:
+    de-DE: "Eine Frau prüft zwischen Versandkartons eine Bestellung auf dem Smartphone."
+    en-GB: "A woman checks an order on her phone, surrounded by parcels."
+    tr-TR: "Bir kadın kolilerin arasında telefonundan bir siparişi kontrol ediyor."
+  credit:
+    provider: unsplash
+    photo: woman-checking-package-with-phone-near-laptop-and-boxes-k63Or81F8-M
+    author: "Rifki Kurniawan"
+    handle: kurniawann
+    downloaded: "2026-12-01"
+  demo: true
+
+service-rollout:
+  file: services/service-rollout.jpg
+  focus: 60% 40%
+  alt:
+    de-DE: "Eine Frau ordnet Notizzettel an einer Glaswand."
+    en-GB: "A woman arranges sticky notes on a glass wall."
+    tr-TR: "Bir kadın cam duvardaki yapışkan notları düzenliyor."
+  credit:
+    provider: unsplash
+    photo: woman-analyzes-sticky-notes-on-glass-jfYazFxTqTQ
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+service-training:
+  file: services/service-training.jpg
+  focus: 45% 45%
+  alt:
+    de-DE: "Teilnehmende einer Schulung sitzen mit Laptops an einem Tisch."
+    en-GB: "Participants in a training session sit with laptops at a table."
+    tr-TR: "Bir eğitimin katılımcıları dizüstü bilgisayarlarıyla masada oturuyor."
+  credit:
+    provider: unsplash
+    photo: a-group-of-men-sitting-at-a-table-with-laptops-O5XSoGuKrXw
+    author: "Jeremy"
+    handle: jcqm
+    downloaded: "2026-12-01"
+  demo: true
+
+service-integration:
+  file: services/service-integration.jpg
+  focus: 45% 40%
+  alt:
+    de-DE: "Ein Team bespricht sich vor einem Bildschirm."
+    en-GB: "A team talks things over in front of a screen."
+    tr-TR: "Bir ekip bir ekranın önünde konuşuyor."
+  credit:
+    provider: unsplash
+    photo: team-collaborating-around-a-computer-in-an-office-UikYLDQj9_I
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+service-care:
+  file: services/service-care.jpg
+  focus: 70% 40%
+  alt:
+    de-DE: "Eine Frau mit Headset arbeitet lächelnd am Laptop."
+    en-GB: "A woman wearing a headset works at her laptop, smiling."
+    tr-TR: "Kulaklık takan bir kadın gülümseyerek dizüstü bilgisayarında çalışıyor."
+  credit:
+    provider: unsplash
+    photo: woman-typing-on-laptop-in-workspace-mNcK6DZIrNo
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+solution-ai:
+  file: solutions/solution-ai.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Eine Frau lächelt am Schreibtisch auf ihr Smartphone."
+    en-GB: "A woman at her desk smiles at her phone."
+    tr-TR: "Bir kadın masasında telefonuna bakıp gülümsüyor."
+  credit:
+    provider: unsplash
+    photo: young-woman-smiling-while-using-her-smartphone-at-desk-5RQnUp_-5OU
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+solution-leave:
+  file: solutions/solution-leave.jpg
+  focus: 65% 40%
+  alt:
+    de-DE: "Eine Frau packt in einem Hotelzimmer ihren Koffer."
+    en-GB: "A woman packs her suitcase in a hotel room."
+    tr-TR: "Bir kadın otel odasında bavulunu topluyor."
+  credit:
+    provider: unsplash
+    photo: woman-packing-yellow-dress-in-suitcase-U7o7YMd7i6M
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+solution-manufacturing:
+  file: solutions/solution-manufacturing.jpg
+  focus: 55% 45%
+  alt:
+    de-DE: "Eine Mitarbeiterin in Arbeitskleidung arbeitet lächelnd am Computer in einer Fabrikhalle."
+    en-GB: "A factory worker in overalls smiles as she works at a computer on the shop floor."
+    tr-TR: "İş kıyafetli bir çalışan fabrikada bilgisayar başında gülümsüyor."
+  credit:
+    provider: unsplash
+    photo: woman-works-at-computer-in-a-factory-z2Dp8G_yVWA
+    author: "EqualStock"
+    handle: equalstock
+    downloaded: "2026-12-01"
+  demo: true
+
+solution-retail:
+  file: solutions/solution-retail.jpg
+  focus: 65% 40%
+  alt:
+    de-DE: "Eine Frau prüft im Modegeschäft den Bestand auf einem Tablet."
+    en-GB: "A woman checks stock on a tablet in a clothing shop."
+    tr-TR: "Bir kadın giyim mağazasında tabletten stoku kontrol ediyor."
+  credit:
+    provider: unsplash
+    photo: woman-reviews-inventory-in-a-clothing-store-Pvaaeer8kws
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+story-nordlicht:
+  file: stories/story-nordlicht.jpg
+  focus: 60% 45%
+  alt:
+    de-DE: "Ein Mitarbeiter in Warnweste arbeitet in einer Lagerhalle."
+    en-GB: "A worker in a high-visibility vest at work in a warehouse."
+    tr-TR: "Reflektörlü yelek giyen bir çalışan depoda çalışıyor."
+  credit:
+    provider: unsplash
+    photo: man-working-on-glass-panel-36sT8qsdm7U
+    author: "Desmond Charles Mushi"
+    handle: akili_karoli
+    downloaded: "2026-12-01"
+  demo: true
+
+story-atlas:
+  file: stories/story-atlas.jpg
+  focus: 55% 50%
+  alt:
+    de-DE: "Hände messen ein Metallteil mit einem digitalen Messschieber."
+    en-GB: "Hands measure a metal part with a digital calliper."
+    tr-TR: "Eller dijital bir kumpasla metal bir parçayı ölçüyor."
+  credit:
+    provider: unsplash
+    photo: hands-using-a-digital-caliper-to-measure-metal-part-_luiFaaZU6k
+    author: "Hans Westbeek"
+    handle: hanswestbeek
+    downloaded: "2026-12-01"
+  demo: true
+
+story-brightwell:
+  file: stories/story-brightwell.jpg
+  focus: 40% 40%
+  alt:
+    de-DE: "Ein Team bespricht Zahlen an einem Bildschirm."
+    en-GB: "A team discusses figures on a screen."
+    tr-TR: "Bir ekip ekrandaki rakamları konuşuyor."
+  credit:
+    provider: unsplash
+    photo: diverse-team-collaborating-around-a-computer-screen-Y32qbykD69g
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+guide-ai-approval:
+  file: resources/guide-ai-approval.jpg
+  focus: 50% 35%
+  alt:
+    de-DE: "Eine Frau mit Brille denkt am Schreibtisch nach."
+    en-GB: "A woman in glasses thinks something over at her desk."
+    tr-TR: "Gözlüklü bir kadın masasında düşünüyor."
+  credit:
+    provider: unsplash
+    photo: woman-wearing-glasses-thinking-at-desk-VowOZkNUJ1k
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+guide-data:
+  file: resources/guide-data.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Rote Aktenordner stehen ordentlich in einem Regal."
+    en-GB: "Red lever-arch files stand neatly on a shelf."
+    tr-TR: "Kırmızı klasörler rafta düzgünce duruyor."
+  credit:
+    provider: unsplash
+    photo: red-file-folders-are-neatly-arranged-on-a-shelf-SiJt15u6Yw4
+    author: "Zulfugar Karimov"
+    handle: zulfugarkarimov
+    downloaded: "2026-12-01"
+  demo: true
+
+guide-headless:
+  file: resources/guide-headless.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Eine Frau arbeitet am Laptop, daneben liegt ihr Smartphone."
+    en-GB: "A woman works on a laptop, her phone beside it."
+    tr-TR: "Bir kadın dizüstü bilgisayarda çalışıyor, telefonu yanında duruyor."
+  credit:
+    provider: unsplash
+    photo: woman-sitting-and-using-macbook-air-and-apple-magic-mouse-eHL0KfDgQRs
+    author: "Marek Levák"
+    handle: designmesk
+    downloaded: "2026-12-01"
+  demo: true
+
+report-mittelstand:
+  file: resources/report-mittelstand.jpg
+  focus: 50% 55%
+  alt:
+    de-DE: "Eine Werkstatt mit Hobelbänken und Werkzeugen im Sonnenlicht."
+    en-GB: "A workshop with workbenches and tools in the sunlight."
+    tr-TR: "Güneş ışığında tezgâhları ve aletleriyle bir atölye."
+  credit:
+    provider: unsplash
+    photo: brown-wooden-table-with-white-printer-papers-v13x0qU4afA
+    author: "Adam Patterson"
+    handle: adampatterson
+    downloaded: "2026-12-01"
+  demo: true
+
+article-personnel-file:
+  file: resources/article-personnel-file.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Eine geöffnete Schublade eines Karteischranks voller Karteikarten."
+    en-GB: "An open filing-cabinet drawer full of index cards."
+    tr-TR: "Kartlarla dolu, açık bir dosya dolabı çekmecesi."
+  credit:
+    provider: unsplash
+    photo: file-cabinet-Q9y3LRuuxmg
+    author: "Maksym Kaharlytskyi"
+    handle: qwitka
+    downloaded: "2026-12-01"
+  demo: true
+
+event-webinar:
+  file: resources/event-webinar.jpg
+  focus: 50% 40%
+  alt:
+    de-DE: "Eine Frau mit Kopfhörern nimmt am Laptop an einem Online-Termin teil."
+    en-GB: "A woman in headphones joins an online session on her laptop."
+    tr-TR: "Kulaklık takan bir kadın dizüstü bilgisayarından çevrim içi bir oturuma katılıyor."
+  credit:
+    provider: unsplash
+    photo: woman-wearing-headphones-works-on-a-laptop-at-desk-RoGw9buwZBg
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+news-istanbul:
+  file: resources/news-istanbul.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Eine Fähre auf dem Bosporus vor der Altstadt von İstanbul."
+    en-GB: "A ferry on the Bosphorus in front of İstanbul's old town."
+    tr-TR: "İstanbul'un tarihi yarımadası önünde Boğaz'da bir vapur."
+  credit:
+    provider: unsplash
+    photo: ferry-crossing-bosphorus-in-istanbul-WA1u0scVLZU
+    author: "Engin Yapici"
+    handle: yapici
+    downloaded: "2026-12-01"
+  demo: true
+
+news-partners:
+  file: resources/news-partners.jpg
+  focus: 50% 45%
+  alt:
+    de-DE: "Eine Gruppe sitzt in einer lockeren Besprechung zusammen."
+    en-GB: "A group sits together in an informal meeting."
+    tr-TR: "Bir grup rahat bir toplantıda bir arada oturuyor."
+  credit:
+    provider: unsplash
+    photo: diverse-group-of-people-in-a-modern-office-meeting-YyJNda7nsPo
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+news-preview:
+  file: resources/news-preview.jpg
+  focus: 45% 40%
+  alt:
+    de-DE: "Eine Frau telefoniert lächelnd an ihrem Schreibtisch."
+    en-GB: "A woman smiles on a phone call at her desk."
+    tr-TR: "Bir kadın masasında gülümseyerek telefonla konuşuyor."
+  credit:
+    provider: unsplash
+    photo: woman-talking-on-phone-at-desk-with-laptop-lc4f-fDx6zE
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+news-security:
+  file: resources/news-security.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Ein heller Serverraum mit Reihen von Schränken."
+    en-GB: "A bright server room with rows of cabinets."
+    tr-TR: "Sıra sıra dolaplarla aydınlık bir sunucu odası."
+  credit:
+    provider: unsplash
+    photo: server-room-with-network-cabinets-aWslrFhs1w4
+    author: "Taylor Vick"
+    handle: tvick
+    downloaded: "2026-12-01"
+  demo: true
+
+job-backend:
+  file: jobs/job-backend.jpg
+  focus: 35% 40%
+  alt:
+    de-DE: "Ein Entwickler denkt am Schreibtisch über eine Lösung nach."
+    en-GB: "A developer thinks through a problem at his desk."
+    tr-TR: "Bir geliştirici masasında bir sorunu düşünüyor."
+  credit:
+    provider: unsplash
+    photo: man-with-long-hair-thinking-at-desk-with-laptop-e-TirFaT8rQ
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+job-customer-success:
+  file: jobs/job-customer-success.jpg
+  focus: 55% 45%
+  alt:
+    de-DE: "Eine Frau telefoniert lächelnd an ihrem Laptop."
+    en-GB: "A woman smiles on a phone call at her laptop."
+    tr-TR: "Bir kadın dizüstü bilgisayarının başında gülümseyerek telefonla konuşuyor."
+  credit:
+    provider: unsplash
+    photo: a-woman-talking-on-a-cell-phone-while-using-a-laptop-BXLy_lXu5j0
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+job-design:
+  file: jobs/job-design.jpg
+  focus: 50% 50%
+  alt:
+    de-DE: "Hände skizzieren Bildschirmentwürfe auf Papier, ringsum Notizzettel."
+    en-GB: "Hands sketch screen layouts on paper among sticky notes."
+    tr-TR: "Eller yapışkan notların arasında kâğıda ekran taslakları çiziyor."
+  credit:
+    provider: unsplash
+    photo: person-writing-on-printing-paper-wusOJ-2uY6w
+    author: "Amélie Mourichon"
+    handle: amayli
+    downloaded: "2026-12-01"
+  demo: true
+
+job-frontend:
+  file: jobs/job-frontend.jpg
+  focus: 55% 45%
+  alt:
+    de-DE: "Ein Team freut sich im Büro über ein gelungenes Ergebnis am Laptop."
+    en-GB: "A team in a colourful office celebrates a result at a laptop."
+    tr-TR: "Renkli bir ofiste bir ekip dizüstü bilgisayardaki bir sonuca seviniyor."
+  credit:
+    provider: unsplash
+    photo: people-in-colorful-office-workspace-MGsC1rK4MDg
+    author: "Vitaly Gariev"
+    handle: silverkblack
+    downloaded: "2026-12-01"
+  demo: true
+
+office-berlin:
+  file: offices/office-berlin.jpg
+  focus: 55% 55%
+  alt:
+    de-DE: "Ein modernes Bürogebäude am Flussufer."
+    en-GB: "A modern office building on a riverbank."
+    tr-TR: "Nehir kıyısında modern bir ofis binası."
+  credit:
+    provider: unsplash
+    photo: a-tall-building-in-a-city-1-WV_UYjjIU
+    author: "Christian Ladewig"
+    handle: dozy_de
+    downloaded: "2026-12-01"
+  demo: true
+
+office-istanbul:
+  file: offices/office-istanbul.jpg
+  focus: 25% 50%
+  alt:
+    de-DE: "Der Galataturm über den Dächern von İstanbul."
+    en-GB: "The Galata Tower above the rooftops of İstanbul."
+    tr-TR: "İstanbul'un çatıları üzerinde Galata Kulesi."
+  credit:
+    provider: unsplash
+    photo: galata-tower-cityscape-in-istanbul-0n0AHB1fgTQ
+    author: "Anna Berdnik"
+    handle: aberdni
+    downloaded: "2026-12-01"
+  demo: true
+
+office-london:
+  file: offices/office-london.jpg
+  focus: 45% 55%
+  alt:
+    de-DE: "Sessel vor einer Fensterfront mit Blick über die Stadt."
+    en-GB: "Armchairs by a wall of windows overlooking the city."
+    tr-TR: "Şehre bakan geniş pencerelerin önünde koltuklar."
+  credit:
+    provider: unsplash
+    photo: orange-fabric-padded-armchair-with-black-metal-base-near-round-clear-glass-top-table-and-gray-sofa-skLqGtLrYKc
+    author: "Alexander Pemberton"
+    handle: socios
+    downloaded: "2026-12-01"
+  demo: true
+
+portrait-brandt:
+  file: people/portrait-brandt.jpg
+  focus: 50% 15%
+  alt:
+    de-DE: "Porträt einer Frau im blauen Kleid vor grauem Hintergrund."
+    en-GB: "Portrait of a woman in a blue dress against a grey background."
+    tr-TR: "Mavi elbiseli bir kadının portresi."
+  credit:
+    provider: unsplash
+    photo: a-woman-in-a-blue-dress-ODrd-02Q6JI
+    author: "Tony Luginsland"
+    handle: tonyluginsland
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-kaya:
+  file: people/portrait-kaya.jpg
+  focus: 50% 30%
+  alt:
+    de-DE: "Porträt eines jungen Mannes mit Brille in einem Büro."
+    en-GB: "Portrait of a young man in glasses in an office."
+    tr-TR: "Ofiste gözlüklü genç bir adamın portresi."
+  credit:
+    provider: unsplash
+    photo: young-man-in-glasses-wearing-a-black-shirt-indoors-BjnXKceifJA
+    author: "Vincenzo De Simone"
+    handle: foffoxx
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-wren:
+  file: people/portrait-wren.jpg
+  focus: 50% 18%
+  alt:
+    de-DE: "Porträt einer lächelnden Frau vor einer warmtonigen Wand."
+    en-GB: "Portrait of a smiling woman against a warm-toned wall."
+    tr-TR: "Gülümseyen bir kadının portresi."
+  credit:
+    provider: unsplash
+    photo: a-smiling-woman-poses-in-front-of-a-wall-xSEFkIAopxA
+    author: "Brooke Balentine"
+    handle: brookebalentine
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-aksoy:
+  file: people/portrait-aksoy.jpg
+  focus: 50% 20%
+  alt:
+    de-DE: "Porträt eines lächelnden Mannes im blauen Hemd."
+    en-GB: "Portrait of a smiling man in a blue shirt."
+    tr-TR: "Mavi gömlekli, gülümseyen bir adamın portresi."
+  credit:
+    provider: unsplash
+    photo: a-man-in-a-blue-shirt-smiling-at-the-camera-zNxOw2JFNKs
+    author: "Danny Postma"
+    handle: dannypostma
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-feld:
+  file: people/portrait-feld.jpg
+  focus: 50% 30%
+  alt:
+    de-DE: "Porträt eines älteren Mannes mit Brille und Hosenträgern."
+    en-GB: "Portrait of an older man with glasses and braces."
+    tr-TR: "Gözlüklü ve askılı, yaşlı bir adamın portresi."
+  credit:
+    provider: unsplash
+    photo: elderly-man-with-glasses-and-suspenders-smiles-qCqJC380gLw
+    author: "Beatriz Cattel"
+    handle: bicattel
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-demir:
+  file: people/portrait-demir.jpg
+  focus: 50% 20%
+  alt:
+    de-DE: "Porträt einer lächelnden Frau mit langen dunklen Haaren."
+    en-GB: "Portrait of a smiling woman with long dark hair."
+    tr-TR: "Uzun koyu saçlı, gülümseyen bir kadının portresi."
+  credit:
+    provider: unsplash
+    photo: a-smiling-woman-poses-for-a-portrait-cdZcNIca4w0
+    author: "Brooke Balentine"
+    handle: brookebalentine
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-hartmann:
+  file: people/portrait-hartmann.jpg
+  focus: 50% 22%
+  alt:
+    de-DE: "Porträt einer lächelnden Frau in einem Büro."
+    en-GB: "Portrait of a smiling woman in an office."
+    tr-TR: "Ofiste gülümseyen bir kadının portresi."
+  credit:
+    provider: unsplash
+    photo: woman-on-focus-photography-SJvDxw0azqw
+    author: "Christina @ wocintechchat.com M"
+    handle: wocintechchat
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-ashdown:
+  file: people/portrait-ashdown.jpg
+  focus: 50% 22%
+  alt:
+    de-DE: "Porträt einer Frau mit Brille im blauen Kleid."
+    en-GB: "Portrait of a woman in glasses and a blue dress."
+    tr-TR: "Gözlüklü, mavi elbiseli bir kadının portresi."
+  credit:
+    provider: unsplash
+    photo: smiling-woman-sitting-on-black-chair-kXmKqYOGA4Y
+    author: "Christina @ wocintechchat.com M"
+    handle: wocintechchat
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true
+
+portrait-yildiz:
+  file: people/portrait-yildiz.jpg
+  focus: 50% 30%
+  alt:
+    de-DE: "Porträt eines lachenden Mannes mit Schiebermütze und Brille."
+    en-GB: "Portrait of a laughing man in a flat cap and glasses."
+    tr-TR: "Kasketli ve gözlüklü, gülen bir adamın portresi."
+  credit:
+    provider: unsplash
+    photo: man-in-white-button-up-shirt-wearing-gray-knit-cap-6R00V1LgbpI
+    author: "MD Duran"
+    handle: mdesign85
+    downloaded: "2026-12-01"
+  portrait: true
+  demo: true

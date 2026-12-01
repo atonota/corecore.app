@@ -3,7 +3,7 @@
 import Base from '../layouts/Base.astro';
 import Section from '../components/Section.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import HeroArt from '../components/HeroArt.astro';
+import Photo from '../components/Photo.astro';
 import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
 import { FOOTER } from '../data/registry.mjs';
@@ -128,24 +128,40 @@ const nextTint = () => tintIndex++ % 2 === 1;
               )}
             </ul>
           </div>
-          <HeroArt />
+          {record.image && (
+            <div class="hero-media">
+              <Photo id={record.image} locale={locale} variant="hero" priority />
+            </div>
+          )}
         </div>
       </section>
     ) : (
-      <section class:list={['page-head', (listingType || isDetail) && 'page-head--joined']} data-demo={record.demo ? '' : undefined}>
+      <section
+        class:list={['page-head', (listingType || isDetail) && 'page-head--joined', record.image && 'page-head--media']}
+        data-demo={record.demo ? '' : undefined}
+      >
         <div class="wrap">
           <Breadcrumbs trail={model.trail(route)} locale={locale} />
-          {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-          <h1>{fill(tr.title)}</h1>
-          <div class="lead-block">
-            <p class="lead">{fill(tr.summary)}</p>
-            {listingType && tr.body && <div class="lead-rich" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />}
-            {(record.stage || record.date || tr.location) && (
-              <p class="notice-row">
-                {record.stage && <Status kind={record.stage} locale={locale} />}
-                {record.date && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
-                {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
-              </p>
+          <div class="page-head-body">
+            <div class="page-head-text">
+              {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+              <h1>{fill(tr.title)}</h1>
+              <div class="lead-block">
+                <p class="lead">{fill(tr.summary)}</p>
+                {listingType && tr.body && <div class="lead-rich" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />}
+                {(record.stage || record.date || tr.location) && (
+                  <p class="notice-row">
+                    {record.stage && <Status kind={record.stage} locale={locale} />}
+                    {record.date && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
+                    {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
+                  </p>
+                )}
+              </div>
+            </div>
+            {record.image && (
+              <div class="page-head-media">
+                <Photo id={record.image} locale={locale} variant="head" priority />
+              </div>
             )}
           </div>
         </div>
