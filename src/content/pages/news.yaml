@@ -30,7 +30,7 @@ translations:
         intro: Das Wichtigste auf einen Blick, für alle, die schnell einen belastbaren Absatz brauchen.
         items:
           - title: Was wir bauen
-            text: "{{PRODUCT_NAME}} ist ein SaaS-SDK auf Basis von Frappe und ERPNext: ein offenes Fundament für Unternehmensanwendungen. Das Produkt ist in Entwicklung."
+            text: "{{PRODUCT_NAME}} ist ein SaaS-SDK auf Basis eines offenen Anwendungs-Frameworks und eines ERP-Systems: ein offenes Fundament für Unternehmensanwendungen. Das Produkt ist in Entwicklung."
           - title: Standorte
             text: Berlin, Istanbul und London, dazu ein Team, das über drei Zeitzonen verteilt arbeitet.
           - title: Finanzierung
@@ -75,7 +75,7 @@ translations:
         intro: The essentials at a glance, for anyone who needs a reliable paragraph in a hurry.
         items:
           - title: What we build
-            text: "{{PRODUCT_NAME}} is a SaaS SDK built on Frappe and ERPNext: an open foundation for business applications. The product is in development."
+            text: "{{PRODUCT_NAME}} is a SaaS SDK built on an open application framework and an ERP system: an open foundation for business applications. The product is in development."
           - title: Locations
             text: Berlin, İstanbul and London, plus a team spread across three time zones.
           - title: Funding
@@ -120,7 +120,7 @@ translations:
         intro: Hızla güvenilir bir paragrafa ihtiyaç duyanlar için en önemli bilgiler tek bakışta.
         items:
           - title: Ne geliştiriyoruz?
-            text: "{{PRODUCT_NAME}}, Frappe ve ERPNext üzerine kurulu bir SaaS SDK. İşletme uygulamaları için açık bir temel. Ürün geliştirme aşamasında."
+            text: "{{PRODUCT_NAME}}, açık kaynaklı bir uygulama çatısı ve ERP sistemi üzerine kurulu bir SaaS SDK. İşletme uygulamaları için açık bir temel. Ürün geliştirme aşamasında."
           - title: Ofisler
             text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılarak çalışıyor.
           - title: Yatırım

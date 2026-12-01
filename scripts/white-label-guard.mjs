@@ -1,0 +1,113 @@
+// White-label guard (owner's order, 1 December 2026): no name of the software, vendors or hosts the products are
+// built or run on may reach the site. The names are not stored here. scripts/white-label-hashes.json holds only
+// SHA-256 hashes of the lowercase terms, grouped by family, and the term lengths needed for the substring check.
+//
+// Usage:
+//   node scripts/white-label-guard.mjs                 scan dist, dist-pseudo, public and the src copy and code
+//   node scripts/white-label-guard.mjs <dir|file>...   scan the given paths
+//   node scripts/white-label-guard.mjs --hash <term>   print the hash line for a new term (keep the term itself out of the repo)
+//
+// A hit prints the family, the file and the matching word, and the script exits with code 1.
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { basename, extname, join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
+const DATA = JSON.parse(readFileSync(join(ROOT, 'scripts/white-label-hashes.json'), 'utf8'));
+
+export const sha = (s) => createHash('sha256').update(s).digest('hex');
+
+const FAMILY = new Map();
+for (const [family, hashes] of Object.entries(DATA.families)) for (const h of hashes) FAMILY.set(h, family);
+const LENGTHS = [...new Set(DATA.substringLengths)].sort((a, b) => a - b);
+
+// Crawler user-agent names stay in robots.txt and ai.txt: they block crawlers and say nothing about the stack.
+// src/data/crawlers.mjs is the list both files are built from. Only the AI family is skipped there.
+const CRAWLER_FILES = new Set(['robots.txt', 'ai.txt', 'crawlers.mjs']);
+const CRAWLER_FAMILY = 'F6-ai';
+
+const TEXT = new Set(['.html', '.htm', '.txt', '.xml', '.json', '.webmanifest', '.js', '.mjs', '.css', '.svg', '.md', '.yaml', '.yml', '.astro', '.ts', '.map']);
+
+/** Words of a text: camelCase and acronyms split, lowercased; compounds with - _ . kept as well. */
+function words(text) {
+  const spaced = text.replace(/([a-z0-9])([A-Z])/g, '$1 $2').replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2');
+  const out = new Set();
+  for (const w of spaced.toLowerCase().split(/[^a-z0-9]+/)) if (w) out.add(w);
+  for (const w of text.toLowerCase().split(/[^a-z0-9]+/)) if (w) out.add(w);
+  for (const w of text.toLowerCase().split(/[^a-z0-9_.-]+/)) {
+    const c = w.replace(/^[._-]+|[._-]+$/g, '');
+    if (c && /[._-]/.test(c)) out.add(c);
+  }
+  return out;
+}
+
+/** Families found in a text, with the word that matched. */
+export function findBanned(text, { skipFamily } = {}) {
+  const hits = [];
+  for (const w of words(text)) {
+    const whole = FAMILY.get(sha(w));
+    if (whole && whole !== skipFamily) {
+      hits.push({ family: whole, word: w });
+      continue;
+    }
+    // Substring check for names glued into a longer word (a folder or repository name, for example).
+    // Long tokens are skipped: they are hashes and encoded data, where a short match would be chance.
+    if (w.length > 40) continue;
+    search: for (const n of LENGTHS) {
+      if (n >= w.length) break;
+      for (let i = 0; i + n <= w.length; i++) {
+        const f = FAMILY.get(sha(w.slice(i, i + n)));
+        if (f && f !== skipFamily && DATA.substringFamilies.includes(f)) {
+          hits.push({ family: f, word: w });
+          break search;
+        }
+      }
+    }
+  }
+  return hits;
+}
+
+function* files(path) {
+  const s = statSync(path);
+  if (s.isFile()) {
+    yield path;
+    return;
+  }
+  for (const name of readdirSync(path)) {
+    if (name === 'node_modules' || name.startsWith('.')) continue;
+    yield* files(join(path, name));
+  }
+}
+
+export function scan(paths) {
+  const hits = [];
+  for (const p of paths) {
+    if (!existsSync(p)) continue;
+    for (const f of files(p)) {
+      const rel = relative(ROOT, f);
+      const skipFamily = CRAWLER_FILES.has(basename(f)) ? CRAWLER_FAMILY : undefined;
+      for (const h of findBanned(rel)) hits.push({ ...h, file: rel, where: 'path' });
+      if (!TEXT.has(extname(f).toLowerCase())) continue;
+      for (const h of findBanned(readFileSync(f, 'utf8'), { skipFamily })) hits.push({ ...h, file: rel, where: 'text' });
+    }
+  }
+  return hits;
+}
+
+const DEFAULT_PATHS = ['dist', 'dist-pseudo', 'public', 'src', 'astro.config.mjs'].map((p) => join(ROOT, p));
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const args = process.argv.slice(2);
+  if (args[0] === '--hash') {
+    for (const term of args.slice(1)) console.log(sha(term.toLowerCase()));
+    process.exit(0);
+  }
+  const hits = scan(args.length ? args : DEFAULT_PATHS);
+  if (hits.length) {
+    for (const h of hits) console.error(`white-label: ${h.family} in ${h.file} (${h.where}): "${h.word}"`);
+    console.error(`white-label: ${hits.length} banned name(s) found. Use a category word instead (BEYAZ-ETIKET rules).`);
+    process.exit(1);
+  }
+  console.log('white-label: no banned names found');
+}

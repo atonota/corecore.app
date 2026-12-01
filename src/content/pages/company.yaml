@@ -59,12 +59,12 @@ translations:
         heading: Worauf {{PRODUCT_NAME}} aufbaut
         intro: "{{PRODUCT_NAME}} steht auf den Schultern bewährter Open-Source-Software."
         items:
-          - title: Frappe und ERPNext
+          - title: Anwendungs-Framework und ERP
             icon: layers
-            text: Frappe ist ein offenes Framework für Anwendungen. ERPNext ist eine Unternehmenssoftware, die auf Frappe aufbaut. {{PRODUCT_NAME}} nutzt Version 16 von beiden.
-          - title: Press
+            text: Ein offenes Anwendungs-Framework und ein offenes ERP-System bilden die Grundlage. {{PRODUCT_NAME}} baut auf beiden auf.
+          - title: Mandanten- und Instanzverwaltung
             icon: server
-            text: Press verwaltet Firmenumgebungen, Tarife und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
+            text: Ein eigener Baustein verwaltet Firmenumgebungen, Tarife und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
           - title: Ein eigenes Panel
             icon: panel
             text: Das Panel ist eine eigenständige Webanwendung. Es spricht mit dem Server ausschließlich über die API, die Schnittstelle zwischen zwei Programmen. Listen und Formulare baut es aus der Beschreibung der Daten selbst auf.
@@ -90,9 +90,9 @@ translations:
           - title: "{{PRODUCT_NAME}}"
             text: Das Fundament für Unternehmensanwendungen. Die Anmeldung bezieht es von {{IDENTITY_NAME}}.
           - title: "{{IDENTITY_NAME}}"
-            text: Das Identitätsprodukt des Projekts. Es basiert auf Keycloak, einem offenen Identitätsserver.
+            text: Das Identitätsprodukt des Projekts. Es baut auf einer offenen Identitäts- und Zugriffsverwaltung auf.
           - title: Die Verbindung
-            text: Der Frappe-Teil von {{IDENTITY_NAME}} wird mit {{PRODUCT_NAME}} gebaut. So stützen sich die beiden Produkte gegenseitig, wie zwei Hälften eines Bogens.
+            text: Die Anwendungsschicht von {{IDENTITY_NAME}} wird mit {{PRODUCT_NAME}} gebaut. So stützen sich die beiden Produkte gegenseitig, wie zwei Hälften eines Bogens.
           - title: Austauschbare Anmeldung
             text: "{{PRODUCT_NAME}} nutzt standardmäßig {{IDENTITY_NAME}}. Weil die Anmeldung über den offenen Standard OIDC läuft, lässt sich der Anbieter austauschen."
         links:
@@ -116,16 +116,11 @@ translations:
       - id: lizenzen
         layout: table
         heading: Open Source und Lizenzen
-        intro: Unser eigener Code steht unter der MIT-Lizenz. Die Software, auf der er aufbaut, behält ihre eigenen Lizenzen.
+        intro: Unser eigener Code steht unter der MIT-Lizenz. Er baut auf Open-Source-Bausteinen auf, die ihre eigenen Lizenzen behalten. Die vollständige Liste der Bausteine erhalten Sie auf Anfrage.
         columns: [Software, Lizenz]
         rows:
           - ["{{PRODUCT_NAME}} (eigener Code)", MIT]
           - ["{{FIRST_APP_NAME}}", GPL-3.0]
-          - [Frappe, MIT]
-          - [ERPNext, GPL-3.0]
-          - [Frappe HRMS, GPL-3.0]
-          - [Press, AGPL-3.0]
-          - [Keycloak, Apache-2.0]
         links:
           - label: Quellcode von {{PRODUCT_NAME}} ansehen
             href: "{{BACKEND_REPO_URL}}"
@@ -220,7 +215,7 @@ translations:
             text: Beginnt nach P1 und P2.
         links:
           - label: Zur vollständigen Roadmap
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}de/ressourcen/fahrplan"
   en-GB:
     status: published
     title: An open foundation for business software
@@ -277,12 +272,12 @@ translations:
         heading: What it is built on
         intro: "{{PRODUCT_NAME}} stands on the shoulders of proven open-source software."
         items:
-          - title: Frappe and ERPNext
+          - title: Application framework and ERP
             icon: layers
-            text: Frappe is an open framework for applications. ERPNext is business software built on Frappe. {{PRODUCT_NAME}} uses version 16 of both.
-          - title: Press
+            text: An open application framework and an open ERP system form the base. {{PRODUCT_NAME}} builds on both.
+          - title: Tenant and site management
             icon: server
-            text: Press manages company sites, plans and invoices. Each company gets its own site with its own database.
+            text: A dedicated component manages company sites, plans and invoices. Each company gets its own site with its own database.
           - title: A separate panel
             icon: panel
             text: The panel is a web application in its own right. It talks to the server only through the API, the interface between two programs. It builds its lists and forms from the description of the data itself.
@@ -308,9 +303,9 @@ translations:
           - title: "{{PRODUCT_NAME}}"
             text: The foundation for company applications. It takes its sign-in from {{IDENTITY_NAME}}.
           - title: "{{IDENTITY_NAME}}"
-            text: The project's identity product. It is based on Keycloak, an open identity server.
+            text: The project's identity product. It is based on an open identity and access management (IAM) system.
           - title: The link
-            text: The Frappe part of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}. The two products hold each other up, like the two halves of an arch.
+            text: The application layer of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}. The two products hold each other up, like the two halves of an arch.
           - title: Replaceable sign-in
             text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in follows the open OIDC standard, the provider can be replaced."
         links:
@@ -334,16 +329,11 @@ translations:
       - id: lizenzen
         layout: table
         heading: Open source and licences
-        intro: Our own code is released under the MIT licence. The software it builds on keeps its own licences.
+        intro: Our own code is released under the MIT licence. It builds on open-source components that keep their own licences. The full list of components is available on request.
         columns: [Software, Licence]
         rows:
           - ["{{PRODUCT_NAME}} (own code)", MIT]
           - ["{{FIRST_APP_NAME}}", GPL-3.0]
-          - [Frappe, MIT]
-          - [ERPNext, GPL-3.0]
-          - [Frappe HRMS, GPL-3.0]
-          - [Press, AGPL-3.0]
-          - [Keycloak, Apache-2.0]
         links:
           - label: "{{PRODUCT_NAME}} code"
             href: "{{BACKEND_REPO_URL}}"
@@ -438,7 +428,7 @@ translations:
             text: Starts after P1 and P2.
         links:
           - label: See the full roadmap
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}en-gb/resources/roadmap"
   tr-TR:
     status: published
     title: İşletme yazılımları için açık bir temel
@@ -495,12 +485,12 @@ translations:
         heading: Neyin üzerine kurulu?
         intro: "{{PRODUCT_NAME}} platformu, kendini kanıtlamış açık kaynak yazılımların omuzlarında yükseliyor."
         items:
-          - title: Frappe ve ERPNext
+          - title: Uygulama çatısı ve ERP
             icon: layers
-            text: Frappe, uygulama geliştirmek için açık kaynak bir çatıdır. ERPNext ise Frappe üzerinde yükselen bir işletme yazılımıdır. {{PRODUCT_NAME}} platformu ikisinin de 16. sürümünü kullanır.
-          - title: Press
+            text: Temeli açık kaynaklı bir uygulama çatısı ve açık kaynaklı bir ERP sistemi oluşturur. {{PRODUCT_NAME}} platformu ikisinin üzerine kurulur.
+          - title: Kiracı ve site yönetimi
             icon: server
-            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veri tabanıyla birlikte ayrı bir site açar.
+            text: Ayrı bir yapı taşı şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veri tabanıyla birlikte ayrı bir site açar.
           - title: Ayrı bir panel
             icon: panel
             text: Panel, başlı başına bir web uygulamasıdır. Sunucuyla yalnız API üzerinden, yani iki yazılımın birbiriyle konuştuğu arayüzden haberleşir. Listeleri ve formları verinin kendi tanımından yola çıkarak kendisi kurar.
@@ -526,9 +516,9 @@ translations:
           - title: "{{PRODUCT_NAME}}"
             text: Şirket uygulamalarının temelidir. Giriş hizmetini {{IDENTITY_NAME}} ürününden alır.
           - title: "{{IDENTITY_NAME}}"
-            text: Projenin kimlik ürünüdür. Açık kaynak bir kimlik sunucusu olan Keycloak'a dayanır.
+            text: Projenin kimlik ürünüdür. Açık kaynaklı bir kimlik ve erişim yönetimi sistemine dayanır.
           - title: Bağlantı
-            text: "{{IDENTITY_NAME}} ürününün Frappe tarafı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır."
+            text: "{{IDENTITY_NAME}} ürününün uygulama katmanı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır."
           - title: Değiştirilebilir giriş
             text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} ürününü kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
         links:
@@ -552,16 +542,11 @@ translations:
       - id: lizenzen
         layout: table
         heading: Açık kaynak ve lisanslar
-        intro: Kendi kodumuz MIT lisansıyla yayımlanır. Üzerine kurulduğumuz yazılımlar ise kendi lisanslarını korur.
+        intro: Kendi kodumuz MIT lisansıyla yayımlanır. Kodumuz, kendi lisanslarını koruyan açık kaynaklı yapı taşları üzerine kurulur. Yapı taşlarının tam listesini istek üzerine paylaşırız.
         columns: [Yazılım, Lisans]
         rows:
           - ["{{PRODUCT_NAME}} (kendi kodumuz)", MIT]
           - ["{{FIRST_APP_NAME}}", GPL-3.0]
-          - [Frappe, MIT]
-          - [ERPNext, GPL-3.0]
-          - [Frappe HRMS, GPL-3.0]
-          - [Press, AGPL-3.0]
-          - [Keycloak, Apache-2.0]
         links:
           - label: "{{PRODUCT_NAME}} kodu"
             href: "{{BACKEND_REPO_URL}}"
@@ -656,4 +641,4 @@ translations:
             text: P1 ve P2'den sonra başlar.
         links:
           - label: Yol haritasının tamamını gör
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi"

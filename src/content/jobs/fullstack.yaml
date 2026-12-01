@@ -22,7 +22,7 @@ translations:
 
       ### Was Sie mitbringen
       - Zwei bis vier Jahre Erfahrung mit Python sowie mit React und TypeScript
-      - Erfahrung mit Frappe ist ein starkes Plus, aber keine Voraussetzung
+      - Erfahrung mit Python-Anwendungs-Frameworks für ERP-Systeme ist ein starkes Plus, aber keine Voraussetzung
       - Gutes Deutsch oder Englisch, Türkischkenntnisse sind willkommen
     sections:
       - id: "bewerbung"
@@ -45,7 +45,7 @@ translations:
 
       ### What you bring
       - Two to four years' experience with Python, React and TypeScript
-      - Experience with Frappe is a strong plus, though not a requirement
+      - Experience with Python application frameworks for ERP systems is a strong plus, though not a requirement
       - Good German or English; Turkish is an advantage
     sections:
       - id: "bewerbung"
@@ -68,7 +68,7 @@ translations:
 
       ### Aradığımız nitelikler
       - Python, React ve TypeScript ile iki ila dört yıllık deneyim
-      - Frappe deneyimi güçlü bir artıdır ama şart değildir
+      - Python tabanlı ERP uygulama çatılarıyla deneyim güçlü bir artıdır ama şart değildir
       - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
     sections:
       - id: "bewerbung"

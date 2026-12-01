@@ -16,10 +16,10 @@ translations:
     title: "{{INVESTOR_NAME}} beteiligt sich an {{PRODUCT_NAME}} und {{IDENTITY_NAME}}"
     summary: "Die Holding {{INVESTOR_NAME}} investiert in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Das Kapital stärkt Produkt, Team und den Weg in drei Märkte."
     body: |
-      Berlin, 25. November 2026. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) beteiligt sich an {{PRODUCT_NAME}}, dem SaaS-SDK und der Geschäftsplattform, und zugleich an {{IDENTITY_NAME}}, dem Anmeldeprodukt auf Basis von Keycloak. Die Finanzierungsrunde umfasst 8,5 Mio. €. Das Gründungsteam behält die Mehrheit.
+      Berlin, 25. November 2026. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) beteiligt sich an {{PRODUCT_NAME}}, dem SaaS-SDK und der Geschäftsplattform, und zugleich an {{IDENTITY_NAME}}, dem Anmeldeprodukt des Projekts. Die Finanzierungsrunde umfasst 8,5 Mio. €. Das Gründungsteam behält die Mehrheit.
 
       ### Ausgangslage
-      Unternehmenssoftware ist für viele Betriebe ein Haus, dessen Schlüssel jemand anderes verwahrt. Die Daten liegen irgendwo, die Regeln stehen im Kleingedruckten, und wer den Anbieter wechseln will, zieht mit leeren Händen aus. {{PRODUCT_NAME}} setzt dagegen auf offenen Code unter MIT-Lizenz, öffentliche Entscheidungen und ein Fundament aus Frappe und ERPNext. Die Anmeldung kommt von {{IDENTITY_NAME}}, dessen Frappe-Teil wiederum mit {{PRODUCT_NAME}} gebaut wird. Zwei Produkte, die einander tragen wie die Hälften eines Bogens. Genau deshalb investiert {{INVESTOR_NAME}} in beide.
+      Unternehmenssoftware ist für viele Betriebe ein Haus, dessen Schlüssel jemand anderes verwahrt. Die Daten liegen irgendwo, die Regeln stehen im Kleingedruckten, und wer den Anbieter wechseln will, zieht mit leeren Händen aus. {{PRODUCT_NAME}} setzt dagegen auf offenen Code unter MIT-Lizenz, öffentliche Entscheidungen und ein Fundament aus einem offenen Anwendungs-Framework und einem offenen ERP-System. Die Anmeldung kommt von {{IDENTITY_NAME}}, dessen Anwendungsschicht wiederum mit {{PRODUCT_NAME}} gebaut wird. Zwei Produkte, die einander tragen wie die Hälften eines Bogens. Genau deshalb investiert {{INVESTOR_NAME}} in beide.
 
       ### Wohin das Kapital fließt
       - **Produkt (45 %):** Plattformkern, Panel, die Freigabe von KI-Vorschlägen und die erste Anwendung {{FIRST_APP_NAME}}. Die Reihenfolge bestimmen die Abhängigkeiten der Roadmap.
@@ -42,10 +42,10 @@ translations:
     title: "{{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}"
     summary: "The holding company {{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. The capital strengthens the product, the team and the move into three markets."
     body: |
-      Berlin, 25 November 2026. The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is investing in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based sign-in product. The funding round totals €8.5m. The founding team keeps its majority.
+      Berlin, 25 November 2026. The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is investing in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the project's sign-in product. The funding round totals €8.5m. The founding team keeps its majority.
 
       ### Where things stood
-      For many firms, business software is a house whose keys someone else keeps. The data sits somewhere out of sight, the rules hide in the small print, and anyone who wants to change supplier leaves empty-handed. {{PRODUCT_NAME}} takes the opposite course: open code under the MIT licence, decisions made in public and a foundation of Frappe and ERPNext. Sign-in comes from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Two products that carry each other like the halves of an arch. That is exactly why {{INVESTOR_NAME}} is investing in both.
+      For many firms, business software is a house whose keys someone else keeps. The data sits somewhere out of sight, the rules hide in the small print, and anyone who wants to change supplier leaves empty-handed. {{PRODUCT_NAME}} takes the opposite course: open code under the MIT licence, decisions made in public and a foundation of an open application framework and an open ERP system. Sign-in comes from {{IDENTITY_NAME}}, whose application layer is in turn built with {{PRODUCT_NAME}}. Two products that carry each other like the halves of an arch. That is exactly why {{INVESTOR_NAME}} is investing in both.
 
       ### Where the capital goes
       - **Product (45%):** the platform core, the panel, the approval of AI proposals and the first application, {{FIRST_APP_NAME}}. The order is set by the dependencies in the roadmap.
@@ -68,10 +68,10 @@ translations:
     title: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu"
     summary: "{{INVESTOR_NAME}} holdingi {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine yatırım yaptı. Sermaye ürünü, ekibi ve üç pazara açılan yolu güçlendiriyor."
     body: |
-      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu {{PRODUCT_NAME}} şirketine ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon avro. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
+      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu {{PRODUCT_NAME}} şirketine ortak oldu. Holding aynı turda giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon avro. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
 
       ### Başlangıç noktası
-      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde tutulur, kurallar küçük puntolu satırlarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
+      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde tutulur, kurallar küçük puntolu satırlarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve açık kaynaklı bir uygulama çatısı ile ERP sistemi üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün uygulama katmanı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
 
       ### Sermaye nereye akıyor?
       - **Ürün (%45):** Platform çekirdeği, panel, AI önerilerinin onayı ve ilk uygulama {{FIRST_APP_NAME}}. Sırayı yol haritasındaki bağımlılıklar belirliyor.

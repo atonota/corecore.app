@@ -45,10 +45,8 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
-        intro: Anforderungen, Entscheidungen und Roadmap sind auf der Projektseite öffentlich einsehbar. Wie die Bausteine technisch ineinandergreifen, erklärt die Website für Entwickler.
+        intro: Wie die Bausteine technisch ineinandergreifen und in welcher Reihenfolge sie entstehen, erklärt die Website für Entwickler. Weitere Projektunterlagen erhalten Sie auf Anfrage.
         links:
-          - label: Zur Projektdokumentation
-            href: "{{GUIDELINE_URL}}"
           - label: Zur Website für Entwickler
             href: "{{DEV_SITE_URL}}"
   en-GB:
@@ -93,10 +91,8 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technical documentation
-        intro: Requirements, decisions and the roadmap are open to everyone on the public project site. How the building blocks fit together technically is explained on the developer site.
+        intro: The developer site explains how the building blocks fit together technically and in which order they are built. Further project documents are available on request.
         links:
-          - label: Open the project documentation
-            href: "{{GUIDELINE_URL}}"
           - label: Go to the developer site
             href: "{{DEV_SITE_URL}}"
   tr-TR:
@@ -141,9 +137,7 @@ translations:
       - id: dokumentation
         layout: links
         heading: Teknik belgeler
-        intro: Gereksinimler, kararlar ve yol haritası projenin herkese açık sitesinde gözler önünde duruyor. Yapı taşlarının teknik olarak birbirine nasıl kenetlendiğini ise geliştirici sitesi anlatıyor.
+        intro: Yapı taşlarının teknik olarak birbirine nasıl bağlandığını ve hangi sırayla geliştirildiğini geliştirici sitesi anlatır. Diğer proje belgelerini istek üzerine paylaşırız.
         links:
-          - label: Proje belgelerini aç
-            href: "{{GUIDELINE_URL}}"
           - label: Geliştirici sitesine git
             href: "{{DEV_SITE_URL}}"

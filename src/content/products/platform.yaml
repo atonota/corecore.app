@@ -71,10 +71,10 @@ translations:
             icon: key
             status: ready
             text: Standardmäßig melden Sie sich mit {{IDENTITY_NAME}} an. Weil die Anmeldung über OIDC läuft, den offenen Standard dafür, lässt sich der Anbieter austauschen.
-          - title: Frappe und ERPNext 16
+          - title: Anwendungs-Framework und ERP
             icon: layers
             status: progress
-            text: Die Plattform baut auf Frappe 16 und ERPNext 16 auf, zwei offenen Systemen. Frappe Press verwaltet Umgebungen, Tarife und Rechnungen.
+            text: Die Plattform baut auf einem offenen Anwendungs-Framework und einem offenen ERP-System auf. Eine eigene Mandanten- und Instanzverwaltung verwaltet Umgebungen, Tarife und Rechnungen.
           - title: Offene API
             icon: link
             status: progress
@@ -203,10 +203,10 @@ translations:
             icon: key
             status: ready
             text: By default you sign in with {{IDENTITY_NAME}}. Because sign-in runs over OIDC, the open standard for it, the provider can be replaced.
-          - title: Frappe and ERPNext 16
+          - title: Application framework and ERP
             icon: layers
             status: progress
-            text: The platform is built on Frappe 16 and ERPNext 16, two open systems. Press manages sites, plans and invoices.
+            text: The platform is built on an open application framework and an open ERP system. A dedicated tenant and site management component handles sites, plans and invoices.
           - title: Open API
             icon: link
             status: progress
@@ -335,10 +335,10 @@ translations:
             icon: key
             status: ready
             text: Varsayılan olarak {{IDENTITY_NAME}} ile giriş yaparsınız. Giriş, bu iş için kullanılan açık standart OIDC üzerinden çalışır. Bu sayede giriş sağlayıcısı değiştirilebilir.
-          - title: Frappe ve ERPNext 16
+          - title: Uygulama çatısı ve ERP
             icon: layers
             status: progress
-            text: Platform, Frappe 16 ve ERPNext 16 adlı iki açık sistemin üzerine kuruluyor. Siteleri, planları ve faturaları Press yönetir.
+            text: Platform, açık kaynaklı bir uygulama çatısı ve açık kaynaklı bir ERP sistemi üzerine kuruluyor. Siteleri, planları ve faturaları ayrı bir kiracı ve site yönetimi yapı taşı yönetir.
           - title: Açık API
             icon: link
             status: progress

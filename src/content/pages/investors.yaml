@@ -12,7 +12,7 @@ translations:
     body: |
       Manche Beteiligungen beginnen mit einer Tabellenkalkulation. Diese begann mit einer Frage, gestellt am Rand eines Gesprächs über Architektur: Was wäre, wenn Unternehmenssoftware wieder offen, prüfbar und in Europa verwurzelt sein dürfte?
 
-      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern die Antwort darauf zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Identitätsprodukt auf Basis von Keycloak, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
+      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern die Antwort darauf zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Identitätsprodukt, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
 
       Für Kunden bedeutet das vor allem eines: Hinter dem offenen Fundament steht Kapital, das in Jahren denkt statt in Quartalen. Auf dieser Seite erfahren Sie, wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist, wohin das Geld fließt und wie Kontrolle und Vertrauen geregelt sind.
     sections:
@@ -61,10 +61,10 @@ translations:
             text: Eigener Code unter MIT-Lizenz, Roadmap und Entscheidungen öffentlich. Prüfen kann jeder, nicht nur der Investor.
           - title: Ein bewährtes Fundament
             icon: layers
-            text: Frappe und ERPNext in Version 16 tragen das Produkt. Hier erfindet niemand das Rad neu.
+            text: Ein offenes Anwendungs-Framework und ein offenes ERP-System tragen das Produkt. Hier erfindet niemand das Rad neu.
           - title: Die Anmeldung im eigenen Haus
             icon: key
-            text: Mit {{IDENTITY_NAME}} hält das Projekt die Anmeldung selbst in der Hand, gebaut auf Keycloak und dem offenen Standard OIDC.
+            text: Mit {{IDENTITY_NAME}} hält das Projekt die Anmeldung selbst in der Hand, gebaut auf einer offenen Identitäts- und Zugriffsverwaltung und dem offenen Standard OIDC.
           - title: KI erst nach Freigabe
             icon: assistant
             text: Eine KI-Aktion läuft erst, wenn ein Mensch sie freigibt. Diese Freigabe prüft der Server selbst.
@@ -126,7 +126,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: Das Identitätsprodukt des Projekts auf Basis von Keycloak. Sein Frappe-Teil wird mit {{PRODUCT_NAME}} gebaut, und so stützen sich beide wie die zwei Hälften eines Bogens.
+            text: Das Identitätsprodukt des Projekts. Seine Anwendungsschicht wird mit {{PRODUCT_NAME}} gebaut, und so stützen sich beide wie die zwei Hälften eines Bogens.
             link:
               label: Website von {{IDENTITY_NAME}}
               href: "{{IDENTITY_SITE_URL}}"
@@ -198,7 +198,7 @@ translations:
           - title: Bleibt der Code offen?
             text: Ja. Unser eigener Code steht unter der MIT-Lizenz, und daran ändert die Beteiligung nichts. Offenheit war einer der Gründe, warum {{INVESTOR_NAME}} eingestiegen ist.
           - title: Warum eine Beteiligung an zwei Produkten?
-            text: Weil sie zusammengehören. {{PRODUCT_NAME}} bezieht die Anmeldung von {{IDENTITY_NAME}}, und dessen Frappe-Teil wird mit {{PRODUCT_NAME}} gebaut. Wer nur eine Hälfte finanziert, lässt den Bogen offen.
+            text: Weil sie zusammengehören. {{PRODUCT_NAME}} bezieht die Anmeldung von {{IDENTITY_NAME}}, und dessen Anwendungsschicht wird mit {{PRODUCT_NAME}} gebaut. Wer nur eine Hälfte finanziert, lässt den Bogen offen.
           - title: Ist {{PRODUCT_NAME}} schon auf dem Markt?
             text: Noch nicht. {{PRODUCT_NAME}} befindet sich in der Entwicklung. Den Stand jeder Phase zeigt die öffentliche Roadmap.
           - title: Wie oft wird berichtet?
@@ -225,7 +225,7 @@ translations:
     body: |
       Some investments begin with a spreadsheet. This one began with a question, asked on the sidelines of a conversation about architecture: what if business software were allowed to be open, auditable and rooted in Europe once more?
 
-      The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) chose not merely to ask that question but to fund an answer. It has invested in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based identity product people use to sign in to {{PRODUCT_NAME}}.
+      The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) chose not merely to ask that question but to fund an answer. It has invested in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the identity product people use to sign in to {{PRODUCT_NAME}}.
 
       For customers, it means one thing above all: behind the open foundation stands capital that thinks in years rather than quarters. On this page you will find who {{INVESTOR_NAME}} is, why the holding company came on board, where the money goes and how oversight and trust are governed.
     sections:
@@ -274,10 +274,10 @@ translations:
             text: Our own code is MIT-licensed, and the roadmap and decisions are public. Anyone can check them, not just the investor.
           - title: A proven foundation
             icon: layers
-            text: Frappe and ERPNext, both at version 16, carry the product. Nobody here is reinventing the wheel.
+            text: An open application framework and an open ERP system carry the product. Nobody here is reinventing the wheel.
           - title: Sign-in kept in-house
             icon: key
-            text: With {{IDENTITY_NAME}}, the project keeps sign-in in its own hands, built on Keycloak and the open OIDC standard.
+            text: With {{IDENTITY_NAME}}, the project keeps sign-in in its own hands, built on open identity and access management (IAM) and the open OIDC standard.
           - title: AI only after approval
             icon: assistant
             text: An AI action runs only once a person approves it, and the server itself checks that approval.
@@ -339,7 +339,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: The project's sign-in product, based on Keycloak. Its Frappe part is built with {{PRODUCT_NAME}}, so each holds the other up like the two halves of an arch.
+            text: The project's sign-in product. Its application layer is built with {{PRODUCT_NAME}}, so each holds the other up like the two halves of an arch.
             link:
               label: Visit {{IDENTITY_NAME}}
               href: "{{IDENTITY_SITE_URL}}"
@@ -411,7 +411,7 @@ translations:
           - title: Will the code stay open?
             text: Yes. Our own code is released under the MIT licence, and the investment does not change that. Openness was one of the reasons {{INVESTOR_NAME}} came on board.
           - title: Why invest in two products?
-            text: Because they belong together. {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Fund only one half and the arch cannot stand.
+            text: Because they belong together. {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}}, whose application layer is in turn built with {{PRODUCT_NAME}}. Fund only one half and the arch cannot stand.
           - title: Is {{PRODUCT_NAME}} on the market yet?
             text: Not yet. {{PRODUCT_NAME}} is in development. The public roadmap shows where each phase stands.
           - title: How often do you report?
@@ -438,7 +438,7 @@ translations:
     body: |
       Kimi yatırımlar bir hesap tablosuyla başlar. Bu yatırım ise mimari üzerine yapılan bir sohbetin kıyısında sorulan tek bir soruyla başladı: İşletme yazılımları yeniden açık, denetlenebilir ve köklerini Avrupa'ya salmış olabilse ne olurdu?
 
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi bu soruyu sormakla yetinmedi, cevabını finanse etmeye karar verdi. Holding, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} ürününe yatırım yaptı. Aynı turda, insanların {{PRODUCT_NAME}} platformuna giriş yaptığı, Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de ortak oldu.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi bu soruyu sormakla yetinmedi, cevabını finanse etmeye karar verdi. Holding, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} ürününe yatırım yaptı. Aynı turda, insanların {{PRODUCT_NAME}} platformuna giriş yaptığı, giriş ürünü {{IDENTITY_NAME}} projesine de ortak oldu.
 
       Müşteriler için bunun anlamı net: Açık temelin arkasında çeyrek dönemleri değil, yılları düşünen bir sermaye duruyor. Bu sayfada {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını, paranın nereye gittiğini ve denetimle güvenin nasıl düzenlendiğini bulacaksınız.
     sections:
@@ -487,10 +487,10 @@ translations:
             text: Kendi kodumuz MIT lisansıyla yayımlanır. Yol haritası ve kararlar herkese açıktır. Yalnız yatırımcı değil, herkes kontrol edebilir.
           - title: Kendini kanıtlamış bir temel
             icon: layers
-            text: Ürünü Frappe ve ERPNext taşır, ikisi de 16. sürümdedir. Burada kimse tekerleği yeniden icat etmiyor.
+            text: Ürünü açık kaynaklı bir uygulama çatısı ile açık kaynaklı bir ERP sistemi taşır. Burada kimse tekerleği yeniden icat etmiyor.
           - title: Giriş hizmeti kendi elimizde
             icon: key
-            text: Proje, {{IDENTITY_NAME}} sayesinde giriş hizmetini kendi elinde tutar. Ürün, Keycloak ve açık OIDC standardı üzerine kuruludur.
+            text: Proje, {{IDENTITY_NAME}} sayesinde giriş hizmetini kendi elinde tutar. Ürün, açık kaynaklı kimlik ve erişim yönetimi ile açık OIDC standardı üzerine kuruludur.
           - title: Önce onay, sonra AI
             icon: assistant
             text: AI asistanının önerdiği işlem, ancak bir kişi onay verdikten sonra çalışır. Bu onayı sunucunun kendisi denetler.
@@ -552,7 +552,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: Projenin Keycloak tabanlı giriş ürünüdür. Frappe tarafı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır.
+            text: Projenin giriş ürünüdür. Uygulama katmanı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır.
             link:
               label: "{{IDENTITY_NAME}} sitesine git"
               href: "{{IDENTITY_SITE_URL}}"
@@ -624,7 +624,7 @@ translations:
           - title: Kod açık kalacak mı?
             text: Evet. Kendi kodumuz MIT lisansıyla yayımlanır ve yatırım bunu değiştirmez. Açıklık, {{INVESTOR_NAME}} holdinginin yatırım yapma gerekçelerinden biriydi.
           - title: Neden iki ürüne birden yatırım yapıldı?
-            text: Çünkü iki ürün birbirini tamamlıyor. {{PRODUCT_NAME}} giriş hizmetini {{IDENTITY_NAME}} ürününden alır. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılır. Yalnız yarısını finanse eden, kemeri yarım bırakır.
+            text: Çünkü iki ürün birbirini tamamlıyor. {{PRODUCT_NAME}} giriş hizmetini {{IDENTITY_NAME}} ürününden alır. {{IDENTITY_NAME}} ürününün uygulama katmanı da {{PRODUCT_NAME}} ile yazılır. Yalnız yarısını finanse eden, kemeri yarım bırakır.
           - title: "{{PRODUCT_NAME}} şu anda satışta mı?"
             text: Henüz satışta değil. {{PRODUCT_NAME}} geliştirme aşamasında. Her aşamanın durumunu herkese açık yol haritasında görebilirsiniz.
           - title: Raporlar hangi sıklıkla sunuluyor?

@@ -17,7 +17,7 @@ translations:
     team: "Plattform & Betrieb"
     body: |
       ### Ihre Aufgaben
-      - Sie betreiben die Plattform auf Servern von Hetzner und bauen die Testumgebungen alpha, beta und rc so, dass jede Änderung denselben Weg nimmt.
+      - Sie betreiben die Plattform in Rechenzentren in der EU und bauen die Testumgebungen alpha, beta und rc so, dass jede Änderung denselben Weg nimmt.
       - Sie automatisieren Sicherungen und proben die Wiederherstellung, bis sie langweilig wird. Genau dann ist sie zuverlässig.
       - Sie schreiben Betriebshandbücher, mit denen auch die Kollegin um drei Uhr nachts den richtigen Hebel findet.
 
@@ -41,7 +41,7 @@ translations:
     team: "Platform & Operations"
     body: |
       ### Your tasks
-      - You run the platform on Hetzner servers and shape the alpha, beta and rc test environments so that every change travels the same road.
+      - You run the platform in EU data centres and shape the alpha, beta and rc test environments so that every change travels the same road.
       - You automate backups and rehearse restores until they become boring. That is precisely when they become reliable.
       - You write runbooks that let a colleague find the right lever at three in the morning.
 
@@ -65,7 +65,7 @@ translations:
     team: "Platform ve operasyon"
     body: |
       ### Görevleriniz
-      - Platformu Hetzner sunucularında işletir, alpha, beta ve rc test ortamlarını her değişikliğin aynı yoldan geçeceği biçimde kurarsınız.
+      - Platformu AB'deki veri merkezlerinde işletir, alpha, beta ve rc test ortamlarını her değişikliğin aynı yoldan geçeceği biçimde kurarsınız.
       - Yedeklemeyi otomatikleştirir, geri yüklemeyi sıradanlaşana kadar prova edersiniz. Güvenilirlik tam da o noktada başlar.
       - Gece üçte nöbetteki arkadaşınızın doğru düğmeye basmasını sağlayan işletim kılavuzları yazarsınız.
 

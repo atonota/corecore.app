@@ -125,7 +125,7 @@ translations:
             icon: key
             status: ready
             text: Ein Eingang statt vieler Seitentüren. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
-          - title: Daten auf Servern von Hetzner
+          - title: Daten in Rechenzentren in der EU
             icon: server
             status: progress
             text: Vorgesehen sind Standorte in Deutschland und Finnland.
@@ -220,7 +220,7 @@ translations:
         align: split
         image: trust-hero
         heading: "Ihre Daten wohnen unter einem eigenen Dach"
-        intro: "Jedes Unternehmen erhält eine eigene Datenbank auf Servern von Hetzner, vorgesehen in Deutschland und Finnland. Im Trust Center sehen Sie, wie weit jede einzelne Schutzmaßnahme gediehen ist."
+        intro: "Jedes Unternehmen erhält eine eigene Datenbank in Rechenzentren in der EU, vorgesehen in Deutschland und Finnland. Im Trust Center sehen Sie, wie weit jede einzelne Schutzmaßnahme gediehen ist."
         items:
           - value: "1"
             title: "Datenbank pro Unternehmen, mit niemandem geteilt"
@@ -235,15 +235,15 @@ translations:
         heading: Häufige Fragen
         items:
           - title: Was genau ist {{PRODUCT_NAME}}?
-            text: Eine quelloffene Plattform für Unternehmensanwendungen. Sie bündelt Anwendungen wie {{FIRST_APP_NAME}} in einem Panel, das zuerst für das Smartphone gebaut wird. Unter der Haube arbeiten Frappe und ERPNext in Version 16, zwei bewährte offene Systeme.
+            text: Eine quelloffene Plattform für Unternehmensanwendungen. Sie bündelt Anwendungen wie {{FIRST_APP_NAME}} in einem Panel, das zuerst für das Smartphone gebaut wird. Unter der Haube arbeiten ein bewährtes offenes Anwendungs-Framework und ein offenes ERP-System.
           - title: Kann ich {{PRODUCT_NAME}} heute schon nutzen?
-            text: Noch nicht. Das Fundament und die erste Anwendung sind in Entwicklung. Den Fortschritt verfolgen Sie öffentlich in der [Roadmap]({{ROADMAP_URL}}), auf der [Website für Entwickler]({{DEV_SITE_URL}}) und im [Quellcode auf GitHub]({{GITHUB_ORG_URL}}).
+            text: Noch nicht. Das Fundament und die erste Anwendung sind in Entwicklung. Den Fortschritt verfolgen Sie öffentlich in der [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan), auf der [Website für Entwickler]({{DEV_SITE_URL}}) und im [Quellcode auf GitHub]({{GITHUB_ORG_URL}}).
           - title: Wo liegen unsere Daten?
-            text: Auf Servern von Hetzner, einem Hosting-Anbieter. Vorgesehen sind Standorte in Deutschland und Finnland. Jedes Unternehmen erhält eine eigene Datenbank, die es mit niemandem teilt.
+            text: In Rechenzentren in der EU. Vorgesehen sind Standorte in Deutschland und Finnland. Jedes Unternehmen erhält eine eigene Datenbank, die es mit niemandem teilt.
           - title: Kann die KI ohne uns etwas ändern?
             text: Nein. Der Assistent schlägt vor und zeigt, welcher Datensatz sich wie ändern würde. Jede schreibende Aktion wartet auf die Freigabe einer angemeldeten Person, und der Server lehnt alles ohne Freigabe ab.
           - title: Wie meldet sich mein Team an?
-            text: Über {{IDENTITY_NAME}}, das auf Keycloak aufbauende Identitätsprodukt des Projekts. Die Anmeldung folgt dem offenen Standard OIDC, deshalb lässt sich der Anbieter bei Bedarf austauschen.
+            text: Über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts mit offener Identitäts- und Zugriffsverwaltung. Die Anmeldung folgt dem offenen Standard OIDC, deshalb lässt sich der Anbieter bei Bedarf austauschen.
           - title: Was kostet {{PRODUCT_NAME}}?
             text: "Es gibt drei Tarife: Başlangıç, Büyüme und Kurumsal, dazu eine kostenlose Testphase. Abgerechnet wird in Euro, und die Sprache der Website ändert keinen Preis. Die Einzelheiten finden Sie unter [Tarife und Preise](product:platform#preise)."
       - id: ressourcen
@@ -382,7 +382,7 @@ translations:
             icon: key
             status: ready
             text: One front door instead of many side entrances. Local password sign-in on company sites is switched off.
-          - title: Data on Hetzner servers
+          - title: Data in EU data centres
             icon: server
             status: progress
             text: Locations in Germany and Finland are planned.
@@ -477,7 +477,7 @@ translations:
         align: split
         image: trust-hero
         heading: "Your data stays under your own roof"
-        intro: "Every company gets its own database on Hetzner servers, planned in Germany and Finland. In the trust centre you can see how far each safeguard has come."
+        intro: "Every company gets its own database in EU data centres, planned in Germany and Finland. In the trust centre you can see how far each safeguard has come."
         items:
           - value: "1"
             title: "database per company, shared with no one"
@@ -492,15 +492,15 @@ translations:
         heading: Frequently asked questions
         items:
           - title: What exactly is {{PRODUCT_NAME}}?
-            text: An open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first. Under the bonnet run Frappe and ERPNext in version 16, two proven open systems.
+            text: An open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first. Under the bonnet run a proven open application framework and an open ERP system.
           - title: Can I use {{PRODUCT_NAME}} today?
-            text: Not yet. The foundation and the first application are in development. You can follow the progress in public on the [roadmap]({{ROADMAP_URL}}), on the [developer site]({{DEV_SITE_URL}}) and in the [source code on GitHub]({{GITHUB_ORG_URL}}).
+            text: Not yet. The foundation and the first application are in development. You can follow the progress in public on the [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap), on the [developer site]({{DEV_SITE_URL}}) and in the [source code on GitHub]({{GITHUB_ORG_URL}}).
           - title: Where is our data kept?
-            text: On servers run by Hetzner, a hosting provider. Locations in Germany and Finland are planned. Each company gets a database of its own, shared with nobody.
+            text: In data centres in the EU. Locations in Germany and Finland are planned. Each company gets a database of its own, shared with nobody.
           - title: Can the AI change anything without us?
             text: No. The assistant proposes and shows which record would change and how. Every action that writes data waits for approval from a signed-in person, and the server rejects anything without it.
           - title: How does my team sign in?
-            text: Through {{IDENTITY_NAME}}, the project's identity product built on Keycloak. Sign-in follows OIDC, an open standard, so the provider can be replaced if need be.
+            text: Through {{IDENTITY_NAME}}, the project's identity product, built on open identity and access management (IAM). Sign-in follows OIDC, an open standard, so the provider can be replaced if need be.
           - title: What does {{PRODUCT_NAME}} cost?
             text: There are three plans, Başlangıç, Büyüme and Kurumsal, plus a free trial. Billing is in euros, and the language of the site never changes a price. The details are under [plans and prices](product:platform#preise).
       - id: ressourcen
@@ -639,7 +639,7 @@ translations:
             icon: key
             status: ready
             text: Pek çok yan kapı yerine tek bir ana kapı. Şirket sitelerinde yerel parolayla giriş kapalıdır.
-          - title: Veriler Hetzner sunucularında
+          - title: Veriler AB'deki veri merkezlerinde
             icon: server
             status: progress
             text: Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor.
@@ -734,7 +734,7 @@ translations:
         align: split
         image: trust-hero
         heading: "Verileriniz kendi çatınızın altında kalır"
-        intro: "Her şirket, Hetzner sunucularında kendine ait bir veri tabanı alır. Sunucular için Almanya ve Finlandiya'yı planlıyoruz. Hangi korumanın ne kadar ilerlediğini güven merkezinde görebilirsiniz."
+        intro: "Her şirket, AB'deki veri merkezlerinde kendine ait bir veri tabanı alır. Sunucular için Almanya ve Finlandiya'yı planlıyoruz. Hangi korumanın ne kadar ilerlediğini güven merkezinde görebilirsiniz."
         items:
           - value: "1"
             title: "şirket başına veri tabanı, kimseyle paylaşılmaz"
@@ -749,15 +749,15 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: "{{PRODUCT_NAME}} tam olarak nedir?"
-            text: İşletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları, önce telefon için tasarlanan tek bir panelde toplar. Perde arkasında, kendini kanıtlamış iki açık sistem çalışır. Frappe ve ERPNext, 16. sürümleriyle platformun temelini oluşturur.
+            text: İşletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları, önce telefon için tasarlanan tek bir panelde toplar. Perde arkasında, kendini kanıtlamış iki açık sistem çalışır. Açık kaynaklı bir uygulama çatısı ve bir ERP sistemi platformun temelini oluşturur.
           - title: "{{PRODUCT_NAME}} platformunu bugün kullanabilir miyim?"
-            text: Henüz değil. Temel ve ilk uygulama geliştiriliyor. Gelişmeyi herkese açık [yol haritasında]({{ROADMAP_URL}}), [geliştirici sitesinde]({{DEV_SITE_URL}}) ve [GitHub'daki kaynak kodda]({{GITHUB_ORG_URL}}) izleyebilirsiniz.
+            text: Henüz değil. Temel ve ilk uygulama geliştiriliyor. Gelişmeyi herkese açık [yol haritasında]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi), [geliştirici sitesinde]({{DEV_SITE_URL}}) ve [GitHub'daki kaynak kodda]({{GITHUB_ORG_URL}}) izleyebilirsiniz.
           - title: Verilerimiz nerede duruyor?
-            text: Bir barındırma şirketi olan Hetzner'in sunucularında. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor. Her şirket, kimseyle paylaşmadığı kendi veri tabanını alır.
+            text: AB'deki veri merkezlerinde. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor. Her şirket, kimseyle paylaşmadığı kendi veri tabanını alır.
           - title: AI bizim haberimiz olmadan bir şeyi değiştirebilir mi?
             text: Hayır. Asistan önerir ve hangi kaydın nasıl değişeceğini gösterir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler. Sunucu, onayı olmayan her işlemi geri çevirir.
           - title: Ekibim nasıl giriş yapar?
-            text: Projenin Keycloak üzerine kurulan kimlik ürünü {{IDENTITY_NAME}} üzerinden. Giriş, açık bir standart olan OIDC ile çalışır. Gerekirse giriş sağlayıcısı değiştirilebilir.
+            text: Projenin kimlik ürünü {{IDENTITY_NAME}} üzerinden. Bu ürün, açık kaynaklı bir kimlik ve erişim yönetimi sistemine dayanır. Giriş, açık bir standart olan OIDC ile çalışır. Gerekirse giriş sağlayıcısı değiştirilebilir.
           - title: "{{PRODUCT_NAME}} ne kadar tutuyor?"
             text: Başlangıç, Büyüme ve Kurumsal adında üç plan ve ücretsiz bir deneme dönemi var. Faturalar avro üzerinden kesilir. Sitenin dili hiçbir fiyatı değiştirmez. Ayrıntıları [planlar ve fiyatlar](product:platform#preise) bölümünde bulursunuz.
       - id: ressourcen

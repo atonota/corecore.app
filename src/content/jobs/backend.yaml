@@ -10,14 +10,13 @@ translations:
   de-DE:
     status: "published"
     slug: "senior-python-backend-entwickler"
-    former_slugs: ["backend-entwicklung-frappe"]
     title: "Senior Python-Backend-Entwickler (m/w/d)"
-    summary: "Sie bauen Anwendungen und Schnittstellen auf Frappe und ERPNext, das Fundament, auf dem jede Firmenumgebung steht."
+    summary: "Sie bauen Anwendungen und Schnittstellen auf einem Anwendungs-Framework mit ERP-System, dem Fundament, auf dem jede Firmenumgebung steht."
     location: "Istanbul oder remote"
     team: "Entwicklung"
     body: |
       ### Ihre Aufgaben
-      - Sie entwickeln Anwendungen und APIs auf Frappe und ERPNext 16.
+      - Sie entwickeln Anwendungen und APIs auf einem Python-Anwendungs-Framework mit ERP-System.
       - Sie schreiben zuerst den Test, dann den Code, der ihn bestehen lässt.
       - Sie erklären Ihre Entscheidungen so, dass auch Menschen ohne Entwicklungserfahrung folgen können.
 
@@ -33,14 +32,13 @@ translations:
   en-GB:
     status: "published"
     slug: "senior-python-backend-developer"
-    former_slugs: ["backend-developer-frappe"]
     title: "Senior Python Backend Developer"
-    summary: "You build applications and APIs on Frappe and ERPNext, the foundation every company site stands on."
+    summary: "You build applications and APIs on an application framework with an ERP system, the foundation every company site stands on."
     location: "İstanbul or remote"
     team: "Engineering"
     body: |
       ### Your tasks
-      - You build applications and APIs on Frappe and ERPNext 16.
+      - You build applications and APIs on a Python application framework with an ERP system.
       - You write the test first, then the code that makes it pass.
       - You explain your decisions so that non-developers can follow them.
 
@@ -56,14 +54,13 @@ translations:
   tr-TR:
     status: "published"
     slug: "kidemli-python-backend-gelistirici"
-    former_slugs: ["arka-uc-gelistirici-frappe"]
     title: "Kıdemli Python Backend Geliştirici"
-    summary: "Frappe ve ERPNext üzerinde, her şirket sitesinin dayandığı temeli oluşturan uygulamaları ve API'leri geliştirirsiniz."
+    summary: "Her şirket sitesinin dayandığı temeli kurarsınız. Bunun için bir uygulama çatısı ve ERP sistemi üzerinde uygulamalar ve API'ler geliştirirsiniz."
     location: "İstanbul ya da uzaktan"
     team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
-      - Frappe ve ERPNext 16 üzerinde uygulamalar ve API'ler geliştirirsiniz.
+      - Python tabanlı bir uygulama çatısı ve ERP sistemi üzerinde uygulamalar ve API'ler geliştirirsiniz.
       - Önce testi, ardından o testi geçiren kodu yazarsınız.
       - Kararlarınızı, yazılımcı olmayanların da rahatça izleyebileceği bir açıklıkla anlatırsınız.
 

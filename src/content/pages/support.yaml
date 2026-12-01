@@ -93,10 +93,10 @@ translations:
             text: |
               Noch nicht. Wir entwickeln das Produkt gerade.
 
-              Ein Starttermin ist nicht angekündigt. Den Fortschritt verfolgen Sie in der [Roadmap]({{ROADMAP_URL}}).
+              Ein Starttermin ist nicht angekündigt. Den Fortschritt verfolgen Sie in der [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan).
           - title: Wo werden unsere Daten gespeichert?
             text: |
-              Die Plattformdaten sollen auf Servern von Hetzner in Deutschland und Finnland liegen. Nach dem türkischen Datenschutzgesetz KVKK gilt das als Übermittlung ins Ausland.
+              Die Plattformdaten sollen in Rechenzentren in Deutschland und Finnland (EU) liegen. Nach dem türkischen Datenschutzgesetz KVKK gilt das als Übermittlung ins Ausland.
 
               Die Daten jedes Unternehmens liegen in einer eigenen Datenbank.
           - title: Ist {{PRODUCT_NAME}} Open Source?
@@ -129,7 +129,7 @@ translations:
               Das ist geplant. Zunächst erhält Ihre Umgebung eine Adresse unter der Domain der Plattform. Später verbinden Sie Ihre eigene Domain über einen DNS-Eintrag.
           - title: Wie verfolge ich die Entwicklung?
             text: |
-              Die [Roadmap]({{ROADMAP_URL}}) zeigt die Reihenfolge der Phasen. Die [Website für Entwickler]({{DEV_SITE_URL}}) erklärt die Technik. Auf [GitHub]({{GITHUB_ORG_URL}}) sehen Sie den Code.
+              Die [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan) zeigt die Reihenfolge der Phasen. Die [Website für Entwickler]({{DEV_SITE_URL}}) erklärt die Technik. Auf [GitHub]({{GITHUB_ORG_URL}}) sehen Sie den Code.
   en-GB:
     status: published
     title: "Support: answers for today, channels for tomorrow"
@@ -220,10 +220,10 @@ translations:
             text: |
               Not yet. The product is still being developed and is not available.
 
-              No launch date has been announced. You can follow progress on the [roadmap]({{ROADMAP_URL}}).
+              No launch date has been announced. You can follow progress on the [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap).
           - title: Where will our data be stored?
             text: |
-              Platform data is planned to be stored on Hetzner servers in Germany and Finland. Under the Turkish data protection law KVKK, this counts as a transfer abroad.
+              Platform data is planned to be stored in data centres in Germany and Finland (EU). Under the Turkish data protection law KVKK, this counts as a transfer abroad.
 
               Each company's data sits in its own database.
           - title: Is {{PRODUCT_NAME}} open source?
@@ -256,7 +256,7 @@ translations:
               That is planned. At first your site gets an address under the platform's domain. Later you connect your own domain with a DNS record.
           - title: How can I follow progress?
             text: |
-              The [roadmap]({{ROADMAP_URL}}) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
+              The [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
   tr-TR:
     status: published
     title: "Destek: bugünün yanıtları, yarının yolları"
@@ -347,10 +347,10 @@ translations:
             text: |
               Henüz değil. Ürün şu anda geliştiriliyor ve kullanıma açık değil.
 
-              Bir açılış tarihi duyurulmadı. Gelişmeyi [yol haritasından]({{ROADMAP_URL}}) izleyebilirsiniz.
+              Bir açılış tarihi duyurulmadı. Gelişmeyi [yol haritasından]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) izleyebilirsiniz.
           - title: Verilerimiz nerede tutulacak?
             text: |
-              Platform verilerinin Almanya ve Finlandiya'daki Hetzner sunucularında tutulması planlanıyor. KVKK'ya göre bu, yurt dışına veri aktarımı sayılır.
+              Platform verilerinin Almanya ve Finlandiya'daki veri merkezlerinde (AB) tutulması planlanıyor. KVKK'ya göre bu, yurt dışına veri aktarımı sayılır.
 
               Her şirketin verisi kendi veri tabanında durur.
           - title: "{{PRODUCT_NAME}} açık kaynak mı?"
@@ -383,4 +383,4 @@ translations:
               Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Daha sonra bir DNS kaydıyla kendi alan adınızı bağlayabilirsiniz.
           - title: Gelişmeleri nasıl izleyebilirim?
             text: |
-              [Yol haritası]({{ROADMAP_URL}}) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [GitHub]({{GITHUB_ORG_URL}}) üzerinde görebilirsiniz.
+              [Yol haritası]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [GitHub]({{GITHUB_ORG_URL}}) üzerinde görebilirsiniz.

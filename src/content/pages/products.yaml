@@ -84,7 +84,7 @@ translations:
           Die Reihenfolge richtet sich nach den Abhängigkeiten, nicht nach dem Kalender. Phase P5 beginnt erst, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
         links:
           - label: Roadmap ansehen
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}de/ressourcen/fahrplan"
       - id: preise
         layout: pricing
         demo: true
@@ -144,7 +144,7 @@ translations:
           - title: Wann kommen CRM und Webshop?
             text: Beide gehören zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge richtet sich nach den Abhängigkeiten.
           - title: Unter welchen Lizenzen stehen die Produkte?
-            text: Unser eigener Code für {{PRODUCT_NAME}} steht unter der MIT-Lizenz. {{FIRST_APP_NAME}} baut auf Frappe HRMS auf und steht deshalb unter GPL-3.0. Frappe selbst nutzt die MIT-Lizenz, ERPNext die GPL-3.0.
+            text: Unser eigener Code für {{PRODUCT_NAME}} steht unter der MIT-Lizenz. {{FIRST_APP_NAME}} baut auf einer offenen Personalverwaltung (HRMS) auf und steht deshalb unter GPL-3.0. Die übrigen Open-Source-Bausteine behalten ihre eigenen Lizenzen. Die vollständige Liste erhalten Sie auf Anfrage.
           - title: Kann ich eigene Anwendungen bauen?
             text: Ja, darauf ist die Plattform angelegt. {{PRODUCT_NAME}} ist ein SDK, also ein Werkzeugsatz für Entwickler, und die offene API steht auch Ihren eigenen Programmen zur Verfügung. Mehr dazu auf der [Website für Entwickler]({{DEV_SITE_URL}}).
       - id: start
@@ -238,7 +238,7 @@ translations:
           The order follows dependencies, not the calendar. Phase P5 begins only once the first application and the commercial layer are finished.
         links:
           - label: See the roadmap
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}en-gb/resources/roadmap"
       - id: preise
         layout: pricing
         demo: true
@@ -298,7 +298,7 @@ translations:
           - title: When will CRM and Webshop arrive?
             text: Both belong to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies.
           - title: Which licences apply?
-            text: The code of {{PRODUCT_NAME}} itself is released under the MIT licence. {{FIRST_APP_NAME}} is built on Frappe HRMS and is therefore released under GPL-3.0. Frappe itself uses the MIT licence, ERPNext the GPL-3.0.
+            text: The code of {{PRODUCT_NAME}} itself is released under the MIT licence. {{FIRST_APP_NAME}} is built on an open HR management system (HRMS) and is therefore released under GPL-3.0. The other open-source components keep their own licences. The full list is available on request.
           - title: Can I build applications of my own?
             text: Yes, the platform is made for it. {{PRODUCT_NAME}} is an SDK, a toolkit for developers, and the open API is available to your own programs too. Find out more on the [developer site]({{DEV_SITE_URL}}).
       - id: start
@@ -392,7 +392,7 @@ translations:
           Sırayı takvim değil, bağımlılıklar belirler. P5 aşaması ancak ilk uygulama ve ticari katman tamamlandığında başlar.
         links:
           - label: Yol haritasını gör
-            href: "{{ROADMAP_URL}}"
+            href: "{{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi"
       - id: preise
         layout: pricing
         demo: true
@@ -452,7 +452,7 @@ translations:
           - title: CRM ve Webshop ne zaman gelecek?
             text: İkisi de P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz, çünkü sırayı bağımlılıklar belirliyor.
           - title: Ürünler hangi lisanslarla sunuluyor?
-            text: "{{PRODUCT_NAME}} platformunun kendi kodu MIT lisansıyla yayımlanır. {{FIRST_APP_NAME}} uygulaması Frappe HRMS üzerine kurulduğu için GPL-3.0 lisansını taşır. Frappe'nin kendisi MIT, ERPNext ise GPL-3.0 lisansını kullanır."
+            text: "{{PRODUCT_NAME}} platformunun kendi kodu MIT lisansıyla yayımlanır. {{FIRST_APP_NAME}} uygulaması açık kaynaklı bir İK yönetimi sistemi (HRMS) üzerine kurulduğu için GPL-3.0 lisansını taşır. Diğer açık kaynaklı yapı taşları kendi lisanslarını korur. Tam listeyi istek üzerine paylaşırız."
           - title: Kendi uygulamalarımı geliştirebilir miyim?
             text: Evet, platform tam da bunun için tasarlandı. {{PRODUCT_NAME}} bir SDK, yani yazılımcılar için bir araç takımıdır. Açık API, sizin kendi programlarınıza da açıktır. Ayrıntılar [geliştirici sitesinde]({{DEV_SITE_URL}}).
       - id: start

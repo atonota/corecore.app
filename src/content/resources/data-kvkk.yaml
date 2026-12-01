@@ -17,7 +17,7 @@ translations:
       KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. Wer die europäische DSGVO kennt, findet darin viele vertraute Grundsätze. {{PRODUCT_NAME}} wird nach diesem Gesetz gestaltet.
 
       ### Wo die Daten liegen
-      Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Für das KVKK ist das eine Übermittlung ins Ausland, und genau diese Übermittlung regelt das KVKK-Programm.
+      Die Plattformdaten liegen in Rechenzentren in Deutschland und Finnland (EU). Für das KVKK ist das eine Übermittlung ins Ausland, und genau diese Übermittlung regelt das KVKK-Programm.
 
       ### Wie die Daten getrennt sind
       Jedes Unternehmen hat eine eigene Umgebung mit einer eigenen Datenbank. Ihre Daten teilen sich also keinen Tisch mit den Daten anderer Kunden.
@@ -38,7 +38,7 @@ translations:
       KVKK is the Turkish law on the protection of personal data. Anyone who knows the European GDPR will recognise many of its principles. {{PRODUCT_NAME}} is being designed around it.
 
       ### Where the data lives
-      Platform data is to be stored on Hetzner servers in Germany and Finland. Under KVKK, that counts as a transfer abroad, and it is precisely this transfer that the KVKK programme governs.
+      Platform data is to be stored in data centres in Germany and Finland (EU). Under KVKK, that counts as a transfer abroad, and it is precisely this transfer that the KVKK programme governs.
 
       ### How the data is kept apart
       Each company has its own site and its own database. Your data never shares a table with anyone else’s.
@@ -59,7 +59,7 @@ translations:
       KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Avrupa'daki GDPR kurallarını bilen biri, KVKK'da pek çok tanıdık ilkeyle karşılaşır. {{PRODUCT_NAME}} platformu bu kanuna göre tasarlanıyor.
 
       ### Veriler nerede duruyor?
-      Platform verileri, Hetzner'in Almanya ve Finlandiya'daki sunucularında tutulur. KVKK açısından bu, yurt dışına veri aktarımı sayılır. KVKK programı da tam olarak bu aktarımı düzenler.
+      Platform verileri, Almanya ve Finlandiya'daki veri merkezlerinde (AB) tutulur. KVKK açısından bu, yurt dışına veri aktarımı sayılır. KVKK programı da tam olarak bu aktarımı düzenler.
 
       ### Veriler birbirinden nasıl ayrılıyor?
       Her şirketin kendi sitesi ve kendi veri tabanı vardır. Verileriniz başka bir müşterinin verileriyle aynı tabloyu hiçbir zaman paylaşmaz.

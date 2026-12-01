@@ -134,7 +134,7 @@ Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada 
 İş ilanları `src/content/jobs` klasöründedir. İlan adı önce seviyeyi, sonra alanı ve görevi söyler. Örneğin "Kıdemli Python Backend Geliştirici" yazılır.
 
 - Seviye `level` alanındadır. Değerler `junior`, `mid`, `senior` ve `lead` olabilir.
-- İlan adına Frappe gibi bir ürün adı yazmayın. Bu bilgi ilanın "Aradığımız deneyim" bölümüne yazılır.
+- İlan adına çerçeve, ürün ya da sağlayıcı adı yazmayın. İlanda da bu adları yazmayın. Gereksinimler yalnız alanı ve dili söyler. Örneğin "Python" ya da "ERP sistemleri" yazın.
 - Bir ilanın adını değiştirirseniz adresi de değişir. Eski adresi `former_slugs` listesine yazın. Site eski adreste küçük bir yönlendirme sayfası üretir.
 
 Örnek ilanlar iş arama sitelerine bildirilmez. İlan gerçek olunca `demo: true` satırını silin. O zaman ilan sayfası arama motorları için iş ilanı bilgisini de taşır.

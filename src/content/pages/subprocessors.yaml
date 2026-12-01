@@ -17,7 +17,7 @@ translations:
         heading: Aktuelle Liste
         columns: [Unternehmen, Zweck, Ort]
         rows:
-          - [Hetzner Online GmbH, Hosting der Plattform, Deutschland und Finnland]
+          - [Rechenzentrumsbetreiber (Name auf Anfrage), Hosting der Plattform, Deutschland und Finnland (EU)]
           - [Postwerk Mail GmbH (Demo), Versand von System-E-Mails, Deutschland]
           - [Fehlerblick Monitoring GmbH (Demo), Fehlerüberwachung, Deutschland]
   en-GB:
@@ -32,7 +32,7 @@ translations:
         heading: Current list
         columns: [Company, Purpose, Location]
         rows:
-          - [Hetzner Online GmbH, Hosting the platform, Germany and Finland]
+          - [Data centre operator (name on request), Hosting the platform, Germany and Finland (EU)]
           - [Postwerk Mail GmbH (Demo), Sending system emails, Germany]
           - [Fehlerblick Monitoring GmbH (Demo), Error monitoring, Germany]
   tr-TR:
@@ -47,6 +47,6 @@ translations:
         heading: Güncel liste
         columns: [Şirket, Amaç, Konum]
         rows:
-          - [Hetzner Online GmbH, Platformun barındırılması, Almanya ve Finlandiya]
+          - [Veri merkezi işletmecisi (adı istek üzerine), Platformun barındırılması, Almanya ve Finlandiya (AB)]
           - [Postwerk Mail GmbH (Demo), Sistem e-postalarının gönderilmesi, Almanya]
           - [Fehlerblick Monitoring GmbH (Demo), Hata izleme, Almanya]

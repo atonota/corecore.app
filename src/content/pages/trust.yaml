@@ -26,7 +26,7 @@ translations:
           - title: Eigene Datenbank je Kunde
             value: Architektur festgelegt
             status: progress
-            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über Frappe Press wird gerade gebaut.
+            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über die Mandanten- und Instanzverwaltung wird gerade gebaut.
           - title: Verschlüsselte Sicherungen
             value: In Arbeit
             status: progress
@@ -93,7 +93,7 @@ translations:
           - title: Speicherort der Daten
             icon: server
             status: progress
-            text: Die Plattformdaten sollen auf Servern von Hetzner in Deutschland und Finnland liegen. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
+            text: Die Plattformdaten sollen in Rechenzentren in Deutschland und Finnland (EU) liegen. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
           - title: Maskierung vor der KI
             icon: assistant
             status: progress
@@ -204,8 +204,6 @@ translations:
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
-          - label: Alle Anforderungen ansehen
-            href: "{{REQUIREMENTS_URL}}"
   en-GB:
     status: published
     title: Trust centre
@@ -229,7 +227,7 @@ translations:
           - title: Separate database per customer
             value: Architecture settled
             status: progress
-            text: Every company receives its own company site with its own database. Automatic provisioning through Press is being built.
+            text: Every company receives its own company site with its own database. Automatic provisioning through tenant and site management is being built.
           - title: Encrypted backups
             value: In progress
             status: progress
@@ -296,7 +294,7 @@ translations:
           - title: Where the data lives
             icon: server
             status: progress
-            text: Platform data is to be stored on Hetzner servers in Germany and Finland. Under KVKK this counts as a transfer abroad, and the programme treats it as one.
+            text: Platform data is to be stored in data centres in Germany and Finland (EU). Under KVKK this counts as a transfer abroad, and the programme treats it as one.
           - title: Masking before the AI
             icon: assistant
             status: progress
@@ -407,8 +405,6 @@ translations:
         links:
           - label: Read the privacy notice
             to: page:privacy
-          - label: See all requirements
-            href: "{{REQUIREMENTS_URL}}"
   tr-TR:
     status: published
     title: Güven merkezi
@@ -432,7 +428,7 @@ translations:
           - title: Her müşteriye ayrı veri tabanı
             value: Mimari belirlendi
             status: progress
-            text: Her şirket, kendi veri tabanı olan bir şirket sitesi alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
+            text: Her şirket, kendi veri tabanı olan bir şirket sitesi alır. Kiracı ve site yönetimi üzerinden otomatik kurulum şu anda geliştiriliyor.
           - title: Şifreli yedekler
             value: Üzerinde çalışılıyor
             status: progress
@@ -499,7 +495,7 @@ translations:
           - title: Verinin yeri
             icon: server
             status: progress
-            text: Platform verileri, Hetzner'in Almanya ve Finlandiya'daki sunucularında tutulur. KVKK'ya göre bu bir yurt dışı aktarımıdır. Program bu aktarımı da tam olarak böyle ele alır.
+            text: Platform verileri, Almanya ve Finlandiya'daki veri merkezlerinde (AB) tutulur. KVKK'ya göre bu bir yurt dışı aktarımıdır. Program bu aktarımı da tam olarak böyle ele alır.
           - title: AI'dan önce maskeleme
             icon: assistant
             status: progress
@@ -610,5 +606,3 @@ translations:
         links:
           - label: Gizlilik bildirimini oku
             to: page:privacy
-          - label: Bütün gereksinimleri gör
-            href: "{{REQUIREMENTS_URL}}"

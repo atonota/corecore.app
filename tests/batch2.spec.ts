@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { PAGES, model, open } from './helpers';
 import { SITE_BASE } from '../src/site.config.mjs';
+import { findBanned } from '../scripts/white-label-guard.mjs';
 
 // Batch 2 (owner's feedback, 1 December 2026): branded checkbox, one radius and spacing scale for
 // cards and controls, levelled job titles with redirects, question headings in the reader's voice.
@@ -145,7 +146,7 @@ test('job titles name level, stack and role; no framework name in a title; a rea
     expect(jobs.some((j: any) => /Full-stack/i.test(j.tr.title)), `${locale} full-stack`).toBe(true);
     for (const j of jobs as any[]) {
       expect(j.tr.title, j.tr.title).toMatch(LEVELS[locale]);
-      expect(j.tr.title, j.tr.title).not.toMatch(/Frappe|Keycloak|ERPNext/);
+      expect(findBanned(j.tr.title), j.tr.title).toEqual([]);
     }
   }
 });

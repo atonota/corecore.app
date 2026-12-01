@@ -10,7 +10,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && PSEUDO_LOCALE=1 SEARCH_INDEXING=true astro build",
+    "build": "astro build && PSEUDO_LOCALE=1 SEARCH_INDEXING=true astro build && node scripts/white-label-guard.mjs",
+    "check:white-label": "node scripts/white-label-guard.mjs",
     "build:site": "astro build",
     "preview": "node scripts/serve.mjs --dir dist",
     "astro": "astro",
