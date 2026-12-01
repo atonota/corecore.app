@@ -254,10 +254,17 @@ for (const p of TEMPLATE_PAGES) {
       }
     });
     await page.waitForLoadState('networkidle');
-    const broken = await page.$$eval('main img', (els) =>
-      els.filter((e) => !(e as HTMLImageElement).complete || (e as HTMLImageElement).naturalWidth === 0).map((e) => (e as HTMLImageElement).currentSrc),
-    );
-    expect(broken).toEqual([]);
+    // A lazy photo can still be decoding when the network goes quiet on a busy runner, so wait for it to finish.
+    // A photo that never loads still fails.
+    await expect
+      .poll(
+        () =>
+          page.$$eval('main img', (els) =>
+            els.filter((e) => !(e as HTMLImageElement).complete || (e as HTMLImageElement).naturalWidth === 0).map((e) => (e as HTMLImageElement).currentSrc),
+          ),
+        { timeout: 20_000 },
+      )
+      .toEqual([]);
     // The chosen file is never much smaller than its box (no blurry upscaling), measured at 1366 and DPR 1.
     await page.setViewportSize({ width: 1366, height: 900 });
     await page.waitForLoadState('networkidle');

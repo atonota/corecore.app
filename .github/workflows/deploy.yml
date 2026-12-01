@@ -46,10 +46,15 @@ jobs:
 
 
   # Owner's decision (1 Dec 2026): publish at once. The tests run in their own job, report, and never hold the deploy back.
+  # The full suite (about 2,700 tests) took longer than 60 minutes in one job, so it runs in four shards.
   test:
-    name: Test
+    name: Test (${{ matrix.shard }}/4)
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     env:
       SITE_URL: https://corecore.app
       SITE_BASE: /
@@ -69,13 +74,13 @@ jobs:
         run: npx playwright install --with-deps chromium webkit
 
       - name: Run Playwright tests
-        run: npx playwright test --project=chromium --project=webkit --project=iphone-13 --project=pseudo
+        run: npx playwright test --project=chromium --project=webkit --project=iphone-13 --project=pseudo --shard=${{ matrix.shard }}/4
 
       - name: Upload Playwright report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: playwright-report
+          name: playwright-report-${{ matrix.shard }}
           path: |
             playwright-report/
             test-results/

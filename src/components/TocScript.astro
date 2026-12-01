@@ -14,10 +14,18 @@
       }
     };
     for (const a of links) a.addEventListener('click', () => mark(a.hash.slice(1)));
+    // An observer callback lists only the targets whose state changed. Keep the full set of targets inside the
+    // reading band and mark the first one in document order, so a later section entering the band below does not
+    // take the mark from the section the reader jumped to.
+    const inBand = new Set<Element>();
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible[0]) mark(visible[0].target.id);
+        for (const e of entries) {
+          if (e.isIntersecting) inBand.add(e.target);
+          else inBand.delete(e.target);
+        }
+        const first = targets.find((t) => inBand.has(t));
+        if (first) mark(first.id);
       },
       { rootMargin: '0px 0px -70% 0px' },
     );
