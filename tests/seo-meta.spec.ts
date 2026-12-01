@@ -47,7 +47,9 @@ test('basic meta: unique title and description, theme colours, icons and manifes
     expect(descriptions.get(`${p.locale} ${description}`), `duplicate description on ${p.url}`).toBeUndefined();
     titles.set(`${p.locale} ${title}`, p.url);
     descriptions.set(`${p.locale} ${description}`, p.url);
-    expect(description.length, p.url).toBeGreaterThan(50);
+    // Bing and Google show about 70 to 160 characters.
+    expect(description.length, p.url).toBeGreaterThanOrEqual(70);
+    expect(description.length, p.url).toBeLessThanOrEqual(160);
     expect(meta(page, 'name', 'theme-color'), p.url).toEqual([BRAND_COLORS.light.bg, BRAND_COLORS.dark.bg]);
     const links = tags(page, 'link');
     for (const rel of ['icon', 'apple-touch-icon', 'manifest']) expect(links.some((l) => l.rel === rel), `${p.url} ${rel}`).toBe(true);

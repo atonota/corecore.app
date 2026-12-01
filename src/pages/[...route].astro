@@ -10,7 +10,7 @@ import { FOOTER } from '../data/registry.mjs';
 import { t, tp } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
 import { getModel, href, resolver, type Route } from '../lib/site';
-import { fill, plain, renderRich } from '../lib/text.mjs';
+import { fill, plain, renderRich, metaDescription } from '../lib/text.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
 import { routeDates, isArticle } from '../lib/seo';
 
@@ -104,7 +104,7 @@ let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
 ---
 
-<Base locale={locale} title={title} description={plain(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system} demo={!!record.demo}>
+<Base locale={locale} title={title} description={metaDescription(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system} demo={!!record.demo}>
   {
     isHome ? (
       <section class="hero" aria-labelledby="hero-title" data-demo={record.demo ? '' : undefined}>

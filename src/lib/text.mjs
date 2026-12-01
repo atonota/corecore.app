@@ -28,6 +28,24 @@ export function plain(text) {
 }
 
 /**
+ * Meta description for search results (at most `max` characters): the summary as plain text,
+ * shortened at a sentence end where possible, otherwise at a word with an ellipsis.
+ */
+export function metaDescription(text, max = 160) {
+  const full = plain(text);
+  if (full.length <= max) return full;
+  const sentences = full.match(/[^.!?]+[.!?]+(\s|$)/g) || [];
+  let out = '';
+  for (const s of sentences) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  if (out.trim().length >= 70) return out.trim();
+  const cut = full.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:–-]+$/, '')}…`;
+}
+
+/**
  * Inline markup. `resolve(target)` turns a link target ("page:trust#kvkk", "product:platform",
  * or an absolute https address after placeholder filling) into an href.
  */
