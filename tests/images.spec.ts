@@ -254,14 +254,16 @@ for (const p of TEMPLATE_PAGES) {
       }
     });
     await page.waitForLoadState('networkidle');
-    // A lazy photo can still be decoding when the network goes quiet on a busy runner, so wait for it to finish.
-    // A photo that never loads still fails.
+    // On a busy runner WebKit can skip a lazy photo that left the viewport before it started loading. Bring every
+    // photo that is not loaded yet back into view and wait for it; a photo whose file is broken still fails.
     await expect
       .poll(
         () =>
-          page.$$eval('main img', (els) =>
-            els.filter((e) => !(e as HTMLImageElement).complete || (e as HTMLImageElement).naturalWidth === 0).map((e) => (e as HTMLImageElement).currentSrc),
-          ),
+          page.$$eval('main img', (els) => {
+            const pending = els.map((e) => e as HTMLImageElement).filter((e) => !e.complete || e.naturalWidth === 0);
+            pending[0]?.scrollIntoView({ block: 'center' });
+            return pending.map((e) => e.currentSrc || e.src);
+          }),
         { timeout: 20_000 },
       )
       .toEqual([]);
