@@ -51,4 +51,16 @@ export default defineConfig({
   outDir: process.env.PSEUDO_LOCALE === '1' ? './dist-pseudo' : './dist',
   devToolbar: { enabled: false },
   integrations: [folderIndexCopies()],
+  // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).
+  vite: {
+    build: {
+      rollupOptions: {
+        output: {
+          assetFileNames: '_astro/[name]-[hash][extname]',
+          chunkFileNames: '_astro/[name]-[hash].js',
+          entryFileNames: '_astro/[name]-[hash].js',
+        },
+      },
+    },
+  },
 });
