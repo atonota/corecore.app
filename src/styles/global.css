@@ -725,8 +725,8 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   color: var(--c-ink-2);
 }
 
-/* Listing pages: the page head and the card list are one section gap apart, not two. */
-.page-head--listing {
+/* Listing and detail pages: the page head and the first block are one section gap apart, not two. */
+.page-head--joined {
   padding-block-end: var(--sp-4);
 }
 

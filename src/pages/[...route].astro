@@ -132,7 +132,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
         </div>
       </section>
     ) : (
-      <section class:list={['page-head', listingType && 'page-head--listing']} data-demo={record.demo ? '' : undefined}>
+      <section class:list={['page-head', (listingType || isDetail) && 'page-head--joined']} data-demo={record.demo ? '' : undefined}>
         <div class="wrap">
           <Breadcrumbs trail={model.trail(route)} locale={locale} />
           {eyebrow && <p class="eyebrow">{eyebrow}</p>}
@@ -169,7 +169,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
 
   {
     tr.body && !listingType && (
-      <section class:list={['section', 'section--body', nextTint() && 'section--tint']} aria-label={plain(tr.title)} data-demo={record.demo ? '' : undefined}>
+      <section class:list={['section', 'section--body', nextTint() && 'section--tint', isDetail && 'section--after-head']} aria-label={plain(tr.title)} data-demo={record.demo ? '' : undefined}>
         <div class="wrap">
           <div class="prose" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />
         </div>
