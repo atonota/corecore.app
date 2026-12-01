@@ -64,8 +64,9 @@ test('header and footer: only published registry pages, in spec order, empty gro
       const r = model.get(`page:${id}`, locale);
       if (r) expect(footer, `${locale} ${id}`).toContain(`href="${SITE_BASE}${r.url}"`);
     }
-    // The site sets no cookies, so the cookie settings action is hidden.
-    expect(textOf(footer)).not.toContain(messages[locale]['footer.cookie_settings']);
+    // Round 4: the footer reopens the consent banner; without JavaScript it leads to the cookie settings section.
+    expect(textOf(footer)).toContain(messages[locale]['footer.cookie_settings']);
+    expect(footer).toContain(`href="${SITE_BASE}${model.get('page:cookies', locale).url}#settings" data-consent-open`);
   }
 });
 

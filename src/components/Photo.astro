@@ -5,7 +5,7 @@
 import { Picture } from 'astro:assets';
 import { photo } from '../lib/photos';
 
-type Variant = 'hero' | 'head' | 'card' | 'avatar' | 'portrait';
+type Variant = 'hero' | 'head' | 'card' | 'wide' | 'avatar' | 'portrait';
 interface Props {
   id: string;
   locale: string;
@@ -25,6 +25,8 @@ const VARIANTS: Record<Variant, { widths: number[]; sizes: string }> = {
     sizes:
       '(min-width: 72rem) 22rem, (min-width: 60rem) calc(33.3vw - 2rem), (min-width: 48rem) calc(50vw - 2.25rem), (min-width: 40rem) calc(50vw - 1.75rem), calc(100vw - 2rem)',
   },
+  /** A card that spans its row (featured, or the first or last card of an uneven list). */
+  wide: { widths: [400, 640, 900, 1200], sizes: '(min-width: 72rem) 38rem, (min-width: 60rem) 55vw, (min-width: 40rem) calc(50vw - 2rem), calc(100vw - 2rem)' },
   avatar: { widths: [64, 128, 192], sizes: '3.5rem' },
   portrait: { widths: [120, 240, 360, 540], sizes: '(min-width: 72rem) 16.5rem, (min-width: 60rem) calc(33.3vw - 2rem), (min-width: 40rem) calc(50vw - 2.5rem), 6rem' },
 };

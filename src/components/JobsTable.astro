@@ -1,0 +1,47 @@
+---
+// Open roles as a table: role, team, location and date. It scrolls inside its own box on phones.
+import { t } from '../i18n/index.mjs';
+import { formatDate } from '../i18n/format.mjs';
+import { href, type Route } from '../lib/site';
+import { fill } from '../lib/text.mjs';
+
+interface Props {
+  routes: Route[];
+  locale: string;
+  labelledby: string;
+}
+const { routes, locale, labelledby } = Astro.props;
+---
+
+<div class="table-wrap jobs-wrap" role="region" aria-labelledby={labelledby} tabindex="0">
+  <table class="jobs">
+    <thead>
+      <tr>
+        <th scope="col">{t(locale, 'jobs.role')}</th>
+        <th scope="col">{t(locale, 'jobs.team')}</th>
+        <th scope="col">{t(locale, 'jobs.location')}</th>
+        <th scope="col">{t(locale, 'jobs.date')}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        routes.map((r) => {
+          const tr = r.tr as { location?: string; team?: string };
+          const date = (r.record as any).date as string;
+          return (
+            <tr data-demo={(r.record as any).demo ? '' : undefined}>
+              <th scope="row">
+                <a href={href(r)}>{fill(r.tr.title)}</a>
+              </th>
+              <td>{tr.team ? fill(tr.team) : ''}</td>
+              <td>{tr.location ? fill(tr.location) : ''}</td>
+              <td>
+                <time datetime={date}>{formatDate(locale, date)}</time>
+              </td>
+            </tr>
+          );
+        })
+      }
+    </tbody>
+  </table>
+</div>

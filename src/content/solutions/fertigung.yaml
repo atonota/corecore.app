@@ -17,6 +17,9 @@ translations:
     slug: "produktion"
     title: "Produktion"
     summary: "Schichtbetrieb, Urlaubsplanung und Freigaben für Werke, in denen die meisten Menschen an der Maschine arbeiten und nicht am Schreibtisch."
+    metric:
+      value: "-45 %"
+      label: "Kurzfristige Schichtwechsel"
     body: |
       ### Für wen?
       Für Werke mit Schichtbetrieb, in denen die meisten Mitarbeitenden keinen eigenen Computer haben.
@@ -39,6 +42,9 @@ translations:
     slug: "manufacturing"
     title: "Manufacturing"
     summary: "Shift work, leave planning and approvals for plants where most people work at a machine rather than a desk."
+    metric:
+      value: "-45%"
+      label: "Short-notice shift changes"
     body: |
       ### Who is it for?
       For plants running shifts, where most employees have no computer of their own.
@@ -61,6 +67,9 @@ translations:
     slug: "uretim"
     title: "Üretim"
     summary: "Çalışanların çoğunun masa başında değil, makine başında olduğu fabrikalar için vardiya, izin planlama ve onaylar."
+    metric:
+      value: "-%45"
+      label: "Son dakika vardiya değişikliği"
     body: |
       ### Kimler için?
       Vardiyalı çalışan ve çalışanlarının çoğunun kendine ait bir bilgisayarı olmayan fabrikalar için.

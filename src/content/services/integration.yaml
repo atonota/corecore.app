@@ -17,6 +17,32 @@ translations:
       Kaum ein Unternehmen fängt bei null an. Buchhaltung, Zeiterfassung oder ein eigenes Portal laufen längst. Wir verbinden diese Systeme über die offene API mit dem Panel, damit niemand Zahlen von einem Bildschirm in den nächsten abschreibt.
 
       Jede Integration erhält Tests und eine kurze Dokumentation.
+    sections:
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: "So entsteht eine Integration"
+        intro: "Jede Verbindung folgt demselben Weg, damit am Ende nichts Unerwartetes durch die Leitung fließt."
+        items:
+          - title: "Landkarte der Systeme"
+            text: "Wir erfassen, welche Programme bei Ihnen laufen und welche Daten zwischen ihnen wandern sollen."
+          - title: "Entwurf der Verbindung"
+            text: "Wir legen fest, welche Felder fließen, in welche Richtung und wie oft. Sie geben den Entwurf frei."
+          - title: "Bauen und testen"
+            text: "Die Verbindung entsteht über die offene API von {{PRODUCT_NAME}} und erhält automatische Tests."
+          - title: "Übergabe"
+            text: "Sie erhalten eine kurze Dokumentation und wissen, wen Sie fragen, wenn sich ein System ändert."
+      - id: start
+        layout: cta
+        heading: "Schluss mit dem Abtippen"
+        intro: "Nennen Sie uns die Systeme, die bei Ihnen schon laufen. Wir sagen Ihnen, welche Verbindung sich lohnt und womit Sie beginnen sollten."
+        links:
+          - label: "Integration besprechen"
+            to: page:contact
+            query: { intent: sales, service_id: integration }
+          - label: "Alle Dienstleistungen"
+            to: page:services
+
   en-GB:
     status: "published"
     slug: "integrations"
@@ -26,6 +52,32 @@ translations:
       Hardly any company starts from scratch. Accounting, time tracking or an in-house portal are already running. We connect them to the panel through the open API, so nobody copies figures from one screen to the next.
 
       Every integration comes with tests and short documentation.
+    sections:
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: "How an integration comes together"
+        intro: "Every connection takes the same path, so nothing unexpected flows down the line at the end."
+        items:
+          - title: "Map of systems"
+            text: "We record which programs you run and which data should travel between them."
+          - title: "Connection design"
+            text: "We decide which fields flow, in which direction and how often. You approve the design."
+          - title: "Build and test"
+            text: "The connection is built on the open {{PRODUCT_NAME}} API and gets automated tests."
+          - title: "Handover"
+            text: "You receive short documentation and know whom to ask when a system changes."
+      - id: start
+        layout: cta
+        heading: "No more retyping"
+        intro: "Name the systems you already run. We will tell you which connection pays off and where to begin."
+        links:
+          - label: "Discuss an integration"
+            to: page:contact
+            query: { intent: sales, service_id: integration }
+          - label: "All services"
+            to: page:services
+
   tr-TR:
     status: "published"
     slug: "entegrasyonlar"
@@ -35,3 +87,28 @@ translations:
       Neredeyse hiçbir şirket sıfırdan başlamaz. Muhasebe, mesai takibi ya da şirket içi bir portal zaten çalışıyordur. Biz bunları açık API üzerinden panele bağlarız. Böylece kimse bir ekrandaki rakamları öbür ekrana kopyalamak zorunda kalmaz.
 
       Her entegrasyon, testleri ve kısa bir belgesiyle birlikte teslim edilir.
+    sections:
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: "Bir entegrasyon nasıl ortaya çıkar?"
+        intro: "Her bağlantı aynı yolu izler. Böylece sonunda hattan beklenmedik hiçbir şey akmaz."
+        items:
+          - title: "Sistem haritası"
+            text: "Şirketinizde hangi programların çalıştığını ve aralarında hangi verilerin dolaşacağını kayda geçiririz."
+          - title: "Bağlantı tasarımı"
+            text: "Hangi alanların, hangi yönde ve ne sıklıkla akacağını belirleriz. Tasarımı siz onaylarsınız."
+          - title: "Geliştirme ve test"
+            text: "Bağlantı {{PRODUCT_NAME}} platformunun açık API katmanı üzerinde kurulur ve otomatik testlerle güvenceye alınır."
+          - title: "Teslim"
+            text: "Kısa bir belge alırsınız. Bir sistem değiştiğinde kime soracağınızı da bilirsiniz."
+      - id: start
+        layout: cta
+        heading: "Elle yeniden yazmaya son"
+        intro: "Şirketinizde çalışan sistemleri bize sayın. Hangi bağlantının zahmetine değeceğini ve işe nereden başlamanız gerektiğini söyleyelim."
+        links:
+          - label: "Entegrasyonu konuşalım"
+            to: page:contact
+            query: { intent: sales, service_id: integration }
+          - label: "Bütün hizmetler"
+            to: page:services

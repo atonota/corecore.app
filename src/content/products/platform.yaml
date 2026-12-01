@@ -87,7 +87,7 @@ translations:
         items:
           - title: Testphase
             price: 0
-            value: 14 Tage, alle Funktionen
+            value: 14 Tage, alle Funktionen
             text: |
               - Bis zu 5 Personen
               - Keine Zahlungsangaben nötig
@@ -126,6 +126,17 @@ translations:
             text: Jedes Unternehmen erhält eine eigene Umgebung mit einer eigenen Datenbank. Die Daten verschiedener Kunden teilen sich nie eine Datenbank.
           - title: Kann die KI Daten ohne mich ändern?
             text: Nein. Jede schreibende Aktion wartet auf die Freigabe einer Person, und der Server lehnt Aktionen ohne Freigabe ab.
+      - id: start
+        layout: cta
+        heading: Sehen Sie das Panel mit eigenen Augen
+        intro: In einer kurzen Vorführung zeigen wir Ihnen den heutigen Stand der Plattform, ohne Folienschlacht und ohne geschönte Bildschirme. Was noch wächst, nennen wir beim Namen.
+        links:
+          - label: Demo anfragen
+            to: page:contact
+            query: { intent: demo, product_id: platform }
+          - label: Alle Produkte
+            to: page:products
+
   en-GB:
     status: published
     slug: platform
@@ -208,7 +219,7 @@ translations:
         items:
           - title: Trial
             price: 0
-            value: 14 days, every feature
+            value: 14 days, every feature
             text: |
               - Up to 5 people
               - No payment details needed
@@ -247,6 +258,17 @@ translations:
             text: Each company gets its own site with its own database. Different customers' data never share a database.
           - title: Can the AI change data without me?
             text: No. Every action that writes data waits for a person's approval, and the server rejects actions without it.
+      - id: start
+        layout: cta
+        heading: See the panel for yourself
+        intro: In a short walkthrough we show you where the platform stands today, with no slide marathon and no polished mock-ups. Whatever is still growing, we name plainly.
+        links:
+          - label: Request a demo
+            to: page:contact
+            query: { intent: demo, product_id: platform }
+          - label: All products
+            to: page:products
+
   tr-TR:
     status: published
     slug: platform
@@ -329,7 +351,7 @@ translations:
         items:
           - title: Deneme
             price: 0
-            value: 14 gün, bütün özellikler
+            value: 14 gün, bütün özellikler
             text: |
               - En çok 5 kişi
               - Ödeme bilgisi gerekmez
@@ -368,3 +390,13 @@ translations:
             text: Her şirket, kendi veritabanıyla birlikte kendine ait bir site alır. Farklı müşterilerin verileri hiçbir zaman aynı veritabanını paylaşmaz.
           - title: AI benim onayım olmadan veri değiştirebilir mi?
             text: Hayır. Veri yazan her işlem bir kişinin onayını bekler. Sunucu, onayı olmayan işlemleri geri çevirir.
+      - id: start
+        layout: cta
+        heading: Paneli kendi gözlerinizle görün
+        intro: Kısa bir tanıtımda platformun bugünkü durumunu gösteriyoruz. Slayt yağmuru da, süslenmiş ekranlar da yok. Hâlâ büyüyen ne varsa adını açıkça koyuyoruz.
+        links:
+          - label: Tanıtım isteyin
+            to: page:contact
+            query: { intent: demo, product_id: platform }
+          - label: Bütün ürünler
+            to: page:products

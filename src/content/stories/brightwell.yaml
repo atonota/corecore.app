@@ -17,6 +17,9 @@ translations:
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: KI mit klaren Regeln"
     summary: "Das Team wollte Routinearbeit an die KI abgeben, die Datenschutzbeauftragte wollte Beweise: wie Brightwell Analytics beides bekam und jede Entscheidung in eigener Hand behielt."
+    metric:
+      value: "12 Std."
+      label: "Eingesparte Routinearbeit pro Woche"
     body: |
       ### Ausgangslage
       Das Team wollte die KI für Routinearbeit einsetzen: Stammdaten bereinigen, Berichte vorbereiten. Die Datenschutzbeauftragte bestand auf Kontrolle und lückenlosen Nachweisen.
@@ -28,9 +31,9 @@ translations:
         layout: "stats"
         heading: "Was sich verändert hat"
         items:
-          - value: "100 %"
+          - value: "100 %"
             title: "protokollierte KI-Aktionen"
-          - value: "12 Std."
+          - value: "12 Std."
             title: "gesparte Zeit pro Woche"
           - value: "0"
             title: "Änderungen ohne Freigabe"
@@ -47,6 +50,9 @@ translations:
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: AI with clear rules"
     summary: "The team wanted to hand routine work to the AI, and the data protection officer wanted proof: how Brightwell Analytics got both and kept every decision in its own hands."
+    metric:
+      value: "12 hrs"
+      label: "Routine work saved every week"
     body: |
       ### Starting point
       The team wanted AI for routine work: cleaning up master data, preparing reports. The data protection officer insisted on control and a complete audit trail.
@@ -60,7 +66,7 @@ translations:
         items:
           - value: "100%"
             title: "AI actions logged"
-          - value: "12 hrs"
+          - value: "12 hrs"
             title: "saved per week"
           - value: "0"
             title: "changes without approval"
@@ -77,6 +83,9 @@ translations:
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: açık kurallarla AI"
     summary: "Ekip rutin işleri AI asistanına bırakmak istiyordu, veri koruma sorumlusu ise kanıt. Brightwell Analytics ikisine birden nasıl ulaştı, her kararı da nasıl kendi elinde tuttu?"
+    metric:
+      value: "12 saat"
+      label: "Haftada kazanılan rutin iş zamanı"
     body: |
       ### Başlangıç
       Ekip, ana verileri temizlemek ve raporları hazırlamak gibi rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu ise kontrolün elden bırakılmamasında ve eksiksiz bir denetim izinde ısrar ediyordu.
@@ -90,7 +99,7 @@ translations:
         items:
           - value: "%100"
             title: "kayda geçen AI işlemi"
-          - value: "12 saat"
+          - value: "12 saat"
             title: "haftada kazanılan zaman"
           - value: "0"
             title: "onaysız değişiklik"

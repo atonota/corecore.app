@@ -21,6 +21,19 @@ translations:
             text: Das Projektteam und externe Entwickler arbeiten mit dem Werkzeugsatz. Sie selbst nutzen die Anwendungen, die daraus entstehen.
           - title: Warum der Name?
             text: Das englische Wort „core“ bedeutet Kern. Der Name steht für ein solides Fundament, Schicht um Schicht gebaut.
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: Das Unternehmen in Zahlen
+        items:
+          - value: "24"
+            title: "Menschen in Berlin, Istanbul und London"
+          - value: "3"
+            title: "Sprachen ab dem ersten Tag"
+          - value: "12"
+            title: "Pilotunternehmen in der Vorschau"
+          - value: "100 %"
+            title: "Quellcode unter offener Lizenz"
       - id: arbeitsweise
         layout: cards
         heading: Wie wir arbeiten
@@ -73,6 +86,21 @@ translations:
         links:
           - label: Zur Website von {{IDENTITY_NAME}}
             href: "{{IDENTITY_SITE_URL}}"
+      - id: investor
+        layout: prose
+        demo: true
+        heading: Ein Investor, der beide Hälften trägt
+        intro: |
+          Ein Bogen hält nur, wenn beide Seiten tragen. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat deshalb nicht in eine Hälfte investiert, sondern in beide: in {{PRODUCT_NAME}} und in {{IDENTITY_NAME}}.
+
+          {{INVESTOR_NAME}} baut und begleitet offene, europäisch gedachte Softwarefundamente. Die Holding bringt Kapital mit, das in Jahren denkt, und Menschen, die Software selbst gebaut und betrieben haben. Lizenz, Roadmap und technische Entscheidungen bleiben beim Team.
+
+          Wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist und wie die Zusammenarbeit geregelt ist, erzählt die Seite [Investor Relations](page:investors).
+        links:
+          - label: Zu Investor Relations
+            to: page:investors
+          - label: Website von {{INVESTOR_NAME}}
+            href: "{{INVESTOR_URL}}"
       - id: lizenzen
         layout: table
         heading: Open Source und Lizenzen
@@ -128,7 +156,7 @@ translations:
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
-        layout: facts
+        layout: timeline
         heading: Bisherige Meilensteine
         intro: Hier stehen nur Daten, die sich in den Projektunterlagen belegen lassen.
         items:
@@ -182,6 +210,19 @@ translations:
             text: The project team and outside developers work with the toolkit. You use the applications that grow out of it.
           - title: Why the name?
             text: “Core” means the heart of something. The name stands for a solid foundation, built layer by layer.
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: The company in numbers
+        items:
+          - value: "24"
+            title: "people in Berlin, Istanbul and London"
+          - value: "3"
+            title: "languages from day one"
+          - value: "12"
+            title: "pilot companies in the preview"
+          - value: "100%"
+            title: "of the source code under an open licence"
       - id: arbeitsweise
         layout: cards
         heading: How we work
@@ -234,6 +275,21 @@ translations:
         links:
           - label: Visit the {{IDENTITY_NAME}} site
             href: "{{IDENTITY_SITE_URL}}"
+      - id: investor
+        layout: prose
+        demo: true
+        heading: An investor who carries both halves
+        intro: |
+          An arch only stands if both sides bear weight. That is why the holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) did not invest in one half but in both: in {{PRODUCT_NAME}} and in {{IDENTITY_NAME}}.
+
+          {{INVESTOR_NAME}} builds and backs open, European-minded software foundations. It brings capital that thinks in years, and people who have built and run software themselves. Licence, roadmap and technical decisions stay with the team.
+
+          Who {{INVESTOR_NAME}} is, why the holding came on board and how the partnership is governed are told on the [investor relations](page:investors) page.
+        links:
+          - label: Go to investor relations
+            to: page:investors
+          - label: Visit {{INVESTOR_NAME}}
+            href: "{{INVESTOR_URL}}"
       - id: lizenzen
         layout: table
         heading: Open source and licences
@@ -289,7 +345,7 @@ translations:
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
-        layout: facts
+        layout: timeline
         heading: Milestones so far
         intro: This list holds only dates that the project documents can back up.
         items:
@@ -328,7 +384,7 @@ translations:
   tr-TR:
     status: published
     title: İşletme yazılımları için açık bir temel
-    summary: Bu sayfada {{PRODUCT_NAME}} platformunun ne olduğunu, hangi sağlam omuzlarda yükseldiğini, ekibin hangi kurallarla çalıştığını ve şimdiye dek geride kalan kilometre taşlarını bulacaksınız.
+    summary: "{{PRODUCT_NAME}} nedir, hangi omuzlarda yükselir, ekip hangi kurallarla çalışır ve şimdiye dek hangi kilometre taşlarını geride bıraktı?"
     sections:
       - id: ueberblick
         layout: facts
@@ -343,6 +399,19 @@ translations:
             text: Araç takımıyla proje ekibi ve dış geliştiriciler çalışır. Siz ise bu atölyede doğan uygulamaları kullanırsınız.
           - title: Adı nereden geliyor?
             text: İngilizcedeki “core” kelimesi çekirdek demektir. Ad, katman katman yükselen sağlam bir temeli anlatır.
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: Rakamlarla şirket
+        items:
+          - value: "24"
+            title: "Berlin, İstanbul ve Londra'da çalışan kişi"
+          - value: "3"
+            title: "ilk günden desteklenen dil"
+          - value: "12"
+            title: "önizlemedeki pilot şirket"
+          - value: "%100"
+            title: "açık lisanslı kaynak kod"
       - id: arbeitsweise
         layout: cards
         heading: Nasıl çalışıyoruz?
@@ -395,6 +464,21 @@ translations:
         links:
           - label: "{{IDENTITY_NAME}} sitesine gidin"
             href: "{{IDENTITY_SITE_URL}}"
+      - id: investor
+        layout: prose
+        demo: true
+        heading: İki yarıyı birden taşıyan yatırımcı
+        intro: |
+          Bir kemer, ancak iki yanı da yük taşıdığında ayakta kalır. Bu yüzden [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi yalnız bir yarıya değil, ikisine birden yatırım yaptı: {{PRODUCT_NAME}} platformuna ve {{IDENTITY_NAME}} ürününe.
+
+          {{INVESTOR_NAME}}, açık ve Avrupa'yı gözeten yazılım temelleri kuran ve onlara eşlik eden bir holdingdir. Yıllarla düşünen sermayeyi ve yazılımı kendi elleriyle kurup işletmiş insanları masaya getiriyor. Lisans, yol haritası ve teknik kararlar ise ekipte kalıyor.
+
+          {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını ve ortaklığın nasıl yönetildiğini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
+        links:
+          - label: Yatırımcı ilişkilerine gidin
+            to: page:investors
+          - label: "{{INVESTOR_NAME}} sitesine gidin"
+            href: "{{INVESTOR_URL}}"
       - id: lizenzen
         layout: table
         heading: Açık kaynak ve lisanslar
@@ -450,7 +534,7 @@ translations:
             icon: building
             text: 1 Example Street, London EX1 2MP
       - id: meilensteine
-        layout: facts
+        layout: timeline
         heading: Şimdiye kadarki kilometre taşları
         intro: Bu listede yalnız proje belgeleriyle kanıtlanabilen tarihler yer alır.
         items:

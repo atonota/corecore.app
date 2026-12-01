@@ -9,12 +9,16 @@ product_ids:
   - "platform"
 service_ids:
   - "einfuehrung"
+demo: true
 translations:
   de-DE:
     status: "published"
     slug: "urlaub-mit-freigabe"
     title: "Urlaub mit Freigabe"
     summary: "Urlaubsanträge, die nicht mehr in Postfächern und Ablagekörben verschwinden, sondern sauber freigegeben und protokolliert werden."
+    metric:
+      value: "-70 %"
+      label: "Bearbeitungszeit je Urlaubsantrag"
     body: |
       ### Für wen?
       Für Personalabteilungen und Führungskräfte, die Urlaub heute noch per E-Mail, Tabelle oder Papierformular verwalten.
@@ -37,6 +41,9 @@ translations:
     slug: "leave-with-approval"
     title: "Leave with approval"
     summary: "Leave requests that no longer vanish into inboxes and in-trays, but are approved cleanly and logged."
+    metric:
+      value: "-70%"
+      label: "Handling time per leave request"
     body: |
       ### Who is it for?
       For HR teams and managers who still handle leave by email, spreadsheet or paper form.
@@ -59,6 +66,9 @@ translations:
     slug: "onayli-izin-yonetimi"
     title: "Onaylı izin yönetimi"
     summary: "Artık e-posta kutularında ve evrak sepetlerinde kaybolmayan, düzgünce onaylanıp kayda geçen izin talepleri."
+    metric:
+      value: "-%70"
+      label: "İzin talebi başına işlem süresi"
     body: |
       ### Kimler için?
       İzinleri hâlâ e-postayla, tabloyla ya da kâğıt formla yöneten insan kaynakları ekipleri ve yöneticiler için.

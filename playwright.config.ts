@@ -10,6 +10,14 @@ const BASE_PATH = rawBase ? `/${rawBase}/` : '/';
 export const BASE_URL = `http://127.0.0.1:${PORT}${BASE_PATH}`;
 export const PSEUDO_URL = `http://127.0.0.1:${PORT + 1}${BASE_PATH}`;
 
+// Round 4: the consent banner covers 30 to 45 percent of the viewport on a first visit. Every test starts
+// with a stored choice (all rejected) so the banner stays closed; tests/consent.spec.ts starts without it.
+const decided = JSON.stringify({ v: 1, analytics: false, marketing: false, date: new Date().toISOString() });
+export const CONSENT_STATE = {
+  cookies: [],
+  origins: [PORT, PORT + 1].map((p) => ({ origin: `http://127.0.0.1:${p}`, localStorage: [{ name: 'site-consent', value: decided }] })),
+};
+
 // Firefox is not part of the matrix (owner decision); Chromium and WebKit only.
 export default defineConfig({
   testDir: './tests',
@@ -25,6 +33,7 @@ export default defineConfig({
   use: {
     baseURL: BASE_URL,
     trace: 'retain-on-failure',
+    storageState: CONSENT_STATE,
     screenshot: 'only-on-failure',
   },
   webServer: [

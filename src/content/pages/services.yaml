@@ -14,6 +14,65 @@ translations:
       - id: alle
         layout: services
         heading: Alle Dienstleistungen
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: So verläuft eine Zusammenarbeit
+        intro: Kein Projekt beginnt mit einem Formular, sondern mit einem Gespräch. Danach folgen fünf Etappen, und an jeder wissen Sie, wer gerade am Zug ist.
+        items:
+          - title: Erstgespräch
+            text: Eine Stunde, ein Bildschirm, Ihre Fragen. Wir hören zu, bevor wir irgendetwas vorschlagen, und sagen offen, was das Produkt heute kann.
+          - title: Bestandsaufnahme
+            text: Wir sitzen mit Ihren Leuten zusammen und zeichnen Abläufe, Rollen und Datenquellen auf. Am Ende steht ein kurzer Plan mit klarem Umfang und festem Preis.
+          - title: Einführung
+            text: Ein festes Team richtet Ihre Umgebung ein, übernimmt Ihre Daten und prüft sie mit Ihnen, Stichprobe für Stichprobe.
+          - title: Schulung
+            text: Kurze Einheiten mit Ihren eigenen Daten. Führungskräfte entscheiden danach einen Antrag in Sekunden, auch auf dem Smartphone.
+          - title: Betreuung
+            text: Updates, Sicherungen und Überwachung übernehmen wir. Sie erhalten jeden Monat einen kurzen Bericht und einen festen Ansprechpartner.
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: Was in jeder Leistung steckt
+        intro: Ganz gleich, ob Sie nur eine Schulung buchen oder die ganze Einführung, diese Zusagen gelten immer.
+        items:
+          - title: Ein festes Team
+            icon: people
+            text: Dieselben Menschen vom Erstgespräch bis zum Start. Niemand muss Ihre Geschichte zweimal hören.
+          - title: Fester Preis
+            icon: coin
+            text: Umfang und Preis stehen vor dem Start fest, in Euro und ohne Kleingedrucktes.
+          - title: Geprüfte Daten
+            icon: check
+            text: Jede Datenübernahme wird mit Ihnen gemeinsam stichprobenartig geprüft.
+          - title: Lernen am eigenen Fall
+            icon: learn
+            text: Geschult wird an Ihren eigenen Daten, nicht an Lehrbuchbeispielen.
+          - title: Dokumentation
+            icon: log
+            text: Jede Einrichtung und jede Integration erhält eine kurze, verständliche Beschreibung.
+          - title: Drei Sprachen
+            icon: globe
+            text: Beratung und Unterlagen auf Deutsch, Englisch oder Türkisch, ganz wie Ihr Team es braucht.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Aus einem Pilotprojekt
+        items:
+          - text: Sie haben zuerst zugehört, dann gezeichnet und erst ganz am Ende eingerichtet. Am Starttag wusste jede Schichtleitung, wo sie klicken muss.
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: Leiterin Personal, Nordlicht Logistik GmbH (Demo)
+      - id: start
+        layout: cta
+        heading: Erzählen Sie uns von Ihrem Betrieb
+        intro: Ein erstes Gespräch kostet nichts und verpflichtet zu nichts. Danach wissen Sie, welche Leistung Ihnen wirklich hilft und welche Sie getrost weglassen können.
+        links:
+          - label: Gespräch vereinbaren
+            to: page:contact
+            query: { intent: sales }
+          - label: Produkte ansehen
+            to: page:products
   en-GB:
     status: published
     title: Services
@@ -24,6 +83,65 @@ translations:
       - id: alle
         layout: services
         heading: All services
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: How an engagement runs
+        intro: No project starts with a form. It starts with a conversation. Five stages follow, and at each one you know whose move it is.
+        items:
+          - title: First conversation
+            text: One hour, one screen, your questions. We listen before we suggest anything, and say openly what the product can do today.
+          - title: Discovery
+            text: We sit down with your people and map processes, roles and data sources. At the end comes a short plan with a clear scope and a fixed price.
+          - title: Implementation
+            text: A dedicated team sets up your environment, brings your data across and checks it with you, sample by sample.
+          - title: Training
+            text: Short sessions using your own data. Afterwards, managers decide a request in seconds, even on a phone.
+          - title: Managed support
+            text: We take care of updates, backups and monitoring. Every month you receive a short report, and you always have a named contact.
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: What comes with every service
+        intro: Whether you book a single training session or the full implementation, these promises always hold.
+        items:
+          - title: A dedicated team
+            icon: people
+            text: The same people from the first conversation to go-live. Nobody has to hear your story twice.
+          - title: A fixed price
+            icon: coin
+            text: Scope and price are agreed before work starts, in euros and with no small print.
+          - title: Checked data
+            icon: check
+            text: Every data migration is spot-checked together with you.
+          - title: Learning on real cases
+            icon: learn
+            text: Training uses your own data, not textbook examples.
+          - title: Documentation
+            icon: log
+            text: Every set-up and every integration comes with a short, readable description.
+          - title: Three languages
+            icon: globe
+            text: Advice and documents in German, English or Turkish, just as your team needs them.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: From a pilot project
+        items:
+          - text: They listened first, then sketched, and only at the very end did they set anything up. On go-live day every shift lead knew exactly where to click.
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: Head of HR, Nordlicht Logistik GmbH (Demo)
+      - id: start
+        layout: cta
+        heading: Tell us about your business
+        intro: A first conversation costs nothing and commits you to nothing. Afterwards you will know which service truly helps, and which you can safely leave out.
+        links:
+          - label: Arrange a conversation
+            to: page:contact
+            query: { intent: sales }
+          - label: Explore the products
+            to: page:products
   tr-TR:
     status: published
     title: Hizmetler
@@ -34,3 +152,62 @@ translations:
       - id: alle
         layout: services
         heading: Bütün hizmetler
+      - id: ablauf
+        layout: steps
+        demo: true
+        heading: Bir iş birliği nasıl ilerler?
+        intro: Hiçbir proje bir formla başlamaz, bir sohbetle başlar. Ardından beş aşama gelir. Her aşamada sıranın kimde olduğunu bilirsiniz.
+        items:
+          - title: İlk görüşme
+            text: Bir saat, bir ekran ve sizin sorularınız. Bir şey önermeden önce dinleriz. Ürünün bugün neler yapabildiğini de açıkça söyleriz.
+          - title: Keşif
+            text: Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını haritalarız. Sonunda kapsamı belli, fiyatı sabit kısa bir plan çıkar.
+          - title: Kurulum
+            text: Size ayrılmış bir ekip ortamınızı kurar, verilerinizi taşır ve sizinle birlikte örnek örnek kontrol eder.
+          - title: Eğitim
+            text: Kendi verilerinizle kısa oturumlar. Yöneticiler bundan sonra bir talebi saniyeler içinde, telefondan bile karara bağlar.
+          - title: Bakım ve destek
+            text: Güncellemeleri, yedekleri ve izlemeyi biz üstleniriz. Her ay kısa bir rapor alırsınız ve her zaman adıyla bildiğiniz bir muhatabınız olur.
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: Her hizmette olanlar
+        intro: Yalnızca tek bir eğitim de alsanız, kurulumun tamamını da üstlenmemizi isteseniz, şu sözler her zaman geçerlidir.
+        items:
+          - title: Size ayrılmış ekip
+            icon: people
+            text: İlk görüşmeden canlıya geçişe kadar aynı insanlar. Hikâyenizi kimseye iki kez anlatmazsınız.
+          - title: Sabit fiyat
+            icon: coin
+            text: Kapsam ve fiyat, iş başlamadan euro cinsinden belirlenir. Küçük puntolu sürprizler olmaz.
+          - title: Denetlenmiş veri
+            icon: check
+            text: Her veri aktarımı sizinle birlikte örnekler üzerinden kontrol edilir.
+          - title: Kendi örneğinizle öğrenme
+            icon: learn
+            text: Eğitimde ders kitabı örnekleri değil, sizin kendi verileriniz kullanılır.
+          - title: Belgeler
+            icon: log
+            text: Her kurulum ve her entegrasyon, kısa ve anlaşılır bir açıklamayla teslim edilir.
+          - title: Üç dil
+            icon: globe
+            text: Danışmanlık ve belgeler, ekibinizin ihtiyacına göre Almanca, İngilizce ya da Türkçe.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Pilot projeden
+        items:
+          - text: Önce dinlediler, sonra çizdiler, ancak en sonunda kuruluma geçtiler. Canlıya geçtiğimiz gün her vardiya amiri nereye tıklayacağını biliyordu.
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
+      - id: start
+        layout: cta
+        heading: Bize işletmenizi anlatın
+        intro: İlk görüşme ücretsizdir ve sizi hiçbir şeye bağlamaz. Görüşmenin sonunda hangi hizmetin gerçekten işinize yarayacağını, hangisini gönül rahatlığıyla atlayabileceğinizi bilirsiniz.
+        links:
+          - label: Görüşme ayarlayın
+            to: page:contact
+            query: { intent: sales }
+          - label: Ürünlere göz atın
+            to: page:products

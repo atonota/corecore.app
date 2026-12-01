@@ -17,6 +17,9 @@ translations:
     slug: "handel"
     title: "Handel"
     summary: "Filialen, Kundenkontakte und Onlineverkauf in einem Panel – damit die Kasse in der Altstadt und der Onlineshop dieselbe Kundschaft kennen."
+    metric:
+      value: "-60 %"
+      label: "Doppelte Kundendatensätze"
     body: |
       ### Für wen?
       Für Händler mit mehreren Filialen und einem eigenen Onlineshop.
@@ -39,6 +42,9 @@ translations:
     slug: "retail"
     title: "Retail"
     summary: "Branches, customer contacts and online sales in one panel – so the till in the old town and the online shop know the same customers."
+    metric:
+      value: "-60%"
+      label: "Duplicate customer records"
     body: |
       ### Who is it for?
       For retailers with several branches and an online shop of their own.
@@ -61,6 +67,9 @@ translations:
     slug: "perakende"
     title: "Perakende"
     summary: "Şubeler, müşteri ilişkileri ve internetten satış tek panelde. Böylece çarşıdaki kasa da internet mağazası da aynı müşterileri tanır."
+    metric:
+      value: "-%60"
+      label: "Mükerrer müşteri kaydı"
     body: |
       ### Kimler için?
       Birden çok şubesi ve kendine ait bir internet mağazası olan perakendeciler için.

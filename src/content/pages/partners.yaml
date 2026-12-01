@@ -11,18 +11,38 @@ translations:
     body: |
       Partner führen {{PRODUCT_NAME}} bei ihren Kunden ein, bauen Erweiterungen oder empfehlen uns weiter. Wir stehen Ihnen dabei mit Schulung, Material und einer festen Ansprechperson zur Seite. Wenn Sie anrufen, erreichen Sie einen Menschen und keine Warteschleife.
     sections:
+      - id: gruende
+        layout: iconlist
+        heading: Warum Partner mit uns wachsen
+        intro: Eine Partnerschaft lohnt sich nur, wenn beide Seiten stärker herausgehen, als sie hineingegangen sind.
+        items:
+          - icon: open
+            title: Offenes Fundament
+            text: Der Code ist offen. Sie bauen auf etwas, das Ihnen niemand wegschließen kann.
+          - icon: learn
+            title: Schulung, die trägt
+            text: Ihr Team lernt das Produkt an echten Beispielen, nicht an Folien.
+          - icon: handshake
+            title: Feste Ansprechperson
+            text: Ein Mensch, der Ihre Kunden kennt und Ihren Anruf annimmt.
+          - icon: globe
+            title: Drei Sprachen
+            text: Material, Oberflächen und Schulungen auf Deutsch, Englisch und Türkisch.
+          - icon: growth
+            title: Gemeinsames Wachstum
+            text: Ihre Erfahrungen aus Projekten fließen direkt in die Roadmap ein.
       - id: stufen
         layout: pricing
         heading: Partnerstufen
         items:
           - title: Empfehlung
-            value: 10 % Provision
+            value: 10 % Provision
             text: |
               - Empfehlungen über einen persönlichen Link
               - Vertriebsmaterial in drei Sprachen
               - Provision auf die ersten zwölf Monate jedes Kunden
           - title: Einführung
-            value: 20 % Rabatt
+            value: 20 % Rabatt
             featured: true
             text: |
               - Zertifizierte Schulung für Ihr Team
@@ -34,6 +54,21 @@ translations:
               - Zugang zu Vorabversionen
               - Gemeinsame Roadmap-Termine
               - Technischer Austausch direkt mit dem Entwicklungsteam
+      - id: vergleich
+        layout: comparison
+        demo: true
+        heading: Die Stufen im Vergleich
+        intro: Jede Stufe baut auf der vorherigen auf. Wechseln können Sie jederzeit, sobald Ihr Geschäft es verlangt.
+        columns: [Leistung, Empfehlung, Einführung, Technologie]
+        rows:
+          - [Vergütung, "10 % Provision", "20 % Rabatt", Nach Vereinbarung]
+          - [Vertriebsmaterial in drei Sprachen, "yes", "yes", "yes"]
+          - [Feste Ansprechperson, "yes", "yes", "yes"]
+          - [Zertifizierte Schulung, "no", "yes", "yes"]
+          - [Eigene Testumgebung für Vorführungen, "no", "yes", "yes"]
+          - [Gemeinsame Kundentermine, "partial", "yes", "yes"]
+          - [Zugang zu Vorabversionen, "no", "partial", "yes"]
+          - [Roadmap-Termine mit dem Entwicklungsteam, "no", "no", "yes"]
       - id: weg
         layout: steps
         heading: Ihr Weg zur Partnerschaft
@@ -57,6 +92,26 @@ translations:
     body: |
       Partners introduce {{PRODUCT_NAME}} to their customers, build extensions or recommend us to others. We stand beside you with training, materials and a dedicated contact. When you call, you reach a person, not a queue.
     sections:
+      - id: gruende
+        layout: iconlist
+        heading: Why partners grow with us
+        intro: A partnership is only worth it if both sides come out stronger than they went in.
+        items:
+          - icon: open
+            title: Open foundation
+            text: The code is open. You build on something nobody can lock away from you.
+          - icon: learn
+            title: Training that sticks
+            text: Your team learns the product through real examples, not slides.
+          - icon: handshake
+            title: A named contact
+            text: A person who knows your customers and picks up when you call.
+          - icon: globe
+            title: Three languages
+            text: Materials, interfaces and training in German, English and Turkish.
+          - icon: growth
+            title: Growing together
+            text: What you learn in projects feeds straight into the roadmap.
       - id: stufen
         layout: pricing
         heading: Partner levels
@@ -80,6 +135,21 @@ translations:
               - Access to preview releases
               - Joint roadmap sessions
               - Technical exchange directly with the development team
+      - id: vergleich
+        layout: comparison
+        demo: true
+        heading: The levels side by side
+        intro: Each level builds on the one before. You can move up whenever your business calls for it.
+        columns: [Benefit, Referral, Implementation, Technology]
+        rows:
+          - [Reward, "10% commission", "20% discount", Tailored]
+          - [Sales material in three languages, "yes", "yes", "yes"]
+          - [A named contact, "yes", "yes", "yes"]
+          - [Certified training, "no", "yes", "yes"]
+          - [Own test environment for demonstrations, "no", "yes", "yes"]
+          - [Joint customer meetings, "partial", "yes", "yes"]
+          - [Access to preview releases, "no", "partial", "yes"]
+          - [Roadmap sessions with the engineering team, "no", "no", "yes"]
       - id: weg
         layout: steps
         heading: Your path to partnership
@@ -103,6 +173,26 @@ translations:
     body: |
       İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size özel bir muhatapla yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
     sections:
+      - id: gruende
+        layout: iconlist
+        heading: İş ortakları neden bizimle büyüyor?
+        intro: Bir ortaklık ancak iki taraf da girdiğinden daha güçlü çıkıyorsa değerlidir.
+        items:
+          - icon: open
+            title: Açık temel
+            text: Kod açıktır. Kimsenin sizden kilitleyip saklayamayacağı bir şeyin üzerine inşa edersiniz.
+          - icon: learn
+            title: Kalıcı eğitim
+            text: Ekibiniz ürünü slaytlarla değil, gerçek örneklerle öğrenir.
+          - icon: handshake
+            title: Sabit muhatap
+            text: Müşterilerinizi tanıyan ve aradığınızda telefonu açan bir insan.
+          - icon: globe
+            title: Üç dil
+            text: Almanca, İngilizce ve Türkçe materyal, arayüz ve eğitim.
+          - icon: growth
+            title: Birlikte büyümek
+            text: Projelerden edindiğiniz deneyim doğrudan yol haritasına yansır.
       - id: stufen
         layout: pricing
         heading: Ortaklık düzeyleri
@@ -126,6 +216,21 @@ translations:
               - Ön sürümlere erişim
               - Ortak yol haritası toplantıları
               - Geliştirme ekibiyle doğrudan teknik fikir alışverişi
+      - id: vergleich
+        layout: comparison
+        demo: true
+        heading: Düzeylerin karşılaştırması
+        intro: Her düzey bir öncekinin üzerine kurulur. İşiniz gerektirdiği anda bir üst düzeye geçebilirsiniz.
+        columns: [Olanak, Öneri ortağı, Kurulum ortağı, Teknoloji ortağı]
+        rows:
+          - [Kazanç, "%10 komisyon", "%20 indirim", Anlaşmaya göre]
+          - [Üç dilde satış materyali, "yes", "yes", "yes"]
+          - [Sabit muhatap, "yes", "yes", "yes"]
+          - [Sertifikalı eğitim, "no", "yes", "yes"]
+          - [Tanıtımlar için ayrı test ortamı, "no", "yes", "yes"]
+          - [Ortak müşteri görüşmeleri, "partial", "yes", "yes"]
+          - [Ön sürümlere erişim, "no", "partial", "yes"]
+          - [Geliştirme ekibiyle yol haritası görüşmeleri, "no", "no", "yes"]
       - id: weg
         layout: steps
         heading: İş ortaklığına giden yol

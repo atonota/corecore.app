@@ -1,4 +1,9 @@
 ---
+// Record cards in a three-column grid (two on tablets, one on phones). The whole card is one link
+// (the title link stretches over it). Each record type has its own character: products show their
+// status, solutions and customer stories put their outcome first, resources carry a type chip.
+// When the last row would hold a single card, the first card spans the row (wide screens) or the
+// last card does (two columns), so no card stands alone.
 import Status from './Status.astro';
 import Photo from './Photo.astro';
 import { t } from '../i18n/index.mjs';
@@ -10,48 +15,83 @@ interface Props {
   routes: Route[];
   locale: string;
   /** Heading level of the card titles. */
-  level?: 2 | 3;
+  level?: 2 | 3 | 4;
+  /** Featured layout: one wide card (resources and news lead items). */
+  featured?: boolean;
+  /** Short label shown as a chip on the card, for example "Featured". */
+  badge?: string;
 }
-const { routes, locale, level = 3 } = Astro.props;
-const Heading = `h${level}` as 'h2' | 'h3';
+const { routes, locale, level = 3, featured = false, badge } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3' | 'h4';
+type Rec = { kind?: string; customer?: string; stage?: 'ready' | 'progress' | 'planned'; date?: string; image?: string; demo?: boolean };
 const eyebrow = (r: Route) => {
-  const rec = r.record as { kind?: string; customer?: string };
+  const rec = r.record as Rec;
   if (r.type === 'customer_story') return fill(rec.customer ?? '');
   if (r.type === 'resource' && rec.kind) return t(locale, `kind.${rec.kind}`);
   if (r.type === 'solution' && rec.kind) return t(locale, `kind.${rec.kind}`);
   return t(locale, `type.${r.type}`);
 };
+const rest = routes.length % 3;
+const n = routes.length;
+/** Layout marks for the card at index i (see the wide-card rules in global.css). */
+const wide = (i: number) => {
+  if (featured) return ['card--featured'];
+  const marks: string[] = [];
+  if (n % 2 === 1 && i === n - 1) marks.push('card--lone2');
+  if (i === 0 && rest === 1) marks.push('card--span3');
+  if (i === 0 && rest === 2) marks.push('card--span2');
+  return marks;
+};
+const cta = (r: Route) => t(locale, ['resource', 'news_item', 'customer_story'].includes(r.type) ? 'card.read' : 'card.more');
 ---
 
-<ul class="cards" role="list">
-  {
-    routes.map((r) => {
-      const rec = r.record as { stage?: 'ready' | 'progress' | 'planned'; date?: string };
-      const location = (r.tr as { location?: string }).location;
-      const image = (r.record as { image?: string }).image;
-      return (
-        <li class:list={['card', image && 'card--media']} data-demo={(r.record as { demo?: boolean }).demo ? '' : undefined}>
-          {image && (
-            <div class="card-media">
-              <Photo id={image} locale={locale} variant="card" decorative />
+<div class="cards-box">
+  <ul class:list={['cards', featured && 'cards--featured']} role="list">
+    {
+      routes.map((r, i) => {
+        const rec = r.record as Rec;
+        const tr = r.tr as { location?: string; metric?: { value: string; label: string } };
+        return (
+          <li class:list={['card', `card--${r.type}`, rec.image && 'card--media', ...wide(i)]} data-kind={rec.kind} data-demo={rec.demo ? '' : undefined}>
+            {rec.image && (
+              <div class="card-media">
+                <Photo id={rec.image} locale={locale} variant={wide(i).length ? 'wide' : 'card'} decorative />
+              </div>
+            )}
+            <div class="card-body">
+              <div class="card-top">
+                <span class:list={['card-eyebrow', r.type === 'resource' && 'chip', r.type === 'customer_story' && 'card-wordmark']}>{eyebrow(r)}</span>
+                {rec.stage && <Status kind={rec.stage} locale={locale} />}
+                {badge && <span class="chip chip--primary">{badge}</span>}
+              </div>
+              <Heading class="card-title">
+                <a href={href(r)}>{fill(r.tr.title)}</a>
+              </Heading>
+              {tr.metric && (
+                <p class="card-metric">
+                  <strong>{fill(tr.metric.value)}</strong>
+                  <span>{fill(tr.metric.label)}</span>
+                </p>
+              )}
+              <p class="card-summary">{fill(r.tr.summary)}</p>
+              {(rec.date || tr.location) && (
+                <p class="card-meta">
+                  {rec.date && <time datetime={rec.date}>{formatDate(locale, rec.date)}</time>}
+                  {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
+                </p>
+              )}
+              <span class="card-cta" aria-hidden="true">
+                {cta(r)}
+                <svg viewBox="0 0 20 20" focusable="false">
+                  <rect x="3" y="9" width="12" height="2.4" rx="1.2" />
+                  <rect x="10" y="5.2" width="7" height="2.4" rx="1.2" transform="rotate(45 13.5 6.4)" />
+                  <rect x="10" y="12.4" width="7" height="2.4" rx="1.2" transform="rotate(-45 13.5 13.6)" />
+                </svg>
+              </span>
             </div>
-          )}
-          <div class="card-top">
-            <span class="card-eyebrow">{eyebrow(r)}</span>
-            {rec.stage && <Status kind={rec.stage} locale={locale} />}
-          </div>
-          <Heading class="card-title">
-            <a href={href(r)}>{fill(r.tr.title)}</a>
-          </Heading>
-          <p class="card-summary">{fill(r.tr.summary)}</p>
-          {(rec.date || location) && (
-            <p class="card-meta">
-              {rec.date && <time datetime={rec.date}>{formatDate(locale, rec.date)}</time>}
-              {location && <span>{t(locale, 'job.location', { location })}</span>}
-            </p>
-          )}
-        </li>
-      );
-    })
-  }
-</ul>
+          </li>
+        );
+      })
+    }
+  </ul>
+</div>

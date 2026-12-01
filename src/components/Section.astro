@@ -3,9 +3,15 @@
 import Feature from './Feature.astro';
 import StatusLegend from './StatusLegend.astro';
 import RecordCards from './RecordCards.astro';
+import NewsList from './NewsList.astro';
+import JobsTable from './JobsTable.astro';
+import ResourceList from './ResourceList.astro';
 import Initials from './Initials.astro';
 import Photo from './Photo.astro';
 import Form from './Form.astro';
+import Icon from './Icon.astro';
+import Status from './Status.astro';
+import Mark from './blocks/Mark.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate, formatPrice } from '../i18n/format.mjs';
 import { getModel, resolver, linkHref, type Route } from '../lib/site';
@@ -44,6 +50,11 @@ const computedType = COMPUTED[section.layout];
 let records: Route[] = computedType ? model.children(computedType, locale) : [];
 if (limit) records = records.slice(0, limit);
 const hidden = computedType && records.length === 0;
+// Blocks that carry their heading inside (call-to-action band) or only for screen readers (pull quote).
+const innerHeading = section.layout === 'cta';
+const quietHeading = afterHead || section.layout === 'pullquote';
+const MARKS = new Set(['yes', 'no', 'partial']);
+const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
 ---
 
 {
@@ -51,11 +62,11 @@ const hidden = computedType && records.length === 0;
     <section
       class:list={['section', tint && 'section--tint', `section--${section.layout}`, afterHead && 'section--after-head']}
       id={section.id}
-      aria-labelledby={section.layout === 'table' ? undefined : titleId}
+      aria-labelledby={['table', 'comparison'].includes(section.layout) || (section.layout === 'jobs' && !limit) ? undefined : titleId}
       data-demo={section.demo ? '' : undefined}
     >
       <div class="wrap">
-        {afterHead ? (
+        {innerHeading ? null : quietHeading ? (
           <h2 id={titleId} class="visually-hidden">
             {fill(section.heading)}
           </h2>
@@ -142,7 +153,7 @@ const hidden = computedType && records.length === 0;
         )}
 
         {section.layout === 'stats' && (
-          <dl class="stats">
+          <dl class="stats" data-count={items.length}>
             {items.map((item) => (
               <div class="stat">
                 <dt class="stat-label">{fill(item.title)}</dt>
@@ -152,8 +163,174 @@ const hidden = computedType && records.length === 0;
           </dl>
         )}
 
+        {section.layout === 'bento' && (
+          <ul class="bento" role="list" data-count={items.length}>
+            {items.map((item, i) => (
+              <li class:list={['bento-item', i === 0 && 'bento-item--lead', i === 0 && item.image && 'bento-item--media']}>
+                {i === 0 && item.image ? (
+                  <div class="bento-media">
+                    <Photo id={item.image} locale={locale} variant="card" decorative />
+                  </div>
+                ) : (
+                  item.icon && <Icon name={item.icon} />
+                )}
+                <div class="bento-text">
+                  <h3>{fill(item.title)}</h3>
+                  <div class="bento-body" set:html={rich(item.text)} />
+                  {item.link && (
+                    <a class="more-link" href={linkHref(model, locale, item.link)}>
+                      {fill(item.link.label)}
+                    </a>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'iconlist' && (
+          <ul class="iconlist" role="list">
+            {items.map((item) => (
+              <li class="iconlist-item">
+                <span class="iconlist-icon">
+                  <Icon name={item.icon ?? 'check'} />
+                </span>
+                <div class="iconlist-text">
+                  <h3>{fill(item.title)}</h3>
+                  {item.text && <div class="iconlist-body" set:html={rich(item.text)} />}
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'timeline' && (
+          <ol class="timeline" role="list">
+            {items.map((item) => (
+              <li class="timeline-item">
+                <p class="timeline-when">
+                  {item.date ? <time datetime={item.date}>{formatDate(locale, item.date)}</time> : fill(item.value)}
+                </p>
+                <div class="timeline-body">
+                  {item.title && <h3>{fill(item.title)}</h3>}
+                  {item.text && <div class="timeline-text" set:html={rich(item.text)} />}
+                </div>
+              </li>
+            ))}
+          </ol>
+        )}
+
+        {section.layout === 'comparison' && (
+          <div class="table-wrap compare-wrap" role="region" aria-labelledby={titleId} tabindex="0">
+            <table class="compare">
+              <thead>
+                <tr>
+                  {section.columns.map((c: string, i: number) => (
+                    <th scope="col" class:list={[i === 1 && 'compare-lead']}>
+                      {fill(c)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {section.rows.map((row: string[]) => (
+                  <tr>
+                    {row.map((cell, i) =>
+                      i === 0 ? (
+                        <th scope="row">{fill(cell)}</th>
+                      ) : (
+                        <td class:list={[i === 1 && 'compare-lead']}>{MARKS.has(cell) ? <Mark kind={cell as 'yes' | 'no' | 'partial'} locale={locale} /> : fill(cell)}</td>
+                      ),
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        {section.layout === 'pullquote' && items[0] && (
+          <figure class="pullquote">
+            <svg class="pullquote-mark" viewBox="0 0 48 36" aria-hidden="true" focusable="false">
+              <rect x="0" y="0" width="20" height="20" rx="4" />
+              <rect x="6" y="14" width="8" height="22" rx="3" transform="rotate(18 10 25)" />
+              <rect x="26" y="0" width="20" height="20" rx="4" />
+              <rect x="32" y="14" width="8" height="22" rx="3" transform="rotate(18 36 25)" />
+            </svg>
+            <blockquote>
+              <p>{fill(items[0].text)}</p>
+            </blockquote>
+            <figcaption>
+              {items[0].image ? (
+                <span class="avatar avatar--photo">
+                  <Photo id={items[0].image} locale={locale} variant="avatar" decorative />
+                </span>
+              ) : (
+                <Initials name={items[0].title} />
+              )}
+              <span class="quote-person">
+                <strong>{fill(items[0].title)}</strong>
+                <span>{fill(items[0].role)}</span>
+              </span>
+            </figcaption>
+          </figure>
+        )}
+
+        {section.layout === 'statusboard' && (
+          <ul class="statusboard" role="list">
+            {items.map((item) => (
+              <li class:list={['status-tile', item.status && `status-tile--${item.status}`]}>
+                <div class="status-tile-top">
+                  <h3>{fill(item.title)}</h3>
+                  {item.status && <Status kind={item.status} locale={locale} />}
+                </div>
+                {item.value && <p class="status-tile-value">{fill(item.value)}</p>}
+                {item.text && <div class="status-tile-text" set:html={rich(item.text)} />}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'certificates' && (
+          <ul class="certs" role="list">
+            {items.map((item) => (
+              <li class="cert">
+                <Icon name={item.icon ?? 'shield'} />
+                <h3>{fill(item.title)}</h3>
+                {item.value && <p class="chip">{fill(item.value)}</p>}
+                {item.text && <div class="cert-text" set:html={rich(item.text)} />}
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {section.layout === 'cta' && (
+          <div class:list={['cta-box', section.image && 'cta-box--media']}>
+            <div class="cta-box-text">
+              <h2 id={titleId}>{fill(section.heading)}</h2>
+              {section.intro && <div class="cta-box-intro" set:html={rich(section.intro)} />}
+              {section.links && section.links.length > 0 && (
+                <ul class="actions" role="list">
+                  {section.links.map((link: any, i: number) => (
+                    <li>
+                      <a class:list={['btn', i === 0 ? 'btn-primary' : 'btn-inverse']} href={linkHref(model, locale, link)}>
+                        {fill(link.label)}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            {section.image && (
+              <div class="cta-box-media">
+                <Photo id={section.image} locale={locale} variant="card" decorative />
+              </div>
+            )}
+          </div>
+        )}
+
         {section.layout === 'logos' && (
-          <ul class="logos" role="list">
+          <ul class="logos" role="list" data-count={items.length}>
             {items.map((item) => (
               <li class="logo-word">{fill(item.title)}</li>
             ))}
@@ -206,15 +383,28 @@ const hidden = computedType && records.length === 0;
         )}
 
         {section.layout === 'pricing' && (
-          <ul class="plans" role="list">
+          <ul class="plans" role="list" data-count={priceItems.length}>
             {items.map((item) => (
               <li class:list={['plan', item.featured && 'plan--featured']}>
-                <h3>{fill(item.title)}</h3>
+                <div class="plan-head">
+                  <h3>{fill(item.title)}</h3>
+                  {item.featured && <p class="chip chip--primary">{t(locale, 'pricing.featured')}</p>}
+                </div>
                 {typeof item.price === 'number' && <p class="plan-price">{formatPrice(locale, item.price)}</p>}
                 {item.value && <p class="plan-note">{fill(item.value)}</p>}
-                <div class="plan-features" set:html={rich(item.text)} />
+                {item.text && <div class="plan-features" set:html={rich(item.text)} />}
+                {item.features && item.features.length > 0 && (
+                  <ul class="plan-list" role="list" aria-label={t(locale, 'pricing.includes')}>
+                    {item.features.map((f: string) => (
+                      <li>
+                        <Mark kind="yes" locale={locale} decorative />
+                        <span>{fill(f)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {item.link && (
-                  <a class="btn btn-primary" href={linkHref(model, locale, item.link)}>
+                  <a class:list={['btn', item.featured ? 'btn-primary' : 'btn-secondary']} href={linkHref(model, locale, item.link)}>
                     {fill(item.link.label)}
                   </a>
                 )}
@@ -224,11 +414,20 @@ const hidden = computedType && records.length === 0;
         )}
 
         {computedType && count && <p class="count">{count}</p>}
-        {computedType && <RecordCards routes={records} locale={locale} />}
+        {computedType &&
+          (limit || !['news', 'jobs', 'resources'].includes(section.layout) ? (
+            <RecordCards routes={records} locale={locale} />
+          ) : section.layout === 'news' ? (
+            <NewsList routes={records} locale={locale} />
+          ) : section.layout === 'jobs' ? (
+            <JobsTable routes={records} locale={locale} labelledby={titleId} />
+          ) : (
+            <ResourceList routes={records} locale={locale} id={section.id} />
+          ))}
 
         {section.layout === 'form' && <Form form={section.form} locale={locale} route={route} />}
 
-        {section.links && section.links.length > 0 && (
+        {section.links && section.links.length > 0 && section.layout !== 'cta' && (
           <ul class="actions section-actions" role="list">
             {section.links.map((link: any, i: number) => (
               <li>

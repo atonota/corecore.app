@@ -7,6 +7,9 @@ export const PRODUCT_NAME = 'corecore';
 export const WORDMARK = ['core', 'core'];
 /** Name of the identity product that provides sign-in. */
 export const IDENTITY_NAME = 'idp pass';
+/** The holding that invested in the product (investor relations, company and news pages). */
+export const INVESTOR_NAME = 'AtonotA';
+export const INVESTOR_URL = 'https://atonota.com';
 /** First application. */
 export const FIRST_APP_NAME = 'HRMS TR';
 
@@ -52,6 +55,13 @@ export const REQUIREMENTS_URL = `${GUIDELINE_URL}gereksinimler/`;
 export const GITHUB_PRIVACY_URL =
   'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement';
 export const WCAG_URL = 'https://www.w3.org/TR/WCAG22/';
+/** Privacy notices of the services named in the cookie policy (the site loads none of them). */
+export const YANDEX_PRIVACY_URL = 'https://yandex.com/legal/confidential/';
+export const GOOGLE_PRIVACY_URL = 'https://policies.google.com/privacy';
+export const META_PRIVACY_URL = 'https://www.facebook.com/privacy/policy/';
+export const CRITEO_PRIVACY_URL = 'https://www.criteo.com/privacy/';
+export const ADROLL_PRIVACY_URL = 'https://www.adroll.com/about/privacy';
+export const TABOOLA_PRIVACY_URL = 'https://www.taboola.com/policies/privacy-policy';
 
 /** Vocabularies for machine-readable page data (JSON-LD and Dublin Core). */
 export const SCHEMA_ORG_CONTEXT = 'https://schema.org';
@@ -70,7 +80,6 @@ export const COMPANY = {
   demo: true,
   legal_company_name: 'Musterfirma GmbH',
   registered_address: 'Musterstraße 1, 12345 Musterstadt',
-  registration_number: 'Amtsgericht Musterstadt, HRB 12345',
 };
 
 /** Real social profiles, for example { platform: 'LinkedIn', url: 'https://…' }. Empty today. */
@@ -91,7 +100,7 @@ export const CONTACT_CHANNELS = {
 export const STATUS_PAGE_URL = '';
 
 /** Names that content records may use as {{PLACEHOLDER}}. */
-export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME };
+export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME, INVESTOR_NAME };
 
 /** Addresses that content records may use as {{PLACEHOLDER}} in links. */
 export const URLS = {
@@ -110,6 +119,13 @@ export const URLS = {
   REQUIREMENTS_URL,
   GITHUB_PRIVACY_URL,
   WCAG_URL,
+  INVESTOR_URL,
+  YANDEX_PRIVACY_URL,
+  GOOGLE_PRIVACY_URL,
+  META_PRIVACY_URL,
+  CRITEO_PRIVACY_URL,
+  ADROLL_PRIVACY_URL,
+  TABOOLA_PRIVACY_URL,
 };
 
 /** Ensure the base path starts and ends with a slash. */

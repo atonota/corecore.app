@@ -123,16 +123,58 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 
 1. Şirketin yasal adını yazın.
 2. Kayıtlı adresi yazın.
-3. Sicil numarasını yazın.
-4. `demo: true` satırını silin.
+3. `demo: true` satırını silin.
+
+Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır. Künye sayfasında yalnız sağlayıcı ve iletişim bilgisi kalır.
 
 Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfayı yayından önce gerçek bilgilerle doldurun.
+
+## Yatırımcı bilgileri
+
+Yatırımcı şirketin adı ve adresi `src/site.config.mjs` dosyasındadır. Ad `INVESTOR_NAME`, adres `INVESTOR_URL` alanındadır. Metinlerde ad yerine `{{INVESTOR_NAME}}` yazın. Adres yerine `{{INVESTOR_URL}}` yazın.
+
+Yatırım hikâyesi şu dosyalardadır:
+
+- `src/content/pages/investors.yaml` dosyası yatırımcı ilişkileri sayfasıdır.
+- `src/content/pages/company.yaml` dosyasında `investor` bölümü vardır.
+- `src/content/pages/governance.yaml` dosyasında da `investor` bölümü vardır.
+- `src/content/resources/news-investor.yaml` dosyası yatırım haberidir.
+
+Bu metinlerdeki tutarlar, tarihler, oranlar ve sözler örnektir. Bu yüzden `demo: true` taşırlar. Gerçek bilgiyi yazınca işareti silin.
 
 ## Formların adresini girmek
 
 Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür sayfasını açar.
 
 Gerçek bir form adresiniz olunca adresi `src/site.config.mjs` dosyasına yazın. Adresi `CONTACT_CHANNELS` bölümündeki `form_endpoint` alanına yazın. Sonra aynı bölümdeki `demo: true` satırını silin. Bundan sonra formlar bu adrese gönderilir.
+
+### Konu seçimi
+
+İletişim, destek ve etik bildirim formlarında konu bir açılır listeden seçilir. Liste sitenin kendi tasarımıyla çizilir. Tarayıcının hazır listesi kullanılmaz.
+
+Tarayıcıda JavaScript kapalıysa liste görünmez. O zaman aynı seçenekler düğmeli bir liste olarak görünür. İki durumda da form aynı değeri taşır.
+
+Seçenekleri `src/data/forms.mjs` dosyasında değiştirirsiniz. Seçeneklerin adları `src/i18n` klasöründeki dil dosyalarındadır.
+
+## Çerez onayı
+
+Bir ziyaretçi siteyi ilk kez açınca ekranın altında bir çerez kutusu açılır. Kutu ekranın yaklaşık üçte birini kaplar.
+
+Kutuda üç düğme vardır:
+
+- "Tümünü kabul et" düğmesi bütün çerez türlerine izin verir.
+- "Tümünü reddet" düğmesi bütün çerez türlerini reddeder.
+- "Ayarlar" düğmesi türleri tek tek seçmeyi sağlar.
+
+Kabul ve ret düğmeleri aynı büyüklükte ve aynı renktedir. Avrupa veri koruma kuralları bunu ister.
+
+Ziyaretçinin seçimi yalnız kendi tarayıcısında saklanır. Kutu 12 ay boyunca yeniden açılmaz. Ziyaretçi sayfanın altındaki "Çerez ayarları" bağlantısıyla seçimini değiştirebilir.
+
+Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Kabul düğmesi de bir hizmet yüklemez. Seçim yalnız ileride kullanılmak üzere saklanır.
+
+Bir hizmeti eklemek isterseniz bir geliştiriciye şunu söyleyin: Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Hizmet yalnız ilgili tür kabul edildiyse yüklenmelidir.
+
+Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Metin şu hizmetleri anlatır: Yandex Metrica, Google Analytics, Meta Pixel, Criteo, AdRoll ve Taboola. Çerez adları ve süreleri bu hizmetlerin Aralık 2026 bilgisine göre yazıldı. Hizmeti açmadan önce bu bilgileri yeniden denetleyin.
 
 ## Sosyal medya bağlantıları
 
@@ -161,6 +203,14 @@ Siteyi arama motorlarına açmak için şu adımları izleyin:
 Bundan sonra sayfalardaki not kalkar. Teşekkür sayfası, 404 sayfası ve kök adres listelenmemeye devam eder.
 
 Ayar `true` olunca yayın iş akışı bir adım daha çalıştırır. Bu adım sitenin adreslerini IndexNow hizmetine bildirir. IndexNow, Bing ve Yandex gibi arama motorlarına değişen sayfaları haber verir. Ayar `false` iken bu adım hiçbir şey göndermez.
+
+## Renkler
+
+Sitenin ana rengi turkuaz yeşildir. Rengin kodu `#1DB992` şeklindedir. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır.
+
+Ana renk düğmelerin dolgusudur. Düğme yazısı bu yüzden koyu renktir. Açık zeminde bağlantılar daha koyu bir yeşil kullanır. Bu ton `#0D7259` kodludur. Koyu temada bağlantılar daha açık bir yeşil kullanır. Böylece yazılar her temada kolay okunur.
+
+Renkler `src/styles/tokens.css` dosyasındadır. Renkleri değiştirirseniz `src/data/brand-colors.mjs` dosyasını da güncelleyin. Sonra `npm run icons` komutunu çalıştırın.
 
 ### Paylaşım ve arama bilgileri
 

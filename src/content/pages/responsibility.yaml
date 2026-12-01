@@ -15,7 +15,7 @@ translations:
         layout: stats
         heading: Unsere Ziele für 2026
         items:
-          - value: "100 %"
+          - value: "100 %"
             title: Strom aus erneuerbaren Quellen für unsere Büros
           - value: "0"
             title: Tracking-Cookies auf unseren Websites
@@ -34,6 +34,46 @@ translations:
           - title: Offene Software
             icon: open
             text: Wir bauen auf offenen Projekten auf und geben Verbesserungen an sie zurück. Wer nimmt, sollte auch geben.
+      - id: grundsaetze
+        layout: iconlist
+        heading: Unsere Grundsätze im Alltag
+        intro: Große Worte sind schnell geschrieben. Diese Grundsätze messen wir an dem, was wir jeden Tag tun.
+        items:
+          - icon: people
+            title: Für alle bedienbar
+            text: Jede Oberfläche funktioniert mit Tastatur, Screenreader und vergrößerter Schrift.
+          - icon: phone
+            title: Zuerst das kleine Display
+            text: Wir beginnen bei 320 Pixeln Breite, damit niemand ein neues Gerät braucht.
+          - icon: privacy
+            title: Keine Verfolgung
+            text: Unsere Websites laden keine Tracker und setzen keine Tracking-Cookies.
+          - icon: server
+            title: Leichte Seiten
+            text: Jedes Kilobyte, das wir nicht ausliefern, spart Strom und Geduld.
+          - icon: open
+            title: Zurückgeben
+            text: Verbesserungen an offener Software fließen an die Projekte zurück, auf denen wir aufbauen.
+          - icon: globe
+            title: Drei Sprachen von Anfang an
+            text: Deutsch, Englisch und Türkisch sind gleichwertig, keine Sprache ist eine Übersetzung zweiter Klasse.
+      - id: meilensteine
+        layout: timeline
+        demo: true
+        heading: Schritte, die wir schon gegangen sind
+        items:
+          - date: "2026-03-02"
+            title: Ökostrom für das Berliner Büro
+            text: Der Stromvertrag läuft seitdem vollständig über erneuerbare Quellen.
+          - date: "2026-06-18"
+            title: Erste Prüfung mit Screenreader-Nutzern
+            text: Fünf Menschen, die täglich mit einem Screenreader arbeiten, haben unsere Entwürfe geprüft. Jeder ihrer Hinweise ist umgesetzt.
+          - date: "2026-09-24"
+            title: Erster Beitrag an ein offenes Projekt
+            text: Eine Verbesserung aus unserem Team ist in die offene Software zurückgeflossen, auf der wir aufbauen.
+          - date: "2026-11-12"
+            title: Websites ohne Tracking-Cookies
+            text: Alle drei Websites kommen ohne Tracker aus. Gemessen würde nur nach ausdrücklicher Zustimmung, und selbst das geschieht heute nicht.
   en-GB:
     status: published
     title: Our responsibility
@@ -64,6 +104,46 @@ translations:
           - title: Open software
             icon: open
             text: We build on open projects and give improvements back to them. Those who take should also give.
+      - id: grundsaetze
+        layout: iconlist
+        heading: Our principles in everyday work
+        intro: Grand words are quick to write. We measure these principles against what we do each day.
+        items:
+          - icon: people
+            title: Usable by everyone
+            text: Every interface works with a keyboard, a screen reader and enlarged text.
+          - icon: phone
+            title: Small screen first
+            text: We start at 320 pixels wide, so nobody needs a new device.
+          - icon: privacy
+            title: No tracking
+            text: Our websites load no trackers and set no tracking cookies.
+          - icon: server
+            title: Light pages
+            text: Every kilobyte we do not send saves electricity and patience.
+          - icon: open
+            title: Giving back
+            text: Improvements to open software flow back into the projects we build on.
+          - icon: globe
+            title: Three languages from day one
+            text: German, English and Turkish stand as equals. No language is a second-class translation.
+      - id: meilensteine
+        layout: timeline
+        demo: true
+        heading: Steps we have already taken
+        items:
+          - date: "2026-03-02"
+            title: Green electricity for the Berlin office
+            text: Since then the electricity contract has run entirely on renewable sources.
+          - date: "2026-06-18"
+            title: First review with screen reader users
+            text: Five people who work with a screen reader every day reviewed our designs. Every one of their suggestions has been implemented.
+          - date: "2026-09-24"
+            title: First contribution to an open project
+            text: An improvement from our team has flowed back into the open software we build on.
+          - date: "2026-11-12"
+            title: Websites without tracking cookies
+            text: All three websites manage without trackers. Measurement would only ever follow explicit consent, and even that does not happen today.
   tr-TR:
     status: published
     title: Sorumluluklarımız
@@ -94,3 +174,43 @@ translations:
           - title: Açık yazılım
             icon: open
             text: Yazılımımızı açık projelerin üzerine kuruyor, geliştirmelerimizi onlara geri veriyoruz. Alan, vermeyi de bilmeli.
+      - id: grundsaetze
+        layout: iconlist
+        heading: Gündelik işte ilkelerimiz
+        intro: Büyük sözler kolay yazılır. Biz bu ilkeleri her gün yaptıklarımızla ölçüyoruz.
+        items:
+          - icon: people
+            title: Herkesin kullanabileceği
+            text: Her arayüz klavyeyle, ekran okuyucuyla ve büyütülmüş yazıyla çalışır.
+          - icon: phone
+            title: Önce küçük ekran
+            text: Kimse yeni bir cihaza ihtiyaç duymasın diye 320 piksel genişlikten başlarız.
+          - icon: privacy
+            title: İzleme yok
+            text: Sitelerimiz izleme aracı yüklemez ve izleme çerezi bırakmaz.
+          - icon: server
+            title: Hafif sayfalar
+            text: Göndermediğimiz her kilobayt hem elektrikten hem sabırdan tasarruf sağlar.
+          - icon: open
+            title: Geri vermek
+            text: Açık yazılımda yaptığımız iyileştirmeler, üzerine inşa ettiğimiz projelere geri döner.
+          - icon: globe
+            title: İlk günden üç dil
+            text: Almanca, İngilizce ve Türkçe eşittir. Hiçbir dil ikinci sınıf bir çeviri değildir.
+      - id: meilensteine
+        layout: timeline
+        demo: true
+        heading: Şimdiden attığımız adımlar
+        items:
+          - date: "2026-03-02"
+            title: Berlin ofisi için yeşil elektrik
+            text: O günden beri elektrik sözleşmemiz tamamen yenilenebilir kaynaklara dayanıyor.
+          - date: "2026-06-18"
+            title: Ekran okuyucu kullanıcılarıyla ilk inceleme
+            text: Her gün ekran okuyucuyla çalışan beş kişi tasarımlarımızı inceledi. Önerilerinin hepsi uygulandı.
+          - date: "2026-09-24"
+            title: Açık bir projeye ilk katkı
+            text: Ekibimizden çıkan bir iyileştirme, üzerine inşa ettiğimiz açık yazılıma geri kazandırıldı.
+          - date: "2026-11-12"
+            title: İzleme çerezi olmayan siteler
+            text: Üç sitemizin üçü de izleme aracı olmadan çalışıyor. Ölçüm ancak açık onayla yapılabilir, bugün ise hiç yapılmıyor.

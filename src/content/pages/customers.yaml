@@ -14,6 +14,50 @@ translations:
       - id: alle
         layout: stories
         heading: Alle Kundengeschichten
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: Drei Geschichten in Zahlen
+        items:
+          - value: "520"
+            title: Menschen arbeiten täglich im Panel
+          - value: "3"
+            title: Länder, drei Sprachen, ein Fundament
+          - value: "6 Wochen"
+            title: von der Entscheidung bis zum Start bei Nordlicht Logistik
+          - value: "0"
+            title: Änderungen ohne Freigabe bei Brightwell Analytics
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Eine Stimme, die hängen bleibt
+        items:
+          - text: "Wir haben nicht einfach ein Formular digitalisiert. Wir haben unseren Schichtleitungen jeden Tag eine Stunde zurückgegeben, und die verbringen sie jetzt mit ihren Teams statt mit Zetteln."
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: Leiterin Personal, Nordlicht Logistik GmbH
+      - id: marken
+        layout: logos
+        demo: true
+        heading: In guter Gesellschaft
+        intro: Logistiker, Hersteller, Händler und Analysten aus drei Ländern arbeiten bereits mit uns an ihren Abläufen.
+        items:
+          - title: Nordlicht Logistik (Demo)
+          - title: Atlas Ölçüm (Demo)
+          - title: Brightwell Analytics (Demo)
+          - title: Hafenkante Handel (Demo)
+          - title: Karadeniz Tekstil (Demo)
+          - title: Fernbridge Studios (Demo)
+      - id: kontakt
+        layout: cta
+        heading: Schreiben Sie das nächste Kapitel
+        intro: Jede dieser Geschichten begann mit einem Gespräch und einem Problem, das niemand mehr hinnehmen wollte. Erzählen Sie uns Ihres.
+        links:
+          - label: Vorführung anfragen
+            to: page:contact
+            query: { intent: demo }
+          - label: Lösungen ansehen
+            to: page:solutions
   en-GB:
     status: published
     title: Customer stories
@@ -24,6 +68,50 @@ translations:
       - id: alle
         layout: stories
         heading: All customer stories
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: Three stories in numbers
+        items:
+          - value: "520"
+            title: People working in the panel every day
+          - value: "3"
+            title: Countries, three languages, one foundation
+          - value: "6 weeks"
+            title: from decision to go-live at Nordlicht Logistik
+          - value: "0"
+            title: changes without approval at Brightwell Analytics
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: A voice that stays with you
+        items:
+          - text: "We did not simply digitise a form. We gave our shift leads back an hour every day, and they now spend it with their teams rather than with paperwork."
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: Head of HR, Nordlicht Logistik GmbH
+      - id: marken
+        layout: logos
+        demo: true
+        heading: In good company
+        intro: Logistics firms, manufacturers, retailers and analysts in three countries are already reshaping their processes with us.
+        items:
+          - title: Nordlicht Logistik (Demo)
+          - title: Atlas Ölçüm (Demo)
+          - title: Brightwell Analytics (Demo)
+          - title: Hafenkante Handel (Demo)
+          - title: Karadeniz Tekstil (Demo)
+          - title: Fernbridge Studios (Demo)
+      - id: kontakt
+        layout: cta
+        heading: Write the next chapter
+        intro: Each of these stories began with a conversation and a problem nobody wanted to live with any longer. Tell us yours.
+        links:
+          - label: Request a demo
+            to: page:contact
+            query: { intent: demo }
+          - label: Explore solutions
+            to: page:solutions
   tr-TR:
     status: published
     title: Müşteri hikâyeleri
@@ -34,3 +122,47 @@ translations:
       - id: alle
         layout: stories
         heading: Bütün müşteri hikâyeleri
+      - id: zahlen
+        layout: stats
+        demo: true
+        heading: Rakamlarla üç hikâye
+        items:
+          - value: "520"
+            title: Her gün panelde çalışan kişi
+          - value: "3"
+            title: Ülke, üç dil, tek temel
+          - value: "6 hafta"
+            title: Nordlicht Logistik'te karardan canlıya geçişe
+          - value: "0"
+            title: Brightwell Analytics'te onaysız değişiklik
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Akılda kalan bir ses
+        items:
+          - text: "Yalnızca bir formu dijitale taşımadık. Vardiya amirlerimize her gün bir saatlerini geri verdik. O saati artık kâğıtlarla değil, ekipleriyle geçiriyorlar."
+            title: M. Hartmann
+            image: portrait-hartmann
+            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH
+      - id: marken
+        layout: logos
+        demo: true
+        heading: İyi bir topluluğun içindesiniz
+        intro: Üç ülkeden lojistik firmaları, üreticiler, perakendeciler ve analistler süreçlerini şimdiden bizimle yeniden kuruyor.
+        items:
+          - title: Nordlicht Logistik (Demo)
+          - title: Atlas Ölçüm (Demo)
+          - title: Brightwell Analytics (Demo)
+          - title: Hafenkante Handel (Demo)
+          - title: Karadeniz Tekstil (Demo)
+          - title: Fernbridge Studios (Demo)
+      - id: kontakt
+        layout: cta
+        heading: Sonraki bölümü siz yazın
+        intro: Bu hikâyelerin her biri bir sohbetle ve artık kimsenin katlanmak istemediği bir sorunla başladı. Sizinkini bize anlatın.
+        links:
+          - label: Tanıtım isteyin
+            to: page:contact
+            query: { intent: demo }
+          - label: Çözümleri inceleyin
+            to: page:solutions

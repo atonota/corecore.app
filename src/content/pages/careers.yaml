@@ -14,19 +14,65 @@ translations:
       - id: stellen
         layout: jobs
         heading: Offene Stellen
-      - id: vorteile
-        layout: cards
-        heading: Was wir bieten
+      - id: werte
+        layout: iconlist
+        heading: Woran wir uns halten
+        intro: Werte, die nur an der Wand hängen, kosten nichts. Diese hier zeigen sich in jedem Pull Request, jedem Gespräch und jeder Entscheidung, die wir treffen.
         items:
-          - title: Remote zuerst
-            icon: phone
-            text: Sie arbeiten dort, wo Ihnen die besten Gedanken kommen, ob am Küchentisch in Leipzig oder im Café in Kadıköy. Zweimal im Jahr kommt das ganze Team an einem Ort zusammen.
-          - title: Zeit zum Lernen
-            icon: layers
-            text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen. Dazu kommen vier Lerntage, an denen niemand Sie für ein Meeting einplant.
-          - title: Offene Arbeit
-            icon: open
+          - icon: check
+            title: Gründlich statt schnell
+            text: Wir schreiben zuerst den Test und dann den Code. Eine Abkürzung, die später teuer wird, ist keine.
+          - icon: open
+            title: Offen aus Überzeugung
+            text: Code, Entscheidungen und Roadmap liegen offen. Wer verstehen will, warum etwas so ist, kann es nachlesen.
+          - icon: learn
+            title: Erklären gehört dazu
+            text: Eine gute Idee ist erst fertig, wenn auch Nicht-Entwickler sie verstehen. Wir erklären gern und ohne Herablassung.
+          - icon: handshake
+            title: Verlässlich im Kleinen
+            text: Wer etwas zusagt, hält es ein oder sagt rechtzeitig Bescheid. Vertrauen wächst aus vielen gehaltenen kleinen Versprechen.
+          - icon: heart
+            title: Menschen vor Prozessen
+            text: Wir bauen Software für Menschen am Rolltor und an der Maschine. Deshalb behandeln wir auch einander so, wie wir behandelt werden möchten.
+      - id: vorteile
+        layout: iconlist
+        demo: true
+        heading: Was wir bieten
+        intro: Gute Arbeit braucht Ruhe, Werkzeug und Vertrauen. Dafür sorgen wir, damit Sie sich auf das Wesentliche konzentrieren können.
+        items:
+          - icon: home
+            title: Remote zuerst
+            text: Sie arbeiten dort, wo Ihnen die besten Gedanken kommen, ob am Küchentisch in Leipzig oder im Café in Kadıköy.
+          - icon: coffee
+            title: Zweimal im Jahr zusammen
+            text: Das ganze Team trifft sich zweimal im Jahr an einem Ort, für Workshops, lange Abendessen und Gespräche ohne Bildschirm.
+          - icon: learn
+            title: Zeit und Geld zum Lernen
+            text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen, dazu vier Lerntage ohne Meetings.
+          - icon: open
+            title: Offene Arbeit
             text: Ihr Code ist öffentlich und trägt Ihren Namen. Was Sie hier bauen, können Sie jedem zeigen, der danach fragt.
+          - icon: laptop
+            title: Ausstattung nach Wahl
+            text: Laptop, Bildschirm und Stuhl suchen Sie selbst aus. Wer gut sitzt, denkt besser.
+          - icon: plane
+            title: 30 Urlaubstage
+            text: Dazu ein freier Tag an Ihrem Geburtstag. Und niemand erwartet, dass Sie im Urlaub Nachrichten lesen.
+          - icon: heart
+            title: Gesund bleiben
+            text: Ein monatlicher Zuschuss für Sport, Therapie oder was Ihnen sonst guttut. Ohne Nachweis, ohne Formular.
+          - icon: coin
+            title: Beteiligung am Erfolg
+            text: Ein virtuelles Beteiligungsprogramm sorgt dafür, dass alle mitgewinnen, wenn {{PRODUCT_NAME}} wächst.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Aus dem Team
+        items:
+          - text: "Hier fragt niemand, wie viele Stunden ich online war. Man fragt, ob die Lösung trägt, und dann nimmt man sich die Zeit, sie gemeinsam zu prüfen. Diese Ruhe habe ich vorher nirgends erlebt."
+            title: Sophie Wren
+            image: portrait-wren
+            role: Leiterin Produkt
       - id: ablauf
         layout: steps
         heading: So läuft die Bewerbung
@@ -39,6 +85,21 @@ translations:
             text: Eine kleine, bezahlte Aufgabe aus dem echten Alltag, kein Rätsel an der Tafel. Danach besprechen wir Ihre Lösung gemeinsam.
           - title: Entscheidung
             text: Sie erhalten innerhalb einer Woche eine Antwort, auch wenn sie Nein lautet. Auf Wunsch sagen wir Ihnen ehrlich, warum.
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: Fragen rund um Ihre Bewerbung
+        items:
+          - title: Muss ich Deutsch sprechen?
+            text: Nicht für jede Stelle. Unsere Arbeitssprache ist Englisch, viele Kunden sprechen Deutsch oder Türkisch. In jeder Ausschreibung steht, welche Sprachen die Rolle braucht.
+          - title: Kann ich vollständig remote arbeiten?
+            text: Ja, solange Sie in einer Zeitzone zwischen London und İstanbul leben. Unsere Büros in Berlin, London und İstanbul stehen Ihnen trotzdem jederzeit offen.
+          - title: Wie läuft die bezahlte Praxisaufgabe ab?
+            text: Sie erhalten eine kleine Aufgabe aus unserem Alltag und bis zu vier Stunden Zeit, die wir Ihnen vergüten. Danach sprechen wir gemeinsam über Ihre Lösung, nicht über Fehler.
+          - title: Stellen Sie auch Berufseinsteiger ein?
+            text: Ja. Was zählt, ist die Art, wie Sie denken und lernen. Für Einsteigerinnen und Einsteiger gibt es eine feste Ansprechperson für die ersten Monate.
+          - title: Kann ich mich initiativ bewerben?
+            text: Sehr gern. Schreiben Sie uns über das Kontaktformular, was Sie gut können und was Sie bei uns bewegen möchten.
   en-GB:
     status: published
     title: "Careers: work you can show the world"
@@ -49,19 +110,65 @@ translations:
       - id: stellen
         layout: jobs
         heading: Open roles
-      - id: vorteile
-        layout: cards
-        heading: What we offer
+      - id: werte
+        layout: iconlist
+        heading: What we hold ourselves to
+        intro: Values that only hang on a wall cost nothing. These show up in every pull request, every conversation and every decision we make.
         items:
-          - title: Remote first
-            icon: phone
-            text: Work wherever your best thinking happens, at a kitchen table in Leeds or a café in Kadıköy. Twice a year the whole team gathers in one place.
-          - title: Time to learn
-            icon: layers
-            text: Everyone receives a yearly budget of €1,500 for courses, books and conferences. On top come four learning days on which nobody books you into a meeting.
-          - title: Work in the open
-            icon: open
+          - icon: check
+            title: Thorough before fast
+            text: We write the test first and the code second. A shortcut that grows expensive later is no shortcut at all.
+          - icon: open
+            title: Open by conviction
+            text: Code, decisions and roadmap are public. Anyone who wants to understand why something is the way it is can read up on it.
+          - icon: learn
+            title: Explaining is part of the job
+            text: A good idea is finished only when non-developers understand it too. We explain gladly and never condescendingly.
+          - icon: handshake
+            title: Reliable in small things
+            text: When we promise something, we deliver or speak up in good time. Trust grows from many small promises kept.
+          - icon: heart
+            title: People before processes
+            text: We build software for people at the loading bay and the machine. So we treat one another as we would wish to be treated.
+      - id: vorteile
+        layout: iconlist
+        demo: true
+        heading: What we offer
+        intro: Good work needs calm, proper tools and trust. We take care of all three, so that you can concentrate on what matters.
+        items:
+          - icon: home
+            title: Remote first
+            text: Work wherever your best thinking happens, at a kitchen table in Leeds or a café in Kadıköy.
+          - icon: coffee
+            title: Together twice a year
+            text: The whole team gathers in one place twice a year, for workshops, long dinners and conversations away from the screen.
+          - icon: learn
+            title: Time and money to learn
+            text: Everyone receives a yearly budget of €1,500 for courses, books and conferences, plus four learning days free of meetings.
+          - icon: open
+            title: Work in the open
             text: Your code is public and carries your name. Whatever you build here, you can show to anyone who asks.
+          - icon: laptop
+            title: Equipment of your choice
+            text: You pick your own laptop, monitor and chair. People who sit well think better.
+          - icon: plane
+            title: 30 days of annual leave
+            text: Plus a day off on your birthday. And nobody expects you to read messages while you are away.
+          - icon: heart
+            title: Staying well
+            text: A monthly allowance for sport, therapy or whatever does you good. No receipts, no forms.
+          - icon: coin
+            title: A share in the success
+            text: A virtual share scheme makes sure everyone gains when {{PRODUCT_NAME}} grows.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: From the team
+        items:
+          - text: "Nobody here asks how many hours I was online. People ask whether the solution holds, and then we take the time to test it together. I had never known that kind of calm anywhere before."
+            title: Sophie Wren
+            image: portrait-wren
+            role: Head of Product
       - id: ablauf
         layout: steps
         heading: How applying works
@@ -74,6 +181,21 @@ translations:
             text: A small, paid task drawn from real day-to-day work, not a puzzle on a whiteboard. Afterwards we talk your solution through together.
           - title: Decision
             text: You receive an answer within one week, even when it is a no. If you wish, we will tell you honestly why.
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: Questions about applying
+        items:
+          - title: Do I need to speak German?
+            text: Not for every role. Our working language is English, and many customers speak German or Turkish. Each job advert states which languages the role requires.
+          - title: Can I work fully remotely?
+            text: Yes, as long as you live in a time zone between London and İstanbul. Our offices in Berlin, London and İstanbul are still open to you whenever you like.
+          - title: How does the paid practical task work?
+            text: You receive a small task from our day-to-day work and up to four hours of time, which we pay for. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
+          - title: Do you hire people early in their careers?
+            text: Yes. What counts is how you think and learn. Newcomers get a dedicated buddy for their first months.
+          - title: Can I send a speculative application?
+            text: By all means. Write to us using the contact form, telling us what you do well and what you would like to move forward here.
   tr-TR:
     status: published
     title: "Kariyer: İmzanızı taşıyan işler"
@@ -84,19 +206,65 @@ translations:
       - id: stellen
         layout: jobs
         heading: Açık pozisyonlar
-      - id: vorteile
-        layout: cards
-        heading: Size neler sunuyoruz?
+      - id: werte
+        layout: iconlist
+        heading: Bağlı kaldığımız ilkeler
+        intro: Yalnızca duvarda asılı duran değerlerin bedeli yoktur. Bizimkiler her kod incelemesinde, her sohbette ve verdiğimiz her kararda kendini gösterir.
         items:
-          - title: Önce uzaktan çalışma
-            icon: phone
-            text: En iyi fikirlerin aklınıza geldiği yerden çalışın. Burası Eskişehir'deki mutfak masanız da olabilir, Kadıköy'de bir kafe de. Bütün ekip yılda iki kez aynı yerde buluşur.
-          - title: Öğrenmeye zaman
-            icon: layers
-            text: Herkese kurslar, kitaplar ve konferanslar için yıllık 1.500 € bütçe ayrılır. Buna, kimsenin sizi toplantıya çağıramayacağı dört öğrenme günü eklenir.
-          - title: Açıkta yapılan iş
-            icon: open
+          - icon: check
+            title: Hızdan önce özen
+            text: Önce testi, sonra kodu yazarız. Sonradan pahalıya patlayan bir kestirme, aslında kestirme sayılmaz.
+          - icon: open
+            title: İnançla açık
+            text: Kod, kararlar ve yol haritası herkese açıktır. Bir şeyin neden öyle olduğunu merak eden, gidip okuyabilir.
+          - icon: learn
+            title: Anlatmak işin parçası
+            text: İyi bir fikir, yazılımcı olmayanlar da onu anladığında tamamlanır. Seve seve ve kimseyi küçümsemeden anlatırız.
+          - icon: handshake
+            title: Küçük işlerde güvenilir
+            text: Söz verdiğimizi yerine getiririz, getiremeyeceksek vaktinde haber veririz. Güven, tutulan küçük sözlerin toplamından doğar.
+          - icon: heart
+            title: Süreçlerden önce insanlar
+            text: Yazılımı yükleme rampasındaki ve makine başındaki insanlar için yapıyoruz. Birbirimize de kendimize davranılmasını istediğimiz gibi davranırız.
+      - id: vorteile
+        layout: iconlist
+        demo: true
+        heading: Size neler sunuyoruz?
+        intro: İyi bir iş huzur, doğru araçlar ve güven ister. Siz asıl işinize odaklanabilesiniz diye bu üçünü biz sağlarız.
+        items:
+          - icon: home
+            title: Önce uzaktan çalışma
+            text: En iyi fikirlerin aklınıza geldiği yerden çalışın. Eskişehir'deki mutfak masanız da olabilir, Kadıköy'de bir kafe de.
+          - icon: coffee
+            title: Yılda iki kez bir arada
+            text: Bütün ekip yılda iki kez aynı yerde buluşur. Atölyeler, uzun akşam yemekleri ve ekransız sohbetler için.
+          - icon: learn
+            title: Öğrenmeye zaman ve bütçe
+            text: Herkese kurslar, kitaplar ve konferanslar için yıllık 1.500 € bütçe ayrılır. Buna toplantısız dört öğrenme günü eklenir.
+          - icon: open
+            title: Açıkta yapılan iş
             text: Kodunuz herkese açıktır ve adınızı taşır. Burada ne inşa ederseniz, soran herkese gösterebilirsiniz.
+          - icon: laptop
+            title: Seçtiğiniz donanım
+            text: Dizüstü bilgisayarınızı, ekranınızı ve sandalyenizi kendiniz seçersiniz. Rahat oturan, daha berrak düşünür.
+          - icon: plane
+            title: 30 gün yıllık izin
+            text: Üstüne doğum gününüzde bir gün izin. İzindeyken mesajlarınızı okumanızı da kimse beklemez.
+          - icon: heart
+            title: Sağlıklı kalın
+            text: Spor, terapi ya da size iyi gelen başka ne varsa, her ay bir destek ödemesi. Belge yok, form yok.
+          - icon: coin
+            title: Başarıya ortaklık
+            text: Sanal bir hisse programı sayesinde {{PRODUCT_NAME}} büyüdükçe herkes kazanır.
+      - id: stimme
+        layout: pullquote
+        demo: true
+        heading: Ekipten
+        items:
+          - text: "Burada kimse kaç saat çevrim içi kaldığımı sormuyor. Çözümün ayakta durup durmadığını soruyorlar, sonra da onu birlikte sınamak için zaman ayırıyoruz. Böylesi bir sükûneti daha önce hiçbir yerde yaşamamıştım."
+            title: Sophie Wren
+            image: portrait-wren
+            role: Ürün direktörü
       - id: ablauf
         layout: steps
         heading: Başvuru nasıl ilerler?
@@ -109,3 +277,18 @@ translations:
             text: Tahtada çözülecek bir bilmece değil, gerçek iş hayatından alınmış küçük ve ücretli bir görev verilir. Ardından çözümünüzü birlikte konuşuruz.
           - title: Karar
             text: Yanıt olumsuz olsa bile bir hafta içinde haber alırsınız. İsterseniz nedenini de açıkça söyleriz.
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: Başvurunuzla ilgili sorular
+        items:
+          - title: Almanca bilmem gerekiyor mu?
+            text: Her pozisyon için gerekmiyor. Çalışma dilimiz İngilizce, müşterilerimizin çoğu ise Almanca ya da Türkçe konuşuyor. Pozisyonun hangi dilleri gerektirdiği her ilanda yazıyor.
+          - title: Tamamen uzaktan çalışabilir miyim?
+            text: Evet, Londra ile İstanbul arasındaki bir saat diliminde yaşadığınız sürece. Berlin, Londra ve İstanbul'daki ofislerimizin kapısı yine de size her zaman açık.
+          - title: Ücretli uygulama görevi nasıl ilerliyor?
+            text: Gündelik işimizden alınmış küçük bir görev ve en fazla dört saatlik bir süre alırsınız. Bu süreyi size öderiz. Ardından hatalarınızı değil, çözümünüzü ve düşünme biçiminizi birlikte konuşuruz.
+          - title: Kariyerinin başındaki adayları da işe alıyor musunuz?
+            text: Evet. Önemli olan nasıl düşündüğünüz ve nasıl öğrendiğinizdir. Yeni başlayanlara ilk aylar boyunca sabit bir yol arkadaşı eşlik eder.
+          - title: Açık pozisyon olmadan başvurabilir miyim?
+            text: Memnuniyetle. İletişim formundan bize neyi iyi yaptığınızı ve burada neyi ileri taşımak istediğinizi yazın.

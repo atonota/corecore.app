@@ -17,6 +17,42 @@ translations:
       Wir schulen Ihr Team online oder vor Ort. Keine Schulung dauert länger als zwei Stunden, und geübt wird an Ihren eigenen Daten statt an Lehrbuchfällen.
 
       Administratoren lernen, Rollen, Freigaben und Berichte zu pflegen. Führungskräfte lernen, einen Antrag in Sekunden zu prüfen und zu entscheiden – auch zwischen zwei Terminen auf dem Smartphone.
+    sections:
+      - id: formate
+        layout: iconlist
+        demo: true
+        heading: "Formate für jede Rolle"
+        intro: "Jede Gruppe lernt, was sie im Alltag braucht, und keine Minute mehr."
+        items:
+          - title: "Für Mitarbeitende"
+            icon: people
+            text: "Anträge stellen, Status verfolgen, Hilfe finden. Kompakt und am Smartphone."
+          - title: "Für Führungskräfte"
+            icon: check
+            text: "Anträge prüfen, Vorschläge des Assistenten lesen, sicher freigeben."
+          - title: "Für Administratoren"
+            icon: key
+            text: "Rollen, Berechtigungen, Freigaben und Berichte pflegen."
+          - title: "Online"
+            icon: laptop
+            text: "Live per Video, in kleinen Gruppen, mit Aufzeichnung für später."
+          - title: "Vor Ort"
+            icon: building
+            text: "In Ihrem Haus, an Ihren Geräten, mit Ihren eigenen Daten."
+          - title: "Zum Nachschlagen"
+            icon: learn
+            text: "Kurze Anleitungen auf Deutsch, Englisch oder Türkisch."
+      - id: start
+        layout: cta
+        heading: "Ein Team, das sich sicher fühlt"
+        intro: "Sagen Sie uns, wie viele Menschen in welchen Rollen lernen sollen. Wir schlagen Ihnen einen Plan vor, der in Ihren Arbeitsalltag passt."
+        links:
+          - label: "Schulung anfragen"
+            to: page:contact
+            query: { intent: sales, service_id: schulung }
+          - label: "Alle Dienstleistungen"
+            to: page:services
+
   en-GB:
     status: "published"
     slug: "training"
@@ -26,6 +62,42 @@ translations:
       We train your team online or on site. No session runs longer than two hours, and people practise on your own data, not on textbook cases.
 
       Administrators learn to manage roles, approvals and reports. Managers learn to review a request and decide in seconds, even on a phone between two meetings.
+    sections:
+      - id: formate
+        layout: iconlist
+        demo: true
+        heading: "Formats for every role"
+        intro: "Each group learns what it needs day to day, and not a minute more."
+        items:
+          - title: "For employees"
+            icon: people
+            text: "Submit requests, track their status, find help. Compact and on a phone."
+          - title: "For managers"
+            icon: check
+            text: "Review requests, read the assistant's suggestions, approve with confidence."
+          - title: "For administrators"
+            icon: key
+            text: "Look after roles, permissions, approvals and reports."
+          - title: "Online"
+            icon: laptop
+            text: "Live by video, in small groups, recorded for later."
+          - title: "On site"
+            icon: building
+            text: "At your premises, on your devices, with your own data."
+          - title: "For reference"
+            icon: learn
+            text: "Short guides in German, English or Turkish."
+      - id: start
+        layout: cta
+        heading: "A team that feels sure of itself"
+        intro: "Tell us how many people in which roles should learn. We will propose a plan that fits into your working day."
+        links:
+          - label: "Request training"
+            to: page:contact
+            query: { intent: sales, service_id: schulung }
+          - label: "All services"
+            to: page:services
+
   tr-TR:
     status: "published"
     slug: "egitim"
@@ -35,3 +107,38 @@ translations:
       Ekibinizi çevrim içi ya da yerinde eğitiriz. Hiçbir oturum iki saatten uzun sürmez. Katılımcılar ders kitabı örnekleriyle değil, sizin kendi verilerinizle alıştırma yapar.
 
       Sistem yöneticileri rolleri, onayları ve raporları yönetmeyi öğrenir. Yöneticiler ise bir talebi inceleyip saniyeler içinde karar vermeyi öğrenir, iki toplantı arasında ellerindeki telefondan bile.
+    sections:
+      - id: formate
+        layout: iconlist
+        demo: true
+        heading: "Her rol için ayrı biçim"
+        intro: "Her grup günlük işinde neye ihtiyaç duyuyorsa onu öğrenir, bir dakika fazlasını değil."
+        items:
+          - title: "Çalışanlar için"
+            icon: people
+            text: "Talep açmak, durumu izlemek, yardım bulmak. Kısa ve telefondan."
+          - title: "Yöneticiler için"
+            icon: check
+            text: "Talepleri incelemek, asistanın önerilerini okumak, güvenle onay vermek."
+          - title: "Sistem yöneticileri için"
+            icon: key
+            text: "Rolleri, yetkileri, onayları ve raporları yönetmek."
+          - title: "Çevrim içi"
+            icon: laptop
+            text: "Görüntülü ve canlı, küçük gruplarla. Kayıt sonradan da izlenebilir."
+          - title: "Yerinde"
+            icon: building
+            text: "Kendi binanızda, kendi cihazlarınızda, kendi verilerinizle."
+          - title: "Başvuru kaynağı"
+            icon: learn
+            text: "Almanca, İngilizce ya da Türkçe kısa kılavuzlar."
+      - id: start
+        layout: cta
+        heading: "Kendine güvenen bir ekip"
+        intro: "Hangi rolde kaç kişinin öğreneceğini bize söyleyin. İş gününüze uyan bir plan önerelim."
+        links:
+          - label: "Eğitim isteyin"
+            to: page:contact
+            query: { intent: sales, service_id: schulung }
+          - label: "Bütün hizmetler"
+            to: page:services

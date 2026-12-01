@@ -83,8 +83,8 @@ if (def.context) {
       const marker = field.required ? t(locale, 'form.required') : t(locale, 'form.optional');
       if (field.type === 'radio') {
         return (
-          <fieldset class="field field--choices" data-field={field.id} data-required={field.required ? '' : undefined}>
-            <legend>
+          <fieldset class="field field--choices" data-field={field.id} data-required={field.required ? '' : undefined} data-combo={id} data-combo-hint={t(locale, 'combo.hint')}>
+            <legend id={`${id}-legend`}>
               {label} <span class="field-marker">({marker})</span>
             </legend>
             <div class="choices">
@@ -152,6 +152,157 @@ if (def.context) {
 <script>
   // Progressive enhancement: intent-dependent fields, context from the query, accessible validation.
   type Errors = Record<'required' | 'choice' | 'email' | 'url' | 'number' | 'consent', string>;
+
+  /**
+   * Radio groups become a select-only combobox (WAI-ARIA APG pattern): a focusable combobox and a
+   * listbox of options. The radios stay in the document, hidden, and keep the name and value that
+   * the form sends; choosing an option checks its radio. Without JavaScript the radios are shown.
+   */
+  function enhanceChoices(field: HTMLElement) {
+    const inputs = Array.from(field.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+    const legend = field.querySelector('legend')!;
+    const base = field.dataset.combo!;
+    const labels = inputs.map((r) => (r.closest('label')?.textContent || r.value).replace(/\s+/g, ' ').trim());
+    const box = document.createElement('div');
+    box.className = 'combo';
+    const button = document.createElement('div');
+    button.className = 'combo-button';
+    button.id = `${base}-combo`;
+    button.tabIndex = 0;
+    button.setAttribute('role', 'combobox');
+    button.setAttribute('aria-haspopup', 'listbox');
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-controls', `${base}-listbox`);
+    button.setAttribute('aria-labelledby', `${legend.id} ${button.id}`);
+    const value = document.createElement('span');
+    value.className = 'combo-value';
+    const chevron = document.createElement('span');
+    chevron.className = 'combo-chevron';
+    chevron.setAttribute('aria-hidden', 'true');
+    button.append(value, chevron);
+    const list = document.createElement('div');
+    list.className = 'combo-list';
+    list.id = `${base}-listbox`;
+    list.setAttribute('role', 'listbox');
+    list.setAttribute('aria-labelledby', legend.id);
+    list.tabIndex = -1;
+    const options = labels.map((label, i) => {
+      const option = document.createElement('div');
+      option.className = 'combo-option';
+      option.id = `${base}-option-${i}`;
+      option.setAttribute('role', 'option');
+      option.textContent = label;
+      option.addEventListener('pointerdown', (e) => e.preventDefault());
+      option.addEventListener('click', () => {
+        choose(i);
+        close();
+      });
+      list.append(option);
+      return option;
+    });
+    box.append(button, list);
+    const choices = field.querySelector<HTMLElement>('.choices')!;
+    choices.hidden = true;
+    choices.after(box);
+    field.classList.add('field--combo');
+
+    let active = Math.max(0, inputs.findIndex((r) => r.checked));
+    let typed = '';
+    let typedAt = 0;
+    const isOpen = () => button.getAttribute('aria-expanded') === 'true';
+    function render() {
+      const selected = inputs.findIndex((r) => r.checked);
+      value.textContent = selected >= 0 ? labels[selected] : field.dataset.comboHint || '';
+      options.forEach((o, i) => {
+        o.setAttribute('aria-selected', String(i === selected));
+        o.classList.toggle('is-active', i === active && isOpen());
+      });
+      if (isOpen()) button.setAttribute('aria-activedescendant', options[active].id);
+      else button.removeAttribute('aria-activedescendant');
+    }
+    function open() {
+      button.setAttribute('aria-expanded', 'true');
+      render();
+      options[active].scrollIntoView({ block: 'nearest' });
+    }
+    function close() {
+      button.setAttribute('aria-expanded', 'false');
+      render();
+    }
+    function move(to: number) {
+      active = Math.min(options.length - 1, Math.max(0, to));
+      render();
+      options[active].scrollIntoView({ block: 'nearest' });
+    }
+    function choose(i: number) {
+      active = i;
+      if (!inputs[i].checked) {
+        inputs[i].checked = true;
+        inputs[i].dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      render();
+    }
+    function typeAhead(char: string) {
+      const now = Date.now();
+      typed = now - typedAt > 500 ? char : typed + char;
+      typedAt = now;
+      const lower = typed.toLocaleLowerCase();
+      const order = [...options.keys()].map((k) => (active + (typed.length === 1 ? 1 : 0) + k) % options.length);
+      const hit = order.find((k) => labels[k].toLocaleLowerCase().startsWith(lower));
+      if (hit !== undefined) move(hit);
+    }
+    button.addEventListener('click', () => (isOpen() ? close() : open()));
+    button.addEventListener('keydown', (e) => {
+      const key = e.key;
+      if (!isOpen()) {
+        if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(key)) {
+          e.preventDefault();
+          open();
+        } else if (key === 'Home' || key === 'End') {
+          e.preventDefault();
+          open();
+          move(key === 'Home' ? 0 : options.length - 1);
+        } else if (key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          open();
+          typeAhead(key);
+        }
+        return;
+      }
+      if (key === 'ArrowDown' && e.altKey) return;
+      if (key === 'ArrowDown') move(active + 1);
+      else if (key === 'ArrowUp' && e.altKey) {
+        choose(active);
+        close();
+      } else if (key === 'ArrowUp') move(active - 1);
+      else if (key === 'Home') move(0);
+      else if (key === 'End') move(options.length - 1);
+      else if (key === 'PageDown') move(active + 10);
+      else if (key === 'PageUp') move(active - 10);
+      else if (key === 'Enter' || key === ' ') {
+        choose(active);
+        close();
+      } else if (key === 'Escape') {
+        active = Math.max(0, inputs.findIndex((r) => r.checked));
+        close();
+      } else if (key === 'Tab') {
+        choose(active);
+        close();
+        return;
+      } else if (key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) typeAhead(key);
+      else return;
+      e.preventDefault();
+    });
+    button.addEventListener('blur', () => {
+      if (isOpen()) close();
+    });
+    // The query (?intent=...) or a reset may check another radio: keep the combobox in step.
+    field.addEventListener('change', () => {
+      active = Math.max(0, inputs.findIndex((r) => r.checked));
+      render();
+    });
+    render();
+  }
+
   for (const form of Array.from(document.querySelectorAll<HTMLFormElement>('form[data-form]'))) {
     const errors = JSON.parse(form.dataset.errors || '{}') as Errors;
     const summary = form.querySelector<HTMLElement>('.form-summary')!;
@@ -192,6 +343,7 @@ if (def.context) {
       if (!text && intent && ctx.intents[intent]) text = ctx.intent.replace('{intent}', ctx.intents[intent]);
       if (output && text) output.textContent = text;
     }
+    for (const field of Array.from(form.querySelectorAll<HTMLElement>('[data-combo]'))) enhanceChoices(field);
     update();
 
     function setError(field: HTMLElement, message: string) {
@@ -199,7 +351,8 @@ if (def.context) {
       const control = field.querySelector<HTMLInputElement | HTMLTextAreaElement>('input:not([type="radio"]), textarea');
       error.textContent = message;
       error.hidden = !message;
-      const targets = control ? [control] : radios(field);
+      const combo = field.querySelector<HTMLElement>('[role="combobox"]');
+      const targets = control ? [control] : combo ? [combo] : radios(field);
       for (const c of targets) {
         if (message) c.setAttribute('aria-invalid', 'true');
         else c.removeAttribute('aria-invalid');
@@ -243,7 +396,7 @@ if (def.context) {
       if (problems.length) {
         event.preventDefault();
         for (const { field, message } of problems) {
-          const target = field.querySelector<HTMLElement>('input:not([type="hidden"]), textarea')!;
+          const target = field.querySelector<HTMLElement>('[role="combobox"]') ?? field.querySelector<HTMLElement>('input:not([type="hidden"]), textarea')!;
           const label = (field.querySelector('label, legend')?.textContent || '').replace(/\s+/g, ' ').trim();
           const item = document.createElement('li');
           const link = document.createElement('a');

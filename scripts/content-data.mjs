@@ -45,7 +45,7 @@ export function demoItems(company, contact, root = process.cwd()) {
   if (company.demo) items.push({ kind: 'setting', key: 'COMPANY.demo', path: 'src/site.config.mjs' });
   if (contact.demo) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.demo', path: 'src/site.config.mjs' });
   if (!contact.form_endpoint) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.form_endpoint', path: 'src/site.config.mjs' });
-  for (const field of ['legal_company_name', 'registered_address', 'registration_number']) {
+  for (const field of ['legal_company_name', 'registered_address']) {
     if (!company[field]) items.push({ kind: 'setting', key: `COMPANY.${field}`, path: 'src/site.config.mjs' });
   }
   for (const { path, data } of readContent(root).files) {

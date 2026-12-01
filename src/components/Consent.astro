@@ -1,0 +1,154 @@
+---
+// Cookie consent banner. It slides in from the bottom, covers 30 to 45 percent of the viewport and uses
+// the inverse theme. "Accept all" and "Reject all" carry the same weight; "Settings" opens the category
+// switches. The choice is stored on this device (localStorage) and exposed as window.consent plus a
+// "consentchange" event for later use. No tracker is ever loaded by this site. It is a labelled region,
+// not a modal: nothing is trapped and the page stays usable. Without JavaScript it stays hidden, because
+// without JavaScript nothing could be loaded anyway.
+import { t } from '../i18n/index.mjs';
+import { getModel, href } from '../lib/site';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+const model = await getModel();
+const cookies = model.get('page:cookies', locale);
+const policy = cookies ? href(cookies) : null;
+const categories = [
+  { id: 'analytics', label: t(locale, 'consent.analytics'), text: t(locale, 'consent.analytics_text') },
+  { id: 'marketing', label: t(locale, 'consent.marketing'), text: t(locale, 'consent.marketing_text') },
+];
+---
+
+<section class="consent" aria-labelledby="consent-title" data-consent hidden>
+  <div class="wrap consent-inner">
+    <div class="consent-head consent-text">
+      <h2 id="consent-title">{t(locale, 'consent.title')}</h2>
+      <p>{t(locale, 'consent.text')}</p>
+      {
+        policy && (
+          <a class="more-link" href={policy}>
+            {t(locale, 'consent.policy')}
+          </a>
+        )
+      }
+    </div>
+    <fieldset class="consent-categories" id="consent-categories" hidden>
+      <legend>{t(locale, 'consent.categories')}</legend>
+      <label class="consent-category">
+        <input type="checkbox" checked disabled />
+        <strong>{t(locale, 'consent.necessary')}</strong>
+        <span>{t(locale, 'consent.necessary_text')}</span>
+      </label>
+      {
+        categories.map((c) => (
+          <label class="consent-category">
+            <input type="checkbox" data-consent-category={c.id} />
+            <strong>{c.label}</strong>
+            <span>{c.text}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+    <div class="consent-actions">
+      <button class="btn btn-consent" type="button" data-consent-action="accept">{t(locale, 'consent.accept')}</button>
+      <button class="btn btn-consent" type="button" data-consent-action="reject">{t(locale, 'consent.reject')}</button>
+      <button class="btn btn-inverse" type="button" data-consent-action="settings" aria-expanded="false" aria-controls="consent-categories">
+        {t(locale, 'consent.settings')}
+      </button>
+      <button class="btn btn-inverse" type="button" data-consent-action="save" hidden>{t(locale, 'consent.save')}</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  type Choice = { v: 1; analytics: boolean; marketing: boolean; date: string };
+  const KEY = 'site-consent';
+  /** A stored choice is asked again after twelve months. */
+  const MAX_AGE = 365 * 24 * 60 * 60 * 1000;
+  const banner = document.querySelector<HTMLElement>('[data-consent]');
+  if (banner) {
+    const panel = banner.querySelector<HTMLElement>('#consent-categories')!;
+    const settings = banner.querySelector<HTMLElement>('[data-consent-action="settings"]')!;
+    const save = banner.querySelector<HTMLElement>('[data-consent-action="save"]')!;
+    const boxes = Array.from(banner.querySelectorAll<HTMLInputElement>('[data-consent-category]'));
+    let returnTo: HTMLElement | null = null;
+
+    const read = (): Choice | null => {
+      try {
+        const value = JSON.parse(localStorage.getItem(KEY) || 'null');
+        if (value && value.v === 1 && Date.now() - Date.parse(value.date) < MAX_AGE) return value;
+      } catch (e) {}
+      return null;
+    };
+    const expose = (choice: Choice | null) => {
+      const state = { decided: !!choice, necessary: true, analytics: !!choice?.analytics, marketing: !!choice?.marketing, date: choice?.date ?? null };
+      (window as any).consent = state;
+      window.dispatchEvent(new CustomEvent('consentchange', { detail: state }));
+    };
+    const showSettings = (on: boolean) => {
+      panel.hidden = !on;
+      save.hidden = !on;
+      settings.setAttribute('aria-expanded', String(on));
+    };
+    const open = (withSettings: boolean, from: HTMLElement | null) => {
+      const choice = read();
+      for (const box of boxes) box.checked = !!choice?.[box.dataset.consentCategory as 'analytics' | 'marketing'];
+      showSettings(withSettings);
+      returnTo = from;
+      banner.hidden = false;
+      // Two frames: the closed position is painted first, so the slide-in runs.
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          banner.setAttribute('data-open', '');
+          if (from) banner.querySelector<HTMLElement>(withSettings ? '[data-consent-category]' : '[data-consent-action]')?.focus({ preventScroll: true });
+        }),
+      );
+    };
+    const close = () => {
+      const inside = banner.contains(document.activeElement);
+      banner.removeAttribute('data-open');
+      // Out of the page once the slide has ended, so nothing in it keeps running or stays focusable.
+      const done = () => {
+        if (!banner.hasAttribute('data-open')) banner.hidden = true;
+      };
+      const onEnd = (event: Event) => {
+        if (event.target !== banner) return;
+        banner.removeEventListener('transitionend', onEnd);
+        done();
+      };
+      banner.addEventListener('transitionend', onEnd);
+      setTimeout(done, 400);
+      showSettings(false);
+      if (inside) (returnTo ?? document.querySelector<HTMLElement>('main'))?.focus({ preventScroll: true });
+      returnTo = null;
+    };
+    const decide = (analytics: boolean, marketing: boolean) => {
+      const choice: Choice = { v: 1, analytics, marketing, date: new Date().toISOString() };
+      try {
+        localStorage.setItem(KEY, JSON.stringify(choice));
+      } catch (e) {}
+      expose(choice);
+      close();
+    };
+
+    banner.addEventListener('click', (event) => {
+      const action = (event.target as HTMLElement).closest<HTMLElement>('[data-consent-action]')?.dataset.consentAction;
+      if (action === 'accept') decide(true, true);
+      else if (action === 'reject') decide(false, false);
+      else if (action === 'save') decide(...(boxes.map((b) => b.checked) as [boolean, boolean]));
+      else if (action === 'settings') showSettings(panel.hidden);
+    });
+    for (const link of Array.from(document.querySelectorAll<HTMLElement>('[data-consent-open]'))) {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        open(true, link);
+      });
+    }
+
+    const stored = read();
+    expose(stored);
+    if (!stored) open(false, null);
+  }
+</script>

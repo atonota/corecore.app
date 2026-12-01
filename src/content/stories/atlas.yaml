@@ -17,6 +17,9 @@ translations:
     slug: "atlas-oelcuem"
     title: "Atlas Ölçüm: Schichtplanung ohne Engpässe"
     summary: "Zwei Werke, zwei Schichtpläne und Engpässe, die erst am Vorabend auffielen: wie ein Hersteller von Messgeräten Urlaub und Schichten heute gemeinsam plant."
+    metric:
+      value: "-45 %"
+      label: "Kurzfristige Schichtwechsel in zwei Werken"
     body: |
       ### Ausgangslage
       Zwei Werke planten ihre Schichten getrennt, jedes in seiner eigenen Tabelle. Engpässe fielen oft erst am Vorabend auf.
@@ -28,7 +31,7 @@ translations:
         layout: "stats"
         heading: "Was sich verändert hat"
         items:
-          - value: "-45 %"
+          - value: "-45 %"
             title: "kurzfristige Schichtwechsel"
           - value: "2"
             title: "Werke in einem Panel"
@@ -47,6 +50,9 @@ translations:
     slug: "atlas-olcum"
     title: "Atlas Ölçüm: shift planning without bottlenecks"
     summary: "Two plants, two shift plans and bottlenecks that surfaced only the evening before: how a maker of measuring instruments now plans leave and shifts together."
+    metric:
+      value: "-45%"
+      label: "Short-notice shift changes across two plants"
     body: |
       ### Starting point
       Two plants planned their shifts separately, each in its own spreadsheet. Bottlenecks often surfaced only the evening before.
@@ -77,6 +83,9 @@ translations:
     slug: "atlas-olcum"
     title: "Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı"
     summary: "İki fabrika, iki ayrı vardiya planı ve ancak bir akşam önce fark edilen darboğazlar. Bir ölçüm cihazı üreticisi izinleri ve vardiyaları artık nasıl birlikte planlıyor?"
+    metric:
+      value: "-%45"
+      label: "İki fabrikada son dakika vardiya değişikliği"
     body: |
       ### Başlangıç
       İki fabrika vardiyalarını ayrı ayrı, her biri kendi tablosunda planlıyordu. Darboğazlar çoğu zaman ancak bir akşam önce gün yüzüne çıkıyordu.

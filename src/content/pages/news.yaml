@@ -14,6 +14,32 @@ translations:
       - id: alle
         layout: news
         heading: Alle Meldungen
+      - id: pressefakten
+        layout: facts
+        demo: true
+        heading: Fakten für die Presse
+        intro: Das Wichtigste auf einen Blick, für alle, die schnell einen belastbaren Absatz brauchen.
+        items:
+          - title: Was wir bauen
+            text: "{{PRODUCT_NAME}} ist ein SaaS-SDK auf Basis von Frappe und ERPNext: ein offenes Fundament für Unternehmensanwendungen. Das Produkt ist in Entwicklung."
+          - title: Standorte
+            text: Berlin, İstanbul und London, dazu ein Team, das über drei Zeitzonen verteilt arbeitet.
+          - title: Finanzierung
+            text: 8,5 Mio. € in einer gemeinsamen Runde für {{PRODUCT_NAME}} und {{IDENTITY_NAME}}, angeführt von {{INVESTOR_NAME}}, bekannt gegeben im November 2026.
+          - title: Lizenz
+            text: Der eigene Code steht unter der MIT-Lizenz und ist öffentlich einsehbar.
+          - title: Pressekontakt
+            text: presse@example.com, +49 30 1234567
+      - id: presse
+        layout: cta
+        heading: Sie schreiben über uns?
+        intro: Ob Interview, Hintergrundgespräch oder Bildmaterial in Druckqualität, unser Presseteam meldet sich innerhalb eines Werktags bei Ihnen.
+        links:
+          - label: Presseanfrage senden
+            to: page:contact
+            query: { intent: media }
+          - label: Mehr über das Unternehmen
+            to: page:company
   en-GB:
     status: published
     title: News
@@ -24,6 +50,32 @@ translations:
       - id: alle
         layout: news
         heading: All news
+      - id: pressefakten
+        layout: facts
+        demo: true
+        heading: Facts for the press
+        intro: The essentials at a glance, for anyone who needs a reliable paragraph in a hurry.
+        items:
+          - title: What we build
+            text: "{{PRODUCT_NAME}} is a SaaS SDK built on Frappe and ERPNext: an open foundation for business applications. The product is in development."
+          - title: Locations
+            text: Berlin, İstanbul and London, plus a team spread across three time zones.
+          - title: Funding
+            text: €8.5 million in a joint round for {{PRODUCT_NAME}} and {{IDENTITY_NAME}}, led by {{INVESTOR_NAME}} and announced in November 2026.
+          - title: Licence
+            text: Our own code is released under the MIT licence and is open for anyone to read.
+          - title: Press contact
+            text: press@example.com, +49 30 1234567
+      - id: presse
+        layout: cta
+        heading: Writing about us?
+        intro: Whether you need an interview, a background briefing or print-quality images, our press team will get back to you within one working day.
+        links:
+          - label: Send a press enquiry
+            to: page:contact
+            query: { intent: media }
+          - label: More about the company
+            to: page:company
   tr-TR:
     status: published
     title: Haberler
@@ -34,3 +86,29 @@ translations:
       - id: alle
         layout: news
         heading: Bütün haberler
+      - id: pressefakten
+        layout: facts
+        demo: true
+        heading: Basın için bilgiler
+        intro: Hızla güvenilir bir paragrafa ihtiyaç duyanlar için en önemli bilgiler tek bakışta.
+        items:
+          - title: Ne geliştiriyoruz?
+            text: "{{PRODUCT_NAME}}, Frappe ve ERPNext üzerine kurulu bir SaaS SDK. İşletme uygulamaları için açık bir temel. Ürün geliştirme aşamasında."
+          - title: Ofisler
+            text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılmış olarak çalışıyor.
+          - title: Yatırım
+            text: "{{PRODUCT_NAME}} ve {{IDENTITY_NAME}} için ortak bir turda 8,5 milyon €. Tura {{INVESTOR_NAME}} öncülük etti, duyuru Kasım 2026'da yapıldı."
+          - title: Lisans
+            text: Kendi kodumuz MIT lisansıyla yayımlanıyor ve herkes tarafından okunabiliyor.
+          - title: Basın iletişimi
+            text: basin@example.com, +49 30 1234567
+      - id: presse
+        layout: cta
+        heading: Hakkımızda mı yazıyorsunuz?
+        intro: Röportaj, arka plan görüşmesi ya da baskı kalitesinde görsel, basın ekibimiz bir iş günü içinde size döner.
+        links:
+          - label: Basın talebi gönderin
+            to: page:contact
+            query: { intent: media }
+          - label: Şirketimizi tanıyın
+            to: page:company

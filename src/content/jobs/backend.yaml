@@ -12,6 +12,7 @@ translations:
     title: "Backend-Entwicklung mit Frappe (m/w/d)"
     summary: "Sie bauen Anwendungen und Schnittstellen auf Frappe und ERPNext, das Fundament, auf dem jede Firmenumgebung steht."
     location: "İstanbul oder remote"
+    team: "Entwicklung"
     body: |
       ### Ihre Aufgaben
       - Sie entwickeln Anwendungen und APIs auf Frappe und ERPNext 16.
@@ -33,6 +34,7 @@ translations:
     title: "Backend developer, Frappe"
     summary: "You build applications and APIs on Frappe and ERPNext, the foundation every company site stands on."
     location: "İstanbul or remote"
+    team: "Engineering"
     body: |
       ### Your tasks
       - You build applications and APIs on Frappe and ERPNext 16.
@@ -54,6 +56,7 @@ translations:
     title: "Arka uç geliştirici (Frappe)"
     summary: "Frappe ve ERPNext üzerinde, her şirket sitesinin dayandığı temeli oluşturan uygulamaları ve API'leri geliştirirsiniz."
     location: "İstanbul ya da uzaktan"
+    team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
       - Frappe ve ERPNext 16 üzerinde uygulamalar ve API'ler geliştirirsiniz.

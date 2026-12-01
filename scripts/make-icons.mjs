@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { mkdirSync } from 'node:fs';
 import { BRAND_COLORS } from '../src/data/brand-colors.mjs';
 
-const { bg, ink, accent } = BRAND_COLORS.light;
+const { bg, ink, primary: accent } = BRAND_COLORS.light;
 /** The mark on a square tile; `pad` is the share of the tile left around the mark. */
 const mark = (size, pad, background) => {
   const m = size * (1 - 2 * pad);

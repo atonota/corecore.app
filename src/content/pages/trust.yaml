@@ -13,6 +13,36 @@ translations:
       - id: stand
         layout: legend
         heading: So lesen Sie die Statusangaben
+      - id: lage
+        layout: statusboard
+        demo: true
+        heading: Sicherheitslage auf einen Blick
+        intro: "Ein ehrliches Lagebild statt grüner Haken auf Vorrat: {{PRODUCT_NAME}} ist in Entwicklung, deshalb läuft keine dieser Kontrollen bereits im Live-Betrieb. Die Farbe zeigt, wie weit jede einzelne gediehen ist."
+        items:
+          - title: Verschlüsselung bei der Übertragung
+            value: In Arbeit
+            status: progress
+            text: Panel und API sollen ausschließlich über verschlüsselte Verbindungen erreichbar sein. Die Konfiguration entsteht zusammen mit den Testumgebungen.
+          - title: Eigene Datenbank je Kunde
+            value: Architektur festgelegt
+            status: progress
+            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über Press wird gerade gebaut.
+          - title: Verschlüsselte Sicherungen
+            value: In Arbeit
+            status: progress
+            text: Tägliche Sicherungen in einem getrennten Speicher, dazu regelmäßige Proben der Wiederherstellung.
+          - title: Protokollierung von Zugriffen
+            value: In Arbeit
+            status: progress
+            text: Aktivitäts- und Zugriffsprotokolle sollen 365 Tage erhalten bleiben. Aktionen der KI werden mit protokolliert.
+          - title: Meldeweg für Schwachstellen
+            value: Offen
+            status: ready
+            text: Sicherheitslücken melden Sie vertraulich über die private Meldefunktion von GitHub. Nur das Projektteam sieht Ihre Meldung.
+          - title: Penetrationstest (Demo)
+            value: Vor dem Start geplant
+            status: planned
+            text: Bevor die erste Firmenumgebung live geht, soll ein unabhängiges Team die Plattform gezielt angreifen.
       - id: sicherheit
         layout: cards
         heading: IT-Sicherheit
@@ -123,20 +153,31 @@ translations:
             status: planned
             text: Kritische Aktionen von Plattformbetreibern brauchen die Freigabe einer zweiten Person. Ein täglicher Prüfbericht fasst sie zusammen.
       - id: zertifikate
-        layout: cards
+        layout: certificates
         demo: true
-        heading: Zertifikate und Nachweise
-        intro: Unabhängige Prüferinnen und Prüfer nehmen unsere Prozesse regelmäßig unter die Lupe. Die vollständigen Berichte erhalten Kunden auf Anfrage.
+        heading: Zertifikate und Prüfungen
+        intro: Zertifikate sind für die Zeit nach dem Start vorgesehen. Bis ein Audit tatsächlich stattgefunden hat, zeigen die Karten nur, welche Nachweise wir anstreben und in welcher Reihenfolge.
         items:
           - title: ISO/IEC 27001 (Demo)
-            icon: key
-            text: Zertifiziertes Managementsystem für Informationssicherheit, das Entwicklung und Betrieb der Plattform gleichermaßen umfasst.
+            icon: shield
+            value: Audit geplant
+            text: Ein Managementsystem für Informationssicherheit, das Entwicklung und Betrieb der Plattform gleichermaßen umfasst.
           - title: ISO/IEC 27701 (Demo)
-            icon: privacy
+            icon: shield
+            value: Audit geplant
             text: "Die Erweiterung für den Datenschutz: Sie regelt, wie personenbezogene Daten verarbeitet und geschützt werden."
-          - title: Penetrationstest 2026 (Demo)
-            icon: log
-            text: Einmal im Jahr greift ein unabhängiges Team die Plattform gezielt an. Alle kritischen Befunde der letzten Runde sind behoben.
+          - title: SOC 2 Typ II (Demo)
+            icon: shield
+            value: Audit geplant
+            text: Ein Prüfbericht über einen längeren Zeitraum, der zeigt, dass Kontrollen nicht nur existieren, sondern dauerhaft wirken.
+          - title: TISAX (Demo)
+            icon: shield
+            value: Bewertung geplant
+            text: Der Nachweis, den Zulieferer der Automobilindustrie für den sicheren Umgang mit Informationen brauchen.
+          - title: BSI C5 (Demo)
+            icon: shield
+            value: Testat geplant
+            text: Der Kriterienkatalog des Bundesamts für Sicherheit in der Informationstechnik für vertrauenswürdige Cloud-Dienste.
       - id: vertraege
         layout: links
         heading: Verträge zur Datenverarbeitung
@@ -165,6 +206,36 @@ translations:
       - id: stand
         layout: legend
         heading: How to read the status labels
+      - id: lage
+        layout: statusboard
+        demo: true
+        heading: Security at a glance
+        intro: "An honest picture rather than a row of green ticks in advance: {{PRODUCT_NAME}} is in development, so none of these controls is running in live operation yet. The colour shows how far each one has come."
+        items:
+          - title: Encryption in transit
+            value: In progress
+            status: progress
+            text: The panel and the API are to be reachable over encrypted connections only. The configuration is taking shape alongside the test environments.
+          - title: Separate database per customer
+            value: Architecture settled
+            status: progress
+            text: Every company receives its own company site with its own database. Automatic provisioning through Press is being built.
+          - title: Encrypted backups
+            value: In progress
+            status: progress
+            text: Daily backups in separate storage, together with regular restore rehearsals.
+          - title: Access logging
+            value: In progress
+            status: progress
+            text: Activity and access logs are to be kept for 365 days. Actions taken by the AI are logged as well.
+          - title: Vulnerability reporting
+            value: Open
+            status: ready
+            text: Report security flaws confidentially through GitHub's private reporting feature. Only the project team sees your report.
+          - title: Penetration test (Demo)
+            value: Planned before launch
+            status: planned
+            text: Before the first company site goes live, an independent team is to attack the platform on purpose.
       - id: sicherheit
         layout: cards
         heading: Information security
@@ -275,20 +346,31 @@ translations:
             status: planned
             text: Critical actions by platform operators need approval from a second person. A daily audit report sums them up.
       - id: zertifikate
-        layout: cards
+        layout: certificates
         demo: true
-        heading: Certificates and evidence
-        intro: Independent auditors examine our processes at regular intervals. Customers receive the full reports on request.
+        heading: Certificates and audits
+        intro: Certification is planned for after launch. Until an audit has actually taken place, these cards only show which kinds of evidence we are aiming for, and in what order.
         items:
           - title: ISO/IEC 27001 (Demo)
-            icon: key
-            text: A certified information security management system covering both the development and the operation of the platform.
+            icon: shield
+            value: Audit planned
+            text: An information security management system covering both the development and the operation of the platform.
           - title: ISO/IEC 27701 (Demo)
-            icon: privacy
+            icon: shield
+            value: Audit planned
             text: "The privacy extension: it governs how personal data is processed and protected."
-          - title: Penetration test 2026 (Demo)
-            icon: log
-            text: Once a year an independent team attacks the platform on purpose. Every critical finding from the latest round has been fixed.
+          - title: SOC 2 Type II (Demo)
+            icon: shield
+            value: Audit planned
+            text: An audit report covering a longer period, showing that controls do not merely exist but keep working over time.
+          - title: TISAX (Demo)
+            icon: shield
+            value: Assessment planned
+            text: The assessment that suppliers to the automotive industry need for the secure handling of information.
+          - title: BSI C5 (Demo)
+            icon: shield
+            value: Attestation planned
+            text: The criteria catalogue of Germany's Federal Office for Information Security for trustworthy cloud services.
       - id: vertraege
         layout: links
         heading: Data processing and sub-processors
@@ -317,6 +399,36 @@ translations:
       - id: stand
         layout: legend
         heading: Durum etiketleri nasıl okunur?
+      - id: lage
+        layout: statusboard
+        demo: true
+        heading: Tek bakışta güvenlik durumu
+        intro: "Peşin dağıtılmış yeşil onay işaretleri yerine dürüst bir tablo. {{PRODUCT_NAME}} geliştirme aşamasında. Bu yüzden aşağıdaki denetimlerin hiçbiri henüz canlı ortamda çalışmıyor. Renk, her birinin ne kadar yol aldığını gösteriyor."
+        items:
+          - title: Aktarım sırasında şifreleme
+            value: Üzerinde çalışılıyor
+            status: progress
+            text: Panele ve API'ye yalnızca şifreli bağlantılarla ulaşılacak. Yapılandırma, test ortamlarıyla birlikte şekilleniyor.
+          - title: Her müşteriye ayrı veritabanı
+            value: Mimari belirlendi
+            status: progress
+            text: Her şirket, kendi veritabanına sahip kendi şirket sitesini alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
+          - title: Şifreli yedekler
+            value: Üzerinde çalışılıyor
+            status: progress
+            text: Ayrı bir depolama alanında günlük yedekler ve düzenli aralıklarla yapılan geri yükleme provaları.
+          - title: Erişimlerin kayda geçmesi
+            value: Üzerinde çalışılıyor
+            status: progress
+            text: Etkinlik ve erişim kayıtları 365 gün saklanacak. AI işlemleri de kayda geçecek.
+          - title: Güvenlik açığı bildirimi
+            value: Açık
+            status: ready
+            text: Güvenlik açıklarını GitHub'ın özel bildirim özelliğiyle gizli olarak iletebilirsiniz. Bildiriminizi yalnızca proje ekibi görür.
+          - title: Sızma testi (Demo)
+            value: Açılıştan önce planlandı
+            status: planned
+            text: İlk şirket sitesi canlıya geçmeden önce bağımsız bir ekip platforma bilerek saldıracak.
       - id: sicherheit
         layout: cards
         heading: Bilgi güvenliği
@@ -427,20 +539,31 @@ translations:
             status: planned
             text: Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek. Günlük bir denetim raporu bu işlemleri bir araya getirecek.
       - id: zertifikate
-        layout: cards
+        layout: certificates
         demo: true
-        heading: Sertifikalar ve belgeler
-        intro: Bağımsız denetçiler süreçlerimizi düzenli aralıklarla mercek altına alır. Müşterilerimiz raporların tamamını talep üzerine alabilir.
+        heading: Sertifikalar ve denetimler
+        intro: Sertifikasyon, açılıştan sonraki döneme planlandı. Gerçek bir denetim yapılana kadar bu kartlar yalnızca hangi belgeleri hedeflediğimizi ve hangi sırayla ilerleyeceğimizi gösteriyor.
         items:
           - title: ISO/IEC 27001 (Demo)
-            icon: key
-            text: Platformun hem geliştirilmesini hem de işletilmesini kapsayan, sertifikalı bir bilgi güvenliği yönetim sistemi.
+            icon: shield
+            value: Denetim planlandı
+            text: Platformun hem geliştirilmesini hem de işletilmesini kapsayan bir bilgi güvenliği yönetim sistemi.
           - title: ISO/IEC 27701 (Demo)
-            icon: privacy
+            icon: shield
+            value: Denetim planlandı
             text: Gizlilik için genişletilmiş standart. Kişisel verilerin nasıl işlendiğini ve nasıl korunduğunu düzenler.
-          - title: Sızma testi 2026 (Demo)
-            icon: log
-            text: Bağımsız bir ekip yılda bir kez platforma bilerek saldırır. Son turda çıkan kritik bulguların tamamı giderildi.
+          - title: SOC 2 Tip II (Demo)
+            icon: shield
+            value: Denetim planlandı
+            text: Uzun bir dönemi kapsayan denetim raporu. Denetimlerin yalnızca kâğıt üzerinde var olmadığını, zaman içinde de işlediğini gösterir.
+          - title: TISAX (Demo)
+            icon: shield
+            value: Değerlendirme planlandı
+            text: Otomotiv sektörünün tedarikçilerinin bilgiyi güvenle işlediklerini kanıtlamak için ihtiyaç duyduğu değerlendirme.
+          - title: BSI C5 (Demo)
+            icon: shield
+            value: Onay raporu planlandı
+            text: Almanya Federal Bilgi Güvenliği Dairesinin güvenilir bulut hizmetleri için hazırladığı ölçüt kataloğu.
       - id: vertraege
         layout: links
         heading: Veri işleme ve alt veri işleyenler

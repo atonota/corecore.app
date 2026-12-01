@@ -1,0 +1,49 @@
+---
+// News listing: the latest item as a wide featured card, the rest as a timeline with the date on a rail.
+import RecordCards from './RecordCards.astro';
+import { t } from '../i18n/index.mjs';
+import { formatDate } from '../i18n/format.mjs';
+import { href, type Route } from '../lib/site';
+import { fill } from '../lib/text.mjs';
+
+interface Props {
+  routes: Route[];
+  locale: string;
+}
+const { routes, locale } = Astro.props;
+const sorted = [...routes].sort((a, b) => String((b.record as any).date ?? '').localeCompare(String((a.record as any).date ?? '')));
+const [lead, ...others] = sorted;
+---
+
+{
+  lead && (
+    <div class="news">
+      <RecordCards routes={[lead]} locale={locale} featured badge={t(locale, 'news.latest')} />
+      {others.length > 0 && (
+        <>
+          <h3 class="list-kicker">{t(locale, 'news.archive')}</h3>
+          <ol class="news-rail" role="list">
+            {others.map((r) => {
+              const date = (r.record as any).date as string | undefined;
+              return (
+                <li class="news-entry" data-demo={(r.record as any).demo ? '' : undefined}>
+                  {date && (
+                    <time class="news-date" datetime={date}>
+                      {formatDate(locale, date)}
+                    </time>
+                  )}
+                  <div class="news-body">
+                    <h4 class="news-title">
+                      <a href={href(r)}>{fill(r.tr.title)}</a>
+                    </h4>
+                    <p>{fill(r.tr.summary)}</p>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </>
+      )}
+    </div>
+  )
+}

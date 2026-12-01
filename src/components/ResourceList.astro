@@ -1,0 +1,52 @@
+---
+// Resources: the first record as a featured card, then type filter chips and the grid.
+// The chips work without JavaScript: they are radio buttons, and CSS (:has) hides the other types.
+import RecordCards from './RecordCards.astro';
+import { t } from '../i18n/index.mjs';
+import { type Route } from '../lib/site';
+
+interface Props {
+  routes: Route[];
+  locale: string;
+  id: string;
+}
+const { routes, locale, id } = Astro.props;
+const [lead, ...others] = routes;
+const kinds = [...new Set(others.map((r) => (r.record as any).kind as string))];
+const count = (kind: string) => others.filter((r) => (r.record as any).kind === kind).length;
+const name = `${id}-filter`;
+---
+
+{
+  lead && (
+    <div class="resources">
+      <RecordCards routes={[lead]} locale={locale} featured badge={t(locale, 'card.featured')} />
+      {others.length > 0 && (
+        <div class="filterable">
+          {kinds.length > 1 && (
+            <fieldset class="chips">
+              <legend>{t(locale, 'filter.label')}</legend>
+              <div class="chips-row">
+                <label class="chip-choice">
+                  <input type="radio" name={name} value="all" checked />
+                  <span>
+                    {t(locale, 'filter.all')} ({others.length})
+                  </span>
+                </label>
+                {kinds.map((k) => (
+                  <label class="chip-choice">
+                    <input type="radio" name={name} value={k} />
+                    <span>
+                      {t(locale, `kind.${k}`)} ({count(k)})
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          )}
+          <RecordCards routes={others} locale={locale} />
+        </div>
+      )}
+    </div>
+  )
+}

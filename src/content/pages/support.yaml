@@ -36,6 +36,43 @@ translations:
             icon: support
             status: planned
             text: Nach dem Start eröffnen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Plan.
+      - id: kanaele
+        layout: iconlist
+        demo: true
+        heading: Support-Kanäle nach dem Start
+        intro: Sobald {{PRODUCT_NAME}} live ist, erreichen Sie uns auf dem Weg, der zu Ihrer Frage passt. Diese Kanäle sind geplant.
+        items:
+          - icon: support
+            title: Anfrage im Panel
+            text: Direkt dort, wo die Frage entsteht, mit dem Kontext, den wir für eine schnelle Antwort brauchen.
+          - icon: link
+            title: E-Mail
+            text: support@example.com für alles, was nicht in ein Formular passt.
+          - icon: phone
+            title: Telefon
+            text: +49 30 1234567, werktags von 9 bis 18 Uhr, für Kunden in den Plänen Büyüme und Kurumsal.
+          - icon: learn
+            title: Wissensdatenbank
+            text: Anleitungen und Antworten zum Nachlesen, auch um sechs Uhr morgens.
+          - icon: open
+            title: Community auf GitHub
+            text: Technische Fragen öffentlich stellen, damit die Antwort auch anderen hilft.
+          - icon: clock
+            title: Statusseite
+            text: Störungen und Wartungsfenster auf einen Blick, bevor Sie danach fragen müssen.
+      - id: stufen
+        layout: comparison
+        demo: true
+        heading: Support je Plan
+        intro: Wie schnell und auf welchem Weg Sie Hilfe erhalten, richtet sich nach Ihrem Plan. Die Werte sind Vorschläge und noch nicht vertraglich festgelegt.
+        columns: [Leistung, Başlangıç, Büyüme, Kurumsal]
+        rows:
+          - [Anfragen im Panel, "yes", "yes", "yes"]
+          - [Support per E-Mail, "yes", "yes", "yes"]
+          - [Erste Antwort, 2 Werktage, 1 Werktag, 4 Stunden]
+          - [Telefonischer Support, "no", "partial", "yes"]
+          - [Feste Ansprechperson, "no", "no", "yes"]
+          - [Begleitete Updates, "no", "partial", "yes"]
       - id: fragen
         layout: faq
         heading: Häufige Fragen
@@ -114,6 +151,43 @@ translations:
             icon: support
             status: planned
             text: After launch you will open requests right in the panel, where the question arises. Response times will depend on your plan.
+      - id: kanaele
+        layout: iconlist
+        demo: true
+        heading: Support channels after launch
+        intro: Once {{PRODUCT_NAME}} is live, you will reach us by whichever route suits your question. These channels are planned.
+        items:
+          - icon: support
+            title: Request in the panel
+            text: Right where the question arises, with the context we need to answer quickly.
+          - icon: link
+            title: Email
+            text: support@example.com for anything that will not fit into a form.
+          - icon: phone
+            title: Telephone
+            text: +49 30 1234567, on working days from 9:00 to 18:00, for customers on the Büyüme and Kurumsal plans.
+          - icon: learn
+            title: Knowledge base
+            text: Guides and answers to look up, even at six in the morning.
+          - icon: open
+            title: Community on GitHub
+            text: Ask technical questions in public, so the answer helps others too.
+          - icon: clock
+            title: Status page
+            text: Incidents and maintenance windows at a glance, before you have to ask.
+      - id: stufen
+        layout: comparison
+        demo: true
+        heading: Support by plan
+        intro: How quickly and by which route you receive help depends on your plan. These figures are proposals and not yet contractually agreed.
+        columns: [Service, Başlangıç, Büyüme, Kurumsal]
+        rows:
+          - [Requests in the panel, "yes", "yes", "yes"]
+          - [Support by email, "yes", "yes", "yes"]
+          - [First response, 2 working days, 1 working day, 4 hours]
+          - [Telephone support, "no", "partial", "yes"]
+          - [Named contact, "no", "no", "yes"]
+          - [Guided updates, "no", "partial", "yes"]
       - id: fragen
         layout: faq
         heading: Frequently asked questions
@@ -192,6 +266,43 @@ translations:
             icon: support
             status: planned
             text: Ürün yayına girdikten sonra destek taleplerini doğrudan panelden, yani sorunun doğduğu yerden açacaksınız. Yanıt süreleri planınıza göre belirlenecek.
+      - id: kanaele
+        layout: iconlist
+        demo: true
+        heading: Açılıştan sonra destek kanalları
+        intro: "{{PRODUCT_NAME}} canlıya geçtiğinde, sorunuza en uygun yoldan bize ulaşacaksınız. Aşağıdaki kanallar planlanıyor."
+        items:
+          - icon: support
+            title: Panelden talep
+            text: Sorunun doğduğu yerde, hızlı bir yanıt için ihtiyaç duyduğumuz bağlamla birlikte.
+          - icon: link
+            title: E-posta
+            text: Bir forma sığmayan her şey için support@example.com adresi.
+          - icon: phone
+            title: Telefon
+            text: +49 30 1234567, iş günlerinde 09.00 ile 18.00 arasında, Büyüme ve Kurumsal planlarındaki müşteriler için.
+          - icon: learn
+            title: Bilgi bankası
+            text: Sabahın altısında da okuyabileceğiniz kılavuzlar ve yanıtlar.
+          - icon: open
+            title: GitHub topluluğu
+            text: Teknik soruları herkese açık sorun ki yanıt başkalarının da işine yarasın.
+          - icon: clock
+            title: Durum sayfası
+            text: Arızalar ve bakım saatleri, siz sormak zorunda kalmadan tek bakışta.
+      - id: stufen
+        layout: comparison
+        demo: true
+        heading: Plana göre destek
+        intro: Yardımı ne kadar hızlı ve hangi yoldan alacağınız planınıza bağlıdır. Bu değerler birer öneridir, henüz sözleşmeye bağlanmadı.
+        columns: [Hizmet, Başlangıç, Büyüme, Kurumsal]
+        rows:
+          - [Panelden talep, "yes", "yes", "yes"]
+          - [E-postayla destek, "yes", "yes", "yes"]
+          - [İlk yanıt, 2 iş günü, 1 iş günü, 4 saat]
+          - [Telefonla destek, "no", "partial", "yes"]
+          - [Sabit muhatap, "no", "no", "yes"]
+          - [Eşlik edilen güncellemeler, "no", "partial", "yes"]
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular

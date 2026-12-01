@@ -38,6 +38,8 @@ const item = z.object({
   featured: z.boolean().optional(),
   /** Photo id from src/data/images.yaml (people, quotes, offices). Same id in every locale. */
   image: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  /** Pricing: what the plan includes, one short line each (shown with a check mark). */
+  features: z.array(z.string()).optional(),
 });
 
 const section = z.object({
@@ -46,6 +48,8 @@ const section = z.object({
   layout: z.enum([
     'cards', 'steps', 'facts', 'prose', 'faq', 'legend', 'links', 'table', 'stats', 'logos', 'quotes', 'pricing', 'team',
     'products', 'services', 'solutions', 'stories', 'resources', 'news', 'jobs', 'form',
+    // Round 4 components: each is built once in src/components/blocks and styled with tokens.
+    'bento', 'tabs', 'timeline', 'comparison', 'iconlist', 'cta', 'pullquote', 'statusboard', 'certificates',
   ]),
   /** Invented demo content that the owner must replace before publishing. */
   demo: z.boolean().optional(),
@@ -54,7 +58,9 @@ const section = z.object({
   heading: z.string(),
   intro: z.string().optional(),
   items: z.array(item).optional(),
-  /** Table layout: header row and body rows. */
+  /** Optional photo for blocks that carry one (cta, pullquote, tabs). */
+  image: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  /** Table and comparison layouts: header row and body rows. In a comparison, the cells "yes", "no" and "partial" become icons. */
   columns: z.array(z.string()).optional(),
   rows: z.array(z.array(z.string())).optional(),
   links: z.array(link).optional(),
@@ -69,6 +75,10 @@ const translation = z.object({
   slug: slug.optional(),
   /** Jobs: place of work in this language. */
   location: z.string().optional(),
+  /** Jobs: team or department in this language. */
+  team: z.string().optional(),
+  /** Solutions and customer stories: the outcome shown large on the card and the page head. */
+  metric: z.object({ value: z.string(), label: z.string() }).optional(),
   sections: z.array(section).optional(),
 });
 

@@ -6,7 +6,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Photo from '../components/Photo.astro';
 import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
-import { FOOTER } from '../data/registry.mjs';
+import { FOOTER, LOCALES } from '../data/registry.mjs';
 import { t, tp } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
 import { getModel, href, resolver, type Route } from '../lib/site';
@@ -39,19 +39,26 @@ if (route.type === 'customer_story') eyebrow = fill(record.customer);
 else if (route.type === 'resource') eyebrow = t(locale, `kind.${record.kind}`);
 else if (route.type === 'solution') eyebrow = t(locale, `kind.${record.kind}`);
 else if (isDetail) eyebrow = t(locale, `type.${route.type}`);
+if (tr.eyebrow) eyebrow = fill(tr.eyebrow);
 
-// Human sitemap: footer groups, each page with its published children.
+// Human sitemap: a start group, then the footer groups and the legal links, each with a short description,
+// its page count and every page with its published children.
 const childrenOf = (parent: Route) => model.routes.filter((r) => r.locale === locale && r.parentKey === parent.key && !r.system);
 const siteGroups =
   route.key === 'page:site_map'
     ? [
-        ...FOOTER.columns.map((c) => ({ title: t(locale, c.label), pages: c.pages })),
-        { title: t(locale, 'footer.legal'), pages: FOOTER.bottom_links },
+        { id: 'start', title: t(locale, 'sitemap.group.start'), pages: ['home', 'contact'] },
+        ...FOOTER.columns.map((c) => ({ id: c.id, title: t(locale, c.label), pages: c.pages.filter((p) => p !== 'contact') })),
+        { id: 'legal', title: t(locale, 'footer.legal'), pages: FOOTER.bottom_links },
       ]
-        .map((g) => ({ title: g.title, routes: g.pages.map((id) => model.get(`page:${id}`, locale)).filter((r): r is Route => !!r) }))
+        .map((g) => ({ ...g, desc: t(locale, `sitemap.desc.${g.id === 'explore' ? 'explore' : g.id}`), routes: g.pages.map((id) => model.get(`page:${id}`, locale)).filter((r): r is Route => !!r) }))
         .filter((g) => g.routes.length)
     : [];
 const trustChildren = (r: Route) => (r.id === 'trust' ? childrenOf(r) : []);
+const kidsOf = (r: Route) => (r.id === 'home' ? [] : [...childrenOf(r).filter((c) => c.type !== 'page'), ...trustChildren(r).filter((c) => c.type === 'page')]);
+const groupCount = (g: { routes: Route[] }) => g.routes.reduce((n, r) => n + 1 + kidsOf(r).length, 0);
+const sitemapTotal = siteGroups.reduce((n, g) => n + groupCount(g), 0);
+const otherSitemaps = route.key === 'page:site_map' ? model.alternates(key).filter((a) => a.locale !== locale && a.route) : [];
 
 // Detail pages: relations in both directions, the listing page and a contact call with context.
 const related = isDetail ? model.related(route) : null;
@@ -94,7 +101,8 @@ const LAYOUT_OF: Record<string, string> = {
   news_item: 'news',
   job: 'jobs',
 };
-const firstListIndex = listingType ? sections.findIndex((s) => s.layout === LAYOUT_OF[listingType]) : -1;
+// Only when the list is the first section; a page that opens with another block keeps the list's heading.
+const firstListIndex = listingType && sections[0]?.layout === LAYOUT_OF[listingType] ? 0 : -1;
 
 // Articles (resources, news, customer stories) show when they were published and changed, and who wrote them.
 const byline = isArticle(route) ? routeDates(route) : null;
@@ -142,7 +150,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
       </section>
     ) : (
       <section
-        class:list={['page-head', (listingType || isDetail) && 'page-head--joined', record.image && 'page-head--media']}
+        class:list={['page-head', (firstListIndex === 0 || isDetail || route.id === 'site_map') && 'page-head--joined', record.image && 'page-head--media']}
         data-demo={record.demo ? '' : undefined}
       >
         <div class="wrap">
@@ -159,6 +167,12 @@ const nextTint = () => tintIndex++ % 2 === 1;
                     <span set:html={t(locale, 'detail.published', { date: timeHtml(byline.published) })} />
                     {byline.modified !== byline.published && <span set:html={t(locale, 'detail.modified', { date: timeHtml(byline.modified) })} />}
                     <span>{t(locale, 'detail.author', { product: PRODUCT_NAME })}</span>
+                  </p>
+                )}
+                {tr.metric && (
+                  <p class="head-metric">
+                    <strong>{fill(tr.metric.value)}</strong>
+                    <span>{fill(tr.metric.label)}</span>
                   </p>
                 )}
                 {(record.stage || (record.date && !byline) || tr.location) && (
@@ -217,37 +231,47 @@ const nextTint = () => tintIndex++ % 2 === 1;
 
   {
     siteGroups.length > 0 && (
-      <section class="section" aria-labelledby="sitemap-title">
+      <section class="section section--after-head sitemap" aria-label={plain(tr.title)}>
         <div class="wrap">
-          <div class="section-head">
-            <h2 id="sitemap-title" class="visually-hidden">
-              {plain(tr.title)}
-            </h2>
-            <p class="lead">{t(locale, 'sitemap.intro')}</p>
+          <div class="sitemap-bar">
+            <p class="sitemap-total">{t(locale, 'sitemap.total', { count: sitemapTotal, groups: siteGroups.length })}</p>
+            {otherSitemaps.length > 0 && (
+              <nav class="sitemap-langs" aria-label={t(locale, 'sitemap.other_languages')}>
+                <ul role="list">
+                  {otherSitemaps.map((a) => (
+                    <li>
+                      <a class="chip-link" href={href(a.route!)} hreflang={a.locale} lang={a.locale}>
+                        {LOCALES.find((l) => l.code === a.locale)!.name}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
           </div>
           <div class="sitemap-groups">
-            <div class="sitemap-group">
-              <h3>{t(locale, 'page.home')}</h3>
-              <ul role="list">
-                <li>
-                  <a href={href(model.get('page:home', locale)!)}>{t(locale, 'page.home')}</a>
-                </li>
-              </ul>
-            </div>
             {siteGroups.map((g) => (
-              <div class="sitemap-group">
-                <h3>{g.title}</h3>
-                <ul role="list">
+              <section class="sitemap-group" aria-labelledby={`map-${g.id}`}>
+                <div class="sitemap-group-head">
+                  <h2 id={`map-${g.id}`}>{g.title}</h2>
+                  <span class="chip">{tp(locale, 'sitemap.count', groupCount(g))}</span>
+                </div>
+                <p class="sitemap-desc">{g.desc}</p>
+                <ul role="list" class="sitemap-list">
                   {g.routes.map((r) => {
-                    const kids = [...childrenOf(r).filter((c) => c.type !== 'page'), ...trustChildren(r).filter((c) => c.type === 'page')];
+                    const kids = kidsOf(r);
                     return (
                       <li>
-                        <a href={href(r)}>{pageLabel(r)}</a>
+                        <a class="map-link" href={href(r)}>
+                          {pageLabel(r)}
+                        </a>
                         {kids.length > 0 && (
-                          <ul role="list">
+                          <ul role="list" class="sitemap-kids">
                             {kids.map((c) => (
                               <li>
-                                <a href={href(c)}>{pageLabel(c)}</a>
+                                <a class="map-link map-link--kid" href={href(c)}>
+                                  {pageLabel(c)}
+                                </a>
                               </li>
                             ))}
                           </ul>
@@ -256,7 +280,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
                     );
                   })}
                 </ul>
-              </div>
+              </section>
             ))}
           </div>
         </div>

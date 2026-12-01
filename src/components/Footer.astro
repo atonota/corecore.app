@@ -19,8 +19,10 @@ const columns = FOOTER.columns
   .map((c) => ({ id: c.id, title: t(locale, c.label), links: c.pages.map(linkFor).filter((l): l is FooterLink => !!l) }))
   .filter((c) => c.links.length > 0);
 const bottom = FOOTER.bottom_links.map(linkFor).filter((l): l is FooterLink => !!l);
-const company = [COMPANY.legal_company_name, COMPANY.registered_address, COMPANY.registration_number].filter(Boolean);
-// The site sets no cookies, so the cookie settings action is never shown.
+const company = [COMPANY.legal_company_name, COMPANY.registered_address].filter(Boolean);
+// "Cookie settings" reopens the consent banner (with JavaScript); without it the link leads to the
+// settings section of the cookie policy.
+const cookies = model.get('page:cookies', locale);
 const year = new Date().getUTCFullYear();
 ---
 
@@ -75,6 +77,15 @@ const year = new Date().getUTCFullYear();
                 </a>
               </li>
             ))
+          }
+          {
+            cookies && (
+              <li>
+                <a class="footer-link" href={`${href(cookies)}#settings`} data-consent-open>
+                  {t(locale, 'footer.cookie_settings')}
+                </a>
+              </li>
+            )
           }
         </ul>
       </nav>

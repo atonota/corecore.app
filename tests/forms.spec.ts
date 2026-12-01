@@ -67,7 +67,10 @@ test('contact: the query carries intent and product into the form, fields follow
   await expect(form.locator('[data-context-output]')).toContainText('You are asking about: corecore platform.');
   await expect(form.locator('[data-field="partner_type"]')).toBeVisible();
   await expect(form.locator('[data-field="team_size"]')).toBeHidden();
-  await form.locator('input[type="radio"][value="sales"]').check();
+  // Round 4: the intent radios are a select-only combobox when JavaScript runs.
+  await form.getByRole('combobox').click();
+  await page.getByRole('option', { name: 'Sales' }).click();
+  await expect(form.locator('input[type="radio"][value="sales"]')).toBeChecked();
   await expect(form.locator('[data-field="team_size"]')).toBeVisible();
   await expect(form.locator('[data-field="partner_type"]')).toBeHidden();
   // An unknown value is ignored and never written into the page.

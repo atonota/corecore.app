@@ -34,6 +34,29 @@ translations:
             icon: transfer
             status: planned
             text: Kartenzahlung und Überweisung sind geplant. Alle Beträge werden in Euro abgerechnet.
+      - id: fragen
+        layout: faq
+        heading: "Häufige Fragen"
+        items:
+          - title: "Wann ist der Webshop verfügbar?"
+            text: "Der Webshop gehört wie das CRM zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht."
+          - title: "Läuft der Webshop getrennt von den anderen Anwendungen?"
+            text: "Er wird als eigene Anwendung eingeschaltet, öffnet sich aber im selben Panel. Anmeldung, Rollen und Berechtigungen teilt er mit allen anderen Anwendungen."
+          - title: "Darf die KI Preise oder Bestellungen ändern?"
+            text: "Nicht ohne Sie. Der Assistent kann Änderungen vorschlagen, ausgeführt werden sie erst nach der Freigabe einer angemeldeten Person."
+          - title: "Kann ich heute schon mitreden?"
+            text: "Gern. Anforderungen und Roadmap sind öffentlich, und Ihre Wünsche an einen Webshop nehmen wir über das Kontaktformular entgegen."
+      - id: start
+        layout: cta
+        heading: "Ihr Schaufenster, mit dem Lager verbunden"
+        intro: "Verkaufen Sie heute schon im Internet, oder möchten Sie damit beginnen? Erzählen Sie uns davon. Ihre Antworten fließen in die Planung von Phase P5 ein."
+        links:
+          - label: "Wünsche einreichen"
+            to: page:contact
+            query: { intent: general, product_id: webshop }
+          - label: "Alle Produkte"
+            to: page:products
+
   en-GB:
     status: published
     slug: webshop
@@ -63,6 +86,29 @@ translations:
             icon: transfer
             status: planned
             text: Card payment and bank transfer are planned. Every amount is settled in euros.
+      - id: fragen
+        layout: faq
+        heading: "Frequently asked questions"
+        items:
+          - title: "When will the Webshop be available?"
+            text: "Like the CRM, the Webshop belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date."
+          - title: "Does the Webshop run apart from the other applications?"
+            text: "It is switched on as a separate application, yet it opens in the same panel. It shares sign-in, roles and permissions with every other application."
+          - title: "May the AI change prices or orders?"
+            text: "Not without you. The assistant can propose changes, but they run only after approval from a signed-in person."
+          - title: "Can I have a say already?"
+            text: "Gladly. Requirements and the roadmap are public, and we welcome your wishes for a webshop through the contact form."
+      - id: start
+        layout: cta
+        heading: "Your shop window, wired to the stockroom"
+        intro: "Do you already sell online, or would you like to start? Tell us about it. Your answers feed into the planning of phase P5."
+        links:
+          - label: "Share your wishes"
+            to: page:contact
+            query: { intent: general, product_id: webshop }
+          - label: "All products"
+            to: page:products
+
   tr-TR:
     status: published
     slug: webshop
@@ -92,3 +138,25 @@ translations:
             icon: transfer
             status: planned
             text: Kartla ödeme ve havale planlandı. Her tutar euro üzerinden hesaplanır.
+      - id: fragen
+        layout: faq
+        heading: "Sık sorulan sorular"
+        items:
+          - title: "Webshop ne zaman kullanıma açılacak?"
+            text: "Webshop da CRM gibi P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz."
+          - title: "Webshop diğer uygulamalardan ayrı mı çalışacak?"
+            text: "Ayrı bir uygulama olarak açılacak, ama aynı panelin içinde yer alacak. Girişi, rolleri ve yetkileri diğer bütün uygulamalarla paylaşacak."
+          - title: "AI fiyatları ya da siparişleri değiştirebilecek mi?"
+            text: "Sizin onayınız olmadan hayır. Asistan değişiklik önerebilir. Öneriler ancak oturum açmış bir kişi onay verdikten sonra uygulanır."
+          - title: "Şimdiden söz sahibi olabilir miyim?"
+            text: "Elbette. Gereksinimler ve yol haritası herkese açık. Webshop ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
+      - id: start
+        layout: cta
+        heading: "Deponuza bağlı bir vitrin"
+        intro: "Bugün internetten satış yapıyor musunuz, yoksa başlamak mı istiyorsunuz? Bize anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
+        links:
+          - label: "İsteklerinizi iletin"
+            to: page:contact
+            query: { intent: general, product_id: webshop }
+          - label: "Bütün ürünler"
+            to: page:products

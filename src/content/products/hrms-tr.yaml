@@ -28,6 +28,35 @@ translations:
             text: Der Antrag geht ohne Umweg an die zuständige Führungskraft.
           - title: Entscheidung
             text: Die Führungskraft genehmigt oder lehnt ab. Der KI-Assistent kann die Freigabe vorbereiten, die Entscheidung trifft aber immer die Führungskraft.
+      - id: kern
+        layout: iconlist
+        heading: "Was {{FIRST_APP_NAME}} können soll"
+        intro: "Vom Urlaubsantrag bis zur Meldung an die Sozialversicherung: Diese Bausteine sind vorgesehen. Neben jedem steht ehrlich, wie weit er heute ist."
+        items:
+          - title: "Urlaubsanträge"
+            icon: leave
+            status: progress
+            text: "Stellen, weiterleiten, entscheiden. Ein klarer Weg ohne Postkorb."
+          - title: "Freigabe auf dem Smartphone"
+            icon: phone
+            status: progress
+            text: "Führungskräfte entscheiden zwischen zwei Terminen, mit einem Fingertipp."
+          - title: "KI bereitet vor"
+            icon: assistant
+            status: progress
+            text: "Der Assistent kann die Freigabe vorbereiten. Die Entscheidung trifft immer die Führungskraft."
+          - title: "Türkische Urlaubsarten"
+            icon: clock
+            status: planned
+            text: "Jahresurlaub, gesetzliche Sonderurlaube und Feiertage nach türkischem Recht."
+          - title: "Lohnabrechnung"
+            icon: coin
+            status: planned
+            text: "Mit SGK-Beiträgen, Einkommensteuer und Stempelsteuer, jedes Jahr geprüft."
+          - title: "e-Bildirge vorbereiten"
+            icon: transfer
+            status: planned
+            text: "Der Export für das Meldeportal der Sozialversicherung wird vorbereitet."
       - id: umfang
         layout: prose
         heading: Geplanter Umfang
@@ -49,6 +78,17 @@ translations:
             text: Für Unternehmen in der Türkei. Die Regeln für Lohn und Urlaub folgen dem türkischen Recht.
           - title: Was ist der heutige Stand?
             text: Die Anwendung ist in Entwicklung. Die Urlaubsanträge stehen an erster Stelle, weitere Bausteine folgen danach.
+      - id: start
+        layout: cta
+        heading: "Personalarbeit, die auf das Smartphone passt"
+        intro: "Sie möchten sehen, wie ein Urlaubsantrag in {{FIRST_APP_NAME}} seinen Weg nimmt? Wir zeigen Ihnen den heutigen Stand und hören uns an, welche Regeln in Ihrem Betrieb gelten."
+        links:
+          - label: "Demo anfragen"
+            to: page:contact
+            query: { intent: demo, product_id: hrms-tr }
+          - label: "Einführung ansehen"
+            to: service:einfuehrung
+
   en-GB:
     status: published
     slug: hrms-tr
@@ -72,6 +112,35 @@ translations:
             text: The request goes straight to the employee's manager.
           - title: Decision
             text: The manager approves or rejects. The AI assistant can prepare the approval, but the decision always rests with the manager.
+      - id: kern
+        layout: iconlist
+        heading: "What {{FIRST_APP_NAME}} is meant to do"
+        intro: "From the leave request to the social security return: these are the parts in the plan. Beside each one is an honest note on how far it has come."
+        items:
+          - title: "Leave requests"
+            icon: leave
+            status: progress
+            text: "Request, route, decide. One clear path, no in-tray."
+          - title: "Approval on a phone"
+            icon: phone
+            status: progress
+            text: "Managers decide between two meetings, with a single tap."
+          - title: "AI prepares the ground"
+            icon: assistant
+            status: progress
+            text: "The assistant can prepare the approval. The decision always rests with the manager."
+          - title: "Turkish leave types"
+            icon: clock
+            status: planned
+            text: "Annual leave, statutory special leave and public holidays under Turkish law."
+          - title: "Payroll"
+            icon: coin
+            status: planned
+            text: "With SGK contributions, income tax and stamp duty, checked every year."
+          - title: "e-Bildirge preparation"
+            icon: transfer
+            status: planned
+            text: "The export for the social security reporting portal will be prepared."
       - id: umfang
         layout: prose
         heading: Planned scope
@@ -93,6 +162,17 @@ translations:
             text: For companies in Türkiye. The payroll and leave rules follow Turkish law.
           - title: Where does it stand today?
             text: The application is in development. Leave requests come first, and further parts follow after them.
+      - id: start
+        layout: cta
+        heading: "HR work that fits on a phone"
+        intro: "Would you like to see how a leave request finds its way through {{FIRST_APP_NAME}}? We will show you where things stand today and listen to the rules your company works by."
+        links:
+          - label: "Request a demo"
+            to: page:contact
+            query: { intent: demo, product_id: hrms-tr }
+          - label: "See the implementation service"
+            to: service:einfuehrung
+
   tr-TR:
     status: published
     slug: hrms-tr
@@ -116,6 +196,35 @@ translations:
             text: Talep doğrudan çalışanın yöneticisine gider. Kimsenin onu elden ele taşıması gerekmez.
           - title: Karar
             text: Yönetici talebi onaylar ya da reddeder. AI asistanı onayı hazırlayabilir, ama son söz her zaman yöneticinindir.
+      - id: kern
+        layout: iconlist
+        heading: "{{FIRST_APP_NAME}} neler yapacak?"
+        intro: "İzin talebinden sosyal güvenlik bildirimine kadar plandaki parçalar şunlar. Her birinin yanında bugün ne kadar yol aldığı dürüstçe yazıyor."
+        items:
+          - title: "İzin talepleri"
+            icon: leave
+            status: progress
+            text: "Talep açılır, doğru kişiye gider, karara bağlanır. Sepette bekleyen form yerine tek ve açık bir yol vardır."
+          - title: "Telefondan onay"
+            icon: phone
+            status: progress
+            text: "Yöneticiler iki toplantı arasında tek dokunuşla karar verir."
+          - title: "Hazırlığı AI yapar"
+            icon: assistant
+            status: progress
+            text: "Asistan onayı hazırlayabilir. Son söz her zaman yöneticinindir."
+          - title: "Türkiye'ye özgü izin türleri"
+            icon: clock
+            status: planned
+            text: "Yıllık izin, yasal mazeret izinleri ve resmî tatiller Türk mevzuatına göre."
+          - title: "Bordro"
+            icon: coin
+            status: planned
+            text: "SGK primleri, gelir vergisi ve damga vergisiyle. Değerler her yıl kontrol edilir."
+          - title: "e-Bildirge hazırlığı"
+            icon: transfer
+            status: planned
+            text: "Sosyal güvenlik bildirim portalı için dışa aktarma hazırlanacak."
       - id: umfang
         layout: prose
         heading: Planlanan kapsam
@@ -137,3 +246,13 @@ translations:
             text: Türkiye'deki şirketler için. Bordro ve izin kuralları Türk mevzuatını izler.
           - title: Uygulama bugün ne durumda?
             text: Uygulama geliştiriliyor. İlk sırada izin talepleri var, diğer parçalar onların ardından gelecek.
+      - id: start
+        layout: cta
+        heading: "Telefona sığan insan kaynakları"
+        intro: "Bir izin talebinin {{FIRST_APP_NAME}} içinde nasıl yol aldığını görmek ister misiniz? Bugünkü durumu gösterelim, şirketinizde geçerli kuralları da dinleyelim."
+        links:
+          - label: "Tanıtım isteyin"
+            to: page:contact
+            query: { intent: demo, product_id: hrms-tr }
+          - label: "Kurulum hizmetine göz atın"
+            to: service:einfuehrung

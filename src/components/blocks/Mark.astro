@@ -1,0 +1,38 @@
+---
+// A small yes / no / partial mark for comparison tables. The visible mark is decorative; the
+// visually hidden text names the value in the page language.
+import { t } from '../../i18n/index.mjs';
+
+interface Props {
+  kind: 'yes' | 'no' | 'partial';
+  locale: string;
+  /** A check mark in a list whose text says it all: no hidden name. */
+  decorative?: boolean;
+}
+const { kind, locale, decorative = false } = Astro.props;
+---
+
+<span class:list={['mark', `mark--${kind}`]} aria-hidden={decorative ? 'true' : undefined}>
+  <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+    {kind === 'yes' && (
+      <>
+        <circle cx="10" cy="10" r="10" class="mark-bg" />
+        <rect x="4.6" y="9.4" width="3" height="6.4" rx="1.5" class="mark-fg" transform="rotate(-45 6.1 12.6)" />
+        <rect x="9.2" y="4.2" width="3" height="11.6" rx="1.5" class="mark-fg" transform="rotate(40 10.7 10)" />
+      </>
+    )}
+    {kind === 'no' && (
+      <>
+        <circle cx="10" cy="10" r="10" class="mark-bg" />
+        <rect x="5" y="8.5" width="10" height="3" rx="1.5" class="mark-fg" />
+      </>
+    )}
+    {kind === 'partial' && (
+      <>
+        <circle cx="10" cy="10" r="10" class="mark-bg" />
+        <circle cx="10" cy="10" r="4.5" class="mark-fg" />
+      </>
+    )}
+  </svg>
+  {!decorative && <span class="visually-hidden">{t(locale, `compare.${kind}`)}</span>}
+</span>

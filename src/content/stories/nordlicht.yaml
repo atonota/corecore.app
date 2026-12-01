@@ -18,6 +18,9 @@ translations:
     slug: "nordlicht-logistik"
     title: "Nordlicht Logistik: Urlaub in Minuten statt Tagen"
     summary: "Drei Lager, 480 Mitarbeitende und Urlaubszettel, die tagelang in Ablagekörben lagen: wie Nordlicht Logistik die Papieranträge durch Freigaben im Panel ersetzte."
+    metric:
+      value: "-70 %"
+      label: "Bearbeitungszeit je Urlaubsantrag"
     body: |
       ### Ausgangslage
       Urlaubsanträge wanderten auf Papier durch drei Lager. Manche lagen tagelang im Ablagekorb, und die Führungskräfte verloren den Überblick.
@@ -29,7 +32,7 @@ translations:
         layout: "stats"
         heading: "Was sich verändert hat"
         items:
-          - value: "-70 %"
+          - value: "-70 %"
             title: "Bearbeitungszeit je Antrag"
           - value: "480"
             title: "Mitarbeitende arbeiten im Panel"
@@ -48,6 +51,9 @@ translations:
     slug: "nordlicht-logistics"
     title: "Nordlicht Logistik: leave in minutes, not days"
     summary: "Three warehouses, 480 employees and leave forms that sat in in-trays for days: how Nordlicht Logistik replaced paper requests with approvals in the panel."
+    metric:
+      value: "-70%"
+      label: "Handling time per leave request"
     body: |
       ### Starting point
       Leave requests travelled on paper between three warehouses. Some sat in in-trays for days, and managers lost track.
@@ -78,6 +84,9 @@ translations:
     slug: "nordlicht-lojistik"
     title: "Nordlicht Logistik: izinler artık günlerde değil, dakikalarda"
     summary: "Üç depo, 480 çalışan ve evrak sepetlerinde günlerce bekleyen izin formları. Nordlicht Logistik kâğıdı nasıl bıraktı ve onayları nasıl panele taşıdı?"
+    metric:
+      value: "-%70"
+      label: "İzin talebi başına işlem süresi"
     body: |
       ### Başlangıç
       İzin talepleri üç depo arasında kâğıt üzerinde yol alıyordu. Kimi formlar evrak sepetlerinde günlerce bekliyordu ve yöneticiler çoktan ipin ucunu kaçırmıştı.

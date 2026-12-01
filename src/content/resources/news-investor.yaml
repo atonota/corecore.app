@@ -1,0 +1,90 @@
+id: "news-investor"
+type: "resource"
+owner: "marketing"
+image: "investors-hero"
+order: 0
+kind: "news"
+demo: true
+date: "2026-11-25"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "holding-beteiligt-sich-an-beiden-produkten"
+    title: "{{INVESTOR_NAME}} beteiligt sich an {{PRODUCT_NAME}} und {{IDENTITY_NAME}}"
+    summary: "Die Holding {{INVESTOR_NAME}} investiert in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Das Kapital stärkt Produkt, Team und den Weg in drei Märkte."
+    body: |
+      Berlin, 25. November 2026. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) beteiligt sich an {{PRODUCT_NAME}}, dem SaaS-SDK und der Geschäftsplattform, und zugleich an {{IDENTITY_NAME}}, dem Anmeldeprodukt auf Basis von Keycloak. Die Finanzierungsrunde umfasst 8,5 Mio. €. Das Gründungsteam behält die Mehrheit.
+
+      ### Ausgangslage
+      Unternehmenssoftware ist für viele Betriebe ein Haus, dessen Schlüssel jemand anderes verwahrt. Die Daten liegen irgendwo, die Regeln stehen im Kleingedruckten, und wer den Anbieter wechseln will, zieht mit leeren Händen aus. {{PRODUCT_NAME}} setzt dagegen auf offenen Code unter MIT-Lizenz, öffentliche Entscheidungen und ein Fundament aus Frappe und ERPNext. Die Anmeldung kommt von {{IDENTITY_NAME}}, dessen Frappe-Teil wiederum mit {{PRODUCT_NAME}} gebaut wird. Zwei Produkte, die einander tragen wie die Hälften eines Bogens. Genau deshalb investiert {{INVESTOR_NAME}} in beide.
+
+      ### Wohin das Kapital fließt
+      - **Produkt (45 %):** Plattformkern, Panel, die Freigabe von KI-Vorschlägen und die erste Anwendung {{FIRST_APP_NAME}}. Die Reihenfolge bestimmen die Abhängigkeiten der Roadmap.
+      - **Team (30 %):** neue Kolleginnen und Kollegen in Entwicklung, Sicherheit, Produktdesign und Kundenerfolg.
+      - **Märkte (15 %):** Vertrieb und Partnerschaften in der Türkei, im deutschsprachigen Raum und im Vereinigten Königreich.
+      - **Sicherheit und Nachweise (10 %):** unabhängige Prüfungen, Penetrationstests und die Vorbereitung auf Zertifizierungen.
+
+      ### Stimmen
+      „Wir hätten schneller wachsen können, mit lauterem Geld. Wir wollten aber Partner, die verstehen, warum wir zuerst die Tests schreiben und dann den Code“, sagt Lena Brandt, Geschäftsführerin von {{PRODUCT_NAME}}. „Mit {{INVESTOR_NAME}} haben wir Kapital gefunden, das den gleichen langen Atem hat wie unser Fundament.“
+
+      „Wir haben nicht nach dem lautesten Pitch gesucht, sondern nach Code, der auch in zehn Jahren noch lesbar ist“, sagt Selin Arıkan, Managing Partner bei {{INVESTOR_NAME}}. „Bei {{PRODUCT_NAME}} und {{IDENTITY_NAME}} haben wir ihn gefunden, und dazu ein Team, das lieber erklärt als verspricht.“
+
+      ### Wie es weitergeht
+      Selin Arıkan zieht in den Beirat ein, dessen Vorsitz weiterhin Dr. Jonas Feld führt. Die erste Sitzung in neuer Besetzung ist für Dezember angesetzt. Lizenz, Roadmap und technische Entscheidungen bleiben beim Team. {{PRODUCT_NAME}} befindet sich weiterhin in der Entwicklung.
+
+      Mehr über die Beteiligung, die Mittelverwendung und die Regeln der Zusammenarbeit lesen Sie unter [Investor Relations](page:investors).
+  en-GB:
+    status: "published"
+    slug: "holding-invests-in-both-products"
+    title: "{{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}"
+    summary: "The holding {{INVESTOR_NAME}} invests in {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. The capital strengthens the product, the team and the road into three markets."
+    body: |
+      Berlin, 25 November 2026. The holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is investing in {{PRODUCT_NAME}}, the SaaS SDK and business platform, and at the same time in {{IDENTITY_NAME}}, the Keycloak-based sign-in product. The funding round totals €8.5m. The founding team keeps its majority.
+
+      ### Where things stood
+      For many firms, business software is a house whose keys someone else keeps. The data sits somewhere out of sight, the rules hide in the small print, and anyone who wants to change supplier leaves empty-handed. {{PRODUCT_NAME}} takes the opposite course: open code under the MIT licence, decisions made in public and a foundation of Frappe and ERPNext. Sign-in comes from {{IDENTITY_NAME}}, whose Frappe part is in turn built with {{PRODUCT_NAME}}. Two products that carry each other like the halves of an arch. That is exactly why {{INVESTOR_NAME}} is investing in both.
+
+      ### Where the capital goes
+      - **Product (45%):** the platform core, the panel, the approval of AI proposals and the first application, {{FIRST_APP_NAME}}. The order is set by the dependencies in the roadmap.
+      - **Team (30%):** new colleagues in engineering, security, product design and customer success.
+      - **Markets (15%):** sales and partnerships in Türkiye, the German-speaking countries and the United Kingdom.
+      - **Security and evidence (10%):** independent audits, penetration tests and preparation for certification.
+
+      ### In their words
+      “We could have grown faster on louder money. But we wanted partners who understand why we write the tests first and the code second,” says Lena Brandt, Managing Director of {{PRODUCT_NAME}}. “In {{INVESTOR_NAME}} we have found capital with the same staying power as our foundation.”
+
+      “We were not looking for the loudest pitch. We were looking for code that will still be readable in ten years,” says Selin Arıkan, Managing Partner at {{INVESTOR_NAME}}. “In {{PRODUCT_NAME}} and {{IDENTITY_NAME}} we found it, along with a team that would rather explain than promise.”
+
+      ### What happens next
+      Selin Arıkan joins the advisory board, which Dr Jonas Feld continues to chair. The first meeting in its new line-up is scheduled for December. Licence, roadmap and technical decisions stay with the team. {{PRODUCT_NAME}} remains in development.
+
+      More on the investment, how the funds are used and how the partnership is governed can be found on the [investor relations](page:investors) page.
+  tr-TR:
+    status: "published"
+    slug: "holding-iki-urune-birden-yatirim-yapti"
+    title: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu"
+    summary: "{{INVESTOR_NAME}} holdingi {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine yatırım yaptı. Sermaye ürünü, ekibi ve üç pazara açılan yolu güçlendiriyor."
+    body: |
+      Berlin, 25 Kasım 2026. [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi, SaaS SDK ve iş platformu olan {{PRODUCT_NAME}} platformuna ortak oldu. Holding aynı turda Keycloak tabanlı giriş ürünü {{IDENTITY_NAME}} projesine de yatırım yaptı. Finansman turunun toplam büyüklüğü 8,5 milyon €. Kurucu ekip çoğunluğu elinde tutmaya devam ediyor.
+
+      ### Başlangıç noktası
+      Pek çok işletme için kurumsal yazılım, anahtarı başkasının cebinde duran bir eve benzer. Veriler gözden uzak bir yerde durur, kurallar ince yazılarda saklanır. Sağlayıcısını değiştirmek isteyen de evden eli boş çıkar. {{PRODUCT_NAME}} ise öbür yolu seçiyor: MIT lisanslı açık kod, herkesin önünde alınan kararlar ve Frappe ile ERPNext üzerine kurulu bir temel. Giriş hizmeti {{IDENTITY_NAME}} ürününden geliyor. {{IDENTITY_NAME}} ürününün Frappe tarafı da {{PRODUCT_NAME}} ile yazılıyor. Ortaya bir kemerin iki yarısı gibi birbirini taşıyan iki ürün çıkıyor. {{INVESTOR_NAME}} tam da bu yüzden ikisine birden yatırım yapıyor.
+
+      ### Sermaye nereye akıyor?
+      - **Ürün (%45):** Platform çekirdeği, panel, AI önerilerinin onayı ve ilk uygulama {{FIRST_APP_NAME}}. Sırayı yol haritasındaki bağımlılıklar belirliyor.
+      - **Ekip (%30):** Yazılım geliştirme, güvenlik, ürün tasarımı ve müşteri başarısı ekiplerine yeni arkadaşlar katılıyor.
+      - **Pazarlar (%15):** Türkiye'de, Almanca konuşulan ülkelerde ve Birleşik Krallık'ta satış ve iş ortaklıkları kuruluyor.
+      - **Güvenlik ve kanıt (%10):** Bağımsız denetimler, sızma testleri ve sertifikalara hazırlık finanse ediliyor.
+
+      ### Kimler ne diyor?
+      {{PRODUCT_NAME}} genel müdürü Lena Brandt şöyle diyor: “Daha gürültülü bir parayla daha hızlı büyüyebilirdik. Ama önce testi, sonra kodu neden yazdığımızı anlayan ortaklar istedik. {{INVESTOR_NAME}} holdinginde, temelimiz kadar uzun soluklu bir sermaye bulduk.”
+
+      {{INVESTOR_NAME}} holdinginin yönetici ortağı Selin Arıkan ise şunları söylüyor: “En gür sesle yapılan sunumu aramadık. On yıl sonra da okunabilecek kodu aradık. Onu {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} projelerinde bulduk. Yanında da söz vermek yerine anlatmayı seçen bir ekip bulduk.”
+
+      ### Bundan sonra ne olacak?
+      Selin Arıkan, başkanlığını Dr. Jonas Feld'in sürdürdüğü danışma kuruluna katılıyor. Kurulun yeni haliyle ilk toplantısı aralık ayında yapılacak. Lisans, yol haritası ve teknik kararlar ekipte kalıyor. {{PRODUCT_NAME}} geliştirme aşamasında olmayı sürdürüyor.
+
+      Yatırımın ayrıntılarını, paranın nasıl kullanılacağını ve ortaklığın kurallarını [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.

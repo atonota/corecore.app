@@ -3,62 +3,35 @@ type: page
 owner: legal
 demo: true
 legal: true
-written: "2026-11-30"
+written: "2026-12-01"
 translations:
   de-DE:
     status: published
     title: Impressum
-    summary: "Angaben zum Anbieter dieser Website: Anschrift, Vertretung, Kontakt und Registereintrag."
+    summary: "Angaben zum Anbieter dieser Website: Firmenname, Anschrift und die Wege, auf denen Sie uns schnell und direkt erreichen."
     body: |
       ### Anbieter
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
 
-      ### Vertreten durch
-      Lena Brandt, Geschäftsführerin
-
       ### Kontakt
       Telefon: +49 30 1234567, E-Mail: info@example.com
-
-      ### Registereintrag
-      Registergericht: Amtsgericht Musterstadt, Registernummer: HRB 12345
-
-      ### Umsatzsteuer-Identifikationsnummer
-      DE123456789
   en-GB:
     status: published
     title: Imprint
-    summary: "Legal information about the provider of this website: address, representation, contact details and registration."
+    summary: "Legal information about the provider of this website: company name, postal address and the quickest ways to reach us."
     body: |
       ### Provider
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
 
-      ### Represented by
-      Lena Brandt, Managing Director
-
       ### Contact
       Telephone: +49 30 1234567, email: info@example.com
-
-      ### Commercial register
-      Register court: Musterstadt Local Court (Amtsgericht), registration number: HRB 12345
-
-      ### VAT identification number
-      DE123456789
   tr-TR:
     status: published
     title: Künye
-    summary: "Bu sitenin sağlayıcısına ilişkin yasal bilgiler: adres, temsil, iletişim ve sicil kaydı."
+    summary: "Bu sitenin sağlayıcısına ilişkin yasal bilgiler: şirket adı, posta adresi ve bize en kolay ulaşabileceğiniz yollar."
     body: |
       ### Sağlayıcı
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
 
-      ### Temsile yetkili
-      Lena Brandt, genel müdür
-
       ### İletişim
       Telefon: +49 30 1234567, e-posta: info@example.com
-
-      ### Ticaret sicili
-      Sicil mahkemesi: Musterstadt Yerel Mahkemesi (Amtsgericht), sicil numarası: HRB 12345
-
-      ### KDV kimlik numarası
-      DE123456789

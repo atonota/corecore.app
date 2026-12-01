@@ -31,8 +31,36 @@ test('brand colours for meta and icons match the design tokens', () => {
     const block = dark ? blocks[1] : blocks[0];
     return block.match(new RegExp(`--${name}:\\s*(#[0-9a-f]{6})`, 'i'))![1].toLowerCase();
   };
-  expect(BRAND_COLORS.light).toEqual({ bg: value('c-bg', false), ink: value('c-ink', false), accent: value('c-accent', false) });
-  expect(BRAND_COLORS.dark).toEqual({ bg: value('c-bg', true), ink: value('c-ink', true), accent: value('c-accent', true) });
+  const set = (dark: boolean) => ({ bg: value('c-bg', dark), ink: value('c-ink', dark), accent: value('c-accent', dark), primary: value('c-primary', dark) });
+  expect(BRAND_COLORS.light).toEqual(set(false));
+  expect(BRAND_COLORS.dark).toEqual(set(true));
+});
+
+test('round 4 colour: turquoise-green primary near #1DB992 with AA-safe shades in both themes', () => {
+  const tokens = readFileSync('src/styles/tokens.css', 'utf8');
+  const blocks = tokens.split(/@media \(prefers-color-scheme: dark\)/);
+  const get = (name: string, dark: boolean) => (dark ? blocks[1] : blocks[0]).match(new RegExp(`--${name}:\\s*(#[0-9a-f]{6})`, 'i'))![1];
+  const lum = (hex: string) => {
+    const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const ratio = (a: string, b: string) => {
+    const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+    return (x + 0.05) / (y + 0.05);
+  };
+  expect(get('c-primary', false).toLowerCase()).toBe('#1db992');
+  for (const dark of [false, true]) {
+    const g = (n: string) => get(n, dark);
+    // Text on the primary fill, links on every surface, the focus bar against the page.
+    for (const fill of ['c-primary', 'c-primary-hover', 'c-primary-press']) expect(ratio(g(fill), g('c-on-primary')), `${dark} ${fill}`).toBeGreaterThanOrEqual(4.5);
+    for (const surface of ['c-bg', 'c-surface', 'c-surface-2', 'c-accent-soft']) expect(ratio(g('c-accent'), g(surface)), `${dark} accent on ${surface}`).toBeGreaterThanOrEqual(4.5);
+    expect(ratio(g('c-focus'), g('c-bg'))).toBeGreaterThanOrEqual(3);
+    // Inverse theme (consent banner, bands): text and links on the inverse ground.
+    expect(ratio(g('c-inverse-ink'), g('c-inverse-bg'))).toBeGreaterThanOrEqual(7);
+    expect(ratio(g('c-inverse-ink-2'), g('c-inverse-bg'))).toBeGreaterThanOrEqual(4.5);
+    expect(ratio(g('c-inverse-accent'), g('c-inverse-bg'))).toBeGreaterThanOrEqual(4.5);
+    expect(ratio(g('c-inverse-focus'), g('c-inverse-bg'))).toBeGreaterThanOrEqual(3);
+  }
 });
 
 test('basic meta: unique title and description, theme colours, icons and manifest on every page', async () => {

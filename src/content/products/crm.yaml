@@ -34,6 +34,29 @@ translations:
             icon: signpost
             status: planned
             text: Der KI-Assistent schlägt Folgeaufgaben und Termine vor. Sie geben sie frei, bevor etwas im Kalender landet.
+      - id: fragen
+        layout: faq
+        heading: "Häufige Fragen"
+        items:
+          - title: "Wann ist das CRM verfügbar?"
+            text: "Das CRM gehört zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge folgt den Abhängigkeiten."
+          - title: "Arbeitet das CRM mit den anderen Anwendungen zusammen?"
+            text: "Ja, so ist es angelegt. Es läuft im selben Panel, mit derselben Anmeldung über {{IDENTITY_NAME}} und denselben Rollen und Berechtigungen wie {{FIRST_APP_NAME}}."
+          - title: "Darf die KI im CRM selbstständig handeln?"
+            text: "Nein. Auch hier gilt die Grundregel der Plattform: Der Assistent schlägt vor, eine angemeldete Person gibt frei, und jede Aktion landet im Protokoll."
+          - title: "Kann ich heute schon mitreden?"
+            text: "Gern. Anforderungen und Roadmap sind öffentlich, und Ihre Wünsche an ein CRM nehmen wir über das Kontaktformular entgegen."
+      - id: start
+        layout: cta
+        heading: "Ein CRM, das sich an Ihren Vertrieb anpasst"
+        intro: "Erzählen Sie uns, wie Ihr Vertrieb heute arbeitet und wo Chancen verloren gehen. Ihre Antworten fließen in die Planung von Phase P5 ein."
+        links:
+          - label: "Wünsche einreichen"
+            to: page:contact
+            query: { intent: general, product_id: crm }
+          - label: "Alle Produkte"
+            to: page:products
+
   en-GB:
     status: published
     slug: crm
@@ -63,6 +86,29 @@ translations:
             icon: signpost
             status: planned
             text: The AI assistant proposes follow-up tasks and meetings. You approve them before anything lands in the calendar.
+      - id: fragen
+        layout: faq
+        heading: "Frequently asked questions"
+        items:
+          - title: "When will the CRM be available?"
+            text: "The CRM belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies."
+          - title: "Will the CRM work alongside the other applications?"
+            text: "Yes, that is how it is designed. It runs in the same panel, with the same {{IDENTITY_NAME}} sign-in and the same roles and permissions as {{FIRST_APP_NAME}}."
+          - title: "May the AI act on its own in the CRM?"
+            text: "No. The platform's ground rule applies here too: the assistant proposes, a signed-in person approves, and every action goes into the log."
+          - title: "Can I have a say already?"
+            text: "Gladly. Requirements and the roadmap are public, and we welcome your wishes for a CRM through the contact form."
+      - id: start
+        layout: cta
+        heading: "A CRM shaped around your sales team"
+        intro: "Tell us how your sales team works today and where opportunities slip away. Your answers feed into the planning of phase P5."
+        links:
+          - label: "Share your wishes"
+            to: page:contact
+            query: { intent: general, product_id: crm }
+          - label: "All products"
+            to: page:products
+
   tr-TR:
     status: published
     slug: crm
@@ -92,3 +138,25 @@ translations:
             icon: signpost
             status: planned
             text: AI asistanı sonraki görevleri ve toplantıları önerir. Takvime bir şey düşmeden önce onayı siz verirsiniz.
+      - id: fragen
+        layout: faq
+        heading: "Sık sorulan sorular"
+        items:
+          - title: "CRM ne zaman kullanıma açılacak?"
+            text: "CRM, P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz, çünkü sırayı bağımlılıklar belirliyor."
+          - title: "CRM diğer uygulamalarla birlikte çalışacak mı?"
+            text: "Evet, tasarımı buna göre. CRM aynı panelde, {{IDENTITY_NAME}} üzerinden aynı girişle ve {{FIRST_APP_NAME}} uygulamasıyla aynı roller ve yetkilerle çalışacak."
+          - title: "AI, CRM içinde kendi başına hareket edebilecek mi?"
+            text: "Hayır. Platformun temel kuralı burada da geçerli. Asistan önerir, oturum açmış bir kişi onaylar ve her işlem kayda geçer."
+          - title: "Şimdiden söz sahibi olabilir miyim?"
+            text: "Elbette. Gereksinimler ve yol haritası herkese açık. CRM ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
+      - id: start
+        layout: cta
+        heading: "Satış ekibinize göre biçimlenen bir CRM"
+        intro: "Satış ekibinizin bugün nasıl çalıştığını ve fırsatların nerede elden kaçtığını anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
+        links:
+          - label: "İsteklerinizi iletin"
+            to: page:contact
+            query: { intent: general, product_id: crm }
+          - label: "Bütün ürünler"
+            to: page:products

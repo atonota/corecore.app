@@ -12,6 +12,7 @@ translations:
     title: "Frontend-Entwicklung mit React (m/w/d)"
     summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
     location: "Berlin oder remote"
+    team: "Entwicklung"
     body: |
       ### Ihre Aufgaben
       - Sie bauen Listen, Formulare und Berichte, die ihre Gestalt aus den Daten selbst gewinnen.
@@ -33,6 +34,7 @@ translations:
     title: "Frontend developer, React"
     summary: "You build the panel with React and Ant Design, for the phone first and then for every larger screen."
     location: "Berlin or remote"
+    team: "Engineering"
     body: |
       ### Your tasks
       - You build lists, forms and reports that take their shape from the data itself.
@@ -54,6 +56,7 @@ translations:
     title: "Ön yüz geliştirici (React)"
     summary: "Paneli React ve Ant Design ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
     location: "Berlin ya da uzaktan"
+    team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
       - Biçimini verinin kendisinden alan listeler, formlar ve raporlar geliştirirsiniz.

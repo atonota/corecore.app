@@ -31,6 +31,30 @@ translations:
             text: "Wir übernehmen Ihre Daten und prüfen sie gemeinsam mit Ihnen, Stichprobe für Stichprobe."
           - title: "Start"
             text: "Ihr Team arbeitet im Panel. Wir bleiben in Rufweite, falls die erste Woche Fragen aufwirft."
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: "Häufige Fragen zur Einführung"
+        items:
+          - title: "Steht unser Betrieb während der Einführung still?"
+            text: "Nein. Ihr bisheriges System läuft weiter, bis die übernommenen Daten geprüft sind und Ihr Team geschult ist. Erst dann wird umgestellt."
+          - title: "Welche Daten übernehmen Sie?"
+            text: "Stammdaten der Mitarbeitenden, Urlaubskonten, Rollen und Zuständigkeiten. Was darüber hinaus sinnvoll ist, klären wir in der Bestandsaufnahme."
+          - title: "Wer arbeitet bei uns mit?"
+            text: "Meist genügen eine Person aus dem Personalwesen, eine aus der IT und eine Führungskraft, die den Alltag kennt."
+          - title: "Was passiert nach dem Start?"
+            text: "Zwei Wochen lang bleiben wir eng an Ihrer Seite. Danach können Sie nahtlos in die Betreuung wechseln."
+      - id: start
+        layout: cta
+        heading: "Planen wir Ihren Start"
+        intro: "Ein erstes Gespräch zeigt, wie groß der Umzug wirklich ist. Danach erhalten Sie einen Plan mit klarem Umfang und festem Preis."
+        links:
+          - label: "Einführung anfragen"
+            to: page:contact
+            query: { intent: sales, service_id: einfuehrung }
+          - label: "Alle Dienstleistungen"
+            to: page:services
+
   en-GB:
     status: "published"
     slug: "implementation-and-migration"
@@ -53,6 +77,30 @@ translations:
             text: "We move your data across and check it with you, sample by sample."
           - title: "Go-live"
             text: "Your team works in the panel. We stay within earshot in case the first week raises questions."
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: "Questions about implementation"
+        items:
+          - title: "Do our operations stop during implementation?"
+            text: "No. Your current system keeps running until the migrated data has been checked and your team has been trained. Only then do you switch over."
+          - title: "Which data do you bring across?"
+            text: "Employee master data, leave balances, roles and responsibilities. Whatever else makes sense, we settle during discovery."
+          - title: "Who needs to be involved on our side?"
+            text: "Usually one person from HR, one from IT and one manager who knows the daily routine."
+          - title: "What happens after go-live?"
+            text: "We stay close by for two weeks. After that you can move seamlessly into managed support."
+      - id: start
+        layout: cta
+        heading: "Let us plan your start"
+        intro: "A first conversation shows how big the move really is. After it you receive a plan with a clear scope and a fixed price."
+        links:
+          - label: "Request implementation"
+            to: page:contact
+            query: { intent: sales, service_id: einfuehrung }
+          - label: "All services"
+            to: page:services
+
   tr-TR:
     status: "published"
     slug: "kurulum-ve-veri-aktarimi"
@@ -75,3 +123,26 @@ translations:
             text: "Verilerinizi taşır, sizinle birlikte örnek örnek kontrol ederiz. Tek bir izin bakiyesinin bile yolda kaybolmasını istemeyiz."
           - title: "Kullanıma geçiş"
             text: "Ekibiniz artık panelde çalışır. İlk hafta sorular doğarsa sesinizi duyacak kadar yakınınızda oluruz."
+      - id: fragen
+        layout: faq
+        demo: true
+        heading: "Kurulumla ilgili sorular"
+        items:
+          - title: "Kurulum sırasında işlerimiz durur mu?"
+            text: "Hayır. Taşınan veriler kontrol edilip ekibiniz eğitim alana kadar bugünkü sisteminiz çalışmaya devam eder. Geçiş ancak o zaman yapılır."
+          - title: "Hangi verileri taşıyorsunuz?"
+            text: "Çalışanların ana verilerini, izin bakiyelerini, rolleri ve sorumlulukları. Başka neyin taşınması gerektiğini keşif aşamasında birlikte belirleriz."
+          - title: "Bizim tarafımızda kimler yer almalı?"
+            text: "Çoğu zaman insan kaynaklarından bir kişi, bilgi işlemden bir kişi ve günlük işleyişi bilen bir yönetici yeterlidir."
+          - title: "Canlıya geçtikten sonra ne olur?"
+            text: "İki hafta boyunca hemen yanınızda oluruz. Ardından kesintisiz biçimde bakım ve destek hizmetine geçebilirsiniz."
+      - id: start
+        layout: cta
+        heading: "Başlangıcınızı birlikte planlayalım"
+        intro: "İlk görüşme, taşınmanın gerçekte ne kadar büyük olduğunu gösterir. Ardından kapsamı belli, fiyatı sabit bir plan alırsınız."
+        links:
+          - label: "Kurulum isteyin"
+            to: page:contact
+            query: { intent: sales, service_id: einfuehrung }
+          - label: "Bütün hizmetler"
+            to: page:services

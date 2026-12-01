@@ -13,6 +13,56 @@ translations:
       - id: alle
         layout: products
         heading: Alle Produkte im Überblick
+      - id: matrix
+        layout: comparison
+        heading: Welches Produkt kann was?
+        intro: Die Plattform liefert das Fundament, die Anwendungen bauen darauf auf. Ein Häkchen bedeutet fertig und getestet. Wo noch gebaut wird, nennt die Zelle den ehrlichen Stand.
+        columns:
+          - Funktion
+          - Plattform
+          - "{{FIRST_APP_NAME}}"
+          - CRM
+          - Webshop
+        rows:
+          - ["Anmeldung mit {{IDENTITY_NAME}}", "yes", Über die Plattform, Geplant, Geplant]
+          - [Rollen und Berechtigungen bis zum Feld, "yes", Über die Plattform, Geplant, Geplant]
+          - [Freigabe von KI-Aktionen durch eine Person, "yes", In Entwicklung, Geplant, Geplant]
+          - [KI-Assistent im Panel, In Entwicklung, In Entwicklung, Geplant, Geplant]
+          - [Aktionsprotokoll, In Entwicklung, In Entwicklung, Geplant, Geplant]
+          - [Berichte und Dashboards, Geplant, Geplant, Geplant, Geplant]
+          - [Urlaubsanträge mit Freigabeweg, "no", In Entwicklung, "no", "no"]
+          - [Türkische Lohnabrechnung, "no", Geplant, "no", "no"]
+          - ["Kunden, Kontakte und Verkaufschancen", "no", "no", Geplant, "no"]
+          - ["Katalog, Warenkorb und Bestellungen", "no", "no", "no", Geplant]
+      - id: gemeinsam
+        layout: iconlist
+        heading: Was jedes Produkt mitbringt
+        intro: Wer eine Anwendung einschaltet, bekommt das Fundament gleich mit. Diese sechs Dinge muss keine Anwendung neu erfinden.
+        items:
+          - title: Eine Anmeldung
+            icon: key
+            status: ready
+            text: Ein Konto bei {{IDENTITY_NAME}} öffnet jede Anwendung, über den offenen Standard OIDC.
+          - title: Berechtigungen
+            icon: people
+            status: ready
+            text: Der Server prüft jede Rolle und jede Berechtigung, bis hinunter zum einzelnen Feld.
+          - title: Prüfprotokoll
+            icon: log
+            status: progress
+            text: Wichtige Änderungen werden festgehalten. Wer, was, wann – schwarz auf weiß.
+          - title: KI mit Freigabe
+            icon: assistant
+            status: progress
+            text: Der Assistent schlägt vor, eine Person gibt frei. Ohne Freigabe geschieht nichts.
+          - title: Eigene Datenbank je Kunde
+            icon: database
+            status: progress
+            text: Jedes Unternehmen erhält eine eigene Umgebung. Daten verschiedener Kunden teilen sich nie eine Datenbank.
+          - title: Mehrsprachig von Grund auf
+            icon: globe
+            status: progress
+            text: Jeder Text der Oberfläche stammt aus einer Sprachliste. Türkisch kommt zuerst, Deutsch und Englisch sind vorgesehen.
       - id: spaeter
         layout: prose
         heading: Was später folgt
@@ -23,6 +73,78 @@ translations:
         links:
           - label: Roadmap ansehen
             href: "{{ROADMAP_URL}}"
+      - id: preise
+        layout: pricing
+        demo: true
+        heading: Pläne und Preise
+        intro: Ein Plan umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorweg gibt es 14 kostenlose Testtage.
+        items:
+          - title: Başlangıç (Einstieg)
+            price: 19
+            value: pro Person und Monat
+            text: Für Teams, die mit dem Personalwesen beginnen und den Rest später nachziehen.
+            features:
+              - "{{FIRST_APP_NAME}} mit Urlaub und Freigaben"
+              - Anmeldung mit {{IDENTITY_NAME}}
+              - Rollen und Berechtigungen
+              - 10 GB Dateiablage
+              - Support per E-Mail
+            link:
+              label: Demo anfragen
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Büyüme (Wachstum)
+            price: 39
+            value: pro Person und Monat
+            featured: true
+            text: Für Unternehmen, die mehrere Abläufe in ein einziges Panel holen wollen.
+            features:
+              - Alle Anwendungen der Plattform
+              - KI-Assistent mit Freigabe
+              - Aktionsprotokoll mit Export
+              - 100 GB Dateiablage
+              - Support per E-Mail und Telefon
+            link:
+              label: Demo anfragen
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Kurumsal (Enterprise)
+            value: Preis auf Anfrage
+            text: Für Organisationen mit eigenen Regeln, eigenen Prüfern und hohem Anspruch an Verfügbarkeit.
+            features:
+              - Eigene Umgebung oder eigener Server
+              - Antwort im Support binnen vier Stunden
+              - Vier-Augen-Prinzip für Betreiber
+              - Begleitete Einführung und Schulung
+              - Vertrag zur Auftragsverarbeitung
+            link:
+              label: Angebot anfragen
+              to: page:contact
+              query: { intent: sales, product_id: platform }
+      - id: fragen
+        layout: faq
+        heading: Häufige Fragen zu den Produkten
+        items:
+          - title: Muss ich alle Produkte nehmen?
+            text: Nein. Die Plattform bildet das Fundament, und Sie schalten nur die Anwendungen ein, die Sie wirklich brauchen. Kommt später eine hinzu, erscheint sie im selben Panel und im selben Seitenmenü.
+          - title: Worin unterscheiden sich Plattform und Anwendung?
+            text: Die Plattform kümmert sich um Anmeldung, Berechtigungen, Protokoll, KI-Freigaben und die Oberfläche. Eine Anwendung wie {{FIRST_APP_NAME}} bringt das Fachwissen mit, etwa Urlaubsarten oder Lohnregeln.
+          - title: Wann kommen CRM und Webshop?
+            text: Beide gehören zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge folgt den Abhängigkeiten.
+          - title: Unter welchen Lizenzen stehen die Produkte?
+            text: Der eigene Code von {{PRODUCT_NAME}} steht unter MIT-Lizenz. {{FIRST_APP_NAME}} baut auf Frappe HRMS auf und steht deshalb unter GPL-3.0. Frappe selbst nutzt die MIT-Lizenz, ERPNext die GPL-3.0.
+          - title: Kann ich eigene Anwendungen bauen?
+            text: Ja, darauf ist die Plattform angelegt. {{PRODUCT_NAME}} ist ein SDK, also ein Werkzeugsatz für Entwickler, und die offene API steht auch Ihren eigenen Programmen zur Verfügung. Mehr dazu auf der [Website für Entwickler]({{DEV_SITE_URL}}).
+      - id: start
+        layout: cta
+        heading: Welches Produkt passt zu Ihnen?
+        intro: Beschreiben Sie uns Ihren Betrieb in zwei, drei Sätzen. Wir zeigen Ihnen, womit Sie sinnvoll beginnen, und sagen ehrlich, was heute schon steht und was noch wächst.
+        links:
+          - label: Demo anfragen
+            to: page:contact
+            query: { intent: demo }
+          - label: Dienstleistungen ansehen
+            to: page:services
   en-GB:
     status: published
     title: Products
@@ -33,6 +155,56 @@ translations:
       - id: alle
         layout: products
         heading: All products at a glance
+      - id: matrix
+        layout: comparison
+        heading: Which product does what?
+        intro: The platform lays the foundation, and the applications build on it. A tick means finished and tested. Where work is still under way, the cell gives the honest state.
+        columns:
+          - Capability
+          - Platform
+          - "{{FIRST_APP_NAME}}"
+          - CRM
+          - Webshop
+        rows:
+          - ["Sign-in with {{IDENTITY_NAME}}", "yes", Through the platform, Planned, Planned]
+          - [Roles and permissions down to the field, "yes", Through the platform, Planned, Planned]
+          - [Approval of AI actions by a person, "yes", In development, Planned, Planned]
+          - [AI assistant in the panel, In development, In development, Planned, Planned]
+          - [Action log, In development, In development, Planned, Planned]
+          - [Reports and dashboards, Planned, Planned, Planned, Planned]
+          - [Leave requests with an approval path, "no", In development, "no", "no"]
+          - [Turkish payroll, "no", Planned, "no", "no"]
+          - ["Customers, contacts and opportunities", "no", "no", Planned, "no"]
+          - ["Catalogue, basket and orders", "no", "no", "no", Planned]
+      - id: gemeinsam
+        layout: iconlist
+        heading: What every product brings along
+        intro: Switch on an application and the foundation comes with it. No application has to reinvent these six things.
+        items:
+          - title: One sign-in
+            icon: key
+            status: ready
+            text: A single {{IDENTITY_NAME}} account opens every application, over the open standard OIDC.
+          - title: Permissions
+            icon: people
+            status: ready
+            text: The server checks every role and every permission, right down to a single field.
+          - title: Audit log
+            icon: log
+            status: progress
+            text: Important changes are recorded. Who, what, when – in black and white.
+          - title: AI with approval
+            icon: assistant
+            status: progress
+            text: The assistant proposes, a person approves. Without approval, nothing happens.
+          - title: A database per customer
+            icon: database
+            status: progress
+            text: Each company gets its own site. Different customers' data never share a database.
+          - title: Multilingual at heart
+            icon: globe
+            status: progress
+            text: Every interface text comes from a language list. Turkish comes first, with German and English intended to follow.
       - id: spaeter
         layout: prose
         heading: What follows later
@@ -43,6 +215,78 @@ translations:
         links:
           - label: See the roadmap
             href: "{{ROADMAP_URL}}"
+      - id: preise
+        layout: pricing
+        demo: true
+        heading: Plans and prices
+        intro: A plan covers the platform and the applications it names. All prices in euros per person per month, excluding VAT, and identical in every language. A free 14-day trial comes first.
+        items:
+          - title: Başlangıç (Starter)
+            price: 19
+            value: per person per month
+            text: For teams that begin with HR and bring the rest along later.
+            features:
+              - "{{FIRST_APP_NAME}} with leave and approvals"
+              - Sign-in with {{IDENTITY_NAME}}
+              - Roles and permissions
+              - 10 GB file storage
+              - Support by email
+            link:
+              label: Request a demo
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Büyüme (Growth)
+            price: 39
+            value: per person per month
+            featured: true
+            text: For companies ready to bring several processes into a single panel.
+            features:
+              - Every application on the platform
+              - AI assistant with approval
+              - Action log with export
+              - 100 GB file storage
+              - Support by email and phone
+            link:
+              label: Request a demo
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Kurumsal (Enterprise)
+            value: Price on request
+            text: For organisations with their own rules, their own auditors and high demands on availability.
+            features:
+              - A separate environment or a dedicated server
+              - Support replies within four hours
+              - Second-person approval for operators
+              - Guided implementation and training
+              - Data processing agreement
+            link:
+              label: Request a quote
+              to: page:contact
+              query: { intent: sales, product_id: platform }
+      - id: fragen
+        layout: faq
+        heading: Questions about the products
+        items:
+          - title: Do I have to take every product?
+            text: No. The platform is the foundation, and you switch on only the applications you actually need. Add one later and it appears in the same panel and the same side menu.
+          - title: How do platform and application differ?
+            text: The platform takes care of sign-in, permissions, logging, AI approvals and the interface. An application such as {{FIRST_APP_NAME}} brings the subject knowledge, such as leave types or payroll rules.
+          - title: When will CRM and Webshop arrive?
+            text: Both belong to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies.
+          - title: Which licences apply?
+            text: The code of {{PRODUCT_NAME}} itself is released under the MIT licence. {{FIRST_APP_NAME}} is built on Frappe HRMS and is therefore released under GPL-3.0. Frappe itself uses the MIT licence, ERPNext the GPL-3.0.
+          - title: Can I build applications of my own?
+            text: Yes, the platform is made for it. {{PRODUCT_NAME}} is an SDK, a toolkit for developers, and the open API is available to your own programs too. Find out more on the [developer site]({{DEV_SITE_URL}}).
+      - id: start
+        layout: cta
+        heading: Which product suits you?
+        intro: Describe your business to us in two or three sentences. We will show you where it makes sense to begin, and tell you plainly what already stands and what is still growing.
+        links:
+          - label: Request a demo
+            to: page:contact
+            query: { intent: demo }
+          - label: Explore the services
+            to: page:services
   tr-TR:
     status: published
     title: Ürünler
@@ -53,6 +297,56 @@ translations:
       - id: alle
         layout: products
         heading: Bütün ürünlere bir bakış
+      - id: matrix
+        layout: comparison
+        heading: Hangi ürün neyi yapıyor?
+        intro: Temeli platform atar, uygulamalar da bu temelin üzerinde yükselir. Onay işareti, işin bittiğini ve test edildiğini gösterir. Çalışmanın sürdüğü yerlerde hücre, bugünkü durumu dürüstçe yazar.
+        columns:
+          - Özellik
+          - Platform
+          - "{{FIRST_APP_NAME}}"
+          - CRM
+          - Webshop
+        rows:
+          - ["{{IDENTITY_NAME}} ile giriş", "yes", Platform üzerinden, Planlandı, Planlandı]
+          - [Alan düzeyine kadar roller ve yetkiler, "yes", Platform üzerinden, Planlandı, Planlandı]
+          - [AI işlemlerinin bir kişi tarafından onaylanması, "yes", Geliştiriliyor, Planlandı, Planlandı]
+          - [Paneldeki AI asistanı, Geliştiriliyor, Geliştiriliyor, Planlandı, Planlandı]
+          - [İşlem kaydı, Geliştiriliyor, Geliştiriliyor, Planlandı, Planlandı]
+          - [Raporlar ve panolar, Planlandı, Planlandı, Planlandı, Planlandı]
+          - [Onay akışlı izin talepleri, "no", Geliştiriliyor, "no", "no"]
+          - [Türk bordrosu, "no", Planlandı, "no", "no"]
+          - ["Müşteriler, kişiler ve satış fırsatları", "no", "no", Planlandı, "no"]
+          - ["Katalog, sepet ve siparişler", "no", "no", "no", Planlandı]
+      - id: gemeinsam
+        layout: iconlist
+        heading: Her ürünün yanında gelenler
+        intro: Bir uygulamayı açtığınızda temel de onunla birlikte gelir. Hiçbir uygulama şu altı şeyi yeniden icat etmek zorunda kalmaz.
+        items:
+          - title: Tek giriş
+            icon: key
+            status: ready
+            text: Tek bir {{IDENTITY_NAME}} hesabı, açık standart OIDC üzerinden her uygulamanın kapısını açar.
+          - title: Yetkiler
+            icon: people
+            status: ready
+            text: Sunucu her rolü ve her yetkiyi tek tek alanlara varıncaya dek denetler.
+          - title: Denetim kaydı
+            icon: log
+            status: progress
+            text: Önemli değişiklikler kayda geçer. Kim, neyi, ne zaman yaptı? Hepsi açık seçik ortadadır.
+          - title: Onaylı AI
+            icon: assistant
+            status: progress
+            text: Asistan önerir, bir kişi onaylar. Onay yoksa hiçbir şey olmaz.
+          - title: Her müşteriye ayrı veritabanı
+            icon: database
+            status: progress
+            text: Her şirket kendine ait bir site alır. Farklı müşterilerin verileri asla aynı veritabanını paylaşmaz.
+          - title: Özünde çok dilli
+            icon: globe
+            status: progress
+            text: Ekrandaki her metin bir dil listesinden gelir. İlk sırada Türkçe var, Almanca ve İngilizce de öngörülüyor.
       - id: spaeter
         layout: prose
         heading: Sırada neler var?
@@ -63,3 +357,75 @@ translations:
         links:
           - label: Yol haritasını görün
             href: "{{ROADMAP_URL}}"
+      - id: preise
+        layout: pricing
+        demo: true
+        heading: Planlar ve fiyatlar
+        intro: Her plan, platformu ve adını verdiği uygulamaları kapsar. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir ve fiyat her dilde aynıdır. Önce 14 günlük ücretsiz bir deneme sizi bekliyor.
+        items:
+          - title: Başlangıç
+            price: 19
+            value: kişi başına, aylık
+            text: İşe insan kaynaklarıyla başlayıp gerisini zamanla ekleyecek ekipler için.
+            features:
+              - İzin ve onaylarıyla {{FIRST_APP_NAME}} uygulaması
+              - "{{IDENTITY_NAME}} ile giriş"
+              - Roller ve yetkiler
+              - 10 GB dosya alanı
+              - E-postayla destek
+            link:
+              label: Tanıtım isteyin
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Büyüme
+            price: 39
+            value: kişi başına, aylık
+            featured: true
+            text: Birden çok iş akışını tek bir panelde toplamaya hazır şirketler için.
+            features:
+              - Platformdaki bütün uygulamalar
+              - Onay bekleyen AI asistanı
+              - Dışa aktarılabilen işlem kaydı
+              - 100 GB dosya alanı
+              - E-posta ve telefonla destek
+            link:
+              label: Tanıtım isteyin
+              to: page:contact
+              query: { intent: demo, product_id: platform }
+          - title: Kurumsal
+            value: Fiyat teklif üzerine
+            text: Kendi kuralları, kendi denetçileri ve kesintisiz çalışma konusunda yüksek beklentisi olan kurumlar için.
+            features:
+              - Ayrı bir ortam ya da size ayrılmış bir sunucu
+              - Destekte dört saat içinde yanıt
+              - Operatörler için ikinci kişi onayı
+              - Eşlik edilen kurulum ve eğitim
+              - Veri işleme sözleşmesi
+            link:
+              label: Teklif isteyin
+              to: page:contact
+              query: { intent: sales, product_id: platform }
+      - id: fragen
+        layout: faq
+        heading: Ürünler hakkında sorular
+        items:
+          - title: Bütün ürünleri almak zorunda mıyım?
+            text: Hayır. Platform temeli oluşturur, siz de yalnızca gerçekten ihtiyaç duyduğunuz uygulamaları açarsınız. Sonradan eklediğiniz bir uygulama aynı panelde ve aynı yan menüde yerini alır.
+          - title: Platform ile uygulama arasındaki fark nedir?
+            text: Platform giriş, yetkiler, kayıt, AI onayları ve arayüzle ilgilenir. {{FIRST_APP_NAME}} gibi bir uygulama ise izin türleri ya da bordro kuralları türünden alan bilgisini getirir.
+          - title: CRM ve Webshop ne zaman gelecek?
+            text: İkisi de P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz, çünkü sırayı bağımlılıklar belirliyor.
+          - title: Ürünler hangi lisanslarla sunuluyor?
+            text: "{{PRODUCT_NAME}} platformunun kendi kodu MIT lisansıyla yayımlanır. {{FIRST_APP_NAME}} uygulaması Frappe HRMS üzerine kurulduğu için GPL-3.0 lisansını taşır. Frappe'nin kendisi MIT, ERPNext ise GPL-3.0 lisansını kullanır."
+          - title: Kendi uygulamalarımı geliştirebilir miyim?
+            text: Evet, platform tam da bunun için tasarlandı. {{PRODUCT_NAME}} bir SDK, yani yazılımcılar için bir araç takımıdır. Açık API, sizin kendi programlarınıza da açıktır. Ayrıntılar [geliştirici sitesinde]({{DEV_SITE_URL}}).
+      - id: start
+        layout: cta
+        heading: Size hangi ürün uyar?
+        intro: İşletmenizi bize iki üç cümleyle anlatın. Nereden başlamanın mantıklı olduğunu gösterelim. Bugün neyin hazır olduğunu, neyin hâlâ büyüdüğünü de açıkça söyleyelim.
+        links:
+          - label: Tanıtım isteyin
+            to: page:contact
+            query: { intent: demo }
+          - label: Hizmetlere göz atın
+            to: page:services

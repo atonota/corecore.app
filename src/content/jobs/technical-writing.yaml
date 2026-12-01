@@ -1,0 +1,77 @@
+id: "technical-writing"
+type: "job"
+owner: "people-team"
+image: "office-london"
+order: 6
+demo: true
+date: "2026-11-27"
+translations:
+  de-DE:
+    status: "published"
+    slug: "technische-redaktion-lokalisierung"
+    title: "Technische Redaktion und Lokalisierung (m/w/d)"
+    summary: "Sie verwandeln Technik in Sätze, die man gern liest, auf Deutsch, Englisch und Türkisch, vom Leitfaden bis zur Fehlermeldung."
+    location: "London oder remote"
+    team: "Kommunikation"
+    body: |
+      ### Ihre Aufgaben
+      - Sie schreiben Leitfäden, Hilfetexte und Oberflächentexte, die auch beim ersten Lesen sitzen.
+      - Sie pflegen das Glossar in drei Sprachen und achten darauf, dass ein Mandant überall Mandant heißt.
+      - Sie arbeiten eng mit Design und Entwicklung zusammen, damit Texte nicht am Ende, sondern von Anfang an mitwachsen.
+
+      ### Was Sie mitbringen
+      - Erfahrung in technischer Redaktion, Lokalisierung oder UX-Writing
+      - Sehr gutes Deutsch und Englisch, Türkisch ist ein großes Plus
+      - Freude an Klarheit und ein Ohr für den Rhythmus eines Satzes
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Jetzt bewerben"
+  en-GB:
+    status: "published"
+    slug: "technical-writer-localisation"
+    title: "Technical writer, localisation"
+    summary: "You turn technology into sentences people enjoy reading, in German, English and Turkish, from the long guide to the shortest error message."
+    location: "London or remote"
+    team: "Communications"
+    body: |
+      ### Your tasks
+      - You write guides, help texts and interface copy that land on the very first reading.
+      - You look after the glossary in three languages and make sure a tenant is called a tenant everywhere.
+      - You work closely with design and engineering, so that words grow alongside the product rather than arriving at the end.
+
+      ### What you bring
+      - Experience in technical writing, localisation or UX writing
+      - Excellent German and English, with Turkish a real asset
+      - A delight in clarity and an ear for the rhythm of a sentence
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Apply now"
+  tr-TR:
+    status: "published"
+    slug: "teknik-yazar-yerellestirme"
+    title: "Teknik yazar ve yerelleştirme uzmanı"
+    summary: "Teknolojiyi okunmaktan keyif alınan cümlelere dönüştürürsünüz. Almanca, İngilizce ve Türkçe, uzun rehberden en kısa hata mesajına kadar."
+    location: "Londra ya da uzaktan"
+    team: "İletişim"
+    body: |
+      ### Görevleriniz
+      - İlk okuyuşta yerine oturan rehberler, yardım metinleri ve arayüz metinleri yazarsınız.
+      - Üç dilli sözlüğü özenle tutar, kiracının her ekranda kiracı diye anılmasını sağlarsınız.
+      - Tasarım ve yazılım ekipleriyle yakın çalışırsınız. Böylece metinler en sona kalmaz, ürünle birlikte büyür.
+
+      ### Aradığımız nitelikler
+      - Teknik yazarlık, yerelleştirme ya da arayüz yazarlığı deneyimi
+      - Çok iyi düzeyde Almanca ve İngilizce, Türkçe bilmek büyük bir artıdır
+      - Açıklıktan keyif alan ve cümlenin ritmini duyan bir kulak
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Hemen başvurun"

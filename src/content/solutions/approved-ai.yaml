@@ -7,12 +7,16 @@ kind: "use_case"
 product_ids:
   - "platform"
 service_ids: []
+demo: true
 translations:
   de-DE:
     status: "published"
     slug: "ki-mit-freigabe"
     title: "KI mit Freigabe"
     summary: "Ein KI-Assistent, der Arbeit vorbereitet, Ihnen zeigt, was er ändern würde – und dann wartet, bis eine Person entscheidet."
+    metric:
+      value: "100 %"
+      label: "Protokollierte und freigegebene KI-Aktionen"
     body: |
       ### Für wen?
       Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten aus der Hand zu geben.
@@ -35,6 +39,9 @@ translations:
     slug: "ai-with-approval"
     title: "AI with approval"
     summary: "An AI assistant that prepares the work, shows you what it would change – and then waits until a person decides."
+    metric:
+      value: "100%"
+      label: "AI actions logged and approved"
     body: |
       ### Who is it for?
       For companies that want to use AI without letting go of control over their data.
@@ -57,6 +64,9 @@ translations:
     slug: "onayli-ai"
     title: "Onaylı AI"
     summary: "İşi hazırlayan, neyi değiştireceğini size gösteren ve sonra bir insan karar verene kadar bekleyen bir AI asistanı."
+    metric:
+      value: "%100"
+      label: "Kayda geçen ve onaylanan AI işlemi"
     body: |
       ### Kimler için?
       Verilerinin kontrolünü elden bırakmadan AI kullanmak isteyen şirketler için.

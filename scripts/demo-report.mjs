@@ -11,7 +11,6 @@ const SETTINGS = {
   'CONTACT_CHANNELS.form_endpoint': 'Form adresi (`form_endpoint`) boş. Formlar hiçbir şey göndermez.',
   'COMPANY.legal_company_name': 'Şirketin yasal adı boş.',
   'COMPANY.registered_address': 'Şirketin kayıtlı adresi boş.',
-  'COMPANY.registration_number': 'Şirketin sicil numarası boş.',
 };
 const items = demoItems(COMPANY, CONTACT_CHANNELS);
 const title = (data, locale) => data.translations?.[locale]?.title ?? data.id;

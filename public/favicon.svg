@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- Favicon: values mirror --c-ink and --c-accent from tokens.css (a standalone file cannot read CSS variables). -->
+  <!-- Favicon: values mirror --c-ink and --c-primary from tokens.css (a standalone file cannot read CSS variables). -->
   <style>
-    .o { fill: #15171c; }
-    .i { fill: #b33f15; }
+    .o { fill: #0f1a17; }
+    .i { fill: #1db992; }
     @media (prefers-color-scheme: dark) {
-      .o { fill: #eeede8; }
-      .i { fill: #f08a5b; }
+      .o { fill: #e8f0ec; }
+      .i { fill: #1db992; }
     }
   </style>
   <rect class="o" x="1" y="1" width="30" height="30" rx="8"/>

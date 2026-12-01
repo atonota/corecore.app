@@ -6,6 +6,7 @@ import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-nor
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MinimalChrome from '../components/MinimalChrome.astro';
+import Consent from '../components/Consent.astro';
 import { t } from '../i18n/index.mjs';
 import { absolute, type Route } from '../lib/site';
 import { SITE_BASE, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL } from '../site.config.mjs';
@@ -119,11 +120,27 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
         function off() { d.removeAttribute('data-kbd'); }
         addEventListener('pointerdown', off, true);
         addEventListener('touchstart', off, { capture: true, passive: true });
+        // Some browsers have no hyphenation dictionary for the page language (Linux WebKit, for example).
+        // WebKit then ignores overflow-wrap while hyphens is auto, so a long word would push the page
+        // sideways. A long word in a narrow test box shows whether hyphenation works; if not,
+        // html.no-hyphenation switches the text to the last-resort word break (never break-all).
+        var check = (window.checkHyphenation = function () {
+          var s = document.createElement('span');
+          s.lang = d.lang;
+          s.style.cssText = 'position:absolute;visibility:hidden;display:block;width:6em;font-size:16px;white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:auto;-webkit-hyphens:auto;';
+          var words = { en: 'internationalisation', tr: 'sorumluluklarımızdan' };
+          s.textContent = words[d.lang.slice(0, 2)] || 'Auftragsverarbeitungsvertrag';
+          d.appendChild(s);
+          d.classList.toggle('no-hyphenation', s.scrollWidth > s.clientWidth + 1);
+          d.removeChild(s);
+        });
+        check();
       })();
     </script>
   </head>
   <body>
     <a class="skip-link" href="#main">{t(locale, 'skip.link')}</a>
+    {!minimal && <Consent locale={locale} />}
     {minimal ? <MinimalChrome part="header" /> : <Header locale={locale} route={route} alternates={alternates} />}
     <main id="main" tabindex="-1" data-demo={demo ? '' : undefined}>
       <slot />

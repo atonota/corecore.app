@@ -2,7 +2,7 @@ id: privacy
 type: page
 owner: legal
 legal: true
-written: "2026-11-30"
+written: "2026-12-01"
 translations:
   de-DE:
     status: published
@@ -16,6 +16,11 @@ translations:
       - Sie nutzt keine Besucherzählung und keine Analysewerkzeuge.
       - Sie zeigt keine Werbung.
       - Sie lädt keine Skripte anderer Unternehmen.
+
+      ### Cookies und ähnliche Technologien
+      Heute lädt diese Website weder Analyse- noch Werbedienste. Beim ersten Besuch bittet Sie ein Hinweisfenster am unteren Bildschirmrand um Ihre Entscheidung über Cookies. Ihre Wahl legt Ihr Browser ausschließlich im lokalen Speicher (Local Storage) Ihres Geräts ab. Die Wahl wird weder als Cookie gesetzt noch an uns übertragen.
+
+      Ihre Entscheidung können Sie jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen. Welche Dienste künftig in Frage kämen, welche Cookies sie setzen würden und wie lange diese gespeichert blieben, erläutert unsere [Cookie-Richtlinie](page:cookies) im Einzelnen.
 
       ### Formulare
       Wenn Sie ein Formular absenden, verwenden wir Ihre Angaben ausschließlich, um Ihre Anfrage zu beantworten. Wenn sie dafür nicht mehr nötig sind, löschen wir sie.
@@ -44,6 +49,11 @@ translations:
       - It shows no advertising.
       - It loads no scripts from other companies.
 
+      ### Cookies and similar technologies
+      Today this website loads no analytics or advertising service. On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device: it is neither set as a cookie nor sent to us.
+
+      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. Our [cookie policy](page:cookies) explains in detail which services might come into question in future, which cookies they would set and how long those would be kept.
+
       ### Forms
       If you send a form, we use your details solely to answer your enquiry. When they are no longer needed for that purpose, we delete them.
 
@@ -70,6 +80,11 @@ translations:
       - Site ziyaretçi sayacı ya da analiz aracı kullanmaz.
       - Site reklam göstermez.
       - Site başka şirketlerin betiklerini yüklemez.
+
+      ### Çerezler ve benzeri teknolojiler
+      Bu site bugün hiçbir analiz ya da reklam hizmeti yüklemez. İlk ziyaretinizde ekranın alt kenarında beliren bir bildirim, çerezlere ilişkin kararınızı sorar. Tarayıcınız bu seçimi yalnızca cihazınızın yerel depolama alanında (local storage) saklar. Seçiminiz çerez olarak kaydedilmez ve bize gönderilmez.
+
+      Kararınızı dilediğiniz an sayfanın alt bölümündeki “Çerez ayarları” bağlantısından değiştirebilir ya da geri alabilirsiniz. İleride hangi hizmetlerin söz konusu olabileceğini, bu hizmetlerin hangi çerezleri bırakacağını ve bu çerezlerin ne kadar saklanacağını [çerez politikası](page:cookies) sayfası ayrıntılarıyla anlatır.
 
       ### Formlar
       Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bilgiler bu amaç için artık gerekli olmadığında onları sileriz.

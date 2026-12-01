@@ -12,6 +12,7 @@ translations:
     title: "Kundenerfolg Türkei (m/w/d)"
     summary: "Sie begleiten Kunden in der Türkei vom ersten Gespräch über die Einführung bis in den Alltag."
     location: "İstanbul"
+    team: "Kundenerfolg"
     body: |
       ### Ihre Aufgaben
       - Sie führen neue Kunden durch die Einführung, vom leeren Panel bis zum ersten freigegebenen Antrag.
@@ -33,6 +34,7 @@ translations:
     title: "Customer success, Türkiye"
     summary: "You guide customers in Türkiye from the first conversation through implementation and into daily use."
     location: "İstanbul"
+    team: "Customer Success"
     body: |
       ### Your tasks
       - You take new customers through implementation, from an empty panel to the first approved request.
@@ -54,6 +56,7 @@ translations:
     title: "Müşteri başarısı uzmanı (Türkiye)"
     summary: "Türkiye'deki müşterilere ilk görüşmeden kuruluma, oradan da günlük kullanıma kadar yol arkadaşlığı edersiniz."
     location: "İstanbul"
+    team: "Müşteri başarısı"
     body: |
       ### Görevleriniz
       - Yeni müşterilere, boş bir panelden ilk onaylanan talebe kadar bütün kurulum boyunca rehberlik edersiniz.

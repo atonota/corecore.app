@@ -84,7 +84,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Dane Deaner, https://unsplash.com/@danedeaner
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Yatırımcı ilişkileri“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Açık bir temele uzun soluklu sermaye“ sayfasının üst fotoğrafı. „{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/news-hero.jpg
@@ -260,7 +260,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Christian Ladewig, https://unsplash.com/@dozy_de
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Berlin yanında.
+- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Berlin yanında. „Platform operasyon mühendisi (DevOps)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-istanbul.jpg
@@ -282,7 +282,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Alexander Pemberton, https://unsplash.com/@socios
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında.
+- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında. „Teknik yazar ve yerelleştirme uzmanı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## people/portrait-aksoy.jpg
@@ -353,7 +353,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Christina @ wocintechchat.com M, https://unsplash.com/@wocintechchat
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Bütün şirketiniz tek panelde. Son söz her zaman sizde.“ sayfası, „Pilot dönemden sesler“ bölümü, M. Hartmann yanında. „Nordlicht Logistik: izinler artık günlerde değil, dakikalarda“ sayfası, „Kendi sözleriyle“ bölümü, M. Hartmann yanında.
+- Kullanıldığı yer: „Müşteri hikâyeleri“ sayfası, „Akılda kalan bir ses“ bölümü, M. Hartmann yanında. „Bütün şirketiniz tek panelde. Son söz her zaman sizde.“ sayfası, „Pilot dönemden sesler“ bölümü, M. Hartmann yanında. „Hizmetler“ sayfası, „Pilot projeden“ bölümü, M. Hartmann yanında. „Nordlicht Logistik: izinler artık günlerde değil, dakikalarda“ sayfası, „Kendi sözleriyle“ bölümü, M. Hartmann yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
@@ -377,7 +377,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Brooke Balentine, https://unsplash.com/@brookebalentine
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
+- Kullanıldığı yer: „Kariyer: İmzanızı taşıyan işler“ sayfası, „Ekipten“ bölümü, Sophie Wren yanında. „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
@@ -389,7 +389,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: MD Duran, https://unsplash.com/@mdesign85
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı“ sayfası, „Kendi sözleriyle“ bölümü, K. Yıldız yanında.
+- Kullanıldığı yer: „Bütün şirketiniz tek panelde. Son söz her zaman sizde.“ sayfası, „Pilot dönemden sesler“ bölümü, K. Yıldız yanında. „Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı“ sayfası, „Kendi sözleriyle“ bölümü, K. Yıldız yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 

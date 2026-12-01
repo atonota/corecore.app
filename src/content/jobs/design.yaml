@@ -12,6 +12,7 @@ translations:
     title: "Produktdesign (m/w/d)"
     summary: "Sie gestalten klare Abläufe für Panel und Anwendungen, in drei Sprachen und zuerst für den kleinsten Bildschirm."
     location: "Remote"
+    team: "Produkt & Design"
     body: |
       ### Ihre Aufgaben
       - Sie gestalten Abläufe, die eine Schichtleiterin mit einer Hand bedienen kann.
@@ -33,6 +34,7 @@ translations:
     title: "Product designer"
     summary: "You design clear flows for the panel and its applications, in three languages and for the smallest screen first."
     location: "Remote"
+    team: "Product & Design"
     body: |
       ### Your tasks
       - You design flows that a shift lead can work through with one hand.
@@ -54,6 +56,7 @@ translations:
     title: "Ürün tasarımcısı"
     summary: "Panel ve uygulamalar için, üç dilde ve önce en küçük ekranı düşünerek berrak akışlar tasarlarsınız."
     location: "Uzaktan"
+    team: "Ürün ve tasarım"
     body: |
       ### Görevleriniz
       - Bir vardiya amirinin tek eliyle kullanabileceği akışlar tasarlarsınız.

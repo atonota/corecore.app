@@ -27,6 +27,23 @@ translations:
           - title: Ayla Demir
             image: portrait-demir
             role: Datenschutzbeauftragte
+          - title: Selin Arıkan
+            role: Mitglied des Beirats, entsandt von {{INVESTOR_NAME}}
+      - id: investor
+        layout: prose
+        demo: true
+        heading: Der Sitz von {{INVESTOR_NAME}} im Beirat
+        intro: |
+          Mit der Beteiligung von {{INVESTOR_NAME}} ist der Beirat gewachsen, nicht aber sein Auftrag. Selin Arıkan, Managing Partner der Holding, berät dort gemeinsam mit zwei unabhängigen Mitgliedern. Den Vorsitz führt weiterhin Dr. Jonas Feld.
+
+          - **Berichte:** Monatlich erhält der Beirat einen kurzen Kennzahlenbericht, vierteljährlich einen ausführlichen Bericht zu Produkt, Finanzen und Risiken.
+          - **Informationsrechte:** Die Holding sieht Jahresabschluss, Budget, Planung und alle Prüfberichte zur Sicherheit.
+          - **Grenzen:** Lizenz, Roadmap und technische Entscheidungen bleiben beim Team. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
+
+          Die ganze Geschichte der Beteiligung erzählt die Seite [Investor Relations](page:investors).
+        links:
+          - label: Zu Investor Relations
+            to: page:investors
       - id: richtlinien
         layout: cards
         heading: Richtlinien, die für alle gelten
@@ -46,7 +63,7 @@ translations:
   en-GB:
     status: published
     title: Corporate governance
-    summary: Who makes the decisions at Musterfirma GmbH, who holds them to account and which rules apply to everyone, from the advisory board to the newest member of the team.
+    summary: Who makes the decisions at Musterfirma GmbH, who holds them to account and which rules apply to everyone, from the advisory board to the newest team member.
     body: |
       Trust grows where responsibilities are clear and the rules are out in the open. Here you can see who decides, who oversees and which policies apply.
     sections:
@@ -66,6 +83,23 @@ translations:
           - title: Ayla Demir
             image: portrait-demir
             role: Data Protection Officer
+          - title: Selin Arıkan
+            role: Advisory Board member, appointed by {{INVESTOR_NAME}}
+      - id: investor
+        layout: prose
+        demo: true
+        heading: The {{INVESTOR_NAME}} seat on the advisory board
+        intro: |
+          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding, advises alongside two independent members. Dr Jonas Feld remains chair.
+
+          - **Reports:** each month the board receives a short set of key figures, and each quarter a full report on product, finances and risks.
+          - **Information rights:** the holding sees the annual accounts, budget, plans and every security audit report.
+          - **Limits:** licence, roadmap and technical decisions stay with the team. Only a few questions named in the contract need the board's consent.
+
+          The full story of the investment is told on the [investor relations](page:investors) page.
+        links:
+          - label: Go to investor relations
+            to: page:investors
       - id: richtlinien
         layout: cards
         heading: Policies that apply to everyone
@@ -105,6 +139,23 @@ translations:
           - title: Ayla Demir
             image: portrait-demir
             role: Veri koruma sorumlusu
+          - title: Selin Arıkan
+            role: "Danışma kurulu üyesi, {{INVESTOR_NAME}} tarafından atandı"
+      - id: investor
+        layout: prose
+        demo: true
+        heading: "{{INVESTOR_NAME}} holdinginin danışma kurulundaki koltuğu"
+        intro: |
+          {{INVESTOR_NAME}} yatırımıyla danışma kurulu büyüdü, ama görevi değişmedi. Holdingin yönetici ortağı Selin Arıkan, kurulda iki bağımsız üyeyle birlikte görüş bildiriyor. Kurulun başkanı yine Dr. Jonas Feld.
+
+          - **Raporlar:** Kurul her ay kısa bir temel göstergeler raporu alır. Her çeyrekte ürün, finans ve riskler üzerine ayrıntılı bir rapor sunulur.
+          - **Bilgi alma hakları:** Holding yıllık mali tabloları, bütçeyi, planlamayı ve güvenlikle ilgili bütün denetim raporlarını görür.
+          - **Sınırlar:** Lisans, yol haritası ve teknik kararlar ekipte kalır. Kurulun onayı yalnız sözleşmede adı geçen az sayıda konu için gerekir.
+
+          Yatırımın bütün hikâyesini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
+        links:
+          - label: Yatırımcı ilişkilerine gidin
+            to: page:investors
       - id: richtlinien
         layout: cards
         heading: Herkes için geçerli ilkeler

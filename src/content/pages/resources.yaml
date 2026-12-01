@@ -13,6 +13,23 @@ translations:
       - id: alle
         layout: resources
         heading: Alle Ressourcen
+      - id: arten
+        layout: iconlist
+        heading: Was Sie hier finden
+        intro: "Vier Formate, ein Anspruch: Sie sollen nach der Lektüre mehr wissen und weniger rätseln."
+        items:
+          - icon: signpost
+            title: Leitfäden
+            text: Schritt für Schritt erklärt, wie Freigaben, Datenschutz und das Panel zusammenspielen.
+          - icon: chart
+            title: Berichte
+            text: Zahlen und Beobachtungen aus dem Arbeitsalltag mittelständischer Unternehmen.
+          - icon: people
+            title: Veranstaltungen
+            text: Webinare und Gesprächsrunden, in denen Sie Ihre Fragen direkt an das Team richten.
+          - icon: learn
+            title: Artikel
+            text: Hintergründe und Gedanken zu offener Software, Personalwesen und Arbeit mit KI.
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
@@ -32,6 +49,23 @@ translations:
       - id: alle
         layout: resources
         heading: All resources
+      - id: arten
+        layout: iconlist
+        heading: What you will find here
+        intro: "Four formats, one ambition: after reading, you should know more and puzzle less."
+        items:
+          - icon: signpost
+            title: Guides
+            text: Step-by-step explanations of how approvals, data protection and the panel work together.
+          - icon: chart
+            title: Reports
+            text: Figures and observations from the working lives of mid-sized companies.
+          - icon: people
+            title: Events
+            text: Webinars and round tables where you can put your questions straight to the team.
+          - icon: learn
+            title: Articles
+            text: Background and reflections on open software, HR and working alongside AI.
       - id: dokumentation
         layout: links
         heading: Technical documentation
@@ -51,6 +85,23 @@ translations:
       - id: alle
         layout: resources
         heading: Bütün kaynaklar
+      - id: arten
+        layout: iconlist
+        heading: Burada neler bulacaksınız?
+        intro: Dört biçim, tek bir hedef. Okumayı bitirdiğinizde daha çok şey bilmeli, daha az şey merak etmelisiniz.
+        items:
+          - icon: signpost
+            title: Rehberler
+            text: Onayların, veri korumanın ve panelin birlikte nasıl işlediğini adım adım anlatır.
+          - icon: chart
+            title: Raporlar
+            text: Orta ölçekli şirketlerin iş hayatından rakamlar ve gözlemler.
+          - icon: people
+            title: Etkinlikler
+            text: Sorularınızı doğrudan ekibe yöneltebileceğiniz web seminerleri ve söyleşiler.
+          - icon: learn
+            title: Makaleler
+            text: Açık yazılım, insan kaynakları ve AI ile çalışmak üzerine arka plan yazıları ve düşünceler.
       - id: dokumentation
         layout: links
         heading: Teknik belgeler

@@ -18,6 +18,42 @@ translations:
       Mit der Betreuung übernehmen wir Updates, Sicherungen und Überwachung, auch dann, wenn in Ihrem Büro längst das Licht aus ist. Jeden Monat erhalten Sie einen kurzen Bericht.
 
       Die gesetzlichen Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr für Sie, bevor der erste Lohnlauf sie braucht.
+    sections:
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: "Was die Betreuung umfasst"
+        intro: "Sechs Aufgaben, die Ihnen niemand mehr ins Postfach legt."
+        items:
+          - title: "Updates"
+            icon: layers
+            text: "Neue Versionen spielen wir geprüft ein, außerhalb Ihrer Arbeitszeiten."
+          - title: "Sicherungen"
+            icon: database
+            text: "Tägliche, verschlüsselte Sicherungen, regelmäßig zur Probe zurückgespielt."
+          - title: "Überwachung"
+            icon: server
+            text: "Wir sehen eine Störung meist, bevor sie Ihr Team bemerkt."
+          - title: "Monatsbericht"
+            icon: chart
+            text: "Eine Seite: was lief, was wir verbessert haben, was ansteht."
+          - title: "Gesetzliche Werte"
+            icon: clock
+            text: "Die Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr vor dem ersten Lohnlauf."
+          - title: "Fester Ansprechpartner"
+            icon: support
+            text: "Ein Name, eine Nummer, ein Mensch, der Ihre Umgebung kennt."
+      - id: start
+        layout: cta
+        heading: "Ruhiger Betrieb, auch nach Feierabend"
+        intro: "Wir besprechen mit Ihnen, welche Aufgaben wir übernehmen und welche bei Ihrem Team bleiben. Das Angebot steht danach schwarz auf weiß."
+        links:
+          - label: "Angebot anfragen"
+            to: page:contact
+            query: { intent: sales, service_id: betreuung }
+          - label: "Alle Dienstleistungen"
+            to: page:services
+
   en-GB:
     status: "published"
     slug: "managed-support"
@@ -27,6 +63,42 @@ translations:
       With managed support we take care of updates, backups and monitoring, even long after the lights in your office have gone out. Every month you receive a short report.
 
       We update the statutory values in {{FIRST_APP_NAME}} for you each year, before the first payroll run needs them.
+    sections:
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: "What managed support covers"
+        intro: "Six chores that will never land in your inbox again."
+        items:
+          - title: "Updates"
+            icon: layers
+            text: "We install new versions after testing them, outside your working hours."
+          - title: "Backups"
+            icon: database
+            text: "Daily encrypted backups, restored regularly as a rehearsal."
+          - title: "Monitoring"
+            icon: server
+            text: "We usually spot a fault before your team notices it."
+          - title: "Monthly report"
+            icon: chart
+            text: "One page: what ran, what we improved, what comes next."
+          - title: "Statutory values"
+            icon: clock
+            text: "We update the values in {{FIRST_APP_NAME}} every year before the first payroll run."
+          - title: "A named contact"
+            icon: support
+            text: "One name, one number, one person who knows your environment."
+      - id: start
+        layout: cta
+        heading: "Calm operations, even after hours"
+        intro: "We agree with you which tasks we take on and which stay with your team. The offer then follows in black and white."
+        links:
+          - label: "Request a quote"
+            to: page:contact
+            query: { intent: sales, service_id: betreuung }
+          - label: "All services"
+            to: page:services
+
   tr-TR:
     status: "published"
     slug: "bakim-ve-destek"
@@ -36,3 +108,38 @@ translations:
       Bakım ve destek hizmetinde güncellemeler, yedekler ve izleme bizim işimizdir. Ofisinizin ışıkları çoktan söndüğünde bile bu işler sürer. Her ay kısa bir rapor alırsınız.
 
       {{FIRST_APP_NAME}} uygulamasındaki yasal değerleri her yıl, ilk bordro hesabı onlara ihtiyaç duymadan önce sizin için güncelleriz.
+    sections:
+      - id: inklusive
+        layout: iconlist
+        demo: true
+        heading: "Bakım ve destek neleri kapsar?"
+        intro: "Artık kimsenin gelen kutunuza bırakmayacağı altı iş."
+        items:
+          - title: "Güncellemeler"
+            icon: layers
+            text: "Yeni sürümleri test ettikten sonra, çalışma saatleriniz dışında kurarız."
+          - title: "Yedekler"
+            icon: database
+            text: "Her gün şifreli yedek alırız. Yedekleri düzenli aralıklarla deneme amaçlı geri yükleriz."
+          - title: "İzleme"
+            icon: server
+            text: "Bir arızayı çoğu zaman ekibiniz fark etmeden önce görürüz."
+          - title: "Aylık rapor"
+            icon: chart
+            text: "Tek sayfa: neler çalıştı, neyi iyileştirdik, sırada ne var."
+          - title: "Yasal değerler"
+            icon: clock
+            text: "{{FIRST_APP_NAME}} uygulamasındaki değerleri her yıl, ilk bordro hesabından önce güncelleriz."
+          - title: "Adıyla bilinen muhatap"
+            icon: support
+            text: "Tek bir isim, tek bir numara ve ortamınızı tanıyan tek bir insan."
+      - id: start
+        layout: cta
+        heading: "Mesai bittikten sonra da sakin bir işleyiş"
+        intro: "Hangi işleri bizim üstleneceğimizi, hangilerinin ekibinizde kalacağını birlikte konuşalım. Ardından teklifimiz açık seçik önünüzde olur."
+        links:
+          - label: "Teklif isteyin"
+            to: page:contact
+            query: { intent: sales, service_id: betreuung }
+          - label: "Bütün hizmetler"
+            to: page:services
