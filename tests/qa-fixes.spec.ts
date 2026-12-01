@@ -262,3 +262,27 @@ test('2. 404: skip link and logo link follow the path prefix', async ({ page }) 
   await expect(page.locator('.skip-link')).toHaveText(messages['en-GB']['skip.link']);
   await expect(page.locator('.site-header .brand')).toHaveAttribute('href', /\/en-gb$/);
 });
+
+// Detail pages: the page head and the first body block are one section gap apart, not two.
+for (const p of PAGES.filter((x) => x.type !== 'page')) {
+  test(`detail /${p.url}: page head and first body block are at most one section gap apart`, async ({ page }) => {
+    for (const width of [320, 1366]) {
+      await page.setViewportSize({ width, height: 900 });
+      await open(page, p.url);
+      const gap = await page.evaluate(() => {
+        const head = document.querySelector('.page-head')!;
+        const lead = head.querySelector('.lead-block')!.getBoundingClientRect().bottom;
+        let next = head.nextElementSibling as HTMLElement | null;
+        while (next && !next.matches('section')) next = next.nextElementSibling as HTMLElement | null;
+        const first = (next!.querySelector('.prose > *, .wrap > :not(.visually-hidden)') as HTMLElement).getBoundingClientRect().top;
+        const probe = document.createElement('div');
+        probe.style.paddingTop = matchMedia('(min-width: 60rem)').matches ? 'var(--sp-9)' : 'var(--sp-7)';
+        document.body.append(probe);
+        const token = parseFloat(getComputedStyle(probe).paddingTop);
+        probe.remove();
+        return { gap: first - lead, token };
+      });
+      expect(gap.gap, `gap at ${width}`).toBeLessThanOrEqual(gap.token);
+    }
+  });
+}
