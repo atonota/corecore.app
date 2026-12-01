@@ -32,7 +32,7 @@ translations:
         heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Ein Panel"
-            text: "Filialverwaltung, CRM und Webshop öffnen sich im selben Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
+            text: "Die Filialverwaltung öffnet sich in diesem Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
           - title: "Klare Berechtigungen"
             text: "Jede Filiale sieht nur ihre eigenen Daten. Die Zentrale sieht das ganze Bild."
           - title: "Anbindung"
@@ -57,7 +57,7 @@ translations:
         heading: "The approach in three steps"
         items:
           - title: "One panel"
-            text: "Branches, CRM and Webshop open in the same panel. CRM and Webshop are planned and will join as soon as they are available."
+            text: "Branch management opens in this panel. CRM and Webshop are planned and will join as soon as they are available."
           - title: "Clear permissions"
             text: "Each branch sees only its own data. Head office sees the whole picture."
           - title: "Connection"
@@ -82,7 +82,7 @@ translations:
         heading: "Üç adımda çözüm"
         items:
           - title: "Tek panel"
-            text: "Şubeler aynı panelde çalışır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
+            text: "Şube yönetimi bu panelde açılır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
           - title: "Net yetkiler"
             text: "Her şube yalnızca kendi verisini görür. Genel merkez ise resmin tamamını görür."
           - title: "Bağlantı"

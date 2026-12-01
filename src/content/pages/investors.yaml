@@ -447,7 +447,7 @@ translations:
         demo: true
         heading: Tek bakışta yatırım turu
         items:
-          - value: "8,5 milyon €"
+          - value: "8,5 milyon avro"
             title: Finansman turunun toplam büyüklüğü
           - value: "2"
             title: "Tek turda yapılan yatırım: {{PRODUCT_NAME}} ve {{IDENTITY_NAME}}"
@@ -560,10 +560,10 @@ translations:
         layout: timeline
         demo: true
         heading: Yatırıma giden yol
-        intro: İlk görüşmeten ilk rapora uzanan duraklar. Bu ortaklık bir gecede kurulmadı.
+        intro: İlk görüşmeden ilk rapora uzanan duraklar. Bu ortaklık bir gecede kurulmadı.
         items:
           - date: "2026-07-09"
-            title: İlk sohbet
+            title: İlk görüşme
             text: "Açık kimlik hizmetleri üzerine başlayan bir konuşma, uzun bir akşama dönüştü. Masadaki asıl soru şuydu: İşletme yazılımı aslında kime aittir?"
           - date: "2026-09-17"
             title: İnceleme

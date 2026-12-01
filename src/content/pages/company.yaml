@@ -500,7 +500,7 @@ translations:
             text: Frappe, uygulama geliştirmek için açık kaynak bir çatıdır. ERPNext ise Frappe üzerinde yükselen bir işletme yazılımıdır. {{PRODUCT_NAME}} platformu ikisinin de 16. sürümünü kullanır.
           - title: Press
             icon: server
-            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veritabanıyla birlikte ayrı bir site açar.
+            text: Press, şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veri tabanıyla birlikte ayrı bir site açar.
           - title: Ayrı bir panel
             icon: panel
             text: Panel, başlı başına bir web uygulamasıdır. Sunucuyla yalnız API üzerinden, yani iki yazılımın birbiriyle konuştuğu arayüzden haberleşir. Listeleri ve formları verinin kendi tanımından yola çıkarak kendisi kurar.

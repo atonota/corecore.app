@@ -89,7 +89,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Vorab gibt es eine kostenlose Testphase von 14 Tagen."
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Nach dem Start gibt es zuerst eine kostenlose Testphase von 14 Tagen."
         items:
           - title: Başlangıç (Einstieg)
             price: 19
@@ -243,7 +243,7 @@ translations:
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: "**Provisional prices.** The final price list has not been published yet. A plan covers the platform and the applications it names. All prices in euros per person per month, excluding VAT, and identical in every language. A free 14-day trial comes first."
+        intro: "**Provisional prices.** The final price list has not been published yet. A plan covers the platform and the applications it names. All prices in euros per person per month, excluding VAT, and identical in every language. Once the product launches, a free 14-day trial comes first."
         items:
           - title: Başlangıç (Starter)
             price: 19
@@ -363,10 +363,10 @@ translations:
             icon: assistant
             status: progress
             text: Asistan önerir, bir kişi onaylar. Onay yoksa hiçbir şey olmaz.
-          - title: Her müşteriye ayrı veritabanı
+          - title: Her müşteriye ayrı veri tabanı
             icon: database
             status: progress
-            text: Her şirket kendine ait bir site alır. Farklı müşterilerin verileri asla aynı veritabanını paylaşmaz.
+            text: Her şirket kendine ait bir site alır. Farklı müşterilerin verileri asla aynı veri tabanını paylaşmaz.
           - title: Özünde çok dilli
             icon: globe
             status: progress

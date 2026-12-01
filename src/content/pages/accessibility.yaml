@@ -58,7 +58,7 @@ translations:
       - Her sayfayı 320 piksel genişlikten başlayarak, yazıyı yüzde 200 büyüterek ve azaltılmış hareket ayarıyla deniyoruz.
 
       ### Bilinen sınırlar
-      - Gerçek telefonlarda da ekran okuyucu kullanan kişilerle de henüz test yapmadık.
+      - Gerçek telefonlarda ve ekran okuyucu kullanan kişilerle henüz test yapmadık.
       - Otomatik denetimler her sorunu bulamaz.
       - Kelimelerin satır sonunda hecelerinden bölünmesi tarayıcıya göre değişir.
 

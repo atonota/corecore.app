@@ -245,7 +245,7 @@ translations:
         demo: true
         heading: Düzeylerin karşılaştırması
         intro: Her düzey bir öncekinin üzerine kurulur. İşiniz gerektirdiği anda bir üst düzeye geçebilirsiniz.
-        columns: [Olanak, Öneri ortağı, Kurulum ortağı, Teknoloji ortağı]
+        columns: [Olanak, Yönlendirme ortağı, Kurulum ortağı, Teknoloji ortağı]
         rows:
           - [Kazanç, "%10 komisyon", "%20 indirim", Anlaşmaya göre]
           - [Üç dilde satış materyali, "yes", "yes", "yes"]

@@ -347,7 +347,7 @@ translations:
         layout: pricing
         demo: true
         heading: Planlar ve fiyatlar
-        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Bütün fiyatlar euro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez."
+        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Bütün fiyatlar avro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez."
         items:
           - title: Deneme
             price: 0
@@ -387,7 +387,7 @@ translations:
           - title: Bir şey kurmam gerekir mi?
             text: Hayır. Panel tarayıcıda çalışır. Telefonda da tablette ve bilgisayarda olduğu kadar rahat kullanılır.
           - title: Platform şirketlerin verilerini nasıl ayırır?
-            text: Her şirket, kendi veritabanıyla birlikte kendine ait bir site alır. Farklı müşterilerin verileri hiçbir zaman aynı veritabanını paylaşmaz.
+            text: Her şirket, kendi veri tabanıyla birlikte kendine ait bir site alır. Farklı müşterilerin verileri hiçbir zaman aynı veri tabanını paylaşmaz.
           - title: AI benim onayım olmadan veri değiştirebilir mi?
             text: Hayır. Veri yazan her işlem bir kişinin onayını bekler. Sunucu, onayı olmayan işlemleri geri çevirir.
       - id: start

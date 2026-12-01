@@ -8,7 +8,7 @@ translations:
     title: "Support: Antworten für heute, Wege für morgen"
     summary: Wo Sie heute schon Antworten finden und welche Support-Wege wir für den Start von {{PRODUCT_NAME}} planen.
     body: |
-      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Solange es noch eine Vorschau ist, erreichen Sie uns per E-Mail. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
+      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Das Formular ist noch eine Vorschau. Bis es angeschlossen ist, erreichen Sie uns per E-Mail. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
     sections:
       - id: anfrage
         layout: form
@@ -112,7 +112,7 @@ translations:
               Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr, und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
           - title: Was kosten die Tarife?
             text: |
-              Es gibt vorläufige Preise. Die endgültige Preisliste ist noch nicht veröffentlicht. Die Tarife heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Tarifen der Plattform](product:platform#preise).
+              Die Preise sind vorläufig. Die endgültige Preisliste ist noch nicht veröffentlicht. Die Tarife heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Tarifen der Plattform](product:platform#preise).
           - title: Gibt es eine Testphase?
             text: |
               Ja. Laut Projektunterlagen dauert die Testphase 14 Tage. Danach wählen Sie einen kostenpflichtigen Tarif.
@@ -135,7 +135,7 @@ translations:
     title: "Support: answers for today, channels for tomorrow"
     summary: Where you can find answers today, and which support channels are planned for {{PRODUCT_NAME}} once the product launches.
     body: |
-      Account, billing or technology: once the product launches, our support team will help. Write to us using the form. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
+      Account, billing or technology: once the product launches, our support team will help. The form is still a preview, so please write to us by email for now. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
     sections:
       - id: anfrage
         layout: form
@@ -352,7 +352,7 @@ translations:
             text: |
               Platform verilerinin Almanya ve Finlandiya'daki Hetzner sunucularında tutulması planlanıyor. KVKK'ya göre bu, yurt dışına veri aktarımı sayılır.
 
-              Her şirketin verisi kendi veritabanında durur.
+              Her şirketin verisi kendi veri tabanında durur.
           - title: "{{PRODUCT_NAME}} açık kaynak mı?"
             text: |
               Evet. Kendi kodumuz MIT lisansıyla yayımlanır. Ürünümüzün üzerine kurulduğu yazılımların kendi lisansları vardır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.

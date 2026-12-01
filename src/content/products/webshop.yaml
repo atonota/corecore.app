@@ -137,7 +137,7 @@ translations:
           - title: Avro ile ödeme
             icon: transfer
             status: planned
-            text: Kartla ödeme ve havale planlandı. Her tutar euro üzerinden hesaplanır.
+            text: Kartla ödeme ve havale planlandı. Her tutar avro üzerinden hesaplanır.
       - id: fragen
         layout: faq
         heading: "Sık sorulan sorular"

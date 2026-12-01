@@ -124,7 +124,7 @@ translations:
           - title: Ofisler
             text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılarak çalışıyor.
           - title: Yatırım
-            text: "{{PRODUCT_NAME}} ve {{IDENTITY_NAME}} için ortak bir turda 8,5 milyon €. Tura {{INVESTOR_NAME}} öncülük etti, duyuru Kasım 2026'da yapıldı."
+            text: "{{PRODUCT_NAME}} ve {{IDENTITY_NAME}} için ortak bir turda 8,5 milyon avro. Tura {{INVESTOR_NAME}} öncülük etti, duyuru Kasım 2026'da yapıldı."
           - title: Lisans
             text: Kendi kodumuz MIT lisansıyla yayımlanıyor ve herkes okuyabiliyor.
           - title: Basın iletişimi

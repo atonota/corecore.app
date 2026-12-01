@@ -429,10 +429,10 @@ translations:
             value: Üzerinde çalışılıyor
             status: progress
             text: Panele ve API'ye yalnızca şifreli bağlantılarla ulaşılacak. Yapılandırma, test ortamlarıyla birlikte şekilleniyor.
-          - title: Her müşteriye ayrı veritabanı
+          - title: Her müşteriye ayrı veri tabanı
             value: Mimari belirlendi
             status: progress
-            text: Her şirket, kendi veritabanı olan bir şirket sitesi alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
+            text: Her şirket, kendi veri tabanı olan bir şirket sitesi alır. Press üzerinden otomatik kurulum şu anda geliştiriliyor.
           - title: Şifreli yedekler
             value: Üzerinde çalışılıyor
             status: progress
@@ -481,7 +481,7 @@ translations:
       - id: schwachstellen
         layout: links
         heading: Güvenlik açığı bildirin
-        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın özel bildirim özelliğiyle bildirin. Bildiriminizi yalnız proje ekibi görür.
+        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın özel bildirim özelliğiyle bize iletin. Bildiriminizi yalnız proje ekibi görür.
         links:
           - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildir"
             href: "{{SECURITY_REPORT_URL}}"

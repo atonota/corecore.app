@@ -59,7 +59,7 @@ translations:
       Verileri yalnız sizin belgelenmiş talimatlarınıza göre işleriz. Paneldeki ayarlarınız da talimat sayılır.
 
       ### Teknik ve idari önlemler
-      - Her müşteri için ayrı bir veritabanı
+      - Her müşteri için ayrı bir veri tabanı
       - Ayrı bir depolama alanında şifrelenmiş yedekler
       - Erişimlerin ve değişikliklerin kayda alınması
 

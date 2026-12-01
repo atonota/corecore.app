@@ -164,7 +164,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe."
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Nach dem Start beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe."
         items:
           - title: Başlangıç (Einstieg)
             price: 19
@@ -421,7 +421,7 @@ translations:
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: "**Provisional prices.** The final price list has not been published yet. Start with a free 14-day trial, with no credit card and no commitment. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same."
+        intro: "**Provisional prices.** The final price list has not been published yet. Once the product launches, you can start with a free 14-day trial, with no credit card and no commitment. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same."
         items:
           - title: Başlangıç (Starter)
             price: 19
@@ -601,7 +601,7 @@ translations:
         intro: İlk günden telefondaki ilk onaya kadar dört sakin adım var. Bu yolda kimsenin bir sunucuya elini sürmesi gerekmez.
         items:
           - title: Şirketinize ayrı bir alan açılır
-            text: Her şirketin kendi sitesi ve kendi veritabanı olur. Kayıtlarınız size ayrılan yerde durur, başka bir şirketin verisine asla karışmaz.
+            text: Her şirketin kendi sitesi ve kendi veri tabanı olur. Kayıtlarınız size ayrılan yerde durur, başka bir şirketin verisine asla karışmaz.
           - title: Ekibiniz güvenle giriş yapar
             text: Giriş, projenin kimlik ürünü olan {{IDENTITY_NAME}} üzerinden yapılır. Tek bir hesap bütün uygulamaların kapısını açar. Unutulan ikinci parola derdi de geride kalır.
           - title: Uygulamalarınızı açarsınız
@@ -622,7 +622,7 @@ translations:
           - [Önce telefon için tasarlanmış, "yes", partial, "no"]
           - [Her uygulamaya tek giriş, "yes", "no", partial]
           - [AI önerileri ancak insan onayından sonra, "yes", "no", partial]
-          - [Her şirkete ayrı veritabanı, "yes", "no", partial]
+          - [Her şirkete ayrı veri tabanı, "yes", "no", partial]
           - [Eksiksiz işlem kaydı, "yes", "no", "yes"]
           - [Açık kaynak kod, "yes", "no", "no"]
           - [Türk bordro ve izin mevzuatı, Geliştiriliyor, "no", partial]
@@ -631,7 +631,7 @@ translations:
         heading: Güvenlik ve veri koruma
         intro: Güvenliği sonradan vidalanan bir parça gibi görmüyoruz, onu temelin harcına katıyoruz. İşte beş temel kural.
         items:
-          - title: Her şirkete ayrı veritabanı
+          - title: Her şirkete ayrı veri tabanı
             icon: database
             status: progress
             text: Hiçbir tablo başka bir şirketle paylaşılmaz.
@@ -734,10 +734,10 @@ translations:
         align: split
         image: trust-hero
         heading: "Verileriniz kendi çatınızın altında kalır"
-        intro: "Her şirket, Hetzner sunucularında kendine ait bir veritabanı alır. Sunucular için Almanya ve Finlandiya'yı planlıyoruz. Hangi korumanın ne kadar ilerlediğini güven merkezinde görebilirsiniz."
+        intro: "Her şirket, Hetzner sunucularında kendine ait bir veri tabanı alır. Sunucular için Almanya ve Finlandiya'yı planlıyoruz. Hangi korumanın ne kadar ilerlediğini güven merkezinde görebilirsiniz."
         items:
           - value: "1"
-            title: "şirket başına veritabanı, kimseyle paylaşılmaz"
+            title: "şirket başına veri tabanı, kimseyle paylaşılmaz"
         links:
           - label: "Güven merkezini aç"
             to: page:trust
@@ -753,13 +753,13 @@ translations:
           - title: "{{PRODUCT_NAME}} platformunu bugün kullanabilir miyim?"
             text: Henüz değil. Temel ve ilk uygulama geliştiriliyor. Gelişmeyi herkese açık [yol haritasında]({{ROADMAP_URL}}), [geliştirici sitesinde]({{DEV_SITE_URL}}) ve [GitHub'daki kaynak kodda]({{GITHUB_ORG_URL}}) izleyebilirsiniz.
           - title: Verilerimiz nerede duruyor?
-            text: Bir barındırma şirketi olan Hetzner'in sunucularında. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor. Her şirket, kimseyle paylaşmadığı kendi veritabanını alır.
+            text: Bir barındırma şirketi olan Hetzner'in sunucularında. Sunucu konumu olarak Almanya ve Finlandiya öngörülüyor. Her şirket, kimseyle paylaşmadığı kendi veri tabanını alır.
           - title: AI bizim haberimiz olmadan bir şeyi değiştirebilir mi?
             text: Hayır. Asistan önerir ve hangi kaydın nasıl değişeceğini gösterir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler. Sunucu, onayı olmayan her işlemi geri çevirir.
           - title: Ekibim nasıl giriş yapar?
             text: Projenin Keycloak üzerine kurulan kimlik ürünü {{IDENTITY_NAME}} üzerinden. Giriş, açık bir standart olan OIDC ile çalışır. Gerekirse giriş sağlayıcısı değiştirilebilir.
           - title: "{{PRODUCT_NAME}} ne kadar tutuyor?"
-            text: Başlangıç, Büyüme ve Kurumsal adında üç plan ve ücretsiz bir deneme dönemi var. Faturalar euro üzerinden kesilir. Sitenin dili hiçbir fiyatı değiştirmez. Ayrıntıları [planlar ve fiyatlar](product:platform#preise) bölümünde bulursunuz.
+            text: Başlangıç, Büyüme ve Kurumsal adında üç plan ve ücretsiz bir deneme dönemi var. Faturalar avro üzerinden kesilir. Sitenin dili hiçbir fiyatı değiştirmez. Ayrıntıları [planlar ve fiyatlar](product:platform#preise) bölümünde bulursunuz.
       - id: ressourcen
         layout: resources
         heading: Rehberler

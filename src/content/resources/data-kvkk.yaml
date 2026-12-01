@@ -12,7 +12,7 @@ translations:
     status: "published"
     slug: "ihre-daten-und-kvkk"
     title: "Wo Ihre Daten liegen – und was das türkische KVKK dazu sagt"
-    summary: "In Deutschland und Finnland, jedes Unternehmen in seiner eigenen Datenbank: So speichert {{PRODUCT_NAME}} Ihre Daten. Was das türkische Datenschutzgesetz KVKK dazu verlangt und wie das KVKK-Programm darauf antwortet."
+    summary: "In Deutschland und Finnland, jedes Unternehmen in seiner eigenen Datenbank: So speichert {{PRODUCT_NAME}} Ihre Daten. Außerdem erfahren Sie, was das türkische Datenschutzgesetz KVKK dazu verlangt und wie das KVKK-Programm darauf antwortet."
     body: |
       KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. Wer die europäische DSGVO kennt, findet darin viele vertraute Grundsätze. {{PRODUCT_NAME}} wird nach diesem Gesetz gestaltet.
 
@@ -54,7 +54,7 @@ translations:
     status: "published"
     slug: "verileriniz-ve-kvkk"
     title: "Verilerimiz nerede duruyor ve KVKK bu konuda ne diyor?"
-    summary: "Almanya ve Finlandiya'daki sunucularda, her şirket kendi veritabanında: {{PRODUCT_NAME}} platformu verilerinizi böyle saklar. Türkiye'nin veri koruma kanunu KVKK'nın ne istediğini ve KVKK programının buna nasıl karşılık verdiğini burada okuyabilirsiniz."
+    summary: "Almanya ve Finlandiya'daki sunucularda, her şirket kendi veri tabanında: {{PRODUCT_NAME}} platformu verilerinizi böyle saklar. Türkiye'nin veri koruma kanunu KVKK'nın ne istediğini ve KVKK programının buna nasıl karşılık verdiğini burada okuyabilirsiniz."
     body: |
       KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Avrupa'daki GDPR kurallarını bilen biri, KVKK'da pek çok tanıdık ilkeyle karşılaşır. {{PRODUCT_NAME}} platformu bu kanuna göre tasarlanıyor.
 
@@ -62,7 +62,7 @@ translations:
       Platform verileri, Hetzner'in Almanya ve Finlandiya'daki sunucularında tutulur. KVKK açısından bu, yurt dışına veri aktarımı sayılır. KVKK programı da tam olarak bu aktarımı düzenler.
 
       ### Veriler birbirinden nasıl ayrılıyor?
-      Her şirketin kendi sitesi ve kendi veritabanı vardır. Verileriniz başka bir müşterinin verileriyle aynı tabloyu hiçbir zaman paylaşmaz.
+      Her şirketin kendi sitesi ve kendi veri tabanı vardır. Verileriniz başka bir müşterinin verileriyle aynı tabloyu hiçbir zaman paylaşmaz.
 
       ### Program neleri kapsıyor?
       - Her müşteriyle imzalanan bir veri işleme sözleşmesi

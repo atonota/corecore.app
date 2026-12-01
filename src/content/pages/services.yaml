@@ -215,7 +215,7 @@ translations:
             text: İlk görüşmeden canlıya geçişe kadar aynı insanlar. Hikâyenizi kimseye iki kez anlatmazsınız.
           - title: Sabit fiyat
             icon: coin
-            text: Kapsam ve fiyat, iş başlamadan euro cinsinden belirlenir. Küçük puntolu sürprizler olmaz.
+            text: Kapsam ve fiyat, iş başlamadan avro cinsinden belirlenir. Küçük puntolu sürprizler olmaz.
           - title: Denetlenmiş veri
             icon: check
             text: Her veri aktarımı sizinle birlikte örnekler üzerinden kontrol edilir.

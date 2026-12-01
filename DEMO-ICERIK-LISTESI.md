@@ -51,7 +51,7 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 - **Vom Aktenschrank zur digitalen Personalakte in fünf Schritten** kaydının tamamı örnektir. Dosya: `src/content/resources/personalakte.yaml`
 - **Webinar: Urlaubsanträge in zehn Minuten einrichten** kaydının tamamı örnektir. Dosya: `src/content/resources/webinar-urlaub.yaml`
 - **Senior Python-Backend-Entwickler (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/backend.yaml`
-- **Mid-Level Customer Success Manager Türkei (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/customer-success.yaml`
+- **Mid-Level Customer Success Manager (Türkei) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/customer-success.yaml`
 - **Mid-Level Product Designer (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/design.yaml`
 - **Junior Frontend-Entwickler (React, TypeScript) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/frontend.yaml`
 - **Mid-Level Full-Stack-Entwickler (Python, React) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/fullstack.yaml`
@@ -180,7 +180,7 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Integrationen** sayfasındaki **So entsteht eine Integration** bölümü örnektir. Dosya: `src/content/services/integration.yaml`, bölüm: `ablauf`
 - **Schulung** sayfasındaki **Formate für jede Rolle** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
 - **Senior Python-Backend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Mid-Level Customer Success Manager Türkei (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-Level Customer Success Manager (Türkei) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
 - **Mid-Level Product Designer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
 - **Junior Frontend-Entwickler (React, TypeScript) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
 - **Mid-Level Full-Stack-Entwickler (Python, React) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
@@ -243,7 +243,7 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Integrations** sayfasındaki **How an integration comes together** bölümü örnektir. Dosya: `src/content/services/integration.yaml`, bölüm: `ablauf`
 - **Training** sayfasındaki **Formats for every role** bölümü örnektir. Dosya: `src/content/services/schulung.yaml`, bölüm: `formate`
 - **Senior Python Backend Developer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Mid-level Customer Success Manager, Türkiye** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-level Customer Success Manager (Türkiye)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
 - **Mid-level Product Designer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
 - **Junior Frontend Developer (React, TypeScript)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
 - **Mid-level Full-stack Developer (Python, React)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
