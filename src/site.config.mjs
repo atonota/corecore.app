@@ -21,6 +21,13 @@ export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/');
  */
 export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_INDEXING === 'true' : false;
 
+/**
+ * IndexNow (Bing, Yandex and others): the key is public by design and served as /<key>.txt.
+ * After each deploy the workflow sends the sitemap addresses, but only while SEARCH_INDEXING is true.
+ */
+export const INDEXNOW_KEY = '5d74b98d26f7c2fae42395a81fb26d68';
+export const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
+
 /** Public addresses of the sister sites. */
 export const DEV_SITE_URL = 'https://corecore.dev/';
 export const IDENTITY_SITE_URL = 'https://idpass.dev/';
@@ -45,6 +52,14 @@ export const REQUIREMENTS_URL = `${GUIDELINE_URL}gereksinimler/`;
 export const GITHUB_PRIVACY_URL =
   'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement';
 export const WCAG_URL = 'https://www.w3.org/TR/WCAG22/';
+
+/** Vocabularies for machine-readable page data (JSON-LD and Dublin Core). */
+export const SCHEMA_ORG_CONTEXT = 'https://schema.org';
+export const DC_ELEMENTS_URL = 'http://purl.org/dc/elements/1.1/';
+export const DC_TERMS_URL = 'http://purl.org/dc/terms/';
+export const SITEMAP_IMAGE_NS = 'http://www.google.com/schemas/sitemap-image/1.1';
+export const SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+export const XHTML_NS = 'http://www.w3.org/1999/xhtml';
 
 /**
  * Company settings. The footer and the legal pages show a field only when it has a value.

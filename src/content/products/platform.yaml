@@ -15,6 +15,10 @@ translations:
 
       Listen und Formulare entstehen aus Belegdefinitionen. Eine Belegdefinition beschreibt, aus welchen Feldern ein Datensatz besteht, und das Panel baut daraus die Oberfläche. Deshalb sieht jede Anwendung gleich aus und lässt sich gleich bedienen.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "Was ist {{PRODUCT_NAME}}?"
+        intro: "{{PRODUCT_NAME}} ist eine quelloffene Plattform für Unternehmensanwendungen. Sie vereint Anwendungen wie {{FIRST_APP_NAME}} in einem Panel, das zuerst für das Smartphone gebaut wird, und ihr KI-Assistent handelt erst, wenn eine Person zugestimmt hat. {{PRODUCT_NAME}} ist noch nicht verfügbar."
       - id: funktionen
         layout: cards
         heading: Funktionen im Überblick
@@ -132,6 +136,10 @@ translations:
 
       Lists and forms are built from document definitions. A document definition describes which fields a record has, and the panel builds the screen from it. That is why every application looks and behaves the same.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "What is {{PRODUCT_NAME}}?"
+        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first, and its AI assistant acts only after a person has approved. {{PRODUCT_NAME}} is not available yet."
       - id: funktionen
         layout: cards
         heading: Capabilities at a glance
@@ -249,6 +257,10 @@ translations:
 
       Listeler ve formlar belge tanımlarından oluşur. Belge tanımı, bir kaydın hangi alanlardan oluştuğunu anlatır. Panel de ekranı bu tanıma bakarak kurar. Her uygulamanın aynı biçimde görünmesi ve aynı biçimde davranması bundandır.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "{{PRODUCT_NAME}} nedir?"
+        intro: "{{PRODUCT_NAME}}, işletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları önce telefon için tasarlanan tek bir panelde toplar. Platformdaki AI asistanı ancak bir kişi onay verdikten sonra harekete geçer. {{PRODUCT_NAME}} henüz kullanıma açık değil."
       - id: funktionen
         layout: cards
         heading: Yeteneklere kısa bir bakış

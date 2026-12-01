@@ -1,8 +1,32 @@
 import type { APIRoute } from 'astro';
 import { SITE_URL, SITE_BASE } from '../site.config.mjs';
+import { SEARCH_BOTS, TRAINING_BOTS } from '../data/crawlers.mjs';
 
-// robots.txt with the address of the generated sitemap.
+// robots.txt (RFC 9309), written for machines and people: comment lines explain each block.
 export const GET: APIRoute = () => {
-  const sitemap = new URL(`${SITE_BASE}sitemap.xml`, SITE_URL).href;
-  return new Response(`User-agent: *\nAllow: /\n\nSitemap: ${sitemap}\n`, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  const site = new URL(SITE_BASE, SITE_URL);
+  const lines = [
+    `# robots.txt for ${site.href}`,
+    '# Crawling is allowed so that search engines can read every page. For now each page also says',
+    '# "noindex, nofollow" in its HTML head (owner decision): the pages are read, not listed.',
+    '',
+    '# Search engines and AI search or answer bots: allowed.',
+    ...SEARCH_BOTS.map((bot) => `User-agent: ${bot}`),
+    'User-agent: *',
+    `Allow: ${SITE_BASE}`,
+    '',
+    '# Crawlers that collect text for model training or datasets: not allowed.',
+    '# The site text is not licensed for training AI models (see ai.txt and .well-known/tdmrep.json).',
+    ...TRAINING_BOTS.map((bot) => `User-agent: ${bot}`),
+    `Disallow: ${SITE_BASE}`,
+    '',
+    '# Yandex: the contact page parameters do not make separate pages.',
+    `Clean-param: intent&product_id&service_id&solution_id ${SITE_BASE}`,
+    '',
+    '# Lists of every published page.',
+    `Sitemap: ${new URL('sitemap.xml', site).href}`,
+    `Sitemap: ${new URL('sitemap.txt', site).href}`,
+    '',
+  ];
+  return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };

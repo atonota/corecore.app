@@ -159,3 +159,16 @@ Siteyi arama motorlarına açmak için şu adımları izleyin:
 3. Değişikliği ana dala gönderin. Yayın iş akışı siteyi yeniden yayımlar.
 
 Bundan sonra sayfalardaki not kalkar. Teşekkür sayfası, 404 sayfası ve kök adres listelenmemeye devam eder.
+
+Ayar `true` olunca yayın iş akışı bir adım daha çalıştırır. Bu adım sitenin adreslerini IndexNow hizmetine bildirir. IndexNow, Bing ve Yandex gibi arama motorlarına değişen sayfaları haber verir. Ayar `false` iken bu adım hiçbir şey göndermez.
+
+### Paylaşım ve arama bilgileri
+
+Her sayfa arama motorları ve sosyal ağlar için ek bilgi taşır. Bu bilgiyi site kendisi üretir. Sizin bir şey yazmanız gerekmez.
+
+- Sayfa bir sosyal ağda paylaşılınca bir görsel görünür. Görsel, sayfanın kendi fotoğrafıdır. Fotoğrafı olmayan sayfalarda marka işareti görünür.
+- Sayfanın başlığı, açıklaması ve tarihi kayıt dosyasından gelir. Tarihler Git geçmişinden okunur.
+- `llms.txt` ve `llms-full.txt` dosyaları yapay zekâ araçları içindir. Bu dosyalar bütün sayfaları listeler.
+- Uygulama simgeleri `public/icons` klasöründedir. Marka renkleri değişirse `npm run icons` komutunu çalıştırın. Renkler `src/data/brand-colors.mjs` dosyasındadır.
+
+Müşteri sözleri için puan ya da yıldız bilgisi üretilmez. Bu sözler bugün örnek içeriktir.

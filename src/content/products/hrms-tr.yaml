@@ -13,6 +13,10 @@ translations:
     body: |
       {{FIRST_APP_NAME}} bündelt Mitarbeitende, Urlaub und Lohn an einem Ort und folgt dabei den türkischen Regeln. Die Anwendung baut auf Frappe HRMS auf, einer offenen Personalsoftware, und steht unter der Lizenz GPL-3.0.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "Was ist {{FIRST_APP_NAME}}?"
+        intro: "{{FIRST_APP_NAME}} ist die Personalanwendung von {{PRODUCT_NAME}} für Unternehmen in der Türkei. Sie baut auf Frappe HRMS auf und beginnt mit Urlaubsanträgen, über die eine Person entscheidet. Die Anwendung ist in Entwicklung."
       - id: urlaub
         layout: steps
         heading: "Der erste Baustein: Urlaubsanträge"
@@ -53,6 +57,10 @@ translations:
     body: |
       {{FIRST_APP_NAME}} brings employees, leave and payroll together in one place, and it follows Turkish rules. It is built on Frappe HRMS, an open-source HR application, and is released under the GPL-3.0 licence.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "What is {{FIRST_APP_NAME}}?"
+        intro: "{{FIRST_APP_NAME}} is the {{PRODUCT_NAME}} HR application for companies in Türkiye. It is built on Frappe HRMS and starts with leave requests that a person approves. The application is in development."
       - id: urlaub
         layout: steps
         heading: "The first part: leave requests"
@@ -93,6 +101,10 @@ translations:
     body: |
       {{FIRST_APP_NAME}} uygulaması çalışanları, izinleri ve bordroyu tek bir çatı altında toplar ve Türkiye'deki kurallara göre çalışır. Açık kaynaklı bir insan kaynakları uygulaması olan Frappe HRMS üzerine kuruluyor. Uygulama, GPL-3.0 lisansı altında açık kaynaktır.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "{{FIRST_APP_NAME}} nedir?"
+        intro: "{{FIRST_APP_NAME}}, Türkiye'deki şirketler için geliştirilen bir insan kaynakları uygulamasıdır ve {{PRODUCT_NAME}} platformu üzerinde çalışır. Frappe HRMS üzerine kurulur ve işe, bir kişinin karar verdiği izin talepleriyle başlar. Uygulama geliştiriliyor."
       - id: urlaub
         layout: steps
         heading: "İlk parça: izin talepleri"

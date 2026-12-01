@@ -4,6 +4,7 @@ import { readdirSync, statSync, copyFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_URL, SITE_BASE } from './src/site.config.mjs';
+import machineFiles from './src/integrations/machine-files.ts';
 
 /**
  * GitHub Pages may answer /de with de.html or redirect to /de/ when a de/ folder also exists.
@@ -50,7 +51,7 @@ export default defineConfig({
   build: { format: 'file' },
   outDir: process.env.PSEUDO_LOCALE === '1' ? './dist-pseudo' : './dist',
   devToolbar: { enabled: false },
-  integrations: [folderIndexCopies()],
+  integrations: [folderIndexCopies(), machineFiles()],
   // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).
   vite: {
     build: {

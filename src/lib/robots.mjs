@@ -6,5 +6,6 @@
 export function robotsContent({ indexing, noindex = false }) {
   if (!indexing) return 'noindex, nofollow';
   if (noindex) return 'noindex';
-  return null;
+  // Once indexing is on, large image previews are allowed (search results and AI overviews may show photos).
+  return 'max-image-preview:large';
 }

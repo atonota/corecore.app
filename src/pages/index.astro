@@ -24,6 +24,7 @@ const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex: true });
     <title>{t(DEFAULT_LOCALE, 'redirect.title')}</title>
     <meta name="robots" content={robots} />
     <meta name="googlebot" content={robots} />
+    <meta name="tdm-reservation" content="1" />
     <link rel="canonical" href={absolute(home)} />
     <meta http-equiv="refresh" content={`0; url=${target}`} />
   </head>

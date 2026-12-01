@@ -6,6 +6,7 @@ import { PAGES } from './helpers';
 import { tags } from './html';
 import { SITE_URL, SITE_BASE, SEARCH_INDEXING } from '../src/site.config.mjs';
 import { robotsContent } from '../src/lib/robots.mjs';
+import { SEARCH_BOTS, TRAINING_BOTS } from '../src/data/crawlers.mjs';
 
 // Publishing at the domain root with search engines kept out (owner's decisions, 1 December 2026):
 // one switch, SEARCH_INDEXING in src/site.config.mjs. The site build has it off; the test-only
@@ -44,7 +45,7 @@ test('robots content: the switch wins over the page setting', () => {
   expect(robotsContent({ indexing: false })).toBe('noindex, nofollow');
   expect(robotsContent({ indexing: false, noindex: true })).toBe('noindex, nofollow');
   expect(robotsContent({ indexing: true, noindex: true })).toBe('noindex');
-  expect(robotsContent({ indexing: true })).toBeNull();
+  expect(robotsContent({ indexing: true })).toBe('max-image-preview:large');
 });
 
 test('switch off (site build): every built page says noindex, nofollow to robots and googlebot', () => {
@@ -60,12 +61,12 @@ test('switch off (site build): every built page says noindex, nofollow to robots
   expect(bad).toEqual([]);
 });
 
-test('switch on (long-text build): normal pages carry no robots meta, system pages only noindex', () => {
+test('switch on (long-text build): normal pages allow large image previews, system pages say noindex', () => {
   const bad: string[] = [];
   for (const file of htmlFiles('dist-pseudo')) {
     const rel = file.slice('dist-pseudo/'.length);
     const html = readFileSync(file, 'utf8');
-    const expected = systemFiles.has(rel) ? ['noindex'] : [];
+    const expected = systemFiles.has(rel) ? ['noindex'] : ['max-image-preview:large'];
     for (const name of ['robots', 'googlebot']) {
       const values = metas(html, name);
       if (JSON.stringify(values) !== JSON.stringify(expected)) bad.push(`${rel}: ${name} ${JSON.stringify(values)}`);
@@ -74,12 +75,27 @@ test('switch on (long-text build): normal pages carry no robots meta, system pag
   expect(bad).toEqual([]);
 });
 
-test('robots.txt allows crawling in both states and names the sitemap at the domain root', () => {
+test('robots.txt: search and answer bots may crawl in both states, training bots may not; strict syntax', () => {
   for (const dir of ['dist', 'dist-pseudo']) {
     const robots = readFileSync(join(dir, 'robots.txt'), 'utf8');
-    expect(robots, dir).toMatch(/^User-agent: \*\nAllow: \/\n/);
+    // Every line is a comment, empty, or a known record with a value.
+    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|Allow|Disallow|Sitemap|Clean-param): \S.*)$/);
+    // Groups: consecutive User-agent lines followed by their rules.
+    const groups: { agents: string[]; rules: string[] }[] = [];
+    let current: { agents: string[]; rules: string[] } | null = null;
+    for (const line of robots.split('\n')) {
+      const [field, value] = line.split(/:\s*/, 2);
+      if (field === 'User-agent') {
+        if (!current || current.rules.length) groups.push((current = { agents: [], rules: [] }));
+        current.agents.push(value);
+      } else if (field === 'Allow' || field === 'Disallow') current?.rules.push(`${field} ${value}`);
+    }
+    const rulesFor = (bot: string) => groups.find((g) => g.agents.includes(bot))?.rules;
+    for (const bot of [...SEARCH_BOTS, '*']) expect(rulesFor(bot), `${dir} ${bot}`).toEqual([`Allow ${SITE_BASE}`]);
+    for (const bot of TRAINING_BOTS) expect(rulesFor(bot), `${dir} ${bot}`).toEqual([`Disallow ${SITE_BASE}`]);
+    expect(robots, dir).toContain(`Clean-param: intent&product_id&service_id&solution_id ${SITE_BASE}`);
     expect(robots, dir).toContain(`Sitemap: ${new URL(`${SITE_BASE}sitemap.xml`, SITE_URL).href}`);
-    expect(robots, dir).not.toMatch(/Disallow: \/\s/);
+    expect(robots, dir).toContain(`Sitemap: ${new URL(`${SITE_BASE}sitemap.txt`, SITE_URL).href}`);
   }
 });
 

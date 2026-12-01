@@ -13,6 +13,10 @@ translations:
     body: |
       Der Webshop ist eine Anwendung für den Verkauf im Internet, das Schaufenster Ihres Unternehmens zur Straße hin. Wie das CRM ist er für Phase P5 geplant und wird als eigene Anwendung aktiviert.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "Was ist der Webshop von {{PRODUCT_NAME}}?"
+        intro: "Der Webshop ist eine geplante Anwendung von {{PRODUCT_NAME}} für den Verkauf im Internet, mit Katalog, Warenkorb und Bestellungen. Er soll im selben Panel laufen wie alle anderen Anwendungen. Die Arbeit daran gehört zu Phase P5."
       - id: funktionen
         layout: cards
         demo: true
@@ -38,6 +42,10 @@ translations:
     body: |
       The webshop is an application for selling online, your company's shop window facing the street. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "What is the {{PRODUCT_NAME}} Webshop?"
+        intro: "The Webshop is a planned {{PRODUCT_NAME}} application for selling online, with a catalogue, a basket and orders. It is to run in the same panel as every other application. Work on it belongs to phase P5."
       - id: funktionen
         layout: cards
         demo: true
@@ -63,6 +71,10 @@ translations:
     body: |
       Webshop, internetten satış yapmanızı sağlayan bir uygulamadır. Onu şirketinizin sokağa bakan vitrini gibi düşünebilirsiniz. CRM gibi o da P5 aşaması için planlandı ve ayrı bir uygulama olarak açılacak.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "Webshop nedir?"
+        intro: "Webshop, katalog, sepet ve siparişlerle internetten satış için planlanan bir uygulamadır ve {{PRODUCT_NAME}} platformu üzerinde çalışacak. Diğer bütün uygulamalarla aynı panelde açılacak. Bu iş P5 aşamasında yer alıyor."
       - id: funktionen
         layout: cards
         demo: true

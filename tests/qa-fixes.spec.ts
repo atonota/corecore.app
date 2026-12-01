@@ -163,13 +163,15 @@ test('8. the built site has no hidden files (Pages upload would drop them)', () 
   const hidden: string[] = [];
   const walk = (dir: string) => {
     for (const name of readdirSync(dir)) {
-      if (name.startsWith('.')) hidden.push(join(dir, name));
+      // .well-known (security.txt, tdmrep.json) is the one intended hidden folder; the upload keeps it.
+      if (name.startsWith('.') && join(dir, name) !== join('dist', '.well-known')) hidden.push(join(dir, name));
       const full = join(dir, name);
       if (statSync(full).isDirectory()) walk(full);
     }
   };
   walk('dist');
   expect(hidden).toEqual([]);
+  expect(readFileSync('.github/workflows/deploy.yml', 'utf8')).toContain('include-hidden-files: true');
 });
 
 test('9 and 10. shared status labels and demo name suffix', () => {

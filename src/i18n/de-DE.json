@@ -160,5 +160,12 @@
   "count.news_item.one": "{count} Meldung",
   "count.news_item.other": "{count} Meldungen",
   "count.job.one": "{count} offene Stelle",
-  "count.job.other": "{count} offene Stellen"
+  "count.job.other": "{count} offene Stellen",
+  "meta.og_default_alt": "Markenzeichen von {product}: zwei ineinanderliegende abgerundete Quadrate",
+  "meta.subject": "Unternehmenssoftware, Personalwesen, Urlaubsverwaltung, KI mit Freigabe, Datenschutz, Open Source",
+  "meta.rights": "© {year} {company}. Quellcode der Website unter der MIT-Lizenz. Die Texte dürfen nicht zum Training von KI-Modellen verwendet werden.",
+  "meta.manifest_description": "Alle Anwendungen Ihres Unternehmens in einem Panel.",
+  "detail.published": "Veröffentlicht am {date}",
+  "detail.modified": "Aktualisiert am {date}",
+  "detail.author": "Von der {product}-Redaktion"
 }

@@ -13,6 +13,10 @@ translations:
     body: |
       CRM steht für Kundenbeziehungsmanagement – das Gedächtnis eines Unternehmens für jedes Gespräch, jedes Angebot und jede offene Chance. Die Anwendung ist für Phase P5 geplant. Diese Phase beginnt, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "Was ist das CRM von {{PRODUCT_NAME}}?"
+        intro: "Das CRM ist eine geplante Anwendung von {{PRODUCT_NAME}} für Kunden, Kontakte und Verkaufschancen. Es soll im selben Panel laufen wie alle anderen Anwendungen. Die Arbeit daran gehört zu Phase P5."
       - id: funktionen
         layout: cards
         demo: true
@@ -38,6 +42,10 @@ translations:
     body: |
       CRM stands for customer relationship management – a company's memory for every conversation, every quote and every open opportunity. The application is planned for phase P5. That phase begins once the first application and the commercial layer are finished.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "What is the {{PRODUCT_NAME}} CRM?"
+        intro: "The CRM is a planned {{PRODUCT_NAME}} application for customers, contacts and sales opportunities. It is to run in the same panel as every other application. Work on it belongs to phase P5."
       - id: funktionen
         layout: cards
         demo: true
@@ -63,6 +71,10 @@ translations:
     body: |
       CRM, müşteri ilişkileri yönetimi demektir. Bir şirketin her görüşmeyi, her teklifi ve açıkta bekleyen her fırsatı hatırlayan belleğidir. Uygulama P5 aşaması için planlandı. Bu aşama, ilk uygulama ve ticari katman tamamlandığında başlar.
     sections:
+      - id: "was-ist"
+        layout: "prose"
+        heading: "CRM nedir?"
+        intro: "CRM, müşteriler, kişiler ve satış fırsatları için planlanan bir uygulamadır ve {{PRODUCT_NAME}} platformu üzerinde çalışacak. Diğer bütün uygulamalarla aynı panelde açılacak. Bu iş P5 aşamasında yer alıyor."
       - id: funktionen
         layout: cards
         demo: true

@@ -12,6 +12,7 @@ import { formatDate } from '../i18n/format.mjs';
 import { getModel, href, resolver, type Route } from '../lib/site';
 import { fill, plain, renderRich } from '../lib/text.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
+import { routeDates, isArticle } from '../lib/seo';
 
 export async function getStaticPaths() {
   const model = await getModel();
@@ -95,6 +96,10 @@ const LAYOUT_OF: Record<string, string> = {
 };
 const firstListIndex = listingType ? sections.findIndex((s) => s.layout === LAYOUT_OF[listingType]) : -1;
 
+// Articles (resources, news, customer stories) show when they were published and changed, and who wrote them.
+const byline = isArticle(route) ? routeDates(route) : null;
+const timeHtml = (iso: string) => `<time datetime="${iso}">${formatDate(locale, iso)}</time>`;
+
 let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
 ---
@@ -149,10 +154,17 @@ const nextTint = () => tintIndex++ % 2 === 1;
               <div class="lead-block">
                 <p class="lead">{fill(tr.summary)}</p>
                 {listingType && tr.body && <div class="lead-rich" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />}
-                {(record.stage || record.date || tr.location) && (
+                {byline && (
+                  <p class="notice-row byline">
+                    <span set:html={t(locale, 'detail.published', { date: timeHtml(byline.published) })} />
+                    {byline.modified !== byline.published && <span set:html={t(locale, 'detail.modified', { date: timeHtml(byline.modified) })} />}
+                    <span>{t(locale, 'detail.author', { product: PRODUCT_NAME })}</span>
+                  </p>
+                )}
+                {(record.stage || (record.date && !byline) || tr.location) && (
                   <p class="notice-row">
                     {record.stage && <Status kind={record.stage} locale={locale} />}
-                    {record.date && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
+                    {record.date && !byline && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
                     {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
                   </p>
                 )}

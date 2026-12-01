@@ -76,6 +76,22 @@ Fotoğrafların ilk görünüm ölçümü şöyledir:
 
 Sayfanın tamamı kaydırılınca en çok 374 KB fotoğraf indi. Bu ölçüm 390 piksel ve 3 kat yoğunlukta ürün sayfasında yapıldı.
 
+## Arama, paylaşım ve makine dosyaları
+
+Her sayfa arama motorları ve sosyal ağlar için bilgi taşır. Bu bilgiler Open Graph, X kartı, schema.org JSON-LD ve Dublin Core etiketleridir. Değerler sayfanın kendi kaydından gelir.
+
+Derleme sitenin köküne şu dosyaları da yazar:
+
+- `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı derleme sonundaki bir denetim yazar. Denetim `src/integrations/machine-files.ts` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
+- `robots.txt` arama botlarına izin verir. Model eğitimi için veri toplayan botlara izin vermez.
+- `ai.txt` ve `.well-known/tdmrep.json` site metinlerinin model eğitiminde kullanılamayacağını söyler.
+- `llms.txt` ve `llms-full.txt` yapay zekâ araçları içindir.
+- `humans.txt` ekibi, kullanılan araçları ve fotoğraf kaynaklarını anlatır.
+- `.well-known/security.txt` güvenlik açığı bildirme yolunu gösterir.
+- IndexNow anahtar dosyası da köktedir. Yayın iş akışı adresleri IndexNow hizmetine yalnız arama ayarı açıkken bildirir.
+
+Sayfa tarihleri Git geçmişinden okunur. Bu yüzden iş akışı depoyu bütün geçmişiyle indirir.
+
 ## Örnek içerik listesi
 
 `npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar. Liste sahibin düzenleme listesidir. Liste yayını durdurmaz.
@@ -93,3 +109,5 @@ Sayfanın tamamı kaydırılınca en çok 374 KB fotoğraf indi. Bu ölçüm 390
 Sitenin kodu MIT lisansıyla açıktır. Ayrıntılar `LICENSE` dosyasındadır.
 
 Yazı tipleri SIL Open Font License 1.1 lisanslıdır. Outfit ve JetBrains Mono kullanılır.
+
+MIT lisansı yalnız sitenin kodunu kapsar. Site metinleri yapay zekâ modellerinin eğitiminde kullanılamaz.

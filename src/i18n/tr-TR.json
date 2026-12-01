@@ -160,5 +160,12 @@
   "count.news_item.one": "{count} haber",
   "count.news_item.other": "{count} haber",
   "count.job.one": "{count} açık pozisyon",
-  "count.job.other": "{count} açık pozisyon"
+  "count.job.other": "{count} açık pozisyon",
+  "meta.og_default_alt": "{product} işareti: iç içe iki yuvarlak köşeli kare",
+  "meta.subject": "İşletme yazılımı, insan kaynakları, izin yönetimi, onaylı AI, veri koruma, açık kaynak",
+  "meta.rights": "© {year} {company}. Sitenin kaynak kodu MIT lisanslıdır. Site metinleri yapay zekâ modellerinin eğitiminde kullanılamaz.",
+  "meta.manifest_description": "Şirketinizin bütün uygulamaları tek panelde.",
+  "detail.published": "{date} tarihinde yayımlandı",
+  "detail.modified": "{date} tarihinde güncellendi",
+  "detail.author": "{product} ekibi hazırladı"
 }

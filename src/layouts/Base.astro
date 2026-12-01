@@ -8,10 +8,12 @@ import Footer from '../components/Footer.astro';
 import MinimalChrome from '../components/MinimalChrome.astro';
 import { t } from '../i18n/index.mjs';
 import { absolute, type Route } from '../lib/site';
-import { SITE_BASE, SEARCH_INDEXING } from '../site.config.mjs';
+import { SITE_BASE, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
-import { PRODUCT_NAME } from '../site.config.mjs';
 import { DEFAULT_LOCALE } from '../data/registry.mjs';
+import { BRAND_COLORS } from '../data/brand-colors.mjs';
+import { socialImage, structuredData, routeDates, companyName, jsonForHtml, BUILD_DATE } from '../lib/seo';
+import { plain } from '../lib/text.mjs';
 
 interface Props {
   locale: string;
@@ -36,6 +38,15 @@ const published = alternates.filter((a) => a.route);
 const xDefault = alternates.find((a) => a.locale === DEFAULT_LOCALE)?.route ?? null;
 const ogLocale = locale.replace('-', '_');
 const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex });
+// Social and machine-readable data from the same record as the visible page.
+const image = await socialImage(route, locale);
+const ogType = route && ['resource', 'news_item', 'customer_story'].includes(route.type) ? 'article' : 'website';
+const pageName = route ? (route.type === 'page' ? t(locale, `page.${route.id}`) : plain(route.tr.title)) : title;
+const jsonLd = route && !noindex ? await structuredData(route, title, description, image) : null;
+const dates = route ? routeDates(route) : null;
+const year = new Date().getUTCFullYear();
+const company = companyName();
+const alternateLocales = published.filter((a) => a.locale !== locale).map((a) => a.locale.replace('-', '_'));
 ---
 
 <!doctype html>
@@ -51,13 +62,46 @@ const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex });
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
     {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}
     <meta name="color-scheme" content="light dark" />
-    <meta property="og:type" content="website" />
+    <meta name="theme-color" content={BRAND_COLORS.light.bg} media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content={BRAND_COLORS.dark.bg} media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:locale" content={ogLocale} />
+    {alternateLocales.map((l) => <meta property="og:locale:alternate" content={l} />)}
     <meta property="og:site_name" content={PRODUCT_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     {canonical && !noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={image.url} />
+    <meta property="og:image:type" content={image.type} />
+    <meta property="og:image:width" content={String(image.width)} />
+    <meta property="og:image:height" content={String(image.height)} />
+    <meta property="og:image:alt" content={image.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image.url} />
+    <meta name="twitter:image:alt" content={image.alt} />
+    <link rel="schema.DC" href={DC_ELEMENTS_URL} />
+    <link rel="schema.DCTERMS" href={DC_TERMS_URL} />
+    <meta name="DC.title" content={pageName} />
+    <meta name="DC.description" content={description} />
+    <meta name="DC.creator" content={company} />
+    <meta name="DC.publisher" content={company} />
+    <meta name="DC.subject" content={t(locale, 'meta.subject')} />
+    <meta name="DC.date" content={dates?.published ?? BUILD_DATE} />
+    <meta name="DC.type" content="Text" />
+    <meta name="DC.format" content="text/html" />
+    {canonical && <meta name="DC.identifier" content={canonical} />}
+    <meta name="DC.language" content={locale} />
+    <meta name="DC.rights" content={t(locale, 'meta.rights', { year, company })} />
+    {dates && <meta name="DCTERMS.modified" content={dates.modified} />}
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={`${base}icons/icon-32.png`} sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
+    <link rel="author" href={`${base}humans.txt`} />
+    <meta name="tdm-reservation" content="1" />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForHtml(jsonLd)} />}
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>
       // Runs before first paint: marks JS support, restores the saved theme and keeps the

@@ -160,5 +160,12 @@
   "count.news_item.one": "{count} news item",
   "count.news_item.other": "{count} news items",
   "count.job.one": "{count} open role",
-  "count.job.other": "{count} open roles"
+  "count.job.other": "{count} open roles",
+  "meta.og_default_alt": "The {product} mark: two nested rounded squares",
+  "meta.subject": "Business software, human resources, leave management, AI with approval, data protection, open source",
+  "meta.rights": "© {year} {company}. Website source code under the MIT licence. The site text may not be used to train AI models.",
+  "meta.manifest_description": "All your company apps in one panel.",
+  "detail.published": "Published {date}",
+  "detail.modified": "Updated {date}",
+  "detail.author": "By the {product} editorial team"
 }
