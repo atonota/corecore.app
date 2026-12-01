@@ -36,6 +36,42 @@ Testler Playwright ile çalışır. Chromium ve WebKit tarayıcıları kullanıl
 
 Testler 4341 ve 4342 numaralı bağlantı noktalarını kullanır. Bu noktalar doluysa `PW_PORT` ile başka numara verin.
 
+## Fotoğraflar
+
+Fotoğraflar `src/assets/images` klasöründedir. Her fotoğrafın bilgisi `src/data/images.yaml` dosyasındadır. Fotoğrafların kaynağı ve lisansı `GORSEL-KAYNAKLARI.md` dosyasındadır. Bu dosyayı `npm run images:credits` komutu üretir.
+
+Derleme her fotoğrafı birkaç genişlikte hazırlar. Biçimler AVIF ve WebP'dir. Eski tarayıcılar JPEG alır. Sayfanın üst fotoğrafı hemen yüklenir. Diğer fotoğraflar kaydırınca yüklenir. Fotoğraflar yalnız bu siteden gelir.
+
+## Ağ bütçesi
+
+Testler ilk görünümde inen dosyaları ölçer. Ölçüm temiz bir tarayıcıyla yapılır. HTML, CSS ve JavaScript gzip ile sıkıştırılmış boyutla ölçülür. Yazı tipleri ve fotoğraflar aktarılan boyutla ölçülür.
+
+Bütçe şöyledir:
+
+- JavaScript en çok 10 KB olabilir.
+- CSS en çok 30 KB olabilir.
+- Yazı tipleri en çok 90 KB olabilir.
+- HTML en çok 40 KB olabilir.
+- İlk görünümdeki fotoğraflar 390 piksel genişlikte en çok 200 KB olabilir.
+- İlk görünümdeki fotoğraflar 1366 piksel genişlikte en çok 400 KB olabilir.
+- Tek bir fotoğraf dosyası en çok 250 KB olabilir.
+
+Fotoğraf bütçesi gerçek cihaz yoğunluğuyla da ölçülür. Telefon için 3 kat, dizüstü bilgisayar için 2 kat yoğunluk kullanılır.
+
+Son ölçüm 1 Aralık 2026 Salı günü Chromium ile yapıldı. Sonuçlar şöyledir:
+
+- Ana sayfa `/de`: HTML 11,8 KB, CSS 6,2 KB, JavaScript 1,2 KB, yazı tipi 47,1 KB.
+- Ürünler `/de/produkte`: HTML 5,8 KB, CSS 6,2 KB, JavaScript 1,2 KB, yazı tipi 32,3 KB.
+- Güven merkezi `/de/trust-center`: HTML 8,3 KB, CSS 6,2 KB, JavaScript 1,2 KB, yazı tipi 47,1 KB.
+
+Fotoğrafların ilk görünüm ölçümü şöyledir:
+
+- 390 piksel ve 3 kat yoğunlukta en çok 126 KB indi. Bu sayfa bir müşteri hikâyesidir.
+- 1366 piksel ve 2 kat yoğunlukta en çok 95 KB indi.
+- En büyük fotoğraf dosyası 48,6 KB oldu.
+
+Sayfanın tamamı kaydırılınca en çok 374 KB fotoğraf indi. Bu ölçüm 390 piksel ve 3 kat yoğunlukta ürün sayfasında yapıldı.
+
 ## Yayın öncesi kontrol
 
 - `npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar.

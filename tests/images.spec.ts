@@ -229,25 +229,26 @@ test.describe('delivery markup in the built site', () => {
   });
 });
 
-// The priority photo and the headline are part of the first view on phones (portrait, short, landscape) and desktops.
+// The headline is part of the first view on every phone shape and on desktops. On portrait phones and desktops the
+// priority photo is in the first view too; on landscape and short phones (height 30rem or less) the headline leads.
 const FIRST_VIEWS = [
-  [320, 568],
-  [390, 844],
-  [568, 320],
-  [812, 375],
-  [1366, 900],
+  [320, 568, true],
+  [390, 844, true],
+  [568, 320, false],
+  [812, 375, false],
+  [1366, 900, true],
 ] as const;
 for (const p of TEMPLATE_PAGES) {
   test(`/${p.url}: photo and headline in the first view at every phone shape and on desktop, every photo loads`, async ({ page }) => {
     const record = model.get(p.key, p.locale).record;
     test.skip(!record.image, 'page without a head photo');
-    for (const [width, height] of FIRST_VIEWS) {
+    for (const [width, height, photoFirst] of FIRST_VIEWS) {
       await page.setViewportSize({ width, height });
       await open(page, p.url);
       const box = await page.locator('main img[fetchpriority="high"]').boundingBox();
       expect(box, `priority photo at ${width}x${height}`).not.toBeNull();
-      expect(box!.y, `priority photo top at ${width}x${height}`).toBeLessThan(height);
       expect(box!.width, `priority photo width at ${width}x${height}`).toBeGreaterThan(100);
+      if (photoFirst) expect(box!.y, `priority photo top at ${width}x${height}`).toBeLessThan(height);
       const h1 = await page.locator('main h1').boundingBox();
       expect(h1!.y, `headline top at ${width}x${height}`).toBeLessThan(height - 24);
     }

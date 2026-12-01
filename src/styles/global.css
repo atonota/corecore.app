@@ -831,6 +831,14 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   }
 }
 
+/* Landscape and short phones: the headline comes first, the photo follows it. */
+@media (max-width: 59.99rem) and (max-height: 30rem) {
+  .hero-media,
+  .page-head-media {
+    order: 0;
+  }
+}
+
 @media (min-width: 60rem) {
   .hero-media {
     order: 0;
@@ -1676,27 +1684,37 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 }
 
 .person.person--photo {
-  display: grid;
-  grid-template-columns: var(--person-photo) minmax(0, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--sp-4);
+  gap: var(--sp-3) var(--sp-4);
 }
 
+/* Phones: a small square photo beside the name; the name moves below it when there is no room (large text). */
 .person-photo {
+  flex: 0 0 var(--person-photo);
   aspect-ratio: 1;
   border-radius: var(--photo-radius);
 }
 
+.person--photo .person-text {
+  flex: 1 1 10rem;
+}
+
 @media (min-width: 40rem) {
   .person.person--photo {
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-    align-content: start;
-    gap: var(--sp-3);
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .person-photo {
+    flex: none;
+    inline-size: 100%;
     aspect-ratio: var(--ratio-portrait);
+  }
+
+  .person--photo .person-text {
+    flex: none;
   }
 }
 
