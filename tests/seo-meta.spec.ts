@@ -42,10 +42,11 @@ test('basic meta: unique title and description, theme colours, icons and manifes
     const page = html(p.url);
     const title = decode(page.match(/<title>([^<]+)<\/title>/)![1]);
     const description = one(page, 'name', 'description');
-    expect(titles.get(title), `duplicate title ${title}`).toBeUndefined();
-    expect(descriptions.get(description), `duplicate description on ${p.url}`).toBeUndefined();
-    titles.set(title, p.url);
-    descriptions.set(description, p.url);
+    // Unique within each language; the same word may name a page in two languages ("Sitemap").
+    expect(titles.get(`${p.locale} ${title}`), `duplicate title ${title}`).toBeUndefined();
+    expect(descriptions.get(`${p.locale} ${description}`), `duplicate description on ${p.url}`).toBeUndefined();
+    titles.set(`${p.locale} ${title}`, p.url);
+    descriptions.set(`${p.locale} ${description}`, p.url);
     expect(description.length, p.url).toBeGreaterThan(50);
     expect(meta(page, 'name', 'theme-color'), p.url).toEqual([BRAND_COLORS.light.bg, BRAND_COLORS.dark.bg]);
     const links = tags(page, 'link');
