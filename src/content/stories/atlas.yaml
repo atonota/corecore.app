@@ -16,17 +16,17 @@ translations:
     status: "published"
     slug: "atlas-oelcuem"
     title: "Atlas Ölçüm: Schichtplanung ohne Engpässe"
-    summary: "Ein Hersteller von Messgeräten plant Urlaub und Schichten in zwei Werken gemeinsam."
+    summary: "Zwei Werke, zwei Schichtpläne und Engpässe, die erst am Vorabend auffielen: wie ein Hersteller von Messgeräten Urlaub und Schichten heute gemeinsam plant."
     body: |
       ### Ausgangslage
-      Zwei Werke planten Schichten getrennt. Engpässe fielen oft erst am Vortag auf.
+      Zwei Werke planten ihre Schichten getrennt, jedes in seiner eigenen Tabelle. Engpässe fielen oft erst am Vorabend auf.
 
       ### Vorgehen
-      Nach einer Schulung für 40 Schichtleitungen arbeiten beide Werke im selben Panel.
+      Nach einer Schulung für 40 Schichtleitungen arbeiten beide Werke im selben Panel und sehen dieselben Lücken zur selben Zeit.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Ergebnisse"
+        heading: "Was sich verändert hat"
         items:
           - value: "-45 %"
             title: "kurzfristige Schichtwechsel"
@@ -36,9 +36,9 @@ translations:
             title: "geschulte Schichtleitungen"
       - id: "stimme"
         layout: "quotes"
-        heading: "Stimme des Kunden"
+        heading: "Aus erster Hand"
         items:
-          - text: "Wir sehen Engpässe jetzt eine Woche früher."
+          - text: "Früher haben wir Lücken am Vorabend mit Telefonketten gestopft. Heute sehen wir Engpässe eine Woche früher und können in Ruhe planen."
             title: "K. Yıldız"
             image: portrait-yildiz
             role: "Werksleiter, Atlas Ölçüm A.Ş."
@@ -46,17 +46,17 @@ translations:
     status: "published"
     slug: "atlas-olcum"
     title: "Atlas Ölçüm: shift planning without bottlenecks"
-    summary: "A maker of measuring instruments plans leave and shifts across two plants together."
+    summary: "Two plants, two shift plans and bottlenecks that surfaced only the evening before: how a maker of measuring instruments now plans leave and shifts together."
     body: |
       ### Starting point
-      Two plants planned shifts separately. Bottlenecks often appeared only the day before.
+      Two plants planned their shifts separately, each in its own spreadsheet. Bottlenecks often surfaced only the evening before.
 
       ### Approach
-      After training 40 shift leads, both plants work in the same panel.
+      After training for 40 shift leads, both plants now work in the same panel and see the same gaps at the same time.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Results"
+        heading: "What changed"
         items:
           - value: "-45%"
             title: "short-notice shift changes"
@@ -66,9 +66,9 @@ translations:
             title: "trained shift leads"
       - id: "stimme"
         layout: "quotes"
-        heading: "Customer voice"
+        heading: "In their own words"
         items:
-          - text: "We now see bottlenecks a week earlier."
+          - text: "We used to plug gaps the evening before with a frantic ring-round. Now we spot bottlenecks a week earlier and can plan calmly."
             title: "K. Yıldız"
             image: portrait-yildiz
             role: "Plant Manager, Atlas Ölçüm A.Ş."

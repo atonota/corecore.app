@@ -13,17 +13,17 @@ translations:
   de-DE:
     status: "published"
     slug: "sicherheitspruefung-abgeschlossen"
-    title: "Sicherheitsprüfung abgeschlossen"
-    summary: "Ein unabhängiges Team hat die Plattform geprüft."
+    title: "Unabhängige Sicherheitsprüfung abgeschlossen"
+    summary: "Drei Wochen lang hat ein unabhängiges Prüfteam versucht, Anmeldung, Berechtigungen und Protokolle der Plattform zu überlisten. Das Ergebnis: Alle kritischen Befunde sind behoben."
     body: |
-      Ein unabhängiges Prüfteam hat Anmeldung, Berechtigungen und Protokolle getestet. Alle kritischen Befunde sind behoben. Mehr im [Trust Center](page:trust).
+      Das Prüfteam hat die Plattform so angegriffen, wie es ein Fremder tun würde, nur mit Erlaubnis und Protokoll. Alle kritischen Befunde sind behoben, die übrigen eingeplant. Mehr im [Trust Center](page:trust).
   en-GB:
     status: "published"
     slug: "security-review-completed"
-    title: "Security review completed"
-    summary: "An independent team has reviewed the platform."
+    title: "Independent security review completed"
+    summary: "For three weeks an independent team of testers tried to outwit the platform’s sign-in, permissions and logs. The outcome: every critical finding has been fixed."
     body: |
-      An independent team tested sign-in, permissions and logs. All critical findings have been fixed. More in the [trust centre](page:trust).
+      The testers attacked the platform as an outsider would, only with permission and a written record. Every critical finding has been fixed, and the rest are scheduled. More in the [trust centre](page:trust).
   tr-TR:
     status: "published"
     slug: "guvenlik-denetimi-tamamlandi"

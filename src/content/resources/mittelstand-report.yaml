@@ -15,27 +15,31 @@ translations:
   de-DE:
     status: "published"
     slug: "digitalisierung-im-mittelstand-2026"
-    title: "Bericht: Digitalisierung im Mittelstand 2026"
-    summary: "Eine Umfrage unter 200 mittelständischen Unternehmen zu Panels, KI und Datenschutz."
+    title: "Mittelstand 2026: viele Programme, klare Regeln für KI"
+    summary: "Wir haben 200 mittelständische Unternehmen gefragt, womit sie arbeiten, was sie bremst und was sie von KI erwarten. Das Bild ist deutlich: zu viele Insellösungen, große Sorge um den Datenschutz und KI nur unter Aufsicht."
     body: |
-      Für diesen Bericht haben wir 200 Unternehmen mit 50 bis 500 Mitarbeitenden befragt.
+      Für diesen Bericht haben wir 200 Unternehmen mit 50 bis 500 Mitarbeitenden befragt, vom Maschinenbauer bis zum Großhändler.
 
       ### Die wichtigsten Ergebnisse
-      - 64 % nutzen mehr als fünf getrennte Programme.
+      - 64 % arbeiten mit mehr als fünf getrennten Programmen.
       - 71 % wollen KI nur mit menschlicher Freigabe einsetzen.
       - 58 % nennen den Datenschutz als größte Hürde.
+
+      Kurz gesagt: Der Mittelstand will KI, aber an der kurzen Leine.
   en-GB:
     status: "published"
     slug: "digitalisation-in-mid-sized-companies-2026"
-    title: "Report: digitalisation in mid-sized companies 2026"
-    summary: "A survey of 200 mid-sized companies on panels, AI and data protection."
+    title: "Mid-sized companies in 2026: too many programs, firm rules for AI"
+    summary: "We asked 200 mid-sized companies what they work with, what holds them back and what they expect from AI. The picture is clear: too many disconnected tools, deep concern about data protection, and AI only under supervision."
     body: |
-      For this report we surveyed 200 companies with 50 to 500 employees.
+      For this report we surveyed 200 companies with 50 to 500 employees, from machine builders to wholesalers.
 
       ### Key findings
-      - 64% use more than five separate programs.
+      - 64% work with more than five separate programs.
       - 71% want to use AI only with human approval.
-      - 58% name data protection as the biggest hurdle.
+      - 58% name data protection as their biggest hurdle.
+
+      In short: mid-sized firms want AI, but on a short lead.
   tr-TR:
     status: "draft"
     slug: "orta-olcekli-sirketlerde-dijitallesme-2026"

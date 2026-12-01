@@ -5,10 +5,10 @@ image: contact-hero
 translations:
   de-DE:
     status: published
-    title: Kontakt
-    summary: Sprechen Sie mit unserem Team über Vertrieb, Demos, Partnerschaften und alle anderen Fragen zu {{PRODUCT_NAME}}.
+    title: Sprechen wir miteinander
+    summary: "Vertrieb, Demo, Partnerschaft oder eine ganz andere Frage zu {{PRODUCT_NAME}}: Hier landet Ihr Anliegen bei den richtigen Menschen."
     body: |
-      Wählen Sie Ihr Anliegen. Das Formular zeigt die passenden Felder. Wir antworten in der Regel innerhalb eines Werktags.
+      Wählen Sie zuerst Ihr Anliegen. Das Formular zeigt daraufhin genau die Felder, die dazu passen. In der Regel antworten wir innerhalb eines Werktags.
     sections:
       - id: formular
         layout: form
@@ -32,35 +32,35 @@ translations:
       - id: anliegen
         layout: cards
         demo: true
-        heading: Was mit Ihrer Anfrage passiert
+        heading: Was mit Ihrer Anfrage geschieht
         items:
           - id: intent-sales
             title: Vertrieb
-            text: Eine Ansprechperson aus dem Vertrieb meldet sich und klärt Plan, Umfang und Preis.
+            text: Eine Ansprechperson aus dem Vertrieb meldet sich bei Ihnen. Gemeinsam klären Sie Plan, Umfang und Preis, in verständlichen Worten.
           - id: intent-demo
             title: Demo
-            text: Wir zeigen Ihnen das Panel in 30 Minuten per Video. Sie wählen den Termin.
+            text: Wir zeigen Ihnen das Panel in 30 Minuten per Video, an einem Beispiel aus Ihrem Arbeitsalltag. Den Termin wählen Sie.
           - id: intent-partnership
             title: Partnerschaft
-            text: Unser Partnerteam stellt Ihnen die Partnerstufen und die nächsten Schritte vor.
+            text: Unser Partnerteam stellt Ihnen die Partnerstufen vor und skizziert die nächsten Schritte.
           - id: intent-supplier
             title: Lieferanten
-            text: Der Einkauf prüft Ihr Angebot und erklärt den Ablauf der Aufnahme.
+            text: Der Einkauf prüft Ihr Angebot und erklärt Ihnen, wie die Aufnahme abläuft.
           - id: intent-media
             title: Presse und Medien
-            text: Die Pressestelle beantwortet Anfragen und sendet Bildmaterial.
+            text: Die Pressestelle beantwortet Ihre Fragen und stellt Bildmaterial bereit.
           - id: intent-general
             title: Allgemeine Fragen
-            text: Wir leiten Ihre Frage an die richtige Stelle weiter. Für Support nutzen Sie bitte die Support-Seite.
+            text: Wir leiten Ihre Frage an die Stelle weiter, die sie am besten beantworten kann. Für Support-Anliegen nutzen Sie bitte die Support-Seite.
             link:
               label: Zum Support
               to: page:support
   en-GB:
     status: published
-    title: Contact us
-    summary: Talk to our team about sales, demos, partnerships and any other question about {{PRODUCT_NAME}}.
+    title: Let's talk
+    summary: "Sales, a demo, a partnership or a different question about {{PRODUCT_NAME}} altogether: this is where your message finds the right people."
     body: |
-      Choose your topic. The form shows the matching fields. We usually reply within one working day.
+      Start by choosing your topic. The form then shows exactly the fields that belong to it. We usually reply within one working day.
     sections:
       - id: formular
         layout: form
@@ -88,22 +88,22 @@ translations:
         items:
           - id: intent-sales
             title: Sales
-            text: A sales contact gets in touch to discuss plan, scope and price.
+            text: A contact from our sales team gets in touch. Together you settle plan, scope and price, in plain language.
           - id: intent-demo
             title: Demo
-            text: We show you the panel in a 30-minute video call. You pick the time.
+            text: We show you the panel in a 30-minute video call, using an example from your own working day. You pick the time.
           - id: intent-partnership
             title: Partnership
-            text: Our partner team introduces the partner levels and the next steps.
+            text: Our partner team introduces the partner levels and sketches out the next steps.
           - id: intent-supplier
             title: Suppliers
             text: Procurement reviews your offer and explains how onboarding works.
           - id: intent-media
             title: Press and media
-            text: The press office answers questions and sends images.
+            text: The press office answers your questions and provides images.
           - id: intent-general
             title: General questions
-            text: We pass your question to the right person. For support, please use the support page.
+            text: We pass your question to whoever can answer it best. For support matters, please use the support page.
             link:
               label: Go to support
               to: page:support

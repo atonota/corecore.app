@@ -10,17 +10,17 @@ translations:
     status: "published"
     slug: "kundenerfolg-tuerkei"
     title: "Kundenerfolg Türkei (m/w/d)"
-    summary: "Sie begleiten Kunden in der Türkei von der Einführung bis zum Alltag."
+    summary: "Sie begleiten Kunden in der Türkei vom ersten Gespräch über die Einführung bis in den Alltag."
     location: "İstanbul"
     body: |
       ### Ihre Aufgaben
-      - Sie arbeiten im Team an echten Kundenanforderungen.
-      - Sie schreiben zuerst Tests und dann Code.
-      - Sie erklären Ihre Arbeit offen und verständlich.
+      - Sie führen neue Kunden durch die Einführung, vom leeren Panel bis zum ersten freigegebenen Antrag.
+      - Sie hören zu, wenn etwas hakt, und tragen es verständlich ins Produktteam.
+      - Sie schreiben Anleitungen, die man auch um sechs Uhr morgens versteht.
 
       ### Was Sie mitbringen
-      - Erfahrung in einem ähnlichen Bereich
-      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+      - Erfahrung in Kundenbetreuung, Personalwesen oder Softwareeinführung
+      - Sehr gutes Türkisch sowie gutes Deutsch oder Englisch
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -31,17 +31,17 @@ translations:
     status: "published"
     slug: "customer-success-turkiye"
     title: "Customer success, Türkiye"
-    summary: "You guide customers in Türkiye from implementation to daily use."
+    summary: "You guide customers in Türkiye from the first conversation through implementation and into daily use."
     location: "İstanbul"
     body: |
       ### Your tasks
-      - You work in a team on real customer requirements.
-      - You write tests first and code second.
-      - You explain your work openly and clearly.
+      - You take new customers through implementation, from an empty panel to the first approved request.
+      - You listen when something sticks and carry it clearly to the product team.
+      - You write guides that still make sense at six in the morning.
 
       ### What you bring
-      - Experience in a similar field
-      - Good German or English, Turkish is a plus
+      - Experience in customer support, human resources or software roll-outs
+      - Fluent Turkish plus good German or English
     sections:
       - id: "bewerbung"
         layout: "form"

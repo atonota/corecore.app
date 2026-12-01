@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Datenschutzhinweis
-    summary: Welche Daten diese Website verarbeitet. Sie setzt keine Cookies und verfolgt keine Besucher.
+    summary: Welche Daten diese Website verarbeitet und welche nicht. Sie setzt keine Cookies, verfolgt keine Besucher und lädt keine Skripte anderer Unternehmen.
     body: |
-      Dieser Hinweis gilt nur für diese Website. Für das Produkt {{PRODUCT_NAME}} erscheint ein eigener Hinweis.
+      Dieser Hinweis gilt nur für diese Website. Für das Produkt {{PRODUCT_NAME}} erscheint ein eigener Datenschutzhinweis.
 
       ### Welche Daten erhebt diese Website?
       - Die Website setzt keine Cookies.
@@ -18,25 +18,25 @@ translations:
       - Sie lädt keine Skripte anderer Unternehmen.
 
       ### Formulare
-      Wenn Sie ein Formular absenden, nutzen wir Ihre Angaben nur, um Ihre Anfrage zu beantworten. Wir löschen sie, wenn sie dafür nicht mehr nötig sind.
+      Wenn Sie ein Formular absenden, verwenden wir Ihre Angaben ausschließlich, um Ihre Anfrage zu beantworten. Wenn sie dafür nicht mehr nötig sind, löschen wir sie.
 
       ### Schriften
-      Die Schriften liegen auf dieser Website. Ihr Browser verbindet sich dafür mit keinem anderen Unternehmen.
+      Die Schriftdateien liegen auf dieser Website selbst. Ihr Browser baut dafür keine Verbindung zu einem anderen Unternehmen auf.
 
       ### Design-Auswahl
-      Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl. Die Information wird nicht an uns gesendet. Sie löschen sie, indem Sie die Website-Daten Ihres Browsers löschen.
+      Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl auf Ihrem Gerät. Die Information wird nicht an uns übertragen. Sie entfernen sie, indem Sie die Website-Daten in Ihrem Browser löschen.
 
       ### Hosting
       Die Website wird über GitHub Pages ausgeliefert. GitHub kann dabei Ihre IP-Adresse zu Sicherheitszwecken protokollieren. Einzelheiten stehen im [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
 
       ### Verantwortlicher
-      Die Angaben zum Verantwortlichen stehen im [Impressum](page:impressum).
+      Die Angaben zum Verantwortlichen finden Sie im [Impressum](page:impressum).
   en-GB:
     status: published
     title: Privacy notice
-    summary: Which data this website processes. It sets no cookies and does not track visitors.
+    summary: Which data this website processes, and which it does not. It sets no cookies, does not track visitors and loads no scripts from other companies.
     body: |
-      This notice covers this website only. The {{PRODUCT_NAME}} product will have its own notice.
+      This notice covers this website only. The {{PRODUCT_NAME}} product will have a privacy notice of its own.
 
       ### What data does this website collect?
       - The website sets no cookies.
@@ -45,16 +45,16 @@ translations:
       - It loads no scripts from other companies.
 
       ### Forms
-      If you send a form, we use your details only to answer your enquiry. We delete them when they are no longer needed for that.
+      If you send a form, we use your details solely to answer your enquiry. When they are no longer needed for that purpose, we delete them.
 
       ### Fonts
-      The fonts are stored on this website. Your browser does not connect to another company for them.
+      The font files are stored on this website itself. Your browser does not connect to any other company to load them.
 
       ### Theme choice
-      If you choose a light or dark theme, your browser stores the choice. It is not sent to us. You can remove it by clearing your browser's site data.
+      If you choose a light or dark theme, your browser stores that choice on your device. It is not sent to us. You can remove it by clearing the site data in your browser.
 
       ### Hosting
-      The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub's privacy statement]({{GITHUB_PRIVACY_URL}}).
+      The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}).
 
       ### Controller
       Details of the controller are in the [imprint](page:impressum).

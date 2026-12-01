@@ -7,43 +7,43 @@ translations:
   de-DE:
     status: published
     title: Barrierefreiheit
-    summary: Unser Ziel ist WCAG 2.2 AA. So testen wir, wo es noch Grenzen gibt und wie Sie Probleme melden.
+    summary: Unser Ziel ist WCAG 2.2 auf Stufe AA. Hier lesen Sie, wie wir testen, wo es noch Grenzen gibt und wie Sie uns Probleme melden.
     body: |
       ### Unser Ziel
       Diese Website soll die [Web Content Accessibility Guidelines 2.2]({{WCAG_URL}}) auf Stufe AA erfüllen.
 
       ### So testen wir
-      - Automatische Prüfung mit axe in Chromium und WebKit, im hellen und dunklen Design
-      - Bedienung nur mit der Tastatur
+      - Automatische Prüfung mit axe in Chromium und WebKit, im hellen und im dunklen Design
+      - Bedienung jeder Seite allein mit der Tastatur
       - Jede Seite ab 320 Pixel Breite, mit 200 Prozent Schriftgröße und mit reduzierter Bewegung
 
       ### Bekannte Grenzen
-      - Tests auf echten Smartphones und mit Screenreadern durch Menschen stehen noch aus.
+      - Tests auf echten Smartphones und Tests mit Screenreadern durch Menschen stehen noch aus.
       - Automatische Prüfungen finden nicht jedes Problem.
       - Die Silbentrennung hängt vom Browser ab.
 
       ### Probleme melden
-      Melden Sie Probleme bitte [im Code-Archiv der Website auf GitHub]({{SITE_ISSUES_URL}}). Beschreiben Sie die Seite und das Problem.
+      Bitte melden Sie Probleme [im Code-Archiv der Website auf GitHub]({{SITE_ISSUES_URL}}). Nennen Sie dabei die Seite und beschreiben Sie, was nicht funktioniert.
   en-GB:
     status: published
     title: Accessibility
-    summary: Our target is WCAG 2.2 AA. How we test, where limits remain and how to report a problem.
+    summary: Our target is WCAG 2.2 at level AA. Here is how we test, where limits remain and how to tell us about a problem.
     body: |
       ### Our target
       This website aims to meet the [Web Content Accessibility Guidelines 2.2]({{WCAG_URL}}) at level AA.
 
       ### How we test
-      - Automated checks with axe in Chromium and WebKit, in the light and dark theme
-      - Using every page with the keyboard only
-      - Every page from 320 pixels wide, with 200 percent text size and with reduced motion
+      - Automated checks with axe in Chromium and WebKit, in both the light and the dark theme
+      - Using every page with the keyboard alone
+      - Every page from 320 pixels wide, with text enlarged to 200 per cent and with reduced motion
 
       ### Known limits
-      - Tests on real phones and with screen readers by people have not been done yet.
+      - Tests on real phones, and tests with screen readers carried out by people, have not been done yet.
       - Automated checks do not find every problem.
       - Hyphenation depends on the browser.
 
       ### Report a problem
-      Please report problems [in the website's code repository on GitHub]({{SITE_ISSUES_URL}}). Describe the page and the problem.
+      Please report problems [in the website’s code repository on GitHub]({{SITE_ISSUES_URL}}). Tell us which page it is and describe what does not work.
   tr-TR:
     status: published
     title: Erişilebilirlik

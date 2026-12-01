@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Unsere Verantwortung
-    summary: Wie wir Verantwortung für Menschen, Umwelt und offene Software übernehmen.
+    summary: Wie wir Verantwortung übernehmen – für die Menschen, die mit unserer Software arbeiten, für den Strom, den sie verbraucht, und für die offene Software, auf der sie steht.
     body: |
-      Software prägt, wie Menschen arbeiten. Deshalb achten wir auf Barrierefreiheit, sparsamen Betrieb und offenen Austausch.
+      Software prägt, wie Menschen ihren Tag verbringen, und jede Seite kostet ein wenig Strom. Deshalb achten wir auf Barrierefreiheit, sparsamen Betrieb und offenen Austausch.
     sections:
       - id: zahlen
         layout: stats
@@ -23,23 +23,23 @@ translations:
             title: Sprachen für jede Oberfläche
       - id: felder
         layout: cards
-        heading: Handlungsfelder
+        heading: Wo wir ansetzen
         items:
           - title: Barrierefreiheit
             icon: people
-            text: Unsere Oberflächen folgen WCAG 2.2 AA. Wir testen mit Tastatur und kleinen Bildschirmen.
+            text: Unsere Oberflächen folgen WCAG 2.2 AA. Wir testen mit der Tastatur und auf Bildschirmen, die kaum breiter sind als eine Handfläche.
           - title: Sparsamer Betrieb
             icon: server
-            text: Leichte Seiten und kleine Datenmengen sparen Energie bei uns und bei unseren Kunden.
+            text: Leichte Seiten und kleine Datenmengen sparen Energie, bei uns ebenso wie bei unseren Kunden. Jedes eingesparte Kilobyte zählt.
           - title: Offene Software
             icon: open
-            text: Wir geben Verbesserungen an die Projekte zurück, auf denen wir aufbauen.
+            text: Wir bauen auf offenen Projekten auf und geben Verbesserungen an sie zurück. Wer nimmt, sollte auch geben.
   en-GB:
     status: published
     title: Our responsibility
-    summary: How we take responsibility for people, the environment and open software.
+    summary: How we take responsibility – for the people who work with our software, for the electricity it uses and for the open software it stands on.
     body: |
-      Software shapes how people work. That is why we care about accessibility, efficient operation and open exchange.
+      Software shapes how people spend their day, and every page costs a little electricity. That is why we care about accessibility, efficient operation and open exchange.
     sections:
       - id: zahlen
         layout: stats
@@ -53,17 +53,17 @@ translations:
             title: Languages for every screen
       - id: felder
         layout: cards
-        heading: Areas of action
+        heading: Where we focus
         items:
           - title: Accessibility
             icon: people
-            text: Our interfaces follow WCAG 2.2 AA. We test with keyboards and small screens.
+            text: Our interfaces follow WCAG 2.2 AA. We test with the keyboard and on screens barely wider than the palm of a hand.
           - title: Efficient operation
             icon: server
-            text: Light pages and small amounts of data save energy for us and for our customers.
+            text: Light pages and small amounts of data save energy, for us and for our customers alike. Every kilobyte saved counts.
           - title: Open software
             icon: open
-            text: We give improvements back to the projects we build on.
+            text: We build on open projects and give improvements back to them. Those who take should also give.
   tr-TR:
     status: published
     title: Sorumluluklarımız

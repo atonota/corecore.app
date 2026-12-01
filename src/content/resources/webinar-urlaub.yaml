@@ -15,28 +15,28 @@ translations:
     status: "published"
     slug: "webinar-urlaubsantraege"
     title: "Webinar: Urlaubsanträge in zehn Minuten einrichten"
-    summary: "Live-Vorführung mit Fragerunde. Online, 45 Minuten."
+    summary: "Eine Live-Vorführung, online, 45 Minuten: Wir richten Urlaubsarten, Freigaben und Rollen vor Ihren Augen ein und beantworten danach Ihre Fragen."
     body: |
-      Im Webinar zeigen wir, wie Sie Urlaubsarten, Freigaben und Rollen in zehn Minuten einrichten.
+      Der Papierantrag, der drei Tage im Ablagekorb wartet, hat ausgedient. In diesem Webinar richten wir Urlaubsarten, Freigaben und Rollen live ein, in zehn Minuten und mit laufender Stoppuhr.
 
       ### Ablauf
       - Vorführung im Panel
-      - Freigabe mit dem KI-Assistenten
+      - Der KI-Assistent schlägt vor, eine Person gibt frei
       - Fragerunde
 
-      Die Teilnahme ist kostenlos. Anmeldung über die [Kontaktseite](page:contact).
+      Die Teilnahme ist kostenlos. Melden Sie sich über die [Kontaktseite](page:contact) an.
   en-GB:
     status: "published"
     slug: "webinar-leave-requests"
     title: "Webinar: set up leave requests in ten minutes"
-    summary: "Live demonstration with questions. Online, 45 minutes."
+    summary: "A live demonstration, online, 45 minutes: we set up leave types, approvals and roles before your eyes, then take your questions."
     body: |
-      In this webinar we show how to set up leave types, approvals and roles in ten minutes.
+      The paper form that sits in a tray for three days has had its day. In this webinar we set up leave types, approvals and roles live, in ten minutes, with the stopwatch running.
 
       ### Agenda
       - Demonstration in the panel
-      - Approval with the AI assistant
-      - Questions
+      - The AI assistant proposes, a person approves
+      - Questions and answers
 
       Taking part is free. Register through the [contact page](page:contact).
   tr-TR:

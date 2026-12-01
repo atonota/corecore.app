@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Neuigkeiten
-    summary: "Meldungen aus dem Projekt und dem Unternehmen hinter {{PRODUCT_NAME}}."
+    summary: "Was sich bei {{PRODUCT_NAME}} bewegt: Meldungen aus dem Produkt, dem Team und dem Kreis unserer Partner, frisch aufgeschrieben und ohne Umschweife."
     body: |
-      Hier lesen Sie, was sich bei Produkt, Team und Partnern tut.
+      Neue Büros, neue Partner, neue Versionen: Hier lesen Sie, was sich bei uns tut.
     sections:
       - id: alle
         layout: news
@@ -17,9 +17,9 @@ translations:
   en-GB:
     status: published
     title: News
-    summary: "Announcements from the project and the company behind {{PRODUCT_NAME}}."
+    summary: "What is new at {{PRODUCT_NAME}}: news from the product, the team and our circle of partners, written up promptly and without fuss."
     body: |
-      Read what is happening with the product, the team and our partners.
+      New offices, new partners, new releases: here is what is happening.
     sections:
       - id: alle
         layout: news

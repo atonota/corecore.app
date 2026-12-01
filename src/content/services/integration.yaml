@@ -12,18 +12,18 @@ translations:
     status: "published"
     slug: "integrationen"
     title: "Integrationen"
-    summary: "Wir verbinden {{PRODUCT_NAME}} über die offene API mit Ihren vorhandenen Systemen."
+    summary: "Wir verbinden {{PRODUCT_NAME}} über die offene API mit den Systemen, die bei Ihnen schon laufen – damit Daten fließen, statt abgetippt zu werden."
     body: |
-      Viele Unternehmen nutzen Buchhaltung, Zeiterfassung oder ein eigenes Portal. Wir verbinden diese Systeme über die offene API mit dem Panel.
+      Kaum ein Unternehmen fängt bei null an. Buchhaltung, Zeiterfassung oder ein eigenes Portal laufen längst. Wir verbinden diese Systeme über die offene API mit dem Panel, damit niemand Zahlen von einem Bildschirm in den nächsten abschreibt.
 
       Jede Integration erhält Tests und eine kurze Dokumentation.
   en-GB:
     status: "published"
     slug: "integrations"
     title: "Integrations"
-    summary: "We connect {{PRODUCT_NAME}} to your existing systems through the open API."
+    summary: "We connect {{PRODUCT_NAME}} through the open API to the systems you already run – so data flows instead of being retyped."
     body: |
-      Many companies use accounting, time tracking or their own portal. We connect these systems to the panel through the open API.
+      Hardly any company starts from scratch. Accounting, time tracking or an in-house portal are already running. We connect them to the panel through the open API, so nobody copies figures from one screen to the next.
 
       Every integration comes with tests and short documentation.
   tr-TR:

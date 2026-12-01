@@ -7,36 +7,36 @@ translations:
   de-DE:
     status: published
     title: Nutzungsbedingungen
-    summary: Die Bedingungen für die Nutzung dieser Website.
+    summary: Die Bedingungen für die Nutzung dieser Website. Sie stellt {{PRODUCT_NAME}} vor und ist weder ein Angebot noch ein Vertrag.
     body: |
       Diese Bedingungen gelten nur für diese Website. Für das Produkt erscheinen eigene Bedingungen.
 
       ### Zweck der Website
-      Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben sind kein Angebot und kein Vertrag.
+      Die Website stellt {{PRODUCT_NAME}} vor. Ihre Angaben sind weder ein Angebot noch ein Vertrag.
 
       ### Änderungen
-      Das Produkt entwickelt sich weiter. Funktionen, Pläne und Status auf dieser Website können sich ändern. Den heutigen Stand zeigt die Statusangabe neben jeder Funktion.
+      Das Produkt entwickelt sich weiter. Funktionen, Pläne und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
 
       ### Quellcode der Website
-      Der Code dieser Website steht unter der MIT-Lizenz. Er liegt [auf GitHub]({{SITE_REPO_URL}}).
+      Der Code dieser Website steht unter der MIT-Lizenz. Sie finden ihn [auf GitHub]({{SITE_REPO_URL}}).
 
       ### Andere Websites
-      Diese Website verlinkt andere Websites. Für deren Inhalte sind ihre Betreiber verantwortlich.
+      Diese Website verlinkt auf andere Websites. Für deren Inhalte sind ihre Betreiber verantwortlich.
   en-GB:
     status: published
     title: Terms of use
-    summary: The terms for using this website.
+    summary: The terms for using this website. It presents {{PRODUCT_NAME}} and is neither an offer nor a contract.
     body: |
-      These terms cover this website only. The product will have its own terms.
+      These terms cover this website only. The product will have terms of its own.
 
       ### Purpose of the website
       The website presents {{PRODUCT_NAME}}. Its contents are neither an offer nor a contract.
 
       ### Changes
-      The product keeps developing. Features, plans and statuses on this website may change. The status label next to each feature shows where it stands today.
+      The product is still developing. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
 
       ### Source code of the website
-      The code of this website is released under the MIT licence. It is [on GitHub]({{SITE_REPO_URL}}).
+      The code of this website is released under the MIT licence. You can find it [on GitHub]({{SITE_REPO_URL}}).
 
       ### Other websites
       This website links to other websites. Their operators are responsible for their contents.

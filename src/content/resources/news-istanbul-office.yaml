@@ -12,17 +12,17 @@ translations:
   de-DE:
     status: "published"
     slug: "neues-buero-in-istanbul"
-    title: "Neues Büro in İstanbul"
-    summary: "Das Team wächst. Ein zweites Büro unterstützt Kunden in der Türkei."
+    title: "Neues Büro in İstanbul eröffnet"
+    summary: "Das Team wächst. Mit dem neuen Büro in İstanbul rücken Einführung und Support näher an unsere Kunden in der Türkei: in ihre Sprache, ihre Zeitzone und ihren Arbeitstag."
     body: |
-      Unser neues Büro in İstanbul bringt Support und Einführung näher an unsere Kunden in der Türkei.
+      Kaffee, Kartons, die ersten Schreibtische: In İstanbul hat unser neues Büro geöffnet. Von hier aus begleiten wir Einführung und Support in der Türkei.
   en-GB:
     status: "published"
     slug: "new-office-in-istanbul"
-    title: "New office in İstanbul"
-    summary: "The team is growing. A second office supports customers in Türkiye."
+    title: "New office opens in İstanbul"
+    summary: "The team is growing. With the new office in İstanbul, implementation and support move closer to our customers in Türkiye: into their language, their time zone and their working day."
     body: |
-      Our new office in İstanbul brings support and implementation closer to our customers in Türkiye.
+      Coffee, moving boxes, the first desks: our new office in İstanbul is open. From here we will look after implementation and support across Türkiye.
   tr-TR:
     status: "published"
     slug: "istanbulda-yeni-ofis"

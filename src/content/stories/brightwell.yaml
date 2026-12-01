@@ -16,17 +16,17 @@ translations:
     status: "published"
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: KI mit klaren Regeln"
-    summary: "Ein Analyseunternehmen nutzt den KI-Assistenten und behält jede Entscheidung in der Hand."
+    summary: "Das Team wollte Routinearbeit an die KI abgeben, die Datenschutzbeauftragte wollte Beweise: wie Brightwell Analytics beides bekam und jede Entscheidung in eigener Hand behielt."
     body: |
       ### Ausgangslage
-      Das Team wollte KI für Routinearbeit nutzen. Die Datenschutzbeauftragte bestand auf Kontrolle und Nachweisen.
+      Das Team wollte die KI für Routinearbeit einsetzen: Stammdaten bereinigen, Berichte vorbereiten. Die Datenschutzbeauftragte bestand auf Kontrolle und lückenlosen Nachweisen.
 
       ### Vorgehen
-      Der Assistent bereitet Änderungen vor. Jede Änderung braucht eine Freigabe und landet im Protokoll.
+      Der Assistent bereitet Änderungen vor, ein Mensch gibt sie frei. Jede Entscheidung landet im Protokoll, auch jedes Nein.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Ergebnisse"
+        heading: "Was sich verändert hat"
         items:
           - value: "100 %"
             title: "protokollierte KI-Aktionen"
@@ -36,9 +36,9 @@ translations:
             title: "Änderungen ohne Freigabe"
       - id: "stimme"
         layout: "quotes"
-        heading: "Stimme des Kunden"
+        heading: "Aus erster Hand"
         items:
-          - text: "Wir nutzen KI, ohne die Kontrolle abzugeben."
+          - text: "Bei jeder Prüfung kann ich zeigen, wer was wann freigegeben hat. Wir nutzen KI, ohne die Kontrolle abzugeben."
             title: "R. Ashdown"
             image: portrait-ashdown
             role: "Datenschutzbeauftragte, Brightwell Analytics Ltd."
@@ -46,17 +46,17 @@ translations:
     status: "published"
     slug: "brightwell-analytics"
     title: "Brightwell Analytics: AI with clear rules"
-    summary: "An analytics firm uses the AI assistant and keeps every decision in its own hands."
+    summary: "The team wanted to hand routine work to the AI, and the data protection officer wanted proof: how Brightwell Analytics got both and kept every decision in its own hands."
     body: |
       ### Starting point
-      The team wanted AI for routine work. The data protection officer insisted on control and evidence.
+      The team wanted AI for routine work: cleaning up master data, preparing reports. The data protection officer insisted on control and a complete audit trail.
 
       ### Approach
-      The assistant prepares changes. Every change needs an approval and lands in the log.
+      The assistant prepares changes and a person approves them. Every decision lands in the log, every refusal too.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Results"
+        heading: "What changed"
         items:
           - value: "100%"
             title: "AI actions logged"
@@ -66,9 +66,9 @@ translations:
             title: "changes without approval"
       - id: "stimme"
         layout: "quotes"
-        heading: "Customer voice"
+        heading: "In their own words"
         items:
-          - text: "We use AI without giving up control."
+          - text: "At every audit I can show who approved what, and when. We use AI without giving up control."
             title: "R. Ashdown"
             image: portrait-ashdown
             role: "Data Protection Officer, Brightwell Analytics Ltd."

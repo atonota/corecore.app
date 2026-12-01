@@ -12,46 +12,46 @@ translations:
     status: "published"
     slug: "ki-mit-freigabe"
     title: "KI mit Freigabe"
-    summary: "Ein KI-Assistent, der Arbeit vorbereitet und auf Ihre Freigabe wartet."
+    summary: "Ein KI-Assistent, der Arbeit vorbereitet, Ihnen zeigt, was er ändern würde – und dann wartet, bis eine Person entscheidet."
     body: |
       ### Für wen?
-      Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten abzugeben.
+      Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten aus der Hand zu geben.
 
       ### Das Problem
-      Viele KI-Werkzeuge ändern Daten selbstständig. Niemand weiß später, wer was entschieden hat.
+      Manche KI-Werkzeuge ändern Daten auf eigene Faust. Wochen später fragt jemand, warum ein Datensatz anders aussieht, und niemand kann sagen, wer das entschieden hat.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Der Ansatz"
+        heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Vorschlag"
-            text: "Der Assistent zeigt, welcher Datensatz sich wie ändern würde."
+            text: "Der Assistent zeigt, welcher Datensatz sich wie ändern würde – bevor irgendetwas geschieht."
           - title: "Freigabe"
-            text: "Eine angemeldete Person gibt frei. Der Server prüft die Freigabe."
+            text: "Eine angemeldete Person prüft den Vorschlag und gibt frei oder lehnt ab. Der Server prüft, ob die Freigabe vorliegt."
           - title: "Protokoll"
-            text: "Die Aktion wird mit Vorschlag und Entscheidung protokolliert."
+            text: "Die Aktion wird mit Vorschlag und Entscheidung protokolliert. Auch abgelehnte Vorschläge bleiben nachvollziehbar."
   en-GB:
     status: "published"
     slug: "ai-with-approval"
     title: "AI with approval"
-    summary: "An AI assistant that prepares work and waits for your approval."
+    summary: "An AI assistant that prepares the work, shows you what it would change – and then waits until a person decides."
     body: |
       ### Who is it for?
-      For companies that want to use AI without giving up control of their data.
+      For companies that want to use AI without letting go of control over their data.
 
       ### The problem
-      Many AI tools change data on their own. Later nobody knows who decided what.
+      Some AI tools change data on their own initiative. Weeks later someone asks why a record looks different, and nobody can say who decided it.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "The approach"
+        heading: "The approach in three steps"
         items:
           - title: "Proposal"
-            text: "The assistant shows which record would change and how."
+            text: "The assistant shows which record would change and how – before anything happens."
           - title: "Approval"
-            text: "A signed-in person approves. The server checks the approval."
+            text: "A signed-in person reviews the proposal and approves or rejects it. The server checks that the approval exists."
           - title: "Log"
-            text: "The action is logged with the proposal and the decision."
+            text: "The action is logged with the proposal and the decision. Rejected proposals stay traceable too."
   tr-TR:
     status: "published"
     slug: "onayli-ai"

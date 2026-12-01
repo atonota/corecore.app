@@ -13,41 +13,45 @@ translations:
   de-DE:
     status: "published"
     slug: "wie-ki-aktionen-freigegeben-werden"
-    title: "Wie KI-Aktionen freigegeben werden"
-    summary: "Der KI-Assistent schlägt vor. Eine Person entscheidet. So läuft eine Freigabe ab."
+    title: "Die KI schlägt vor, Sie entscheiden: So läuft eine Freigabe ab"
+    summary: "Der KI-Assistent von {{PRODUCT_NAME}} darf vorschlagen, aber nichts eigenmächtig ändern. Wie aus einer Bitte ein geprüfter Vorschlag wird, wer am Ende entscheidet und was im Protokoll bleibt."
     body: |
-      Der KI-Assistent von {{PRODUCT_NAME}} darf Daten nicht selbstständig ändern. Jede schreibende Aktion braucht die Freigabe einer angemeldeten Person.
+      Ein KI-Assistent, der Daten eigenmächtig ändern dürfte, wäre wie ein Praktikant mit Generalschlüssel. Bei {{PRODUCT_NAME}} bekommt der Assistent keinen Schlüssel. Er macht Vorschläge, und jede Aktion, die Daten schreibt, wartet auf die Freigabe einer angemeldeten Person.
 
-      ### Der Ablauf
+      ### Der Ablauf in vier Schritten
       1. Sie bitten den Assistenten um eine Aufgabe.
-      2. Der Assistent zeigt vorher, welcher Datensatz sich wie ändern würde.
+      2. Der Assistent zeigt vorab, welcher Datensatz sich ändern würde und wie.
       3. Sie geben frei oder lehnen ab.
-      4. Der Server prüft die Freigabe und führt die Aktion aus.
+      4. Der Server prüft die Freigabe und führt die Aktion erst dann aus.
 
-      ### Was protokolliert wird
-      Vorschlag, Entscheidung und Ergebnis werden protokolliert. Auch abgelehnte Vorschläge erscheinen im Protokoll.
+      ### Was im Protokoll bleibt
+      Vorschlag, Entscheidung und Ergebnis werden protokolliert. Auch ein abgelehnter Vorschlag hinterlässt seine Spur. So bleibt nachvollziehbar, was vorgeschlagen und was verworfen wurde.
 
       ### Ihre Berechtigungen gelten
-      Der Assistent arbeitet mit Ihren Berechtigungen. Was Sie nicht sehen dürfen, sieht auch der Assistent nicht.
+      Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr. Was Sie nicht sehen dürfen, bleibt auch ihm verborgen.
+
+      {{PRODUCT_NAME}} ist noch nicht verfügbar. Dieser Leitfaden beschreibt, wie die Freigabe gebaut wird.
   en-GB:
     status: "published"
     slug: "how-ai-actions-are-approved"
-    title: "How AI actions are approved"
-    summary: "The AI assistant proposes. A person decides. This is how an approval works."
+    title: "The AI proposes, you decide: how an approval works"
+    summary: "The {{PRODUCT_NAME}} AI assistant may suggest, but it may not change anything on its own. How a request becomes a checked proposal, who has the final word and what stays in the log."
     body: |
-      The {{PRODUCT_NAME}} AI assistant may not change data on its own. Every action that writes data needs approval from a signed-in person.
+      An AI assistant that changed data on its own would be like a new intern with a master key. In {{PRODUCT_NAME}}, the assistant gets no key at all. It makes proposals, and every action that writes data waits for approval from a signed-in person.
 
-      ### The steps
+      ### Four steps
       1. You ask the assistant to do a task.
-      2. The assistant shows in advance which record would change and how.
+      2. The assistant shows in advance which record would change, and how.
       3. You approve or reject.
-      4. The server checks the approval and runs the action.
+      4. The server checks the approval and only then runs the action.
 
-      ### What is logged
-      The proposal, the decision and the result are logged. Rejected proposals appear in the log too.
+      ### What stays in the log
+      The proposal, the decision and the result are logged. A rejected proposal leaves its trace too, so it remains clear afterwards what was suggested and what was turned down.
 
       ### Your permissions apply
-      The assistant works with your permissions. What you may not see, the assistant cannot see either.
+      The assistant works with your permissions, never more. What you may not see stays hidden from the assistant as well.
+
+      {{PRODUCT_NAME}} is not available yet. This guide describes how the approval step is being built.
   tr-TR:
     status: "published"
     slug: "ai-islemleri-nasil-onaylanir"

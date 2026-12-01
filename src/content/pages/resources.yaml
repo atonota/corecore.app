@@ -6,9 +6,9 @@ translations:
   de-DE:
     status: published
     title: Ressourcen
-    summary: Leitfäden zu {{PRODUCT_NAME}} in einfacher Sprache und der Weg zur technischen Dokumentation.
+    summary: Leitfäden in klarer Sprache, die erklären, wie {{PRODUCT_NAME}} gedacht und gebaut wird – und der kurze Weg zur technischen Dokumentation für alle, die tiefer einsteigen möchten.
     body: |
-      Hier finden Sie Leitfäden, Artikel und Berichte zu {{PRODUCT_NAME}}. Heute gibt es Leitfäden. Weitere Arten folgen, sobald echte Inhalte vorliegen.
+      Wo liegen meine Daten? Wer darf was ändern? Und was tut die KI, wenn niemand hinsieht? Unsere Leitfäden beantworten solche Fragen ohne Fachjargon. Daneben finden Sie Artikel, Berichte und Veranstaltungen rund um {{PRODUCT_NAME}}.
     sections:
       - id: alle
         layout: resources
@@ -16,7 +16,7 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
-        intro: Anforderungen, Entscheidungen und Roadmap stehen auf der öffentlichen Projektseite. Technische Details erklärt die Website für Entwickler.
+        intro: Anforderungen, Entscheidungen und Roadmap liegen offen auf der öffentlichen Projektseite. Wie die Bausteine technisch ineinandergreifen, erklärt die Website für Entwickler.
         links:
           - label: Zur Projektdokumentation
             href: "{{GUIDELINE_URL}}"
@@ -25,9 +25,9 @@ translations:
   en-GB:
     status: published
     title: Resources
-    summary: Plain-language guides about {{PRODUCT_NAME}} and the way to the technical documentation.
+    summary: Plain-spoken guides to how {{PRODUCT_NAME}} is being designed and built, and a short path into the technical documentation for anyone who wants to go deeper.
     body: |
-      Here you find guides, articles and reports about {{PRODUCT_NAME}}. Today there are guides. Other kinds will follow once there is real content.
+      Where does my data live? Who may change what? And what does the AI do when nobody is watching? Our guides answer questions like these without jargon. Alongside them are articles, reports and events around {{PRODUCT_NAME}}.
     sections:
       - id: alle
         layout: resources
@@ -35,7 +35,7 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technical documentation
-        intro: Requirements, decisions and the roadmap are on the public project site. The developer site explains the technical details.
+        intro: Requirements, decisions and the roadmap are open to everyone on the public project site. How the building blocks fit together technically is explained on the developer site.
         links:
           - label: Open the project documentation
             href: "{{GUIDELINE_URL}}"

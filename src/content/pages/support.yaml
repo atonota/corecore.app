@@ -5,88 +5,88 @@ image: support-hero
 translations:
   de-DE:
     status: published
-    title: Support
-    summary: Wo Sie heute Antworten finden und welche Support-Wege für {{PRODUCT_NAME}} geplant sind.
+    title: "Support: Antworten für heute, Wege für morgen"
+    summary: Wo Sie heute schon Antworten finden und welche Support-Wege für {{PRODUCT_NAME}} geplant sind, sobald das Produkt startet.
     body: |
-      Unser Support-Team hilft Ihnen bei Fragen zu Konto, Abrechnung und Technik. Schreiben Sie uns über das Formular. Technische Fragen können Sie auch öffentlich auf GitHub stellen.
+      Ob Konto, Abrechnung oder Technik: Unser Support-Team hilft Ihnen weiter. Schreiben Sie uns über das Formular. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Support-Anfrage senden
-        intro: Wir antworten werktags von 9 bis 18 Uhr. Kunden mit dem Plan Kurumsal erhalten eine Antwort innerhalb von vier Stunden.
+        intro: Wir antworten werktags von 9 bis 18 Uhr. Kunden im Plan Kurumsal erhalten innerhalb von vier Stunden eine Antwort.
       - id: wege
         layout: cards
         heading: Wege, die heute offen sind
         items:
           - title: Technische Fragen
             icon: open
-            text: Technische Fragen stellen Sie öffentlich auf GitHub. Dort sehen Sie auch alle Änderungen am Code.
+            text: Technische Fragen stellen Sie öffentlich auf GitHub. Dort verfolgen Sie auch jede Änderung am Code, Zeile für Zeile.
             link:
-              label: Zum GitHub-Konto
+              label: Zur GitHub-Organisation
               href: "{{GITHUB_ORG_URL}}"
           - title: Fehler auf dieser Website
             icon: log
-            text: Wenn auf dieser Website etwas nicht funktioniert, melden Sie es im Code-Archiv der Website.
+            text: Wenn auf dieser Website etwas klemmt, melden Sie es im Code-Archiv der Website. Jeder Hinweis macht sie ein Stück besser.
             link:
               label: Fehler melden
               href: "{{SITE_ISSUES_URL}}"
           - title: Support im Panel
             icon: support
             status: planned
-            text: Nach dem Start eröffnen Sie Anfragen im Panel. Die Antwortzeiten richten sich nach Ihrem Plan.
+            text: Nach dem Start eröffnen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Plan.
       - id: fragen
         layout: faq
         heading: Häufige Fragen
         items:
           - title: Kann ich {{PRODUCT_NAME}} schon nutzen?
             text: |
-              Nein. Das Produkt ist noch nicht verfügbar. Es wird gerade entwickelt.
+              Noch nicht. Das Produkt ist noch nicht verfügbar, es wird gerade entwickelt.
 
-              Ein Starttermin ist nicht angekündigt. Den Fortschritt sehen Sie in der [Roadmap]({{ROADMAP_URL}}).
+              Ein Starttermin ist nicht angekündigt. Den Fortschritt verfolgen Sie in der [Roadmap]({{ROADMAP_URL}}).
           - title: Wo werden unsere Daten gespeichert?
             text: |
-              Die Plattformdaten sollen auf Servern von Hetzner in Deutschland und Finnland liegen. Nach dem türkischen Datenschutzgesetz KVKK ist das eine Übermittlung ins Ausland.
+              Die Plattformdaten sollen auf Servern von Hetzner in Deutschland und Finnland liegen. Nach dem türkischen Datenschutzgesetz KVKK gilt das als Übermittlung ins Ausland.
 
               Die Daten jedes Unternehmens liegen in einer eigenen Datenbank.
           - title: Ist {{PRODUCT_NAME}} Open Source?
             text: |
-              Ja. Der eigene Code steht unter der MIT-Lizenz. Die genutzte Software hat eigene Lizenzen. Die Liste steht auf der Seite [Über uns](page:company#lizenzen).
+              Ja. Der eigene Code steht unter der MIT-Lizenz. Die Software, auf der er aufbaut, hat eigene Lizenzen. Die vollständige Liste steht auf der Seite [Über uns](page:company#lizenzen).
           - title: Welche Anwendungen wird es geben?
             text: |
-              Die erste Anwendung ist [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen. CRM und Webshop sind für eine spätere Phase geplant.
+              Den Anfang macht [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen. CRM und Webshop sind für eine spätere Phase geplant.
           - title: Wie wird der KI-Assistent kontrolliert?
             text: |
-              Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person frei. Der Server prüft diese Freigabe.
+              Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person frei, und der Server prüft diese Freigabe.
 
-              Der Assistent arbeitet mit Ihren Berechtigungen und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
+              Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr, und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
           - title: Was kosten die Pläne?
             text: |
-              Die Preise sind noch nicht veröffentlicht. Die Pläne heißen Başlangıç, Büyüme und Kurumsal. Dazu kommt eine Testphase. Details stehen bei den [Plänen der Plattform](product:platform#preise).
+              Die Preise sind noch nicht veröffentlicht. Die Pläne heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Plänen der Plattform](product:platform#preise).
           - title: Gibt es eine Testphase?
             text: |
               Ja. Laut Projektunterlagen dauert die Testphase 14 Tage. Danach wählen Sie einen kostenpflichtigen Plan.
           - title: Was passiert mit meinen Daten, wenn ich kündige?
             text: |
-              Sie können Ihre Daten als verschlüsselte Sicherung herunterladen. Diese Funktion ist geplant.
+              Sie sollen Ihre Daten als verschlüsselte Sicherung herunterladen können. Diese Funktion ist geplant.
 
               Nach der Kündigung wird Ihre Umgebung archiviert. Nach 30 Tagen werden die Sicherungen gelöscht.
           - title: Was ist {{IDENTITY_NAME}}?
             text: |
-              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Sie melden sich damit bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} wird auch als eigenes Produkt angeboten.
+              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} wird außerdem als eigenständiges Produkt angeboten.
           - title: Kann ich meine eigene Domain nutzen?
             text: |
-              Das ist geplant. Zuerst erhält Ihre Umgebung eine Adresse unter der Domain der Plattform. Später verbinden Sie Ihre eigene Domain über einen DNS-Eintrag.
+              Das ist geplant. Zunächst erhält Ihre Umgebung eine Adresse unter der Domain der Plattform. Später verbinden Sie Ihre eigene Domain über einen DNS-Eintrag.
           - title: Wie verfolge ich die Entwicklung?
             text: |
               Die [Roadmap]({{ROADMAP_URL}}) zeigt die Reihenfolge der Phasen. Die [Website für Entwickler]({{DEV_SITE_URL}}) erklärt die Technik. Auf [GitHub]({{GITHUB_ORG_URL}}) sehen Sie den Code.
   en-GB:
     status: published
-    title: Support
-    summary: Where to find answers today and which support channels are planned for {{PRODUCT_NAME}}.
+    title: "Support: answers for today, channels for tomorrow"
+    summary: Where you can find answers today, and which support channels are planned for {{PRODUCT_NAME}} once the product launches.
     body: |
-      Our support team helps with questions about your account, billing and technology. Write to us using the form. You can also ask technical questions in public on GitHub.
+      Account, billing or technology: our support team will help. Write to us using the form. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
     sections:
       - id: anfrage
         layout: form
@@ -100,48 +100,48 @@ translations:
         items:
           - title: Technical questions
             icon: open
-            text: Ask technical questions in public on GitHub. You can also see every change to the code there.
+            text: Ask technical questions in public on GitHub. There you can also follow every change to the code, line by line.
             link:
               label: Go to the GitHub organisation
               href: "{{GITHUB_ORG_URL}}"
           - title: Problems with this website
             icon: log
-            text: If something on this website does not work, report it in the website's code repository.
+            text: If something on this website misbehaves, report it in the website's code repository. Every report makes it a little better.
             link:
               label: Report a problem
               href: "{{SITE_ISSUES_URL}}"
           - title: Support in the panel
             icon: support
             status: planned
-            text: After launch you will open requests in the panel. Response times will depend on your plan.
+            text: After launch you will open requests right in the panel, where the question arises. Response times will depend on your plan.
       - id: fragen
         layout: faq
         heading: Frequently asked questions
         items:
           - title: Can I use {{PRODUCT_NAME}} yet?
             text: |
-              No. The product is not available yet. It is being developed.
+              Not yet. The product is still being developed and is not available.
 
               No launch date has been announced. You can follow progress on the [roadmap]({{ROADMAP_URL}}).
           - title: Where will our data be stored?
             text: |
-              Platform data is planned to be stored on Hetzner servers in Germany and Finland. Under the Turkish data protection law KVKK, this is a transfer abroad.
+              Platform data is planned to be stored on Hetzner servers in Germany and Finland. Under the Turkish data protection law KVKK, this counts as a transfer abroad.
 
               Each company's data sits in its own database.
           - title: Is {{PRODUCT_NAME}} open source?
             text: |
-              Yes. Our own code is released under the MIT licence. The software we build on keeps its own licences. The list is on the [about us](page:company#lizenzen) page.
+              Yes. Our own code is released under the MIT licence. The software it builds on keeps its own licences. The full list is on the [about us](page:company#lizenzen) page.
           - title: Which applications will there be?
             text: |
-              The first application is [{{FIRST_APP_NAME}}](product:hrms-tr) for human resources. CRM and Webshop are planned for a later phase.
+              First comes [{{FIRST_APP_NAME}}](product:hrms-tr) for human resources. CRM and Webshop are planned for a later phase.
           - title: How is the AI assistant controlled?
             text: |
-              The assistant only proposes. Before a record changes, a person approves. The server checks that approval.
+              The assistant only proposes. Before a record changes, a person approves, and the server checks that approval.
 
-              The assistant works with your permissions and logs every action. Read more in the [guide to approvals](resource:ai-approval).
+              The assistant works with your permissions, never more, and logs every action. Read more in the [guide to approvals](resource:ai-approval).
           - title: What do the plans cost?
             text: |
-              Prices have not been announced yet. The plans are called Başlangıç, Büyüme and Kurumsal. There is also a trial. Details are on the [platform plans](product:platform#preise).
+              Prices have not been announced yet. The plans are called Başlangıç, Büyüme and Kurumsal, and there is also a trial. Details are on the [platform plans](product:platform#preise).
           - title: Is there a trial?
             text: |
               Yes. According to the project documents, the trial lasts 14 days. After that you choose a paid plan.
@@ -152,13 +152,13 @@ translations:
               After you leave, your site is archived. After 30 days the backups are deleted.
           - title: What is {{IDENTITY_NAME}}?
             text: |
-              {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application. {{IDENTITY_NAME}} will also be offered as a product of its own.
+              {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application. {{IDENTITY_NAME}} will also be offered as a product in its own right.
           - title: Can I use my own domain?
             text: |
-              That is planned. First your site gets an address under the platform's domain. Later you connect your own domain with a DNS record.
+              That is planned. At first your site gets an address under the platform's domain. Later you connect your own domain with a DNS record.
           - title: How can I follow progress?
             text: |
-              The [roadmap]({{ROADMAP_URL}}) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can see the code.
+              The [roadmap]({{ROADMAP_URL}}) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
   tr-TR:
     status: published
     title: Destek

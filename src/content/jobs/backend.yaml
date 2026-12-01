@@ -9,18 +9,18 @@ translations:
   de-DE:
     status: "published"
     slug: "backend-entwicklung-frappe"
-    title: "Backend-Entwicklung Frappe (m/w/d)"
-    summary: "Sie entwickeln Anwendungen und Schnittstellen auf Frappe und ERPNext."
+    title: "Backend-Entwicklung mit Frappe (m/w/d)"
+    summary: "Sie bauen Anwendungen und Schnittstellen auf Frappe und ERPNext, das Fundament, auf dem jede Firmenumgebung steht."
     location: "İstanbul oder remote"
     body: |
       ### Ihre Aufgaben
-      - Sie arbeiten im Team an echten Kundenanforderungen.
-      - Sie schreiben zuerst Tests und dann Code.
-      - Sie erklären Ihre Arbeit offen und verständlich.
+      - Sie entwickeln Anwendungen und APIs auf Frappe und ERPNext 16.
+      - Sie schreiben zuerst den Test, dann den Code, der ihn bestehen lässt.
+      - Sie erklären Ihre Entscheidungen so, dass auch Nicht-Entwickler folgen können.
 
       ### Was Sie mitbringen
-      - Erfahrung in einem ähnlichen Bereich
-      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+      - Mehrere Jahre Erfahrung mit Python und relationalen Datenbanken
+      - Gutes Deutsch oder Englisch, Türkisch ist ein Plus
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -31,17 +31,17 @@ translations:
     status: "published"
     slug: "backend-developer-frappe"
     title: "Backend developer, Frappe"
-    summary: "You build applications and APIs on Frappe and ERPNext."
+    summary: "You build applications and APIs on Frappe and ERPNext, the foundation every company site stands on."
     location: "İstanbul or remote"
     body: |
       ### Your tasks
-      - You work in a team on real customer requirements.
-      - You write tests first and code second.
-      - You explain your work openly and clearly.
+      - You build applications and APIs on Frappe and ERPNext 16.
+      - You write the test first, then the code that makes it pass.
+      - You explain your decisions so that non-developers can follow them.
 
       ### What you bring
-      - Experience in a similar field
-      - Good German or English, Turkish is a plus
+      - Several years of experience with Python and relational databases
+      - Good German or English, with Turkish a welcome plus
     sections:
       - id: "bewerbung"
         layout: "form"

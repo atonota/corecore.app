@@ -5,52 +5,52 @@ image: home-hero
 translations:
   de-DE:
     status: published
-    title: Alle Anwendungen Ihres Unternehmens in einem Panel
-    summary: "{{PRODUCT_NAME}} bündelt die Anwendungen Ihres Unternehmens in einem Panel. Das Panel ist zuerst für das Smartphone gestaltet. Ein KI-Assistent schlägt Arbeitsschritte vor. Eine Person gibt jeden Schritt frei."
+    title: Ein Panel für Ihr ganzes Unternehmen. Das letzte Wort haben Sie.
+    summary: "{{PRODUCT_NAME}} versammelt die Anwendungen Ihres Unternehmens in einem einzigen Panel, gestaltet zuerst für das Smartphone in der Jackentasche. Ein KI-Assistent schlägt den nächsten Schritt vor. Ausgeführt wird erst, was ein Mensch freigegeben hat."
     sections:
       - id: stand
         layout: legend
-        heading: Der heutige Stand
+        heading: Wo wir heute stehen
         intro: |
-          {{PRODUCT_NAME}} ist noch nicht verfügbar. Das Projektteam baut die Grundlage und die erste Anwendung.
+          {{PRODUCT_NAME}} ist noch nicht verfügbar. Gerade entstehen das Fundament und die erste Anwendung – Schicht für Schicht und öffentlich nachvollziehbar.
 
-          Jede Funktion auf dieser Website trägt einen Status. So sehen Sie ehrlich, was heute existiert.
+          Deshalb trägt jede Funktion auf dieser Website ein Etikett. So erkennen Sie bei jeder Zeile, ob sie den heutigen Stand beschreibt oder ein Vorhaben.
       - id: nutzen
         layout: cards
-        heading: Was {{PRODUCT_NAME}} Ihnen bieten soll
-        intro: Die folgenden Punkte beschreiben die Grundideen des Produkts. Neben jedem Punkt steht sein heutiger Status.
+        heading: Was {{PRODUCT_NAME}} leisten soll
+        intro: Sechs Grundgedanken tragen das Produkt. Neben jedem steht ehrlich, wie weit er heute gediehen ist.
         items:
           - title: Ein Panel für alles
             icon: panel
             status: progress
-            text: Ihre Anwendungen laufen im selben Panel. Listen, Formulare und Berichte sehen überall gleich aus. Ihr Team lernt nur eine Oberfläche.
+            text: Ihre Anwendungen öffnen sich im selben Panel. Listen, Formulare und Berichte folgen überall demselben Aufbau. Wer eine Ansicht kennt, kennt sie alle.
           - title: Für die Türkei gebaut
             icon: local
             status: progress
-            text: Die erste Anwendung folgt türkischen Regeln für Lohn und Urlaub. Die Anmeldeseiten erscheinen zuerst auf Türkisch.
+            text: Die erste Anwendung folgt türkischen Regeln für Lohn und Urlaub. Auch die Anmeldeseiten sprechen zuerst Türkisch. Örtliche Vorschriften sind hier kein Nachtrag, sondern der Ausgangspunkt.
           - title: Zuerst für das Smartphone
             icon: phone
             status: progress
-            text: Jede Ansicht entsteht zuerst für kleine Bildschirme. Danach wächst sie auf Tablet und Computer.
+            text: Jede Ansicht entsteht zuerst für den kleinen Bildschirm – für die Schichtleiterin, die zwischen zwei Rundgängen kurz aufs Telefon schaut. Erst danach wächst sie auf Tablet und Computer.
           - title: KI mit Freigabe
             icon: assistant
             status: progress
-            text: Der KI-Assistent schlägt einen Arbeitsschritt vor. Ohne die Freigabe einer Person läuft nichts. Jede Aktion wird protokolliert.
+            text: Der KI-Assistent schlägt einen Arbeitsschritt vor, mehr nicht. Ausgeführt wird erst, wenn eine Person zustimmt. Jede Aktion landet im Protokoll.
           - title: Datenschutz nach KVKK
             icon: privacy
             status: progress
-            text: KVKK ist das türkische Datenschutzgesetz. Das Produkt wird danach gestaltet. Ein KVKK-Programm ist in Arbeit.
+            text: KVKK ist das türkische Datenschutzgesetz. Das Produkt wird von Beginn an danach gestaltet, statt später nachgebessert zu werden. Ein KVKK-Programm ist in Arbeit.
           - title: Offener Quellcode
             icon: open
-            text: Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jeder kann ihn lesen. Auch die Projektunterlagen sind öffentlich.
+            text: Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz und ist für jeden lesbar. Auch Anforderungen, Entscheidungen und Roadmap liegen offen. Sie müssen uns nichts glauben – Sie können nachsehen.
       - id: produkte
         layout: products
         heading: Produkte
-        intro: Die erste Anwendung ist {{FIRST_APP_NAME}} für das Personalwesen. Sie läuft auf der {{PRODUCT_NAME}}-Plattform.
+        intro: Den Anfang macht {{FIRST_APP_NAME}}, die Anwendung für das Personalwesen. Sie läuft auf der {{PRODUCT_NAME}}-Plattform, und weitere Anwendungen sind auf derselben Grundlage geplant.
       - id: kunden
         layout: logos
         demo: true
-        heading: Unternehmen, die mit uns planen
+        heading: Diese Unternehmen planen bereits mit uns
         items:
           - title: Nordlicht Logistik
           - title: Atlas Ölçüm
@@ -64,21 +64,21 @@ translations:
         heading: In Zahlen
         items:
           - value: "12"
-            title: Pilotunternehmen testen das Panel
+            title: Pilotunternehmen erproben das Panel im Alltag
           - value: "-70 %"
             title: Bearbeitungszeit je Urlaubsantrag
           - value: "3"
-            title: Sprachen ab dem ersten Tag
+            title: Sprachen vom ersten Tag an
       - id: stimmen
         layout: quotes
         demo: true
-        heading: Was Pilotkunden sagen
+        heading: Stimmen aus dem Pilotbetrieb
         items:
-          - text: Unsere Schichtleitungen entscheiden jetzt auf dem Smartphone. Das spart jeden Tag Zeit.
+          - text: Früher lag ein Urlaubsantrag drei Tage im Postkorb. Heute entscheidet die Schichtleitung auf dem Smartphone, bevor der erste Lkw an der Rampe steht.
             title: M. Hartmann
             image: portrait-hartmann
             role: Leiterin Personal, Nordlicht Logistik GmbH
-          - text: Wir nutzen KI, ohne die Kontrolle abzugeben.
+          - text: Der Assistent erledigt die Vorarbeit, das letzte Wort behalten wir. Genau so wollten wir KI einsetzen.
             title: R. Ashdown
             image: portrait-ashdown
             role: Datenschutzbeauftragte, Brightwell Analytics Ltd.
@@ -88,35 +88,35 @@ translations:
       - id: ablauf
         layout: steps
         heading: So soll es funktionieren
-        intro: Wenn das Produkt startet, beginnt alles mit drei Schritten.
+        intro: Sobald das Produkt startet, beginnt alles mit drei Schritten.
         items:
           - title: Ihr Unternehmen erhält einen eigenen Bereich
-            text: Jedes Unternehmen bekommt eine eigene Umgebung und eine eigene Datenbank. Ihre Daten mischen sich nicht mit fremden Daten.
+            text: Jedes Unternehmen bekommt eine eigene Umgebung mit eigener Datenbank. Ihre Daten bleiben unter sich und vermischen sich nie mit denen anderer Firmen.
           - title: Ihr Team meldet sich sicher an
-            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein Konto reicht für alle Anwendungen.
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}}, das Identitätsprodukt des Projekts. Ein einziges Konto öffnet jede Anwendung.
           - title: Sie arbeiten im Panel
-            text: Alle Anwendungen öffnen sich im selben Panel. Der KI-Assistent macht Vorschläge. Die Entscheidung trifft immer eine Person.
+            text: Alle Anwendungen öffnen sich im selben Panel. Der KI-Assistent bereitet vor und macht Vorschläge. Die Entscheidung trifft immer eine Person.
       - id: sicherheit
         layout: cards
         heading: Sicherheit und Datenschutz
-        intro: Sicherheit gehört zur Grundlage des Produkts. Vier Grundregeln im Überblick.
+        intro: Sicherheit wird hier nicht nachträglich angeschraubt, sie steckt im Fundament. Vier Grundregeln im Überblick.
         items:
           - title: Eigene Datenbank je Unternehmen
             icon: database
             status: progress
-            text: Die Daten jedes Unternehmens liegen in seiner eigenen Datenbank.
+            text: Die Daten jedes Unternehmens liegen in einer eigenen Datenbank. Keine Tabelle wird mit einer anderen Firma geteilt.
           - title: Anmeldung mit {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: Die Anmeldung läuft über {{IDENTITY_NAME}}. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}}. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet. So gibt es genau einen Eingang statt vieler Seitentüren.
           - title: Daten auf Servern von Hetzner
             icon: server
             status: progress
-            text: Die Plattformdaten liegen auf Servern von Hetzner. Hetzner ist ein Hosting-Anbieter.
+            text: Die Plattformdaten liegen auf Servern von Hetzner, einem Hosting-Anbieter. Vorgesehen sind Standorte in Deutschland und Finnland.
           - title: Protokollierte Aktionen
             icon: log
             status: progress
-            text: Wichtige Änderungen werden protokolliert. Später sieht man, wer was geändert hat.
+            text: Wichtige Änderungen werden protokolliert. Wer hat was wann geändert? Das Protokoll hält die Antwort schwarz auf weiß fest.
         links:
           - label: Zum Trust Center
             to: page:trust
@@ -125,24 +125,24 @@ translations:
         demo: true
         heading: Pläne und Preise
         intro: |
-          Starten Sie mit einer kostenlosen Testphase von 14 Tagen. Danach wählen Sie zwischen Başlangıç (Einstieg), Büyüme (Wachstum) und Kurumsal (Enterprise).
+          Beginnen Sie mit 14 kostenlosen Testtagen, ohne Kreditkarte und ohne Verpflichtung. Danach wählen Sie zwischen Başlangıç (Einstieg), Büyüme (Wachstum) und Kurumsal (Enterprise).
 
           **Ab 19 € pro Person und Monat.** Alle Preise in Euro.
         links:
-          - label: Pläne ansehen
+          - label: Pläne vergleichen
             to: product:platform#preise
       - id: loesungen
         layout: solutions
         heading: Lösungen
-        intro: Diese Anwendungsfälle zeigen, wofür die Produkte gedacht sind.
+        intro: Diese Anwendungsfälle zeigen, wofür die Produkte gedacht sind – vom Urlaubsantrag in der Lagerhalle bis zur KI-Aktion, die auf eine Freigabe wartet.
       - id: ressourcen
         layout: resources
         heading: Leitfäden
-        intro: Kurze Leitfäden erklären die wichtigsten Ideen in einfacher Sprache.
+        intro: Kurze Leitfäden erklären die wichtigsten Ideen in klarer Sprache, ungefähr in der Zeit, die ein Kaffee zum Abkühlen braucht.
       - id: verfolgen
         layout: links
         heading: Die Entwicklung verfolgen
-        intro: Das Produkt ist noch nicht verfügbar. Projektunterlagen und Quellcode sind öffentlich.
+        intro: Das Produkt ist noch nicht verfügbar. Trotzdem geschieht nichts hinter verschlossenen Türen, denn Projektunterlagen und Quellcode sind öffentlich.
         links:
           - label: Zur Roadmap
             href: "{{ROADMAP_URL}}"
@@ -152,52 +152,52 @@ translations:
             href: "{{GITHUB_ORG_URL}}"
   en-GB:
     status: published
-    title: All your company apps in one panel
-    summary: "{{PRODUCT_NAME}} brings your company's applications together in one panel. The panel is designed for phones first. An AI assistant proposes tasks. A person approves every step."
+    title: One panel for your whole company. The final say is always yours.
+    summary: "{{PRODUCT_NAME}} gathers your company's applications in a single panel, designed first for the phone in your pocket. An AI assistant suggests the next step, and nothing runs until a person has approved it."
     sections:
       - id: stand
         layout: legend
         heading: Where things stand today
         intro: |
-          {{PRODUCT_NAME}} is not available yet. The project team is building the foundation and the first application.
+          {{PRODUCT_NAME}} is not available yet. The foundation and the first application are being built now, layer by layer and in public view.
 
-          Every capability on this site carries a status label. It tells you honestly what exists today.
+          That is why every capability on this site carries a label. In every line you can tell whether it describes what exists today or what is still to come.
       - id: nutzen
         layout: cards
-        heading: What {{PRODUCT_NAME}} aims to give you
-        intro: These points describe the core ideas of the product. Each one shows its current status.
+        heading: What {{PRODUCT_NAME}} sets out to do
+        intro: Six ideas carry the product. Beside each one is an honest note on how far it has come.
         items:
           - title: One panel for everything
             icon: panel
             status: progress
-            text: Your applications run in the same panel. Lists, forms and reports look the same everywhere. Your team learns one interface.
+            text: Your applications open in the same panel. Lists, forms and reports share one layout wherever you go. Learn one screen and you know them all.
           - title: Built for Türkiye
             icon: local
             status: progress
-            text: The first application follows Turkish payroll and leave rules. The sign-in screens come in Turkish first.
+            text: The first application follows Turkish payroll and leave rules. The sign-in screens speak Turkish first. Local regulation is the starting point, not an afterthought.
           - title: Phones first
             icon: phone
             status: progress
-            text: Every screen is designed for small screens first. It then grows to tablets and computers.
+            text: Every screen is designed for the small display first, for the shift lead who glances at her phone between two rounds of the warehouse. Only then does it grow to tablet and desktop.
           - title: AI that waits for approval
             icon: assistant
             status: progress
-            text: The AI assistant proposes a task. Nothing runs until a person approves it. Every action is logged.
+            text: The AI assistant proposes a task, nothing more. It runs only once a person agrees. Every action goes into the log.
           - title: Data protection under KVKK
             icon: privacy
             status: progress
-            text: KVKK is the Turkish data protection law. The product is designed around it. A KVKK programme is in progress.
+            text: KVKK is the Turkish data protection law. The product is designed around it from the outset rather than patched later. A KVKK programme is in progress.
           - title: Open source
             icon: open
-            text: The code of {{PRODUCT_NAME}} itself is released under the MIT licence. Anyone can read it. The project documents are public too.
+            text: The code of {{PRODUCT_NAME}} itself is released under the MIT licence, open for anyone to read. Requirements, decisions and the roadmap are public too. You need not take our word for it. You can check.
       - id: produkte
         layout: products
         heading: Products
-        intro: The first application is {{FIRST_APP_NAME}} for human resources. It runs on the {{PRODUCT_NAME}} platform.
+        intro: First comes {{FIRST_APP_NAME}}, the application for human resources. It runs on the {{PRODUCT_NAME}} platform, and further applications are planned on the same foundation.
       - id: kunden
         layout: logos
         demo: true
-        heading: Companies planning with us
+        heading: Companies already planning with us
         items:
           - title: Nordlicht Logistik
           - title: Atlas Ölçüm
@@ -211,7 +211,7 @@ translations:
         heading: In numbers
         items:
           - value: "12"
-            title: pilot companies test the panel
+            title: pilot companies testing the panel in daily work
           - value: "-70%"
             title: handling time per leave request
           - value: "3"
@@ -219,13 +219,13 @@ translations:
       - id: stimmen
         layout: quotes
         demo: true
-        heading: What pilot customers say
+        heading: Voices from the pilot
         items:
-          - text: Our shift leads now decide on their phones. That saves time every single day.
+          - text: A leave request used to sit in a tray for three days. Now our shift leads decide on their phones before the first lorry backs up to the loading bay.
             title: M. Hartmann
             image: portrait-hartmann
             role: Head of HR, Nordlicht Logistik GmbH
-          - text: We use AI without giving up control.
+          - text: The assistant does the groundwork, and the final say stays with us. That is exactly how we wanted to bring AI in.
             title: R. Ashdown
             image: portrait-ashdown
             role: Data Protection Officer, Brightwell Analytics Ltd.
@@ -235,35 +235,35 @@ translations:
       - id: ablauf
         layout: steps
         heading: How it is meant to work
-        intro: When the product opens, getting started takes three steps.
+        intro: Once the product launches, everything begins with three steps.
         items:
           - title: Your company gets its own space
-            text: Each company gets its own site and its own database. Your data never mixes with another company's data.
+            text: Each company gets its own site and its own database. Your records keep to themselves and never mingle with another company's data.
           - title: Your team signs in securely
-            text: Sign-in runs through {{IDENTITY_NAME}}, the project's identity product. One account opens every application.
+            text: Sign-in runs through {{IDENTITY_NAME}}, the project's identity product. A single account opens every application.
           - title: You work in the panel
-            text: All applications open in the same panel. The AI assistant makes suggestions. A person always makes the decision.
+            text: Every application opens in the same panel. The AI assistant prepares the ground and makes suggestions. A person always makes the decision.
       - id: sicherheit
         layout: cards
         heading: Security and data protection
-        intro: Security is part of the product's foundation. Here are four basic rules.
+        intro: Security is not bolted on afterwards. It sits in the foundation. Here are four ground rules.
         items:
           - title: A separate database per company
             icon: database
             status: progress
-            text: Each company's data sits in its own database.
+            text: Each company's data sits in its own database. No table is ever shared with another company.
           - title: Sign-in with {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: Sign-in runs through {{IDENTITY_NAME}}. Local password sign-in on company sites is switched off.
+            text: Sign-in runs through {{IDENTITY_NAME}}. Local password sign-in on company sites is switched off, so there is one front door instead of many side entrances.
           - title: Data on Hetzner servers
             icon: server
             status: progress
-            text: Platform data is stored on Hetzner servers. Hetzner is a hosting provider.
+            text: Platform data is stored on servers run by Hetzner, a hosting provider. Locations in Germany and Finland are planned.
           - title: Logged actions
             icon: log
             status: progress
-            text: Important changes are logged. Later you can see who changed what.
+            text: Important changes are logged. Who changed what, and when? The log keeps the answer in black and white.
         links:
           - label: Visit the trust centre
             to: page:trust
@@ -272,24 +272,24 @@ translations:
         demo: true
         heading: Plans and prices
         intro: |
-          Start with a free 14-day trial. Then choose between Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise).
+          Start with a free 14-day trial, with no credit card and no commitment. Then choose between Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise).
 
           **From €19 per person per month.** All prices in euros.
         links:
-          - label: See the plans
+          - label: Compare the plans
             to: product:platform#preise
       - id: loesungen
         layout: solutions
         heading: Solutions
-        intro: These use cases show what the products are meant for.
+        intro: These use cases show what the products are for, from the leave request on the warehouse floor to the AI action that waits for approval.
       - id: ressourcen
         layout: resources
         heading: Guides
-        intro: Short guides explain the key ideas in plain language.
+        intro: Short guides explain the key ideas in plain language, in roughly the time it takes a coffee to cool.
       - id: verfolgen
         layout: links
         heading: Follow the progress
-        intro: The product is not available yet. The project documents and the source code are public.
+        intro: The product is not available yet, but nothing happens behind closed doors. The project documents and the source code are public.
         links:
           - label: See the roadmap
             href: "{{ROADMAP_URL}}"

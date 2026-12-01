@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Dienstleistungen
-    summary: "Einführung, Schulung, Betreuung und Integrationen rund um {{PRODUCT_NAME}}."
+    summary: "Einführung, Schulung, Betreuung und Integrationen rund um {{PRODUCT_NAME}} – von Menschen, die erst Ihre Abläufe verstehen wollen, bevor sie etwas einrichten."
     body: |
-      Unser Team begleitet Sie vom ersten Gespräch bis zum laufenden Betrieb. Jede Leistung ist auf die Produkte von {{PRODUCT_NAME}} abgestimmt.
+      Gute Software allein verändert noch keinen Arbeitsalltag. Unser Team begleitet Sie vom ersten Gespräch bis zum laufenden Betrieb, und jede Leistung ist auf die Produkte von {{PRODUCT_NAME}} abgestimmt.
     sections:
       - id: alle
         layout: services
@@ -17,9 +17,9 @@ translations:
   en-GB:
     status: published
     title: Services
-    summary: "Implementation, training, managed support and integrations around {{PRODUCT_NAME}}."
+    summary: "Implementation, training, managed support and integrations around {{PRODUCT_NAME}} – from people who want to understand how you work before they set anything up."
     body: |
-      Our team supports you from the first conversation to day-to-day operation. Every service is designed around the {{PRODUCT_NAME}} products.
+      Good software alone does not change a working day. Our team stays with you from the first conversation to day-to-day operation, and every service is shaped around the {{PRODUCT_NAME}} products.
     sections:
       - id: alle
         layout: services

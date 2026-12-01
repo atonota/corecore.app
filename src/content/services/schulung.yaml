@@ -12,20 +12,20 @@ translations:
     status: "published"
     slug: "schulung"
     title: "Schulung"
-    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratoren."
+    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
     body: |
-      Wir schulen Ihr Team online oder vor Ort. Jede Schulung dauert höchstens zwei Stunden und arbeitet mit Ihren eigenen Daten.
+      Wir schulen Ihr Team online oder vor Ort. Keine Schulung dauert länger als zwei Stunden, und geübt wird an Ihren eigenen Daten statt an Lehrbuchfällen.
 
-      Administratoren lernen Rollen, Freigaben und Berichte. Führungskräfte lernen, Anträge schnell zu prüfen.
+      Administratoren lernen, Rollen, Freigaben und Berichte zu pflegen. Führungskräfte lernen, einen Antrag in Sekunden zu prüfen und zu entscheiden – auch zwischen zwei Terminen auf dem Smartphone.
   en-GB:
     status: "published"
     slug: "training"
     title: "Training"
-    summary: "Short, practical training for employees, managers and administrators."
+    summary: "Short, practical training for employees, managers and administrators – using your own data rather than invented examples."
     body: |
-      We train your team online or on site. Each session lasts two hours at most and uses your own data.
+      We train your team online or on site. No session runs longer than two hours, and people practise on your own data, not on textbook cases.
 
-      Administrators learn roles, approvals and reports. Managers learn to review requests quickly.
+      Administrators learn to manage roles, approvals and reports. Managers learn to review a request and decide in seconds, even on a phone between two meetings.
   tr-TR:
     status: "published"
     slug: "egitim"

@@ -14,29 +14,29 @@ translations:
   de-DE:
     status: "published"
     slug: "fuenf-schritte-zur-digitalen-personalakte"
-    title: "Fünf Schritte zur digitalen Personalakte"
-    summary: "Wie Sie Papierakten in einem Monat ablösen, ohne den Betrieb zu stören."
+    title: "Vom Aktenschrank zur digitalen Personalakte in fünf Schritten"
+    summary: "Der Aktenschrank im Personalbüro muss nicht an einem Wochenende verschwinden. Fünf Schritte, mit denen Sie Papierakten in einem Monat ablösen, ohne dass der Betrieb ins Stocken gerät."
     body: |
-      Viele Unternehmen bewahren Personalakten noch auf Papier auf. Der Umstieg gelingt am besten in kleinen Schritten.
+      In vielen Personalbüros steht er noch: der graue Aktenschrank, dessen unterste Schublade klemmt. Der Umstieg auf digitale Akten gelingt am besten in kleinen, ruhigen Schritten.
 
-      1. Klären Sie, welche Unterlagen wirklich nötig sind.
-      2. Legen Sie Rollen und Berechtigungen fest.
+      1. Klären Sie, welche Unterlagen wirklich in die Akte gehören.
+      2. Legen Sie Rollen und Berechtigungen fest, bevor das erste Dokument einzieht.
       3. Übernehmen Sie zuerst die Stammdaten.
-      4. Digitalisieren Sie laufende Vorgänge wie Urlaub.
-      5. Archivieren Sie alte Akten nach den gesetzlichen Fristen.
+      4. Digitalisieren Sie laufende Vorgänge wie den Urlaubsantrag.
+      5. Archivieren Sie alte Akten nach den gesetzlichen Aufbewahrungsfristen.
   en-GB:
     status: "published"
     slug: "five-steps-to-digital-personnel-files"
-    title: "Five steps to digital personnel files"
-    summary: "How to replace paper files within a month without disrupting daily work."
+    title: "From filing cabinet to digital personnel files in five steps"
+    summary: "The filing cabinet in the HR office need not vanish over a single weekend. Five steps that let you retire paper files within a month, without bringing daily work to a standstill."
     body: |
-      Many companies still keep personnel files on paper. The switch works best in small steps.
+      In many HR offices it is still there: the grey filing cabinet whose bottom drawer always sticks. The move to digital files works best in small, unhurried steps.
 
-      1. Agree which documents are really needed.
-      2. Define roles and permissions.
+      1. Agree which documents really belong in the file.
+      2. Define roles and permissions before the first document moves in.
       3. Move the master data first.
-      4. Digitise ongoing processes such as leave.
-      5. Archive old files according to the statutory periods.
+      4. Digitise ongoing processes such as leave requests.
+      5. Archive old files in line with the statutory retention periods.
   tr-TR:
     status: "published"
     slug: "dijital-ozluk-dosyasina-bes-adim"

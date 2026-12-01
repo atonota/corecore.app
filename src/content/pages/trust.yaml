@@ -6,34 +6,34 @@ translations:
   de-DE:
     status: published
     title: Trust Center
-    summary: Wie {{PRODUCT_NAME}} Sicherheit, Datenschutz und Betrieb angeht. Jeder Punkt trägt seinen heutigen Status.
+    summary: Wie {{PRODUCT_NAME}} Sicherheit, Datenschutz und Betrieb angeht – Punkt für Punkt und jeweils mit dem Stand, den er heute tatsächlich hat.
     body: |
-      Diese Punkte sind Anforderungen aus den Projektunterlagen. Das Produkt ist noch nicht live. Deshalb ist kein Punkt ein Zertifikat oder ein Prüfergebnis.
+      Vertrauen braucht nachprüfbare Angaben, keine großen Worte. Jeder Punkt mit Statusangabe ist eine Anforderung aus den Projektunterlagen. Das Produkt ist noch nicht live – deshalb ist keiner dieser Punkte ein Zertifikat oder ein Prüfergebnis.
     sections:
       - id: stand
         layout: legend
-        heading: Was die Statusangaben bedeuten
+        heading: So lesen Sie die Statusangaben
       - id: sicherheit
         layout: cards
         heading: IT-Sicherheit
-        intro: Anmeldung, Berechtigungen und Protokolle sind die Grundlage.
+        intro: "Alles beginnt mit drei Fragen: Wer meldet sich an, wer sieht was, und was wird festgehalten?"
         items:
           - title: Anmeldung mit {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: Ihr Passwort geben Sie nur auf der Anmeldeseite ein. Die Anwendungen sehen es nie. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
+            text: Ihr Passwort tippen Sie ausschließlich auf der Anmeldeseite ein. Die Anwendungen bekommen es nie zu sehen. Die lokale Passwort-Anmeldung der Firmenumgebungen ist abgeschaltet.
           - title: Berechtigungen auf dem Server
             icon: people
             status: ready
-            text: Jede Person sieht nur Datensätze, für die sie berechtigt ist. Der Server prüft das. Ein ausgeblendeter Knopf gilt nicht als Berechtigung.
+            text: Jede Person sieht nur die Datensätze, für die sie berechtigt ist – darüber entscheidet der Server, nicht die Oberfläche. Ein ausgeblendeter Knopf gilt nicht als Berechtigung.
           - title: Sitzungen mit Grenzen
             icon: log
             status: progress
-            text: Eine Sitzung endet nach einer Stunde ohne Aktivität. Sie dauert höchstens 24 Stunden. Wiederholte Fehlversuche werden begrenzt.
+            text: Nach einer Stunde ohne Aktivität endet eine Sitzung, spätestens aber nach 24 Stunden. Wiederholte Fehlversuche bei der Anmeldung werden begrenzt.
           - title: Starke Anmeldung
             icon: key
             status: progress
-            text: Passkeys und Zwei-Faktor-Anmeldung sind in Arbeit. Ein Passkey ist eine Anmeldung ohne Passwort über Ihr Gerät.
+            text: "Passkeys und die Zwei-Faktor-Anmeldung sind in Arbeit. Ein Passkey ersetzt das Passwort: Ihr eigenes Gerät bestätigt, dass Sie es sind."
           - title: Prüfprotokolle
             icon: log
             status: progress
@@ -41,74 +41,74 @@ translations:
           - title: Testumgebungen
             icon: server
             status: progress
-            text: Jede Änderung durchläuft drei Testumgebungen, bevor sie live geht. Sie heißen alpha, beta und rc.
+            text: "Keine Änderung geht direkt live. Jede durchläuft zuvor drei Testumgebungen: alpha, beta und rc."
       - id: datenschutz
         layout: cards
         heading: Datenschutz
-        intro: KVKK ist das türkische Datenschutzgesetz. Das Programm dafür umfasst diese Punkte.
+        intro: KVKK ist das türkische Datenschutzgesetz. Das Programm, das wir dafür aufbauen, umfasst die folgenden Punkte.
         items:
           - title: KVKK-Programm
             icon: privacy
             status: progress
-            text: Mit jedem Kunden wird ein Vertrag zur Datenverarbeitung geschlossen. Dazu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
+            text: Mit jedem Kunden wird ein Vertrag zur Datenverarbeitung geschlossen. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
           - title: Speicherort der Daten
             icon: server
             status: progress
-            text: Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland. Das Programm behandelt diese Übermittlung.
+            text: Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
           - title: Maskierung vor der KI
             icon: assistant
             status: progress
-            text: Bevor Daten an ein externes KI-Modell gehen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBAN werden nie gesendet.
+            text: Bevor Daten ein externes KI-Modell erreichen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBAN werden nie an ein solches Modell gesendet.
           - title: Hinweis bei der ersten Anmeldung
             icon: log
             status: planned
-            text: Beim ersten Öffnen des Panels erscheint ein Datenschutzhinweis. Zustimmungen werden mit ihrer Version gespeichert.
+            text: Wenn Sie das Panel zum ersten Mal öffnen, erscheint ein Datenschutzhinweis. Jede Zustimmung wird mit ihrer Version gespeichert.
           - title: Datenexport
             icon: transfer
             status: planned
-            text: Sie können alle Ihre Daten als verschlüsselte Sicherung aus dem Panel herunterladen.
+            text: Sie können Ihre Daten vollständig als verschlüsselte Sicherung aus dem Panel herunterladen.
           - title: Kündigung und Löschung
             icon: trash
             status: progress
-            text: Wenn Sie gehen, wird Ihre Umgebung zuerst archiviert. Nach der vertraglichen Frist werden die Sicherungen gelöscht. Laut Projektentscheidung sind das 30 Tage. Eine signierte Bestätigung belegt die Löschung.
+            text: Wenn Sie gehen, wird Ihre Umgebung zuerst archiviert. Nach Ablauf der vertraglichen Frist – laut Projektentscheidung 30 Tage – werden die Sicherungen gelöscht. Eine signierte Bestätigung belegt die Löschung.
       - id: kontinuitaet
         layout: cards
         heading: Betrieb und Support
-        intro: Sicherungen, Wiederherstellung und Support für den laufenden Betrieb.
+        intro: "Sicherungen, Wiederherstellung und Support: die Vorkehrungen für den Tag, an dem etwas schiefgeht."
         items:
           - title: Verschlüsselte Sicherungen
             icon: layers
             status: progress
-            text: Sicherungen werden täglich verschlüsselt in einem getrennten Speicher abgelegt.
+            text: Jeden Tag wird eine verschlüsselte Sicherung angelegt und in einem getrennten Speicher abgelegt.
           - title: Geprüfte Wiederherstellung
             icon: layers
             status: progress
-            text: Die Wiederherstellung aus einer Sicherung wird regelmäßig geprobt.
+            text: Eine Sicherung ist nur so gut wie ihre Wiederherstellung. Deshalb wird die Wiederherstellung regelmäßig geprobt.
           - title: Support-Stufen
             icon: support
             status: planned
-            text: Antwortzeiten richten sich nach dem Plan. Arbeitszeiten und Feiertage in der Türkei werden berücksichtigt.
+            text: Wie schnell Sie eine Antwort erhalten, richtet sich nach Ihrem Plan. Arbeitszeiten und Feiertage in der Türkei werden dabei berücksichtigt.
           - title: Support-Zugang nur mit Zustimmung
             icon: key
             status: planned
-            text: Das Support-Team betritt Ihre Umgebung nur mit Ihrer Zustimmung und nur für eine bestimmte Zeit. Jeder Zugang wird mit Grund protokolliert.
+            text: Das Support-Team betritt Ihre Umgebung nur mit Ihrer Zustimmung und nur für eine festgelegte Zeit. Jeder Zugang wird mit seinem Grund protokolliert.
       - id: organisationen
         layout: cards
         heading: Für große Organisationen
-        intro: Diese Punkte stehen in den Projektunterlagen. Sie sind heute kein Vertragsbestandteil.
+        intro: Diese Punkte stehen in den Projektunterlagen. Heute ist keiner von ihnen Vertragsbestandteil.
         items:
           - title: Pflicht zur Firmenanmeldung
             icon: building
             status: progress
-            text: Ihre Organisation kann die Firmenanmeldung verpflichtend machen. Dann umgeht niemand diese Regel mit einem privaten Konto.
+            text: Ihre Organisation kann die Anmeldung über das Firmenkonto zur Pflicht machen. Dann kann niemand diese Regel mit einem privaten Konto umgehen.
           - title: Sichere Kontoverknüpfung
             icon: link
             status: progress
-            text: Ein externes Konto wird nie nur wegen gleicher E-Mail-Adresse verknüpft. Wer eine Verknüpfung hinzufügt, bestätigt seine Identität erneut.
+            text: Eine gleiche E-Mail-Adresse allein verknüpft nie ein externes Konto. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut seine Identität.
           - title: Getrennte Ressourcen
             icon: database
             status: planned
-            text: Für sensible Daten sind drei Stufen geplant. Gemeinsame Infrastruktur, eine eigene Anwendungsumgebung oder ein eigener Server.
+            text: "Für sensible Daten sind drei Stufen geplant: gemeinsame Infrastruktur, eine eigene Anwendungsumgebung oder ein eigener Server."
           - title: Vier-Augen-Prinzip
             icon: people
             status: planned
@@ -117,30 +117,30 @@ translations:
         layout: cards
         demo: true
         heading: Zertifikate und Nachweise
-        intro: Unabhängige Prüfungen bestätigen unsere Prozesse. Die Berichte erhalten Kunden auf Anfrage.
+        intro: Unabhängige Prüferinnen und Prüfer nehmen unsere Prozesse regelmäßig unter die Lupe. Die vollständigen Berichte erhalten Kunden auf Anfrage.
         items:
           - title: ISO/IEC 27001 (Demo)
             icon: key
-            text: Informationssicherheits-Managementsystem für Entwicklung und Betrieb der Plattform.
+            text: Zertifiziertes Managementsystem für Informationssicherheit, das Entwicklung und Betrieb der Plattform gleichermaßen umfasst.
           - title: ISO/IEC 27701 (Demo)
             icon: privacy
-            text: Erweiterung für den Schutz personenbezogener Daten.
+            text: "Die Erweiterung für den Datenschutz: Sie regelt, wie personenbezogene Daten verarbeitet und geschützt werden."
           - title: Penetrationstest 2026 (Demo)
             icon: log
-            text: Jährlicher Test durch ein unabhängiges Prüfteam. Alle kritischen Befunde wurden behoben.
+            text: Einmal im Jahr greift ein unabhängiges Team die Plattform gezielt an. Alle kritischen Befunde der letzten Runde sind behoben.
       - id: vertraege
         layout: links
         heading: Verträge zur Datenverarbeitung
-        intro: Hier finden Sie den Auftragsverarbeitungsvertrag und die aktuelle Liste der Unterauftragsverarbeiter.
+        intro: Hier finden Sie den Auftragsverarbeitungsvertrag und die aktuelle Liste der Unterauftragsverarbeiter – schwarz auf weiß.
         links:
-          - label: Auftragsverarbeitungsvertrag
+          - label: Auftragsverarbeitungsvertrag lesen
             to: page:data_processing
-          - label: Unterauftragsverarbeiter
+          - label: Unterauftragsverarbeiter ansehen
             to: page:subprocessors
       - id: website
         layout: prose
         heading: Diese Website
-        intro: Diese Website setzt keine Cookies. Sie verfolgt keine Besucher und erhebt keine personenbezogenen Daten. Sie wird über GitHub Pages ausgeliefert.
+        intro: Diese Website kommt ohne Cookies aus. Sie verfolgt keine Besucher und erhebt keine personenbezogenen Daten. Ausgeliefert wird sie über GitHub Pages.
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
@@ -149,46 +149,46 @@ translations:
   en-GB:
     status: published
     title: Trust centre
-    summary: How {{PRODUCT_NAME}} approaches security, data protection and operations. Each point shows its current status.
+    summary: How {{PRODUCT_NAME}} approaches security, data protection and operations – point by point, each with the status it genuinely has today.
     body: |
-      These points are requirements from the project documents. The product is not live yet. So none of them is a certificate or an audit result.
+      Trust rests on claims you can check, not on grand words. Every point with a status label is a requirement from the project documents. The product is not live yet, so none of them is a certificate or an audit result.
     sections:
       - id: stand
         layout: legend
-        heading: What the status labels mean
+        heading: How to read the status labels
       - id: sicherheit
         layout: cards
         heading: Information security
-        intro: Sign-in, permissions and logs form the foundation.
+        intro: "Three questions come first: who signs in, who sees what, what gets recorded?"
         items:
           - title: Sign-in with {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: You type your password only on the sign-in page. The applications never see it. Local password sign-in on company sites is switched off.
+            text: You type your password on the sign-in page and nowhere else. The applications never see it. Local password sign-in on company sites is switched off.
           - title: Permissions on the server
             icon: people
             status: ready
-            text: Each person sees only the records they are allowed to see. The server checks this. Hiding a button does not count as a permission.
+            text: Each person sees only the records they are entitled to see – the server decides, not the screen. Hiding a button does not count as a permission.
           - title: Sessions with limits
             icon: log
             status: progress
-            text: A session ends after one hour without activity. It lasts 24 hours at most. Repeated failed sign-in attempts are limited.
+            text: A session ends after an hour without activity, and after 24 hours at the latest. Repeated failed sign-in attempts are limited.
           - title: Strong sign-in
             icon: key
             status: progress
-            text: Passkeys and two-factor sign-in are in progress. A passkey lets your device confirm who you are without a password.
+            text: "Passkeys and two-factor sign-in are in progress. A passkey replaces the password: your own device confirms that it is you."
           - title: Audit logs
             icon: log
             status: progress
-            text: Changes to records and actions of the AI are logged. Activity and access logs are kept for 365 days.
+            text: Changes to records and actions taken by the AI are logged. Activity and access logs are kept for 365 days.
           - title: Test environments
             icon: server
             status: progress
-            text: Every change passes three test environments before it goes live. They are called alpha, beta and rc.
+            text: "No change goes straight to live. Each one first passes through three test environments: alpha, beta and rc."
       - id: datenschutz
         layout: cards
         heading: Data protection
-        intro: KVKK is the Turkish data protection law. The programme for it covers these points.
+        intro: KVKK is the Turkish data protection law. The programme we are building around it covers the following points.
         items:
           - title: KVKK programme
             icon: privacy
@@ -197,61 +197,61 @@ translations:
           - title: Where the data lives
             icon: server
             status: progress
-            text: Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this is a transfer abroad. The programme deals with this transfer.
+            text: Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this counts as a transfer abroad, and the programme treats it as one.
           - title: Masking before the AI
             icon: assistant
             status: progress
-            text: Personal details are masked before data reaches an external AI model. Turkish identity numbers and IBANs are never sent.
+            text: Personal details are masked before data reaches an external AI model. Turkish identity numbers and IBANs are never sent to such a model.
           - title: Notice at first sign-in
             icon: log
             status: planned
-            text: A privacy notice appears the first time you open the panel. Consents are stored with their version.
+            text: The first time you open the panel, a privacy notice appears. Each consent is stored together with its version.
           - title: Data export
             icon: transfer
             status: planned
-            text: You can download all your data from the panel as an encrypted backup.
+            text: You can download all of your data from the panel as an encrypted backup.
           - title: Leaving and deletion
             icon: trash
             status: progress
-            text: If you leave, your site is archived first. When the contractual period ends, the backups are deleted. The project decision sets this at 30 days. A signed confirmation proves the deletion.
+            text: If you leave, your site is archived first. Once the contractual period ends – 30 days, under the project decision – the backups are deleted. A signed confirmation proves the deletion.
       - id: kontinuitaet
         layout: cards
         heading: Service continuity and support
-        intro: Backups, restores and support for day-to-day operation.
+        intro: "Backups, restores and support: the provisions for the day something goes wrong."
         items:
           - title: Encrypted backups
             icon: layers
             status: progress
-            text: Backups are stored every day, encrypted, in a separate storage.
+            text: An encrypted backup is made every day and kept in separate storage.
           - title: Tested restores
             icon: layers
             status: progress
-            text: Restoring from a backup is rehearsed regularly.
+            text: A backup is only as good as its restore. That is why restoring from a backup is rehearsed regularly.
           - title: Support levels
             icon: support
             status: planned
-            text: Response times will depend on the plan. Working hours and public holidays in Türkiye are taken into account.
+            text: How quickly you hear back will depend on your plan. Working hours and public holidays in Türkiye are taken into account.
           - title: Support access only with consent
             icon: key
             status: planned
-            text: The support team enters your site only with your consent and only for a set time. Every access is logged with its reason.
+            text: The support team enters your site only with your consent and only for a set period. Every access is logged together with its reason.
       - id: organisationen
         layout: cards
         heading: For larger organisations
-        intro: These points are in the project documents. None of them is a contract term today.
+        intro: These points appear in the project documents. None of them is a contract term today.
         items:
           - title: Mandatory company sign-in
             icon: building
             status: progress
-            text: Your organisation can make company sign-in mandatory. Then nobody can bypass the rule with a personal account.
+            text: Your organisation can make company sign-in mandatory. Nobody can then sidestep the rule with a personal account.
           - title: Safe account linking
             icon: link
             status: progress
-            text: An outside account is never linked just because the email address matches. Anyone adding a link confirms their identity again.
+            text: A matching email address alone never links an outside account. Anyone adding a link confirms their identity again first.
           - title: Separated resources
             icon: database
             status: planned
-            text: Three levels are planned for sensitive data. Shared infrastructure, a separate application environment or a dedicated server.
+            text: "Three levels are planned for sensitive data: shared infrastructure, a separate application environment or a dedicated server."
           - title: Second-person approval
             icon: people
             status: planned
@@ -260,30 +260,30 @@ translations:
         layout: cards
         demo: true
         heading: Certificates and evidence
-        intro: Independent audits confirm our processes. Customers receive the reports on request.
+        intro: Independent auditors examine our processes at regular intervals. Customers receive the full reports on request.
         items:
           - title: ISO/IEC 27001 (Demo)
             icon: key
-            text: Information security management system for developing and running the platform.
+            text: A certified information security management system covering both the development and the operation of the platform.
           - title: ISO/IEC 27701 (Demo)
             icon: privacy
-            text: Extension for the protection of personal data.
+            text: "The privacy extension: it governs how personal data is processed and protected."
           - title: Penetration test 2026 (Demo)
             icon: log
-            text: Annual test by an independent team. All critical findings have been fixed.
+            text: Once a year an independent team attacks the platform on purpose. Every critical finding from the latest round has been fixed.
       - id: vertraege
         layout: links
         heading: Data processing and sub-processors
-        intro: Here you find the data processing agreement and the current list of sub-processors.
+        intro: Here you will find the data processing agreement and the current list of sub-processors, in black and white.
         links:
-          - label: Data processing agreement
+          - label: Read the data processing agreement
             to: page:data_processing
-          - label: Sub-processors
+          - label: See the sub-processors
             to: page:subprocessors
       - id: website
         layout: prose
         heading: This website
-        intro: This website sets no cookies. It does not track visitors or collect personal data. It is served by GitHub Pages.
+        intro: This website does without cookies. It does not track visitors or collect personal data. It is served by GitHub Pages.
         links:
           - label: Read the privacy notice
             to: page:privacy

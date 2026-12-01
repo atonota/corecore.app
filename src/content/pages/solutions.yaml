@@ -6,9 +6,9 @@ translations:
   de-DE:
     status: published
     title: Lösungen
-    summary: Anwendungsfälle, für die {{PRODUCT_NAME}} gedacht ist, mit den passenden Produkten.
+    summary: Anwendungsfälle aus dem Arbeitsalltag, für die {{PRODUCT_NAME}} gedacht ist – jeweils mit den Produkten, die sie tragen.
     body: |
-      Eine Lösung beschreibt einen konkreten Bedarf in Ihrem Unternehmen. Sie zeigt, welche Produkte dafür gedacht sind und wie weit sie heute sind.
+      Eine Lösung beginnt nicht bei der Software, sondern bei einem konkreten Bedarf in Ihrem Unternehmen. Sie zeigt, welche Produkte dafür gedacht sind und wie weit diese heute sind.
     sections:
       - id: alle
         layout: solutions
@@ -16,9 +16,9 @@ translations:
   en-GB:
     status: published
     title: Solutions
-    summary: Use cases that {{PRODUCT_NAME}} is meant for, with the products that serve them.
+    summary: Everyday use cases that {{PRODUCT_NAME}} is meant for, each with the products that carry it.
     body: |
-      A solution describes a concrete need in your company. It shows which products are meant for it and how far they are today.
+      A solution starts not with software but with a concrete need in your company. It shows which products are meant for it and how far along they are today.
     sections:
       - id: alle
         layout: solutions

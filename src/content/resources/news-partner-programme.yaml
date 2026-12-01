@@ -12,17 +12,17 @@ translations:
   de-DE:
     status: "published"
     slug: "partnerprogramm-gestartet"
-    title: "Partnerprogramm gestartet"
-    summary: "Beratungshäuser können ab sofort Partner werden."
+    title: "Partnerprogramm für Beratungshäuser gestartet"
+    summary: "Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen, können ab sofort Partner werden. Sie erhalten Schulung, Material und einen festen Ansprechpartner, damit jede Einführung auf solidem Grund steht."
     body: |
-      Mit dem neuen Partnerprogramm unterstützen wir Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen. Mehr dazu auf der Seite [Partner werden](page:partners).
+      Die besten Einführungen entstehen nah am Kunden, oft an dessen eigenem Besprechungstisch. Darum unterstützen wir ab sofort Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen. Stufen und Leistungen finden Sie auf der Seite [Partner werden](page:partners).
   en-GB:
     status: "published"
     slug: "partner-programme-launched"
-    title: "Partner programme launched"
-    summary: "Consultancies can now become partners."
+    title: "Partner programme for consultancies launched"
+    summary: "Consultancies that introduce {{PRODUCT_NAME}} to their clients can now become partners. They receive training, materials and a named contact, so that every rollout stands on solid ground."
     body: |
-      With the new partner programme we support consultancies that introduce {{PRODUCT_NAME}} to their customers. Read more on the [partner page](page:partners).
+      The best rollouts happen close to the client, often at the client’s own meeting table. That is why, from today, we support consultancies that introduce {{PRODUCT_NAME}} to their clients. Tiers and benefits are on the [partner page](page:partners).
   tr-TR:
     status: "published"
     slug: "is-ortakligi-programi-basladi"

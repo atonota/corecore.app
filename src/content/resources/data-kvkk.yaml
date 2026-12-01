@@ -11,41 +11,45 @@ translations:
   de-DE:
     status: "published"
     slug: "ihre-daten-und-kvkk"
-    title: "Ihre Daten und das KVKK"
-    summary: "Wo Ihre Daten liegen, wie sie getrennt werden und was das türkische Datenschutzgesetz verlangt."
+    title: "Wo Ihre Daten liegen – und was das türkische KVKK dazu sagt"
+    summary: "In Deutschland und Finnland, jedes Unternehmen in seiner eigenen Datenbank: So speichert {{PRODUCT_NAME}} Ihre Daten. Was das türkische Datenschutzgesetz KVKK dazu verlangt und wie das KVKK-Programm darauf antwortet."
     body: |
-      KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. {{PRODUCT_NAME}} wird danach gestaltet.
+      KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. Wer die europäische DSGVO kennt, findet darin viele vertraute Grundsätze. {{PRODUCT_NAME}} wird nach diesem Gesetz gestaltet.
 
       ### Wo die Daten liegen
-      Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Nach KVKK ist das eine Übermittlung ins Ausland. Das KVKK-Programm regelt diese Übermittlung.
+      Die Plattformdaten liegen auf Servern von Hetzner in Deutschland und Finnland. Für das KVKK ist das eine Übermittlung ins Ausland, und genau diese Übermittlung regelt das KVKK-Programm.
 
       ### Wie die Daten getrennt sind
-      Jedes Unternehmen hat eine eigene Umgebung und eine eigene Datenbank.
+      Jedes Unternehmen hat eine eigene Umgebung mit einer eigenen Datenbank. Ihre Daten teilen sich also keinen Tisch mit den Daten anderer Kunden.
 
       ### Was das Programm umfasst
       - Ein Vertrag zur Datenverarbeitung mit jedem Kunden
-      - Die Eintragung bei VERBİS
+      - Die Eintragung im VERBİS, dem Register der türkischen Datenschutzbehörde für Verantwortliche
       - Ein Verzeichnis aller Datenempfänger im Ausland
       - Ein Plan für die ersten 72 Stunden nach einer Datenpanne
+
+      {{PRODUCT_NAME}} ist noch nicht verfügbar. Dieser Leitfaden beschreibt, wie der Schutz Ihrer Daten geplant ist.
   en-GB:
     status: "published"
     slug: "your-data-and-kvkk"
-    title: "Your data and KVKK"
-    summary: "Where your data lives, how it is kept apart and what the Turkish data protection law requires."
+    title: "Where your data lives, and what Turkey’s KVKK says about it"
+    summary: "In Germany and Finland, each company in a database of its own: this is how {{PRODUCT_NAME}} stores your data. What the Turkish data protection law KVKK requires, and how the KVKK programme responds."
     body: |
-      KVKK is the Turkish law on the protection of personal data. {{PRODUCT_NAME}} is designed around it.
+      KVKK is the Turkish law on the protection of personal data. Anyone who knows the European GDPR will recognise many of its principles. {{PRODUCT_NAME}} is being designed around it.
 
       ### Where the data lives
-      Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK this is a transfer abroad. The KVKK programme governs this transfer.
+      Platform data is stored on Hetzner servers in Germany and Finland. Under KVKK, that counts as a transfer abroad, and it is precisely this transfer that the KVKK programme governs.
 
       ### How the data is kept apart
-      Each company has its own site and its own database.
+      Each company has its own site and its own database. Your data never shares a table with anyone else’s.
 
       ### What the programme covers
       - A data processing agreement with every customer
-      - Registration with VERBİS
+      - Registration with VERBİS, the Turkish data protection authority’s register of data controllers
       - An inventory of every recipient abroad
       - A plan for the first 72 hours after a data breach
+
+      {{PRODUCT_NAME}} is not available yet. This guide describes how the protection of your data is planned.
   tr-TR:
     status: "published"
     slug: "verileriniz-ve-kvkk"

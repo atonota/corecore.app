@@ -8,9 +8,9 @@ translations:
   de-DE:
     status: published
     title: Unterauftragsverarbeiter
-    summary: Diese Unternehmen verarbeiten im Auftrag der Musterfirma GmbH Daten für {{PRODUCT_NAME}}.
+    summary: Diese Unternehmen verarbeiten im Auftrag der Musterfirma GmbH Daten für {{PRODUCT_NAME}}, jeweils mit Zweck und Standort.
     body: |
-      Über neue Unterauftragsverarbeiter informieren wir unsere Kunden 30 Tage vorher.
+      Über jeden neuen Unterauftragsverarbeiter informieren wir unsere Kunden 30 Tage im Voraus.
     sections:
       - id: liste
         layout: table
@@ -23,9 +23,9 @@ translations:
   en-GB:
     status: published
     title: Sub-processors
-    summary: These companies process data for {{PRODUCT_NAME}} on behalf of Musterfirma GmbH.
+    summary: These companies process data for {{PRODUCT_NAME}} on behalf of Musterfirma GmbH, each listed with its purpose and location.
     body: |
-      We inform our customers about new sub-processors 30 days in advance.
+      We inform our customers about every new sub-processor 30 days in advance.
     sections:
       - id: liste
         layout: table

@@ -6,10 +6,10 @@ demo: true
 translations:
   de-DE:
     status: published
-    title: Karriere
-    summary: Arbeiten Sie mit uns an offener Software für Unternehmen. Offene Stellen, Arbeitsweise und Bewerbungsablauf.
+    title: "Karriere: Arbeit, die sich sehen lassen kann"
+    summary: Arbeiten Sie mit uns an offener Software für Unternehmen. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Weg Ihrer Bewerbung, Schritt für Schritt.
     body: |
-      Wir bauen eine offene Grundlage für Unternehmenssoftware. Dafür suchen wir Menschen, die sorgfältig arbeiten und gern erklären.
+      Wir bauen ein offenes Fundament für Unternehmenssoftware. Dafür suchen wir Menschen, die gründlich arbeiten, gern erklären und lieber einmal zu oft fragen als einmal zu wenig.
     sections:
       - id: stellen
         layout: jobs
@@ -20,31 +20,31 @@ translations:
         items:
           - title: Remote zuerst
             icon: phone
-            text: Sie arbeiten von dort, wo Sie gut arbeiten. Zweimal im Jahr treffen wir uns alle.
+            text: Sie arbeiten dort, wo Ihnen die besten Gedanken kommen, ob am Küchentisch in Leipzig oder im Café in Kadıköy. Zweimal im Jahr kommt das ganze Team an einem Ort zusammen.
           - title: Zeit zum Lernen
             icon: layers
-            text: Jede Person hat ein jährliches Budget für Kurse, Bücher und Konferenzen.
+            text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen. Dazu kommen vier Lerntage, an denen niemand Sie für ein Meeting einplant.
           - title: Offene Arbeit
             icon: open
-            text: Ihr Code ist öffentlich. Sie zeigen Ihre Arbeit der ganzen Welt.
+            text: Ihr Code ist öffentlich und trägt Ihren Namen. Was Sie hier bauen, können Sie jedem zeigen, der danach fragt.
       - id: ablauf
         layout: steps
         heading: So läuft die Bewerbung
         items:
           - title: Bewerbung senden
-            text: Sie senden uns Ihr Profil über das Formular der Stelle.
+            text: Sie senden uns Ihr Profil über das Formular der Stelle. Ein Anschreiben ist willkommen, aber keine Pflicht.
           - title: Kennenlernen
-            text: Ein Gespräch von 45 Minuten mit dem Team.
+            text: Ein Gespräch von 45 Minuten mit zwei Menschen aus dem Team. Sie fragen uns dabei ebenso viel wie wir Sie.
           - title: Praxisaufgabe
-            text: Eine kleine, bezahlte Aufgabe aus dem echten Alltag.
+            text: Eine kleine, bezahlte Aufgabe aus dem echten Alltag, kein Rätsel an der Tafel. Danach besprechen wir Ihre Lösung gemeinsam.
           - title: Entscheidung
-            text: Sie erhalten innerhalb einer Woche eine Antwort.
+            text: Sie erhalten innerhalb einer Woche eine Antwort, auch wenn sie Nein lautet. Auf Wunsch sagen wir Ihnen ehrlich, warum.
   en-GB:
     status: published
-    title: Careers
-    summary: Build open software for companies with us. Open roles, how we work and how to apply.
+    title: "Careers: work you can show the world"
+    summary: Build open software for companies with us. Here you will find open roles, the way we work and every step of the application process.
     body: |
-      We are building an open foundation for business software. We are looking for people who work carefully and enjoy explaining things.
+      We are building an open foundation for business software. We are looking for people who work thoroughly, enjoy explaining things and would rather ask once too often than once too seldom.
     sections:
       - id: stellen
         layout: jobs
@@ -55,25 +55,25 @@ translations:
         items:
           - title: Remote first
             icon: phone
-            text: Work from wherever you work well. The whole team meets twice a year.
+            text: Work wherever your best thinking happens, at a kitchen table in Leeds or a café in Kadıköy. Twice a year the whole team gathers in one place.
           - title: Time to learn
             icon: layers
-            text: Everyone has a yearly budget for courses, books and conferences.
+            text: Everyone receives a yearly budget of €1,500 for courses, books and conferences. On top come four learning days on which nobody books you into a meeting.
           - title: Work in the open
             icon: open
-            text: Your code is public. You show your work to the whole world.
+            text: Your code is public and carries your name. Whatever you build here, you can show to anyone who asks.
       - id: ablauf
         layout: steps
         heading: How applying works
         items:
           - title: Send your application
-            text: Send us your profile using the form on the job page.
+            text: Send us your profile using the form on the job page. A cover letter is welcome but not required.
           - title: Get to know us
-            text: A 45-minute conversation with the team.
+            text: A 45-minute conversation with two people from the team. You ask us as many questions as we ask you.
           - title: Practical task
-            text: A small, paid task from real day-to-day work.
+            text: A small, paid task drawn from real day-to-day work, not a puzzle on a whiteboard. Afterwards we talk your solution through together.
           - title: Decision
-            text: You receive an answer within one week.
+            text: You receive an answer within one week, even when it is a no. If you wish, we will tell you honestly why.
   tr-TR:
     status: published
     title: Kariyer

@@ -8,7 +8,7 @@ translations:
   de-DE:
     status: published
     title: Impressum
-    summary: Angaben zum Anbieter dieser Website.
+    summary: "Angaben zum Anbieter dieser Website: Anschrift, Vertretung, Kontakt und Registereintrag."
     body: |
       ### Anbieter
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
@@ -20,14 +20,14 @@ translations:
       Telefon: +49 30 1234567, E-Mail: info@example.com
 
       ### Registereintrag
-      Amtsgericht Musterstadt, HRB 12345
+      Registergericht: Amtsgericht Musterstadt, Registernummer: HRB 12345
 
       ### Umsatzsteuer-Identifikationsnummer
       DE123456789
   en-GB:
     status: published
     title: Imprint
-    summary: Legal information about the provider of this website.
+    summary: "Legal information about the provider of this website: address, representation, contact details and registration."
     body: |
       ### Provider
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
@@ -36,10 +36,10 @@ translations:
       Lena Brandt, Managing Director
 
       ### Contact
-      Phone: +49 30 1234567, email: info@example.com
+      Telephone: +49 30 1234567, email: info@example.com
 
       ### Commercial register
-      Local court of Musterstadt, HRB 12345
+      Register court: Musterstadt Local Court (Amtsgericht), registration number: HRB 12345
 
       ### VAT identification number
       DE123456789

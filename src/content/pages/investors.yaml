@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Investor Relations
-    summary: Kennzahlen, Gesellschafterstruktur und Kontakt für Investoren.
+    summary: Kennzahlen, Gesellschafterstruktur und ein direkter Draht für Ihre Fragen. Das Wichtigste über die Musterfirma GmbH für Investoren auf einen Blick.
     body: |
-      Die Musterfirma GmbH ist ein unabhängiges Softwareunternehmen. Hier finden Investoren die wichtigsten Kennzahlen und ihre Ansprechperson.
+      Die Musterfirma GmbH ist ein unabhängiges Softwareunternehmen, mehrheitlich in der Hand ihrer Gründer und Mitarbeitenden. Hier finden Investoren die wichtigsten Kennzahlen und ihre Ansprechperson.
     sections:
       - id: kennzahlen
         layout: stats
@@ -32,13 +32,13 @@ translations:
       - id: kontakt
         layout: prose
         heading: Kontakt für Investoren
-        intro: Schreiben Sie an investor@example.com. Termine vereinbaren wir gern auch per Video.
+        intro: Fragen zu Zahlen, Beteiligung oder Strategie beantworten wir unter investor@example.com. Ein Gespräch per Video vereinbaren wir gern, meist schon innerhalb einer Woche.
   en-GB:
     status: published
     title: Investor relations
-    summary: Key figures, shareholder structure and contact for investors.
+    summary: Key figures, the shareholder structure and a direct line for your questions. The essentials about Musterfirma GmbH for investors, at a glance.
     body: |
-      Musterfirma GmbH is an independent software company. Investors find the key figures and their contact person here.
+      Musterfirma GmbH is an independent software company, held mostly by its founders and employees. Here investors will find the key figures and the person to contact.
     sections:
       - id: kennzahlen
         layout: stats
@@ -61,7 +61,7 @@ translations:
       - id: kontakt
         layout: prose
         heading: Investor contact
-        intro: Write to investor@example.com. We are also happy to meet by video.
+        intro: Questions about figures, shareholdings or strategy can go to investor@example.com. We are glad to arrange a video call, usually within a week.
   tr-TR:
     status: published
     title: Yatırımcı ilişkileri

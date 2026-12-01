@@ -13,46 +13,46 @@ translations:
     status: "published"
     slug: "einfuehrung-und-migration"
     title: "Einführung und Migration"
-    summary: "Wir richten Ihre Umgebung ein und übernehmen Ihre Daten aus dem bisherigen System."
+    summary: "Wir richten Ihre Umgebung ein und holen Ihre Daten aus dem bisherigen System herüber – sorgfältig, geprüft und ohne dass Ihr Betrieb stillsteht."
     body: |
-      Ein festes Team plant mit Ihnen die Einführung. Wir übernehmen Stammdaten, Urlaubskonten und Rollen aus Ihrem bisherigen System.
+      Ein festes Team plant die Einführung mit Ihnen, von der ersten Bestandsaufnahme bis zum Starttag. Stammdaten, Urlaubskonten und Rollen übernehmen wir aus Ihrem bisherigen System.
 
-      Nach dem Start begleiten wir Sie zwei Wochen lang eng.
+      Nach dem Start lassen wir Sie nicht allein: Zwei Wochen lang begleiten wir Ihr Team eng.
     sections:
       - id: "ablauf"
         layout: "steps"
-        heading: "Ablauf"
+        heading: "So läuft es ab"
         items:
           - title: "Analyse"
-            text: "Wir erfassen Abläufe, Rollen und Datenquellen."
+            text: "Wir setzen uns mit Ihren Leuten zusammen und erfassen Abläufe, Rollen und Datenquellen. Erst danach wird etwas eingerichtet."
           - title: "Einrichtung"
-            text: "Wir richten Umgebung, Rollen und Freigaben ein."
+            text: "Wir richten Umgebung, Rollen und Freigaben so ein, wie Ihr Unternehmen tatsächlich arbeitet."
           - title: "Datenübernahme"
-            text: "Wir übernehmen Ihre Daten und prüfen sie gemeinsam."
+            text: "Wir übernehmen Ihre Daten und prüfen sie gemeinsam mit Ihnen, Stichprobe für Stichprobe."
           - title: "Start"
-            text: "Ihr Team arbeitet im Panel. Wir bleiben erreichbar."
+            text: "Ihr Team arbeitet im Panel. Wir bleiben in Rufweite, falls die erste Woche Fragen aufwirft."
   en-GB:
     status: "published"
     slug: "implementation-and-migration"
     title: "Implementation and migration"
-    summary: "We set up your environment and move your data over from your current system."
+    summary: "We set up your environment and bring your data across from your current system – carefully, checked and without bringing your operations to a halt."
     body: |
-      A dedicated team plans the rollout with you. We move master data, leave balances and roles over from your current system.
+      A dedicated team plans the rollout with you, from the first inventory to go-live day. We bring master data, leave balances and roles across from your current system.
 
-      After go-live we stay close to you for two weeks.
+      After go-live you are not left alone: we stay close to your team for two weeks.
     sections:
       - id: "ablauf"
         layout: "steps"
         heading: "How it works"
         items:
           - title: "Analysis"
-            text: "We map processes, roles and data sources."
+            text: "We sit down with your people and map processes, roles and data sources. Only then do we set anything up."
           - title: "Set-up"
-            text: "We set up the environment, roles and approvals."
+            text: "We configure the environment, roles and approvals to match how your company actually works."
           - title: "Data migration"
-            text: "We move your data and check it together with you."
+            text: "We move your data across and check it with you, sample by sample."
           - title: "Go-live"
-            text: "Your team works in the panel. We stay available."
+            text: "Your team works in the panel. We stay within earshot in case the first week raises questions."
   tr-TR:
     status: "published"
     slug: "kurulum-ve-veri-aktarimi"

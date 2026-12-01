@@ -9,18 +9,18 @@ translations:
   de-DE:
     status: "published"
     slug: "frontend-entwicklerin-oder-entwickler"
-    title: "Frontend-Entwicklung (m/w/d)"
-    summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone."
+    title: "Frontend-Entwicklung mit React (m/w/d)"
+    summary: "Sie bauen das Panel mit React und Ant Design, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
     location: "Berlin oder remote"
     body: |
       ### Ihre Aufgaben
-      - Sie arbeiten im Team an echten Kundenanforderungen.
-      - Sie schreiben zuerst Tests und dann Code.
-      - Sie erklären Ihre Arbeit offen und verständlich.
+      - Sie bauen Listen, Formulare und Berichte, die ihre Gestalt aus den Daten selbst gewinnen.
+      - Sie beginnen bei 320 Pixeln und arbeiten sich in die Breite vor.
+      - Sie sorgen dafür, dass jede Ansicht auch per Tastatur und Screenreader funktioniert.
 
       ### Was Sie mitbringen
-      - Erfahrung in einem ähnlichen Bereich
-      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+      - Erfahrung mit React und barrierefreien Oberflächen
+      - Gutes Deutsch oder Englisch, Türkisch ist ein Plus
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -30,18 +30,18 @@ translations:
   en-GB:
     status: "published"
     slug: "frontend-developer"
-    title: "Frontend developer"
-    summary: "You build the panel with React and Ant Design, phones first."
+    title: "Frontend developer, React"
+    summary: "You build the panel with React and Ant Design, for the phone first and then for every larger screen."
     location: "Berlin or remote"
     body: |
       ### Your tasks
-      - You work in a team on real customer requirements.
-      - You write tests first and code second.
-      - You explain your work openly and clearly.
+      - You build lists, forms and reports that take their shape from the data itself.
+      - You start at 320 pixels and work your way outwards.
+      - You make sure every screen works by keyboard and screen reader too.
 
       ### What you bring
-      - Experience in a similar field
-      - Good German or English, Turkish is a plus
+      - Experience with React and accessible interfaces
+      - Good German or English, with Turkish a welcome plus
     sections:
       - id: "bewerbung"
         layout: "form"

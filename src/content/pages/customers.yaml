@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Kundengeschichten
-    summary: "Wie Unternehmen mit {{PRODUCT_NAME}} ihre Abläufe vereinfachen."
+    summary: "Drei Unternehmen, drei Ausgangslagen und ein gemeinsamer Nenner: weniger Papier, klarere Entscheidungen und messbar bessere Abläufe mit {{PRODUCT_NAME}}."
     body: |
-      Lesen Sie, welche Aufgabe unsere Kunden lösen wollten, wie sie vorgegangen sind und was sich messbar verändert hat.
+      Jede Geschichte beginnt mit einem Problem, das niemand mehr hinnehmen wollte. Lesen Sie, wie unsere Kunden vorgegangen sind und was sich messbar verändert hat.
     sections:
       - id: alle
         layout: stories
@@ -17,9 +17,9 @@ translations:
   en-GB:
     status: published
     title: Customer stories
-    summary: "How companies simplify their work with {{PRODUCT_NAME}}."
+    summary: "Three companies, three starting points and one common thread: less paper, clearer decisions and measurably better work with {{PRODUCT_NAME}}."
     body: |
-      Read which problem our customers wanted to solve, how they went about it and what changed in measurable terms.
+      Every story begins with a problem nobody wanted to live with any longer. Read how our customers went about it and what changed in measurable terms.
     sections:
       - id: alle
         layout: stories

@@ -17,29 +17,29 @@ translations:
     status: "published"
     slug: "nordlicht-logistik"
     title: "Nordlicht Logistik: Urlaub in Minuten statt Tagen"
-    summary: "Ein Logistikunternehmen mit 480 Mitarbeitenden ersetzt Papieranträge durch Freigaben im Panel."
+    summary: "Drei Lager, 480 Mitarbeitende und Urlaubszettel, die tagelang in Ablagekörben lagen: wie Nordlicht Logistik die Papieranträge durch Freigaben im Panel ersetzte."
     body: |
       ### Ausgangslage
-      Urlaubsanträge liefen über Papier und E-Mail. Führungskräfte in drei Lagern verloren den Überblick.
+      Urlaubsanträge wanderten auf Papier durch drei Lager. Manche lagen tagelang im Ablagekorb, und die Führungskräfte verloren den Überblick.
 
       ### Vorgehen
-      In sechs Wochen führte das Team {{FIRST_APP_NAME}} ein und übernahm alle Urlaubskonten.
+      In sechs Wochen führte das Team {{FIRST_APP_NAME}} ein und übernahm alle Urlaubskonten. Seitdem entscheiden die Schichtleitungen am Rolltor, zwischen zwei Lkw.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Ergebnisse"
+        heading: "Was sich verändert hat"
         items:
           - value: "-70 %"
             title: "Bearbeitungszeit je Antrag"
           - value: "480"
-            title: "Mitarbeitende im Panel"
+            title: "Mitarbeitende arbeiten im Panel"
           - value: "6 Wochen"
-            title: "bis zum Start"
+            title: "von der Entscheidung bis zum Start"
       - id: "stimme"
         layout: "quotes"
-        heading: "Stimme des Kunden"
+        heading: "Aus erster Hand"
         items:
-          - text: "Unsere Schichtleitungen entscheiden jetzt auf dem Smartphone. Das spart jeden Tag Zeit."
+          - text: "Früher lief ich mit einem Stapel Zettel durchs Lager. Heute entscheiden unsere Schichtleitungen auf dem Smartphone, meist noch bevor der Kaffee kalt ist."
             title: "M. Hartmann"
             image: portrait-hartmann
             role: "Leiterin Personal, Nordlicht Logistik GmbH"
@@ -47,29 +47,29 @@ translations:
     status: "published"
     slug: "nordlicht-logistics"
     title: "Nordlicht Logistik: leave in minutes, not days"
-    summary: "A logistics company with 480 employees replaces paper forms with approvals in the panel."
+    summary: "Three warehouses, 480 employees and leave forms that sat in in-trays for days: how Nordlicht Logistik replaced paper requests with approvals in the panel."
     body: |
       ### Starting point
-      Leave requests ran on paper and by email. Managers in three warehouses lost track.
+      Leave requests travelled on paper between three warehouses. Some sat in in-trays for days, and managers lost track.
 
       ### Approach
-      In six weeks the team introduced {{FIRST_APP_NAME}} and moved every leave balance over.
+      In six weeks the team introduced {{FIRST_APP_NAME}} and moved every leave balance across. Shift leads now decide at the loading bay, between two lorries.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Results"
+        heading: "What changed"
         items:
           - value: "-70%"
             title: "Handling time per request"
           - value: "480"
-            title: "Employees in the panel"
+            title: "Employees working in the panel"
           - value: "6 weeks"
-            title: "to go-live"
+            title: "from decision to go-live"
       - id: "stimme"
         layout: "quotes"
-        heading: "Customer voice"
+        heading: "In their own words"
         items:
-          - text: "Our shift leads now decide on their phones. That saves time every single day."
+          - text: "I used to walk the warehouse with a stack of forms. Now our shift leads decide on their phones, usually before their coffee has gone cold."
             title: "M. Hartmann"
             image: portrait-hartmann
             role: "Head of HR, Nordlicht Logistik GmbH"

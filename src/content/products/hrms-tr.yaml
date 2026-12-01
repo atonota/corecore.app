@@ -9,34 +9,34 @@ translations:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: Die Personalanwendung für die Türkei. Der erste Baustein sind Urlaubsanträge mit Freigabe.
+    summary: Die Personalanwendung für Unternehmen in der Türkei. Ihr erster Baustein ist der Urlaubsantrag, der einen klaren Weg bis zur Freigabe nimmt.
     body: |
-      {{FIRST_APP_NAME}} bündelt Mitarbeitende, Urlaub und Lohn an einem Ort. Die Anwendung folgt den türkischen Regeln. Sie baut auf Frappe HRMS auf, einer offenen Personalsoftware, und steht unter der Lizenz GPL-3.0.
+      {{FIRST_APP_NAME}} bündelt Mitarbeitende, Urlaub und Lohn an einem Ort und folgt dabei den türkischen Regeln. Die Anwendung baut auf Frappe HRMS auf, einer offenen Personalsoftware, und steht unter der Lizenz GPL-3.0.
     sections:
       - id: urlaub
         layout: steps
         heading: "Der erste Baustein: Urlaubsanträge"
-        intro: Urlaubsanträge laufen über einen Freigabeablauf.
+        intro: Jeder Urlaubsantrag nimmt denselben klaren Weg – in drei Schritten.
         items:
           - title: Antrag stellen
-            text: Eine Person stellt im Panel einen Urlaubsantrag.
+            text: Eine Person stellt ihren Urlaubsantrag im Panel, am Schreibtisch oder unterwegs auf dem Smartphone.
           - title: Weiterleitung
-            text: Der Antrag geht an die zuständige Führungskraft.
+            text: Der Antrag geht ohne Umweg an die zuständige Führungskraft.
           - title: Entscheidung
-            text: Die Führungskraft genehmigt oder lehnt ab. Der KI-Assistent kann die Freigabe vorbereiten. Die Entscheidung trifft die Führungskraft.
+            text: Die Führungskraft genehmigt oder lehnt ab. Der KI-Assistent kann die Freigabe vorbereiten, die Entscheidung trifft aber immer die Führungskraft.
       - id: umfang
         layout: prose
         heading: Geplanter Umfang
         intro: |
-          Die Anwendung wird nach türkischen Regeln gebaut. Geplant sind:
+          Die Anwendung richtet sich nach türkischem Recht. Geplant sind:
 
-          - Lohnabrechnung mit SGK-Beiträgen, Einkommensteuer und Stempelsteuer
+          - Lohnabrechnung mit SGK-Beiträgen zur Sozialversicherung, Einkommensteuer und Stempelsteuer
           - Abfindung und Kündigungsfristen
           - Jahresurlaub, türkische Urlaubsarten und Feiertage
           - Organigramm
-          - Vorbereitung des Exports für e-Bildirge
+          - Vorbereitung des Exports für e-Bildirge, das Meldeportal der Sozialversicherung
 
-          Die gesetzlichen Werte werden jedes Jahr aktualisiert. Eine Steuerberatung prüft sie.
+          Gesetzliche Werte ändern sich jedes Jahr. Deshalb werden sie jährlich aktualisiert und von einer Steuerberatung geprüft.
       - id: fragen
         layout: faq
         heading: Häufige Fragen
@@ -44,39 +44,39 @@ translations:
           - title: Für welche Länder ist {{FIRST_APP_NAME}} gedacht?
             text: Für Unternehmen in der Türkei. Die Regeln für Lohn und Urlaub folgen dem türkischen Recht.
           - title: Was ist der heutige Stand?
-            text: Die Anwendung ist in Entwicklung. Die Urlaubsanträge stehen an erster Stelle.
+            text: Die Anwendung ist in Entwicklung. Die Urlaubsanträge stehen an erster Stelle, weitere Bausteine folgen danach.
   en-GB:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: The HR application for Türkiye. The first part is leave requests with an approval flow.
+    summary: The HR application for companies in Türkiye. Its first part is the leave request, which follows a clear path to approval.
     body: |
-      {{FIRST_APP_NAME}} brings employees, leave and payroll together in one place. It follows Turkish rules. It is built on Frappe HRMS, an open-source HR application, and is released under the GPL-3.0 licence.
+      {{FIRST_APP_NAME}} brings employees, leave and payroll together in one place, and it follows Turkish rules. It is built on Frappe HRMS, an open-source HR application, and is released under the GPL-3.0 licence.
     sections:
       - id: urlaub
         layout: steps
         heading: "The first part: leave requests"
-        intro: Leave requests run through an approval flow.
+        intro: Every leave request takes the same clear path, in three steps.
         items:
           - title: Request
-            text: An employee opens a leave request in the panel.
+            text: An employee submits a leave request in the panel, at a desk or on the move from a phone.
           - title: Routing
-            text: The request goes to the employee's manager.
+            text: The request goes straight to the employee's manager.
           - title: Decision
-            text: The manager approves or rejects. The AI assistant can prepare the approval. The manager makes the decision.
+            text: The manager approves or rejects. The AI assistant can prepare the approval, but the decision always rests with the manager.
       - id: umfang
         layout: prose
         heading: Planned scope
         intro: |
-          The application is built around Turkish rules. The plan covers:
+          The application is built around Turkish law. The plan covers:
 
-          - Payroll with SGK contributions, income tax and stamp duty
-          - Severance and notice periods
+          - Payroll with SGK social security contributions, income tax and stamp duty
+          - Severance pay and notice periods
           - Annual leave, Turkish leave types and public holidays
           - Organisation chart
-          - Export preparation for e-Bildirge
+          - Export preparation for e-Bildirge, the social security reporting portal
 
-          The statutory values will be updated every year. A tax adviser will check them.
+          Statutory values change every year. They will therefore be updated annually and checked by a tax adviser.
       - id: fragen
         layout: faq
         heading: Frequently asked questions
@@ -84,7 +84,7 @@ translations:
           - title: Which countries is {{FIRST_APP_NAME}} meant for?
             text: For companies in Türkiye. The payroll and leave rules follow Turkish law.
           - title: Where does it stand today?
-            text: The application is in development. Leave requests come first.
+            text: The application is in development. Leave requests come first, and further parts follow after them.
   tr-TR:
     status: published
     slug: hrms-tr

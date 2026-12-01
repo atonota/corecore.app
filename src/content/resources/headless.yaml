@@ -11,33 +11,37 @@ translations:
   de-DE:
     status: "published"
     slug: "was-headless-bedeutet"
-    title: "Was „headless“ für Ihr Unternehmen bedeutet"
-    summary: "Das Panel ist vom Server getrennt. Was das heißt und warum es Ihnen nützt."
+    title: "„Headless“ erklärt: warum Panel und Server getrennt arbeiten"
+    summary: "Bei {{PRODUCT_NAME}} sind Oberfläche und Server zwei getrennte Programme, die nur über eine Schnittstelle miteinander sprechen. Was das bedeutet, was Sie davon haben und welche Regel dabei unverrückbar bleibt."
     body: |
-      „Headless“ heißt: Die Oberfläche und der Server sind getrennte Programme. Bei {{PRODUCT_NAME}} ist das Panel eine eigene Webanwendung. Es spricht nur über die API mit dem Server.
+      Denken Sie an ein Restaurant: Die Gäste sitzen im Gastraum, gekocht wird in der Küche, und jede Bestellung geht über die Durchreiche. Bei {{PRODUCT_NAME}} ist das Panel der Gastraum, eine eigenständige Webanwendung. Der Server ist die Küche. Die Durchreiche heißt API: Nur über diese Schnittstelle sprechen die beiden miteinander.
 
       ### Was Sie davon haben
       - Das Panel kann sich schneller weiterentwickeln als der Server.
-      - Dieselbe API steht Ihren eigenen Programmen offen.
-      - Listen und Formulare entstehen aus den Belegdefinitionen. Neue Felder erscheinen deshalb ohne Umbau.
+      - Dieselbe API steht auch Ihren eigenen Programmen offen.
+      - Listen und Formulare entstehen aus den Belegdefinitionen. Kommt ein Feld hinzu, erscheint es deshalb im Panel, ohne dass jemand eine Maske umbaut.
 
-      ### Was gleich bleibt
-      Der Server prüft jede Berechtigung. Ein ausgeblendeter Knopf im Panel ersetzt nie die Prüfung auf dem Server.
+      ### Was sich nie ändert
+      Jede Berechtigung prüft der Server. Ein ausgeblendeter Knopf im Panel ist ein Vorhang, kein Schloss: Die Prüfung auf dem Server ersetzt er nie.
+
+      {{PRODUCT_NAME}} ist noch nicht verfügbar. Dieser Leitfaden beschreibt, wie das Panel gebaut wird.
   en-GB:
     status: "published"
     slug: "what-headless-means"
-    title: "What “headless” means for your company"
-    summary: "The panel is separate from the server. What that means and why it helps you."
+    title: "“Headless” explained: why the panel and the server live apart"
+    summary: "In {{PRODUCT_NAME}}, the screens you work in and the server behind them are two separate programs, linked only by an API. What that means, what you gain and which rule never bends."
     body: |
-      “Headless” means the interface and the server are separate programs. In {{PRODUCT_NAME}}, the panel is a web application of its own. It talks to the server only through the API.
+      Think of a restaurant. Guests sit in the dining room, the cooking happens in the kitchen, and every order travels through the hatch. In {{PRODUCT_NAME}}, the panel is the dining room: a web application in its own right. The server is the kitchen. The hatch is called the API, and it is the only way the two talk to each other.
 
       ### What you gain
       - The panel can evolve faster than the server.
-      - The same API is open to your own programs.
-      - Lists and forms are built from document definitions. New fields therefore appear without rebuilding anything.
+      - The same API is open to your own programs as well.
+      - Lists and forms are built from document definitions. When a field is added, it therefore appears in the panel without anyone rebuilding a screen.
 
-      ### What stays the same
-      The server checks every permission. A hidden button in the panel never replaces the check on the server.
+      ### What never changes
+      The server checks every permission. A hidden button in the panel is a curtain, not a lock: it never replaces the check on the server.
+
+      {{PRODUCT_NAME}} is not available yet. This guide describes how the panel is being built.
   tr-TR:
     status: "published"
     slug: "sunucudan-ayri-panel"

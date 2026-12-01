@@ -10,17 +10,17 @@ translations:
     status: "published"
     slug: "produktdesign"
     title: "Produktdesign (m/w/d)"
-    summary: "Sie gestalten klare Abläufe für Panel und Anwendungen in drei Sprachen."
+    summary: "Sie gestalten klare Abläufe für Panel und Anwendungen, in drei Sprachen und zuerst für den kleinsten Bildschirm."
     location: "Remote"
     body: |
       ### Ihre Aufgaben
-      - Sie arbeiten im Team an echten Kundenanforderungen.
-      - Sie schreiben zuerst Tests und dann Code.
-      - Sie erklären Ihre Arbeit offen und verständlich.
+      - Sie gestalten Abläufe, die eine Schichtleiterin mit einer Hand bedienen kann.
+      - Sie prüfen jeden Entwurf auf Deutsch, Englisch und Türkisch, denn ein deutsches Wort braucht oft doppelt so viel Platz.
+      - Sie erproben Ihre Ideen mit echten Menschen, bevor eine Zeile Code entsteht.
 
       ### Was Sie mitbringen
-      - Erfahrung in einem ähnlichen Bereich
-      - Gute Deutsch- oder Englischkenntnisse, Türkisch ist ein Plus
+      - Ein Portfolio mit Arbeiten für Unternehmenssoftware
+      - Gutes Deutsch oder Englisch, Türkisch ist ein Plus
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -31,17 +31,17 @@ translations:
     status: "published"
     slug: "product-designer"
     title: "Product designer"
-    summary: "You design clear flows for the panel and applications in three languages."
+    summary: "You design clear flows for the panel and its applications, in three languages and for the smallest screen first."
     location: "Remote"
     body: |
       ### Your tasks
-      - You work in a team on real customer requirements.
-      - You write tests first and code second.
-      - You explain your work openly and clearly.
+      - You design flows that a shift lead can work through with one hand.
+      - You check every draft in German, English and Turkish, because a German word often needs twice the room.
+      - You test your ideas with real people before a line of code is written.
 
       ### What you bring
-      - Experience in a similar field
-      - Good German or English, Turkish is a plus
+      - A portfolio that includes work on business software
+      - Good German or English, with Turkish a welcome plus
     sections:
       - id: "bewerbung"
         layout: "form"

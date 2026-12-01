@@ -9,56 +9,56 @@ translations:
     status: published
     slug: plattform
     title: "{{PRODUCT_NAME}} Plattform"
-    summary: Das Panel für alle Anwendungen Ihres Unternehmens, mit Rollen, Berichten und einem KI-Assistenten, der auf Freigabe wartet.
+    summary: Ein Panel für alle Anwendungen Ihres Unternehmens – mit Rollen, Berichten und einem KI-Assistenten, der Vorschläge macht und erst nach Ihrer Freigabe handelt.
     body: |
-      Viele Unternehmen arbeiten mit vielen getrennten Programmen. Jedes hat eine eigene Anmeldung und eine eigene Bedienung. Die {{PRODUCT_NAME}} Plattform bringt die Anwendungen in ein gemeinsames Panel.
+      Viele Unternehmen arbeiten mit einem Flickenteppich aus Programmen. Jedes verlangt eine eigene Anmeldung und folgt einer eigenen Bedienung. Die {{PRODUCT_NAME}} Plattform führt die Anwendungen in einem gemeinsamen Panel zusammen.
 
-      Listen und Formulare entstehen aus den Belegdefinitionen. Eine Belegdefinition beschreibt, aus welchen Feldern ein Datensatz besteht. Deshalb sieht jede Anwendung gleich aus.
+      Listen und Formulare entstehen aus Belegdefinitionen. Eine Belegdefinition beschreibt, aus welchen Feldern ein Datensatz besteht, und das Panel baut daraus die Oberfläche. Deshalb sieht jede Anwendung gleich aus und lässt sich gleich bedienen.
     sections:
       - id: funktionen
         layout: cards
-        heading: Funktionen
+        heading: Funktionen im Überblick
         items:
           - title: Ein Panel
             icon: panel
             status: progress
-            text: Alle Anwendungen öffnen sich im selben Panel. Das Seitenmenü entsteht aus den installierten Anwendungen.
+            text: Alle Anwendungen öffnen sich im selben Panel. Das Seitenmenü baut sich aus den installierten Anwendungen auf – kommt eine hinzu, erscheint sie dort.
           - title: Listen und Ansichten
             icon: log
             status: progress
-            text: Filtern, sortieren und blättern Sie in Listen. Speichern Sie Ihre Ansichten und exportieren Sie Listen als Datei.
+            text: Filtern, sortieren und blättern Sie in Listen. Ansichten, die Sie oft brauchen, speichern Sie. Listen exportieren Sie als Datei.
           - title: Rollen und Berechtigungen
             icon: people
             status: ready
-            text: Jede Person sieht nur, was sie sehen darf. Der Server prüft jede Berechtigung, auch einzelne Felder.
+            text: Jede Person sieht nur, was sie sehen darf. Der Server prüft jede Berechtigung, bis hinunter zum einzelnen Feld.
           - title: Berichte und Dashboards
             icon: chart
             status: planned
-            text: Berichte mit Filtern, Dashboards mit Diagrammen und Kennzahlen, Druck als PDF.
+            text: Berichte mit Filtern, Dashboards mit Diagrammen und Kennzahlen, dazu Druckansichten als PDF. So wird aus Daten ein Bild, über das sich reden lässt.
           - title: KI-Assistent
             icon: assistant
             status: progress
-            text: Der Assistent öffnet sich am Rand des Panels. Er zeigt vorher, welcher Datensatz sich wie ändern würde.
+            text: Der Assistent öffnet sich am Rand des Panels. Bevor etwas geschieht, zeigt er Ihnen, welcher Datensatz sich wie ändern würde.
           - title: Freigabe durch eine Person
             icon: key
             status: ready
-            text: Jede schreibende KI-Aktion braucht die Freigabe einer angemeldeten Person. Der Server prüft die Freigabe.
+            text: Jede schreibende KI-Aktion braucht die Freigabe einer angemeldeten Person. Der Server prüft diese Freigabe – ohne sie geschieht nichts.
           - title: Aktionsprotokoll
             icon: log
             status: progress
-            text: Jede Aktion des Assistenten wird protokolliert, auch abgelehnte Vorschläge.
+            text: Jede Aktion des Assistenten wird protokolliert, auch die Vorschläge, die abgelehnt wurden.
           - title: Hilfe und Touren
             icon: signpost
             status: planned
-            text: Jede Seite hat eine Hilfe. Beim ersten Besuch einer Seite startet eine kurze Tour.
+            text: Jede Seite hat ihre eigene Hilfe. Beim ersten Besuch einer Seite führt eine kurze Tour durch das Wichtigste.
           - title: Datenimport und Export
             icon: transfer
             status: planned
-            text: Importieren Sie vorhandene Daten aus Dateien. Laden Sie alle Daten als verschlüsselte Sicherung herunter.
+            text: Vorhandene Daten importieren Sie aus Dateien. Alle Daten laden Sie als verschlüsselte Sicherung herunter.
           - title: Mehrsprachig
             icon: local
             status: progress
-            text: Jeder Text der Oberfläche kommt aus einer Sprachliste. Türkisch ist die erste Sprache.
+            text: Jeder Text der Oberfläche stammt aus einer Sprachliste, nichts ist fest eingebaut. Türkisch ist die erste Sprache.
       - id: integrationen
         layout: cards
         heading: Integrationen und Kompatibilität
@@ -66,32 +66,32 @@ translations:
           - title: Anmeldung über OIDC
             icon: key
             status: ready
-            text: Standardmäßig melden Sie sich mit {{IDENTITY_NAME}} an. Dank OIDC lässt sich der Anbieter austauschen.
+            text: Standardmäßig melden Sie sich mit {{IDENTITY_NAME}} an. Weil die Anmeldung über OIDC läuft, den offenen Standard dafür, lässt sich der Anbieter austauschen.
           - title: Frappe und ERPNext 16
             icon: layers
             status: progress
-            text: Die Plattform baut auf Frappe 16 und ERPNext 16 auf. Press verwaltet Umgebungen, Pläne und Rechnungen.
+            text: Die Plattform baut auf Frappe 16 und ERPNext 16 auf, zwei offenen Systemen. Press verwaltet Umgebungen, Pläne und Rechnungen.
           - title: Offene API
             icon: link
             status: progress
-            text: Das Panel spricht nur über die API mit dem Server. Dieselbe API steht Ihren eigenen Programmen offen.
+            text: Das Panel spricht ausschließlich über die API mit dem Server. Dieselbe API steht auch Ihren eigenen Programmen offen.
       - id: preise
         layout: pricing
         demo: true
         heading: Pläne und Preise
-        intro: Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Die Sprache ändert nie den Preis.
+        intro: "Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch: Der Preis bleibt derselbe."
         items:
           - title: Testphase
             price: 0
             value: 14 Tage, alle Funktionen
             text: |
               - Bis zu 5 Personen
-              - Ohne Zahlungsangaben
+              - Keine Zahlungsangaben nötig
           - title: Başlangıç (Einstieg)
             price: 19
             value: pro Person und Monat
             text: |
-              - {{FIRST_APP_NAME}} Urlaub und Freigaben
+              - {{FIRST_APP_NAME}} mit Urlaub und Freigaben
               - 10 GB Dateiablage
               - Support per E-Mail
           - title: Büyüme (Wachstum)
@@ -117,57 +117,57 @@ translations:
         heading: Häufige Fragen
         items:
           - title: Muss ich etwas installieren?
-            text: Nein. Das Panel läuft im Browser auf Smartphone, Tablet und Computer.
+            text: Nein. Das Panel läuft im Browser – auf dem Smartphone ebenso wie auf Tablet und Computer.
           - title: Wie trennt die Plattform die Daten der Unternehmen?
-            text: Jedes Unternehmen erhält eine eigene Umgebung mit einer eigenen Datenbank.
+            text: Jedes Unternehmen erhält eine eigene Umgebung mit einer eigenen Datenbank. Die Daten verschiedener Kunden teilen sich nie eine Datenbank.
           - title: Kann die KI Daten ohne mich ändern?
-            text: Nein. Jede schreibende Aktion wartet auf die Freigabe einer Person. Der Server lehnt Aktionen ohne Freigabe ab.
+            text: Nein. Jede schreibende Aktion wartet auf die Freigabe einer Person, und der Server lehnt Aktionen ohne Freigabe ab.
   en-GB:
     status: published
     slug: platform
     title: "{{PRODUCT_NAME}} platform"
-    summary: The panel for all your company's applications, with roles, reports and an AI assistant that waits for approval.
+    summary: One panel for every application in your company – with roles, reports and an AI assistant that makes proposals and acts only once you approve.
     body: |
-      Many companies work with many separate programs. Each one has its own sign-in and its own way of working. The {{PRODUCT_NAME}} platform brings the applications into one shared panel.
+      Many companies run on a patchwork of programs. Each demands its own sign-in and follows its own way of working. The {{PRODUCT_NAME}} platform brings the applications together in one shared panel.
 
-      Lists and forms are built from document definitions. A document definition describes which fields a record has. That is why every application looks the same.
+      Lists and forms are built from document definitions. A document definition describes which fields a record has, and the panel builds the screen from it. That is why every application looks and behaves the same.
     sections:
       - id: funktionen
         layout: cards
-        heading: Capabilities
+        heading: Capabilities at a glance
         items:
           - title: One panel
             icon: panel
             status: progress
-            text: All applications open in the same panel. The side menu is built from the installed applications.
+            text: All applications open in the same panel. The side menu is built from the installed applications – add one, and it appears there.
           - title: Lists and views
             icon: log
             status: progress
-            text: Filter, sort and page through lists. Save your views and export lists as files.
+            text: Filter, sort and page through lists. Save the views you use often, and export lists as files.
           - title: Roles and permissions
             icon: people
             status: ready
-            text: Each person sees only what they are allowed to see. The server checks every permission, down to single fields.
+            text: Each person sees only what they are allowed to see. The server checks every permission, right down to single fields.
           - title: Reports and dashboards
             icon: chart
             status: planned
-            text: Reports with filters, dashboards with charts and key figures, printing as PDF.
+            text: Reports with filters, dashboards with charts and key figures, and print views as PDF. Data becomes a picture people can talk about.
           - title: AI assistant
             icon: assistant
             status: progress
-            text: The assistant opens at the side of the panel. It shows in advance which record would change and how.
+            text: The assistant opens at the side of the panel. Before anything happens, it shows you which record would change and how.
           - title: Approval by a person
             icon: key
             status: ready
-            text: Every AI action that writes data needs approval from a signed-in person. The server checks the approval.
+            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval – without it, nothing happens.
           - title: Action log
             icon: log
             status: progress
-            text: Every action of the assistant is logged, including rejected proposals.
+            text: Every action of the assistant is logged, including the proposals that were rejected.
           - title: Help and tours
             icon: signpost
             status: planned
-            text: Every page has help. A short tour starts the first time you visit a page.
+            text: Every page has its own help. The first time you visit a page, a short tour walks you through what matters.
           - title: Data import and export
             icon: transfer
             status: planned
@@ -175,7 +175,7 @@ translations:
           - title: Multilingual
             icon: local
             status: progress
-            text: Every interface text comes from a language list. Turkish is the first language.
+            text: Every interface text comes from a language list, so nothing is hard-wired. Turkish is the first language.
       - id: integrationen
         layout: cards
         heading: Integrations and compatibility
@@ -183,32 +183,32 @@ translations:
           - title: Sign-in over OIDC
             icon: key
             status: ready
-            text: By default you sign in with {{IDENTITY_NAME}}. Thanks to OIDC the provider can be replaced.
+            text: By default you sign in with {{IDENTITY_NAME}}. Because sign-in runs over OIDC, the open standard for it, the provider can be replaced.
           - title: Frappe and ERPNext 16
             icon: layers
             status: progress
-            text: The platform is built on Frappe 16 and ERPNext 16. Press manages sites, plans and invoices.
+            text: The platform is built on Frappe 16 and ERPNext 16, two open systems. Press manages sites, plans and invoices.
           - title: Open API
             icon: link
             status: progress
-            text: The panel talks to the server only through the API. The same API is open to your own programs.
+            text: The panel talks to the server only through the API. The same API is open to your own programs too.
       - id: preise
         layout: pricing
         demo: true
         heading: Plans and prices
-        intro: All prices in euros per person per month, excluding VAT. The language never changes the price.
+        intro: All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same.
         items:
           - title: Trial
             price: 0
             value: 14 days, every feature
             text: |
               - Up to 5 people
-              - No payment details
+              - No payment details needed
           - title: Başlangıç (Starter)
             price: 19
             value: per person per month
             text: |
-              - {{FIRST_APP_NAME}} leave and approvals
+              - {{FIRST_APP_NAME}} with leave and approvals
               - 10 GB file storage
               - Support by email
           - title: Büyüme (Growth)
@@ -234,11 +234,11 @@ translations:
         heading: Frequently asked questions
         items:
           - title: Do I need to install anything?
-            text: No. The panel runs in the browser on phones, tablets and computers.
+            text: No. The panel runs in the browser – on a phone just as well as on a tablet or computer.
           - title: How does the platform keep companies' data apart?
-            text: Each company gets its own site with its own database.
+            text: Each company gets its own site with its own database. Different customers' data never share a database.
           - title: Can the AI change data without me?
-            text: No. Every action that writes data waits for a person's approval. The server rejects actions without approval.
+            text: No. Every action that writes data waits for a person's approval, and the server rejects actions without it.
   tr-TR:
     status: published
     slug: platform

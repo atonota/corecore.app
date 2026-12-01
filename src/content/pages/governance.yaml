@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Unternehmensführung
-    summary: Gremien, Verantwortlichkeiten und Richtlinien der Musterfirma GmbH.
+    summary: Wer bei der Musterfirma GmbH entscheidet, wer kontrolliert und welche Regeln für alle gelten, vom Beirat bis zum neuesten Teammitglied.
     body: |
-      Klare Zuständigkeiten und offene Regeln schaffen Vertrauen. Hier sehen Sie, wer entscheidet und welche Richtlinien gelten.
+      Vertrauen entsteht dort, wo Zuständigkeiten klar sind und Regeln offen liegen. Hier sehen Sie, wer entscheidet, wer kontrolliert und welche Richtlinien gelten.
     sections:
       - id: gremien
         layout: team
@@ -29,26 +29,26 @@ translations:
             role: Datenschutzbeauftragte
       - id: richtlinien
         layout: cards
-        heading: Richtlinien
+        heading: Richtlinien, die für alle gelten
         items:
           - title: Verhaltenskodex
             icon: people
-            text: Regeln für faires, respektvolles und gesetzestreues Handeln.
+            text: Fair, respektvoll und gesetzestreu. Der Kodex beschreibt, wie wir miteinander, mit Kunden und mit Lieferanten umgehen, und er gilt ausnahmslos, auch für die Geschäftsführung.
           - title: Antikorruption
             icon: key
-            text: Keine Geschenke über 50 € und klare Regeln für Interessenkonflikte.
+            text: Geschenke über 50 € nehmen wir nicht an. Wer einen Interessenkonflikt sieht, legt ihn offen, bevor er entscheidet.
           - title: Hinweisgeberschutz
             icon: privacy
-            text: Hinweise können vertraulich und auf Wunsch anonym abgegeben werden.
+            text: Wer einen Missstand bemerkt, kann ihn vertraulich und auf Wunsch anonym melden. Niemand erleidet Nachteile, weil er in gutem Glauben einen Hinweis gibt.
             link:
               label: Zum Hinweisgebersystem
               to: page:speak_up
   en-GB:
     status: published
     title: Corporate governance
-    summary: Boards, responsibilities and policies of Musterfirma GmbH.
+    summary: Who makes the decisions at Musterfirma GmbH, who holds them to account and which rules apply to everyone, from the advisory board to the newest member of the team.
     body: |
-      Clear responsibilities and open rules build trust. Here you can see who decides and which policies apply.
+      Trust grows where responsibilities are clear and the rules are out in the open. Here you can see who decides, who oversees and which policies apply.
     sections:
       - id: gremien
         layout: team
@@ -68,19 +68,19 @@ translations:
             role: Data Protection Officer
       - id: richtlinien
         layout: cards
-        heading: Policies
+        heading: Policies that apply to everyone
         items:
           - title: Code of conduct
             icon: people
-            text: Rules for fair, respectful and lawful conduct.
+            text: Fair, respectful and lawful. The code sets out how we treat one another, our customers and our suppliers, and it applies without exception, management included.
           - title: Anti-corruption
             icon: key
-            text: No gifts above €50 and clear rules for conflicts of interest.
+            text: We accept no gifts worth more than €50. Anyone who sees a conflict of interest declares it before making a decision.
           - title: Whistleblower protection
             icon: privacy
-            text: Reports can be made in confidence and, if you wish, anonymously.
+            text: Anyone who notices wrongdoing can report it in confidence and, if they wish, anonymously. Nobody suffers a disadvantage for raising a concern in good faith.
             link:
-              label: Go to speak up
+              label: Go to the speak-up page
               to: page:speak_up
   tr-TR:
     status: published

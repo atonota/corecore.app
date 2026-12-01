@@ -7,35 +7,35 @@ translations:
   de-DE:
     status: published
     title: Cookie-Richtlinie
-    summary: Diese Website setzt keine Cookies. Deshalb gibt es kein Cookie-Banner.
+    summary: Diese Website setzt keine Cookies. Deshalb fragt Sie auch kein Cookie-Banner nach Ihrer Einwilligung.
     body: |
       ### Was ist ein Cookie?
-      Ein Cookie ist eine kleine Datei, die eine Website im Browser ablegt. Damit kann eine Website Besucher wiedererkennen.
+      Ein Cookie ist eine kleine Datei, die eine Website in Ihrem Browser ablegt. Mit ihrer Hilfe kann eine Website Besucher wiedererkennen.
 
       ### Setzt diese Website Cookies?
-      Nein. Diese Website setzt keine Cookies. Deshalb gibt es kein Cookie-Banner. Sie nutzt auch keine Analyse-, Werbe- oder Social-Media-Cookies.
+      Nein. Diese Website setzt keine Cookies, deshalb gibt es auch kein Cookie-Banner. Analyse-, Werbe- oder Social-Media-Cookies verwendet sie ebenfalls nicht.
 
       ### Die einzige gespeicherte Information
-      Ihre Design-Auswahl speichert der Browser lokal. Das ist kein Cookie und wird nicht an uns gesendet. Ohne Auswahl wird nichts gespeichert.
+      Ihre Design-Auswahl speichert der Browser lokal auf Ihrem Gerät. Das ist kein Cookie, und die Information wird nicht an uns gesendet. Treffen Sie keine Auswahl, wird nichts gespeichert.
 
       ### Cookies im Produkt
       Das Produkt {{PRODUCT_NAME}} braucht für die Anmeldung Sitzungscookies. Dafür erscheint ein eigener Text. Eine Einstellungsseite für Einwilligungen ist geplant. Dort sind „Akzeptieren“ und „Ablehnen“ gleich gewichtet.
   en-GB:
     status: published
     title: Cookie policy
-    summary: This website sets no cookies. That is why there is no cookie banner.
+    summary: This website sets no cookies. That is why no cookie banner asks for your consent.
     body: |
       ### What is a cookie?
-      A cookie is a small file that a website stores in your browser. It lets a website recognise visitors.
+      A cookie is a small file that a website stores in your browser. It allows a website to recognise visitors.
 
       ### Does this website set cookies?
-      No. This website sets no cookies. That is why there is no cookie banner. It uses no analytics, advertising or social media cookies either.
+      No. This website sets no cookies, which is why there is no cookie banner. Nor does it use analytics, advertising or social media cookies.
 
       ### The only stored information
-      Your browser stores your theme choice locally. It is not a cookie and is not sent to us. Without a choice nothing is stored.
+      Your browser stores your theme choice locally on your device. This is not a cookie, and the information is not sent to us. If you make no choice, nothing is stored.
 
       ### Cookies in the product
-      The {{PRODUCT_NAME}} product needs session cookies for sign-in. A separate text will cover them. A consent settings page is planned. There, “Accept” and “Reject” carry equal weight.
+      The {{PRODUCT_NAME}} product needs session cookies for sign-in. A separate text will cover them. A consent settings page is planned. On that page, “Accept” and “Reject” will carry equal weight.
   tr-TR:
     status: published
     title: Çerez politikası

@@ -13,20 +13,20 @@ translations:
     status: "published"
     slug: "betreuung-und-wartung"
     title: "Betreuung und Wartung"
-    summary: "Wir halten Ihre Umgebung aktuell, überwachen den Betrieb und helfen bei Fragen."
+    summary: "Wir halten Ihre Umgebung aktuell, behalten den Betrieb im Blick und sind da, wenn Fragen auftauchen – damit Sie sich um Ihr eigentliches Geschäft kümmern können."
     body: |
-      Mit der Betreuung kümmern wir uns um Updates, Sicherungen und Überwachung. Sie erhalten jeden Monat einen kurzen Bericht.
+      Mit der Betreuung übernehmen wir Updates, Sicherungen und Überwachung, auch dann, wenn in Ihrem Büro längst das Licht aus ist. Jeden Monat erhalten Sie einen kurzen Bericht.
 
-      Die gesetzlichen Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr für Sie.
+      Die gesetzlichen Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr für Sie, bevor der erste Lohnlauf sie braucht.
   en-GB:
     status: "published"
     slug: "managed-support"
     title: "Managed support"
-    summary: "We keep your environment up to date, monitor operation and help with questions."
+    summary: "We keep your environment up to date, watch over its operation and are there when questions arise – so you can get on with your actual business."
     body: |
-      With managed support we take care of updates, backups and monitoring. You receive a short report every month.
+      With managed support we take care of updates, backups and monitoring, even long after the lights in your office have gone out. Every month you receive a short report.
 
-      We update the statutory values in {{FIRST_APP_NAME}} for you every year.
+      We update the statutory values in {{FIRST_APP_NAME}} for you each year, before the first payroll run needs them.
   tr-TR:
     status: "published"
     slug: "bakim-ve-destek"

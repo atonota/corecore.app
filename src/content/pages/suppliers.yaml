@@ -6,10 +6,10 @@ demo: true
 translations:
   de-DE:
     status: published
-    title: Lieferanten
-    summary: Wie wir Lieferanten auswählen, welche Anforderungen gelten und wie die Aufnahme abläuft.
+    title: "Lieferanten: Verlässlichkeit auf beiden Seiten"
+    summary: Wie wir Lieferanten auswählen, welche Anforderungen gelten und wie die Aufnahme abläuft, vom ersten Angebot bis zum unterschriebenen Vertrag.
     body: |
-      Wir arbeiten mit Lieferanten, die Datenschutz, Sicherheit und faire Arbeitsbedingungen ernst nehmen.
+      Wir arbeiten mit Lieferanten, die Datenschutz, Sicherheit und faire Arbeit ernst nehmen. Denn das Vertrauen unserer Kunden reicht bis zu Ihnen.
     sections:
       - id: anforderungen
         layout: cards
@@ -17,35 +17,35 @@ translations:
         items:
           - title: Datenschutz
             icon: privacy
-            text: Wer personenbezogene Daten verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung.
+            text: Wer personenbezogene Daten für uns verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung. Ohne ihn wechselt kein einziger Datensatz die Hand.
           - title: Sicherheit
             icon: key
-            text: Wir prüfen Sicherheitsnachweise und verlangen Meldung von Vorfällen binnen 24 Stunden.
+            text: Wir prüfen Sicherheitsnachweise, bevor die Zusammenarbeit beginnt. Sicherheitsvorfälle melden Sie uns binnen 24 Stunden.
           - title: Verhaltenskodex
             icon: people
-            text: Alle Lieferanten erkennen unseren Verhaltenskodex für faire Arbeit an.
+            text: Alle Lieferanten erkennen unseren Verhaltenskodex für faire Arbeit an. Er gilt für die eigenen Beschäftigten ebenso wie für Unterauftragnehmer.
       - id: aufnahme
         layout: steps
         heading: Ablauf der Aufnahme
         items:
           - title: Angebot senden
-            text: Sie beschreiben Ihre Leistung über das Kontaktformular.
+            text: Sie beschreiben Ihre Leistung über das Kontaktformular, gern mit Referenzen.
           - title: Prüfung
-            text: Der Einkauf prüft Angebot, Nachweise und Verträge.
+            text: Der Einkauf prüft Angebot, Nachweise und Vertragsentwürfe sorgfältig und meldet sich mit etwaigen Rückfragen.
           - title: Vertrag
-            text: Wir schließen Rahmenvertrag und gegebenenfalls Auftragsverarbeitung.
+            text: Wir schließen einen Rahmenvertrag und, wo nötig, einen Vertrag zur Auftragsverarbeitung.
           - title: Zusammenarbeit
-            text: Einmal im Jahr bewerten wir die Zusammenarbeit gemeinsam.
+            text: Einmal im Jahr setzen wir uns zusammen und bewerten die Zusammenarbeit gemeinsam, offen in beide Richtungen.
         links:
           - label: Angebot einreichen
             to: page:contact
             query: { intent: supplier }
   en-GB:
     status: published
-    title: Suppliers
-    summary: How we choose suppliers, which requirements apply and how onboarding works.
+    title: "Suppliers: reliability on both sides"
+    summary: How we choose suppliers, which requirements apply and how onboarding works, from the first offer to the signed contract.
     body: |
-      We work with suppliers who take data protection, security and fair working conditions seriously.
+      We work with suppliers who take data protection, security and fair work seriously. Our customers' trust extends all the way to you.
     sections:
       - id: anforderungen
         layout: cards
@@ -53,25 +53,25 @@ translations:
         items:
           - title: Data protection
             icon: privacy
-            text: Anyone processing personal data signs a data processing agreement.
+            text: Anyone processing personal data on our behalf signs a data processing agreement. Without one, not a single record changes hands.
           - title: Security
             icon: key
-            text: We review security evidence and require incidents to be reported within 24 hours.
+            text: We review security evidence before any work begins. You report security incidents to us within 24 hours.
           - title: Code of conduct
             icon: people
-            text: All suppliers accept our code of conduct for fair work.
+            text: All suppliers accept our code of conduct for fair work. It covers their own staff and their subcontractors alike.
       - id: aufnahme
         layout: steps
         heading: How onboarding works
         items:
           - title: Send your offer
-            text: Describe your service using the contact form.
+            text: Describe your service using the contact form, with references if you have them.
           - title: Review
-            text: Procurement reviews the offer, the evidence and the contracts.
+            text: Procurement reviews the offer, the evidence and the draft contracts carefully and comes back with any questions.
           - title: Contract
             text: We sign a framework contract and, where needed, a data processing agreement.
           - title: Working together
-            text: Once a year we review the cooperation together.
+            text: Once a year we sit down and review the cooperation together, candidly and in both directions.
         links:
           - label: Submit an offer
             to: page:contact

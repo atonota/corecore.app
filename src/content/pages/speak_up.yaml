@@ -7,47 +7,47 @@ translations:
   de-DE:
     status: published
     title: Hinweisgebersystem
-    summary: Melden Sie Verstöße vertraulich und auf Wunsch anonym. So läuft ein Hinweis ab.
+    summary: Manchmal sieht nur ein Mensch, was schiefläuft. Hier melden Sie Verstöße vertraulich und auf Wunsch anonym, und hier erfahren Sie, was danach mit Ihrem Hinweis geschieht.
     body: |
-      Sie haben einen Verstoß gegen Gesetze oder unseren Verhaltenskodex bemerkt? Melden Sie ihn hier. Niemand erleidet Nachteile, weil er in gutem Glauben einen Hinweis gibt.
+      Sie haben einen Verstoß gegen Gesetze oder gegen unseren Verhaltenskodex bemerkt? Dann melden Sie ihn hier. Niemand erleidet Nachteile, weil er in gutem Glauben einen Hinweis gibt. Das gilt ohne Ausnahme.
     sections:
       - id: ablauf
         layout: steps
         heading: So wird Ihr Hinweis bearbeitet
         items:
           - title: Eingang bestätigen
-            text: Innerhalb von sieben Tagen bestätigen wir den Eingang.
+            text: Innerhalb von sieben Tagen bestätigen wir den Eingang. So wissen Sie, dass Ihr Hinweis angekommen ist und nicht in einem Postfach verstaubt.
           - title: Prüfen
-            text: Eine unabhängige Stelle prüft den Hinweis vertraulich.
+            text: Eine unabhängige Stelle prüft den Hinweis vertraulich. Davon erfährt nur, wer für die Aufklärung wirklich gebraucht wird.
           - title: Rückmeldung
-            text: Innerhalb von drei Monaten erhalten Sie eine Rückmeldung zu den Maßnahmen.
+            text: Innerhalb von drei Monaten erhalten Sie eine Rückmeldung zu den ergriffenen Maßnahmen. Dauert die Prüfung länger, sagen wir Ihnen, warum.
       - id: meldung
         layout: form
         form: speak_up
         heading: Hinweis abgeben
-        intro: Sie entscheiden, ob Sie Ihren Namen nennen. Eine E-Mail-Adresse brauchen wir nur für Rückfragen.
+        intro: Ob Sie Ihren Namen nennen, entscheiden allein Sie. Eine E-Mail-Adresse brauchen wir nur, wenn wir nachfragen oder Ihnen antworten sollen.
   en-GB:
     status: published
     title: Speak up
-    summary: Report misconduct in confidence and, if you wish, anonymously. This is how a report is handled.
+    summary: Sometimes only one person sees what is going wrong. Here you can report misconduct in confidence and, if you wish, anonymously, and see what happens to your report afterwards.
     body: |
-      Have you noticed a breach of the law or of our code of conduct? Report it here. Nobody suffers a disadvantage for reporting in good faith.
+      Have you noticed a breach of the law or of our code of conduct? Then report it here. Nobody suffers a disadvantage for raising a concern in good faith. There are no exceptions.
     sections:
       - id: ablauf
         layout: steps
         heading: How your report is handled
         items:
           - title: Confirm receipt
-            text: We confirm receipt within seven days.
+            text: We confirm receipt within seven days. That way you know your report has arrived and is not gathering dust in an inbox.
           - title: Review
-            text: An independent function reviews the report in confidence.
+            text: An independent function reviews the report in confidence. Only those genuinely needed to look into it are told about it.
           - title: Feedback
-            text: Within three months you receive feedback on the measures taken.
+            text: Within three months you receive feedback on the measures taken. If the review takes longer, we tell you why.
       - id: meldung
         layout: form
         form: speak_up
         heading: Make a report
-        intro: You decide whether to give your name. We need an email address only for follow-up questions.
+        intro: Whether you give your name is entirely up to you. We need an email address only if we are to ask follow-up questions or reply to you.
   tr-TR:
     status: published
     title: Etik bildirim

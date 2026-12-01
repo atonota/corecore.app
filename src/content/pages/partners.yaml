@@ -6,10 +6,10 @@ demo: true
 translations:
   de-DE:
     status: published
-    title: Partner werden
-    summary: Partnerstufen, Vorteile und der Weg zur Partnerschaft mit {{PRODUCT_NAME}}.
+    title: "Partner werden: Ihre Kunden, unser Fundament"
+    summary: Partnerstufen, Vorteile und der Weg zur Partnerschaft mit {{PRODUCT_NAME}} – für Häuser, die einführen, erweitern oder weiterempfehlen.
     body: |
-      Partner führen {{PRODUCT_NAME}} bei ihren Kunden ein, bauen Erweiterungen oder empfehlen uns weiter. Wir unterstützen Sie mit Schulung, Material und einem festen Ansprechpartner.
+      Partner führen {{PRODUCT_NAME}} bei ihren Kunden ein, bauen Erweiterungen oder empfehlen uns weiter. Wir stehen Ihnen dabei mit Schulung, Material und einer festen Ansprechperson zur Seite. Wenn Sie anrufen, erreichen Sie einen Menschen und keine Warteschleife.
     sections:
       - id: stufen
         layout: pricing
@@ -20,40 +20,42 @@ translations:
             text: |
               - Empfehlungen über einen persönlichen Link
               - Vertriebsmaterial in drei Sprachen
+              - Provision auf die ersten zwölf Monate jedes Kunden
           - title: Einführung
             value: 20 % Rabatt
             featured: true
             text: |
               - Zertifizierte Schulung für Ihr Team
-              - Eigene Testumgebung
-              - Gemeinsame Kundentermine
+              - Eigene Testumgebung für Vorführungen
+              - Gemeinsame Kundentermine mit unserem Team
           - title: Technologie
-            value: Individuell
+            value: Nach Vereinbarung
             text: |
               - Zugang zu Vorabversionen
               - Gemeinsame Roadmap-Termine
+              - Technischer Austausch direkt mit dem Entwicklungsteam
       - id: weg
         layout: steps
         heading: Ihr Weg zur Partnerschaft
         items:
           - title: Anfrage senden
-            text: Sie beschreiben Ihr Unternehmen und Ihre Kunden.
+            text: Sie beschreiben Ihr Unternehmen und Ihre Kunden in wenigen Sätzen. Mehr braucht es für den Anfang nicht.
           - title: Gespräch
-            text: Wir klären, welche Stufe passt.
+            text: In einem ersten Gespräch klären wir gemeinsam, welche Stufe zu Ihnen passt.
           - title: Schulung
-            text: Ihr Team lernt Produkt und Einführung kennen.
+            text: Ihr Team lernt das Produkt kennen und übt die Einführung an einem echten Beispiel.
           - title: Start
-            text: Sie erhalten Testumgebung, Material und Ansprechpartner.
+            text: Sie erhalten Testumgebung, Material und Ihre feste Ansprechperson. Dann geht es zu Ihrem ersten Kunden.
         links:
           - label: Partnerschaft anfragen
             to: page:contact
             query: { intent: partnership }
   en-GB:
     status: published
-    title: Partner with us
-    summary: Partner levels, benefits and the way to a partnership with {{PRODUCT_NAME}}.
+    title: "Partner with us: your customers, our foundation"
+    summary: Partner levels, benefits and the road to a partnership with {{PRODUCT_NAME}}, for firms that implement, extend or recommend.
     body: |
-      Partners introduce {{PRODUCT_NAME}} to their customers, build extensions or recommend us. We support you with training, materials and a dedicated contact.
+      Partners introduce {{PRODUCT_NAME}} to their customers, build extensions or recommend us to others. We stand beside you with training, materials and a dedicated contact. When you call, you reach a person, not a queue.
     sections:
       - id: stufen
         layout: pricing
@@ -64,30 +66,32 @@ translations:
             text: |
               - Referrals through a personal link
               - Sales materials in three languages
+              - Commission on each customer's first twelve months
           - title: Implementation
             value: 20% discount
             featured: true
             text: |
               - Certified training for your team
-              - Your own test environment
-              - Joint customer meetings
+              - Your own test environment for demonstrations
+              - Joint customer meetings with our team
           - title: Technology
-            value: Individual
+            value: Tailored
             text: |
               - Access to preview releases
               - Joint roadmap sessions
+              - Technical exchange directly with the development team
       - id: weg
         layout: steps
-        heading: Your way to a partnership
+        heading: Your path to partnership
         items:
           - title: Send an enquiry
-            text: You describe your company and your customers.
+            text: Describe your company and your customers in a few sentences. That is all it takes to begin.
           - title: Conversation
-            text: Together we agree which level fits.
+            text: In a first conversation we agree together which level suits you.
           - title: Training
-            text: Your team learns the product and how to introduce it.
+            text: Your team gets to know the product and rehearses an implementation on a real example.
           - title: Start
-            text: You receive a test environment, materials and a contact.
+            text: You receive a test environment, materials and your dedicated contact. Then it is on to your first customer.
         links:
           - label: Ask about a partnership
             to: page:contact

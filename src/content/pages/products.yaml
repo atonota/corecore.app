@@ -6,40 +6,40 @@ translations:
   de-DE:
     status: published
     title: Produkte
-    summary: Die Produkte von {{PRODUCT_NAME}} und ihr heutiger Status. Die erste Anwendung ist {{FIRST_APP_NAME}}.
+    summary: Eine Plattform, ein Panel, mehrere Anwendungen – und bei jeder steht offen, wie weit sie heute ist. Die erste Anwendung heißt {{FIRST_APP_NAME}}.
     body: |
-      Alle Anwendungen laufen auf derselben Plattform und öffnen sich im selben Panel. Neben jedem Produkt steht sein heutiger Status.
+      Alle Anwendungen laufen auf derselben Plattform und öffnen sich im selben Panel. Wer eine kennt, findet sich in der nächsten sofort zurecht. Neben jedem Produkt steht sein heutiger Status.
     sections:
       - id: alle
         layout: products
-        heading: Alle Produkte
+        heading: Alle Produkte im Überblick
       - id: spaeter
         layout: prose
-        heading: Was später kommt
+        heading: Was später folgt
         intro: |
-          CRM und Webshop sind für die Phase P5 geplant. CRM steht für Kundenbeziehungsmanagement. Ein Webshop ist eine Anwendung für den Verkauf im Internet.
+          CRM und Webshop sind für Phase P5 geplant. CRM steht für Kundenbeziehungsmanagement: Kunden, Kontakte und Verkaufschancen an einem Ort. Ein Webshop ist eine Anwendung für den Verkauf im Internet.
 
-          Phase P5 beginnt erst, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
+          Die Reihenfolge folgt den Abhängigkeiten, nicht dem Kalender. Phase P5 beginnt erst, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
         links:
-          - label: Zur Roadmap
+          - label: Roadmap ansehen
             href: "{{ROADMAP_URL}}"
   en-GB:
     status: published
     title: Products
-    summary: The products of {{PRODUCT_NAME}} and where each one stands today. The first application is {{FIRST_APP_NAME}}.
+    summary: One platform, one panel, several applications – each labelled plainly with how far along it is today. The first application is {{FIRST_APP_NAME}}.
     body: |
-      Every application runs on the same platform and opens in the same panel. Each product shows its current status.
+      Every application runs on the same platform and opens in the same panel. Learn one, and the next feels familiar at once. Each product shows its current status.
     sections:
       - id: alle
         layout: products
-        heading: All products
+        heading: All products at a glance
       - id: spaeter
         layout: prose
-        heading: What comes later
+        heading: What follows later
         intro: |
-          CRM and Webshop are planned for phase P5. CRM stands for customer relationship management. A webshop is an application for selling online.
+          CRM and Webshop are planned for phase P5. CRM stands for customer relationship management: customers, contacts and sales opportunities in one place. A webshop is an application for selling online.
 
-          Phase P5 starts only after the first application and the commercial layer are finished.
+          The order follows dependencies, not the calendar. Phase P5 begins only once the first application and the commercial layer are finished.
         links:
           - label: See the roadmap
             href: "{{ROADMAP_URL}}"

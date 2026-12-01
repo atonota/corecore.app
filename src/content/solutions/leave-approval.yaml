@@ -14,46 +14,46 @@ translations:
     status: "published"
     slug: "urlaub-mit-freigabe"
     title: "Urlaub mit Freigabe"
-    summary: "Urlaubsanträge, die sauber freigegeben und protokolliert werden."
+    summary: "Urlaubsanträge, die nicht mehr in Postfächern und Ablagekörben verschwinden, sondern sauber freigegeben und protokolliert werden."
     body: |
       ### Für wen?
-      Für Personalabteilungen und Führungskräfte, die Urlaub heute per E-Mail oder Tabelle verwalten.
+      Für Personalabteilungen und Führungskräfte, die Urlaub heute noch per E-Mail, Tabelle oder Papierformular verwalten.
 
       ### Das Problem
-      Anträge gehen verloren. Niemand sieht den aktuellen Stand. Am Jahresende stimmen die Urlaubskonten nicht.
+      Ein Antrag liegt tagelang im Ablagekorb, ein anderer geht im Postfach unter. Niemand sieht den aktuellen Stand, und am Jahresende stimmen die Urlaubskonten nicht.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Der Ansatz"
+        heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Antrag im Panel"
-            text: "Mitarbeitende stellen den Antrag auf dem Smartphone."
+            text: "Mitarbeitende stellen den Antrag im Panel, auch auf dem Smartphone. Kein Formular muss mehr von Hand zu Hand wandern."
           - title: "Freigabe"
-            text: "Die Führungskraft entscheidet. Der KI-Assistent kann die Freigabe vorbereiten."
+            text: "Die Führungskraft entscheidet. Der KI-Assistent kann die Freigabe vorbereiten, das letzte Wort hat aber immer ein Mensch."
           - title: "Protokoll"
-            text: "Jede Entscheidung wird protokolliert und ist später nachvollziehbar."
+            text: "Jede Entscheidung wird protokolliert. Wer wann was entschieden hat, bleibt später nachvollziehbar."
   en-GB:
     status: "published"
     slug: "leave-with-approval"
     title: "Leave with approval"
-    summary: "Leave requests that are approved cleanly and logged."
+    summary: "Leave requests that no longer vanish into inboxes and in-trays, but are approved cleanly and logged."
     body: |
       ### Who is it for?
-      For HR teams and managers who handle leave by email or spreadsheet today.
+      For HR teams and managers who still handle leave by email, spreadsheet or paper form.
 
       ### The problem
-      Requests get lost. Nobody sees the current state. At the end of the year the leave balances do not add up.
+      One request sits in an in-tray for days, another sinks without trace in an inbox. Nobody sees the current state, and at the end of the year the leave balances do not add up.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "The approach"
+        heading: "The approach in three steps"
         items:
           - title: "Request in the panel"
-            text: "Employees submit the request on their phone."
+            text: "Employees submit the request in the panel, on their phone too. No form has to travel from hand to hand any more."
           - title: "Approval"
-            text: "The manager decides. The AI assistant can prepare the approval."
+            text: "The manager decides. The AI assistant can prepare the approval, but a person always has the final word."
           - title: "Log"
-            text: "Every decision is logged and can be traced later."
+            text: "Every decision is logged. Who decided what, and when, can be traced later."
   tr-TR:
     status: "published"
     slug: "onayli-izin-yonetimi"

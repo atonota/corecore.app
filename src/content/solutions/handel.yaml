@@ -16,46 +16,46 @@ translations:
     status: "published"
     slug: "handel"
     title: "Handel"
-    summary: "Filialen, Kundenkontakte und Onlineverkauf in einem Panel."
+    summary: "Filialen, Kundenkontakte und Onlineverkauf in einem Panel – damit die Kasse in der Altstadt und der Onlineshop dieselbe Kundschaft kennen."
     body: |
       ### Für wen?
       Für Händler mit mehreren Filialen und einem eigenen Onlineshop.
 
       ### Das Problem
-      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen.
+      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen. Was die Filiale über ihre Stammkundschaft weiß, erfährt der Onlineshop nie.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Der Ansatz"
+        heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Ein Panel"
-            text: "Filialen, CRM und Webshop öffnen sich im selben Panel."
+            text: "Filialen, CRM und Webshop öffnen sich im selben Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
           - title: "Saubere Rechte"
-            text: "Jede Filiale sieht nur ihre eigenen Daten."
+            text: "Jede Filiale sieht nur ihre eigenen Daten. Die Zentrale sieht das ganze Bild."
           - title: "Anbindung"
-            text: "Bestehende Kassensysteme werden über die API angebunden."
+            text: "Bestehende Kassensysteme werden über die API angebunden. Was an der Kasse geschieht, steht kurz darauf im Panel."
   en-GB:
     status: "published"
     slug: "retail"
     title: "Retail"
-    summary: "Branches, customer contacts and online sales in one panel."
+    summary: "Branches, customer contacts and online sales in one panel – so the till in the old town and the online shop know the same customers."
     body: |
       ### Who is it for?
-      For retailers with several branches and their own online shop.
+      For retailers with several branches and an online shop of their own.
 
       ### The problem
-      Customer data, orders and staff planning live in separate systems.
+      Customer data, orders and staff planning live in separate systems. What a branch knows about its regulars, the online shop never learns.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "The approach"
+        heading: "The approach in three steps"
         items:
           - title: "One panel"
-            text: "Branches, CRM and webshop open in the same panel."
+            text: "Branches, CRM and webshop open in the same panel. CRM and Webshop are planned and join as soon as they are available."
           - title: "Clean permissions"
-            text: "Each branch sees only its own data."
+            text: "Each branch sees only its own data. Head office sees the whole picture."
           - title: "Connection"
-            text: "Existing till systems connect through the API."
+            text: "Existing till systems connect through the API. What happens at the till appears in the panel shortly afterwards."
   tr-TR:
     status: "published"
     slug: "perakende"

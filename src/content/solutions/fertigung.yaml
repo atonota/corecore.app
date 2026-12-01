@@ -16,46 +16,46 @@ translations:
     status: "published"
     slug: "produktion"
     title: "Produktion"
-    summary: "Schichtbetrieb, Urlaubsplanung und Freigaben für produzierende Unternehmen."
+    summary: "Schichtbetrieb, Urlaubsplanung und Freigaben für Werke, in denen die meisten Menschen an der Maschine arbeiten und nicht am Schreibtisch."
     body: |
       ### Für wen?
-      Für Werke mit Schichtbetrieb und vielen Mitarbeitenden ohne festen Arbeitsplatz am Computer.
+      Für Werke mit Schichtbetrieb, in denen die meisten Mitarbeitenden keinen eigenen Computer haben.
 
       ### Das Problem
-      Urlaub und Schichten werden auf Papier geplant. Engpässe fallen erst auf, wenn es zu spät ist.
+      Urlaub und Schichten werden auf Papier geplant, an der Pinnwand neben der Stempeluhr. Engpässe fallen erst auf, wenn um zwanzig vor sechs eine Linie ohne Besetzung dasteht.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "Der Ansatz"
+        heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Smartphone zuerst"
-            text: "Mitarbeitende stellen Anträge auf dem eigenen Smartphone."
+            text: "Mitarbeitende stellen Anträge auf dem eigenen Smartphone, in der Pause oder auf dem Heimweg. Der Gang ins Personalbüro entfällt."
           - title: "Freigabe nach Schicht"
-            text: "Schichtleitungen sehen Engpässe, bevor sie freigeben."
+            text: "Schichtleitungen sehen Engpässe, bevor sie freigeben. Fehlt in der Frühschicht schon jemand, zeigt das Panel es sofort."
           - title: "Übersicht"
-            text: "Die Werksleitung sieht alle Abwesenheiten auf einen Blick."
+            text: "Die Werksleitung sieht alle Abwesenheiten auf einen Blick – Linie für Linie, Woche für Woche."
   en-GB:
     status: "published"
     slug: "manufacturing"
     title: "Manufacturing"
-    summary: "Shift work, leave planning and approvals for manufacturing companies."
+    summary: "Shift work, leave planning and approvals for plants where most people work at a machine rather than a desk."
     body: |
       ### Who is it for?
-      For plants with shift work and many employees without a desk computer.
+      For plants running shifts, where most employees have no computer of their own.
 
       ### The problem
-      Leave and shifts are planned on paper. Bottlenecks show up only when it is too late.
+      Leave and shifts are planned on paper, pinned up beside the time clock. Bottlenecks surface only when a line stands unstaffed at twenty to six in the morning.
     sections:
       - id: "ansatz"
         layout: "steps"
-        heading: "The approach"
+        heading: "The approach in three steps"
         items:
           - title: "Phones first"
-            text: "Employees submit requests on their own phone."
+            text: "Employees submit requests on their own phone, during a break or on the way home. No more trips to the HR office."
           - title: "Approval by shift"
-            text: "Shift leads see bottlenecks before they approve."
+            text: "Shift leads see bottlenecks before they approve. If the early shift is already a person short, the panel shows it at once."
           - title: "Overview"
-            text: "Plant management sees every absence at a glance."
+            text: "Plant management sees every absence at a glance – line by line, week by week."
   tr-TR:
     status: "published"
     slug: "uretim"

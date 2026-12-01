@@ -8,45 +8,45 @@ translations:
   de-DE:
     status: published
     title: Auftragsverarbeitungsvertrag
-    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}.
+    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, von den Weisungen über die Schutzmaßnahmen bis zur Löschung nach Vertragsende.
     body: |
       ### Gegenstand
-      Die Musterfirma GmbH verarbeitet personenbezogene Daten im Auftrag ihrer Kunden. Das geschieht nur, um {{PRODUCT_NAME}} bereitzustellen.
+      Die Musterfirma GmbH verarbeitet personenbezogene Daten im Auftrag ihrer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen.
 
       ### Weisungen
-      Wir verarbeiten Daten nur nach Ihren dokumentierten Weisungen. Ihre Einstellungen im Panel gelten als Weisung.
+      Wir verarbeiten Daten nur nach Ihren dokumentierten Weisungen. Auch Ihre Einstellungen im Panel gelten als Weisung.
 
       ### Technische und organisatorische Maßnahmen
-      - Eigene Datenbank je Kunde
+      - Eine eigene Datenbank für jeden Kunden
       - Verschlüsselte Sicherungen in einem getrennten Speicher
       - Protokollierung von Zugriffen und Änderungen
 
       ### Unterauftragsverarbeiter
-      Die aktuelle Liste steht auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über Änderungen informieren wir 30 Tage vorher.
+      Die aktuelle Liste finden Sie auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über Änderungen informieren wir Sie 30 Tage im Voraus.
 
       ### Ende des Vertrags
-      Nach Vertragsende archivieren wir Ihre Umgebung. Nach 30 Tagen löschen wir die Sicherungen und bestätigen die Löschung schriftlich.
+      Nach Vertragsende archivieren wir Ihre Umgebung. Nach 30 Tagen löschen wir die Sicherungen und bestätigen Ihnen die Löschung schriftlich.
   en-GB:
     status: published
     title: Data processing agreement
-    summary: The main rules of the data processing agreement for {{PRODUCT_NAME}} customers.
+    summary: The main rules of the data processing agreement for {{PRODUCT_NAME}} customers, from instructions and safeguards to deletion when the agreement ends.
     body: |
       ### Subject
-      Musterfirma GmbH processes personal data on behalf of its customers. It does so only to provide {{PRODUCT_NAME}}.
+      Musterfirma GmbH processes personal data on behalf of its customers. It does so solely to provide {{PRODUCT_NAME}}.
 
       ### Instructions
-      We process data only on your documented instructions. Your settings in the panel count as instructions.
+      We process data only on your documented instructions. Your settings in the panel also count as instructions.
 
       ### Technical and organisational measures
-      - A separate database per customer
+      - A separate database for each customer
       - Encrypted backups in separate storage
       - Logging of access and changes
 
       ### Sub-processors
-      The current list is on the [sub-processors](page:subprocessors) page. We announce changes 30 days in advance.
+      The current list is on the [sub-processors](page:subprocessors) page. We notify you of changes 30 days in advance.
 
       ### End of the agreement
-      When the agreement ends, we archive your site. After 30 days we delete the backups and confirm the deletion in writing.
+      When the agreement ends, we archive your site. After 30 days we delete the backups and confirm the deletion to you in writing.
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi

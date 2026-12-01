@@ -9,9 +9,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Kunden, Kontakte und Verkaufschancen im selben Panel. Geplant für Phase P5.
+    summary: Kunden, Kontakte und Verkaufschancen im selben Panel wie alle anderen Anwendungen. Geplant für Phase P5.
     body: |
-      CRM steht für Kundenbeziehungsmanagement. Die Anwendung ist für Phase P5 geplant. Diese Phase beginnt, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
+      CRM steht für Kundenbeziehungsmanagement – das Gedächtnis eines Unternehmens für jedes Gespräch, jedes Angebot und jede offene Chance. Die Anwendung ist für Phase P5 geplant. Diese Phase beginnt, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
     sections:
       - id: funktionen
         layout: cards
@@ -21,22 +21,22 @@ translations:
           - title: Verkaufschancen
             icon: funnel
             status: planned
-            text: Verfolgen Sie jede Chance vom ersten Kontakt bis zum Abschluss.
+            text: Verfolgen Sie jede Chance vom ersten Händedruck bis zur Unterschrift. Sie sehen auf einen Blick, wo jede einzelne gerade steht.
           - title: Angebote
             icon: log
             status: planned
-            text: Erstellen Sie Angebote direkt aus der Verkaufschance.
+            text: Erstellen Sie Angebote direkt aus der Verkaufschance heraus. Kontakt, Positionen und Konditionen sind dann schon eingetragen.
           - title: Aufgaben und Termine
             icon: signpost
             status: planned
-            text: Der KI-Assistent schlägt Folgeaufgaben vor. Sie geben sie frei.
+            text: Der KI-Assistent schlägt Folgeaufgaben und Termine vor. Sie geben sie frei, bevor etwas im Kalender landet.
   en-GB:
     status: published
     slug: crm
     title: CRM
-    summary: Customers, contacts and sales opportunities in the same panel. Planned for phase P5.
+    summary: Customers, contacts and sales opportunities in the same panel as every other application. Planned for phase P5.
     body: |
-      CRM stands for customer relationship management. The application is planned for phase P5. That phase starts once the first application and the commercial layer are finished.
+      CRM stands for customer relationship management – a company's memory for every conversation, every quote and every open opportunity. The application is planned for phase P5. That phase begins once the first application and the commercial layer are finished.
     sections:
       - id: funktionen
         layout: cards
@@ -46,15 +46,15 @@ translations:
           - title: Opportunities
             icon: funnel
             status: planned
-            text: Follow every opportunity from first contact to signed deal.
+            text: Follow every opportunity from the first handshake to the signed contract. You see at a glance where each one stands.
           - title: Quotes
             icon: log
             status: planned
-            text: Create quotes straight from the opportunity.
+            text: Create quotes straight from the opportunity. Contact, line items and terms are already filled in.
           - title: Tasks and meetings
             icon: signpost
             status: planned
-            text: The AI assistant proposes follow-up tasks. You approve them.
+            text: The AI assistant proposes follow-up tasks and meetings. You approve them before anything lands in the calendar.
   tr-TR:
     status: published
     slug: crm

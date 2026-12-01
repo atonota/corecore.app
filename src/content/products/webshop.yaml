@@ -9,9 +9,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Verkaufen Sie im Internet mit Katalog, Warenkorb und Bestellungen im selben Panel. Geplant für Phase P5.
+    summary: Verkaufen Sie im Internet – mit Katalog, Warenkorb und Bestellungen im selben Panel wie alle anderen Anwendungen. Geplant für Phase P5.
     body: |
-      Der Webshop ist eine Anwendung für den Verkauf im Internet. Er ist wie das CRM für Phase P5 geplant und wird als eigene Anwendung aktiviert.
+      Der Webshop ist eine Anwendung für den Verkauf im Internet, das Schaufenster Ihres Unternehmens zur Straße hin. Wie das CRM ist er für Phase P5 geplant und wird als eigene Anwendung aktiviert.
     sections:
       - id: funktionen
         layout: cards
@@ -21,22 +21,22 @@ translations:
           - title: Produktkatalog
             icon: shop
             status: planned
-            text: Pflegen Sie Artikel, Bilder und Preise an einer Stelle.
+            text: Pflegen Sie Artikel, Bilder und Preise an einer einzigen Stelle. Eine Änderung erscheint sofort überall, wo der Artikel gezeigt wird.
           - title: Bestellungen
             icon: log
             status: planned
-            text: Bestellungen landen direkt im Panel, mit Rechnung und Versandstatus.
+            text: Bestellungen landen direkt im Panel, samt Rechnung und Versandstatus. Niemand muss sie mehr von Hand übertragen.
           - title: Zahlung in Euro
             icon: transfer
             status: planned
-            text: Kartenzahlung und Überweisung sind geplant.
+            text: Kartenzahlung und Überweisung sind geplant. Alle Beträge werden in Euro abgerechnet.
   en-GB:
     status: published
     slug: webshop
     title: Webshop
-    summary: Sell online with a catalogue, a basket and orders in the same panel. Planned for phase P5.
+    summary: Sell online, with a catalogue, a basket and orders in the same panel as every other application. Planned for phase P5.
     body: |
-      The webshop is an application for selling online. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
+      The webshop is an application for selling online, your company's shop window facing the street. Like the CRM, it is planned for phase P5 and is switched on as a separate application.
     sections:
       - id: funktionen
         layout: cards
@@ -46,15 +46,15 @@ translations:
           - title: Product catalogue
             icon: shop
             status: planned
-            text: Manage items, images and prices in one place.
+            text: Manage items, images and prices in a single place. A change appears at once wherever the item is shown.
           - title: Orders
             icon: log
             status: planned
-            text: Orders arrive straight in the panel, with invoice and shipping status.
+            text: Orders arrive straight in the panel, complete with invoice and shipping status. Nobody has to copy them across by hand.
           - title: Payment in euros
             icon: transfer
             status: planned
-            text: Card payment and bank transfer are planned.
+            text: Card payment and bank transfer are planned. Every amount is settled in euros.
   tr-TR:
     status: published
     slug: webshop
