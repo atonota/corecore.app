@@ -222,3 +222,43 @@ test('13. copyright line from the company setting and the year, demo-marked whil
   await expect(line).toHaveText(`© ${new Date().getUTCFullYear()} ${COMPANY.legal_company_name}`);
   if (COMPANY.demo) expect(await line.evaluate((el) => !!el.closest('[data-demo]'))).toBe(true);
 });
+
+// Round 2 (qa/DUZELTME-tur2.md). Item A, 200 % root text on every published page in every
+// language at 320 px, is covered by layout.spec.ts ("200% root text at 320 and 1366"), which runs
+// over all PAGES in Chromium and WebKit.
+
+test('B. no built file name contains ".."', () => {
+  const bad: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (name.includes('..')) bad.push(full);
+      if (statSync(full).isDirectory()) walk(full);
+    }
+  };
+  for (const dir of ['dist', 'dist-pseudo']) if (existsSync(dir)) walk(dir);
+  expect(bad).toEqual([]);
+});
+
+test('C. theme button wording matches corecore.dev in all three languages', () => {
+  const expected: Record<string, [string, string, string]> = {
+    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Design des Systems verwenden'],
+    'en-GB': ['Use the light theme', 'Use the dark theme', 'Use the system theme'],
+    'tr-TR': ['Açık temayı kullan', 'Koyu temayı kullan', 'Sistem temasını kullan'],
+  };
+  for (const [l, [light, dark, auto]] of Object.entries(expected)) {
+    expect(messages[l]['theme.to_light'], l).toBe(light);
+    expect(messages[l]['theme.to_dark'], l).toBe(dark);
+    expect(messages[l]['theme.to_auto'], l).toBe(auto);
+  }
+});
+
+test('2. 404: skip link and logo link follow the path prefix', async ({ page }) => {
+  await page.goto('tr/olmayan-sayfa');
+  await expect(page.locator('.skip-link')).toHaveText(messages['tr-TR']['skip.link']);
+  await expect(page.locator('.site-header .brand')).toHaveAttribute('href', /\/tr$/);
+  await expect(page.locator('.site-header .brand')).toHaveAccessibleName(messages['tr-TR']['header.home_link'].replace('{product}', 'corecore'));
+  await page.goto('en-gb/missing');
+  await expect(page.locator('.skip-link')).toHaveText(messages['en-GB']['skip.link']);
+  await expect(page.locator('.site-header .brand')).toHaveAttribute('href', /\/en-gb$/);
+});
