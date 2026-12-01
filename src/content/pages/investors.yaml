@@ -12,7 +12,7 @@ translations:
     body: |
       Manche Beteiligungen beginnen mit einer Tabellenkalkulation. Diese begann mit einer Frage, gestellt am Rand eines Gesprächs über Architektur: Was wäre, wenn Unternehmenssoftware wieder offen, prüfbar und in Europa verwurzelt sein dürfte?
 
-      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Identitätsprodukt auf Basis von Keycloak, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
+      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat beschlossen, diese Frage nicht nur zu stellen, sondern die Antwort darauf zu finanzieren. Sie hat in {{PRODUCT_NAME}} investiert, das SaaS-SDK und die Geschäftsplattform, und zugleich in {{IDENTITY_NAME}}, das Identitätsprodukt auf Basis von Keycloak, über das sich Menschen bei {{PRODUCT_NAME}} anmelden.
 
       Für Kunden bedeutet das vor allem eines: Hinter dem offenen Fundament steht Kapital, das in Jahren denkt statt in Quartalen. Auf dieser Seite erfahren Sie, wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist, wohin das Geld fließt und wie Kontrolle und Vertrauen geregelt sind.
     sections:

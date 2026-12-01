@@ -164,7 +164,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Nach dem Start beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe."
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Nach dem Marktstart beginnen Sie mit einer kostenlosen Testphase von 14 Tagen, ohne Kreditkarte und ohne Verpflichtung. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch – der Preis bleibt derselbe."
         items:
           - title: Başlangıç (Einstieg)
             price: 19

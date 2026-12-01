@@ -643,9 +643,9 @@ translations:
         demo: true
         heading: Haklarınız
         intro: |
-          GDPR kapsamında erişim (madde 15), düzeltme (madde 16), silme (madde 17), işlemenin kısıtlanması (madde 18), veri taşınabilirliği (madde 20) ve itiraz (madde 21) haklarınız vardır. Ayrıca bir veri koruma denetim makamına şikâyette bulunabilirsiniz. Bu makam özellikle olağan ikamet yerinizin, işyerinizin ya da iddia edilen ihlalin bulunduğu üye devlette olabilir (GDPR madde 77).
+          GDPR kapsamında erişim (madde 15), düzeltme (madde 16), silme (madde 17), işlemenin kısıtlanması (madde 18), veri taşınabilirliği (madde 20) ve itiraz (madde 21) haklarınız vardır. Ayrıca bir veri koruma denetim makamına şikâyette bulunabilirsiniz. Bunun için özellikle olağan ikamet yerinizin, iş yerinizin ya da iddia edilen ihlalin bulunduğu üye devletteki makamı seçebilirsiniz (GDPR madde 77).
 
-          KVKK'nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini ve nasıl işlendiğini öğrenebilir, yurt içinde ya da yurt dışında kimlere aktarıldığını sorabilirsiniz. Verilerinizin düzeltilmesini ya da silinmesini isteyebilir, hukuka aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz. Başvurunuzu önce bize iletin. En geç 30 gün içinde yanıtlarız. Yanıtımızı yeterli bulmazsanız ya da yanıt alamazsanız Kişisel Verileri Koruma Kuruluna şikâyette bulunabilirsiniz. Bunu yanıtımızdan sonraki 30 gün içinde ve her durumda başvurunuzdan itibaren en geç 60 gün içinde yapmanız gerekir (KVKK madde 13 ve 14).
+          KVKK'nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini ve nasıl işlendiğini öğrenebilir, yurt içinde ya da yurt dışında kimlere aktarıldığını sorabilirsiniz. Verilerinizin düzeltilmesini ya da silinmesini isteyebilir, hukuka aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz. Başvurunuzu önce bize iletin. En geç 30 gün içinde yanıtlarız. Yanıtımızı yeterli bulmazsanız ya da size hiç dönmezsek Kişisel Verileri Koruma Kuruluna şikâyette bulunabilirsiniz. Bunu yanıtımızdan sonraki 30 gün içinde ve her durumda başvurunuzdan itibaren en geç 60 gün içinde yapmanız gerekir (KVKK madde 13 ve 14).
 
           Taleplerinizi datenschutz@example.com adresine gönderebilirsiniz.
       - id: questions

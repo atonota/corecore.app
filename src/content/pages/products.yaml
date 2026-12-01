@@ -89,7 +89,7 @@ translations:
         layout: pricing
         demo: true
         heading: Tarife und Preise
-        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Nach dem Start gibt es zuerst eine kostenlose Testphase von 14 Tagen."
+        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Ein Tarif umfasst die Plattform und die Anwendungen, die er nennt. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer, und in jeder Sprache gleich. Nach dem Marktstart gibt es zuerst eine kostenlose Testphase von 14 Tagen."
         items:
           - title: Başlangıç (Einstieg)
             price: 19
