@@ -55,8 +55,8 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "mid-level-product-designer"
-    former_slugs: ["urun-tasarimcisi"]
+    slug: "mid-level-urun-tasarimcisi"
+    former_slugs: ["urun-tasarimcisi", "mid-level-product-designer"]
     title: "Mid-Level Ürün Tasarımcısı"
     summary: "Panel ve uygulamalar için, üç dilde ve önce en küçük ekranı düşünerek berrak akışlar tasarlarsınız."
     location: "Uzaktan"

@@ -57,8 +57,8 @@ translations:
         heading: "Apply now"
   tr-TR:
     status: "published"
-    slug: "mid-level-technical-writer"
-    former_slugs: ["teknik-yazar-yerellestirme"]
+    slug: "mid-level-teknik-yazar"
+    former_slugs: ["teknik-yazar-yerellestirme", "mid-level-technical-writer"]
     title: "Mid-Level Teknik Yazar"
     summary: "Teknolojiyi okuması keyifli cümlelere dönüştürürsünüz. Bunu uzun rehberden en kısa hata mesajına kadar Almanca, İngilizce ve Türkçe yaparsınız."
     location: "Londra ya da uzaktan"
