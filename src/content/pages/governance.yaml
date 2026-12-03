@@ -60,6 +60,18 @@ translations:
             link:
               label: Zum Hinweisgebersystem
               to: page:speak_up
+      - id: fragen
+        layout: band
+        align: end
+        image: investors-hero
+        heading: "Fragen zu Führung und Kontrolle?"
+        intro: "Sie prüfen uns als Kunde, Partner oder Investor? Ihre Fragen zu Gremien, Berichten und Richtlinien beantworten wir gern persönlich."
+        links:
+          - label: "Kontakt aufnehmen"
+            to: page:contact
+            query: { intent: general }
+          - label: "Zu Investor Relations"
+            to: page:investors
   en-GB:
     status: published
     title: Corporate governance
@@ -116,6 +128,18 @@ translations:
             link:
               label: Go to the speak-up page
               to: page:speak_up
+      - id: fragen
+        layout: band
+        align: end
+        image: investors-hero
+        heading: "Questions about how we are run?"
+        intro: "Are you assessing us as a customer, partner or investor? We are glad to answer your questions about our boards, reports and policies in person."
+        links:
+          - label: "Get in touch"
+            to: page:contact
+            query: { intent: general }
+          - label: "Visit investor relations"
+            to: page:investors
   tr-TR:
     status: published
     title: Kurumsal yönetim
@@ -172,3 +196,15 @@ translations:
             link:
               label: Etik bildirim sayfasına git
               to: page:speak_up
+      - id: fragen
+        layout: band
+        align: end
+        image: investors-hero
+        heading: "Yönetimimizle ilgili sorunuz mu var?"
+        intro: "Bizi müşteri, iş ortağı ya da yatırımcı olarak mı değerlendiriyorsunuz? Kurullarımız, raporlarımız ve ilkelerimizle ilgili sorularınızı seve seve yanıtlarız."
+        links:
+          - label: "Bize yazın"
+            to: page:contact
+            query: { intent: general }
+          - label: "Yatırımcı ilişkilerine git"
+            to: page:investors

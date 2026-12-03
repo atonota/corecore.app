@@ -40,6 +40,18 @@ translations:
           - label: Angebot einreichen
             to: page:contact
             query: { intent: supplier }
+      - id: angebot
+        layout: band
+        align: center
+        image: report-mittelstand
+        heading: "Bringen Sie Ihre Leistung ein"
+        intro: "Sie liefern Dienstleistungen, Ausstattung oder Fachwissen und nehmen Datenschutz ernst? Dann freuen wir uns auf Ihr Angebot. Unser Einkauf antwortet Ihnen persönlich."
+        links:
+          - label: "Angebot einreichen"
+            to: page:contact
+            query: { intent: supplier }
+          - label: "Unsere Richtlinien"
+            to: page:governance
   en-GB:
     status: published
     title: "Suppliers: reliability on both sides"
@@ -76,6 +88,18 @@ translations:
           - label: Submit a proposal
             to: page:contact
             query: { intent: supplier }
+      - id: angebot
+        layout: band
+        align: center
+        image: report-mittelstand
+        heading: "Bring your service to us"
+        intro: "Do you provide services, equipment or expertise, and take data protection seriously? Then we look forward to your proposal. Procurement replies to you in person."
+        links:
+          - label: "Submit a proposal"
+            to: page:contact
+            query: { intent: supplier }
+          - label: "Read our policies"
+            to: page:governance
   tr-TR:
     status: published
     title: "Tedarikçiler: iki yönlü güven"
@@ -112,3 +136,15 @@ translations:
           - label: Teklif gönder
             to: page:contact
             query: { intent: supplier }
+      - id: angebot
+        layout: band
+        align: center
+        image: report-mittelstand
+        heading: "Hizmetinizi bize anlatın"
+        intro: "Hizmet, donanım ya da uzmanlık mı sunuyorsunuz? Veri korumayı da önemsiyorsanız teklifinizi bekliyoruz. Satın alma ekibimiz size kendisi yanıt verir."
+        links:
+          - label: "Teklif gönder"
+            to: page:contact
+            query: { intent: supplier }
+          - label: "İlkelerimizi okuyun"
+            to: page:governance

@@ -79,7 +79,7 @@ test('hover lifts the card and zooms its photo; both reverse', async ({ page }) 
 });
 
 test('photo bands: on landing, listing and detail pages, own photo, overlay text at AA, no repeats on a page', async ({ page }) => {
-  for (const key of ['page:home', 'page:products', 'page:solutions', 'page:company', 'product:platform', 'customer_story:nordlicht', 'job:backend']) {
+  for (const key of ['page:home', 'page:products', 'page:solutions', 'page:company', 'page:governance', 'page:suppliers', 'product:platform', 'customer_story:nordlicht', 'job:backend']) {
     await open(page, url(key, 'de-DE'));
     const bands = page.locator('main .band');
     expect(await bands.count(), key).toBeGreaterThanOrEqual(1);
