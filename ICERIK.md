@@ -257,7 +257,8 @@ Bu bantlar şu sayfalarda vardır:
 
 - Ana sayfada iki bant vardır.
 - Şirket sayfasında iki bant vardır.
-- Ürünler, hizmetler, çözümler, müşteri hikâyeleri, kaynaklar, haberler, kariyer, yatırımcı ilişkileri, güven merkezi, iş ortaklığı, sorumluluk ve destek sayfalarında birer bant vardır.
+- Ürünler, hizmetler, çözümler, müşteri hikâyeleri, kaynaklar, haberler, kariyer, yatırımcı ilişkileri, güven merkezi, iş ortaklığı, sorumluluk, kurumsal yönetim, tedarikçiler ve destek sayfalarında birer bant vardır.
+- İletişim, etik bildirim, erişilebilirlik, yasal sayfalar, site haritası ve teşekkür sayfasında bant yoktur. Bu sayfalar bir işi bitirmek için açılır. Bant okuru bu işten uzaklaştırır.
 - Bütün ayrıntı sayfaları bir bantla biter. Örneğin ürün, hizmet, çözüm, müşteri hikâyesi, kaynak, haber ve iş ilanı sayfaları böyledir.
 
 Bant bir sayfa kaydında `layout: band` bölümüdür. Bölümün `image` alanı fotoğrafı seçer. `align` alanı metnin yerini seçer. Değerler `start`, `end`, `center` ve `split` olabilir. `split` değeri yanına kısa bir rakam ya da bir söz koyar.

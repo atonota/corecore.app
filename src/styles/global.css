@@ -2023,7 +2023,8 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   transition: transform var(--dur-fast) var(--ease);
 }
 
-.card:hover .card-cta svg {
+.card:hover .card-cta svg,
+.card:focus-within .card-cta svg {
   transform: translateX(0.25rem);
 }
 
