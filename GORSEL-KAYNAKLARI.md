@@ -249,7 +249,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Junior Frontend Geliştirici (TypeScript)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Junior Frontend Geliştirici“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-berlin.jpg
@@ -464,7 +464,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Engin Yapici, https://unsplash.com/@yapici
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İlk iş uygulaması: insan onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „İlk uygulama: onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/news-partners.jpg
