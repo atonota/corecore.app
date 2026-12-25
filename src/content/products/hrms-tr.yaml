@@ -9,81 +9,97 @@ translations:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: Die Personalanwendung für Unternehmen in der Türkei. Ihr erster Baustein ist der Urlaubsantrag, der einen klaren Weg bis zur Freigabe nimmt.
+    summary: Die HR-Anwendung für Firmen in der Türkei beginnt mit Urlaubsanträgen. Menschen geben frei. Die KI darf eine Freigabe nur vorschlagen.
     body: |
-      {{FIRST_APP_NAME}} bündelt Mitarbeitende, Urlaub und Lohn an einem Ort und folgt dabei den türkischen Regeln. Die Anwendung baut auf einer offenen Personalverwaltung (HRMS) auf und steht unter der Lizenz GPL-3.0.
+      {{FIRST_APP_NAME}} ist die erste Geschäftsanwendung auf {{PRODUCT_NAME}}. Sie ist für Firmen in der Türkei gedacht und beginnt mit einer Aufgabe: Urlaubsanträgen. Über jeden Antrag entscheidet ein Mensch. Die KI darf eine Freigabe nur vorschlagen.
+
+      Der Code für Urlaubsanträge ist zusammengeführt und getestet. Die Anwendung ist noch nirgends installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "Was ist {{FIRST_APP_NAME}}?"
-        intro: "{{FIRST_APP_NAME}} ist die Personalanwendung von {{PRODUCT_NAME}} für Unternehmen in der Türkei. Sie baut auf einer offenen Personalverwaltung (HRMS) auf und beginnt mit Urlaubsanträgen, über die eine Person entscheidet. Die Anwendung ist in Entwicklung."
+        intro: |
+          {{FIRST_APP_NAME}} ist die HR-Anwendung von {{PRODUCT_NAME}} für Firmen in der Türkei. Sie baut auf einer offenen HR-Anwendung auf und läuft auf der Site Ihrer Firma. Für Rechte, Anmeldung und KI nutzt sie die fertigen Bausteine der Plattform.
+
+          Am Dienstag, 8. Dezember 2026, wurden ihre türkische Übersetzungsdatei und ihre Veröffentlichungsschritte in den Hauptzweig zusammengeführt. Die Oberfläche gibt es auf Englisch und Türkisch.
       - id: urlaub
         layout: steps
-        heading: "Der erste Baustein: Urlaubsanträge"
-        intro: Jeder Urlaubsantrag nimmt denselben klaren Weg – in drei Schritten.
+        heading: "Der Weg eines Urlaubsantrags"
+        intro: Jeder Urlaubsantrag nimmt denselben Weg in drei Schritten.
         items:
           - title: Antrag stellen
-            text: Eine Person stellt ihren Urlaubsantrag im Panel, am Schreibtisch oder unterwegs auf dem Smartphone.
-          - title: Weiterleitung
-            text: Der Antrag geht ohne Umweg an die zuständige Führungskraft.
-          - title: Entscheidung
-            text: Die Führungskraft genehmigt den Antrag oder lehnt ihn ab. Der KI-Assistent kann die Freigabe vorbereiten, die Entscheidung trifft aber immer die Führungskraft.
+            text: Mitarbeitende stellen ihren Urlaubsantrag im Panel. Sie sehen dabei, wer über den Antrag entscheidet.
+          - title: Prüfen
+            text: Die Teamleitung sieht die Anträge ihres Teams und das Urlaubskonto. Sie darf nur den Status ändern. Datum, Urlaubsart und Beschreibung bleiben, wie die Person sie eingetragen hat.
+          - title: Entscheiden
+            text: Die Teamleitung oder die HR-Administration gibt den Antrag frei oder lehnt ihn ab. Niemand gibt seinen eigenen Antrag frei. Die HR-Administration kann einen Antrag auch stornieren.
       - id: kern
         layout: iconlist
-        heading: "Was {{FIRST_APP_NAME}} können soll"
-        intro: "Vom Urlaubsantrag bis zur Meldung an die Sozialversicherung: Diese Bausteine sind vorgesehen. Neben jedem steht ehrlich, wie weit er heute ist."
+        heading: "Was {{FIRST_APP_NAME}} heute im Code kann"
+        intro: "Diese Bausteine sind im Code fertig und getestet. Die Anwendung als Ganzes ist noch in Arbeit, weil sie noch nirgends installiert ist."
         items:
-          - title: "Urlaubsanträge"
+          - title: "Urlaubsanträge mit Freigabe"
             icon: leave
-            status: progress
-            text: "Stellen, weiterleiten, entscheiden. Ein klarer Weg ohne Postkorb."
-          - title: "Freigabe auf dem Smartphone"
-            icon: phone
-            status: progress
-            text: "Führungskräfte entscheiden zwischen zwei Terminen, mit einem Fingertipp."
-          - title: "KI bereitet vor"
+            status: ready
+            text: "Stellen, prüfen, entscheiden. Jeder Antrag nimmt denselben klaren Weg."
+          - title: "Drei Rollen"
+            icon: people
+            status: ready
+            text: "Mitarbeitende sehen ihren eigenen Datensatz. Teamleitungen sehen ihr Team. Die HR-Administration sieht alle Mitarbeitenden der Firmen-Site."
+          - title: "Keine Freigabe in eigener Sache"
+            icon: lock
+            status: ready
+            text: "Teamleitungen und HR können ihre eigenen Anträge nicht freigeben. Das prüft der Server."
+          - title: "KI schlägt vor, ein Mensch entscheidet"
             icon: assistant
-            status: progress
-            text: "Der Assistent kann die Freigabe vorbereiten. Die Entscheidung trifft immer die Führungskraft."
-          - title: "Türkische Urlaubsarten"
-            icon: clock
-            status: planned
-            text: "Jahresurlaub, gesetzliche Sonderurlaube und Feiertage nach türkischem Recht."
-          - title: "Lohnabrechnung"
-            icon: coin
-            status: planned
-            text: "Mit SGK-Beiträgen, Einkommensteuer und Stempelsteuer, jedes Jahr geprüft."
-          - title: "e-Bildirge vorbereiten"
-            icon: transfer
-            status: planned
-            text: "Der Export für das Meldeportal der Sozialversicherung wird vorbereitet."
+            status: ready
+            text: "Die KI erhält nur den Namen des Antrags und erstellt einen Vorschlag. Die Vorschau zeigt keinen Namen, keine Urlaubsdaten und keine Tageszahl. Mehr unter [KI mit Freigabe](feature:ai-approval)."
+          - title: "Geschütztes Urlaubskonto"
+            icon: shield
+            status: ready
+            text: "Das Urlaubskonto liegt auf einer höheren Berechtigungsstufe. Das direkte Teilen von Urlaubsanträgen ist abgeschaltet."
+          - title: "Alte Umwege geschlossen"
+            icon: key
+            status: ready
+            text: "Alte Wege, die Berechtigungen umgehen könnten, sind auf der Firmen-Site geschlossen. Mehr unter [Anmeldung und Rechte](feature:identity-access)."
       - id: umfang
         layout: prose
-        heading: Geplanter Umfang
+        heading: Was zum Umfang gehört und was nicht
         intro: |
-          Die Anwendung richtet sich nach türkischem Recht. Geplant sind:
+          {{FIRST_APP_NAME}} beginnt bewusst mit einer Aufgabe. Zum Umfang gehören:
 
-          - Lohnabrechnung mit SGK-Beiträgen zur Sozialversicherung, Einkommensteuer und Stempelsteuer
-          - Abfindung und Kündigungsfristen
-          - Jahresurlaub, türkische Urlaubsarten und Feiertage
-          - Organigramm
-          - Vorbereitung des Exports für e-Bildirge, das Meldeportal der Sozialversicherung
+          - Urlaubsanträge mit Freigabe durch Menschen
+          - drei Rollen: Mitarbeitende, Teamleitung und HR-Administration
+          - ein Vorschlag der KI zur Freigabe, den ein Mensch prüft
 
-          Gesetzliche Werte ändern sich jedes Jahr. Deshalb werden sie jährlich aktualisiert und von einer Steuerberatung geprüft.
+          Die Lohnabrechnung gehört nicht zum Umfang.
+
+          {{FIRST_APP_NAME}} liegt in einem eigenen Repository. Ein Repository ist der Ablageort für den Code. Die Anwendung steht unter GPL-3.0, weil die HR-Anwendung, auf der sie aufbaut, diese Lizenz nutzt. Der Kern von {{PRODUCT_NAME}} steht unter MIT.
+        links:
+          - label: KI mit Freigabe
+            to: feature:ai-approval
+          - label: Anmeldung und Rechte
+            to: feature:identity-access
+          - label: Technische Einzelheiten auf {{DEV_DOMAIN}}
+            href: "{{DEV_SITE_URL}}"
       - id: fragen
         layout: faq
         heading: Häufige Fragen
         items:
-          - title: Für welche Länder ist {{FIRST_APP_NAME}} gedacht?
-            text: Für Unternehmen in der Türkei. Die Regeln für Lohn und Urlaub folgen dem türkischen Recht.
-          - title: Was ist der heutige Stand?
-            text: Die Anwendung ist in Entwicklung. Die Urlaubsanträge stehen an erster Stelle, weitere Bausteine folgen danach.
+          - title: Für welche Firmen ist {{FIRST_APP_NAME}} gedacht?
+            text: Für Firmen in der Türkei. Die Oberfläche gibt es auf Englisch und Türkisch.
+          - title: Wie weit ist die Anwendung?
+            text: Der Code für Urlaubsanträge ist zusammengeführt und getestet. Die Anwendung ist noch nirgends installiert. Die Installation übernimmt unsere DevOps-Leitung.
+          - title: Rechnet {{FIRST_APP_NAME}} Löhne ab?
+            text: Nein. Die Lohnabrechnung gehört nicht zum Umfang.
+          - title: Kann die KI einen Urlaubsantrag freigeben?
+            text: Nein. Die KI darf eine Freigabe nur vorschlagen. Ein Mensch entscheidet. Danach prüft das System die Berechtigung erneut und schreibt den Schritt in das Protokoll der KI-Aktionen.
       - id: start
         layout: cta
-        heading: "Personalarbeit, die auf das Smartphone passt"
-        intro: "Sie möchten sehen, wie ein Urlaubsantrag in {{FIRST_APP_NAME}} seinen Weg nimmt? Wir zeigen Ihnen den heutigen Stand und hören uns an, welche Regeln in Ihrem Betrieb gelten."
+        heading: "Urlaubsanträge mit klaren Regeln"
+        intro: "Sie möchten wissen, ob {{FIRST_APP_NAME}} zu Ihrer Firma passt? Erzählen Sie uns, wie Sie Urlaub heute freigeben. Wir zeigen Ihnen, was im Code fertig ist."
         links:
-          - label: "Demo anfragen"
+          - label: "Gespräch anfragen"
             to: page:contact
             query: { intent: demo, product_id: hrms-tr }
           - label: "Einführung und Migration ansehen"
@@ -93,81 +109,97 @@ translations:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: The HR application for companies in Türkiye. Its first part is the leave request, which follows a clear path to approval.
+    summary: The HR application for companies in Türkiye starts with leave requests. People approve them. The AI may only propose an approval.
     body: |
-      {{FIRST_APP_NAME}} brings employees, leave and payroll together in one place, and it follows Turkish rules. It is built on an open-source HR management system (HRMS) and is released under the GPL-3.0 licence.
+      {{FIRST_APP_NAME}} is the first business application on {{PRODUCT_NAME}}. It is meant for companies in Türkiye and starts with one task: leave requests. A person decides on every request. The AI may only propose an approval.
+
+      The code for leave requests is merged and tested. The application is not installed anywhere yet. Our DevOps lead carries out the installation.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "What is {{FIRST_APP_NAME}}?"
-        intro: "{{FIRST_APP_NAME}} is the {{PRODUCT_NAME}} HR application for companies in Türkiye. It is built on an open-source HR management system (HRMS) and starts with leave requests that a person approves. The application is in development."
+        intro: |
+          {{FIRST_APP_NAME}} is the {{PRODUCT_NAME}} HR application for companies in Türkiye. It builds on an open-source HR application and runs on your company's site. For rights, sign-in and AI it uses the finished parts of the platform.
+
+          On Tuesday, 8 December 2026, its Turkish translation file and its release steps were merged into the main branch. The interface comes in English and Turkish.
       - id: urlaub
         layout: steps
-        heading: "The first part: leave requests"
-        intro: Every leave request takes the same clear path, in three steps.
+        heading: "The path of a leave request"
+        intro: Every leave request takes the same path, in three steps.
         items:
           - title: Request
-            text: An employee submits a leave request in the panel, at a desk or on the move from a phone.
-          - title: Routing
-            text: The request goes straight to the employee's manager.
-          - title: Decision
-            text: The manager approves or rejects. The AI assistant can prepare the approval, but the decision always rests with the manager.
+            text: Employees submit their leave request in the panel. They see who will decide on it.
+          - title: Review
+            text: The manager sees the team's requests and the leave balance. The manager may change only the status. Dates, leave type and description stay as the employee entered them.
+          - title: Decide
+            text: The manager or the HR administrator approves or rejects the request. Nobody approves their own request. The HR administrator can also cancel a request.
       - id: kern
         layout: iconlist
-        heading: "What {{FIRST_APP_NAME}} is meant to do"
-        intro: "From the leave request to the social security return: these are the parts in the plan. Beside each one is an honest note on how far it has come."
+        heading: "What {{FIRST_APP_NAME}} does in code today"
+        intro: "These parts are finished in code and tested. The application as a whole is still in progress, because it is not installed anywhere yet."
         items:
-          - title: "Leave requests"
+          - title: "Leave requests with approval"
             icon: leave
-            status: progress
-            text: "Request, route, decide. One clear path, no in-tray."
-          - title: "Approval on a phone"
-            icon: phone
-            status: progress
-            text: "Managers decide between two meetings, with a single tap."
-          - title: "AI prepares the ground"
+            status: ready
+            text: "Request, review, decide. Every request takes the same clear path."
+          - title: "Three roles"
+            icon: people
+            status: ready
+            text: "Employees see their own record. Managers see their team. HR administrators see all employees on the company site."
+          - title: "No approving your own request"
+            icon: lock
+            status: ready
+            text: "Managers and HR cannot approve their own requests. The server checks this."
+          - title: "AI proposes, a person decides"
             icon: assistant
-            status: progress
-            text: "The assistant can prepare the approval. The decision always rests with the manager."
-          - title: "Turkish leave types"
-            icon: clock
-            status: planned
-            text: "Annual leave, statutory special leave and public holidays under Turkish law."
-          - title: "Payroll"
-            icon: coin
-            status: planned
-            text: "With SGK contributions, income tax and stamp duty, checked every year."
-          - title: "e-Bildirge preparation"
-            icon: transfer
-            status: planned
-            text: "The export for the social security reporting portal will be prepared."
+            status: ready
+            text: "The AI receives only the name of the request and creates a proposal. The preview shows no name, no leave dates and no day count. Read more under [AI with approval](feature:ai-approval)."
+          - title: "Protected leave balance"
+            icon: shield
+            status: ready
+            text: "The leave balance sits at a higher permission level. Direct sharing of leave requests is switched off."
+          - title: "Old side routes closed"
+            icon: key
+            status: ready
+            text: "Old routes that could bypass permissions are closed on the company site. Read more under [sign-in and rights](feature:identity-access)."
       - id: umfang
         layout: prose
-        heading: Planned scope
+        heading: What is in scope and what is not
         intro: |
-          The application is built around Turkish law. The plan covers:
+          {{FIRST_APP_NAME}} deliberately starts with one task. The scope covers:
 
-          - Payroll with SGK social security contributions, income tax and stamp duty
-          - Severance pay and notice periods
-          - Annual leave, Turkish leave types and public holidays
-          - Organisation chart
-          - Export preparation for e-Bildirge, the social security reporting portal
+          - leave requests approved by people
+          - three roles: employee, manager and HR administrator
+          - an AI proposal for the approval, which a person checks
 
-          Statutory values change every year. They will therefore be updated annually and checked by a tax adviser.
+          Payroll is out of scope.
+
+          {{FIRST_APP_NAME}} lives in a separate repository. A repository is the place where the code is stored. The application is under GPL-3.0, because the HR application it builds on uses that licence. The core of {{PRODUCT_NAME}} is under MIT.
+        links:
+          - label: AI with approval
+            to: feature:ai-approval
+          - label: Sign-in and rights
+            to: feature:identity-access
+          - label: Technical details on {{DEV_DOMAIN}}
+            href: "{{DEV_SITE_URL}}"
       - id: fragen
         layout: faq
         heading: Frequently asked questions
         items:
-          - title: Which countries is {{FIRST_APP_NAME}} meant for?
-            text: For companies in Türkiye. The payroll and leave rules follow Turkish law.
-          - title: Where does it stand today?
-            text: The application is in development. Leave requests come first, and further parts follow after them.
+          - title: Which companies is {{FIRST_APP_NAME}} meant for?
+            text: For companies in Türkiye. The interface comes in English and Turkish.
+          - title: How far along is the application?
+            text: The code for leave requests is merged and tested. The application is not installed anywhere yet. Our DevOps lead carries out the installation.
+          - title: Does {{FIRST_APP_NAME}} run payroll?
+            text: No. Payroll is out of scope.
+          - title: Can the AI approve a leave request?
+            text: No. The AI may only propose an approval. A person decides. The system then checks the permission again and writes the step to the log of AI actions.
       - id: start
         layout: cta
-        heading: "HR work that fits on a phone"
-        intro: "Would you like to see how a leave request finds its way through {{FIRST_APP_NAME}}? We will show you where things stand today and listen to the rules your company works by."
+        heading: "Leave requests with clear rules"
+        intro: "Would you like to know whether {{FIRST_APP_NAME}} fits your company? Tell us how you approve leave today. We will show you what is finished in code."
         links:
-          - label: "Request a demo"
+          - label: "Request a call"
             to: page:contact
             query: { intent: demo, product_id: hrms-tr }
           - label: "See the implementation service"
@@ -177,81 +209,97 @@ translations:
     status: published
     slug: hrms-tr
     title: "{{FIRST_APP_NAME}}"
-    summary: Türkiye'deki şirketler için insan kaynakları uygulaması. İlk parçası, onaya kadar açık ve belli bir yol izleyen izin talebidir.
+    summary: Türkiye'deki şirketler için insan kaynakları uygulaması izin talepleriyle başlar. Talebi insan onaylar. Yapay zekâ onayı yalnız önerebilir.
     body: |
-      {{FIRST_APP_NAME}} uygulaması çalışanları, izinleri ve bordroyu tek bir çatı altında toplar ve Türkiye'deki kurallara göre çalışır. Açık kaynaklı bir İK yönetimi sistemi (HRMS) üzerine kuruluyor. Uygulama, GPL-3.0 lisansı altında açık kaynaktır.
+      {{FIRST_APP_NAME}}, {{PRODUCT_NAME}} üzerindeki ilk iş uygulamasıdır. Uygulama Türkiye'deki şirketler içindir. Uygulama tek bir işle başlar. Bu iş izin talepleridir. Her talebe bir insan karar verir. Yapay zekâ onayı yalnız önerebilir.
+
+      İzin taleplerinin kodu birleştirildi ve test edildi. Uygulama henüz hiçbir yere kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "{{FIRST_APP_NAME}} nedir?"
-        intro: "{{FIRST_APP_NAME}}, Türkiye'deki şirketler için geliştirilen bir insan kaynakları uygulamasıdır ve {{PRODUCT_NAME}} platformu üzerinde çalışır. Açık kaynaklı bir İK yönetimi sistemi (HRMS) üzerine kurulur ve işe, bir kişinin karar verdiği izin talepleriyle başlar. Uygulama geliştiriliyor."
+        intro: |
+          {{FIRST_APP_NAME}}, Türkiye'deki şirketler için bir insan kaynakları uygulamasıdır. Uygulama {{PRODUCT_NAME}} platformunda çalışır. Uygulama açık kaynaklı bir insan kaynakları uygulamasının üzerine kuruldu. Uygulama şirketinizin sitesinde çalışır. Yetkiler, giriş ve yapay zekâ için platformun hazır parçalarını kullanır.
+
+          Ekibimiz 8 Aralık 2026 Salı günü uygulamanın Türkçe çeviri dosyasını ana dala ekledi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Yayın adımları da aynı gün eklendi. Uygulamanın ekranları İngilizce ve Türkçe açılır.
       - id: urlaub
         layout: steps
-        heading: "İlk parça: izin talepleri"
-        intro: Her izin talebi aynı açık yolu üç adımda yürür.
+        heading: "Bir izin talebinin yolu"
+        intro: Her izin talebi aynı yolu üç adımda izler.
         items:
           - title: Talep
-            text: Çalışan izin talebini panelden açar. Bunu masasının başında da yapabilir, yoldayken telefonundan da.
-          - title: Yönlendirme
-            text: Talep doğrudan çalışanın yöneticisine gider. Kimsenin onu elden ele taşıması gerekmez.
+            text: Çalışan izin talebini panelden gönderir. Çalışan, talebe kimin karar vereceğini de görür.
+          - title: İnceleme
+            text: Yönetici ekibinin taleplerini ve izin bakiyesini görür. Yönetici yalnız talebin durumunu değiştirebilir. Tarih, izin türü ve açıklama çalışanın yazdığı gibi kalır.
           - title: Karar
-            text: Yönetici talebi onaylar ya da reddeder. AI asistanı onayı hazırlayabilir, ama son söz her zaman yöneticinindir.
+            text: Yönetici ya da insan kaynakları yöneticisi talebi onaylar veya reddeder. Hiç kimse kendi talebini onaylayamaz. İnsan kaynakları yöneticisi bir talebi iptal de edebilir.
       - id: kern
         layout: iconlist
-        heading: "{{FIRST_APP_NAME}} neler yapacak?"
-        intro: "İzin talebinden sosyal güvenlik bildirimine kadar plandaki parçalar şunlar. Her birinin yanında bugün ne kadar yol aldığı dürüstçe yazıyor."
+        heading: "{{FIRST_APP_NAME}} bugün kodda neleri yapıyor?"
+        intro: "Aşağıdaki parçaların kodu hazırdır ve test edildi. Uygulama henüz hiçbir yere kurulmadı. Bu yüzden uygulamanın bütünü geliştiriliyor durumundadır."
         items:
-          - title: "İzin talepleri"
+          - title: "Onaylı izin talepleri"
             icon: leave
-            status: progress
-            text: "Talep açılır, doğru kişiye gider, karara bağlanır. Evrak sepetinde bekleyen form yerine tek ve açık bir yol vardır."
-          - title: "Telefondan onay"
-            icon: phone
-            status: progress
-            text: "Yöneticiler iki toplantı arasında tek dokunuşla karar verir."
-          - title: "Hazırlığı AI yapar"
+            status: ready
+            text: "Çalışan talebi gönderir. Yönetici talebi inceler ve karar verir. Her talep aynı açık yolu izler."
+          - title: "Üç rol"
+            icon: people
+            status: ready
+            text: "Çalışan yalnız kendi kaydını görür. Yönetici kendisine bağlı ekibi görür. İnsan kaynakları yöneticisi şirket sitesindeki bütün çalışanları görür."
+          - title: "Kendi talebine onay yok"
+            icon: lock
+            status: ready
+            text: "Yönetici kendi talebini onaylayamaz. İnsan kaynakları yöneticisi de kendi talebini onaylayamaz. Sunucu bu kuralı denetler."
+          - title: "Yapay zekâ önerir, insan karar verir"
             icon: assistant
-            status: progress
-            text: "Asistan onayı hazırlayabilir. Son söz her zaman yöneticinindir."
-          - title: "Türkiye'ye özgü izin türleri"
-            icon: clock
-            status: planned
-            text: "Yıllık izin, yasal mazeret izinleri ve resmî tatiller Türk mevzuatına göre."
-          - title: "Bordro"
-            icon: coin
-            status: planned
-            text: "SGK primleri, gelir vergisi ve damga vergisiyle. Değerler her yıl kontrol edilir."
-          - title: "e-Bildirge hazırlığı"
-            icon: transfer
-            status: planned
-            text: "Sosyal güvenlik bildirim portalı için dışa aktarma hazırlanacak."
+            status: ready
+            text: "Yapay zekâ yalnız talebin kayıt adını alır. Yapay zekâ bu adla bir öneri hazırlar. Önizlemede çalışanın adı, izin tarihleri ve gün sayısı yoktur. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır."
+          - title: "Korunan izin bakiyesi"
+            icon: shield
+            status: ready
+            text: "İzin bakiyesi daha yüksek bir yetki düzeyindedir. İzin taleplerini doğrudan paylaşma kapalıdır."
+          - title: "Eski yollar kapalı"
+            icon: key
+            status: ready
+            text: "Bazı eski yollar yetki denetimini atlayabilirdi. Bu yollar şirket sitesinde kapalıdır. Ayrıntılar [giriş ve yetkiler](feature:identity-access) sayfasındadır."
       - id: umfang
         layout: prose
-        heading: Planlanan kapsam
+        heading: Uygulamanın kapsamı
         intro: |
-          Uygulama, Türkiye'deki mevzuata göre kuruluyor. Plan şu konuları kapsıyor:
+          {{FIRST_APP_NAME}} bilerek tek bir işle başlar. Kapsamda şunlar vardır:
 
-          - SGK primleri, gelir vergisi ve damga vergisiyle bordro
-          - Kıdem tazminatı ve ihbar süreleri
-          - Yıllık izin, Türkiye'ye özgü izin türleri ve resmî tatiller
-          - Organizasyon şeması
-          - Sosyal güvenlik bildirim portalı e-Bildirge için dışa aktarma hazırlığı
+          - İnsanın onayladığı izin talepleri
+          - Çalışan, yönetici ve insan kaynakları yöneticisi için üç rol
+          - Yapay zekânın onay önerisi ve bu öneriyi denetleyen bir insan
 
-          Yasal değerler her yıl değişir. Bu yüzden değerler her yıl güncellenecek, bir mali müşavir de bu değerleri kontrol edecek.
+          Bordro hesabı bu uygulamanın işi değildir.
+
+          {{FIRST_APP_NAME}} ayrı bir depoda durur. Depo, kodun saklandığı yerdir. Uygulama GPL-3.0 lisansını kullanır. Bunun nedeni, dayandığı insan kaynakları uygulamasının bu lisansı kullanmasıdır. {{PRODUCT_NAME}} çekirdeği ise MIT lisansını kullanır.
+        links:
+          - label: Onaylı yapay zekâ
+            to: feature:ai-approval
+          - label: Giriş ve yetkiler
+            to: feature:identity-access
+          - label: Teknik ayrıntılar {{DEV_DOMAIN}} sitesinde
+            href: "{{DEV_SITE_URL}}"
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
-          - title: "{{FIRST_APP_NAME}} hangi ülke için düşünüldü?"
-            text: Türkiye'deki şirketler için. Bordro ve izin kuralları Türk mevzuatını izler.
+          - title: "{{FIRST_APP_NAME}} hangi şirketler için?"
+            text: Uygulama Türkiye'deki şirketler içindir. Uygulamanın ekranları İngilizce ve Türkçe açılır.
           - title: Uygulama bugün ne durumda?
-            text: Uygulama geliştiriliyor. İlk sırada izin talepleri var, diğer parçalar onların ardından gelecek.
+            text: İzin taleplerinin kodu birleştirildi ve test edildi. Uygulama henüz hiçbir yere kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+          - title: "{{FIRST_APP_NAME}} bordro hesaplar mı?"
+            text: Hayır. Bordro hesabı bu uygulamanın işi değildir.
+          - title: Yapay zekâ bir izin talebini onaylayabilir mi?
+            text: Hayır. Yapay zekâ onayı yalnız önerebilir. Kararı bir insan verir. Sonra sistem yetkiyi yeniden denetler. Sistem bu adımı yapay zekâ işlem kaydına yazar.
       - id: start
         layout: cta
-        heading: "Telefona sığan insan kaynakları"
-        intro: "Bir izin talebinin {{FIRST_APP_NAME}} içinde nasıl yol aldığını görmek ister misiniz? Bugünkü durumu gösterelim, şirketinizde geçerli kuralları da dinleyelim."
+        heading: "Açık kurallı izin talepleri"
+        intro: "{{FIRST_APP_NAME}} uygulamasının şirketinize uyup uymadığını mı merak ediyorsunuz? İzinleri bugün nasıl onayladığınızı bize anlatın. Biz de kodda neyin hazır olduğunu gösterelim."
         links:
-          - label: "Tanıtım iste"
+          - label: "Görüşme iste"
             to: page:contact
             query: { intent: demo, product_id: hrms-tr }
           - label: "Kurulum hizmetine göz at"

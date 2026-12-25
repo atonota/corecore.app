@@ -9,47 +9,71 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Kunden, Kontakte und Verkaufschancen im selben Panel wie alle anderen Anwendungen. Geplant für Phase P5.
+    summary: Das CRM für Kunden, Kontakte und Verkaufschancen ist geplant. Es gibt noch keinen Code dafür. Es soll auf der fertigen Plattform aufbauen.
     body: |
-      CRM steht für Kundenbeziehungsmanagement – das Gedächtnis eines Unternehmens für jedes Gespräch, jedes Angebot und jede offene Chance. Die Anwendung ist für Phase P5 geplant. Diese Phase beginnt, wenn die erste Anwendung und die kaufmännische Ebene fertig sind.
+      CRM steht für Kundenbeziehungsmanagement. Ein CRM hält Kunden, Kontakte und Verkaufschancen an einem Ort fest. Das CRM von {{PRODUCT_NAME}} ist geplant. Es gibt noch keinen Code dafür, und der Produktplan enthält noch keine Aufgaben für das CRM.
+
+      Fertig sind die Bausteine der Plattform, auf denen das CRM aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen und KI mit Freigabe.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "Was ist das CRM von {{PRODUCT_NAME}}?"
-        intro: "Das CRM ist eine geplante Anwendung von {{PRODUCT_NAME}} für Kunden, Kontakte und Verkaufschancen. Es soll im selben Panel laufen wie alle anderen Anwendungen. Die Arbeit daran gehört zu Phase P5."
+        intro: "Das CRM ist eine geplante Anwendung von {{PRODUCT_NAME}} für Kunden, Kontakte und Verkaufschancen. Es soll im selben Panel laufen wie die anderen Anwendungen. Die Einzelheiten des Umfangs sind noch nicht festgelegt. Einen Termin nennen wir nicht."
+        links:
+          - label: Die fertige Plattform ansehen
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Geplante Funktionen
+        heading: Was geplant ist und was schon steht
         items:
-          - title: Verkaufschancen
+          - title: Kunden, Kontakte und Verkaufschancen
             icon: funnel
             status: planned
-            text: Verfolgen Sie jede Chance vom ersten Händedruck bis zur Unterschrift. Sie sehen auf einen Blick, wo jede einzelne gerade steht.
-          - title: Angebote
-            icon: log
-            status: planned
-            text: Erstellen Sie Angebote direkt aus der Verkaufschance heraus. Kontakt, Positionen und Konditionen sind dann schon eingetragen.
-          - title: Aufgaben und Termine
-            icon: signpost
-            status: planned
-            text: Der KI-Assistent schlägt Folgeaufgaben und Termine vor. Sie geben sie frei, bevor etwas im Kalender landet.
+            text: Das ist der geplante Kern des CRM. Es gibt dafür noch keinen Code.
+          - title: Anmeldung und Rechte
+            icon: key
+            status: ready
+            text: Das CRM soll die fertige Anmeldung über {{IDENTITY_NAME}} nutzen. Rechte wirken dort bis zum einzelnen Feld.
+            link:
+              label: Mehr zu Anmeldung und Rechten
+              to: feature:identity-access
+          - title: Getrennte Firmen
+            icon: database
+            status: ready
+            text: Jede Firma hat auf der Plattform eine eigene Site mit eigener Datenbank. Auch die Daten eines CRM blieben so getrennt.
+            link:
+              label: Mehr zu getrennten Firmen
+              to: feature:multi-tenancy
+          - title: KI mit Freigabe
+            icon: assistant
+            status: ready
+            text: Auf der Plattform ist jede schreibende Aktion der KI ein Vorschlag. Eine Person gibt ihn frei. Diese Regel gilt für jede Anwendung.
+            link:
+              label: Mehr zu KI mit Freigabe
+              to: feature:ai-approval
+          - title: Benachrichtigungen
+            icon: support
+            status: ready
+            text: Die Plattform sendet Nachrichten im Panel und per E-Mail. Jede Person wählt ihre Kanäle je Ereignis.
+            link:
+              label: Mehr zu Benachrichtigungen
+              to: feature:notifications
       - id: fragen
         layout: faq
         heading: "Häufige Fragen"
         items:
-          - title: "Wann ist das CRM verfügbar?"
-            text: "Das CRM gehört zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht, denn die Reihenfolge ergibt sich aus den Abhängigkeiten."
+          - title: "Wann kommt das CRM?"
+            text: "Einen Termin nennen wir nicht. Das CRM ist geplant, aber es gibt noch keinen Code dafür. Neuigkeiten melden wir auf der Seite [Neuigkeiten](page:news)."
           - title: "Arbeitet das CRM mit den anderen Anwendungen zusammen?"
-            text: "Ja, so ist es angelegt. Es läuft im selben Panel, mit derselben Anmeldung über {{IDENTITY_NAME}} und denselben Rollen und Berechtigungen wie {{FIRST_APP_NAME}}."
+            text: "So ist es geplant. Es soll im selben Panel laufen, mit derselben Anmeldung über {{IDENTITY_NAME}} und denselben Rollen und Rechten wie {{FIRST_APP_NAME}}."
           - title: "Darf die KI im CRM selbstständig handeln?"
-            text: "Nein. Auch hier gilt die Grundregel der Plattform: Der Assistent schlägt vor, eine angemeldete Person gibt frei, und jede Aktion landet im Protokoll."
+            text: "Nein. Auf der Plattform ist jede schreibende Aktion der KI ein Vorschlag. Eine angemeldete Person gibt ihn frei. Jeder Schritt kommt in das Protokoll der KI-Aktionen."
           - title: "Kann ich heute schon mitreden?"
-            text: "Gern. Anforderungen und Roadmap sind öffentlich, und Ihre Wünsche an ein CRM nehmen wir über das Kontaktformular entgegen."
+            text: "Gern. Schreiben Sie uns Ihre Wünsche an ein CRM über das Kontaktformular. Den Fahrplan der Plattform finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}de/ressourcen/fahrplan)."
       - id: start
         layout: cta
-        heading: "Ein CRM, das sich an Ihren Vertrieb anpasst"
-        intro: "Erzählen Sie uns, wie Ihr Vertrieb heute arbeitet und wo Chancen verloren gehen. Ihre Antworten fließen in die Planung von Phase P5 ein."
+        heading: "Erzählen Sie uns von Ihrem Vertrieb"
+        intro: "Erzählen Sie uns, wie Ihr Vertrieb heute arbeitet und wo Chancen verloren gehen. Ihre Antworten helfen uns bei der Planung des CRM."
         links:
           - label: "Wünsche einreichen"
             to: page:contact
@@ -61,47 +85,71 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Customers, contacts and sales opportunities in the same panel as every other application. Planned for phase P5.
+    summary: The CRM for customers, contacts and sales opportunities is planned. There is no code for it yet. It is meant to build on the finished platform.
     body: |
-      CRM stands for customer relationship management – a company's memory for every conversation, every quote and every open opportunity. The application is planned for phase P5. That phase begins once the first application and the commercial layer are finished.
+      CRM stands for customer relationship management. A CRM keeps customers, contacts and sales opportunities in one place. The {{PRODUCT_NAME}} CRM is planned. There is no code for it yet, and the product plan has no tasks for the CRM yet.
+
+      The platform parts the CRM is meant to build on are finished. They include sign-in, rights, separate companies and AI with approval.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "What is the {{PRODUCT_NAME}} CRM?"
-        intro: "The CRM is a planned {{PRODUCT_NAME}} application for customers, contacts and sales opportunities. It is to run in the same panel as every other application. Work on it belongs to phase P5."
+        intro: "The CRM is a planned {{PRODUCT_NAME}} application for customers, contacts and sales opportunities. It is meant to run in the same panel as the other applications. The details of its scope are not fixed yet. We name no date."
+        links:
+          - label: See the finished platform
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Planned capabilities
+        heading: What is planned and what is already built
         items:
-          - title: Opportunities
+          - title: Customers, contacts and sales opportunities
             icon: funnel
             status: planned
-            text: Follow every opportunity from the first handshake to the signed contract. You see at a glance where each one stands.
-          - title: Quotes
-            icon: log
-            status: planned
-            text: Create quotes straight from the opportunity. Contact, line items and terms are already filled in.
-          - title: Tasks and meetings
-            icon: signpost
-            status: planned
-            text: The AI assistant proposes follow-up tasks and meetings. You approve them before anything lands in the calendar.
+            text: This is the planned core of the CRM. There is no code for it yet.
+          - title: Sign-in and rights
+            icon: key
+            status: ready
+            text: The CRM is meant to use the finished sign-in through {{IDENTITY_NAME}}. Rights there reach down to a single field.
+            link:
+              label: More on sign-in and rights
+              to: feature:identity-access
+          - title: Separate companies
+            icon: database
+            status: ready
+            text: On the platform, each company has its own site with its own database. A CRM's data would stay apart in the same way.
+            link:
+              label: More on separate companies
+              to: feature:multi-tenancy
+          - title: AI with approval
+            icon: assistant
+            status: ready
+            text: On the platform, every AI action that writes data is a proposal. A person approves it. This rule applies to every application.
+            link:
+              label: More on AI with approval
+              to: feature:ai-approval
+          - title: Notifications
+            icon: support
+            status: ready
+            text: The platform sends messages in the panel and by email. Each person chooses channels per event.
+            link:
+              label: More on notifications
+              to: feature:notifications
       - id: fragen
         layout: faq
         heading: "Frequently asked questions"
         items:
-          - title: "When will the CRM be available?"
-            text: "The CRM belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date, because the order follows dependencies."
+          - title: "When will the CRM arrive?"
+            text: "We name no date. The CRM is planned, but there is no code for it yet. We announce news on the [news](page:news) page."
           - title: "Will the CRM work alongside the other applications?"
-            text: "Yes, that is how it is designed. It runs in the same panel, with the same {{IDENTITY_NAME}} sign-in and the same roles and permissions as {{FIRST_APP_NAME}}."
+            text: "That is the plan. It is meant to run in the same panel, with the same {{IDENTITY_NAME}} sign-in and the same roles and rights as {{FIRST_APP_NAME}}."
           - title: "Can the AI act on its own in the CRM?"
-            text: "No. The platform's ground rule applies here too: the assistant proposes, a signed-in person approves, and every action goes into the log."
+            text: "No. On the platform, every AI action that writes data is a proposal. A signed-in person approves it. Every step goes into the log of AI actions."
           - title: "Can I have a say now?"
-            text: "Yes, please do. Requirements and the roadmap are public, and we welcome your ideas for a CRM through the contact form."
+            text: "Yes, please do. Send us your ideas for a CRM through the contact form. The platform roadmap is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}en-gb/resources/roadmap)."
       - id: start
         layout: cta
-        heading: "A CRM shaped around your sales team"
-        intro: "Tell us how your sales team works today and where opportunities slip away. Your answers feed into the planning of phase P5."
+        heading: "Tell us about your sales team"
+        intro: "Tell us how your sales team works today and where opportunities slip away. Your answers help us plan the CRM."
         links:
           - label: "Share your ideas"
             to: page:contact
@@ -113,47 +161,71 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Müşteriler, kişiler ve satış fırsatları, diğer bütün uygulamalarla aynı panelde. P5 aşaması için planlandı.
+    summary: Müşteriler, kişiler ve satış fırsatları için CRM planlandı. CRM için henüz kod yok. CRM hazır platformun üzerine kurulacak.
     body: |
-      CRM, müşteri ilişkileri yönetimi demektir. Bir şirketin her görüşmeyi, her teklifi ve açıkta bekleyen her fırsatı hatırlayan belleğidir. Uygulama P5 aşaması için planlandı. Bu aşama, ilk uygulama ve ticari katman tamamlandığında başlar.
+      CRM, müşteri ilişkileri yönetimi demektir. CRM müşterileri, kişileri ve satış fırsatlarını tek yerde tutar. {{PRODUCT_NAME}} için bir CRM planlandı. CRM için henüz kod yok. Ürün planında da CRM için henüz görev yok.
+
+      CRM platformun hazır parçalarının üzerine kurulacak. Bu parçaların kodu hazırdır. Giriş, yetkiler, ayrı şirketler ve onaylı yapay zekâ bu parçalardandır.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "CRM nedir?"
-        intro: "CRM, müşteriler, kişiler ve satış fırsatları için planlanan bir uygulamadır ve {{PRODUCT_NAME}} platformu üzerinde çalışacak. Diğer bütün uygulamalarla aynı panelde açılacak. Bu iş P5 aşamasında yer alıyor."
+        intro: "CRM, {{PRODUCT_NAME}} için planlanan bir uygulamadır. CRM müşteriler, kişiler ve satış fırsatları için olacak. CRM diğer uygulamalarla aynı panelde açılacak. Kapsamın ayrıntıları henüz belli değil. Bir tarih vermiyoruz."
+        links:
+          - label: Hazır platformu inceleyin
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Planlanan özellikler
+        heading: Planlananlar ve hazır olanlar
         items:
-          - title: Satış fırsatları
+          - title: Müşteriler, kişiler ve satış fırsatları
             icon: funnel
             status: planned
-            text: Her fırsatı ilk el sıkışmadan imzalı sözleşmeye kadar izleyin. Hangi fırsatın nerede durduğunu tek bakışta görürsünüz.
-          - title: Teklifler
-            icon: log
-            status: planned
-            text: Teklifi doğrudan fırsat kaydından hazırlayın. Kişi, kalemler ve koşullar önceden doldurulmuş olarak karşınıza gelir.
-          - title: Görevler ve toplantılar
-            icon: signpost
-            status: planned
-            text: AI asistanı sonraki görevleri ve toplantıları önerir. Takvime bir şey düşmeden önce onayı siz verirsiniz.
+            text: Bu bölüm CRM için planlanan çekirdektir. Bu bölüm için henüz kod yok.
+          - title: Giriş ve yetkiler
+            icon: key
+            status: ready
+            text: CRM, {{IDENTITY_NAME}} ile hazır girişi kullanacak. Yetkiler orada tek tek alanlara kadar işler.
+            link:
+              label: Giriş ve yetkiler hakkında
+              to: feature:identity-access
+          - title: Ayrı şirketler
+            icon: database
+            status: ready
+            text: Platformda her şirketin kendi sitesi ve kendi veritabanı vardır. CRM verisi de böylece ayrı kalacak.
+            link:
+              label: Ayrı şirketler hakkında
+              to: feature:multi-tenancy
+          - title: Onaylı yapay zekâ
+            icon: assistant
+            status: ready
+            text: Platformda yapay zekânın her değişikliği bir öneridir. Bir kişi öneriyi onaylar. Bu kural her uygulama için geçerlidir.
+            link:
+              label: Onaylı yapay zekâ hakkında
+              to: feature:ai-approval
+          - title: Bildirimler
+            icon: support
+            status: ready
+            text: Platform mesajları panelde ve e-postayla gönderir. Her kişi her olay için kanallarını seçer.
+            link:
+              label: Bildirimler hakkında
+              to: feature:notifications
       - id: fragen
         layout: faq
         heading: "Sık sorulan sorular"
         items:
-          - title: "CRM ne zaman kullanıma açılacak?"
-            text: "CRM, P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz, çünkü sırayı bağımlılıklar belirliyor."
+          - title: "CRM ne zaman gelecek?"
+            text: "Bir tarih vermiyoruz. CRM planlandı. Ama CRM için henüz kod yok. Yenilikleri [haberler](page:news) sayfasında duyururuz."
           - title: "CRM diğer uygulamalarla birlikte çalışacak mı?"
-            text: "Evet, tasarımı buna göre. CRM aynı panelde, {{IDENTITY_NAME}} üzerinden aynı girişle ve {{FIRST_APP_NAME}} uygulamasıyla aynı roller ve yetkilerle çalışacak."
-          - title: "AI, CRM içinde kendi başına hareket edebilecek mi?"
-            text: "Hayır. Platformun temel kuralı burada da geçerli. Asistan önerir, giriş yapmış bir kişi onaylar ve her işlem kayda geçer."
+            text: "Plan bu yöndedir. CRM aynı panelde açılacak. CRM, {{IDENTITY_NAME}} ile aynı girişi kullanacak. CRM, {{FIRST_APP_NAME}} ile aynı rolleri ve yetkileri kullanacak."
+          - title: "Yapay zekâ CRM içinde kendi başına iş yapabilecek mi?"
+            text: "Hayır. Platformda yapay zekânın her değişikliği bir öneridir. Giriş yapmış bir kişi öneriyi onaylar. Sistem her adımı yapay zekâ işlem kaydına yazar."
           - title: "Şimdiden söz sahibi olabilir miyim?"
-            text: "Elbette. Gereksinimler ve yol haritası herkese açık. CRM ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
+            text: "Elbette. CRM ile ilgili isteklerinizi iletişim formuyla bize yazın. Platformun yol haritası [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) sitesindedir."
       - id: start
         layout: cta
-        heading: "Satış ekibinize göre biçimlenen bir CRM"
-        intro: "Satış ekibinizin bugün nasıl çalıştığını ve fırsatların nerede elden kaçtığını anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
+        heading: "Bize satış ekibinizi anlatın"
+        intro: "Satış ekibiniz bugün nasıl çalışıyor? Fırsatlar nerede elden kaçıyor? Bunları bize anlatın. Yanıtlarınız CRM planına yardım eder."
         links:
           - label: "İsteklerimi ilet"
             to: page:contact
