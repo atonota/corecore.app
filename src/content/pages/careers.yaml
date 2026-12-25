@@ -7,7 +7,7 @@ translations:
   de-DE:
     status: published
     title: "Arbeit, die sich sehen lassen kann"
-    summary: Arbeiten Sie mit uns an quelloffener Software für Unternehmen. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Weg Ihrer Bewerbung, Schritt für Schritt.
+    summary: Arbeiten Sie mit uns an offenem Code für Unternehmenssoftware. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Ablauf der Bewerbung.
     body: |
       Wir bauen ein offenes Fundament für Unternehmenssoftware. Dafür suchen wir Menschen, die gründlich arbeiten, gern erklären und lieber einmal zu oft fragen als einmal zu wenig.
     sections:
@@ -17,29 +17,29 @@ translations:
       - id: werte
         layout: iconlist
         heading: Woran wir uns halten
-        intro: Werte, die nur an der Wand hängen, kosten nichts. Diese hier zeigen sich in jedem Pull Request, jedem Gespräch und jeder Entscheidung, die wir treffen.
+        intro: Diese Grundsätze stehen in den Projektunterlagen. Jeder lässt sich im Repository nachprüfen.
         items:
-          - icon: check
-            title: Gründlich statt schnell
-            text: Wir schreiben zuerst den Test und dann den Code. Eine Abkürzung, die später teuer wird, ist keine.
           - icon: open
-            title: Offen aus Überzeugung
-            text: Code, Entscheidungen und Roadmap liegen offen. Wer verstehen will, warum etwas so ist, kann es nachlesen.
+            title: Offen statt verschlossen
+            text: Der Quellcode ist öffentlich. Jeder kann Änderungen, Prüfungen und Entscheidungen nachlesen.
+          - icon: check
+            title: Zuerst der Test
+            text: Jeder Sicherheitsbefund wird zuerst zu einem Test, der scheitert. Erst danach entsteht der Code, der ihn bestehen lässt.
+          - icon: log
+            title: Entscheidungen schriftlich
+            text: Jede Architekturentscheidung steht in einer nummerierten Notiz mit Begründung. Am 25. Dezember 2026 waren es 31.
+          - icon: people
+            title: Barrierefreiheit als Regel
+            text: Diese Website und die Anmeldeseiten werden ab 320 Pixeln Breite automatisch geprüft.
           - icon: learn
             title: Erklären gehört dazu
-            text: Eine gute Idee ist erst fertig, wenn auch Menschen ohne Entwicklungserfahrung sie verstehen. Wir erklären gern und ohne Herablassung.
-          - icon: handshake
-            title: Verlässlich im Kleinen
-            text: Wer etwas zusagt, hält es ein oder sagt rechtzeitig Bescheid. Vertrauen wächst aus vielen gehaltenen kleinen Versprechen.
-          - icon: heart
-            title: Menschen vor Prozessen
-            text: Wir bauen Software für Menschen am Rolltor und an der Maschine. Deshalb behandeln wir auch einander so, wie wir behandelt werden möchten.
+            text: Eine gute Idee ist erst fertig, wenn auch Menschen ohne Entwicklungserfahrung sie verstehen.
       - id: initiativ
         layout: band
         align: start
         image: company-hero
         heading: "Ihre Stelle ist noch nicht ausgeschrieben?"
-        intro: "Gute Leute kommen selten genau dann, wenn eine Anzeige online geht. Erzählen Sie uns, was Sie können und was Sie antreibt. Wir melden uns, sobald es passt."
+        intro: "Gute Leute kommen selten genau dann, wenn eine Anzeige online geht. Erzählen Sie uns, was Sie können und was Sie antreibt."
         links:
           - label: "Schreiben Sie uns"
             to: page:contact
@@ -48,74 +48,66 @@ translations:
             to: page:company
       - id: vorteile
         layout: iconlist
-        demo: true
-        heading: Was wir bieten
-        intro: Gute Arbeit braucht Ruhe, Werkzeug und Vertrauen. Dafür sorgen wir, damit Sie sich auf das Wesentliche konzentrieren können.
+        heading: Wie die Arbeit aussieht
+        intro: Leistungen und Vergütung nennen wir hier nicht. Wir beschreiben, wie die Arbeit am Produkt abläuft.
         items:
-          - icon: home
-            title: Remote als Normalfall
-            text: Sie arbeiten dort, wo Ihnen die besten Gedanken kommen, ob am Küchentisch in Leipzig oder im Café in Kadıköy.
-          - icon: coffee
-            title: Zweimal im Jahr zusammen
-            text: Das ganze Team trifft sich zweimal im Jahr an einem Ort, für Workshops, lange Abendessen und Gespräche ohne Bildschirm.
-          - icon: learn
-            title: Zeit und Geld zum Lernen
-            text: Jede Person erhält ein jährliches Budget von 1.500 € für Kurse, Bücher und Konferenzen, dazu vier Lerntage ohne Meetings.
           - icon: open
-            title: Arbeit mit Ihrer Handschrift
-            text: Ihr Code ist öffentlich und trägt Ihren Namen. Was Sie hier bauen, können Sie jedem zeigen, der danach fragt.
+            title: Arbeit in einem öffentlichen Repository
+            text: Jede Änderung ist ein Pull Request in einem öffentlichen Repository. Ein Pull Request ist der Antrag, Code in den Hauptzweig aufzunehmen.
+          - icon: target
+            title: Eine Aufgabe, zwei Kriterien
+            text: Jede Änderung beginnt mit einer Aufgabe aus dem Produktplan. Die Aufgabe nennt zwei Abnahmekriterien.
+          - icon: shield
+            title: Missbrauch zuerst bedenken
+            text: "Vor der Arbeit beantwortet das Team drei Fragen: Wer darf das tun, wem gehören die Daten, und was sieht jemand ohne Anmeldung?"
+          - icon: check
+            title: Automatische Prüfungen
+            text: Bei jedem Pull Request laufen automatische Prüfungen, darunter Tests und eine Sicherheitsprüfung.
           - icon: laptop
-            title: Ausstattung nach Wahl
-            text: Laptop, Bildschirm und Stuhl suchen Sie selbst aus. Wer gut sitzt, denkt besser.
-          - icon: plane
-            title: 30 Urlaubstage
-            text: Dazu ein freier Tag an Ihrem Geburtstag. Und niemand erwartet, dass Sie im Urlaub Nachrichten lesen.
-          - icon: heart
-            title: Gesund bleiben
-            text: Ein monatlicher Zuschuss für Sport, Therapie oder was Ihnen sonst guttut. Ohne Nachweis, ohne Formular.
+            title: Eine Codebasis mit vielen Tests
+            text: Am 25. Dezember 2026 zählte das Produkt-Repository 831 Python-Testdateien und 47 Testdateien in TypeScript.
           - icon: coin
-            title: Beteiligung am Erfolg
-            text: Ein virtuelles Beteiligungsprogramm sorgt dafür, dass alle mitgewinnen, wenn {{PRODUCT_NAME}} wächst.
+            title: Leistungen im Gespräch
+            text: Leistungen und Vergütung besprechen wir für jede Stelle im persönlichen Gespräch.
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Aus dem Team
+        heading: Ein Grundsatz aus den Sicherheitsanforderungen
         items:
-          - text: "Hier fragt niemand, wie viele Stunden ich online war. Man fragt, ob die Lösung trägt, und dann nimmt man sich die Zeit, sie gemeinsam zu prüfen. Diese Ruhe habe ich vorher nirgends erlebt."
-            title: Sophie Wren
-            image: portrait-wren
-            role: Leiterin Produkt
+          - text: "Ein Unternehmen kann die Daten eines anderen nicht sehen, weil jedes eine eigene Datenbank hat."
+            title: Sicherheitsanforderungen von {{PRODUCT_NAME}}
+            role: Grundsatz der Entwicklung
       - id: ablauf
         layout: steps
+        demo: true
         heading: So läuft die Bewerbung
         items:
           - title: Bewerbung senden
-            text: Sie senden uns Ihr Profil über das Formular der Stelle. Ein Anschreiben ist willkommen, aber keine Pflicht.
-          - title: Kennenlernen
-            text: Ein Gespräch von 45 Minuten mit zwei Menschen aus dem Team. Sie fragen uns dabei ebenso viel wie wir Sie.
-          - title: Praxisaufgabe
-            text: Eine kleine, bezahlte Aufgabe aus dem echten Alltag, kein Rätsel an der Tafel. Danach besprechen wir Ihre Lösung gemeinsam.
+            text: Sie bewerben sich über das Formular der Stelle. Ein Anschreiben ist willkommen, aber keine Pflicht.
+          - title: Lesen
+            text: Das Team liest Ihre Bewerbung vollständig.
+          - title: Gespräch
+            text: Passt die Bewerbung, laden wir Sie zu einem Gespräch ein. Sie fragen uns dabei ebenso viel wie wir Sie.
           - title: Entscheidung
-            text: Sie erhalten innerhalb einer Woche eine Antwort, auch wenn sie Nein lautet. Auf Wunsch sagen wir Ihnen ehrlich, warum.
+            text: Sie erhalten eine klare Antwort, auch wenn sie Nein lautet.
       - id: fragen
         layout: faq
         demo: true
         heading: Fragen rund um Ihre Bewerbung
         items:
           - title: Muss ich Deutsch sprechen?
-            text: Nicht für jede Stelle. Unsere Arbeitssprache ist Englisch, viele Kunden sprechen Deutsch oder Türkisch. In jeder Ausschreibung steht, welche Sprachen die Rolle braucht.
+            text: Nicht für jede Stelle. Jede Ausschreibung nennt die Sprachen, die die Rolle braucht. Die Oberfläche des Produkts spricht Englisch und Türkisch.
           - title: Kann ich vollständig remote arbeiten?
-            text: Ja, solange Sie in einer Zeitzone zwischen London und Istanbul leben. Unsere Büros in Berlin, London und Istanbul stehen Ihnen trotzdem jederzeit offen.
-          - title: Wie läuft die bezahlte Praxisaufgabe ab?
-            text: Sie erhalten eine kleine Aufgabe aus unserem Alltag und bis zu vier Stunden Zeit, die wir Ihnen vergüten. Danach sprechen wir gemeinsam über Ihre Lösung, nicht über Fehler.
+            text: Jede Ausschreibung nennt den Arbeitsort. Bei vielen Stellen steht dort auch „remote“.
+          - title: Wie sieht die Arbeit am Code aus?
+            text: Jede Änderung ist ein Pull Request mit Tests. Automatische Prüfungen laufen, bevor die Änderung in den Hauptzweig kommt.
           - title: Stellen Sie auch Berufseinsteigerinnen und -einsteiger ein?
-            text: Ja. Was zählt, ist die Art, wie Sie denken und lernen. Für Einsteigerinnen und Einsteiger gibt es eine feste Ansprechperson für die ersten Monate.
+            text: Ja. Unter den Stellen ist auch eine Junior-Stelle. Was zählt, ist die Art, wie Sie denken und lernen.
           - title: Kann ich mich initiativ bewerben?
             text: Sehr gern. Schreiben Sie uns über das Kontaktformular, was Sie gut können und was Sie bei uns bewegen möchten.
   en-GB:
     status: published
     title: "Careers: work you can show the world"
-    summary: Build open software for companies with us. Here you will find open roles, the way we work and every step of the application process.
+    summary: Work with us on open code for business software. Here you will find open roles, the way we work and how the application process runs.
     body: |
       We are building an open foundation for business software. We are looking for people who work thoroughly, enjoy explaining things and would rather ask one question too many than one too few.
     sections:
@@ -125,206 +117,190 @@ translations:
       - id: werte
         layout: iconlist
         heading: What we hold ourselves to
-        intro: Values that only hang on a wall cost nothing. These show up in every pull request, every conversation and every decision we make.
+        intro: These principles are written down in the project records. Each one can be checked in the repository.
         items:
-          - icon: check
-            title: Thorough before fast
-            text: We write the test first and the code second. A shortcut that grows expensive later is no shortcut at all.
           - icon: open
-            title: Open by conviction
-            text: Code, decisions and roadmap are public. Anyone who wants to understand why something is the way it is can read up on it.
+            title: Open, not closed
+            text: The source code is public. Anyone can read the changes, reviews and decisions.
+          - icon: check
+            title: Tests first
+            text: Every security finding first becomes a test that fails. Only then do we write the code that makes it pass.
+          - icon: log
+            title: Decisions in writing
+            text: Every architecture decision is written down in a numbered record with its reasons. On 25 December 2026 there were 31.
+          - icon: people
+            title: Accessibility as a rule
+            text: This website and the sign-in pages are checked automatically from 320 pixels wide.
           - icon: learn
             title: Explaining is part of the job
-            text: A good idea is finished only when non-developers understand it too. We are happy to explain, and we never talk down to anyone.
-          - icon: handshake
-            title: Reliable in small things
-            text: When we promise something, we deliver or speak up in good time. Trust grows from many small promises kept.
-          - icon: heart
-            title: People before processes
-            text: We build software for people at the loading bay and on the shop floor. So we treat one another as we would wish to be treated.
+            text: A good idea is only finished once people without a development background can follow it too.
       - id: initiativ
         layout: band
         align: start
         image: company-hero
-        heading: "Can't see your role advertised?"
-        intro: "Good people rarely turn up just as an advert goes live. Tell us what you can do and what drives you. We will be in touch when the fit is right."
+        heading: "Your role isn't advertised yet?"
+        intro: "Good people rarely turn up exactly when a job ad appears. Tell us what you can do and what drives you."
         links:
           - label: "Write to us"
             to: page:contact
             query: { intent: general }
-          - label: "Get to know us"
+          - label: "Get to know the company"
             to: page:company
       - id: vorteile
         layout: iconlist
-        demo: true
-        heading: What we offer
-        intro: Good work needs calm, proper tools and trust. We take care of all three, so that you can concentrate on what matters.
+        heading: What the work looks like
+        intro: We do not list benefits or pay here. We describe how work on the product is done.
         items:
-          - icon: home
-            title: Remote first
-            text: Work wherever your best thinking happens, at a kitchen table in Leeds or a café in Kadıköy.
-          - icon: coffee
-            title: Together twice a year
-            text: The whole team gathers in one place twice a year, for workshops, long dinners and conversations away from the screen.
-          - icon: learn
-            title: Time and money to learn
-            text: Everyone receives a yearly budget of €1,500 for courses, books and conferences, plus four learning days free of meetings.
           - icon: open
-            title: Work in the open
-            text: Your code is public and carries your name. Whatever you build here, you can show to anyone who asks.
+            title: Work in a public repository
+            text: Every change is a pull request in a public repository. A pull request is a request to take code into the main branch.
+          - icon: target
+            title: One task, two criteria
+            text: Every change starts with a task from the product plan. The task names two acceptance criteria.
+          - icon: shield
+            title: Think about misuse first
+            text: "Before the work starts, the team answers three questions: who may do this, who owns the data, and what can someone see without signing in?"
+          - icon: check
+            title: Automated checks
+            text: Automated checks run on every pull request, including tests and a security check.
           - icon: laptop
-            title: Equipment of your choice
-            text: You pick your own laptop, monitor and chair. People who sit well think better.
-          - icon: plane
-            title: 30 days of annual leave
-            text: Plus a day off on your birthday. And nobody expects you to read messages while you are away.
-          - icon: heart
-            title: Staying well
-            text: A monthly allowance for sport, therapy or whatever does you good. No receipts, no forms.
+            title: A code base with many tests
+            text: On 25 December 2026 the product repository held 831 Python test files and 47 test files in TypeScript.
           - icon: coin
-            title: A share in the success
-            text: A virtual share scheme makes sure everyone gains when {{PRODUCT_NAME}} grows.
+            title: Benefits in conversation
+            text: We discuss benefits and pay for each role in a personal conversation.
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: From the team
+        heading: A principle from the security requirements
         items:
-          - text: "Nobody here asks how many hours I was online. People ask whether the solution holds, and then we take the time to test it together. I had never known that kind of calm anywhere before."
-            title: Sophie Wren
-            image: portrait-wren
-            role: Head of Product
+          - text: "One company cannot see another company's data, because each has its own database."
+            title: Security requirements of {{PRODUCT_NAME}}
+            role: Principle of development
       - id: ablauf
         layout: steps
-        heading: How applying works
+        demo: true
+        heading: How the application process works
         items:
           - title: Send your application
-            text: Send us your profile using the form on the job page. A cover letter is welcome but not required.
-          - title: Get to know us
-            text: A 45-minute conversation with two people from the team. You ask us as many questions as we ask you.
-          - title: Practical task
-            text: A small, paid task drawn from real day-to-day work, not a puzzle on a whiteboard. Afterwards we talk your solution through together.
+            text: You apply through the form on the job page. A cover letter is welcome but not required.
+          - title: Reading
+            text: The team reads your application in full.
+          - title: Conversation
+            text: If your application fits, we invite you to a conversation. You ask us as many questions as we ask you.
           - title: Decision
-            text: You will hear from us within a week, even if the answer is no. If you wish, we will tell you honestly why.
+            text: You receive a clear answer, even if it is a no.
       - id: fragen
         layout: faq
         demo: true
-        heading: Questions about applying
+        heading: Questions about your application
         items:
           - title: Do I need to speak German?
-            text: Not for every role. Our working language is English, and many customers speak German or Turkish. Each job advert states which languages the role requires.
+            text: Not for every role. Each job ad names the languages the role needs. The product interface speaks English and Turkish.
           - title: Can I work fully remotely?
-            text: Yes, as long as you live in a time zone between London and İstanbul. Our offices in Berlin, London and İstanbul are still open to you whenever you like.
-          - title: How does the paid practical task work?
-            text: You receive a small task from our day-to-day work and up to four paid hours to work on it. Afterwards we talk your solution through together, focusing on your thinking rather than on mistakes.
-          - title: Do you hire people early in their careers?
-            text: Yes. What counts is how you think and learn. Newcomers get a dedicated buddy for their first months.
+            text: Each job ad names the place of work. For many roles it also says “remote”.
+          - title: What does work on the code look like?
+            text: Every change is a pull request with tests. Automated checks run before the change reaches the main branch.
+          - title: Do you hire people at the start of their career?
+            text: Yes. The open roles include a junior role. What matters is how you think and learn.
           - title: Can I send a speculative application?
-            text: By all means. Write to us using the contact form, telling us what you do well and what you would like to achieve here.
+            text: Please do. Write to us through the contact form about what you are good at and what you would like to move forward with us.
   tr-TR:
     status: published
     title: "Kariyer: imzanızı taşıyan işler"
-    summary: Şirketler için açık yazılımı bizimle birlikte geliştirin. Bu sayfada açık pozisyonları, çalışma biçimimizi ve başvurunuzun her adımını bulacaksınız.
+    summary: İşletme yazılımları için açık kodu bizimle birlikte geliştirin. Bu sayfada açık pozisyonları, çalışma biçimimizi ve başvuru adımlarını bulursunuz.
     body: |
-      İşletme yazılımları için açık bir temel kuruyoruz. Bunun için özenle çalışan, anlatmaktan keyif alan ve bir kez eksik sormaktansa bir kez fazla sormayı yeğleyen insanlar arıyoruz.
+      İşletme yazılımları için açık bir temel kuruyoruz. Bunun için titiz çalışan insanlar arıyoruz. Anlatmayı seven insanlar arıyoruz. Gerekirse bir soruyu fazladan soran insanlar arıyoruz.
     sections:
       - id: stellen
         layout: jobs
         heading: Açık pozisyonlar
       - id: werte
         layout: iconlist
-        heading: Bağlı kaldığımız ilkeler
-        intro: Yalnızca duvarda asılı duran değerler hiçbir şey ifade etmez. Bizimkiler her kod incelemesinde, her sohbette ve verdiğimiz her kararda kendini gösterir.
+        heading: Nelere bağlıyız?
+        intro: Bu ilkeler proje belgelerinde yazılıdır. Her ilkeyi kod deposunda doğrulayabilirsiniz. Kod deposu, kodun saklandığı ve izlendiği yerdir.
         items:
-          - icon: check
-            title: Hızdan önce özen
-            text: Önce testi, sonra kodu yazarız. Sonradan pahalıya patlayan bir kestirme, aslında kestirme sayılmaz.
           - icon: open
-            title: İnandığımız için açığız
-            text: Kod, kararlar ve yol haritası herkese açıktır. Bir şeyin neden öyle olduğunu merak eden, gidip okuyabilir.
+            title: Kapalı değil, açık
+            text: Kaynak kod herkese açıktır. Değişiklikleri, incelemeleri ve kararları herkes okuyabilir.
+          - icon: check
+            title: Önce test
+            text: Her güvenlik bulgusu önce bir teste dönüşür. Bu test ilk başta başarısız olur. Testi geçiren kod ancak bundan sonra yazılır.
+          - icon: log
+            title: Yazılı kararlar
+            text: Her mimari karar numaralı bir nota yazılır. Notta kararın gerekçesi de yazılıdır. 25 Aralık 2026 Cuma günü 31 not vardı.
+          - icon: people
+            title: Kural olarak erişilebilirlik
+            text: Bu site ve giriş sayfaları 320 piksel genişlikten başlayarak otomatik denetlenir.
           - icon: learn
-            title: Anlatmak işin parçası
-            text: İyi bir fikir, yazılımcı olmayanlar da onu anladığında tamamlanır. Seve seve ve kimseyi küçümsemeden anlatırız.
-          - icon: handshake
-            title: Küçük işlerde güvenilir
-            text: Söz verdiğimizi yerine getiririz, getiremeyeceksek vaktinde haber veririz. Güven, tutulan küçük sözlerin toplamından doğar.
-          - icon: heart
-            title: Süreçlerden önce insanlar
-            text: Yazılımı yükleme rampasındaki ve makine başındaki insanlar için yapıyoruz. Birbirimize de kendimize davranılmasını istediğimiz gibi davranırız.
+            title: Anlatmak da işin parçası
+            text: İyi bir fikir, yazılımcı olmayanlar da anladığında tamamlanır.
       - id: initiativ
         layout: band
         align: start
         image: company-hero
-        heading: "Aradığınız pozisyon henüz ilan edilmedi mi?"
-        intro: "İyi insanlar nadiren tam ilan yayımlandığı anda çıkagelir. Neler yapabildiğinizi ve sizi neyin harekete geçirdiğini anlatın. Uygun bir yer açıldığında size haber verelim."
+        heading: "Size uygun pozisyon henüz yayımlanmadı mı?"
+        intro: "İyi insanlar her zaman ilan çıktığında gelmez. Bize neler yapabildiğinizi anlatın. Sizi neyin harekete geçirdiğini de anlatın."
         links:
           - label: "Bize yazın"
             to: page:contact
             query: { intent: general }
-          - label: "Şirket sayfasına git"
+          - label: "Şirketi tanıyın"
             to: page:company
       - id: vorteile
         layout: iconlist
-        demo: true
-        heading: Size neler sunuyoruz?
-        intro: İyi bir iş huzur, doğru araçlar ve güven ister. Siz asıl işinize odaklanabilesiniz diye bu üçünü biz sağlarız.
+        heading: İş nasıl yürür?
+        intro: Yan hakları ve ücreti burada yazmıyoruz. Bu bölüm ürün üzerindeki işin nasıl yürüdüğünü anlatır.
         items:
-          - icon: home
-            title: Uzaktan çalışma esas
-            text: En iyi fikirlerin aklınıza geldiği yerden çalışın. Eskişehir'deki mutfak masanız da olabilir, Kadıköy'de bir kafe de.
-          - icon: coffee
-            title: Yılda iki kez bir arada
-            text: Bütün ekip yılda iki kez aynı yerde buluşur. Atölyeler, uzun akşam yemekleri ve ekransız sohbetler için.
-          - icon: learn
-            title: Öğrenmeye zaman ve bütçe
-            text: Herkese kurslar, kitaplar ve konferanslar için yıllık 1.500 avro bütçe ayrılır. Buna toplantısız dört öğrenme günü eklenir.
           - icon: open
-            title: Herkesin görebildiği iş
-            text: Kodunuz herkese açıktır ve adınızı taşır. Burada ne geliştirirseniz, soran herkese gösterebilirsiniz.
+            title: Herkese açık kod deposunda çalışma
+            text: Her değişiklik herkese açık bir kod deposunda bir pull request olur. Pull request, kodu ana dala alma isteğidir. Ana dal, kodun onaylı ortak hâlidir.
+          - icon: target
+            title: Bir görev, iki ölçüt
+            text: Her değişiklik ürün planındaki bir görevle başlar. Görev iki kabul ölçütü söyler.
+          - icon: shield
+            title: Önce kötüye kullanımı düşünmek
+            text: "Ekip işe başlamadan önce üç soruyu yanıtlar. Bu işi kim yapabilir? Veri kime aittir? Giriş yapmayan biri ne görür?"
+          - icon: check
+            title: Otomatik denetimler
+            text: Her pull request için otomatik denetimler çalışır. Testler ve bir güvenlik denetimi de bu denetimlerdendir.
           - icon: laptop
-            title: Seçtiğiniz donanım
-            text: Dizüstü bilgisayarınızı, ekranınızı ve sandalyenizi kendiniz seçersiniz. Rahat oturan, daha berrak düşünür.
-          - icon: plane
-            title: 30 gün yıllık izin
-            text: Üstüne doğum gününüzde bir gün izin. İzindeyken mesajlarınızı okumanızı da kimse beklemez.
-          - icon: heart
-            title: Sağlıklı kalın
-            text: Spor, terapi ya da size iyi gelen başka ne varsa, her ay bir destek ödemesi. Belge yok, form yok.
+            title: Testleri çok olan bir kod tabanı
+            text: Ürünün kod deposunda 831 Python test dosyası var. TypeScript ile yazılmış 47 test dosyası da var. Sayılar 25 Aralık 2026 Cuma günü sayıldı.
           - icon: coin
-            title: Başarıya ortaklık
-            text: Sanal bir hisse programı sayesinde {{PRODUCT_NAME}} büyüdükçe herkes kazanır.
+            title: Yan haklar görüşmede
+            text: Yan hakları ve ücreti her pozisyon için yüz yüze görüşmede konuşuruz.
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Ekipten bir ses
+        heading: Güvenlik gereksinimlerinden bir ilke
         items:
-          - text: "Burada kimse kaç saat çevrim içi kaldığımı sormuyor. Çözümün ayakta durup durmadığını soruyorlar, sonra da onu birlikte sınamak için zaman ayırıyoruz. Böylesi bir sükûneti daha önce hiçbir yerde yaşamamıştım."
-            title: Sophie Wren
-            image: portrait-wren
-            role: Ürün direktörü
+          - text: "Hiçbir şirket başka bir şirketin verisini göremez. Çünkü her şirketin kendi veritabanı vardır."
+            title: "{{PRODUCT_NAME}} güvenlik gereksinimleri"
+            role: Yazılım geliştirme ilkesi
       - id: ablauf
         layout: steps
+        demo: true
         heading: Başvuru nasıl ilerler?
         items:
-          - title: Başvuru
-            text: Profilinizi ilan sayfasındaki formla bize iletin. Bir ön yazı eklerseniz seviniriz, ama zorunlu değil.
-          - title: Tanışma
-            text: Ekipten iki kişiyle 45 dakikalık bir sohbet yaparsınız. Bu görüşmede siz de bize, bizim size sorduğumuz kadar soru sorarsınız.
-          - title: Uygulama görevi
-            text: Tahtada çözülecek bir bilmece değil, gerçek iş hayatından alınmış küçük ve ücretli bir görev verilir. Ardından çözümünüzü birlikte konuşuruz.
+          - title: Başvurunuzu gönderin
+            text: Pozisyon sayfasındaki formdan başvurun. Ön yazı ekleyebilirsiniz. Ön yazı zorunlu değildir.
+          - title: Okuma
+            text: Ekip başvurunuzu baştan sona okur.
+          - title: Görüşme
+            text: Başvurunuz uygunsa sizi bir görüşmeye çağırırız. Bu görüşmede siz de bize soru sorarsınız.
           - title: Karar
-            text: Yanıt olumsuz olsa bile bir hafta içinde haber alırsınız. İsterseniz nedenini de açıkça söyleriz.
+            text: Size açık bir yanıt veririz. Yanıt olumsuz olsa da veririz.
       - id: fragen
         layout: faq
         demo: true
         heading: Başvurunuzla ilgili sorular
         items:
           - title: Almanca bilmem gerekiyor mu?
-            text: Her pozisyon için gerekmiyor. Çalışma dilimiz İngilizce, müşterilerimizin çoğu ise Almanca ya da Türkçe konuşuyor. Pozisyonun hangi dilleri gerektirdiği her ilanda yazıyor.
+            text: Her pozisyon için gerekmiyor. Her ilan, pozisyonun istediği dilleri yazar. Ürünün ekranları İngilizce ve Türkçedir.
           - title: Tamamen uzaktan çalışabilir miyim?
-            text: Evet, Londra ile İstanbul arasındaki bir saat diliminde yaşadığınız sürece. Berlin, Londra ve İstanbul'daki ofislerimizin kapısı yine de size her zaman açık.
-          - title: Ücretli uygulama görevi nasıl ilerliyor?
-            text: Gündelik işimizden alınmış küçük bir görev ve en fazla dört saatlik bir süre alırsınız. Bu süreyi size öderiz. Ardından hatalarınızı değil, çözümünüzü ve düşünme biçiminizi birlikte konuşuruz.
-          - title: Kariyerinin başındaki adayları da işe alıyor musunuz?
-            text: Evet. Önemli olan nasıl düşündüğünüz ve nasıl öğrendiğinizdir. Yeni başlayanlara ilk aylar boyunca hep aynı yol arkadaşı eşlik eder.
+            text: Her ilan çalışma yerini yazar. Birçok ilanda uzaktan çalışma da yazılıdır.
+          - title: Kod üzerindeki iş nasıl yürür?
+            text: Her değişiklik testleriyle birlikte bir pull request olur. Değişiklik ana dala girmeden önce otomatik denetimler çalışır.
+          - title: Mesleğe yeni başlayanları da işe alıyor musunuz?
+            text: Evet. Açık pozisyonlar arasında bir junior pozisyonu da var. Junior, mesleğe yeni başlayan kişidir. Bizim için önemli olan düşünme ve öğrenme biçiminizdir.
           - title: Açık pozisyon olmadan başvurabilir miyim?
-            text: Memnuniyetle. İletişim formundan bize neyi iyi yaptığınızı ve burada neyi ileri taşımak istediğinizi yazın.
+            text: Elbette. Bize iletişim formundan yazın. Neleri iyi yaptığınızı ve bizimle neyi ilerletmek istediğinizi anlatın.

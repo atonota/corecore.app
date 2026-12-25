@@ -2,67 +2,69 @@ id: responsibility
 type: page
 owner: management
 image: responsibility-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: Unsere Verantwortung
-    summary: Wie wir Verantwortung übernehmen – für die Menschen, die mit unserer Software arbeiten, für den Strom, den sie verbraucht, und für die offene Software, auf der sie steht.
+    summary: Offener Code, barrierearme Seiten, wenig Daten und eine KI, die nur vorschlägt. Diese Seite nennt nur Grundsätze, die Code und Website belegen.
     body: |
-      Software prägt, wie Menschen ihren Tag verbringen, und jede Seite kostet ein wenig Strom. Deshalb achten wir auf Barrierefreiheit, sparsamen Betrieb und offenen Austausch.
+      Software prägt, wie Menschen ihren Tag verbringen. Deshalb achten wir auf offenen Code, auf Barrierefreiheit und auf sparsamen Umgang mit Daten. Auf dieser Seite stehen nur Grundsätze, die Sie im Code oder auf dieser Website prüfen können.
     sections:
       - id: zahlen
         layout: stats
-        heading: Unsere Ziele für 2026
+        heading: Werte dieser Website und des Produkts
+        intro: Stand am 25. Dezember 2026.
         items:
-          - value: "100 %"
-            title: Strom aus erneuerbaren Quellen für unsere Büros
+          - value: "320 px"
+            title: schmalste geprüfte Bildschirmbreite dieser Website
           - value: "0"
-            title: Tracking-Cookies auf unseren Websites
+            title: Cookies, die diese Website heute setzt
           - value: "3"
-            title: Sprachen für jede Oberfläche
+            title: Sprachen dieser Website
+          - value: "2"
+            title: "Sprachen der Produktoberfläche: Englisch und Türkisch"
       - id: felder
         layout: cards
         heading: Wo wir ansetzen
         items:
           - title: Barrierefreiheit
             icon: people
-            text: Unsere Oberflächen orientieren sich an WCAG 2.2 AA. Wir testen mit der Tastatur und auf Bildschirmen, die kaum breiter sind als eine Handfläche.
-          - title: Sparsamer Betrieb
-            icon: server
-            text: Leichte Seiten und kleine Datenmengen sparen Energie, bei uns ebenso wie bei unseren Kunden. Jedes eingesparte Kilobyte zählt.
+            text: Diese Website soll WCAG 2.2 auf Stufe AA erfüllen. Automatische Prüfungen laufen bei 320 und 1366 Pixeln Breite. Mehr steht in der [Erklärung zur Barrierefreiheit](page:accessibility).
+          - title: Wenig Daten im Produkt
+            icon: privacy
+            text: Geheimnis- und Passwortfelder erreichen nie ein KI-Modell. Personenbezogene Daten werden maskiert, bevor sie den Server verlassen. Ausweisnummern erscheinen nur gekürzt, und hochgeladene Bilder verlieren ihre Metadaten.
           - title: Offene Software
             icon: open
-            text: Wir bauen auf offenen Projekten auf und geben Verbesserungen an sie zurück. Wer nimmt, sollte auch geben.
+            text: Der Quellcode ist öffentlich. Der Kern steht unter MIT, eine Erweiterung für das Hosting-Kontrollpanel unter AGPL-3.0. Die Dokumentation des Kerns steht unter CC BY 4.0.
       - id: grundsaetze
         layout: iconlist
         heading: Unsere Grundsätze im Alltag
-        intro: Große Worte sind schnell geschrieben. Diese Grundsätze messen wir an dem, was wir jeden Tag tun.
+        intro: Jeden dieser Grundsätze können Sie im Code oder auf dieser Website prüfen.
         items:
           - icon: people
             title: Für alle bedienbar
-            text: Jede Oberfläche soll mit Tastatur, Screenreader und vergrößerter Schrift funktionieren.
+            text: Die Seiten sollen mit Tastatur, Screenreader und vergrößerter Schrift funktionieren. Bewegungen werden reduziert, wenn Sie das in Ihrem System einstellen.
           - icon: phone
             title: Zuerst das kleine Display
             text: Wir beginnen bei 320 Pixeln Breite, damit niemand ein neues Gerät braucht.
-          - icon: privacy
+          - icon: lock
             title: Kein Tracking
-            text: Unsere Websites laden keine Tracker und setzen keine Tracking-Cookies.
-          - icon: server
-            title: Leichte Seiten
-            text: Jedes Kilobyte, das wir nicht ausliefern, spart Strom und Geduld.
-          - icon: open
-            title: Zurückgeben
-            text: Verbesserungen an offener Software fließen an die Projekte zurück, auf denen wir aufbauen.
+            text: Diese Website lädt heute keine Analyse- oder Werbedienste und setzt keine Cookies. Ihre Zustimmungsentscheidung bleibt in Ihrem Browser gespeichert.
+          - icon: shield
+            title: Kein KI-Training mit unseren Texten
+            text: Crawler, die Texte für das Training von KI-Modellen sammeln, sperrt diese Website aus. Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren.
+          - icon: assistant
+            title: KI schlägt nur vor
+            text: Im Produkt ist jede schreibende KI-Aktion ein Vorschlag mit Vorschau. Ein Mensch gibt ihn frei. Mehr unter [KI mit Freigabe](feature:ai-approval).
           - icon: globe
-            title: Drei Sprachen von Anfang an
-            text: Deutsch, Englisch und Türkisch sind gleichwertig, keine Sprache ist eine Übersetzung zweiter Klasse.
+            title: Drei Sprachen auf dieser Website
+            text: Deutsch, Englisch und Türkisch sind auf dieser Website gleichwertig. Die Produktoberfläche spricht Englisch und Türkisch.
       - id: nachpruefbar
         layout: band
         align: end
         image: report-mittelstand
         heading: "Verantwortung, die man nachprüfen kann"
-        intro: "Grundsätze an der Wand kosten nichts. Darum legen wir offen, wie wir mit Daten, Code und Menschen umgehen, und lassen uns an jedem Satz messen."
+        intro: "Grundsätze an der Wand kosten nichts. Darum legen wir offen, wie wir mit Daten, Code und Menschen umgehen. Messen Sie uns an jedem Satz."
         links:
           - label: "Trust Center besuchen"
             to: page:trust
@@ -71,80 +73,86 @@ translations:
             query: { intent: general }
       - id: meilensteine
         layout: timeline
-        demo: true
         heading: Schritte, die wir schon gegangen sind
+        intro: Jeder Schritt lässt sich in den Projektunterlagen, im Produkt-Repository oder auf dieser Website prüfen.
         items:
-          - date: "2026-03-02"
-            title: Ökostrom für das Berliner Büro
-            text: Der Stromvertrag läuft seitdem vollständig über erneuerbare Quellen.
-          - date: "2026-06-18"
-            title: Erste Prüfung mit Screenreader-Nutzenden
-            text: Fünf Menschen, die täglich mit einem Screenreader arbeiten, haben unsere Entwürfe geprüft. Jeder ihrer Hinweise ist umgesetzt.
-          - date: "2026-09-24"
-            title: Erster Beitrag zu einem offenen Projekt
-            text: Eine Verbesserung aus unserem Team ist in die offene Software zurückgeflossen, auf der wir aufbauen.
-          - date: "2026-11-12"
-            title: Websites ohne Tracking-Cookies
-            text: Alle drei Websites kommen ohne Tracker aus. Gemessen würde nur nach ausdrücklicher Zustimmung, und selbst das geschieht heute nicht.
+          - date: "2026-11-22"
+            title: Sicherheitsanforderungen schriftlich
+            text: "Das Projekt schreibt seine Sicherheitsanforderungen auf. Vor jeder Arbeit stehen drei Fragen: Wer darf das tun, wem gehören die Daten, und was sieht jemand ohne Anmeldung?"
+          - date: "2026-11-30"
+            title: Unabhängig von der Marke
+            text: Entscheidungsnotiz 0024 legt fest, dass der Produktcode keine Markennamen enthält.
+          - date: "2026-12-01"
+            title: Kein KI-Training mit dem Text dieser Website
+            text: Der Produktverantwortliche entscheidet, dass Crawler für KI-Training diese Website nicht lesen dürfen. Für die Repositorys beider Produkte wird die private Meldung von Sicherheitslücken eingeschaltet.
+          - date: "2026-12-22"
+            title: Antworten verraten keine Infrastruktur
+            text: Entscheidungsnotiz 0030 legt fest, dass Antworten, Cookies und Fehlerseiten nicht verraten, welche Software darunter läuft.
+          - date: "2026-12-25"
+            title: Offen für Suchmaschinen
+            text: Der Produktverantwortliche öffnet diese Website für Suchmaschinen und KI-Antwortdienste. Crawler für KI-Training bleiben ausgesperrt.
   en-GB:
     status: published
     title: Our responsibility
-    summary: How we take responsibility – for the people who work with our software, for the electricity it uses and for the open software it stands on.
+    summary: Open code, accessible pages, little data and an AI that only proposes. This page names only principles that the code and this website can show.
     body: |
-      Software shapes how people spend their day, and every page costs a little electricity. That is why we care about accessibility, efficient operation and open exchange.
+      Software shapes how people spend their day. That is why we care about open code, accessibility and careful use of data. This page lists only principles that you can check in the code or on this website.
     sections:
       - id: zahlen
         layout: stats
-        heading: Our goals for 2026
+        heading: Figures for this website and the product
+        intro: As at 25 December 2026.
         items:
-          - value: 100%
-            title: Electricity from renewable sources for our offices
+          - value: "320 px"
+            title: narrowest screen width this website is checked at
           - value: "0"
-            title: Tracking cookies on our websites
+            title: cookies this website sets today
           - value: "3"
-            title: Languages for every screen
+            title: languages of this website
+          - value: "2"
+            title: "languages of the product interface: English and Turkish"
       - id: felder
         layout: cards
-        heading: Where we focus
+        heading: Where we take action
         items:
           - title: Accessibility
             icon: people
-            text: Our interfaces aim to meet WCAG 2.2 AA. We test with the keyboard and on screens barely wider than the palm of a hand.
-          - title: Efficient operation
-            icon: server
-            text: Light pages and small amounts of data save energy, for us and for our customers alike. Every kilobyte saved counts.
+            text: This website aims to meet WCAG 2.2 at level AA. Automated checks run at 320 and 1366 pixels wide. Read more in the [accessibility statement](page:accessibility).
+          - title: Little data in the product
+            icon: privacy
+            text: Secret and password fields never reach an AI model. Personal data is masked before it leaves the server. Identity numbers appear only shortened, and uploaded pictures lose their metadata.
           - title: Open software
             icon: open
-            text: We build on open projects and give improvements back to them. Those who take should also give.
+            text: The source code is public. The core is under MIT, and one extension for the hosting control panel is under AGPL-3.0. The documentation of the core is under CC BY 4.0.
       - id: grundsaetze
         layout: iconlist
-        heading: Our principles in everyday work
-        intro: Grand words are quick to write. We measure these principles against what we do each day.
+        heading: Our principles day to day
+        intro: You can check each of these principles in the code or on this website.
         items:
           - icon: people
             title: Usable by everyone
-            text: Every interface works with a keyboard, a screen reader and enlarged text.
+            text: The pages should work with a keyboard, a screen reader and enlarged text. Motion is reduced when you choose that in your system settings.
           - icon: phone
-            title: Small screen first
-            text: We start at 320 pixels wide, so nobody needs a new device.
-          - icon: privacy
+            title: Small screens first
+            text: We start at 320 pixels wide so that nobody needs a new device.
+          - icon: lock
             title: No tracking
-            text: Our websites load no trackers and set no tracking cookies.
-          - icon: server
-            title: Light pages
-            text: Every kilobyte we do not send saves electricity and patience.
-          - icon: open
-            title: Giving back
-            text: Improvements to open software flow back into the projects we build on.
+            text: This website loads no analytics or advertising services today and sets no cookies. Your consent choice stays stored in your browser.
+          - icon: shield
+            title: No AI training on our texts
+            text: This website shuts out crawlers that collect text to train AI models. Search engines and AI answer services may read and quote the pages.
+          - icon: assistant
+            title: AI only proposes
+            text: In the product, every AI action that writes data is a proposal with a preview. A person approves it. Read more under [AI with approval](feature:ai-approval).
           - icon: globe
-            title: Three languages from day one
-            text: German, English and Turkish stand as equals. No language is a second-class translation.
+            title: Three languages on this website
+            text: German, English and Turkish have equal standing on this website. The product interface speaks English and Turkish.
       - id: nachpruefbar
         layout: band
         align: end
         image: report-mittelstand
-        heading: "Responsibility you can check for yourself"
-        intro: "Principles on a wall cost nothing. So we set out how we handle data, code and people, and invite you to hold us to every sentence."
+        heading: "Responsibility you can check"
+        intro: "Principles on a wall cost nothing. That is why we show how we handle data, code and people. Hold us to every sentence."
         links:
           - label: "Visit the trust centre"
             to: page:trust
@@ -153,100 +161,109 @@ translations:
             query: { intent: general }
       - id: meilensteine
         layout: timeline
-        demo: true
         heading: Steps we have already taken
+        intro: You can check every step in the project records, in the product repository or on this website.
         items:
-          - date: "2026-03-02"
-            title: Green electricity for the Berlin office
-            text: Our electricity now comes entirely from renewable sources.
-          - date: "2026-06-18"
-            title: First review with screen reader users
-            text: Five people who work with a screen reader every day reviewed our designs. Every one of their suggestions has been implemented.
-          - date: "2026-09-24"
-            title: First contribution to an open project
-            text: An improvement from our team has flowed back into the open software we build on.
-          - date: "2026-11-12"
-            title: Websites without tracking cookies
-            text: All three websites work without trackers. We would only ever measure visits with your explicit consent, and today we do not measure at all.
+          - date: "2026-11-22"
+            title: Security requirements in writing
+            text: "The project writes down its security requirements. Three questions come before any work: who may do this, who owns the data, and what can someone see without signing in?"
+          - date: "2026-11-30"
+            title: Independent of the brand
+            text: Decision record 0024 sets the rule that the product code holds no brand names.
+          - date: "2026-12-01"
+            title: No AI training on the text of this website
+            text: The product owner decides that crawlers for AI training may not read this website. Private reporting of security flaws is switched on for the repositories of both products.
+          - date: "2026-12-22"
+            title: Responses reveal no infrastructure
+            text: Decision record 0030 sets the rule that responses, cookies and error pages do not reveal which software runs underneath.
+          - date: "2026-12-25"
+            title: Open to search engines
+            text: The product owner opens this website to search engines and AI answer services. Crawlers for AI training stay shut out.
   tr-TR:
     status: published
     title: Sorumluluklarımız
-    summary: Yazılımımızla çalışan insanlara, yazılımın harcadığı elektriğe ve üzerinde yükseldiği açık yazılıma karşı sorumluluğumuzu nasıl taşıdığımızı anlatıyoruz.
+    summary: Açık kod, herkesin kullanabildiği sayfalar, az veri ve yalnız öneren yapay zekâ. Bu sayfa yalnız kodda ve sitede doğrulanan ilkeleri anlatır.
     body: |
-      Yazılım, insanların gününü nasıl geçirdiğini biçimlendirir ve açılan her sayfa biraz elektrik harcar. Bu yüzden erişilebilirliğe, enerjiyi tutumlu kullanmaya ve açık paylaşıma özen gösteriyoruz.
+      Yazılım, insanların gününü nasıl geçirdiğini etkiler. Bu yüzden açık koda önem veriyoruz. Herkesin kullanabildiği sayfalara ve veriyi az kullanmaya da önem veriyoruz. Bu sayfada yalnız doğrulayabileceğiniz ilkeler var. Bu ilkeleri kodda ya da bu web sitesinde görebilirsiniz.
     sections:
       - id: zahlen
         layout: stats
-        heading: 2026 hedeflerimiz
+        heading: Bu sitenin ve ürünün sayıları
+        intro: Sayılar 25 Aralık 2026 Cuma gününe aittir.
         items:
-          - value: "%100"
-            title: Ofislerimiz için yenilenebilir kaynaklardan elektrik
+          - value: "320 px"
+            title: bu sitenin denetlendiği en dar ekran genişliği
           - value: "0"
-            title: Sitelerimizde izleme çerezi
+            title: bu sitenin bugün kullandığı çerez
           - value: "3"
-            title: Her ekran için dil
+            title: bu sitenin dili
+          - value: "2"
+            title: "ürün ekranlarının dili: İngilizce ve Türkçe"
       - id: felder
         layout: cards
-        heading: Odaklandığımız alanlar
+        heading: Nerelerde sorumluluk alıyoruz?
         items:
           - title: Erişilebilirlik
             icon: people
-            text: Arayüzlerimiz WCAG 2.2 AA ölçütlerini izler. Klavyeyle ve bir avuç içinden pek geniş olmayan ekranlarda test ederiz.
-          - title: Tutumlu enerji kullanımı
-            icon: server
-            text: Hafif sayfalar ve küçük veri miktarları hem bizde hem müşterilerimizde enerji tasarrufu sağlar. Damlaya damlaya göl olur. Tasarruf edilen her kilobayt da hesaba girer.
+            text: Erişilebilirlik, herkesin sayfayı kullanabilmesi demektir. Bu site WCAG 2.2 AA düzeyini hedefler. WCAG, erişilebilirlik için ortak kurallardır. Otomatik denetimler 320 ve 1366 piksel genişlikte çalışır. Ayrıntılar [erişilebilirlik](page:accessibility) sayfasındadır.
+          - title: Üründe az veri
+            icon: privacy
+            text: Gizli alanlar ve parola alanları hiçbir zaman yapay zekâya gitmez. Kişisel veriler sunucudan çıkmadan önce gizlenir. Kimlik numaraları yalnız kısaltılmış görünür. Yüklenen resimlerin ek bilgileri silinir.
           - title: Açık yazılım
             icon: open
-            text: Yazılımımızı açık projelerin üzerine kuruyor, geliştirmelerimizi onlara geri veriyoruz. Alan, vermeyi de bilmeli.
+            text: Kaynak kod herkese açıktır. Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. Ana kodun belgeleri CC BY 4.0 lisansını kullanır.
       - id: grundsaetze
         layout: iconlist
-        heading: Gündelik işte ilkelerimiz
-        intro: Büyük sözler kolay yazılır. Biz bu ilkeleri her gün yaptıklarımızla ölçüyoruz.
+        heading: Günlük işteki ilkelerimiz
+        intro: Bu ilkelerin her birini kodda ya da bu sitede doğrulayabilirsiniz.
         items:
           - icon: people
-            title: Herkesin kullanabileceği arayüzler
-            text: Her arayüz klavyeyle, ekran okuyucuyla ve büyütülmüş yazıyla çalışır.
+            title: Herkes kullanabilsin
+            text: Sayfalar klavyeyle, ekran okuyucuyla ve büyütülmüş yazıyla çalışmalı. Sisteminizde hareketi azaltırsanız site de hareketi azaltır.
           - icon: phone
             title: Önce küçük ekran
-            text: Kimse yeni bir cihaza ihtiyaç duymasın diye 320 piksel genişlikten başlarız.
-          - icon: privacy
+            text: İşe 320 piksel genişlikten başlarız. Böylece kimse yeni bir cihaz almak zorunda kalmaz.
+          - icon: lock
             title: İzleme yok
-            text: Sitelerimiz izleme aracı yüklemez ve izleme çerezi bırakmaz.
-          - icon: server
-            title: Hafif sayfalar
-            text: Göndermediğimiz her kilobayt hem elektrikten hem sabırdan tasarruf sağlar.
-          - icon: open
-            title: Açık kaynağa katkı
-            text: Açık yazılımda yaptığımız iyileştirmeler, üzerine inşa ettiğimiz projelere geri döner.
+            text: Bu site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez. Site çerez de kullanmaz. Çerez seçiminiz yalnız kendi tarayıcınızda saklanır.
+          - icon: shield
+            title: Metinlerimizle yapay zekâ eğitimi yok
+            text: Bazı programlar yapay zekâyı eğitmek için metin toplar. Bu site bu programları içeri almaz. Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir.
+          - icon: assistant
+            title: Yapay zekâ yalnız önerir
+            text: Yapay zekâ üründe veri yazmak isterse önizlemeli bir öneri hazırlar. Öneriyi bir kişi onaylar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
           - icon: globe
-            title: İlk günden üç dil
-            text: Almanca, İngilizce ve Türkçe eşit değerdedir. Hiçbir dil ikinci sınıf bir çeviri değildir.
+            title: Bu sitede üç dil
+            text: Bu sitede Almanca, İngilizce ve Türkçe eşit değerdedir. Ürünün ekranları İngilizce ve Türkçedir.
       - id: nachpruefbar
         layout: band
         align: end
         image: report-mittelstand
-        heading: "Denetleyebileceğiniz bir sorumluluk"
-        intro: "Duvarda asılı ilkeler hiçbir şey ifade etmez. Bu yüzden verilere, koda ve insanlara nasıl davrandığımızı açıkça anlatıyoruz. Yazdığımız her cümlenin hesabını vermeye hazırız."
+        heading: "Doğrulanabilen sorumluluk"
+        intro: "Duvara asılan ilkeler bir şey kazandırmaz. Bu yüzden veriyi, kodu ve insanları nasıl ele aldığımızı açıkça gösteriyoruz. Bizi her cümlemizle sınayın."
         links:
-          - label: "Güven merkezini aç"
+          - label: "Güven merkezini ziyaret edin"
             to: page:trust
-          - label: "Bize ulaşın"
+          - label: "Bizimle konuşun"
             to: page:contact
             query: { intent: general }
       - id: meilensteine
         layout: timeline
-        demo: true
-        heading: Şimdiden attığımız adımlar
+        heading: Şimdiye kadar attığımız adımlar
+        intro: Her adımı belgelerde, kod deposunda ya da bu sitede görebilirsiniz. Kod deposu, kodun saklandığı ve izlendiği yerdir.
         items:
-          - date: "2026-03-02"
-            title: Berlin ofisi için yeşil elektrik
-            text: Berlin ofisimizin elektrik sözleşmesi artık tamamen yenilenebilir kaynaklara dayanıyor.
-          - date: "2026-06-18"
-            title: Ekran okuyucu kullanıcılarıyla ilk inceleme
-            text: Her gün ekran okuyucuyla çalışan beş kişi tasarımlarımızı inceledi. Önerilerinin hepsi uygulandı.
-          - date: "2026-09-24"
-            title: Açık bir projeye ilk katkı
-            text: Ekibimizden çıkan bir iyileştirme, üzerine kurduğumuz açık yazılıma katkı olarak geri verildi.
-          - date: "2026-11-12"
-            title: İzleme çerezi olmayan siteler
-            text: Üç sitemiz de izleme aracı olmadan çalışıyor. Ölçüm ancak açık onayla yapılabilir, bugün ise hiç yapılmıyor.
+          - date: "2026-11-22"
+            title: Yazılı güvenlik gereksinimleri
+            text: "Proje güvenlik gereksinimlerini yazdı. Her işten önce üç soru yanıtlanır. Bu işi kim yapabilir? Veri kime aittir? Giriş yapmayan biri ne görür?"
+          - date: "2026-11-30"
+            title: Markadan bağımsız kod
+            text: Ekip 0024 numaralı karar notunu yazdı. Bu nota göre ürün kodunda marka adı yoktur.
+          - date: "2026-12-01"
+            title: Bu sitenin metniyle yapay zekâ eğitimi yok
+            text: Ürün sahibi bir karar verdi. Bu karara göre yapay zekâ eğitimi için metin toplayan programlar bu siteyi okuyamaz. Aynı gün iki ürünün kod deposunda gizli güvenlik bildirimi açıldı.
+          - date: "2026-12-22"
+            title: Altyapıyı göstermeyen yanıtlar
+            text: Ekip 0030 numaralı karar notunu yazdı. Bu nota göre sunucu yanıtları ve hata sayfaları alttaki yazılımı göstermez.
+          - date: "2026-12-25"
+            title: Arama motorlarına açık site
+            text: Ürün sahibi bu siteyi arama motorlarına ve yapay zekâ yanıt hizmetlerine açtı. Yapay zekâ eğitimi için metin toplayan programlar dışarıda kalır.

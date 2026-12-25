@@ -2,71 +2,172 @@ id: speak_up
 type: page
 owner: compliance
 image: speak-up-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: Hinweisgebersystem
-    summary: Manchmal sieht nur ein Mensch, was schiefläuft. Hier melden Sie Verstöße vertraulich und auf Wunsch anonym, und hier erfahren Sie, was danach mit Ihrem Hinweis geschieht.
+    summary: Hier lesen Sie, wie Sie Verstöße vertraulich und auf Wunsch anonym melden. Die Meldestelle ist noch nicht eingerichtet, das Formular sendet noch nichts.
     body: |
-      Sie haben einen Verstoß gegen Gesetze oder gegen unseren Verhaltenskodex bemerkt? Dann melden Sie ihn hier. Wer in gutem Glauben einen Hinweis gibt, erleidet keine Nachteile. Das gilt ohne Ausnahme.
+      Sie haben einen Verstoß gegen Gesetze oder Regeln bemerkt? Hier lesen Sie, wie Sie ihn melden können. Wer in gutem Glauben einen Hinweis gibt, soll keine Nachteile erleiden.
+
+      Die Meldestelle ist noch nicht eingerichtet. Bis dahin verschickt das Formular auf dieser Seite nichts. Wenden Sie sich in dieser Zeit an eine externe Meldestelle der Behörden.
     sections:
       - id: ablauf
         layout: steps
         heading: So wird Ihr Hinweis bearbeitet
+        intro: Diese Schritte gelten, sobald die Meldestelle eingerichtet ist. Die Fristen sieht das Gesetz vor.
         items:
           - title: Eingangsbestätigung
-            text: Innerhalb von sieben Tagen bestätigen wir den Eingang. So wissen Sie, dass Ihr Hinweis angekommen ist und nicht in einem Postfach verstaubt.
+            text: Innerhalb von sieben Tagen bestätigen wir den Eingang. So wissen Sie, dass Ihr Hinweis angekommen ist.
           - title: Prüfung
-            text: Eine unabhängige Stelle prüft den Hinweis vertraulich. Davon erfährt nur, wer für die Aufklärung wirklich gebraucht wird.
+            text: Eine Person, die mit dem Vorfall nichts zu tun hat, prüft den Hinweis vertraulich. Davon erfährt nur, wer für die Aufklärung wirklich gebraucht wird.
           - title: Rückmeldung
-            text: Innerhalb von drei Monaten erhalten Sie eine Rückmeldung zu den ergriffenen Maßnahmen. Dauert die Prüfung länger, sagen wir Ihnen, warum.
+            text: Innerhalb von drei Monaten erhalten Sie eine Rückmeldung zu den ergriffenen oder geplanten Maßnahmen.
+      - id: themen
+        layout: cards
+        heading: Was Sie melden können
+        intro: Im Zweifel melden Sie lieber einmal zu viel.
+        items:
+          - title: Gesetzesverstöße
+            icon: signpost
+            text: Verstöße gegen Strafrecht, Wettbewerbsrecht oder andere Vorschriften, die das Hinweisgeberschutzgesetz nennt.
+          - title: Betrug und Korruption
+            icon: coin
+            text: Bestechung, geschönte Abrechnungen oder verschwiegene Interessenkonflikte.
+          - title: Datenschutz und Sicherheit
+            icon: privacy
+            text: Unbefugter Zugriff auf Kundendaten oder verschwiegene Sicherheitsvorfälle.
+          - title: Diskriminierung und Belästigung
+            icon: people
+            text: Benachteiligung, Mobbing oder Belästigung, gleich von wem sie ausgeht.
+      - id: andere-wege
+        layout: cards
+        heading: Andere Wege für Ihren Hinweis
+        items:
+          - title: Sicherheitslücke im Code
+            icon: shield
+            text: Eine Sicherheitslücke in {{PRODUCT_NAME}} melden Sie privat über die Meldefunktion des Repositorys. Diese Meldefunktion ist eingeschaltet.
+            link:
+              label: Sicherheitslücke privat melden
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: Externe Meldestelle
+            icon: building
+            text: Sie können sich jederzeit an eine externe Meldestelle der Behörden wenden. In Deutschland ist das zum Beispiel die externe Meldestelle des Bundes beim Bundesamt für Justiz. Sie müssen sich nicht zuerst an uns wenden.
       - id: meldung
         layout: form
         form: speak_up
+        demo: true
         heading: Hinweis abgeben
-        intro: Ob Sie Ihren Namen nennen, entscheiden allein Sie. Eine E-Mail-Adresse brauchen wir nur, wenn wir nachfragen oder Ihnen antworten sollen.
+        intro: Die Meldestelle ist noch nicht eingerichtet. Solange kein Empfänger eingerichtet ist, verschickt das Formular nichts. Ob Sie später Ihren Namen nennen, entscheiden allein Sie.
   en-GB:
     status: published
     title: Speak up
-    summary: Sometimes only one person sees what is going wrong. Here you can report misconduct in confidence and, if you wish, anonymously, and see what happens to your report afterwards.
+    summary: Here you read how to report misconduct in confidence and, if you wish, anonymously. The reporting office is not set up yet, so the form sends nothing yet.
     body: |
-      Have you noticed a breach of the law or of our code of conduct? Then report it here. Nobody suffers a disadvantage for raising a concern in good faith. There are no exceptions.
+      Have you noticed a breach of the law or of rules? Here you read how you can report it. Nobody who raises a concern in good faith should suffer a disadvantage.
+
+      The reporting office is not set up yet. Until it is, the form on this page sends nothing. In the meantime, please turn to an external reporting office run by the authorities.
     sections:
       - id: ablauf
         layout: steps
         heading: How your report is handled
+        intro: These steps apply once the reporting office is set up. The deadlines are set by law.
         items:
           - title: Receipt confirmed
-            text: We confirm receipt within seven days. That way you know your report has arrived and is not gathering dust in an inbox.
+            text: We confirm receipt within seven days. That way you know your report has arrived.
           - title: Review
-            text: An independent function reviews the report in confidence. Only those genuinely needed to look into it are told about it.
+            text: A person who has nothing to do with the incident reviews the report in confidence. Only those genuinely needed to look into it are told about it.
           - title: Feedback
-            text: Within three months you receive feedback on the action taken. If the review takes longer, we tell you why.
+            text: Within three months you receive feedback on the action taken or planned.
+      - id: themen
+        layout: cards
+        heading: What you can report
+        intro: If in doubt, report it rather than keep it to yourself.
+        items:
+          - title: Breaches of the law
+            icon: signpost
+            text: Breaches of criminal law, competition law or other rules covered by whistleblower protection law.
+          - title: Fraud and corruption
+            icon: coin
+            text: Bribery, falsified accounts or undisclosed conflicts of interest.
+          - title: Data protection and security
+            icon: privacy
+            text: Unauthorised access to customer data or security incidents that were kept quiet.
+          - title: Discrimination and harassment
+            icon: people
+            text: Unfair treatment, bullying or harassment, whoever it comes from.
+      - id: andere-wege
+        layout: cards
+        heading: Other ways to raise a concern
+        items:
+          - title: Security flaw in the code
+            icon: shield
+            text: You report a security flaw in {{PRODUCT_NAME}} in private through the reporting function of the repository. This reporting function is switched on.
+            link:
+              label: Report a security flaw in private
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: External reporting office
+            icon: building
+            text: You can turn to an external reporting office run by the authorities at any time. In Germany, one example is the federal external reporting office at the Federal Office of Justice. You do not have to come to us first.
       - id: meldung
         layout: form
         form: speak_up
+        demo: true
         heading: Make a report
-        intro: Whether you give your name is entirely up to you. We need an email address only if we are to ask follow-up questions or reply to you.
+        intro: The reporting office is not set up yet. As long as no recipient is set up, the form sends nothing. Whether you give your name later is entirely up to you.
   tr-TR:
     status: published
     title: Etik bildirim
-    summary: Bazen bir şeylerin ters gittiğini tek bir kişi görür. Usulsüzlükleri burada gizlilik içinde, isterseniz adınızı vermeden bildirebilir, bildiriminizin sonra nasıl ele alındığını da öğrenebilirsiniz.
+    summary: Kurallara aykırı bir durumu gizlice bildirebilirsiniz. Bildirim birimi henüz kurulmadı. Bu yüzden bu sayfadaki form henüz hiçbir şey göndermez.
     body: |
-      Yasalara ya da davranış kurallarımıza aykırı bir durumla mı karşılaştınız? O hâlde burada bildirin. İyi niyetle bildirimde bulunan hiç kimse bu yüzden zarar görmez. Bu kuralın istisnası yoktur.
+      Yasalara ya da kurallara aykırı bir durum mu gördünüz? Bu sayfa durumu nasıl bildireceğinizi anlatır. İyi niyetle bildirimde bulunan kişi zarar görmemelidir.
+
+      Bildirim birimi henüz kurulmadı. Birim kurulana kadar bu sayfadaki form hiçbir şey göndermez. Bu süre içinde resmî bir bildirim birimine başvurun.
     sections:
       - id: ablauf
         layout: steps
         heading: Bildiriminiz nasıl ele alınır?
+        intro: Bildirim birimi kurulunca bu adımlar geçerli olur. Süreleri yasa belirler.
         items:
           - title: Alındı bilgisi
-            text: Bildiriminizin bize ulaştığını yedi gün içinde doğrularız. Böylece bildiriminizin bir gelen kutusunda tozlanmadığını bilirsiniz.
+            text: Bildiriminizin bize ulaştığını yedi gün içinde doğrularız. Böylece bildiriminizin ulaştığını bilirsiniz.
           - title: İnceleme
-            text: Bağımsız bir birim bildirimi gizlilik içinde inceler. Konuyu yalnız aydınlatılması için gerçekten gereken kişiler öğrenir.
+            text: Olayla ilgisi olmayan bir kişi bildirimi gizlice inceler. Konuyu yalnız inceleme için gereken kişiler öğrenir.
           - title: Geri bildirim
-            text: Üç ay içinde alınan önlemler hakkında size bilgi veririz. İnceleme daha uzun sürerse nedenini açıkça söyleriz.
+            text: Üç ay içinde size bilgi veririz. Bu bilgi alınan ya da planlanan önlemleri anlatır.
+      - id: themen
+        layout: cards
+        heading: Neleri bildirebilirim?
+        intro: Emin değilseniz yine de bildirin.
+        items:
+          - title: Yasaya aykırı durumlar
+            icon: signpost
+            text: Ceza yasasına, rekabet kurallarına ve başka yasalara aykırılıklar bu konudadır.
+          - title: Dolandırıcılık ve rüşvet
+            icon: coin
+            text: Rüşvet, sahte hesaplar ve gizlenen çıkar çatışmaları bu konudadır.
+          - title: Veri koruma ve güvenlik
+            icon: privacy
+            text: Müşteri verisine izinsiz erişim bu konudadır. Gizlenen güvenlik olayları da bu konudadır.
+          - title: Ayrımcılık ve taciz
+            icon: people
+            text: Haksız davranış, yıldırma ve taciz bu konudadır. Bu davranışı kimin yaptığı fark etmez.
+      - id: andere-wege
+        layout: cards
+        heading: Bildirim için başka yollar
+        items:
+          - title: Koddaki güvenlik açığı
+            icon: shield
+            text: "{{PRODUCT_NAME}} kodundaki bir güvenlik açığını kod deposundan gizlice bildirebilirsiniz. Kod deposu, kodun saklandığı ve izlendiği yerdir. Bu bildirim yolu açıktır."
+            link:
+              label: Güvenlik açığını gizlice bildirin
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: Resmî bildirim birimi
+            icon: building
+            text: Her zaman resmî bir bildirim birimine başvurabilirsiniz. Almanya'da Federal Adalet Dairesi böyle bir birim işletir. Önce bize başvurmanız gerekmez.
       - id: meldung
         layout: form
         form: speak_up
+        demo: true
         heading: Bildirimde bulunun
-        intro: Adınızı verip vermemeye yalnız siz karar verirsiniz. E-posta adresinize yalnız size ek soru sormamız ya da yanıt vermemiz gerekirse ihtiyaç duyarız.
+        intro: Bildirim birimi henüz kurulmadı. Bir alıcı belirlenene kadar form hiçbir şey göndermez. Adınızı verip vermemeye ileride yalnız siz karar verirsiniz.

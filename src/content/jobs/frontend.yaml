@@ -11,8 +11,8 @@ translations:
     status: "published"
     slug: "junior-frontend-entwickler"
     former_slugs: ["frontend-entwicklerin-oder-entwickler"]
-    title: "Junior Frontend-Entwickler (React, TypeScript) (m/w/d)"
-    summary: "Sie bauen das Panel mit React und einem Designsystem, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
+    title: "Junior Frontend-Entwickler (m/w/d)"
+    summary: "Sie bauen das Panel mit TypeScript und einem Designsystem, zuerst für das Smartphone und dann für jeden größeren Bildschirm."
     location: "Berlin oder remote"
     team: "Entwicklung"
     body: |
@@ -22,7 +22,7 @@ translations:
       - Sie sorgen dafür, dass jede Ansicht auch per Tastatur und Screenreader funktioniert.
 
       ### Was Sie mitbringen
-      - Erfahrung mit React und barrierefreien Oberflächen
+      - Erfahrung mit TypeScript und barrierefreien Oberflächen
       - Gutes Deutsch oder Englisch, Türkisch ist ein Plus
     sections:
       - id: "bewerbung"
@@ -34,8 +34,8 @@ translations:
     status: "published"
     slug: "junior-frontend-developer"
     former_slugs: ["frontend-developer"]
-    title: "Junior Frontend Developer (React, TypeScript)"
-    summary: "You build the panel with React and a design system, for the phone first and then for every larger screen."
+    title: "Junior Frontend Developer"
+    summary: "You build the panel with TypeScript and a design system, for the phone first and then for every larger screen."
     location: "Berlin or remote"
     team: "Engineering"
     body: |
@@ -45,7 +45,7 @@ translations:
       - You make sure every screen works by keyboard and screen reader too.
 
       ### What you bring
-      - Experience with React and accessible interfaces
+      - Experience with TypeScript and accessible interfaces
       - Good German or English, with Turkish a welcome plus
     sections:
       - id: "bewerbung"
@@ -57,19 +57,19 @@ translations:
     status: "published"
     slug: "junior-frontend-gelistirici"
     former_slugs: ["on-yuz-gelistirici"]
-    title: "Junior Frontend Geliştirici (React, TypeScript)"
-    summary: "Paneli React ve bir tasarım sistemi ile geliştirirsiniz. İşe telefondan başlar, oradan her büyüklükteki ekrana uzanırsınız."
+    title: "Junior Frontend Geliştirici"
+    summary: "Paneli TypeScript ve bir tasarım sistemi ile geliştirirsiniz. İşe telefondan başlar, sonra daha büyük ekranlara geçersiniz."
     location: "Berlin ya da uzaktan"
     team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
-      - Biçimini verinin kendisinden alan listeler, formlar ve raporlar geliştirirsiniz.
-      - İşe 320 pikselden başlar, adım adım daha geniş ekranlara doğru ilerlersiniz.
-      - Her görünümün klavyeyle ve ekran okuyucuyla da sorunsuz çalışmasını sağlarsınız.
+      - Listeler, formlar ve raporlar geliştirirsiniz. Bu ekranlar biçimini verinin tanımından alır.
+      - İşe 320 piksel genişlikten başlarsınız. Sonra adım adım daha geniş ekranlara geçersiniz.
+      - Her ekranın klavyeyle ve ekran okuyucuyla çalışmasını sağlarsınız.
 
       ### Aradığımız nitelikler
-      - React ve erişilebilir arayüzler konusunda deneyim
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+      - TypeScript ve erişilebilir arayüzler konusunda deneyim
+      - İyi düzeyde Almanca ya da İngilizce. Türkçe bilmek artıdır.
     sections:
       - id: "bewerbung"
         layout: "form"

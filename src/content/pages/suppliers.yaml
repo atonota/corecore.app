@@ -7,7 +7,7 @@ translations:
   de-DE:
     status: published
     title: "Lieferanten: Verlässlichkeit auf beiden Seiten"
-    summary: Wie wir Lieferanten auswählen, welche Anforderungen gelten und wie die Aufnahme abläuft, vom ersten Angebot bis zum unterschriebenen Vertrag.
+    summary: "Was wir von Lieferanten erwarten und wie die Zusammenarbeit beginnt: Datenschutz nach DSGVO und KVKK, geprüfte Sicherheit und ein klarer Vertrag."
     body: |
       Wir arbeiten mit Lieferanten, die Datenschutz, Sicherheit und faire Arbeit ernst nehmen. Denn das Vertrauen unserer Kunden reicht bis zu Ihnen.
     sections:
@@ -17,25 +17,32 @@ translations:
         items:
           - title: Datenschutz
             icon: privacy
-            text: Wer personenbezogene Daten für uns verarbeitet, schließt einen Vertrag zur Auftragsverarbeitung. Ohne ihn geben wir keinen einzigen Datensatz aus der Hand.
+            text: Verarbeiten Sie personenbezogene Daten in unserem Auftrag, schließen wir einen Vertrag zur Auftragsverarbeitung. Die DSGVO verlangt ihn. Für Daten aus der Türkei gilt zusätzlich das türkische Datenschutzgesetz KVKK.
           - title: Sicherheit
             icon: key
-            text: Wir prüfen Sicherheitsnachweise, bevor die Zusammenarbeit beginnt. Sicherheitsvorfälle melden Sie uns binnen 24 Stunden.
-          - title: Verhaltenskodex
+            text: Wir prüfen Ihre Sicherheitsmaßnahmen, bevor die Zusammenarbeit beginnt. Sicherheitsvorfälle melden Sie uns unverzüglich.
+          - title: Echte Daten erst nach Freigabe
+            icon: shield
+            text: Echte personenbezogene Daten verarbeiten wir erst, wenn die rechtsverantwortliche Person zugestimmt hat. Für Daten aus der Türkei braucht es vorher eine Schutzmaßnahme für die Übermittlung.
+          - title: Keine Anbieternamen auf der Website
+            icon: sparkle
+            text: Auf dieser Website nennen wir keine Anbieter und keine Software, auf denen das Produkt läuft. Diese Regel gilt seit dem 1. Dezember 2026.
+          - title: Faire Arbeit
             icon: people
-            text: Alle Lieferanten erkennen unseren Verhaltenskodex für faire Arbeit an. Er gilt für die eigenen Beschäftigten ebenso wie für Unterauftragnehmer.
+            text: Wir erwarten faire Arbeitsbedingungen, bei Ihnen ebenso wie bei Ihren Unterauftragnehmern.
       - id: aufnahme
         layout: steps
+        demo: true
         heading: Ablauf der Aufnahme
         items:
           - title: Angebot senden
-            text: Sie beschreiben Ihre Leistung über das Kontaktformular, gern mit Referenzen.
+            text: Sie beschreiben Ihre Leistung über das Kontaktformular und wählen das Thema „Lieferanten“.
           - title: Prüfung
-            text: Unser Einkauf prüft Angebot, Nachweise und Vertragsentwürfe sorgfältig und meldet sich, wenn Fragen offen sind.
+            text: Wir prüfen Angebot, Sicherheitsmaßnahmen und Datenschutz und melden uns, wenn Fragen offen sind.
           - title: Vertrag
-            text: Wir schließen einen Rahmenvertrag und, wo nötig, einen Vertrag zur Auftragsverarbeitung.
+            text: Ein Vertrag regelt die Zusammenarbeit. Verarbeiten Sie Daten in unserem Auftrag, kommt ein Vertrag zur Auftragsverarbeitung hinzu.
           - title: Zusammenarbeit
-            text: Einmal im Jahr setzen wir uns zusammen und bewerten die Zusammenarbeit gemeinsam, offen in beide Richtungen.
+            text: Wir sprechen regelmäßig darüber, was gut läuft und was besser gehen kann.
         links:
           - label: Angebot einreichen
             to: page:contact
@@ -45,19 +52,19 @@ translations:
         align: center
         image: report-mittelstand
         heading: "Bringen Sie Ihre Leistung ein"
-        intro: "Sie liefern Dienstleistungen, Ausstattung oder Fachwissen und nehmen Datenschutz ernst? Dann freuen wir uns auf Ihr Angebot. Unser Einkauf antwortet Ihnen persönlich."
+        intro: "Sie liefern Dienstleistungen, Ausstattung oder Fachwissen und nehmen Datenschutz ernst? Dann freuen wir uns auf Ihr Angebot."
         links:
           - label: "Angebot einreichen"
             to: page:contact
             query: { intent: supplier }
-          - label: "Unsere Richtlinien"
+          - label: "Unsere Regeln"
             to: page:governance
   en-GB:
     status: published
     title: "Suppliers: reliability on both sides"
-    summary: How we choose suppliers, which requirements apply and how onboarding works, from the first proposal to the signed contract.
+    summary: "What we expect from suppliers and how working together begins: data protection under the GDPR and KVKK, checked security and a clear contract."
     body: |
-      We work with suppliers who take data protection, security and fair work seriously. Our customers' trust extends all the way to you.
+      We work with suppliers who take data protection, security and fair work seriously. The trust our customers place in us reaches all the way to you.
     sections:
       - id: anforderungen
         layout: cards
@@ -65,25 +72,32 @@ translations:
         items:
           - title: Data protection
             icon: privacy
-            text: Anyone processing personal data on our behalf signs a data processing agreement. Without one, not a single record changes hands.
+            text: If you process personal data on our behalf, we sign a data processing agreement. The GDPR requires it. For data from Türkiye, the Turkish data protection law KVKK applies as well.
           - title: Security
             icon: key
-            text: We review security evidence before any work begins. You report security incidents to us within 24 hours.
-          - title: Code of conduct
+            text: We check your security measures before we start working together. You report security incidents to us without undue delay.
+          - title: Real data only after approval
+            icon: shield
+            text: We process real personal data only once the legal lead has agreed. For data from Türkiye, a safeguard for the transfer must be in place first.
+          - title: No supplier names on the website
+            icon: sparkle
+            text: On this website we name no providers and no software that the product runs on. This rule has applied since 1 December 2026.
+          - title: Fair work
             icon: people
-            text: All suppliers accept our code of conduct for fair work. It covers their own staff and their subcontractors alike.
+            text: We expect fair working conditions, both at your company and at your subcontractors.
       - id: aufnahme
         layout: steps
+        demo: true
         heading: How onboarding works
         items:
-          - title: Send your proposal
-            text: Describe your service using the contact form, with references if you have them.
+          - title: Send a proposal
+            text: You describe your service through the contact form and choose the topic “Suppliers”.
           - title: Review
-            text: Procurement reviews the proposal, the evidence and the draft contracts carefully and comes back with any questions.
+            text: We review your proposal, your security measures and data protection, and get back to you if questions remain.
           - title: Contract
-            text: We sign a framework contract and, where needed, a data processing agreement.
+            text: A contract sets out how we work together. If you process data on our behalf, a data processing agreement is added.
           - title: Working together
-            text: Once a year we sit down together and review how we work with each other, candidly and in both directions.
+            text: We talk regularly about what is going well and what could be better.
         links:
           - label: Submit a proposal
             to: page:contact
@@ -92,20 +106,20 @@ translations:
         layout: band
         align: center
         image: report-mittelstand
-        heading: "Bring your service to us"
-        intro: "Do you provide services, equipment or expertise, and take data protection seriously? Then we look forward to your proposal. Procurement replies to you in person."
+        heading: "Bring us your service"
+        intro: "Do you provide services, equipment or expertise, and take data protection seriously? Then we look forward to your proposal."
         links:
           - label: "Submit a proposal"
             to: page:contact
             query: { intent: supplier }
-          - label: "Read our policies"
+          - label: "Read our rules"
             to: page:governance
   tr-TR:
     status: published
     title: "Tedarikçiler: iki yönlü güven"
-    summary: Tedarikçileri nasıl seçtiğimizi, hangi koşulların geçerli olduğunu ve ilk tekliften imzalı sözleşmeye kadar kabul sürecinin nasıl işlediğini burada bulabilirsiniz.
+    summary: "Tedarikçilerden ne bekliyoruz ve iş birliği nasıl başlar? Veri koruma, denetlenen güvenlik ve açık bir sözleşme bu sayfada anlatılır."
     body: |
-      Veri korumayı, güvenliği ve adil çalışma koşullarını ciddiye alan tedarikçilerle çalışırız. Çünkü müşterilerimizin bize duyduğu güven, sizin kapınıza kadar uzanır.
+      Veri korumayı, güvenliği ve adil çalışmayı önemseyen tedarikçilerle çalışırız. Müşterilerimiz bize güvenir. Bu güven sizin işinize kadar uzanır.
     sections:
       - id: anforderungen
         layout: cards
@@ -113,27 +127,34 @@ translations:
         items:
           - title: Veri koruma
             icon: privacy
-            text: Bizim adımıza kişisel veri işleyen her tedarikçi, bir veri işleme sözleşmesi imzalar. Bu sözleşme olmadan tek bir kayıt bile el değiştirmez.
+            text: Bizim adımıza kişisel veri işlerseniz bir veri işleme sözleşmesi imzalarız. Avrupa'daki veri koruma kuralı GDPR bunu ister. Türkiye'den gelen veriler için KVKK da geçerlidir. KVKK, Türkiye'nin kişisel verileri koruma kanunudur.
           - title: Güvenlik
             icon: key
-            text: İş birliği başlamadan önce güvenlik belgelerinizi inceleriz. Bir güvenlik olayını 24 saat içinde bize bildirmenizi bekleriz.
-          - title: Davranış kuralları
+            text: İş birliği başlamadan önce güvenlik önlemlerinizi inceleriz. Bir güvenlik olayı olursa bize hemen bildirirsiniz.
+          - title: Gerçek veri ancak onaydan sonra
+            icon: shield
+            text: Gerçek kişisel verileri ancak hukuk sorumlusu onay verdikten sonra işleriz. Türkiye'den gelen veriler için önce aktarımı koruyan bir önlem gerekir.
+          - title: Sitede sağlayıcı adı yok
+            icon: sparkle
+            text: Ürünün üzerinde çalıştığı sağlayıcıların adlarını bu sitede yazmayız. Yazılımların adlarını da yazmayız. Bu kural 1 Aralık 2026 Salı gününden beri geçerlidir.
+          - title: Adil çalışma
             icon: people
-            text: Bütün tedarikçiler, adil çalışmaya ilişkin davranış kurallarımızı kabul eder. Bu kurallar hem kendi çalışanlarınız hem de alt yüklenicileriniz için geçerlidir.
+            text: Sizin şirketinizde adil çalışma koşulları bekleriz. Alt yüklenicilerinizde de aynı koşulları bekleriz.
       - id: aufnahme
         layout: steps
+        demo: true
         heading: Kabul süreci
         items:
-          - title: Teklif
-            text: Hizmetinizi iletişim formu üzerinden anlatın. Referanslarınızı da eklerseniz seviniriz.
+          - title: Teklif gönderin
+            text: Hizmetinizi iletişim formundan anlatın. Konu olarak “Tedarikçiler” seçeneğini seçin.
           - title: İnceleme
-            text: Satın alma ekibi teklifinizi, belgelerinizi ve sözleşme taslaklarını özenle inceler. Sorusu olursa size döner.
+            text: Teklifinizi, güvenlik önlemlerinizi ve veri korumayı inceleriz. Sorumuz olursa size yazarız.
           - title: Sözleşme
-            text: Bir çerçeve sözleşme imzalarız. Gerekiyorsa buna bir veri işleme sözleşmesi de eklenir.
+            text: İş birliğini bir sözleşme düzenler. Bizim adımıza veri işlerseniz bir veri işleme sözleşmesi de eklenir.
           - title: Birlikte çalışma
-            text: Yılda bir kez masaya oturur, iş birliğimizi birlikte değerlendiririz. Bu değerlendirmede iki taraf da sözünü açıkça söyler.
+            text: Neyin iyi gittiğini düzenli olarak konuşuruz. Neyin daha iyi olabileceğini de konuşuruz.
         links:
-          - label: Teklif gönder
+          - label: Teklif gönderin
             to: page:contact
             query: { intent: supplier }
       - id: angebot
@@ -141,10 +162,10 @@ translations:
         align: center
         image: report-mittelstand
         heading: "Hizmetinizi bize anlatın"
-        intro: "Hizmet, donanım ya da uzmanlık mı sunuyorsunuz? Veri korumayı da önemsiyorsanız teklifinizi bekliyoruz. Satın alma ekibimiz size kendisi yanıt verir."
+        intro: "Hizmet, donanım ya da uzmanlık mı sunuyorsunuz? Veri korumayı da önemsiyorsanız teklifinizi bekliyoruz."
         links:
-          - label: "Teklif gönder"
+          - label: "Teklif gönderin"
             to: page:contact
             query: { intent: supplier }
-          - label: "İlkelerimizi okuyun"
+          - label: "Kurallarımızı okuyun"
             to: page:governance

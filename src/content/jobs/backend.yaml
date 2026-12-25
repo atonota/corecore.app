@@ -55,18 +55,18 @@ translations:
     status: "published"
     slug: "kidemli-python-backend-gelistirici"
     title: "Kıdemli Python Backend Geliştirici"
-    summary: "Her şirket sitesinin dayandığı temeli kurarsınız. Bunun için bir uygulama çatısı ve ERP sistemi üzerinde uygulamalar ve API'ler geliştirirsiniz."
+    summary: "Her şirket sitesinin dayandığı temeli kurarsınız. Python ile bir uygulama çatısı ve ERP sistemi üzerinde çalışırsınız."
     location: "İstanbul ya da uzaktan"
     team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
-      - Python tabanlı bir uygulama çatısı ve ERP sistemi üzerinde uygulamalar ve API'ler geliştirirsiniz.
-      - Önce testi, ardından o testi geçiren kodu yazarsınız.
-      - Kararlarınızı, yazılımcı olmayanların da rahatça izleyebileceği bir açıklıkla anlatırsınız.
+      - Python ile uygulamalar ve API'ler geliştirirsiniz. Bu iş bir uygulama çatısı ve bir ERP sistemi üzerinde yürür.
+      - Önce testi yazarsınız. Sonra testi geçiren kodu yazarsınız.
+      - Kararlarınızı yazılımcı olmayanların da anlayacağı biçimde anlatırsınız.
 
       ### Aradığımız nitelikler
-      - Python ve ilişkisel veri tabanlarıyla birkaç yıllık deneyim
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+      - Python ve ilişkisel veritabanlarıyla birkaç yıllık deneyim
+      - İyi düzeyde Almanca ya da İngilizce. Türkçe bilmek artıdır.
     sections:
       - id: "bewerbung"
         layout: "form"

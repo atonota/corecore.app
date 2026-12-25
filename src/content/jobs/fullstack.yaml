@@ -10,8 +10,8 @@ translations:
   de-DE:
     status: "published"
     slug: "mid-level-full-stack-entwickler"
-    title: "Mid-Level Full-Stack-Entwickler (Python, React) (m/w/d)"
-    summary: "Sie bauen Funktionen vom Datenmodell bis zur Schaltfläche, in Python auf dem Server und in React im Panel, mit Tests auf beiden Seiten."
+    title: "Mid-Level Full-Stack-Entwickler (Python, TypeScript) (m/w/d)"
+    summary: "Sie bauen Funktionen vom Datenmodell bis zur Schaltfläche, in Python auf dem Server und in TypeScript im Panel, mit Tests auf beiden Seiten."
     location: "Istanbul oder remote"
     team: "Entwicklung"
     body: |
@@ -21,7 +21,7 @@ translations:
       - Sie arbeiten eng mit Produktdesign und Kundenerfolg zusammen und zeigen früh, was entsteht.
 
       ### Was Sie mitbringen
-      - Zwei bis vier Jahre Erfahrung mit Python sowie mit React und TypeScript
+      - Zwei bis vier Jahre Erfahrung mit Python und TypeScript
       - Erfahrung mit Python-Anwendungs-Frameworks für ERP-Systeme ist ein starkes Plus, aber keine Voraussetzung
       - Gutes Deutsch oder Englisch, Türkischkenntnisse sind willkommen
     sections:
@@ -33,8 +33,8 @@ translations:
   en-GB:
     status: "published"
     slug: "mid-level-full-stack-developer"
-    title: "Mid-level Full-stack Developer (Python, React)"
-    summary: "You build features from the data model to the button: Python on the server, React in the panel, with tests on both sides of the wire."
+    title: "Mid-level Full-stack Developer (Python, TypeScript)"
+    summary: "You build features from the data model to the button: Python on the server, TypeScript in the panel, with tests on both sides of the wire."
     location: "İstanbul or remote"
     team: "Engineering"
     body: |
@@ -44,9 +44,9 @@ translations:
       - You work closely with product design and customer success and show your work early, while it is still taking shape.
 
       ### What you bring
-      - Two to four years' experience with Python, React and TypeScript
+      - Two to four years' experience with Python and TypeScript
       - Experience with Python application frameworks for ERP systems is a strong plus, though not a requirement
-      - Good German or English; Turkish is an advantage
+      - Good German or English, with Turkish an advantage
     sections:
       - id: "bewerbung"
         layout: "form"
@@ -56,20 +56,20 @@ translations:
   tr-TR:
     status: "published"
     slug: "mid-level-full-stack-gelistirici"
-    title: "Mid-Level Full-stack Geliştirici (Python, React)"
-    summary: "Veri modelinden ekrandaki düğmeye kadar özellikleri baştan sona kurarsınız: sunucuda Python, panelde React, iki tarafta da testlerle."
+    title: "Mid-Level Full-stack Geliştirici (Python, TypeScript)"
+    summary: "Bir özelliği veri modelinden ekrandaki düğmeye kadar kurarsınız. Sunucuda Python, panelde TypeScript kullanırsınız. İki tarafa da test yazarsınız."
     location: "İstanbul ya da uzaktan"
     team: "Yazılım geliştirme"
     body: |
       ### Görevleriniz
-      - Bir özelliğin veri modelini, API'sini ve paneldeki ekranını tek elden geliştirirsiniz.
-      - Önce testi, sonra o testi geçen kodu yazarsınız.
-      - Ürün tasarımı ve müşteri başarısı ekipleriyle yakın çalışır, ortaya çıkanı erkenden gösterirsiniz.
+      - Bir özelliğin veri modelini, API'sini ve ekranını siz geliştirirsiniz.
+      - Önce testi yazarsınız. Sonra testi geçen kodu yazarsınız.
+      - Ürün tasarımı ve müşteri başarısı ekipleriyle yakın çalışırsınız. İşinizi erkenden gösterirsiniz.
 
       ### Aradığımız nitelikler
-      - Python, React ve TypeScript ile iki ila dört yıllık deneyim
-      - Python tabanlı ERP uygulama çatılarıyla deneyim güçlü bir artıdır ama şart değildir
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+      - Python ve TypeScript ile iki ila dört yıllık deneyim
+      - Python ile yazılmış ERP uygulama çatılarında deneyim. Bu deneyim artıdır ama şart değildir.
+      - İyi düzeyde Almanca ya da İngilizce. Türkçe bilmek artıdır.
     sections:
       - id: "bewerbung"
         layout: "form"

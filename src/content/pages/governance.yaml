@@ -7,12 +7,30 @@ translations:
   de-DE:
     status: published
     title: Unternehmensführung
-    summary: Wer bei der Musterfirma GmbH entscheidet, wer kontrolliert und welche Regeln für alle gelten, vom Beirat bis zum neuesten Teammitglied.
+    summary: "Wer bei {{PRODUCT_NAME}} entscheidet, wer freigibt und welche Regeln gelten: Rollen, schriftliche Entscheidungen und der Umgang mit Sicherheitslücken."
     body: |
-      Vertrauen entsteht dort, wo Zuständigkeiten klar sind und Regeln offenliegen. Hier sehen Sie, wer entscheidet, wer kontrolliert und welche Richtlinien gelten.
+      Vertrauen entsteht dort, wo Zuständigkeiten klar sind und Regeln offenliegen. Die Projektunterlagen nennen Rollen und Regeln. Beides finden Sie auf dieser Seite.
     sections:
+      - id: rollen
+        layout: cards
+        heading: Rollen und Entscheidungsrechte
+        intro: Die Projektunterlagen nennen Rollen, keine Personen. So verteilen sich die Entscheidungen.
+        items:
+          - title: Produktverantwortlicher
+            icon: target
+            text: Entscheidet über Ziele und Plan. Gibt jede Veröffentlichung schriftlich frei.
+          - title: DevOps-Leitung
+            icon: server
+            text: Installiert die Umgebungen und spielt Versionen ein. Verwaltet Geheimnisse, Sicherungen und DNS-Prüfungen.
+          - title: Entwicklungsteam
+            icon: laptop
+            text: Schreibt den Code mit Tests. Bewertet, ob eine gemeldete Sicherheitslücke das Produkt betrifft, und belegt diese Bewertung.
+          - title: Rechtsverantwortliche Person
+            icon: privacy
+            text: Muss zustimmen, bevor echte personenbezogene Daten verarbeitet werden.
       - id: gremien
         layout: team
+        demo: true
         heading: Geschäftsführung und Beirat
         items:
           - title: Lena Brandt
@@ -34,29 +52,42 @@ translations:
         demo: true
         heading: Der Sitz von {{INVESTOR_NAME}} im Beirat
         intro: |
-          Mit der Beteiligung von {{INVESTOR_NAME}} ist der Beirat gewachsen, nicht aber sein Auftrag. Selin Arıkan, Managing Partner der Holding, berät dort gemeinsam mit zwei unabhängigen Mitgliedern. Den Vorsitz führt weiterhin Dr. Jonas Feld.
+          Mit der Beteiligung von {{INVESTOR_NAME}} ist der Beirat gewachsen, nicht aber sein Auftrag. Selin Arıkan, Managing Partner der Holding, berät dort gemeinsam mit zwei unabhängigen Mitgliedern. Den Vorsitz führt Dr. Jonas Feld.
 
           - **Berichte:** Monatlich erhält der Beirat einen kurzen Kennzahlenbericht, vierteljährlich einen ausführlichen Bericht zu Produkt, Finanzen und Risiken.
           - **Informationsrechte:** Die Holding erhält Einsicht in Jahresabschluss, Budget, Planung und alle Prüfberichte zur Sicherheit.
-          - **Grenzen:** Lizenz, Roadmap und technische Entscheidungen bleiben bei uns. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
+          - **Grenzen:** Lizenz, Plan und technische Entscheidungen bleiben beim Projekt. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
 
-          Die ganze Geschichte der Beteiligung erzählt die Seite [Investor Relations](page:investors).
+          Mehr über {{INVESTOR_NAME}} lesen Sie auf der Seite [Investor Relations](page:investors).
         links:
           - label: Zu Investor Relations
             to: page:investors
       - id: richtlinien
         layout: cards
-        heading: Richtlinien, die für alle gelten
+        heading: Regeln, die für alle gelten
+        intro: Diese Regeln stehen in den Projektunterlagen im Produkt-Repository.
         items:
-          - title: Verhaltenskodex
-            icon: people
-            text: Fair, respektvoll und gesetzestreu. Der Kodex beschreibt, wie wir miteinander, mit Kunden und mit Lieferanten umgehen, und er gilt ausnahmslos, auch für die Geschäftsführung.
-          - title: Antikorruption
-            icon: key
-            text: Geschenke über 50 € nehmen wir nicht an. Wer einen Interessenkonflikt sieht, legt ihn offen, bevor er entscheidet.
+          - title: Entscheidungen schriftlich
+            icon: log
+            text: Jede Architekturentscheidung hat eine nummerierte Notiz mit Begründung. Am 25. Dezember 2026 waren es 31 Notizen.
+          - title: Keine Veröffentlichung ohne Freigabe
+            icon: check
+            text: Nur der Produktverantwortliche gibt eine Veröffentlichung frei, und zwar schriftlich. Die DevOps-Leitung spielt sie danach ein.
+          - title: Umgang mit Sicherheitslücken
+            icon: shield
+            text: Jede hohe oder kritische Lücke braucht eine dokumentierte Entscheidung. Fristen für Korrekturen sind noch nicht freigegeben, deshalb versprechen wir keine.
+            link:
+              label: Sicherheitslücke privat melden
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: Unabhängig von der Marke
+            icon: sparkle
+            text: Der Produktcode enthält keine Markennamen. Antworten, Cookies und Fehlerseiten verraten nicht, welche Software darunter läuft.
+          - title: Verlässliche Schnittstellen
+            icon: link
+            text: Eine inkompatible Änderung an der API braucht eine neue Hauptversion. Heute ist jeder Endpunkt als experimentell markiert.
           - title: Hinweisgeberschutz
             icon: privacy
-            text: Wer einen Missstand bemerkt, kann ihn vertraulich und auf Wunsch anonym melden. Niemand erleidet Nachteile, weil er in gutem Glauben einen Hinweis gibt.
+            text: Wer einen Missstand bemerkt, soll ihn vertraulich und auf Wunsch anonym melden können. Die Meldestelle ist noch nicht eingerichtet.
             link:
               label: Zum Hinweisgebersystem
               to: page:speak_up
@@ -65,7 +96,7 @@ translations:
         align: end
         image: investors-hero
         heading: "Fragen zu Führung und Kontrolle?"
-        intro: "Sie prüfen uns als Kunde, Partner oder Investor? Ihre Fragen zu Gremien, Berichten und Richtlinien beantworten wir gern persönlich."
+        intro: "Sie prüfen uns als Kunde, Partner oder Investor? Ihre Fragen zu Rollen, Freigaben und Regeln beantworten wir gern persönlich."
         links:
           - label: "Kontakt aufnehmen"
             to: page:contact
@@ -75,12 +106,30 @@ translations:
   en-GB:
     status: published
     title: Corporate governance
-    summary: Who makes the decisions at Musterfirma GmbH, who holds them to account and which rules apply to everyone, from the advisory board to the newest team member.
+    summary: "Who decides on {{PRODUCT_NAME}}, who approves releases and which rules apply: roles, decisions in writing and how security flaws are handled."
     body: |
-      Trust grows where responsibilities are clear and the rules are out in the open. Here you can see who decides, who oversees and which policies apply.
+      Trust grows where responsibilities are clear and rules are open. The project records name roles and rules. You find both on this page.
     sections:
+      - id: rollen
+        layout: cards
+        heading: Roles and decision rights
+        intro: The project records name roles, not people. This is how decisions are shared.
+        items:
+          - title: Product owner
+            icon: target
+            text: Decides on the goals and the plan. Approves every release in writing.
+          - title: DevOps lead
+            icon: server
+            text: Installs the environments and deploys versions. Manages secrets, backups and DNS checks.
+          - title: Development team
+            icon: laptop
+            text: Writes the code with tests. Assesses whether a reported security flaw affects the product and records the evidence.
+          - title: Legal lead
+            icon: privacy
+            text: Must agree before real personal data is processed.
       - id: gremien
         layout: team
+        demo: true
         heading: Management and advisory board
         items:
           - title: Lena Brandt
@@ -102,53 +151,84 @@ translations:
         demo: true
         heading: The {{INVESTOR_NAME}} seat on the advisory board
         intro: |
-          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding company, advises alongside two independent members. Dr Jonas Feld remains chair.
+          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding company, advises alongside two independent members. Dr Jonas Feld is chair.
 
           - **Reports:** each month the board receives a short set of key figures, and each quarter a full report on product, finances and risks.
           - **Information rights:** the holding company sees the annual accounts, budget, plans and every security audit report.
-          - **Limits:** licence, roadmap and technical decisions stay with the team. Only a few questions named in the contract need the board's consent.
+          - **Limits:** licence, plan and technical decisions stay with the project. Only a few questions named in the contract need the board's consent.
 
-          The full story of the investment is told on the [investor relations](page:investors) page.
+          Read more about {{INVESTOR_NAME}} on the [investor relations](page:investors) page.
         links:
           - label: Go to investor relations
             to: page:investors
       - id: richtlinien
         layout: cards
-        heading: Policies that apply to everyone
+        heading: Rules that apply to everyone
+        intro: These rules are written down in the project records in the product repository.
         items:
-          - title: Code of conduct
-            icon: people
-            text: Fair, respectful and lawful. The code sets out how we treat one another, our customers and our suppliers, and it applies without exception, management included.
-          - title: Anti-corruption
-            icon: key
-            text: We accept no gifts worth more than €50. Anyone who sees a conflict of interest declares it before making a decision.
+          - title: Decisions in writing
+            icon: log
+            text: Every architecture decision has a numbered record with its reasons. On 25 December 2026 there were 31 records.
+          - title: No release without approval
+            icon: check
+            text: Only the product owner approves a release, and does so in writing. The DevOps lead then deploys it.
+          - title: Handling security flaws
+            icon: shield
+            text: Every high or critical flaw needs a documented decision. Deadlines for fixes have not been approved yet, so we do not promise any.
+            link:
+              label: Report a security flaw in private
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: Independent of the brand
+            icon: sparkle
+            text: The product code holds no brand names. Responses, cookies and error pages do not reveal which software runs underneath.
+          - title: Reliable interfaces
+            icon: link
+            text: A breaking change to the API needs a new major version. Today every endpoint is marked as experimental.
           - title: Whistleblower protection
             icon: privacy
-            text: Anyone who notices wrongdoing can report it in confidence and, if they wish, anonymously. Nobody is penalised for raising a concern in good faith.
+            text: Anyone who notices wrongdoing should be able to report it in confidence and, if they wish, anonymously. The reporting office is not set up yet.
             link:
-              label: Go to the speak-up page
+              label: Go to the speak-up channel
               to: page:speak_up
       - id: fragen
         layout: band
         align: end
         image: investors-hero
-        heading: "Questions about how we are run?"
-        intro: "Are you assessing us as a customer, partner or investor? We are glad to answer your questions about our boards, reports and policies in person."
+        heading: "Questions about leadership and oversight?"
+        intro: "Are you assessing us as a customer, partner or investor? We are glad to answer your questions about roles, approvals and rules in person."
         links:
           - label: "Get in touch"
             to: page:contact
             query: { intent: general }
-          - label: "Visit investor relations"
+          - label: "Go to investor relations"
             to: page:investors
   tr-TR:
     status: published
     title: Kurumsal yönetim
-    summary: Musterfirma GmbH bünyesinde kim karar veriyor, kim denetliyor ve danışma kurulundan ekibe en son katılan arkadaşımıza kadar herkes hangi kurallara uyuyor?
+    summary: "{{PRODUCT_NAME}} projesinde kim karar verir ve kim onaylar? Bu sayfa rolleri, yazılı kararları ve güvenlik açıklarının nasıl ele alındığını anlatır."
     body: |
-      Güven, sorumlulukların net, kuralların da herkesin gözü önünde olduğu yerde filizlenir. Bu sayfada kimin karar verdiğini, kimin denetlediğini ve hangi ilkelerin geçerli olduğunu görebilirsiniz.
+      Güven, görevlerin açık olduğu yerde doğar. Kuralların herkese açık olması da güveni büyütür. Proje belgeleri rolleri ve kuralları anlatır. İkisini de bu sayfada bulabilirsiniz.
     sections:
+      - id: rollen
+        layout: cards
+        heading: Roller ve karar hakları
+        intro: Proje belgeleri kişileri değil, rolleri anlatır. Kararlar bu rollere şöyle dağılır.
+        items:
+          - title: Ürün sahibi
+            icon: target
+            text: Hedeflere ve plana karar verir. Her yayını yazılı olarak onaylar.
+          - title: DevOps sorumlusu
+            icon: server
+            text: DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Ortamları kurar ve sürümleri yükler. Gizli anahtarları, yedekleri ve DNS denetimlerini yönetir.
+          - title: Yazılım ekibi
+            icon: laptop
+            text: Kodu testleriyle birlikte yazar. Ekip, bildirilen bir güvenlik açığının ürünü etkileyip etkilemediğini değerlendirir. Ekip bu değerlendirmeyi kanıtıyla birlikte yazar.
+          - title: Hukuk sorumlusu
+            icon: privacy
+            text: Gerçek kişisel veriler işlenmeden önce hukuk sorumlusu onay vermelidir.
       - id: gremien
         layout: team
+        demo: true
         heading: Yönetim ve danışma kurulu
         items:
           - title: Lena Brandt
@@ -164,35 +244,48 @@ translations:
             image: portrait-demir
             role: Veri koruma sorumlusu
           - title: Selin Arıkan
-            role: "Danışma kurulu üyesi, {{INVESTOR_NAME}} tarafından atandı"
+            role: "Danışma kurulu üyesi, {{INVESTOR_NAME}} atadı"
       - id: investor
         layout: prose
         demo: true
         heading: "{{INVESTOR_NAME}} holdinginin danışma kurulundaki koltuğu"
         intro: |
-          {{INVESTOR_NAME}} yatırımıyla danışma kurulu büyüdü, ama görevi değişmedi. Holdingin yönetici ortağı Selin Arıkan, kurulda iki bağımsız üyeyle birlikte görüş bildiriyor. Kurulun başkanı yine Dr. Jonas Feld.
+          Holding yatırım yaptıktan sonra danışma kurulu büyüdü. Kurulun görevi ise değişmedi. Holdingin yönetici ortağı Selin Arıkan kurulda görüş bildirir. Kurulda iki bağımsız üye daha vardır. Kurulun başkanı Dr. Jonas Feld'dir.
 
-          - **Raporlar:** Kurul her ay kısa bir temel göstergeler raporu alır. Her çeyrekte ürün, finans ve riskler üzerine ayrıntılı bir rapor sunulur.
-          - **Bilgi alma hakları:** Holding yıllık mali tabloları, bütçeyi, planlamayı ve güvenlikle ilgili bütün denetim raporlarını görür.
-          - **Sınırlar:** Lisans, yol haritası ve teknik kararlar ekipte kalır. Kurulun onayı yalnız sözleşmede adı geçen az sayıda konu için gerekir.
+          - Kurul her ay kısa bir rapor alır. Her çeyrekte ürün, para ve riskler için ayrıntılı bir rapor gelir.
+          - Holding yıllık mali tabloları, bütçeyi ve planı görür. Holding güvenlik denetim raporlarını da görür.
+          - Lisans, plan ve teknik kararlar projede kalır. Kurulun onayı yalnız sözleşmedeki birkaç konu için gerekir.
 
-          Yatırımın bütün hikâyesini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
+          Holding hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors
       - id: richtlinien
         layout: cards
-        heading: Herkes için geçerli ilkeler
+        heading: Herkes için geçerli kurallar
+        intro: Bu kurallar ürünün kod deposundaki proje belgelerinde yazılıdır. Kod deposu, kodun saklandığı ve izlendiği yerdir.
         items:
-          - title: Davranış kuralları
-            icon: people
-            text: Adil, saygılı ve yasalara bağlı. Davranış kuralları birbirimize, müşterilerimize ve tedarikçilerimize nasıl davrandığımızı anlatır. Kurallar istisna tanımaz, yönetim de onlara uyar.
-          - title: Yolsuzlukla mücadele
-            icon: key
-            text: Değeri 50 avronun üzerindeki hediyeleri kabul etmiyoruz. Bir çıkar çatışması gören herkes, karar vermeden önce bunu açıkça bildirir.
-          - title: Bildirimde bulunanların korunması
+          - title: Yazılı kararlar
+            icon: log
+            text: Her mimari kararın numaralı bir notu vardır. Notta kararın gerekçesi yazılıdır. 25 Aralık 2026 Cuma günü 31 not vardı.
+          - title: Onaysız yayın yok
+            icon: check
+            text: Bir yayını yalnız ürün sahibi onaylar. Ürün sahibi bu onayı yazılı verir. DevOps sorumlusu yayını bundan sonra yükler.
+          - title: Güvenlik açıklarının ele alınması
+            icon: shield
+            text: Yüksek ya da kritik her açık için yazılı bir karar gerekir. Düzeltme süreleri henüz onaylanmadı. Bu yüzden bir süre sözü vermiyoruz.
+            link:
+              label: Güvenlik açığını gizlice bildirin
+              href: "{{SECURITY_REPORT_URL}}"
+          - title: Markadan bağımsız kod
+            icon: sparkle
+            text: Ürün kodunda marka adı yoktur. Sunucu yanıtları ve hata sayfaları alttaki yazılımı göstermez.
+          - title: Güvenilir bağlantı noktaları
+            icon: link
+            text: API, programların birbiriyle konuştuğu kapıdır. API'de uyumu bozan bir değişiklik yeni bir ana sürüm ister. Bugün her bağlantı noktası deneme durumundadır.
+          - title: Bildirimde bulunanı koruma
             icon: privacy
-            text: Bir usulsüzlük fark eden herkes, bunu gizlilik içinde ve isterse adını vermeden bildirebilir. İyi niyetle bildirimde bulunan hiç kimse bu yüzden zarar görmez.
+            text: Bir kişi kötü bir durum görürse bunu gizlice bildirebilmeli. Kişi isterse adını vermeden de bildirebilmeli. Bildirim birimi henüz kurulmadı.
             link:
               label: Etik bildirim sayfasına git
               to: page:speak_up
@@ -200,11 +293,11 @@ translations:
         layout: band
         align: end
         image: investors-hero
-        heading: "Yönetimimizle ilgili sorunuz mu var?"
-        intro: "Bizi müşteri, iş ortağı ya da yatırımcı olarak mı değerlendiriyorsunuz? Kurullarımız, raporlarımız ve ilkelerimizle ilgili sorularınızı seve seve yanıtlarız."
+        heading: "Yönetim ve denetimle ilgili sorularınız mı var?"
+        intro: "Bizi müşteri, iş ortağı ya da yatırımcı olarak inceliyor olabilirsiniz. Rollerle, onaylarla ve kurallarla ilgili sorularınızı yüz yüze yanıtlarız."
         links:
-          - label: "Bize yazın"
+          - label: "İletişime geçin"
             to: page:contact
             query: { intent: general }
-          - label: "Yatırımcı ilişkilerine git"
+          - label: "Yatırımcı ilişkileri sayfasına git"
             to: page:investors
