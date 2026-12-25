@@ -31,7 +31,7 @@ translations:
       - id: branchen
         layout: iconlist
         heading: Branchen, für die wir bauen
-        intro: "Für keine Branche gibt es heute ein eigenes Fachmodul. Jede Branche nutzt dieselbe Grundlage: eine eigene Datenbank je Unternehmen, Rechte bis auf das einzelne Feld und eine Änderungshistorie, die niemand umschreiben kann."
+        intro: "Für keine Branche gibt es heute ein eigenes Fachmodul. Jede Branche nutzt dieselbe Grundlage: eine eigene Datenbank je Unternehmen, Rechte bis auf das einzelne Feld und einen Verlauf der Änderungen, den niemand umschreiben kann."
         items:
           - icon: transfer
             title: Logistik
@@ -44,7 +44,7 @@ translations:
             text: "Filialen und Onlineverkauf. CRM und Webshop sind geplant. Was heute schon trägt, zeigt die Lösung [Handel](solution:handel)."
           - icon: people
             title: Dienstleistung und Beratung
-            text: "Teams, die Entscheidungen belegen müssen. Die Änderungshistorie nimmt nur neue Einträge auf. Niemand kann einen Eintrag später ändern."
+            text: "Teams, die Entscheidungen belegen müssen. Der Verlauf der Änderungen nimmt nur neue Einträge auf. Niemand kann einen Eintrag später ändern."
           - icon: laptop
             title: Technologie
             text: "Softwarehäuser bauen eigene Module mit dem Python-SDK auf dem Server. Der Kern ist Open Source unter der MIT-Lizenz. Mehr dazu unter [Offene Schnittstellen](feature:api-sdk)."

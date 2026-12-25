@@ -26,7 +26,7 @@ translations:
             title: Zuerst der Test
             text: Jeder Sicherheitsbefund wird zuerst zu einem Test, der scheitert. Erst danach entsteht der Code, der ihn bestehen lässt.
           - icon: log
-            title: Entscheidungen schriftlich
+            title: Wir entscheiden schriftlich
             text: Jede Architekturentscheidung steht in einer nummerierten Notiz mit Begründung. Am 25. Dezember 2026 waren es 31.
           - icon: people
             title: Barrierefreiheit als Regel
@@ -61,7 +61,7 @@ translations:
             title: Missbrauch zuerst bedenken
             text: "Vor der Arbeit beantwortet das Team drei Fragen: Wer darf das tun, wem gehören die Daten, und was sieht jemand ohne Anmeldung?"
           - icon: check
-            title: Automatische Prüfungen
+            title: Tests vor jeder Änderung
             text: Bei jedem Pull Request laufen automatische Prüfungen, darunter Tests und eine Sicherheitsprüfung.
           - icon: laptop
             title: Eine Codebasis mit vielen Tests

@@ -152,11 +152,11 @@ translations:
             icon: key
             status: ready
             text: Passwörter brauchen mindestens 12 Zeichen. Wiederholte Fehlversuche werden gebremst. Bei sensiblen Aktionen fragt das System erneut nach Ihrer Anmeldung.
-          - title: Betrieb bei einem europäischen Cloud-Anbieter
+          - title: Hosting bei einem Cloud-Anbieter aus Europa
             icon: server
             status: planned
             text: Der Betrieb ist bei einem europäischen Cloud-Anbieter geplant. Die Umgebungen sind noch nicht installiert.
-          - title: Prüfverlauf, den niemand ändern kann
+          - title: Ein Verlauf, den niemand ändern kann
             icon: log
             status: ready
             text: Kein Eintrag lässt sich bearbeiten, umbenennen, stornieren oder löschen. Auch jeder KI-Aufruf, jede Freigabe und jede Ablehnung wird protokolliert.
