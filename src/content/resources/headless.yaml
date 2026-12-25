@@ -12,50 +12,62 @@ translations:
     status: "published"
     slug: "was-headless-bedeutet"
     title: "„Headless“ erklärt: warum Panel und Server getrennt arbeiten"
-    summary: "Bei {{PRODUCT_NAME}} sind Oberfläche und Server zwei getrennte Programme, die nur über eine Schnittstelle miteinander sprechen. Was das bedeutet, was Sie davon haben und welche Regel dabei unverrückbar bleibt."
+    summary: "Bei {{PRODUCT_NAME}} sind Oberfläche und Server zwei getrennte Programme, die nur über eine Schnittstelle sprechen. Was Sie davon haben und welche Regel bleibt."
     body: |
-      Denken Sie an ein Restaurant: Die Gäste sitzen im Gastraum, gekocht wird in der Küche, und jede Bestellung geht über die Durchreiche. Bei {{PRODUCT_NAME}} ist das Panel der Gastraum, eine eigenständige Webanwendung. Der Server ist die Küche. Die Durchreiche heißt API: Nur über diese Schnittstelle sprechen die beiden miteinander.
+      Denken Sie an ein Restaurant: Die Gäste sitzen im Gastraum, gekocht wird in der Küche, und jede Bestellung geht über die Durchreiche. Bei {{PRODUCT_NAME}} ist das Panel der Gastraum. Es entsteht als eigene Webanwendung in einem eigenen Repository. Der Server ist die Küche. Die Durchreiche heißt API: Nur über diese Schnittstelle sprechen die beiden miteinander.
 
-      ### Was Sie davon haben
-      - Das Panel kann sich schneller weiterentwickeln als der Server.
+      ## Was Sie davon haben
+      - Das Panel kann sich unabhängig vom Server weiterentwickeln.
       - Dieselbe API steht auch Ihren eigenen Programmen offen.
-      - Listen und Formulare entstehen aus den Belegdefinitionen. Kommt ein Feld hinzu, erscheint es deshalb im Panel, ohne dass jemand eine Maske umbaut.
+      - Listen und Formulare entstehen aus den Definitionen der Datensätze. Kommt ein Feld hinzu, muss deshalb niemand eine Maske von Hand umbauen.
 
-      ### Was sich nie ändert
-      Jede Berechtigung prüft der Server. Ein ausgeblendeter Knopf im Panel ist ein Vorhang, kein Schloss: Die Prüfung auf dem Server ersetzt er nie.
+      ## Die Schnittstellen sind beschrieben
+      Jede Schnittstelle ist in einem offenen Vertrag im Format OpenAPI 3.1 beschrieben. Gezählt am 25. Dezember 2026: 27 Vertragsdateien mit 241 Operationen. Heute gilt jede Schnittstelle als experimentell. Stabile, eingefrorene Schnittstellen gibt es noch nicht. Eine Änderung, die bestehende Programme bricht, braucht eine neue Hauptversion. Mehr dazu unter [Offene Schnittstellen für Ihre Systeme](feature:api-sdk).
 
-      {{PRODUCT_NAME}} ist noch nicht verfügbar. Dieser Leitfaden beschreibt, wie das Panel gebaut wird.
+      ## Was sich nie ändert
+      Jede Berechtigung prüft der Server. Ein ausgeblendeter Knopf im Panel ist ein Vorhang, kein Schloss: Die Prüfung auf dem Server ersetzt er nie. Mehr dazu unter [Sichere Anmeldung, klare Rechte](feature:identity-access).
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Details finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
   en-GB:
     status: "published"
     slug: "what-headless-means"
     title: "“Headless” explained: why the panel and the server live apart"
-    summary: "In {{PRODUCT_NAME}}, the screens you work in and the server behind them are two separate programs, linked only by an API. What that means, what you gain and which rule never bends."
+    summary: "In {{PRODUCT_NAME}}, the screens and the server are two separate programs, linked only by an API. What you gain from that and which rule never bends."
     body: |
-      Think of a restaurant. Guests sit in the dining room, the cooking happens in the kitchen, and every order travels through the hatch. In {{PRODUCT_NAME}}, the panel is the dining room: a web application in its own right. The server is the kitchen. The hatch is called the API, and it is the only way the two talk to each other.
+      Think of a restaurant. Guests sit in the dining room, the cooking happens in the kitchen, and every order travels through the hatch. In {{PRODUCT_NAME}}, the panel is the dining room. It is built as a web application of its own, in its own repository. The server is the kitchen. The hatch is called the API, and it is the only way the two talk to each other.
 
-      ### What you gain
-      - The panel can evolve faster than the server.
+      ## What you gain
+      - The panel can evolve independently of the server.
       - The same API is open to your own programs as well.
-      - Lists and forms are built from document definitions. So when a field is added, it appears in the panel without anyone rebuilding a screen.
+      - Lists and forms are built from the record definitions. So when a field is added, nobody has to rebuild a screen by hand.
 
-      ### What never changes
-      The server checks every permission. A hidden button in the panel is a curtain, not a lock: it never replaces the check on the server.
+      ## The interfaces are described
+      Every interface is described in an open contract in the OpenAPI 3.1 format. Counted on 25 December 2026: 27 contract files with 241 operations. Today every interface counts as experimental. There are no stable, frozen interfaces yet. A change that breaks existing programs needs a new major version. Read more under [Open interfaces for your systems](feature:api-sdk).
 
-      {{PRODUCT_NAME}} is not available yet. This guide describes how the panel is being built.
+      ## What never changes
+      The server checks every permission. A hidden button in the panel is a curtain, not a lock: it never replaces the check on the server. Read more under [Safe sign-in, clear rights](feature:identity-access).
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical detail is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
   tr-TR:
     status: "published"
     slug: "sunucudan-ayri-panel"
     title: "“Headless” nedir? Panel ile sunucu neden ayrı çalışır?"
-    summary: "{{PRODUCT_NAME}} platformunda, üzerinde çalıştığınız ekranlar ile arkadaki sunucu iki ayrı programdır. İkisini yalnız bir API birbirine bağlar. Bunun ne anlama geldiğini, size ne kazandırdığını ve hiç esnemeyen kuralı anlatıyoruz."
+    summary: "{{PRODUCT_NAME}} platformunda ekranlar ile sunucu iki ayrı programdır. İkisini yalnız bir API bağlar. Bunun size ne kazandırdığını anlatıyoruz."
     body: |
-      Bir lokanta düşünün. Konuklar salonda oturur, yemek mutfakta pişer, her sipariş de servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur, kendi başına bir web uygulamasıdır. Sunucu mutfaktır. Servis penceresinin adı API'dir ve ikisi yalnız bu pencereden konuşur. İngilizcede bu yapıya “headless” denir.
+      Bir lokanta düşünün. Konuklar salonda oturur. Yemek mutfakta pişer. Her sipariş servis penceresinden geçer. {{PRODUCT_NAME}} platformunda panel salondur. Panel kendi kod deposunda ayrı bir web uygulaması olarak yazılır. Sunucu mutfaktır. Servis penceresinin adı API'dir. API, programların birbiriyle konuştuğu kapıdır. Panel ve sunucu yalnız bu kapıdan konuşur. İngilizcede bu yapıya “headless” denir.
 
-      ### Bana ne kazandırır?
-      - Panel, sunucudan daha hızlı gelişebilir.
+      ## Size ne kazandırır?
+      - Panel, sunucudan bağımsız olarak gelişebilir.
       - Aynı API sizin programlarınıza da açıktır.
-      - Listeler ve formlar belge tanımlarından üretilir. Bu yüzden yeni bir alan, ekran yeniden kurulmadan panelde belirir.
+      - Listeler ve formlar kayıt tanımlarından üretilir. Bu yüzden yeni bir alan eklenince kimse ekranı elle yeniden kurmaz.
 
-      ### Hiç değişmeyen kural
-      Her yetkiyi sunucu denetler. Paneldeki gizli bir düğme bir perdedir, kilit değildir. Sunucudaki denetimin yerini hiçbir zaman tutmaz.
+      ## Bağlantılar yazılı olarak anlatılır
+      Her bağlantı noktası açık bir sözleşmede anlatılır. Sözleşmeler OpenAPI 3.1 biçimindedir. OpenAPI, bağlantıları anlatmak için kullanılan ortak bir biçimdir. 25 Aralık 2026 Cuma günü 27 sözleşme dosyası saydık. Bu dosyalarda 241 işlem var. Bugün her bağlantı noktası deneme aşamasındadır. Henüz kesinleşmiş bir bağlantı noktası yok. Eski programları bozan bir değişiklik yeni bir ana sürüm ister. Ayrıntılar [sistemleriniz için açık bağlantılar](feature:api-sdk) sayfasındadır.
 
-      {{PRODUCT_NAME}} platformu henüz kullanıma açık değil. Bu rehber, yapımı süren panelin nasıl kurulduğunu anlatıyor.
+      ## Hiç değişmeyen kural
+      Her yetkiyi sunucu denetler. Paneldeki gizli bir düğme bir perdedir, kilit değildir. Sunucudaki denetimin yerini hiçbir zaman tutmaz. Ayrıntılar [güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.

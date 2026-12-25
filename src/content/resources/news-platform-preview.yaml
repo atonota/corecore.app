@@ -4,30 +4,89 @@ owner: "marketing"
 image: "news-preview"
 order: 1
 kind: "news"
-demo: true
-date: "2026-11-26"
+date: "2026-12-25"
 product_ids:
   - "platform"
 solution_ids: []
 translations:
   de-DE:
     status: "published"
-    slug: "vorschau-auf-das-panel"
-    title: "Erste Vorschau: Zwölf Pilotunternehmen testen das Panel"
-    summary: "In einer geschlossenen Vorschau haben zwölf Pilotunternehmen das Panel zum ersten Mal in die Hand genommen: Listen, Formulare und die Freigabe von KI-Vorschlägen. Ihre Rückmeldungen fließen direkt in die nächsten Versionen."
+    slug: "code-aller-fuenf-stufen-im-hauptzweig"
+    former_slugs:
+      - "vorschau-auf-das-panel"
+    title: "Der Code aller fünf Ausbaustufen ist im Hauptzweig"
+    summary: "Am 25. Dezember 2026 wurden die letzten offenen Pull Requests zusammengeführt. Jede der fünf Ausbaustufen hat jetzt Code im Hauptzweig."
     body: |
-      Zwei Wochen lang lief das Panel bei zwölf Pilotunternehmen im echten Arbeitsalltag. Am häufigsten gelobt: die Ansicht auf dem Smartphone. Am häufigsten gewünscht: mehr Filter in Listen.
+      Am Freitag, 25. Dezember 2026, wurden die letzten offenen Pull Requests in den Hauptzweig von {{PRODUCT_NAME}} zusammengeführt. Ein Pull Request ist ein geprüfter Änderungsvorschlag für den Code. Damit hat jede der fünf Ausbaustufen Code im Hauptzweig.
+
+      ## Die fünf Stufen und ihr Ziel
+      - **PoC:** Die Daten zweier Firmen bleiben getrennt. Die Anmeldung läuft über den Identitätsdienst.
+      - **MVP:** Die erste Firma arbeitet mit Modulen, erlaubten Feldern und freigegebenen Vorschlägen.
+      - **Post-MVP:** Abonnement und Zahlung kommen hinzu. Pakete, Verknüpfungen und die erzeugte Oberfläche wachsen.
+      - **Skalierung:** Starke Nutzung durch eine Firma soll die anderen Firmen nicht ausbremsen.
+      - **Unternehmenseinsatz:** Die Organisation steuert den Supportzugang. Sie kann ihre Daten exportieren und den Dienst verlassen.
+
+      Mehr dazu unter [Ein fairer Anteil für jede Firma](feature:scale) und [Ihre Firma behält die Kontrolle](feature:enterprise).
+
+      ## Was fertig ist und was nicht
+      Nicht jede geplante Aufgabe ist erledigt. Von 235 geplanten Aufgaben haben 148 einen zusammengeführten Pull Request. Die übrigen Aufgaben sind offen. Gezählt am 25. Dezember 2026. Die Zahlen je Stufe stehen im [Statusbericht](resource:mittelstand-report).
+
+      ## Tests
+      Der Code ist durch Tests abgedeckt. Das Repository enthält 831 Python-Testdateien mit etwa 9.970 Testfällen. Die Tests laufen gegen lokale Umgebungen, nicht gegen einen laufenden Server.
+
+      ## Der nächste Schritt
+      Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Einen Überblick über alle Funktionen gibt die Seite [Plattform](page:platform).
   en-GB:
     status: "published"
-    slug: "first-preview-of-the-panel"
-    title: "First preview: twelve pilot companies try the panel"
-    summary: "In a closed preview, twelve pilot companies got their hands on the panel for the first time: lists, forms and the approval of AI proposals. Their feedback goes straight into the next releases."
+    slug: "code-for-all-five-stages-merged"
+    former_slugs:
+      - "first-preview-of-the-panel"
+    title: "Code for all five delivery stages is in the main branch"
+    summary: "On 25 December 2026 the last open pull requests were merged. Each of the five delivery stages now has code in the main branch."
     body: |
-      For two weeks the panel ran in the everyday work of twelve pilot companies. Most praised: the smartphone view. Most requested: more filters in lists.
+      On Friday, 25 December 2026, the last open pull requests were merged into the main branch of {{PRODUCT_NAME}}. A pull request is a reviewed proposal to change the code. With this, each of the five delivery stages has code in the main branch.
+
+      ## The five stages and their goals
+      - **PoC:** the data of two companies stays apart. Sign-in runs through the identity service.
+      - **MVP:** the first company works with modules, permitted fields and approved proposals.
+      - **Post-MVP:** subscription and payment are added. Packages, links and the generated interface grow.
+      - **Scale:** heavy use by one company should not slow down the others.
+      - **Enterprise:** the organisation controls support access. It can export its data and leave the service.
+
+      Read more under [A fair share for every company](feature:scale) and [Your company stays in control](feature:enterprise).
+
+      ## What is finished and what is not
+      Not every planned task is done. Of 235 planned tasks, 148 have a merged pull request. The other tasks are open. Counted on 25 December 2026. The numbers per stage are in the [status report](resource:mittelstand-report).
+
+      ## Tests
+      The code is covered by tests. The repository holds 831 Python test files with about 9,970 test cases. The tests run against local sites, not against a live server.
+
+      ## The next step
+      The environments are not installed yet. Our DevOps lead carries out the installation. The [platform](page:platform) page gives an overview of every feature.
   tr-TR:
     status: "published"
-    slug: "panelin-ilk-on-gosterimi"
-    title: "İlk ön gösterim: On iki pilot şirket paneli denedi"
-    summary: "Kapalı bir ön gösterimde on iki pilot şirket paneli ilk kez eline aldı. Listeleri, formları ve AI önerilerinin onayını denediler. Geri bildirimleri doğrudan sonraki sürümlere işleniyor."
+    slug: "bes-asamanin-kodu-ana-dalda"
+    former_slugs:
+      - "panelin-ilk-on-gosterimi"
+    title: "Beş teslim aşamasının kodu ana dalda"
+    summary: "Ekibimiz 25 Aralık 2026 Cuma günü bekleyen son değişiklikleri ana dala ekledi. Artık beş teslim aşamasının da kodu ana dalda."
     body: |
-      Panel iki hafta boyunca on iki pilot şirketin gündelik işinde çalıştı. En çok övgüyü telefondaki görünüm topladı. En çok istenen şey ise listelerde daha fazla filtre oldu.
+      Ekibimiz 25 Aralık 2026 Cuma günü bekleyen son değişiklik isteklerini {{PRODUCT_NAME}} ana dalına ekledi. Değişiklik isteği, koda eklenmeyi bekleyen ve denetlenen bir iş paketidir. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Artık beş teslim aşamasının her birinin kodu ana dalda.
+
+      ## Beş aşama ve hedefleri
+      - **PoC** ilk deneme aşamasıdır. Bu aşamada iki şirketin verisi ayrı durur. Giriş kimlik hizmetiyle yapılır.
+      - **MVP** ilk kullanılabilir sürümdür. Bu aşamada ilk şirket modüllerle, izinli alanlarla ve onaylı önerilerle çalışır.
+      - **Post-MVP** ilk sürümden sonraki aşamadır. Bu aşamada abonelik ve ödeme eklenir. Paketler, bağlantılar ve üretilen ekranlar genişler.
+      - **Artan kullanım** aşamasının hedefi açıktır. Bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalıdır.
+      - **Kurumsal kullanım** aşamasında kuruluş destek erişimini kendisi yönetir. Kuruluş verisini dışa aktarabilir ve hizmetten ayrılabilir.
+
+      Ayrıntılar [her şirkete adil pay](feature:scale) ve [kontrol şirketinizde kalır](feature:enterprise) sayfalarındadır.
+
+      ## Neler bitti, neler bitmedi?
+      Planlanan her iş bitmedi. Planda 235 iş var. Bu işlerin 148 tanesinin değişikliği ana dala eklendi. Diğer işler hâlâ açık. Bu sayıları 25 Aralık 2026 Cuma günü saydık.
+
+      ## Testler
+      Kodu testler denetliyor. Depoda 831 Python test dosyası var. Bu dosyalarda yaklaşık 9.970 test bulunuyor. Testler yerel sitelerde çalışıyor. Testler canlı bir sunucuda çalışmıyor.
+
+      ## Sıradaki adım
+      Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Bütün işlevleri [platform](page:platform) sayfasında bulabilirsiniz.

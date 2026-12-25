@@ -2,203 +2,211 @@ id: customers
 type: page
 owner: marketing
 image: customers-hero
-demo: true
 translations:
   de-DE:
     status: published
-    title: Kundengeschichten
-    summary: "Drei Unternehmen, drei Ausgangslagen und ein gemeinsamer Nenner: weniger Papier, klarere Entscheidungen und messbar bessere Abläufe mit {{PRODUCT_NAME}}."
+    title: Anwendungsbeispiele
+    summary: "Drei typische Betriebe und was der Code von {{PRODUCT_NAME}} dort leistet: Urlaub im Schichtbetrieb, klare Rechte in mehreren Werken, KI mit Regeln."
     body: |
-      Jede Geschichte beginnt mit einem Problem, das niemand mehr hinnehmen wollte. Lesen Sie, wie unsere Pilotunternehmen vorgegangen sind und was sich messbar verändert hat.
+      Diese Seite zeigt keine Kunden. {{PRODUCT_NAME}} hat noch keine Kunden, denn die Umgebungen sind noch nicht installiert. Jedes Beispiel beschreibt eine Art von Betrieb. Es zeigt, welche Funktionen aus dem Code dort helfen. Alle Funktionen finden Sie auf der Seite [Plattform](page:platform).
+
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: alle
         layout: stories
-        heading: Alle Kundengeschichten
+        heading: Alle Anwendungsbeispiele
       - id: zahlen
         layout: stats
-        demo: true
-        heading: Drei Geschichten in Zahlen
+        heading: Die Beispiele in Zahlen
+        intro: Diese Zahlen stammen aus dem Code, gezählt am 25. Dezember 2026.
         items:
-          - value: "520"
-            title: Menschen arbeiten im Pilotbetrieb täglich im Panel
           - value: "3"
-            title: Länder, drei Sprachen, ein Fundament
-          - value: "6 Wochen"
-            title: von der Entscheidung bis zum Start bei Nordlicht Logistik
-          - value: "0"
-            title: Änderungen ohne Freigabe bei Brightwell Analytics
+            title: Rollen in {{FIRST_APP_NAME}}, von Mitarbeitenden bis HR
+          - value: "4"
+            title: Risikostufen für KI-Vorschläge, gesetzt vom Server
+          - value: "2"
+            title: Sprachen der Produktoberfläche, Englisch und Türkisch
+          - value: "19"
+            title: eingebaute KI-Werkzeuge
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Eine Stimme, die hängen bleibt
+        heading: Ein Grundsatz für jedes Beispiel
         items:
-          - text: "Wir haben nicht einfach ein Formular digitalisiert. Wir haben unseren Schichtleitungen jeden Tag eine Stunde zurückgegeben, und die verbringen sie jetzt mit ihren Teams statt mit Zetteln."
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: Leiterin Personal, Nordlicht Logistik GmbH
+          - text: "Die KI schlägt vor. Ein Mensch entscheidet. Der Server prüft die Freigabe, und das Protokoll hält jeden Schritt fest."
+            title: Grundsatz der Plattform
+            role: KI mit Freigabe
       - id: wo-gearbeitet-wird
         layout: band
         align: start
         image: solution-manufacturing
-        heading: "Von der Werkhalle direkt ins Panel"
-        intro: "Unsere Geschichten spielen dort, wo gearbeitet wird: an Werkbänken, zwischen Regalen, hinter Ladentheken. Zeigen Sie uns Ihren Betrieb, und wir zeigen Ihnen, wie {{PRODUCT_NAME}} darin aussehen würde."
+        heading: "Von der Werkhalle bis ins Büro"
+        intro: "Die Beispiele sind Ausgangspunkte, keine Versprechen. Beschreiben Sie uns Ihren Betrieb. Wir sagen Ihnen offen, was im Code schon da ist und was geplant ist."
         links:
-          - label: "Demo anfragen"
+          - label: "Ihren Fall besprechen"
             to: page:contact
             query: { intent: demo }
-          - label: "Plattform entdecken"
-            to: product:platform
+          - label: "Plattform ansehen"
+            to: page:platform
       - id: marken
         layout: logos
-        demo: true
-        heading: In guter Gesellschaft
-        intro: Logistiker, Hersteller, Händler und Analysten aus drei Ländern erproben mit uns im Pilotbetrieb ihre Abläufe.
+        heading: Offene Standards in allen Beispielen
+        intro: Die Beispiele bauen auf offenen Standards auf. Damit lassen sich Anmeldung, Schnittstellen und Datenexporte unabhängig prüfen.
         items:
-          - title: Nordlicht Logistik (Demo)
-          - title: Atlas Ölçüm (Demo)
-          - title: Brightwell Analytics (Demo)
-          - title: Hafenkante Handel (Demo)
-          - title: Karadeniz Tekstil (Demo)
-          - title: Fernbridge Studios (Demo)
+          - title: OIDC
+          - title: OAuth 2.0
+          - title: PKCE
+          - title: TOTP
+          - title: WebAuthn
+          - title: OpenAPI 3.1
+          - title: JSON
+          - title: CSV
+          - title: HMAC
+          - title: MCP
       - id: kontakt
         layout: cta
-        heading: Schreiben Sie das nächste Kapitel
-        intro: Jede dieser Geschichten begann mit einem Gespräch und einem Problem, das niemand mehr hinnehmen wollte. Erzählen Sie uns Ihres.
+        heading: Ihr Fall fehlt in den Beispielen?
+        intro: Erzählen Sie uns von Ihrem Betrieb. Wir antworten mit dem, was der Code heute kann, und nennen offen, was noch geplant ist.
         links:
-          - label: Demo anfragen
+          - label: Gespräch anfragen
             to: page:contact
             query: { intent: demo }
           - label: Lösungen ansehen
             to: page:solutions
   en-GB:
     status: published
-    title: Customer stories
-    summary: "Three companies, three starting points and one common thread: less paper, clearer decisions and measurably better work with {{PRODUCT_NAME}}."
+    title: Use cases
+    summary: "Three typical businesses and what the {{PRODUCT_NAME}} code does for them: leave in shift work, clear rights across plants, AI with firm rules."
     body: |
-      Every story begins with a problem nobody wanted to live with any longer. Read how our customers went about it and what changed in measurable terms.
+      This page shows no customers. {{PRODUCT_NAME}} has no customers yet, because the environments are not installed yet. Each example describes a kind of business. It shows which features from the code help there. You will find every feature on the [platform](page:platform) page.
+
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: alle
         layout: stories
-        heading: All customer stories
+        heading: All use cases
       - id: zahlen
         layout: stats
-        demo: true
-        heading: Three stories in numbers
+        heading: The use cases in numbers
+        intro: These numbers come from the code, counted on 25 December 2026.
         items:
-          - value: "520"
-            title: People working in the panel every day
           - value: "3"
-            title: Countries, three languages, one foundation
-          - value: "6 weeks"
-            title: from decision to go-live at Nordlicht Logistik
-          - value: "0"
-            title: changes without approval at Brightwell Analytics
+            title: roles in {{FIRST_APP_NAME}}, from employees to HR
+          - value: "4"
+            title: risk levels for AI proposals, set by the server
+          - value: "2"
+            title: product interface languages, English and Turkish
+          - value: "19"
+            title: built-in AI tools
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: A voice that stays with you
+        heading: One principle in every use case
         items:
-          - text: "We did not simply digitise a form. We gave our shift leads back an hour every day, and they now spend it with their teams rather than with paperwork."
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: Head of HR, Nordlicht Logistik GmbH (Demo)
+          - text: "The AI proposes. A person decides. The server checks the approval, and the log records every step."
+            title: Platform principle
+            role: AI with approval
       - id: wo-gearbeitet-wird
         layout: band
         align: start
         image: solution-manufacturing
-        heading: "From the shop floor straight into the panel"
-        intro: "Our stories take place where the work gets done: at workbenches, between shelves, behind shop counters. Show us your business, and we will show you how {{PRODUCT_NAME}} would look inside it."
+        heading: "From the shop floor to the office"
+        intro: "These examples are starting points, not promises. Describe your business to us. We will tell you openly what is already in the code and what is planned."
         links:
-          - label: "Request a demo"
+          - label: "Discuss your case"
             to: page:contact
             query: { intent: demo }
-          - label: "Explore the platform"
-            to: product:platform
+          - label: "View the platform"
+            to: page:platform
       - id: marken
         layout: logos
-        demo: true
-        heading: In good company
-        intro: Logistics firms, manufacturers, retailers and analysts in three countries are already planning their processes with us.
+        heading: Open standards in every use case
+        intro: The use cases rest on open standards. This lets anyone check sign-in, interfaces and data exports independently.
         items:
-          - title: Nordlicht Logistik (Demo)
-          - title: Atlas Ölçüm (Demo)
-          - title: Brightwell Analytics (Demo)
-          - title: Hafenkante Handel (Demo)
-          - title: Karadeniz Tekstil (Demo)
-          - title: Fernbridge Studios (Demo)
+          - title: OIDC
+          - title: OAuth 2.0
+          - title: PKCE
+          - title: TOTP
+          - title: WebAuthn
+          - title: OpenAPI 3.1
+          - title: JSON
+          - title: CSV
+          - title: HMAC
+          - title: MCP
       - id: kontakt
         layout: cta
-        heading: Write the next chapter
-        intro: Each of these stories began with a conversation and a problem nobody wanted to live with any longer. Tell us yours.
+        heading: Your case is not among them?
+        intro: Tell us about your business. We will answer with what the code can do today and say openly what is still planned.
         links:
-          - label: Request a demo
+          - label: Ask for a conversation
             to: page:contact
             query: { intent: demo }
           - label: Explore solutions
             to: page:solutions
   tr-TR:
     status: published
-    title: Müşteri hikâyeleri
-    summary: "Üç şirket, üç ayrı başlangıç noktası ve tek bir ortak payda: {{PRODUCT_NAME}} platformuyla daha az kâğıt, daha net kararlar ve ölçülebilir biçimde daha iyi işleyen süreçler."
+    title: Kullanım örnekleri
+    summary: "Bu sayfa üç örnek iş yerini anlatır. Örnekler vardiyalı işte izni, fabrikalarda açık yetkiyi ve kurallı yapay zekâyı gösterir."
     body: |
-      Her hikâye, artık kimsenin katlanmak istemediği bir sorunla başlar. Müşterilerimizin bu sorunlara nasıl yaklaştığını ve neyin ölçülebilir biçimde değiştiğini okuyun.
+      Bu sayfada müşteri hikâyesi yok. {{PRODUCT_NAME}} platformunun henüz müşterisi yok. Bunun nedeni, ortamların henüz kurulmamasıdır. Her örnek bir iş yeri türünü anlatır. Örnek, koddaki hangi işlevlerin orada işe yarayacağını gösterir. Bütün işlevler [platform](page:platform) sayfasındadır.
+
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
     sections:
       - id: alle
         layout: stories
-        heading: Bütün müşteri hikâyeleri
+        heading: Bütün kullanım örnekleri
       - id: zahlen
         layout: stats
-        demo: true
-        heading: Rakamlarla üç hikâye
+        heading: Rakamlarla örnekler
+        intro: Bu rakamlar koddan alındı. Rakamları 25 Aralık 2026 Cuma günü saydık.
         items:
-          - value: "520"
-            title: her gün panelde çalışan kişi
           - value: "3"
-            title: ülke, üç dil, tek temel
-          - value: "6 hafta"
-            title: Nordlicht Logistik'te karardan canlıya geçiş süresi
-          - value: "0"
-            title: Brightwell Analytics'te onaysız değişiklik
+            title: "{{FIRST_APP_NAME}} uygulamasındaki rol"
+          - value: "4"
+            title: yapay zekâ önerileri için risk düzeyi
+          - value: "2"
+            title: ürün ekranlarının dili, İngilizce ve Türkçe
+          - value: "19"
+            title: hazır yapay zekâ aracı
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Akılda kalan bir ses
+        heading: Her örnekte aynı ilke
         items:
-          - text: "Yalnızca bir formu dijitale taşımadık. Vardiya amirlerimize her gün bir saatlerini geri verdik. O saati artık kâğıtlarla değil, ekipleriyle geçiriyorlar."
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
+          - text: "Yapay zekâ önerir. İnsan karar verir. Sunucu onayı denetler. Her adım kayda geçer."
+            title: Platformun ilkesi
+            role: Onaylı yapay zekâ
       - id: wo-gearbeitet-wird
         layout: band
         align: start
         image: solution-manufacturing
-        heading: "Atölyeden doğrudan panele"
-        intro: "Hikâyelerimiz işin yapıldığı yerde geçer: tezgâh başında, raf aralarında, dükkân kasalarının ardında. İşletmenizi bize gösterin, {{PRODUCT_NAME}} platformunun orada nasıl görüneceğini biz de size gösterelim."
+        heading: "Atölyeden ofise kadar"
+        intro: "Bu örnekler bir başlangıç noktasıdır. Örnekler bir söz değildir. İş yerinizi bize anlatın. Kodda hazır olan parçaları açıkça söyleriz. Planlanan parçaları da açıkça söyleriz."
         links:
-          - label: "Tanıtım iste"
+          - label: "İş yerinizi anlatın"
             to: page:contact
             query: { intent: demo }
-          - label: "Platformu incele"
-            to: product:platform
+          - label: "Platformu inceleyin"
+            to: page:platform
       - id: marken
         layout: logos
-        demo: true
-        heading: İyi bir topluluğa katılırsınız
-        intro: Üç ülkeden lojistik firmaları, üreticiler, perakendeciler ve analistler süreçlerini pilot olarak bizimle yeniden kuruyor.
+        heading: Bütün örneklerde açık standartlar
+        intro: Örnekler açık standartlarla çalışır. Açık standart, herkesin okuyup kullanabildiği ortak bir kuraldır. Bu sayede giriş, bağlantılar ve veri aktarımı bağımsız olarak denetlenebilir.
         items:
-          - title: Nordlicht Logistik (Demo)
-          - title: Atlas Ölçüm (Demo)
-          - title: Brightwell Analytics (Demo)
-          - title: Hafenkante Handel (Demo)
-          - title: Karadeniz Tekstil (Demo)
-          - title: Fernbridge Studios (Demo)
+          - title: OIDC
+          - title: OAuth 2.0
+          - title: PKCE
+          - title: TOTP
+          - title: WebAuthn
+          - title: OpenAPI 3.1
+          - title: JSON
+          - title: CSV
+          - title: HMAC
+          - title: MCP
       - id: kontakt
         layout: cta
-        heading: Sonraki bölümü siz yazın
-        intro: Bu hikâyelerin her biri bir sohbetle ve artık kimsenin katlanmak istemediği bir sorunla başladı. Sizinkini bize anlatın.
+        heading: Sizin durumunuz örneklerde yok mu?
+        intro: İş yerinizi bize anlatın. Kodun bugün neler yaptığını size söyleriz. Planlanan parçaları da açıkça söyleriz.
         links:
-          - label: Tanıtım iste
+          - label: Görüşme isteyin
             to: page:contact
             query: { intent: demo }
-          - label: Çözümleri incele
+          - label: Çözümleri inceleyin
             to: page:solutions

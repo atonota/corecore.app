@@ -4,29 +4,98 @@ owner: "marketing"
 image: "news-partners"
 order: 3
 kind: "news"
-demo: true
-date: "2026-11-04"
-product_ids: []
+date: "2026-12-23"
+product_ids:
+  - "platform"
 solution_ids: []
 translations:
   de-DE:
     status: "published"
-    slug: "partnerprogramm-gestartet"
-    title: "Partnerprogramm für Beratungshäuser gestartet"
-    summary: "Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen, können ab sofort Partner werden. Sie erhalten Schulung, Material und eine feste Ansprechperson, damit jede Einführung auf solidem Grund steht."
+    slug: "funktionen-fuer-wiederverkaeufer"
+    former_slugs:
+      - "partnerprogramm-gestartet"
+    title: "Funktionen für Wiederverkäufer: Kundenliste, Status und Anfragen"
+    summary: "Ein Wiederverkäufer sieht seine Kundenfirmen und deren Status, aber nie deren Geschäftsdaten. Neue Kunden gibt ein Plattformbetreiber frei."
     body: |
-      Die besten Einführungen entstehen nah am Kunden, oft an dessen eigenem Besprechungstisch. Darum unterstützen wir ab sofort Beratungshäuser, die {{PRODUCT_NAME}} bei ihren Kunden einführen. Stufen und Leistungen finden Sie auf der Seite [Partner werden](page:partners).
+      Am Mittwoch, 23. Dezember 2026, wurden die Funktionen für Wiederverkäufer in den Hauptzweig von {{PRODUCT_NAME}} zusammengeführt. Ein Wiederverkäufer ist eine Firma, die mehrere Kundenfirmen betreut.
+
+      ## Was ein Wiederverkäufer sieht
+      - Die Liste seiner verknüpften Kundenfirmen. Der Server liefert sie seitenweise, mit höchstens 100 Einträgen je Seite.
+      - Den Status der Firmenumgebung jeder Kundenfirma.
+      - Nur die Felder der Verknüpfung: Firma, Name und Status.
+
+      Die Geschäftsdaten seiner Kunden sieht der Wiederverkäufer nie.
+
+      ## Eine neue Kundenfirma
+      1. Die Administration des Wiederverkäufers beantragt eine neue Kundenfirma.
+      2. Ein Plattformbetreiber gibt den Antrag frei.
+      3. Die Freigabe setzt nur den Status. Die Firmenumgebung entsteht in einem eigenen Schritt.
+
+      ## Zwei Rollen
+      Für Wiederverkäufer gibt es zwei Rollen: „Reseller Admin“ und „Reseller Admin Assistant“.
+
+      ## Was diese Meldung nicht beschreibt
+      Diese Meldung beschreibt den Code. Geschäftliche Bedingungen für Partner beschreibt sie nicht. Fragen Sie danach über die Seite [Partner werden](page:partners).
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Wie {{PRODUCT_NAME}} Firmen voneinander trennt, lesen Sie unter [Jede Firma für sich](feature:multi-tenancy).
   en-GB:
     status: "published"
-    slug: "partner-programme-launched"
-    title: "Partner programme for consultancies launched"
-    summary: "Consultancies that introduce {{PRODUCT_NAME}} to their clients can now become partners. They receive training, materials and a named contact, so that every rollout stands on solid ground."
+    slug: "reseller-functions-in-the-code"
+    former_slugs:
+      - "partner-programme-launched"
+    title: "Reseller functions: customer list, status and requests"
+    summary: "A reseller sees its customer companies and their status, but never their business data. A platform operator approves new customers."
     body: |
-      The best rollouts happen close to the client, often at the client’s own meeting table. That is why, from today, we support consultancies that introduce {{PRODUCT_NAME}} to their clients. Tiers and benefits are on the [partner page](page:partners).
+      On Wednesday, 23 December 2026, the reseller functions were merged into the main branch of {{PRODUCT_NAME}}. A reseller is a company that looks after several customer companies.
+
+      ## What a reseller sees
+      - The list of its linked customer companies. The server returns it page by page, with at most 100 entries per page.
+      - The status of each customer company's site.
+      - Only the fields of the link: company, name and status.
+
+      The reseller never sees its customers' business data.
+
+      ## A new customer company
+      1. An administrator of the reseller requests a new customer company.
+      2. A platform operator approves the request.
+      3. The approval only sets the status. The company site is created in a separate step.
+
+      ## Two roles
+      There are two reseller roles: “Reseller Admin” and “Reseller Admin Assistant”.
+
+      ## What this item does not describe
+      This item describes the code. It does not describe commercial terms for partners. Ask about them through the [partner with us](page:partners) page.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read how {{PRODUCT_NAME}} keeps companies apart under [Every company on its own](feature:multi-tenancy).
   tr-TR:
     status: "published"
-    slug: "is-ortakligi-programi-basladi"
-    title: "Danışmanlık şirketleri için iş ortaklığı programı başladı"
-    summary: "{{PRODUCT_NAME}} platformunu müşterilerine kuracak danışmanlık şirketleri artık iş ortağımız olabilir. Eğitim, tanıtım malzemesi ve adı belli bir muhatap alıyorlar. Böylece her kurulum sağlam bir zemine oturuyor."
+    slug: "bayiler-icin-islevler"
+    former_slugs:
+      - "is-ortakligi-programi-basladi"
+    title: "Bayiler için işlevler: müşteri listesi, durum ve istek"
+    summary: "Bayi, müşteri şirketlerini ve sitelerinin durumunu görür. Müşterilerin iş verisini hiç görmez. Yeni müşteriyi platform işletmecisi onaylar."
     body: |
-      En iyi kurulumlar müşteriye yakın yerde, çoğu zaman müşterinin kendi toplantı masasında olgunlaşır. Bu yüzden {{PRODUCT_NAME}} platformunu müşterilerine kuran danışmanlık şirketlerini artık destekliyoruz. Düzeyleri ve olanakları [iş ortaklığı sayfasında](page:partners) bulabilirsiniz.
+      Ekibimiz 23 Aralık 2026 Çarşamba günü bayi işlevlerini {{PRODUCT_NAME}} ana dalına ekledi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Bayi, birden çok müşteri şirketle çalışan bir şirkettir.
+
+      ## Bayi neleri görür?
+      - Bayi kendisine bağlı müşteri şirketlerin listesini görür. Sunucu listeyi sayfa sayfa verir. Bir sayfada en çok 100 şirket olur.
+      - Bayi her müşteri şirketin site durumunu görür.
+      - Bayi yalnız bağlantı bilgilerini görür. Bu bilgiler şirket, ad ve durumdur.
+
+      Bayi müşterilerin iş verisini hiç görmez.
+
+      ## Yeni müşteri şirket
+      1. Bayinin yöneticisi yeni bir müşteri şirket için istek gönderir.
+      2. Platformun işletmecisi isteği onaylar.
+      3. Onay yalnız durumu değiştirir. Şirket sitesi ayrı bir adımda açılır.
+
+      ## İki rol
+      Bayiler için iki rol vardır. Rollerin adı “Reseller Admin” ve “Reseller Admin Assistant” şeklindedir.
+
+      ## Bu haber neyi anlatmaz?
+      Bu haber yalnız kodu anlatır. İş ortaklarının ticari koşullarını anlatmaz. Bu koşulları [iş ortaklığı](page:partners) sayfasından sorabilirsiniz.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Şirketlerin ayrımını [her şirket kendi alanında](feature:multi-tenancy) sayfası anlatır.

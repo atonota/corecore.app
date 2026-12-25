@@ -4,29 +4,84 @@ owner: "marketing"
 image: "news-istanbul"
 order: 2
 kind: "news"
-demo: true
-date: "2026-11-18"
-product_ids: []
-solution_ids: []
+date: "2026-12-08"
+product_ids:
+  - "hrms-tr"
+solution_ids:
+  - "leave-approval"
 translations:
   de-DE:
     status: "published"
-    slug: "neues-buero-in-istanbul"
-    title: "Neues Büro in Istanbul eröffnet"
-    summary: "Das Team wächst. Mit dem neuen Büro in Istanbul rücken Einführung und Support näher an unsere Kunden in der Türkei heran: an ihre Sprache, ihre Zeitzone und ihren Arbeitstag."
+    slug: "erste-anwendung-urlaubsantraege"
+    former_slugs:
+      - "neues-buero-in-istanbul"
+    title: "Erste Anwendung: Urlaubsanträge mit Freigabe"
+    summary: "{{FIRST_APP_NAME}} ist die erste Geschäftsanwendung auf {{PRODUCT_NAME}}. Sie bearbeitet Urlaubsanträge für Firmen in der Türkei. Die KI darf nur vorschlagen."
     body: |
-      Kaffee, Kartons, die ersten Schreibtische: In Istanbul hat unser neues Büro seine Türen geöffnet. Von hier aus begleiten wir Einführungen und leisten Support in der Türkei.
+      Die erste Geschäftsanwendung auf {{PRODUCT_NAME}} ist [{{FIRST_APP_NAME}}](product:hrms-tr), eine HR-Anwendung für Firmen in der Türkei. Sie beginnt mit einer Aufgabe: Urlaubsanträgen. Am Dienstag, 8. Dezember 2026, wurden ihre türkische Übersetzung und ihre Veröffentlichungsschritte in den Hauptzweig zusammengeführt.
+
+      ## Drei Rollen
+      - **Mitarbeitende** sehen ihren eigenen Datensatz und stellen Urlaubsanträge.
+      - **Teamleitungen** sehen das Team, das an sie berichtet. Sie sehen das Urlaubskonto und geben Anträge ihres Teams frei.
+      - **HR-Administration** sieht alle Mitarbeitenden der Firmenumgebung. Sie kann Anträge freigeben und stornieren.
+
+      Teamleitungen und HR können ihre eigenen Anträge nicht freigeben.
+
+      ## Die KI schlägt vor, ein Mensch entscheidet
+      Das KI-Werkzeug erhält nur den Namen des Antrags. Daraus erstellt es einen Vorschlag. Die Vorschau zeigt die Version des Datensatzes und die Statusänderung. Sie enthält keinen Namen, keine Urlaubsdaten und keine Tageszahl. Gibt ein Mensch den Vorschlag frei, prüft das System die Berechtigung erneut. Der Schritt landet im Aktionsprotokoll. Mehr dazu unter [KI mit Freigabe](feature:ai-approval).
+
+      ## Schutz der Daten
+      Das Urlaubskonto liegt auf einer höheren Berechtigungsstufe. Das direkte Teilen von Urlaubsanträgen ist abgeschaltet. Alte Wege, die Berechtigungen umgehen könnten, sind in der Firmenumgebung geschlossen. Die Lohnabrechnung gehört nicht zum Umfang.
+
+      ## Lizenz und Stand
+      {{FIRST_APP_NAME}} liegt in einem eigenen Repository. Die Anwendung steht unter GPL-3.0, weil die HR-App, auf der sie aufbaut, diese Lizenz nutzt. Sie ist noch nirgends installiert, und es gibt noch keine Kunden. Wie ein Antrag Schritt für Schritt läuft, zeigt der Leitfaden [Urlaubsantrag mit Freigabe](resource:webinar-urlaub).
   en-GB:
     status: "published"
-    slug: "new-office-in-istanbul"
-    title: "New office opens in İstanbul"
-    summary: "The team is growing. With the new office in İstanbul, implementation and support move closer to our customers in Türkiye: into their language, their time zone and their working day."
+    slug: "first-application-leave-requests"
+    former_slugs:
+      - "new-office-in-istanbul"
+    title: "First application: leave requests with approval"
+    summary: "{{FIRST_APP_NAME}} is the first business application on {{PRODUCT_NAME}}. It handles leave requests for companies in Türkiye. The AI may only propose."
     body: |
-      Coffee, moving boxes, the first desks: our new office in İstanbul is open. From here we will look after implementation and support across Türkiye.
+      The first business application on {{PRODUCT_NAME}} is [{{FIRST_APP_NAME}}](product:hrms-tr), an HR application for companies in Türkiye. It starts with one task: leave requests. On Tuesday, 8 December 2026, its Turkish translation and its release steps were merged into the main branch.
+
+      ## Three roles
+      - **Employees** see their own record and submit leave requests.
+      - **Managers** see the team that reports to them. They see the leave balance and approve their team's requests.
+      - **HR administrators** see all employees on the company site. They can approve and cancel requests.
+
+      Managers and HR cannot approve their own requests.
+
+      ## AI proposes, a person decides
+      The AI tool receives only the name of the request. From it, the tool creates a proposal. The preview shows the record version and the status change. It contains no name, no leave dates and no day count. When a person approves the proposal, the system checks the permission again. The step is written to the action log. Read more under [AI with approval](feature:ai-approval).
+
+      ## Protecting the data
+      The leave balance sits at a higher permission level. Direct sharing of leave requests is switched off. Old routes that could bypass permissions are closed on the company site. Payroll is out of scope.
+
+      ## Licence and status
+      {{FIRST_APP_NAME}} lives in its own repository. It uses GPL-3.0 because the HR app it builds on uses that licence. It is not installed anywhere yet, and there are no customers yet. The guide [leave request with approval](resource:webinar-urlaub) shows how a request runs, step by step.
   tr-TR:
     status: "published"
-    slug: "istanbulda-yeni-ofis"
-    title: "İstanbul'daki yeni ofisimiz açıldı"
-    summary: "Ekibimiz büyüyor. İstanbul'daki yeni ofisle kurulum ve destek, Türkiye'deki müşterilerimize bir adım daha yaklaşacak: onların dilinde, onların saat diliminde ve iş gününün tam ortasında."
+    slug: "ilk-uygulama-izin-talepleri"
+    former_slugs:
+      - "istanbulda-yeni-ofis"
+    title: "İlk uygulama: onaylı izin talepleri"
+    summary: "{{FIRST_APP_NAME}}, {{PRODUCT_NAME}} üzerindeki ilk iş uygulamasıdır. Türkiye'deki şirketlerin izin taleplerini yönetir. Yapay zekâ yalnız önerir."
     body: |
-      Ocakta demlenen ilk çay, açılmayı bekleyen koliler, yerleşen ilk masalar. İstanbul'daki yeni ofisimiz kapılarını açtı. Türkiye'deki kurulum ve destek işlerini artık buradan yürütüyoruz.
+      {{PRODUCT_NAME}} üzerindeki ilk iş uygulaması [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasıdır. Bu, Türkiye'deki şirketler için bir insan kaynakları uygulamasıdır. Uygulama tek bir işle başlıyor. Bu iş izin talepleridir. Ekibimiz 8 Aralık 2026 Salı günü uygulamanın Türkçe çevirisini ana dala ekledi. Yayın adımları da aynı gün eklendi. Ana dal, ürün kodunun ortak ve onaylı hâlidir.
+
+      ## Üç rol
+      - **Çalışan** kendi kaydını görür ve izin talebi gönderir.
+      - **Yönetici** kendisine bağlı ekibi görür. Yönetici izin bakiyesini de görür. Ekibinin taleplerini onaylar.
+      - **İnsan kaynakları yöneticisi** şirket sitesindeki bütün çalışanları görür. Talepleri onaylayabilir ve iptal edebilir.
+
+      Yönetici kendi talebini onaylayamaz. İnsan kaynakları yöneticisi de kendi talebini onaylayamaz.
+
+      ## Yapay zekâ önerir, insan karar verir
+      Yapay zekâ aracı yalnız talebin kayıt adını alır. Araç bu adla bir öneri hazırlar. Önizleme kaydın sürümünü ve durum değişikliğini gösterir. Önizlemede çalışanın adı yoktur. İzin tarihleri ve gün sayısı da yoktur. Kişi öneriyi onaylarsa sistem yetkiyi yeniden denetler. Sistem bu adımı işlem kaydına yazar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
+
+      ## Verinin korunması
+      İzin bakiyesi daha yüksek bir yetki düzeyindedir. İzin taleplerini doğrudan paylaşma kapalıdır. Yetkiyi atlayabilecek eski yollar şirket sitesinde kapalıdır. Bordro hesabı bu uygulamanın işi değildir.
+
+      ## Lisans ve bugünkü durum
+      {{FIRST_APP_NAME}} kendi kod deposunda durur. Uygulama GPL-3.0 lisansını kullanır. Bunun nedeni, dayandığı insan kaynakları uygulamasının bu lisansı kullanmasıdır. Uygulama henüz hiçbir yere kurulmadı. Henüz müşteri yok. Bir talebin adım adım nasıl ilerlediğini [onaylı izin talebi](resource:webinar-urlaub) rehberi anlatır.

@@ -4,53 +4,160 @@ owner: "marketing"
 image: "report-mittelstand"
 order: 5
 kind: "report"
-demo: true
-date: "2026-10-28"
+date: "2026-12-25"
 product_ids:
   - "platform"
-solution_ids:
-  - "fertigung"
-  - "handel"
+solution_ids: []
 translations:
   de-DE:
     status: "published"
-    slug: "digitalisierung-im-mittelstand-2026"
-    title: "Mittelstand 2026 (Demo): viele Programme, klare Regeln für KI"
-    summary: "Wir haben 200 mittelständische Unternehmen gefragt, womit sie arbeiten, was sie bremst und was sie von KI erwarten. Das Bild ist deutlich: zu viele Insellösungen, große Sorge um den Datenschutz und KI nur unter Aufsicht."
+    slug: "statusbericht-dezember-2026"
+    former_slugs:
+      - "digitalisierung-im-mittelstand-2026"
+    title: "Statusbericht Dezember 2026: {{PRODUCT_NAME}} in Zahlen"
+    summary: "Wie weit ist {{PRODUCT_NAME}}? Zahlen aus dem Hauptzweig, gezählt am 25. Dezember 2026: Aufgaben je Stufe, Schnittstellen, Tests und KI-Werkzeuge."
     body: |
-      Für diesen Bericht haben wir 200 Unternehmen mit 50 bis 500 Mitarbeitenden befragt, vom Maschinenbauer bis zum Großhändler.
+      Dieser Bericht ersetzt eine frühere Beispielumfrage. Er enthält nur Zahlen, die wir im Code gezählt haben. Gezählt am 25. Dezember 2026 im Hauptzweig.
 
-      ### Die wichtigsten Ergebnisse
-      - 64 % arbeiten mit mehr als fünf getrennten Programmen.
-      - 71 % wollen KI nur mit menschlicher Freigabe einsetzen.
-      - 58 % nennen den Datenschutz als größte Hürde.
+      ## Aufgaben je Ausbaustufe
+      Von 235 geplanten Aufgaben haben 148 einen zusammengeführten Pull Request. Ein Pull Request ist ein geprüfter Änderungsvorschlag für den Code.
 
-      Kurz gesagt: Der Mittelstand will KI, aber an der kurzen Leine.
+      - PoC: 7 von 27 Aufgaben
+      - MVP: 64 von 92 Aufgaben
+      - Post-MVP: 35 von 62 Aufgaben
+      - Skalierung: 19 von 25 Aufgaben
+      - Unternehmenseinsatz: 23 von 29 Aufgaben
+
+      Zwei Hinweise zum Lesen. Viele Funktionen der Stufe PoC entstanden, bevor Pull Requests eine Aufgabennummer trugen, zum Beispiel die eigene Datenbank je Firma. Die Zahl für PoC ist deshalb zu niedrig. Außerdem beweist ein Pull Request mit Aufgabennummer nicht, dass jedes Abnahmekriterium erfüllt ist.
+
+      ## Schnittstellen
+      - 27 Vertragsdateien im Format OpenAPI 3.1
+      - 241 Operationen auf 230 Pfaden
+      - 210 Server-Endpunkte im Verzeichnis der Zuständigkeiten
+      - 0 stabile Endpunkte: Heute gilt jede Schnittstelle als experimentell.
+
+      ## Tests
+      - 831 Python-Testdateien mit etwa 9.970 Testfällen
+      - 137 Testdateien, je eine für eine Aufgabe aus dem Plan
+      - 47 Testdateien für Browser-Tests und das Anmeldedesign
+
+      ## KI
+      - 19 eingebaute KI-Werkzeuge
+      - 4 Risikostufen, von R0 bis R3
+      - 5 Arten von Modellanbietern
+
+      ## Sprachen und Märkte
+      - 2 Sprachen der Produktoberfläche: Englisch und Türkisch
+      - 1 offener Markt: die Türkei
+      - 9 Schlüssel für kritische Meldungen, zum Beispiel für eine gescheiterte Anmeldung
+
+      ## Umfang des Codes
+      - etwa 313.000 Zeilen Python, Tests eingeschlossen
+      - 69 Datentypen
+      - 31 festgehaltene Architekturentscheidungen
+      - 400 zusammengeführte Pull Requests, die wir ausgewertet haben
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Was die Zahlen für die einzelnen Funktionen bedeuten, zeigt die Seite [Plattform](page:platform).
   en-GB:
     status: "published"
-    slug: "digitalisation-in-mid-sized-companies-2026"
-    title: "Mid-sized companies in 2026: too many programs, firm rules for AI"
-    summary: "We asked 200 mid-sized companies what they work with, what holds them back and what they expect from AI. The picture is clear: too many disconnected tools, deep concern about data protection, and AI only under supervision."
+    slug: "status-report-december-2026"
+    former_slugs:
+      - "digitalisation-in-mid-sized-companies-2026"
+    title: "Status report December 2026: {{PRODUCT_NAME}} in numbers"
+    summary: "How far has {{PRODUCT_NAME}} come? Numbers from the main branch, counted on 25 December 2026: tasks per stage, interfaces, tests and AI tools."
     body: |
-      For this report we surveyed 200 companies with 50 to 500 employees, from machine builders to wholesalers.
+      This report replaces an earlier sample survey. It contains only numbers we counted in the code. Counted on 25 December 2026 in the main branch.
 
-      ### Key findings
-      - 64% work with more than five separate programs.
-      - 71% want to use AI only with human approval.
-      - 58% name data protection as their biggest hurdle.
+      ## Tasks per delivery stage
+      Of 235 planned tasks, 148 have a merged pull request. A pull request is a reviewed proposal to change the code.
 
-      In short: mid-sized firms want AI, but on a short lead.
+      - PoC: 7 of 27 tasks
+      - MVP: 64 of 92 tasks
+      - Post-MVP: 35 of 62 tasks
+      - Scale: 19 of 25 tasks
+      - Enterprise: 23 of 29 tasks
+
+      Two notes on reading these numbers. Many PoC features were built before pull requests carried a task number, for example the separate database per company. So the PoC number is too low. Also, a pull request with a task number does not prove that every acceptance criterion is met.
+
+      ## Interfaces
+      - 27 contract files in the OpenAPI 3.1 format
+      - 241 operations on 230 paths
+      - 210 server endpoints in the ownership register
+      - 0 stable endpoints: today every interface counts as experimental.
+
+      ## Tests
+      - 831 Python test files with about 9,970 test cases
+      - 137 test files, one for each task from the plan
+      - 47 test files for browser tests and the sign-in design
+
+      ## AI
+      - 19 built-in AI tools
+      - 4 risk levels, from R0 to R3
+      - 5 kinds of model provider
+
+      ## Languages and markets
+      - 2 product interface languages: English and Turkish
+      - 1 open market: Türkiye
+      - 9 keys for critical messages, for example for a failed sign-in
+
+      ## Size of the code
+      - about 313,000 lines of Python, tests included
+      - 69 data types
+      - 31 recorded architecture decisions
+      - 400 merged pull requests that we reviewed
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. The [platform](page:platform) page shows what the numbers mean for each feature.
   tr-TR:
     status: "draft"
-    slug: "orta-olcekli-sirketlerde-dijitallesme-2026"
-    title: "Orta ölçekli şirketler 2026: dağınık programlar, AI için net kurallar"
-    summary: "200 orta ölçekli şirkete hangi programlarla çalıştıklarını, onları neyin yavaşlattığını ve AI'dan ne beklediklerini sorduk. Tablo apaçık: birbirinden kopuk çok sayıda program, veri koruma konusunda derin bir kaygı ve AI'dan yalnız gözetim altında çalışma beklentisi."
+    slug: "durum-raporu-aralik-2026"
+    former_slugs:
+      - "orta-olcekli-sirketlerde-dijitallesme-2026"
+    title: "Aralık 2026 durum raporu: rakamlarla {{PRODUCT_NAME}}"
+    summary: "{{PRODUCT_NAME}} ne durumda? Rakamları 25 Aralık 2026 Cuma günü ana dalda saydık. Rapor işleri, bağlantıları, testleri ve yapay zekâ araçlarını anlatır."
     body: |
-      Bu rapor için 50 ile 500 arasında çalışanı olan 200 şirketle konuştuk. Aralarında makine üreticisi de vardı, toptancı da.
+      Bu rapor daha önceki örnek anketin yerini alır. Raporda yalnız kodda saydığımız rakamlar var. Rakamları 25 Aralık 2026 Cuma günü ana dalda saydık. Ana dal, ürün kodunun ortak ve onaylı hâlidir.
 
-      ### Öne çıkan bulgular
-      - Şirketlerin %64'ü beşten fazla ayrı programla çalışıyor.
-      - Şirketlerin %71'i AI'yı yalnız insan onayıyla kullanmak istiyor.
-      - Şirketlerin %58'i en büyük engel olarak veri korumayı gösteriyor.
+      ## Aşamalara göre işler
+      Planda 235 iş var. Bu işlerin 148 tanesinin değişikliği ana dala eklendi. Değişiklik isteği, koda eklenmeyi bekleyen ve denetlenen bir iş paketidir.
 
-      Kısacası orta ölçekli şirketler AI istiyor, ama dizginleri elden bırakmadan.
+      - PoC ilk deneme aşamasıdır. Bu aşamada 27 işin 7 tanesi eklendi.
+      - MVP ilk kullanılabilir sürümdür. Bu aşamada 92 işin 64 tanesi eklendi.
+      - Post-MVP ilk sürümden sonraki aşamadır. Bu aşamada 62 işin 35 tanesi eklendi.
+      - Artan kullanım aşamasında 25 işin 19 tanesi eklendi.
+      - Kurumsal kullanım aşamasında 29 işin 23 tanesi eklendi.
+
+      Bu rakamları okurken iki noktaya dikkat edin. PoC aşamasının birçok işlevi iş numarası kullanılmadan önce yazıldı. Örneğin her şirketin ayrı veritabanı bu işlevlerdendir. Bu yüzden PoC rakamı gerçekte olduğundan düşük görünür. Ayrıca iş numarası taşıyan bir değişiklik her kabul koşulunun sağlandığını kanıtlamaz.
+
+      ## Bağlantılar
+      API, programların birbiriyle konuştuğu kapıdır. Her bağlantı noktası bir sözleşmede anlatılır. Sözleşmeler OpenAPI 3.1 biçimindedir. OpenAPI, bağlantıları anlatmak için kullanılan ortak bir biçimdir.
+
+      - 27 sözleşme dosyası var.
+      - Sözleşmelerde 230 adreste 241 işlem var.
+      - Sunucunun sorumluluk listesinde 210 bağlantı noktası var.
+      - Kesinleşmiş bağlantı noktası henüz yok. Bugün her bağlantı noktası deneme aşamasındadır.
+
+      ## Testler
+      - 831 Python test dosyası var. Bu dosyalarda yaklaşık 9.970 test bulunuyor.
+      - 137 test dosyası var. Her dosya plandaki bir işi sınar.
+      - 47 test dosyası tarayıcıdaki ekranları ve giriş tasarımını sınar.
+
+      ## Yapay zekâ
+      - Sistemde 19 hazır yapay zekâ aracı var.
+      - Sunucu önerilere 4 risk düzeyinden birini verir. Düzeyler R0'dan R3'e kadardır.
+      - Şirket 5 tür model sağlayıcısı arasından seçim yapabilir.
+
+      ## Diller ve pazarlar
+      - Ürün ekranları 2 dildedir. Bu diller İngilizce ve Türkçedir.
+      - Satışa açık 1 pazar var. Bu pazar Türkiye'dir.
+      - Önemli uyarılar için 9 hazır mesaj var. Örneğin başarısız giriş için bir mesaj var.
+
+      ## Kodun büyüklüğü
+      - Kodda testler dahil yaklaşık 313.000 satır Python var.
+      - Sistemde 69 veri türü var.
+      - Ekibimiz 31 mimari kararı yazılı olarak kaydetti.
+      - Ekibimiz ana dala eklenen 400 değişikliği inceledi.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Rakamların her işlev için ne anlama geldiğini [platform](page:platform) sayfası anlatır.

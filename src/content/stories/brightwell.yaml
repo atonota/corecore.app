@@ -3,8 +3,7 @@ type: "customer_story"
 owner: "marketing"
 image: "story-brightwell"
 order: 3
-demo: true
-customer: "Brightwell Analytics Ltd."
+customer: "Analytik"
 product_ids:
   - "platform"
 service_ids:
@@ -14,100 +13,190 @@ solution_ids:
 translations:
   de-DE:
     status: "published"
-    slug: "brightwell-analytics"
-    title: "Brightwell Analytics: KI mit klaren Regeln"
-    summary: "Das Team wollte Routinearbeit an die KI abgeben, die Datenschutzbeauftragte wollte Beweise: wie Brightwell Analytics beides bekam und jede Entscheidung in eigener Hand behielt."
+    slug: "ki-mit-klaren-regeln"
+    former_slugs:
+      - "brightwell-analytics"
+    title: "Analytik mit KI: klare Regeln und ein lückenloses Protokoll"
+    eyebrow: "Analytik"
+    summary: "Ein Beispiel für ein Analyseunternehmen, das KI für Routinearbeit nutzen will: Jeder Vorschlag wartet auf einen Menschen, jeder Schritt steht im Protokoll."
     metric:
-      value: "12 Std."
-      label: "Eingesparte Routinearbeit pro Woche"
+      value: "4"
+      label: "Risikostufen, gesetzt vom Server"
     body: |
-      ### Ausgangslage
-      Das Team wollte die KI für Routinearbeit einsetzen: Stammdaten bereinigen, Berichte vorbereiten. Die Datenschutzbeauftragte bestand auf Kontrolle und lückenlosen Nachweisen.
+      ## Die Ausgangslage
+      Ein Analyseunternehmen möchte Routinearbeit an eine KI abgeben. Die KI soll zum Beispiel Felder ausfüllen oder Texte zusammenfassen. Die Datenschutzverantwortlichen wollen Kontrolle und Nachweise. Dieses Beispiel beschreibt einen typischen Fall, keinen echten Kunden.
 
-      ### Vorgehen
-      Der Assistent bereitet Änderungen vor, ein Mensch gibt sie frei. Jede Entscheidung landet im Protokoll, auch jedes Nein.
+      ## Jede Änderung ist ein Vorschlag
+      Die KI schreibt nie direkt in die Daten. Jede Änderung ist ein Vorschlag mit Vorschau. Ein Mensch gibt frei oder lehnt ab. Bei der Freigabe baut der Server die Vorschau neu auf. Hat sich inzwischen etwas geändert, lehnt er ab. Mehr dazu unter [KI mit Freigabe](feature:ai-approval).
+
+      ## Vier Risikostufen
+      Der Server ordnet jedem Vorschlag eine von vier Stufen zu, von R0 bis R3. Das Modell hat darauf keinen Einfluss. Für Stufe R3 muss eine zweite Person zustimmen. Ein freigegebener Vorschlag lässt sich zurücknehmen. Die Rücknahme ist ein neuer Vorschlag, der die alten Werte zurückschreibt.
+
+      ## Was die KI nie sieht
+      Geheime Felder und Passwörter erreichen das Modell nie. Personenbezogene Daten maskiert der Server, bevor sie ihn verlassen. Jede Firma kann die KI für ihre Umgebung abschalten.
+
+      ## Ein Protokoll für Prüfungen
+      Das Aktionsprotokoll hält jeden Aufruf, jede Ablehnung, jede Freigabe und jede Rücknahme fest. Die Argumente eines Aufrufs speichert es nur als Prüfwert. Die Einträge bleiben mindestens 365 Tage erhalten.
+
+      ## Modelle und Kosten
+      Die Firma wählt das Modell. Möglich sind fünf Arten von Anbietern, darunter ein selbst betriebenes Modell. Ein monatliches Ausgabenlimit gilt je Firma. Mehr dazu unter [KI-Modelle wählen, Kosten begrenzen](feature:model-gateway).
+
+      ## Eigene Programme anbinden
+      Eigene KI-Agenten verbinden sich über MCP (Model Context Protocol). Externe Agenten melden sich über OAuth 2.0 mit PKCE an. Diese Anbindung ist ab Werk ausgeschaltet. Die [Integration](service:integration) als Dienstleistung ist geplant.
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Was sich verändert hat"
+        heading: "Was im Code steht"
+        intro: "Gezählt am 25. Dezember 2026."
         items:
-          - value: "100 %"
-            title: "protokollierte KI-Aktionen"
-          - value: "12 Std."
-            title: "gesparte Zeit pro Woche"
-          - value: "0"
-            title: "Änderungen ohne Freigabe"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Aus erster Hand"
+          - value: "4"
+            title: "Risikostufen, von R0 bis R3"
+          - value: "19"
+            title: "eingebaute KI-Werkzeuge"
+          - value: "5"
+            title: "Arten von Modellanbietern"
+          - value: "365"
+            title: "Tage bleibt das Aktionsprotokoll mindestens erhalten"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "So läuft ein KI-Vorschlag"
         items:
-          - text: "Bei jeder Prüfung kann ich zeigen, wer was wann freigegeben hat. Wir nutzen KI, ohne die Kontrolle abzugeben."
-            title: "R. Ashdown"
-            image: portrait-ashdown
-            role: "Datenschutzbeauftragte, Brightwell Analytics Ltd. (Demo)"
+          - title: "Aufgabe geben"
+            text: "Sie geben der KI eine Aufgabe, zum Beispiel ein Feld auszufüllen."
+          - title: "Vorschau prüfen"
+            text: "Die KI zeigt vorab, welcher Datensatz sich wie ändern würde."
+          - title: "Entscheiden"
+            text: "Sie geben frei oder lehnen ab. Bei Stufe R3 muss eine zweite Person zustimmen."
+          - title: "Erneut prüfen"
+            text: "Der Server baut die Vorschau neu auf. Nur wenn sie gleich geblieben ist, führt er die Änderung aus."
+          - title: "Nachvollziehen"
+            text: "Das Aktionsprotokoll hält den Schritt fest. Eine Rücknahme ist als neuer Vorschlag möglich."
   en-GB:
     status: "published"
-    slug: "brightwell-analytics"
-    title: "Brightwell Analytics: AI with clear rules"
-    summary: "The team wanted to hand routine work to the AI, and the data protection officer wanted proof: how Brightwell Analytics got both and kept every decision in its own hands."
+    slug: "ai-with-clear-rules"
+    former_slugs:
+      - "brightwell-analytics"
+    title: "Analytics with AI: clear rules and a complete log"
+    eyebrow: "Analytics"
+    summary: "An example for an analytics firm that wants AI for routine work: every proposal waits for a person, and every step is written to the log."
     metric:
-      value: "12 hrs"
-      label: "Routine work saved every week"
+      value: "4"
+      label: "Risk levels, set by the server"
     body: |
-      ### Starting point
-      The team wanted AI for routine work: cleaning up master data, preparing reports. The data protection officer insisted on control and a complete audit trail.
+      ## The starting point
+      An analytics firm wants to hand routine work to an AI. The AI should, for example, fill in fields or summarise texts. The people responsible for data protection want control and evidence. This example describes a typical case, not a real customer.
 
-      ### Approach
-      The assistant prepares changes and a person approves them. Every decision lands in the log, every refusal too.
+      ## Every change is a proposal
+      The AI never writes to the data directly. Every change is a proposal with a preview. A person approves or rejects it. At approval, the server rebuilds the preview. If anything has changed in the meantime, it refuses. Read more under [AI with approval](feature:ai-approval).
+
+      ## Four risk levels
+      The server gives every proposal one of four levels, from R0 to R3. The model has no say in this. Level R3 needs a second person to agree. An approved proposal can be reverted. The revert is a new proposal that writes the old values back.
+
+      ## What the AI never sees
+      Secret fields and passwords never reach the model. The server masks personal data before it leaves the server. Every company can switch the AI off for its site.
+
+      ## A log for audits
+      The action log records every call, every refusal, every approval and every revert. It stores the arguments of a call only as a check value. Entries are kept for at least 365 days.
+
+      ## Models and cost
+      The company chooses the model. Five kinds of provider are possible, including a self-hosted model. A monthly spending limit applies per company. Read more under [Choose AI models, cap the cost](feature:model-gateway).
+
+      ## Connecting your own programs
+      Your own AI agents connect through MCP (Model Context Protocol). External agents sign in through OAuth 2.0 with PKCE. This connection is switched off by default. [Integration](service:integration) as a service is planned.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "What changed"
+        heading: "What is in the code"
+        intro: "Counted on 25 December 2026."
         items:
-          - value: "100%"
-            title: "AI actions logged"
-          - value: "12 hrs"
-            title: "saved per week"
-          - value: "0"
-            title: "changes without approval"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "In their own words"
+          - value: "4"
+            title: "risk levels, from R0 to R3"
+          - value: "19"
+            title: "built-in AI tools"
+          - value: "5"
+            title: "kinds of model provider"
+          - value: "365"
+            title: "days, at least, that the action log is kept"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "How an AI proposal runs"
         items:
-          - text: "At every audit I can show who approved what, and when. We use AI without giving up control."
-            title: "R. Ashdown"
-            image: portrait-ashdown
-            role: "Data Protection Officer, Brightwell Analytics Ltd (Demo)"
+          - title: "Give a task"
+            text: "You give the AI a task, for example to fill in a field."
+          - title: "Check the preview"
+            text: "The AI shows in advance which record would change, and how."
+          - title: "Decide"
+            text: "You approve or reject. At level R3 a second person must agree."
+          - title: "Check again"
+            text: "The server rebuilds the preview. It runs the change only if the preview is still the same."
+          - title: "Trace"
+            text: "The action log records the step. A revert is possible as a new proposal."
   tr-TR:
     status: "published"
-    slug: "brightwell-analytics"
-    title: "Brightwell Analytics: açık kurallarla AI"
-    summary: "Ekip rutin işleri AI asistanına bırakmak istiyordu, veri koruma sorumlusu ise kanıt. Brightwell Analytics ikisine birden nasıl ulaştı, her kararı da nasıl kendi elinde tuttu?"
+    slug: "kurallari-belli-yapay-zeka"
+    former_slugs:
+      - "brightwell-analytics"
+    title: "Yapay zekâ kullanan analiz şirketi: açık kurallar ve eksiksiz kayıt"
+    eyebrow: "Veri analizi"
+    summary: "Bu örnek rutin işlerde yapay zekâ kullanmak isteyen bir analiz şirketini anlatır. Her öneri bir insanı bekler. Her adım kayda geçer."
     metric:
-      value: "12 saat"
-      label: "Rutin işlerden haftada kazanılan zaman"
+      value: "4"
+      label: "Risk düzeyi, sunucu belirler"
     body: |
-      ### Başlangıç
-      Ekip, ana verileri temizlemek ve raporları hazırlamak gibi rutin işler için AI kullanmak istiyordu. Veri koruma sorumlusu ise kontrolün elden bırakılmamasında ve eksiksiz bir denetim izinde ısrar ediyordu.
+      ## Başlangıç
+      Bir analiz şirketi rutin işleri yapay zekâya bırakmak istiyor. Yapay zekâ örneğin alanları doldurmalı ya da metinleri özetlemeli. Veri korumadan sorumlu kişiler ise denetim ve kanıt istiyor. Bu örnek gerçek bir müşteri değildir. Örnek, sık görülen bir durumu anlatır.
 
-      ### Yaklaşım
-      Değişiklikleri asistan hazırlıyor, bir insan onaylıyor. Her karar kayda geçiyor, her ret de.
+      ## Her değişiklik bir öneridir
+      Yapay zekâ veriye hiçbir zaman doğrudan yazmaz. Her değişiklik önizlemeli bir öneridir. Bir insan öneriyi onaylar ya da reddeder. Onay anında sunucu önizlemeyi yeniden kurar. Arada bir şey değiştiyse sunucu öneriyi reddeder. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
+
+      ## Dört risk düzeyi
+      Sunucu her öneriye bir risk düzeyi verir. Düzeyler R0, R1, R2 ve R3'tür. Yapay zekâ modeli bu düzeyi seçemez. R3 düzeyinde ikinci bir kişinin de onayı gerekir. Onaylanan bir öneri geri alınabilir. Geri alma da yeni bir öneridir. Bu öneri eski değerleri geri yazar.
+
+      ## Yapay zekânın hiç görmediği bilgiler
+      Gizli alanlar ve parolalar modele hiç ulaşmaz. Sunucu kişisel verileri dışarı göndermeden önce gizler. Her şirket kendi sitesinde yapay zekâyı kapatabilir.
+
+      ## Denetim için kayıt
+      İşlem kaydı her çağrıyı yazar. Kayıt her reddi, her onayı ve her geri almayı da yazar. Kayıt çağrının ayrıntılarını yalnız bir denetim değeri olarak saklar. Kayıtlar en az 365 gün saklanır.
+
+      ## Modeller ve harcama
+      Modeli şirket seçer. Beş tür sağlayıcı seçilebilir. Bunlardan biri şirketin kendi çalıştırdığı modeldir. Her şirket için aylık bir harcama sınırı vardır. Ayrıntılar [modeli seçin, harcamayı sınırlayın](feature:model-gateway) sayfasındadır.
+
+      ## Kendi programlarınızı bağlayın
+      Kendi yapay zekâ araçlarınız MCP ile bağlanır. MCP, yapay zekâ araçlarının sisteme bağlandığı ortak bir kuraldır. Dışarıdaki araçlar OAuth 2.0 ve PKCE ile giriş yapar. Bunlar güvenli giriş için ortak kurallardır. Bu bağlantı başlangıçta kapalıdır. [Bağlantı hizmeti](service:integration) planlandı.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Neler değişti?"
+        heading: "Kodda neler var?"
+        intro: "Rakamları 25 Aralık 2026 Cuma günü saydık."
         items:
-          - value: "%100"
-            title: "kayda geçen AI işlemi"
-          - value: "12 saat"
-            title: "haftada kazanılan zaman"
-          - value: "0"
-            title: "onaysız değişiklik"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Kendi sözleriyle"
+          - value: "4"
+            title: "risk düzeyi, R0'dan R3'e kadar"
+          - value: "19"
+            title: "hazır yapay zekâ aracı"
+          - value: "5"
+            title: "model sağlayıcısı türü"
+          - value: "365"
+            title: "gün, işlem kaydının en kısa saklama süresi"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "Bir yapay zekâ önerisi nasıl ilerler?"
         items:
-          - text: "Her denetimde kimin neyi ne zaman onayladığını gösterebiliyorum. AI kullanıyoruz ama kontrolü hiçbir an elden bırakmıyoruz."
-            title: "R. Ashdown"
-            image: portrait-ashdown
-            role: "Veri koruma sorumlusu, Brightwell Analytics Ltd. (Demo)"
+          - title: "İş verin"
+            text: "Yapay zekâya bir iş verin. Örneğin bir alanı doldurmasını isteyin."
+          - title: "Önizlemeye bakın"
+            text: "Yapay zekâ hangi kaydın nasıl değişeceğini önceden gösterir."
+          - title: "Karar verin"
+            text: "Öneriyi onaylayın ya da reddedin. R3 düzeyinde ikinci bir kişi de onay verir."
+          - title: "Sunucu yeniden denetler"
+            text: "Sunucu önizlemeyi yeniden kurar. Önizleme aynı kaldıysa sunucu değişikliği yapar."
+          - title: "Kaydı izleyin"
+            text: "İşlem kaydı bu adımı yazar. Geri almak için yeni bir öneri hazırlanabilir."

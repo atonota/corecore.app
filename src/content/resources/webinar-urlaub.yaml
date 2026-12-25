@@ -3,9 +3,7 @@ type: "resource"
 owner: "marketing"
 image: "event-webinar"
 order: 6
-kind: "event"
-demo: true
-date: "2026-12-10"
+kind: "guide"
 product_ids:
   - "hrms-tr"
 solution_ids:
@@ -13,43 +11,82 @@ solution_ids:
 translations:
   de-DE:
     status: "published"
-    slug: "webinar-urlaubsantraege"
-    title: "Webinar: Urlaubsanträge in zehn Minuten einrichten"
-    summary: "Eine Live-Vorführung, online, 45 Minuten: Wir richten Urlaubsarten, Freigaben und Rollen vor Ihren Augen ein und beantworten danach Ihre Fragen."
+    slug: "urlaubsantrag-mit-freigabe-ablauf"
+    former_slugs:
+      - "webinar-urlaubsantraege"
+    title: "Urlaubsantrag mit Freigabe: der Ablauf Schritt für Schritt"
+    summary: "Wie ein Urlaubsantrag in {{FIRST_APP_NAME}} vom Antrag zur Freigabe kommt: wer was sieht, wer entscheidet und was die KI dabei darf."
     body: |
-      Der Papierantrag, der drei Tage im Ablagekorb wartet, hat ausgedient. In diesem Webinar richten wir Urlaubsarten, Freigaben und Rollen live ein, in zehn Minuten und mit laufender Stoppuhr.
+      Dieser Leitfaden ersetzt die Ankündigung eines Webinars. Eine Veranstaltung ist derzeit nicht geplant. Stattdessen beschreibt er, wie ein Urlaubsantrag in [{{FIRST_APP_NAME}}](product:hrms-tr) abläuft.
 
-      ### Ablauf
-      - Vorführung im Panel
-      - Der KI-Assistent schlägt vor, eine Person gibt frei
-      - Fragerunde
+      ## Die Rollen
+      - **Mitarbeitende** sehen ihren eigenen Datensatz und stellen Anträge.
+      - **Teamleitungen** sehen das Team, das an sie berichtet, und das Urlaubskonto. Sie geben die Anträge ihres Teams frei.
+      - **HR-Administration** sieht alle Mitarbeitenden der Firmenumgebung. Sie kann Anträge freigeben und stornieren.
 
-      Die Teilnahme ist kostenlos. Melden Sie sich über die [Kontaktseite](page:contact) an.
+      ## Der Ablauf
+      1. Eine Mitarbeiterin stellt ihren Urlaubsantrag.
+      2. Die Teamleitung sieht den Antrag und das Urlaubskonto.
+      3. Ein KI-Werkzeug kann die Freigabe vorschlagen. Die Vorschau zeigt nur die Version des Datensatzes und die Statusänderung. Sie zeigt keinen Namen, keine Urlaubsdaten und keine Tageszahl.
+      4. Die Teamleitung gibt den Antrag frei. Den eigenen Antrag kann sie nicht freigeben.
+      5. Kam die Freigabe über einen KI-Vorschlag, prüft das System die Berechtigung erneut. Der Schritt landet im Aktionsprotokoll.
+
+      ## Schutz der Daten
+      Das Urlaubskonto liegt auf einer höheren Berechtigungsstufe. Das direkte Teilen von Urlaubsanträgen ist abgeschaltet. Alte Wege, die Berechtigungen umgehen könnten, sind in der Firmenumgebung geschlossen.
+
+      ## Stand
+      {{FIRST_APP_NAME}} ist in Entwicklung und noch nirgends installiert. Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr zur Freigabe lesen Sie unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval).
   en-GB:
     status: "published"
-    slug: "webinar-leave-requests"
-    title: "Webinar: set up leave requests in ten minutes"
-    summary: "A live demonstration, online, 45 minutes: we set up leave types, approvals and roles before your eyes, then take your questions."
+    slug: "leave-request-approval-step-by-step"
+    former_slugs:
+      - "webinar-leave-requests"
+    title: "Leave request with approval: the process step by step"
+    summary: "How a leave request in {{FIRST_APP_NAME}} gets from request to approval: who sees what, who decides and what the AI is allowed to do."
     body: |
-      The paper form that sits in a tray for three days has had its day. In this webinar we set up leave types, approvals and roles live, in ten minutes, with the stopwatch running.
+      This guide replaces the announcement of a webinar. No event is planned at the moment. Instead, it describes how a leave request runs in [{{FIRST_APP_NAME}}](product:hrms-tr).
 
-      ### Agenda
-      - Demonstration in the panel
-      - The AI assistant proposes, a person approves
-      - Questions and answers
+      ## The roles
+      - **Employees** see their own record and submit requests.
+      - **Managers** see the team that reports to them, and the leave balance. They approve their team's requests.
+      - **HR administrators** see all employees on the company site. They can approve and cancel requests.
 
-      Taking part is free. Register through the [contact page](page:contact).
+      ## The process
+      1. An employee submits her leave request.
+      2. The manager sees the request and the leave balance.
+      3. An AI tool can propose the approval. The preview shows only the record version and the status change. It shows no name, no leave dates and no day count.
+      4. The manager approves the request. She cannot approve her own request.
+      5. If the approval came through an AI proposal, the system checks the permission again. The step is written to the action log.
+
+      ## Protecting the data
+      The leave balance sits at a higher permission level. Direct sharing of leave requests is switched off. Old routes that could bypass permissions are closed on the company site.
+
+      ## Status
+      {{FIRST_APP_NAME}} is in development and not installed anywhere yet. The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more about approvals under [AI proposes, people decide](feature:ai-approval).
   tr-TR:
     status: "published"
-    slug: "web-semineri-izin-talepleri"
-    title: "Web semineri: izin talebi sürecini on dakikada kurun"
-    summary: "Çevrim içi, 45 dakikalık canlı bir gösterim. İzin türlerini, onay adımlarını ve rolleri gözünüzün önünde kuruyor, ardından sorularınızı yanıtlıyoruz."
+    slug: "izin-talebi-onayi-adim-adim"
+    former_slugs:
+      - "web-semineri-izin-talepleri"
+    title: "Onaylı izin talebi: adım adım süreç"
+    summary: "{{FIRST_APP_NAME}} uygulamasında bir izin talebi onaya nasıl ulaşır? Kimin neyi gördüğünü ve yapay zekânın neye izni olduğunu anlatıyoruz."
     body: |
-      Üç gün evrak sepetinde bekleyen kâğıt izin formunun devri kapandı. Bu seminerde izin türlerini, onay adımlarını ve rolleri kronometreyle, on dakikada canlı kuruyoruz.
+      Bu rehber daha önceki bir web semineri duyurusunun yerini alır. Şu anda bir etkinlik planlanmadı. Bu rehber bunun yerine bir izin talebinin [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasında nasıl ilerlediğini anlatır.
 
-      ### Akış
-      - Panelde canlı gösterim
-      - AI asistanı önerir, bir kişi onaylar
-      - Soru-cevap bölümü
+      ## Roller
+      - **Çalışan** kendi kaydını görür ve izin talebi gönderir.
+      - **Yönetici** kendisine bağlı ekibi görür. Yönetici izin bakiyesini de görür. Ekibinin taleplerini onaylar.
+      - **İnsan kaynakları yöneticisi** şirket sitesindeki bütün çalışanları görür. Talepleri onaylayabilir ve iptal edebilir.
 
-      Katılım ücretsizdir. Kaydınızı [iletişim sayfasından](page:contact) yapabilirsiniz.
+      ## Süreç
+      1. Çalışan izin talebini gönderir.
+      2. Yönetici talebi ve izin bakiyesini görür.
+      3. Yapay zekâ aracı onayı önerebilir. Önizleme yalnız kaydın sürümünü ve durum değişikliğini gösterir. Önizlemede çalışanın adı yoktur. İzin tarihleri ve gün sayısı da yoktur.
+      4. Yönetici talebi onaylar. Yönetici kendi talebini onaylayamaz.
+      5. Onay bir yapay zekâ önerisinden geldiyse sistem yetkiyi yeniden denetler. Sistem bu adımı işlem kaydına yazar.
+
+      ## Verinin korunması
+      İzin bakiyesi daha yüksek bir yetki düzeyindedir. İzin taleplerini doğrudan paylaşma kapalıdır. Yetkiyi atlayabilecek eski yollar şirket sitesinde kapalıdır.
+
+      ## Bugünkü durum
+      {{FIRST_APP_NAME}} geliştiriliyor. Uygulama henüz hiçbir yere kurulmadı. Platform kodu ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Onay hakkında ayrıntılar [yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasındadır.

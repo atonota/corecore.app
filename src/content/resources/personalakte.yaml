@@ -4,8 +4,7 @@ owner: "marketing"
 image: "article-personnel-file"
 order: 4
 kind: "article"
-demo: true
-date: "2026-11-12"
+date: "2026-12-25"
 product_ids:
   - "hrms-tr"
 solution_ids:
@@ -13,40 +12,82 @@ solution_ids:
 translations:
   de-DE:
     status: "published"
-    slug: "fuenf-schritte-zur-digitalen-personalakte"
-    title: "Vom Aktenschrank zur digitalen Personalakte in fünf Schritten"
-    summary: "Der Aktenschrank im Personalbüro muss nicht an einem Wochenende verschwinden. Fünf Schritte, mit denen Sie Papierakten in einem Monat ablösen, ohne dass der Betrieb ins Stocken gerät."
+    slug: "vom-papierantrag-zur-freigabe"
+    former_slugs:
+      - "fuenf-schritte-zur-digitalen-personalakte"
+    title: "Vom Papierantrag zur Freigabe: fünf Schritte zur Vorbereitung"
+    summary: "Was Sie vor dem Umstieg auf digitale Urlaubsanträge klären sollten und was {{FIRST_APP_NAME}} abdeckt. Eine digitale Personalakte gehört nicht dazu."
     body: |
-      In vielen Personalbüros steht er noch: der graue Aktenschrank, dessen unterste Schublade klemmt. Der Umstieg auf digitale Akten gelingt am besten in kleinen, ruhigen Schritten.
+      In vielen Personalbüros laufen Urlaubsanträge noch auf Papier. [{{FIRST_APP_NAME}}](product:hrms-tr) beginnt genau dort: bei Urlaubsanträgen mit Freigabe. Eine digitale Personalakte ist nicht Teil des Codes. Dieser Artikel sagt deshalb offen, was die Anwendung abdeckt. Er zeigt auch, wie Sie den Umstieg vorbereiten.
 
-      1. Klären Sie, welche Unterlagen wirklich in die Akte gehören.
-      2. Legen Sie Rollen und Berechtigungen fest, bevor das erste Dokument einzieht.
-      3. Übernehmen Sie zuerst die Stammdaten.
-      4. Digitalisieren Sie laufende Vorgänge wie den Urlaubsantrag.
-      5. Archivieren Sie alte Akten nach den gesetzlichen Aufbewahrungsfristen.
+      ## Fünf Schritte zur Vorbereitung
+      1. Klären Sie, wer an wen berichtet. Teamleitungen sehen in {{FIRST_APP_NAME}} das Team, das an sie berichtet.
+      2. Legen Sie fest, wer die HR-Administration übernimmt. Diese Rolle sieht alle Mitarbeitenden und kann Anträge stornieren.
+      3. Planen Sie, wer die Anträge von Teamleitungen freigibt. Niemand kann den eigenen Antrag freigeben.
+      4. Entscheiden Sie, ob die KI Freigaben vorschlagen soll. Sie schlägt nur vor, ein Mensch entscheidet. Jede Firma kann die KI für ihre Umgebung abschalten.
+      5. Bewahren Sie alte Papieranträge nach den gesetzlichen Fristen auf. Diese Aufgabe übernimmt die Anwendung nicht.
+
+      ## Was {{FIRST_APP_NAME}} heute abdeckt
+      - Urlaubsanträge mit drei Rollen: Mitarbeitende, Teamleitung und HR-Administration.
+      - Freigabe durch Menschen. Ein KI-Werkzeug darf eine Freigabe nur vorschlagen.
+      - Ein Urlaubskonto auf einer höheren Berechtigungsstufe.
+
+      ## Was nicht dazugehört
+      Eine digitale Personalakte, die Lohnabrechnung und die Schichtplanung gehören nicht zum Umfang. Den genauen Ablauf eines Antrags zeigt der Leitfaden [Urlaubsantrag mit Freigabe](resource:webinar-urlaub).
+
+      ## Stand
+      {{FIRST_APP_NAME}} ist in Entwicklung. Die Anwendung liegt in einem eigenen Repository und steht unter GPL-3.0. Sie ist noch nirgends installiert. Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
   en-GB:
     status: "published"
-    slug: "five-steps-to-digital-personnel-files"
-    title: "From filing cabinet to digital personnel files in five steps"
-    summary: "The filing cabinet in the HR office need not vanish over a single weekend. Five steps that let you retire paper files within a month, without bringing daily work to a standstill."
+    slug: "from-paper-form-to-approval"
+    former_slugs:
+      - "five-steps-to-digital-personnel-files"
+    title: "From paper form to approval: five steps to prepare"
+    summary: "What to settle before you move leave requests off paper, and what {{FIRST_APP_NAME}} covers. A digital personnel file is not part of it."
     body: |
-      In many HR offices it is still there: the grey filing cabinet whose bottom drawer always sticks. The move to digital files works best in small, unhurried steps.
+      In many HR offices, leave requests still run on paper. [{{FIRST_APP_NAME}}](product:hrms-tr) starts exactly there: with leave requests and approval. A digital personnel file is not part of the code. So this article says openly what the application covers. It also shows how to prepare the move.
 
-      1. Agree which documents really belong in the file.
-      2. Define roles and permissions before the first document moves in.
-      3. Move the master data first.
-      4. Digitise ongoing processes such as leave requests.
-      5. Archive old files in line with the statutory retention periods.
+      ## Five steps to prepare
+      1. Settle who reports to whom. In {{FIRST_APP_NAME}}, managers see the team that reports to them.
+      2. Decide who takes the HR administrator role. This role sees all employees and can cancel requests.
+      3. Plan who approves the managers' own requests. Nobody can approve their own request.
+      4. Decide whether the AI should propose approvals. It only proposes, and a person decides. Every company can switch the AI off for its site.
+      5. Keep old paper forms for the statutory retention periods. The application does not take over this task.
+
+      ## What {{FIRST_APP_NAME}} covers today
+      - Leave requests with three roles: employee, manager and HR administrator.
+      - Approval by people. An AI tool may only propose an approval.
+      - A leave balance at a higher permission level.
+
+      ## What is not included
+      A digital personnel file, payroll and shift planning are out of scope. The guide [leave request with approval](resource:webinar-urlaub) shows exactly how a request runs.
+
+      ## Status
+      {{FIRST_APP_NAME}} is in development. The application lives in its own repository and uses GPL-3.0. It is not installed anywhere yet. The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
   tr-TR:
     status: "published"
-    slug: "dijital-ozluk-dosyasina-bes-adim"
-    title: "Dosya dolabından dijital özlük dosyasına beş adımda"
-    summary: "İnsan kaynakları odasındaki dosya dolabının tek bir hafta sonunda ortadan kalkması gerekmiyor. Günlük işi aksatmadan kâğıt dosyaları bir ay içinde emekliye ayırmanızı sağlayacak beş adım."
+    slug: "kagit-formdan-onaya"
+    former_slugs:
+      - "dijital-ozluk-dosyasina-bes-adim"
+    title: "Kâğıt formdan onaya: hazırlık için beş adım"
+    summary: "İzin taleplerini kâğıttan çıkarmadan önce neleri netleştirmelisiniz? {{FIRST_APP_NAME}} neleri kapsar? Dijital özlük dosyası bu kapsamda yoktur."
     body: |
-      Pek çok insan kaynakları odasında o gri dosya dolabı hâlâ yerinde duruyor, en alt çekmecesi de her seferinde takılıyor. Dijital dosyalara geçiş, küçük ve telaşsız adımlarla en iyi sonucu verir.
+      Pek çok insan kaynakları bölümünde izin talepleri hâlâ kâğıtla yürür. [{{FIRST_APP_NAME}}](product:hrms-tr) tam buradan başlar. Uygulama onaylı izin taleplerini yönetir. Dijital özlük dosyası kodda yoktur. Özlük dosyası, bir çalışanın bütün belgelerini toplayan dosyadır. Bu makale uygulamanın neleri kapsadığını açıkça söyler. Makale geçişe nasıl hazırlanacağınızı da anlatır.
 
-      1. Özlük dosyasına gerçekten hangi belgelerin girmesi gerektiğine karar verin.
-      2. İlk belge dosyaya girmeden önce rolleri ve yetkileri belirleyin.
-      3. İşe ana verileri aktararak başlayın.
-      4. İzin talepleri gibi süregiden işleri dijitale taşıyın.
-      5. Eski dosyaları yasal saklama sürelerine uyarak arşivleyin.
+      ## Hazırlık için beş adım
+      1. Kimin kime bağlı olduğunu netleştirin. {{FIRST_APP_NAME}} uygulamasında yönetici kendisine bağlı ekibi görür.
+      2. İnsan kaynakları yöneticisinin kim olacağını belirleyin. Bu rol bütün çalışanları görür. Bu rol talepleri iptal edebilir.
+      3. Yöneticilerin taleplerini kimin onaylayacağını belirleyin. Kimse kendi talebini onaylayamaz.
+      4. Yapay zekânın onay önerip önermeyeceğine karar verin. Yapay zekâ yalnız önerir. Kararı bir insan verir. Her şirket kendi sitesinde yapay zekâyı kapatabilir.
+      5. Eski kâğıt formları yasal süre boyunca saklayın. Uygulama bu işi yapmaz.
+
+      ## {{FIRST_APP_NAME}} bugün neleri kapsar?
+      - Uygulama izin taleplerini üç rolle yönetir. Roller çalışan, yönetici ve insan kaynakları yöneticisidir.
+      - Onayı insan verir. Yapay zekâ aracı yalnız onay önerebilir.
+      - İzin bakiyesi daha yüksek bir yetki düzeyindedir.
+
+      ## Neler dahil değil?
+      Dijital özlük dosyası bu uygulamada yoktur. Bordro hesabı ve vardiya planı da yoktur. Bir talebin nasıl ilerlediğini [onaylı izin talebi](resource:webinar-urlaub) rehberi adım adım anlatır.
+
+      ## Bugünkü durum
+      {{FIRST_APP_NAME}} geliştiriliyor. Uygulama kendi kod deposunda durur. Uygulama GPL-3.0 lisansını kullanır. Uygulama henüz hiçbir yere kurulmadı. Platform kodu ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.

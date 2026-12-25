@@ -3,8 +3,7 @@ type: "customer_story"
 owner: "marketing"
 image: "story-atlas"
 order: 2
-demo: true
-customer: "Atlas Ölçüm A.Ş."
+customer: "Industrie"
 product_ids:
   - "hrms-tr"
 service_ids:
@@ -14,100 +13,178 @@ solution_ids:
 translations:
   de-DE:
     status: "published"
-    slug: "atlas-oelcuem"
-    title: "Atlas Ölçüm: Schichtplanung ohne Engpässe"
-    summary: "Zwei Werke, zwei Schichtpläne und Engpässe, die erst am Vorabend auffielen: wie ein Hersteller von Messgeräten Urlaub und Schichten heute gemeinsam plant."
+    slug: "klare-rechte-in-mehreren-werken"
+    former_slugs:
+      - "atlas-oelcuem"
+    title: "Industrie mit mehreren Werken: klare Rechte für jedes Team"
+    eyebrow: "Industrie"
+    summary: "Ein Beispiel für einen Hersteller mit zwei Werken und Außenteams: Jede Teamleitung sieht nur ihr Team, und das System erklärt jedes Recht."
     metric:
-      value: "-45 %"
-      label: "Kurzfristige Schichtwechsel in zwei Werken"
+      value: "3"
+      label: "Ebenen für Berechtigungen"
     body: |
-      ### Ausgangslage
-      Zwei Werke planten ihre Schichten getrennt, jedes in seiner eigenen Tabelle. Engpässe fielen oft erst am Vorabend auf.
+      ## Die Ausgangslage
+      Ein Hersteller in der Türkei hat zwei Werke und Teams im Außendienst. Jede Teamleitung soll nur ihre eigenen Leute sehen. Die Personalabteilung braucht den Überblick über alle. Dieses Beispiel beschreibt einen typischen Fall, keinen echten Kunden.
 
-      ### Vorgehen
-      Nach einer Schulung für 40 Schichtleitungen arbeiten beide Werke im selben Panel und sehen dieselben Lücken zur selben Zeit.
+      ## Rechte in drei Ebenen
+      {{PRODUCT_NAME}} prüft jedes Recht auf dem Server, in drei Ebenen:
+
+      - Die **Rolle** öffnet eine Aktion, zum Beispiel das Freigeben eines Urlaubsantrags.
+      - Eine **Zugriffsregel** grenzt die Datensätze ein, zum Beispiel auf ein Werk.
+      - Die **Feldebene** schließt einzelne Felder, zum Beispiel ein Urlaubskonto.
+
+      Das System kann erklären, warum eine Person ein Recht hat. Administratoren können nur Rechte vergeben, die sie selbst haben. Änderungen an Berechtigungen landen in einem Protokoll. Mehr dazu unter [Sichere Anmeldung, klare Rechte](feature:identity-access).
+
+      ## Urlaub aus beiden Werken an einem Ort
+      In [{{FIRST_APP_NAME}}](product:hrms-tr) sehen Teamleitungen das Team, das an sie berichtet. Die HR-Administration sieht alle Mitarbeitenden der Firmenumgebung. So laufen die Anträge beider Werke in einer Anwendung zusammen.
+
+      ## Teams im Außendienst
+      Der Code enthält eine Schnittstelle, über die mobile Geräte auch ohne Netz arbeiten und später abgleichen. Jede Installation wird registriert und lässt sich sperren. Telefonnummern speichert das System einheitlich im Format E.164.
+
+      ## Was nicht dazugehört
+      Schichtplanung gehört nicht zum Umfang von {{FIRST_APP_NAME}}. Die Anwendung beginnt mit Urlaubsanträgen.
+
+      ## Stand
+      Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. {{FIRST_APP_NAME}} ist in Entwicklung. Die [Schulung](service:schulung) als Dienstleistung ist geplant.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Was sich verändert hat"
+        heading: "Was im Code steht"
+        intro: "Gezählt am 25. Dezember 2026."
         items:
-          - value: "-45 %"
-            title: "kurzfristige Schichtwechsel"
-          - value: "2"
-            title: "Werke in einem Panel"
-          - value: "40"
-            title: "geschulte Schichtleitungen"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Aus erster Hand"
+          - value: "3"
+            title: "Ebenen für Rechte: Rolle, Zugriffsregel, Feld"
+          - value: "24"
+            title: "Operationen im API-Vertrag für Zugriff und Protokolle"
+          - value: "16"
+            title: "Operationen für den Abgleich mobiler Geräte"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "So ordnen Sie die Rechte"
         items:
-          - text: "Früher haben wir Lücken am Vorabend mit Telefonketten gestopft. Heute sehen wir Engpässe eine Woche früher und können in Ruhe planen."
-            title: "K. Yıldız"
-            image: portrait-yildiz
-            role: "Werksleiter, Atlas Ölçüm A.Ş. (Demo)"
+          - title: "Rollen festlegen"
+            text: "Legen Sie fest, wer Mitarbeitende, Teamleitung oder HR-Administration ist."
+          - title: "Datensätze eingrenzen"
+            text: "Grenzen Sie mit Zugriffsregeln ein, welche Datensätze eine Rolle sieht, zum Beispiel je Werk."
+          - title: "Felder schließen"
+            text: "Schließen Sie Felder, die nur wenige sehen sollen, zum Beispiel das Urlaubskonto."
+          - title: "Nachprüfen"
+            text: "Fragen Sie das System, warum eine Person ein Recht hat. Das System erklärt, woher das Recht kommt."
   en-GB:
     status: "published"
-    slug: "atlas-olcum"
-    title: "Atlas Ölçüm: shift planning without bottlenecks"
-    summary: "Two plants, two shift plans and bottlenecks that surfaced only the evening before: how a maker of measuring instruments now plans leave and shifts together."
+    slug: "clear-rights-across-several-plants"
+    former_slugs:
+      - "atlas-olcum"
+    title: "Industry with several plants: clear rights for every team"
+    eyebrow: "Industry"
+    summary: "An example for a manufacturer with two plants and field teams: every manager sees only their team, and the system explains every right."
     metric:
-      value: "-45%"
-      label: "Short-notice shift changes across two plants"
+      value: "3"
+      label: "Layers of permissions"
     body: |
-      ### Starting point
-      Two plants planned their shifts separately, each in its own spreadsheet. Bottlenecks often surfaced only the evening before.
+      ## The starting point
+      A manufacturer in Türkiye has two plants and field teams. Each manager should see only their own people. The HR department needs an overview of everyone. This example describes a typical case, not a real customer.
 
-      ### Approach
-      After training for 40 shift leads, both plants now work in the same panel and see the same gaps at the same time.
+      ## Rights in three layers
+      {{PRODUCT_NAME}} checks every right on the server, in three layers:
+
+      - The **role** opens an action, for example approving a leave request.
+      - An **access rule** narrows the records, for example to one plant.
+      - The **field level** closes single fields, for example a leave balance.
+
+      The system can explain why a person has a right. Administrators can only grant rights they hold themselves. Changes to permissions are written to a log. Read more under [Safe sign-in, clear rights](feature:identity-access).
+
+      ## Leave from both plants in one place
+      In [{{FIRST_APP_NAME}}](product:hrms-tr), managers see the team that reports to them. HR administrators see all employees on the company site. So the requests from both plants come together in one application.
+
+      ## Field teams
+      The code contains an interface that lets mobile devices work without a network and sync later. Every installation is registered and can be blocked. The system stores phone numbers in one format, E.164.
+
+      ## What is not included
+      Shift planning is outside the scope of {{FIRST_APP_NAME}}. The application starts with leave requests.
+
+      ## Status
+      The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. {{FIRST_APP_NAME}} is in development. [Training](service:schulung) as a service is planned.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "What changed"
+        heading: "What is in the code"
+        intro: "Counted on 25 December 2026."
         items:
-          - value: "-45%"
-            title: "short-notice shift changes"
-          - value: "2"
-            title: "plants in one panel"
-          - value: "40"
-            title: "trained shift leads"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "In their own words"
+          - value: "3"
+            title: "layers of rights: role, access rule, field"
+          - value: "24"
+            title: "operations in the API contract for access and logs"
+          - value: "16"
+            title: "operations for syncing mobile devices"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "How to arrange the rights"
         items:
-          - text: "We used to plug gaps the evening before with a frantic ring-round. Now we spot bottlenecks a week earlier and can plan calmly."
-            title: "K. Yıldız"
-            image: portrait-yildiz
-            role: "Plant Manager, Atlas Ölçüm A.Ş. (Demo)"
+          - title: "Set the roles"
+            text: "Decide who is an employee, a manager or an HR administrator."
+          - title: "Narrow the records"
+            text: "Use access rules to narrow which records a role sees, for example per plant."
+          - title: "Close fields"
+            text: "Close fields that only a few people should see, for example the leave balance."
+          - title: "Check"
+            text: "Ask the system why a person has a right. The system explains where the right comes from."
   tr-TR:
     status: "published"
-    slug: "atlas-olcum"
-    title: "Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı"
-    summary: "İki fabrika, iki ayrı vardiya planı ve ancak bir akşam önce fark edilen darboğazlar. Bir ölçüm cihazı üreticisi izinleri ve vardiyaları artık nasıl birlikte planlıyor?"
+    slug: "birden-cok-fabrikada-acik-yetkiler"
+    former_slugs:
+      - "atlas-olcum"
+    title: "Birden çok fabrikası olan üretici: her ekip için açık yetkiler"
+    eyebrow: "Sanayi"
+    summary: "Bu örnek iki fabrikası ve saha ekipleri olan bir üreticiyi anlatır. Her yönetici yalnız kendi ekibini görür. Sistem her yetkiyi açıklar."
     metric:
-      value: "-%45"
-      label: "İki fabrikada son dakika vardiya değişikliği"
+      value: "3"
+      label: "Yetki katmanı"
     body: |
-      ### Başlangıç
-      İki fabrika vardiyalarını ayrı ayrı, her biri kendi tablosunda planlıyordu. Darboğazlar çoğu zaman ancak bir akşam önce gün yüzüne çıkıyordu.
+      ## Başlangıç
+      Türkiye'de bir üreticinin iki fabrikası var. Şirketin saha ekipleri de var. Her yönetici yalnız kendi ekibini görmeli. İnsan kaynakları bölümü ise herkesi görmeli. Bu örnek gerçek bir müşteri değildir. Örnek, sık görülen bir durumu anlatır.
 
-      ### Yaklaşım
-      Önce 40 vardiya amiri eğitimden geçti. Artık iki fabrika aynı panelde çalışıyor ve aynı boşlukları aynı anda görüyor.
+      ## Üç katmanlı yetki
+      {{PRODUCT_NAME}} her yetkiyi sunucuda denetler. Denetimin üç katmanı vardır:
+
+      - **Rol** bir işi açar. Örneğin rol, izin talebini onaylama işini açar.
+      - **Erişim kuralı** kayıtları daraltır. Örneğin kural, kayıtları tek bir fabrikayla sınırlar.
+      - **Alan düzeyi** tek tek alanları kapatır. Örneğin izin bakiyesi alanı kapanır.
+
+      Sistem bir kişinin yetkisinin nedenini açıklayabilir. Yönetici yalnız kendi sahip olduğu yetkiyi başkasına verebilir. Sistem yetki değişikliklerini bir kayda yazar. Ayrıntılar [güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır.
+
+      ## İki fabrikanın izinleri tek yerde
+      [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasında yönetici kendisine bağlı ekibi görür. İnsan kaynakları yöneticisi şirket sitesindeki bütün çalışanları görür. Böylece iki fabrikanın talepleri tek uygulamada toplanır.
+
+      ## Saha ekipleri
+      Kodda mobil cihazlar için bir bağlantı noktası var. Cihaz bu sayede internet olmadan da çalışır. İnternet gelince cihaz verisini eşitler. Sistem her kurulumu kayda alır. Gerekirse kurulum kapatılabilir. Sistem telefon numaralarını tek bir biçimde saklar. Bu biçimin adı E.164'tür.
+
+      ## Neler dahil değil?
+      Vardiya planı {{FIRST_APP_NAME}} uygulamasının işi değildir. Uygulama izin talepleriyle başlar.
+
+      ## Bugünkü durum
+      Platform kodu ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. {{FIRST_APP_NAME}} geliştiriliyor. [Eğitim hizmeti](service:schulung) planlandı.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Neler değişti?"
+        heading: "Kodda neler var?"
+        intro: "Rakamları 25 Aralık 2026 Cuma günü saydık. API, programların birbiriyle konuştuğu kapıdır."
         items:
-          - value: "-%45"
-            title: "son dakika vardiya değişikliği"
-          - value: "2"
-            title: "fabrika tek panelde"
-          - value: "40"
-            title: "eğitim alan vardiya amiri"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Kendi sözleriyle"
+          - value: "3"
+            title: "yetki katmanı, yani rol, erişim kuralı ve alan"
+          - value: "24"
+            title: "erişim ve kayıt işlemi, API sözleşmesinde"
+          - value: "16"
+            title: "mobil cihaz eşitleme işlemi"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "Yetkileri nasıl düzenlerim?"
         items:
-          - text: "Eskiden boşlukları bir akşam önce, telaşla telefon üstüne telefon açarak kapatırdık. Şimdi darboğazları bir hafta önceden görüyor, planımızı sakin kafayla yapıyoruz."
-            title: "K. Yıldız"
-            image: portrait-yildiz
-            role: "Fabrika müdürü, Atlas Ölçüm A.Ş. (Demo)"
+          - title: "Rolleri belirleyin"
+            text: "Kimin çalışan, kimin yönetici olduğunu belirleyin. İnsan kaynakları yöneticisini de belirleyin."
+          - title: "Kayıtları daraltın"
+            text: "Bir rolün hangi kayıtları göreceğini erişim kuralıyla daraltın. Örneğin her fabrika için ayrı kural yazın."
+          - title: "Alanları kapatın"
+            text: "Az kişinin görmesi gereken alanları kapatın. Örneğin izin bakiyesini kapatın."
+          - title: "Denetleyin"
+            text: "Bir kişinin yetkisinin nedenini sisteme sorun. Sistem yetkinin nereden geldiğini açıklar."

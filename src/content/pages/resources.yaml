@@ -6,9 +6,9 @@ translations:
   de-DE:
     status: published
     title: Ressourcen
-    summary: Leitfäden in klarer Sprache, die erklären, wie {{PRODUCT_NAME}} gedacht und gebaut wird – und der kurze Weg zur technischen Dokumentation für alle, die tiefer einsteigen möchten.
+    summary: "Leitfäden in klarer Sprache: wie {{PRODUCT_NAME}} gebaut ist, was davon im Code steht und wo die technische Dokumentation mehr Tiefe bietet."
     body: |
-      Wo liegen meine Daten? Wer darf was ändern? Und was tut die KI, wenn niemand hinsieht? Unsere Leitfäden beantworten solche Fragen ohne Fachjargon. Daneben finden Sie Artikel, Berichte und Veranstaltungen rund um {{PRODUCT_NAME}}.
+      Wo liegen meine Daten? Wer darf was ändern? Und was darf die KI, wenn sie etwas vorschlägt? Unsere Leitfäden beantworten solche Fragen ohne Fachjargon. Jede Aussage beruht auf dem Code im Hauptzweig. Daneben finden Sie einen Statusbericht mit Zahlen und einen Artikel zu Urlaubsanträgen. Einen Überblick über alle Funktionen gibt die Seite [Plattform](page:platform).
     sections:
       - id: alle
         layout: resources
@@ -16,26 +16,26 @@ translations:
       - id: arten
         layout: iconlist
         heading: Was finde ich hier?
-        intro: "Vier Formate, ein Anspruch: Sie sollen nach der Lektüre mehr wissen und weniger rätseln."
+        intro: "Jedes Format hat dasselbe Ziel: Nach dem Lesen wissen Sie mehr und müssen weniger raten."
         items:
           - icon: signpost
             title: Leitfäden
             text: Schritt für Schritt erklärt, wie Freigaben, Datenschutz und das Panel zusammenspielen.
           - icon: chart
             title: Berichte
-            text: Zahlen und Beobachtungen aus dem Arbeitsalltag mittelständischer Unternehmen.
-          - icon: people
-            title: Veranstaltungen
-            text: Webinare und Gesprächsrunden, in denen Sie Ihre Fragen direkt an das Team richten.
+            text: Zahlen aus dem Code, jeweils mit dem Tag der Zählung.
           - icon: learn
             title: Artikel
-            text: Hintergründe und Gedanken zu offener Software, Personalwesen und Arbeit mit KI.
+            text: Hintergründe zu einzelnen Anwendungen, zum Beispiel zu Urlaubsanträgen.
+          - icon: clock
+            title: Neuigkeiten
+            text: Ereignisse mit echtem Datum, zum Beispiel neue Funktionen im Hauptzweig. Sie stehen auf der Seite [Neuigkeiten](page:news).
       - id: offene-frage
         layout: band
         align: end
         image: contact-hero
         heading: "Ihre Frage steht in keinem Leitfaden?"
-        intro: "Manche Antworten passen auf keine Seite, weil sie von Ihrem Betrieb abhängen. Schreiben Sie uns. Wir antworten mit dem, was wir wissen, und sagen ehrlich, was noch ungeklärt ist."
+        intro: "Manche Antworten passen auf keine Seite, weil sie von Ihrem Betrieb abhängen. Schreiben Sie uns. Wir antworten mit dem, was wir wissen, und sagen offen, was noch ungeklärt ist."
         links:
           - label: "Schreiben Sie uns"
             to: page:contact
@@ -45,16 +45,18 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technische Dokumentation
-        intro: Wie die Bausteine technisch ineinandergreifen und in welcher Reihenfolge sie entstehen, erklärt die Website für Entwickler. Weitere Projektunterlagen erhalten Sie auf Anfrage.
+        intro: Wie die Bausteine technisch ineinandergreifen, erklärt die Website für Entwickler. Der Quellcode liegt öffentlich in den Repositorys der Organisation.
         links:
           - label: Zur Website für Entwickler
             href: "{{DEV_SITE_URL}}"
+          - label: Zum Quellcode
+            href: "{{GITHUB_ORG_URL}}"
   en-GB:
     status: published
     title: Resources
-    summary: Plain-spoken guides to how {{PRODUCT_NAME}} is being designed and built, and a short path into the technical documentation for anyone who wants to go deeper.
+    summary: "Plain-spoken guides to how {{PRODUCT_NAME}} is built, what of it is in the code, and where the technical documentation gives more depth."
     body: |
-      Where does my data live? Who may change what? And what does the AI do when nobody is watching? Our guides answer questions like these without jargon. Alongside them are articles, reports and events about {{PRODUCT_NAME}}.
+      Where does my data live? Who may change what? And what may the AI do when it proposes something? Our guides answer questions like these without jargon. Every statement rests on the code in the main branch. Alongside them you will find a status report with numbers and an article on leave requests. The [platform](page:platform) page gives an overview of every feature.
     sections:
       - id: alle
         layout: resources
@@ -62,26 +64,26 @@ translations:
       - id: arten
         layout: iconlist
         heading: What will I find here?
-        intro: "Four formats, one ambition: after reading, you should know more and puzzle less."
+        intro: "Every format has the same aim: after reading, you should know more and guess less."
         items:
           - icon: signpost
             title: Guides
             text: Step-by-step explanations of how approvals, data protection and the panel work together.
           - icon: chart
             title: Reports
-            text: Figures and observations from the working lives of mid-sized companies.
-          - icon: people
-            title: Events
-            text: Webinars and round tables where you can put your questions straight to the team.
+            text: Numbers from the code, each with the day it was counted.
           - icon: learn
             title: Articles
-            text: Background and reflections on open software, HR and working alongside AI.
+            text: Background on single applications, for example on leave requests.
+          - icon: clock
+            title: News
+            text: Events with a real date, for example new features in the main branch. They are on the [news](page:news) page.
       - id: offene-frage
         layout: band
         align: end
         image: contact-hero
         heading: "Can't find your answer in our guides?"
-        intro: "Some answers will not fit on any page, because they depend on your business. Write to us. We will answer with what we know and say honestly what is still unresolved."
+        intro: "Some answers will not fit on any page, because they depend on your business. Write to us. We will answer with what we know and say openly what is still unresolved."
         links:
           - label: "Write to us"
             to: page:contact
@@ -91,16 +93,18 @@ translations:
       - id: dokumentation
         layout: links
         heading: Technical documentation
-        intro: The developer site explains how the building blocks fit together technically and in which order they are built. Further project documents are available on request.
+        intro: The developer site explains how the building blocks fit together technically. The source code is public in the organisation's repositories.
         links:
           - label: Go to the developer site
             href: "{{DEV_SITE_URL}}"
+          - label: Go to the source code
+            href: "{{GITHUB_ORG_URL}}"
   tr-TR:
     status: published
     title: Kaynaklar
-    summary: "{{PRODUCT_NAME}} platformunun nasıl tasarlandığını ve nasıl kurulduğunu sade bir dille anlatan rehberler. Daha derine inmek isteyenler için de teknik belgelere uzanan kısa bir yol."
+    summary: "{{PRODUCT_NAME}} platformunun nasıl kurulduğunu sade bir dille anlatan rehberler. Teknik ayrıntı isteyenler için geliştirici sitesine bir yol da var."
     body: |
-      Verileriniz nerede duruyor? Kim neyi değiştirebilir? Kimse başında değilken AI asistanı ne yapıyor? Rehberlerimiz bu soruları jargona boğmadan yanıtlıyor. Yanlarında {{PRODUCT_NAME}} platformu üzerine makaleler, raporlar ve etkinlikler de bulacaksınız.
+      Verileriniz nerede duruyor? Kim neyi değiştirebilir? Yapay zekâ bir öneri yapınca neye izni var? Rehberlerimiz bu soruları sade bir dille yanıtlar. Her bilgi ana daldaki koda dayanır. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Burada izin talepleri üzerine bir makale de bulacaksınız. Rakamlı durum raporunun Türkçesi henüz yayımlanmadı. Bütün işlevleri [platform](page:platform) sayfasında bulabilirsiniz.
     sections:
       - id: alle
         layout: resources
@@ -108,36 +112,38 @@ translations:
       - id: arten
         layout: iconlist
         heading: Burada neler bulurum?
-        intro: Dört biçim, tek bir hedef. Okumayı bitirdiğinizde daha çok şey bilir, daha az şey merak edersiniz.
+        intro: Her biçimin hedefi aynıdır. Okumayı bitirince daha çok şey bilirsiniz. Daha az tahmin yürütürsünüz.
         items:
           - icon: signpost
             title: Rehberler
-            text: Onayların, veri korumanın ve panelin birlikte nasıl işlediğini adım adım anlatır.
+            text: Rehber, onayların, veri korumanın ve panelin birlikte nasıl çalıştığını adım adım anlatır.
           - icon: chart
             title: Raporlar
-            text: Orta ölçekli şirketlerin iş hayatından rakamlar ve gözlemler.
-          - icon: people
-            title: Etkinlikler
-            text: Sorularınızı doğrudan ekibe yöneltebileceğiniz web seminerleri ve söyleşiler.
+            text: Rapor, koddan sayılan rakamları verir. Her raporda sayım günü yazar.
           - icon: learn
             title: Makaleler
-            text: Açık yazılım, insan kaynakları ve AI ile çalışmak üzerine arka plan yazıları ve düşünceler.
+            text: Makale, tek bir uygulamayı anlatır. Örneğin izin taleplerini anlatır.
+          - icon: clock
+            title: Haberler
+            text: Haber, gerçek tarihi olan bir olayı anlatır. Örneğin ana dala eklenen yeni işlevleri anlatır. Haberler [haberler](page:news) sayfasındadır.
       - id: offene-frage
         layout: band
         align: end
         image: contact-hero
         heading: "Sorunuzun yanıtı hiçbir rehberde yok mu?"
-        intro: "Bazı yanıtlar işletmenize bağlı olduğu için hiçbir sayfaya sığmaz. Bize yazın. Bildiklerimizle yanıt verelim, henüz netleşmeyen noktaları da açıkça söyleyelim."
+        intro: "Bazı yanıtlar işletmenize bağlıdır. Bu yüzden bu yanıtlar bir sayfaya sığmaz. Bize yazın. Bildiklerimizle yanıt veririz. Henüz netleşmeyen noktaları da açıkça söyleriz."
         links:
           - label: "Bize yazın"
             to: page:contact
             query: { intent: general }
-          - label: "Destek sayfasına git"
+          - label: "Destek sayfasına gidin"
             to: page:support
       - id: dokumentation
         layout: links
         heading: Teknik belgeler
-        intro: Yapı taşlarının teknik olarak birbirine nasıl bağlandığını ve hangi sırayla geliştirildiğini geliştirici sitesi anlatır. Diğer proje belgelerini istek üzerine paylaşırız.
+        intro: Geliştirici sitesi, yapı taşlarının teknik olarak nasıl bağlandığını anlatır. Kaynak kod, kuruluşun herkese açık kod depolarında durur.
         links:
-          - label: Geliştirici sitesine git
+          - label: Geliştirici sitesine gidin
             href: "{{DEV_SITE_URL}}"
+          - label: Kaynak koda gidin
+            href: "{{GITHUB_ORG_URL}}"

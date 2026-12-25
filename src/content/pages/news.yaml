@@ -2,14 +2,13 @@ id: news
 type: page
 owner: marketing
 image: news-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: Neuigkeiten
-    summary: "Was sich bei {{PRODUCT_NAME}} bewegt: Meldungen aus dem Produkt, dem Team und dem Kreis unserer Partner, frisch aufgeschrieben und ohne Umschweife."
+    summary: "Neuigkeiten zu {{PRODUCT_NAME}}: was in den Hauptzweig zusammengeführt wurde, jeweils mit echtem Datum und ohne erfundene Ereignisse."
     body: |
-      Neue Büros, neue Partner, neue Versionen: Hier lesen Sie, was sich bei uns tut.
+      Hier lesen Sie, was sich im Code von {{PRODUCT_NAME}} tut. Jede Meldung nennt ein echtes Datum. Meist ist es der Tag, an dem Code in den Hauptzweig zusammengeführt wurde. Einen Überblick über alle Funktionen gibt die Seite [Plattform](page:platform).
     sections:
       - id: alle
         layout: news
@@ -19,30 +18,31 @@ translations:
         align: center
         image: governance-hero
         heading: "Hinter jeder Meldung steht eine Entscheidung"
-        intro: "Wer verstehen will, warum wir so bauen und wer uns dabei trägt, findet bei Investor Relations die Zahlen, die Gremien und die Regeln, nach denen wir entscheiden."
+        intro: "Wer hinter {{PRODUCT_NAME}} steht und nach welchen Grundsätzen wir entscheiden, lesen Sie unter Investor Relations."
         links:
           - label: "Zu Investor Relations"
             to: page:investors
       - id: pressefakten
         layout: facts
-        demo: true
         heading: Fakten für die Presse
-        intro: Das Wichtigste auf einen Blick, für alle, die schnell einen belastbaren Absatz brauchen.
+        intro: Das Wichtigste auf einen Blick. Jede Angabe lässt sich belegen.
         items:
           - title: Was wir bauen
-            text: "{{PRODUCT_NAME}} ist ein SaaS-SDK auf Basis eines offenen Anwendungs-Frameworks und eines ERP-Systems: ein offenes Fundament für Unternehmensanwendungen. Das Produkt ist in Entwicklung."
-          - title: Standorte
-            text: Berlin, Istanbul und London, dazu ein Team, das über drei Zeitzonen verteilt arbeitet.
-          - title: Finanzierung
-            text: 8,5 Mio. € in einer gemeinsamen Runde für {{PRODUCT_NAME}} und {{IDENTITY_NAME}}, angeführt von {{INVESTOR_NAME}}, bekannt gegeben im November 2026.
+            text: "{{PRODUCT_NAME}} ist eine Plattform für Geschäftsanwendungen. Jede Firma erhält eine eigene Umgebung mit eigener Datenbank. Die erste Anwendung ist {{FIRST_APP_NAME}} für Urlaubsanträge."
+          - title: Stand
+            text: Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+          - title: Betrieb
+            text: Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen.
+          - title: Projektträger
+            text: "{{INVESTOR_NAME}} ist die Holding hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Beträge nennen wir nicht."
           - title: Lizenz
-            text: Unser eigener Code steht unter der MIT-Lizenz und ist öffentlich einsehbar.
+            text: "Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0."
           - title: Pressekontakt
-            text: presse@example.com, +49 30 1234567
+            text: Schreiben Sie uns über das [Kontaktformular](page:contact).
       - id: presse
         layout: cta
         heading: Sie schreiben über uns?
-        intro: Ob Interview, Hintergrundgespräch oder Bildmaterial in Druckqualität, unser Presseteam meldet sich innerhalb eines Werktags bei Ihnen.
+        intro: Für ein Interview oder ein Hintergrundgespräch schreiben Sie uns über das Kontaktformular. Wir antworten mit Angaben, die wir belegen können.
         links:
           - label: Presseanfrage senden
             to: page:contact
@@ -52,9 +52,9 @@ translations:
   en-GB:
     status: published
     title: News
-    summary: "What is new at {{PRODUCT_NAME}}: news from the product, the team and our circle of partners, written up promptly and without fuss."
+    summary: "News about {{PRODUCT_NAME}}: what was merged into the main branch, each item with a real date and without invented events."
     body: |
-      New offices, new partners, new releases: here is what is happening.
+      Here you can read what is happening in the code of {{PRODUCT_NAME}}. Every item names a real date. Most often it is the day code was merged into the main branch. The [platform](page:platform) page gives an overview of every feature.
     sections:
       - id: alle
         layout: news
@@ -64,30 +64,31 @@ translations:
         align: center
         image: governance-hero
         heading: "Behind every announcement lies a decision"
-        intro: "If you want to understand why we build as we do and who backs us, investor relations sets out the figures, the boards and the rules by which we decide."
+        intro: "Investor relations explains who stands behind {{PRODUCT_NAME}} and by which principles we decide."
         links:
           - label: "Go to investor relations"
             to: page:investors
       - id: pressefakten
         layout: facts
-        demo: true
         heading: Facts for the press
-        intro: The essentials at a glance, for anyone who needs a reliable paragraph in a hurry.
+        intro: The essentials at a glance. Every statement can be backed up.
         items:
           - title: What we build
-            text: "{{PRODUCT_NAME}} is a SaaS SDK built on an open application framework and an ERP system: an open foundation for business applications. The product is in development."
-          - title: Locations
-            text: Berlin, İstanbul and London, plus a team spread across three time zones.
-          - title: Funding
-            text: €8.5 million in a joint round for {{PRODUCT_NAME}} and {{IDENTITY_NAME}}, led by {{INVESTOR_NAME}} and announced in November 2026.
+            text: "{{PRODUCT_NAME}} is a platform for business applications. Every company gets its own site with its own database. The first application is {{FIRST_APP_NAME}}, for leave requests."
+          - title: Status
+            text: The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
+          - title: Hosting
+            text: The environments are to run with a European cloud provider.
+          - title: Project owner
+            text: "{{INVESTOR_NAME}} is the holding company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. We do not name amounts."
           - title: Licence
-            text: Our own code is released under the MIT licence and is open for anyone to read.
+            text: "The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0."
           - title: Press contact
-            text: press@example.com, +49 30 1234567
+            text: Write to us through the [contact form](page:contact).
       - id: presse
         layout: cta
         heading: Writing about us?
-        intro: Whether you need an interview, a background briefing or print-quality images, our press team will get back to you within one working day.
+        intro: For an interview or a background briefing, write to us through the contact form. We will answer with details we can back up.
         links:
           - label: Send a press enquiry
             to: page:contact
@@ -97,9 +98,9 @@ translations:
   tr-TR:
     status: published
     title: Haberler
-    summary: "{{PRODUCT_NAME}} dünyasında neler oluyor? Üründen, ekipten ve iş ortaklarımızın çevresinden haberler, sıcağı sıcağına ve lafı dolandırmadan."
+    summary: "{{PRODUCT_NAME}} haberleri ana dala eklenen kodu anlatır. Her haberin gerçek bir tarihi vardır. Bu sayfada uydurma olay yoktur."
     body: |
-      Yeni ofisler, yeni iş ortakları, yeni sürümler. Bizde neler olup bittiğini burada okuyabilirsiniz.
+      Bu sayfa {{PRODUCT_NAME}} kodundaki gelişmeleri anlatır. Her haber gerçek bir tarih taşır. Bu tarih çoğu zaman kodun ana dala eklendiği gündür. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Bütün işlevleri [platform](page:platform) sayfasında bulabilirsiniz.
     sections:
       - id: alle
         layout: news
@@ -109,32 +110,33 @@ translations:
         align: center
         image: governance-hero
         heading: "Her haberin ardında bir karar var"
-        intro: "Neden bu yolu seçtiğimizi ve bize kimin destek olduğunu merak ediyorsanız, yatırımcı ilişkileri sayfası rakamları, kurulları ve karar verirken uyduğumuz kuralları anlatır."
+        intro: "{{PRODUCT_NAME}} platformunun arkasında kim var? Kararları hangi ilkelere göre veriyoruz? Yatırımcı ilişkileri sayfası bunları anlatır."
         links:
-          - label: "Yatırımcı ilişkileri sayfasına git"
+          - label: "Yatırımcı ilişkileri sayfasına gidin"
             to: page:investors
       - id: pressefakten
         layout: facts
-        demo: true
         heading: Basın için bilgiler
-        intro: Hızla güvenilir bir paragrafa ihtiyaç duyanlar için en önemli bilgiler tek bakışta.
+        intro: En önemli bilgiler burada. Her bilgiyi kanıtlayabiliriz.
         items:
           - title: Ne geliştiriyoruz?
-            text: "{{PRODUCT_NAME}}, açık kaynaklı bir uygulama çatısı ve ERP sistemi üzerine kurulu bir SaaS SDK. İşletme uygulamaları için açık bir temel. Ürün geliştirme aşamasında."
-          - title: Ofisler
-            text: Berlin, İstanbul ve Londra. Ekibimiz ayrıca üç saat dilimine yayılarak çalışıyor.
-          - title: Yatırım
-            text: "{{PRODUCT_NAME}} ve {{IDENTITY_NAME}} için ortak bir turda 8,5 milyon avro. Tura {{INVESTOR_NAME}} öncülük etti, duyuru Kasım 2026'da yapıldı."
+            text: "{{PRODUCT_NAME}}, iş uygulamaları için bir platformdur. Her şirketin kendi sitesi ve kendi veritabanı olur. İlk uygulama {{FIRST_APP_NAME}} uygulamasıdır. Bu uygulama izin taleplerini yönetir."
+          - title: Bugünkü durum
+            text: Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
+          - title: Sunucular
+            text: Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak.
+          - title: Projenin sahibi
+            text: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Para tutarı paylaşmıyoruz."
           - title: Lisans
-            text: Kendi kodumuz MIT lisansıyla yayımlanıyor ve herkes okuyabiliyor.
+            text: "Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. {{FIRST_APP_NAME}} uygulaması GPL-3.0 lisansını kullanır."
           - title: Basın iletişimi
-            text: basin@example.com, +49 30 1234567
+            text: Bize [iletişim formundan](page:contact) yazın.
       - id: presse
         layout: cta
         heading: Hakkımızda mı yazıyorsunuz?
-        intro: Röportaj, arka plan görüşmesi ya da baskı kalitesinde görsel için basın ekibimiz bir iş günü içinde size yanıt verir.
+        intro: Röportaj ya da görüşme için iletişim formundan yazın. Kanıtlayabildiğimiz bilgilerle yanıt veririz.
         links:
-          - label: Basın talebi gönder
+          - label: Basın talebi gönderin
             to: page:contact
             query: { intent: media }
           - label: Şirketimizi tanıyın
