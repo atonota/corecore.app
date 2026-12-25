@@ -13,7 +13,7 @@ import { routeDates } from '../src/lib/dates.mjs';
 const DIST = 'dist';
 const walk = (dir: string): string[] => readdirSync(dir).flatMap((n) => (statSync(join(dir, n)).isDirectory() ? walk(join(dir, n)) : [join(dir, n)]));
 const html = (url: string) => readFileSync(join(DIST, `${url}.html`), 'utf8');
-const INDEXABLE = PAGES.filter((p) => !p.system);
+const INDEXABLE = PAGES.filter((p) => !p.noindex);
 const attr = (tag: string, name: string) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1];
 const headOf = (doc: string) => doc.slice(doc.indexOf('<head>') + 6, doc.indexOf('</head>'));
 const graphOf = (doc: string) => JSON.parse(doc.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? '{}')['@graph'] ?? [];
@@ -41,7 +41,7 @@ test('indexable pages say index and follow with full snippets; system pages say 
   const problems: string[] = [];
   for (const p of PAGES) {
     const doc = html(p.url);
-    const expected = p.system ? 'noindex, follow' : ROBOTS_OPEN;
+    const expected = p.noindex ? 'noindex, follow' : ROBOTS_OPEN;
     for (const name of ['robots', 'googlebot']) {
       const value = doc.match(new RegExp(`<meta name="${name}" content="([^"]+)">`))?.[1];
       if (value !== expected) problems.push(`${p.url}: ${name} "${value}"`);

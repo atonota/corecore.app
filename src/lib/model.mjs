@@ -54,6 +54,9 @@ export function buildModel(collections) {
         record,
         tr,
         system: !!page.system,
+        // Sample content (demo: true) is published but never indexed (owner's order, 25 December
+        // 2026): search engines and AI answers see only real content.
+        noindex: !!page.system || !!record.demo,
       });
     }
   }
@@ -80,6 +83,7 @@ export function buildModel(collections) {
           parentKey: `page:${template.parent}`,
           record,
           tr,
+          noindex: !!record.demo,
         });
       }
     }

@@ -8,7 +8,7 @@ import { BRAND_COLORS } from '../src/data/brand-colors.mjs';
 
 // Search and social metadata (YAYIN.md phase B): basic meta, Open Graph and X, schema.org JSON-LD,
 // Dublin Core, link attributes, web app manifest, llms.txt and the sitemap's lastmod.
-const indexable = PAGES.filter((p) => !p.system);
+const indexable = PAGES.filter((p) => !p.noindex);
 const fileOf = (url: string) => `dist/${url}.html`;
 const html = (url: string) => readFileSync(fileOf(url), 'utf8');
 const meta = (source: string, key: 'name' | 'property', value: string) => tags(source, 'meta').filter((m) => m[key] === value).map((m) => m.content);
@@ -107,7 +107,7 @@ test('Open Graph and X cards on every page; every social image exists at 1200x63
     expect(one(page, 'property', 'og:locale'), p.url).toBe(p.locale.replace('-', '_'));
     const others = model.alternates(p.key).filter((a: any) => a.route && a.locale !== p.locale).map((a: any) => a.locale.replace('-', '_'));
     expect(meta(page, 'property', 'og:locale:alternate'), p.url).toEqual(others);
-    if (!p.system) expect(one(page, 'property', 'og:url'), p.url).toBe(absoluteUrl(p.url));
+    if (!p.noindex) expect(one(page, 'property', 'og:url'), p.url).toBe(absoluteUrl(p.url));
     const image = one(page, 'property', 'og:image');
     expect(one(page, 'property', 'og:image:width')).toBe('1200');
     expect(one(page, 'property', 'og:image:height')).toBe('630');
@@ -162,7 +162,7 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
   for (const p of PAGES) {
     const page = html(p.url);
     const blocks = jsonLd(page);
-    if (p.system) {
+    if (p.noindex) {
       expect(blocks, p.url).toEqual([]);
       continue;
     }
@@ -217,7 +217,7 @@ test('llms.txt lists every published page; llms-full.txt carries the text of eac
     expect(llms, p.url).toContain(`](${absoluteUrl(p.url)}):`);
     expect(full, p.url).toContain(`URL: ${absoluteUrl(p.url)}\n`);
   }
-  for (const p of PAGES.filter((x) => x.system)) expect(llms, p.url).not.toContain(absoluteUrl(p.url));
+  for (const p of PAGES.filter((x) => x.noindex)) expect(llms, p.url).not.toContain(absoluteUrl(p.url));
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
   const entries = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>((?:<xhtml:link [^>]+\/>)+)(?:<image:image><image:loc>([^<]+)<\/image:loc><\/image:image>)?<\/url>/g)];
   expect(entries).toHaveLength(indexable.length);

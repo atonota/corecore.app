@@ -21,7 +21,7 @@ export const GET: APIRoute = async ({ props }) => {
   const model = await getModel();
   const home = model.get('page:home', code) as Route;
   const entries = model.routes
-    .filter((r: Route) => r.locale === code && !r.system && FEED_TYPES.includes(r.type))
+    .filter((r: Route) => r.locale === code && !r.noindex && FEED_TYPES.includes(r.type))
     .map((r: Route) => ({ r, updated: routeDates(r).modified as string }))
     .sort((a, b) => b.updated.localeCompare(a.updated) || a.r.url.localeCompare(b.r.url));
   const newest = entries[0]?.updated ?? routeDates(home).modified;

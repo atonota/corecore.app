@@ -21,7 +21,7 @@ const metas = (html: string, name: string) => tags(html, 'meta').filter((m) => m
 const systemFiles = new Set([
   'index.html',
   '404.html',
-  ...PAGES.filter((p) => p.system).flatMap((p) => [`${p.url}.html`, `${p.url}/index.html`]),
+  ...PAGES.filter((p) => p.noindex).flatMap((p) => [`${p.url}.html`, `${p.url}/index.html`]),
 ]);
 
 test('production defaults: the site lives at the root of its own domain; search indexing is on', () => {

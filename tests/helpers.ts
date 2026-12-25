@@ -6,10 +6,11 @@ import { LOCALES } from '../src/data/registry.mjs';
 /** The same model the site is built from. */
 export const model = buildModel(readContent().collections);
 
-export type TestPage = { key: string; id: string; type: string; locale: string; url: string; system: boolean };
+// system: a page that is never indexed (thank-you). noindex: system pages and sample records (demo: true).
+export type TestPage = { key: string; id: string; type: string; locale: string; url: string; system: boolean; noindex: boolean };
 
 /** Every published page in every locale (url is relative to the site base, without a trailing slash). */
-export const PAGES: TestPage[] = model.routes.map((r: any) => ({ key: r.key, id: r.id, type: r.type, locale: r.locale, url: r.url, system: !!r.system }));
+export const PAGES: TestPage[] = model.routes.map((r: any) => ({ key: r.key, id: r.id, type: r.type, locale: r.locale, url: r.url, system: !!r.system, noindex: !!r.noindex }));
 
 /** One page per template and locale, for the deeper checks (all widths, menus, 200% text). */
 const TEMPLATE_KEYS = [

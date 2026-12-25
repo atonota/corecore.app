@@ -139,7 +139,7 @@ let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
 ---
 
-<Base locale={locale} title={title} description={metaDescription(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system} demo={!!record.demo}>
+<Base locale={locale} title={title} description={metaDescription(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.noindex} demo={!!record.demo}>
   {
     isHome ? (
       <section class="hero" aria-labelledby="hero-title" data-demo={record.demo ? '' : undefined}>
