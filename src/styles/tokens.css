@@ -109,6 +109,9 @@
 
   /* Interaction */
   --hit: 44px;
+  /* Bottom sheet for table rows on phones: 80 % of the screen height (owner's rule, 25 December 2026). */
+  --sheet-h: 80vh;
+  --sheet-h-dynamic: 80dvh;
   --focus-bar: 3px;
 
   /* Motion: owner's contract, symmetric easeInOut cubic, positive durations both ways */

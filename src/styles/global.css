@@ -1216,6 +1216,178 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   min-width: 10rem;
 }
 
+/* ---------- Tables on phones: rows become a list, a press opens the bottom sheet ----------
+   TableSheet.astro sets data-table-list below 48rem. The table keeps its semantics; only the head
+   cell of each row stays visible and turns into a button. The other cells live in the sheet. */
+
+.table-hint {
+  margin-block-end: var(--sp-3);
+}
+
+.table-wrap[data-table-list] {
+  overflow: visible;
+  background: none;
+}
+
+.table-wrap[data-table-list] table {
+  /* Fixed layout: the list is exactly as wide as its column, even at 200 % text size. */
+  table-layout: fixed;
+  width: 100%;
+  min-width: 0;
+  border-collapse: separate;
+  border-spacing: 0 var(--sp-2);
+}
+
+.table-wrap[data-table-list] thead,
+.table-wrap[data-table-list] tbody td {
+  display: none;
+}
+
+.table-wrap[data-table-list] tbody th {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+  box-shadow: var(--sh-1);
+}
+
+.table-wrap[data-table-list] tbody th:has(.row-open-compact) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+}
+
+.row-open {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  width: 100%;
+  min-height: var(--hit);
+  padding: var(--sp-3) var(--sp-4);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--c-ink);
+  font: inherit;
+  font-weight: var(--fw-strong);
+  text-align: start;
+  cursor: pointer;
+}
+
+.row-open-label {
+  min-width: 0;
+  /* Only a word longer than the whole row may break (for example a cookie name at 200 % text). */
+  overflow-wrap: break-word;
+}
+
+.row-open .row-open-icon {
+  fill: currentColor;
+  flex: none;
+  color: var(--c-accent);
+}
+
+.row-open-compact {
+  width: auto;
+  padding-inline: var(--sp-3);
+  background: var(--c-surface-2);
+}
+
+.row-open:hover {
+  background: var(--c-surface-2);
+}
+
+.sheet {
+  position: fixed;
+  inset: auto 0 0;
+  width: 100%;
+  max-width: 100%;
+  height: var(--sheet-h);
+  max-height: var(--sheet-h);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-start-start-radius: var(--r-lg);
+  border-start-end-radius: var(--r-lg);
+  background: var(--c-bg);
+  color: var(--c-ink);
+  box-shadow: var(--sh-2);
+  overflow: hidden;
+}
+
+.sheet[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Browsers with dynamic viewport units: 80 % of the visible height, also while the address bar moves. */
+@supports (height: 1dvh) {
+  .sheet {
+    height: var(--sheet-h-dynamic);
+    max-height: var(--sheet-h-dynamic);
+  }
+}
+
+/* The snippet-free wrapper (data-nosnippet works on div elements) carries the sheet's column layout. */
+.sheet-inner {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.sheet::backdrop {
+  background: var(--scrim-color);
+  -webkit-backdrop-filter: blur(var(--scrim-blur));
+  backdrop-filter: blur(var(--scrim-blur));
+}
+
+.sheet-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-4) max(var(--gutter), env(safe-area-inset-right, 0px)) var(--sp-3) max(var(--gutter), env(safe-area-inset-left, 0px));
+  border-block-end: 1px solid var(--c-line);
+}
+
+.sheet-title {
+  margin: 0;
+  font-size: var(--fs-h3);
+}
+
+.sheet-close {
+  flex: none;
+}
+
+.sheet-body {
+  margin: 0;
+  flex: 1;
+  min-height: 0;
+  padding: var(--sp-4) max(var(--gutter), env(safe-area-inset-right, 0px)) calc(var(--sp-6) + env(safe-area-inset-bottom, 0px)) max(var(--gutter), env(safe-area-inset-left, 0px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sheet-body dt {
+  color: var(--c-ink-2);
+  font-weight: var(--fw-strong);
+}
+
+.sheet-body dd {
+  margin: var(--sp-1) 0 var(--sp-4);
+}
+
+.sheet-body .sheet-value-icon {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
 /* ---------- FAQ disclosures ---------- */
 .faq {
   display: grid;
@@ -1405,6 +1577,12 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   align-content: start;
   gap: var(--sp-3);
   color: var(--c-ink-2);
+}
+
+/* Status and cookie notes: kept out of search snippets (data-nosnippet), same rhythm as the column. */
+.footer-notes {
+  display: grid;
+  gap: var(--sp-3);
 }
 
 .footer-title {
