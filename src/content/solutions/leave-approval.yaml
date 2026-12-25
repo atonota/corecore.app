@@ -9,80 +9,139 @@ product_ids:
   - "platform"
 service_ids:
   - "einfuehrung"
-demo: true
 translations:
   de-DE:
     status: "published"
     slug: "urlaub-mit-freigabe"
     title: "Urlaub mit Freigabe"
-    summary: "Urlaubsanträge, die nicht mehr in Postfächern und Ablagekörben verschwinden, sondern sauber freigegeben und protokolliert werden."
+    summary: "Urlaubsanträge in {{FIRST_APP_NAME}}: Mitarbeitende stellen sie, die zuständige Führungskraft entscheidet, und die KI bereitet höchstens vor."
     metric:
-      value: "-70 %"
-      label: "Bearbeitungszeit je Urlaubsantrag"
+      value: "3"
+      label: "Rollen: Mitarbeitende, Führungskraft, Personalabteilung"
     body: |
-      ### Für wen?
-      Für Personalabteilungen und Führungskräfte, die Urlaub heute noch per E-Mail, Tabelle oder Papierformular verwalten.
+      ## Für wen?
+      Für Personalabteilungen und Führungskräfte in der Türkei, die Urlaub heute per E-Mail, Tabelle oder Papierformular verwalten.
 
-      ### Das Problem
-      Ein Antrag liegt tagelang im Ablagekorb, ein anderer geht im Postfach unter. Niemand sieht den aktuellen Stand, und am Jahresende stimmen die Urlaubskonten nicht.
+      ## Das Problem
+      Ein Antrag liegt tagelang im Postfach. Niemand sieht den aktuellen Stand. Später kann niemand sagen, wer was entschieden hat.
+
+      ## Was die Anwendung heute bietet
+      Der Urlaubsantrag ist der erste Baustein von [{{FIRST_APP_NAME}}](product:hrms-tr), der Personalanwendung für Unternehmen in der Türkei.
+
+      - Es gibt drei Rollen. Mitarbeitende sehen ihren eigenen Datensatz. Führungskräfte sehen ihr Team. Die Personalabteilung sieht alle Mitarbeitenden des Unternehmens.
+      - Mitarbeitende sehen, wer ihren Antrag freigeben wird.
+      - Eine Führungskraft ändert bei einem Antrag aus ihrem Team nur den Status. Datum, Urlaubsart und Beschreibung lehnt der Server als Änderung ab.
+      - Führungskräfte und Personalabteilung können ihre eigenen Anträge nicht freigeben.
+      - Das Urlaubskonto ist auf Feldebene geschützt. Führungskräfte und Personalabteilung dürfen es lesen.
+      - Die Personalabteilung kann einen eingereichten Antrag stornieren und eine korrigierte Kopie anlegen.
+      - Urlaubsanträge lassen sich nicht direkt mit anderen Personen teilen. So gilt immer die normale Zugriffsregel.
+
+      ## Die KI bereitet vor, ein Mensch entscheidet
+      Die KI kann eine Freigabe vorbereiten. Sie erstellt dabei nur einen Vorschlag. Die Vorschau zeigt die Version des Antrags und die Änderung des Status. Gibt eine Person den Vorschlag frei, prüft das System ihre Rechte noch einmal. Erst dann wird der Antrag freigegeben. Das KI-Protokoll hält den Vorgang fest. Mehr dazu unter [KI mit Freigabe](solution:approved-ai).
+
+      ## Was nicht dazugehört
+      Die Lohnabrechnung gehört heute nicht zum Umfang der Anwendung.
+
+      ## Stand
+      {{FIRST_APP_NAME}} ist eine eigene Anwendung in einem eigenen Repository unter der Lizenz GPL-3.0. Sie ist in Entwicklung. Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Der Ansatz in drei Schritten"
         items:
-          - title: "Antrag im Panel"
-            text: "Mitarbeitende stellen den Antrag im Panel, auch auf dem Smartphone. Kein Formular muss mehr von Hand zu Hand wandern."
+          - title: "Antrag stellen"
+            text: "Mitarbeitende stellen den Antrag im Panel. Sie sehen dort, wer ihn freigeben wird."
           - title: "Freigabe"
-            text: "Die Führungskraft entscheidet. Der KI-Assistent kann die Freigabe vorbereiten, das letzte Wort hat aber immer ein Mensch."
-          - title: "Protokoll"
-            text: "Jede Entscheidung wird protokolliert. Wer wann was entschieden hat, bleibt später nachvollziehbar."
+            text: "Die zuständige Führungskraft entscheidet. Die KI kann die Freigabe als Vorschlag vorbereiten. Das letzte Wort hat immer ein Mensch."
+          - title: "Nachvollziehbar"
+            text: "Die Entscheidung ändert den Status des Antrags. Hat die KI die Freigabe vorbereitet, hält das KI-Protokoll Vorschlag und Entscheidung fest."
   en-GB:
     status: "published"
     slug: "leave-with-approval"
     title: "Leave with approval"
-    summary: "Leave requests that no longer vanish into inboxes and in-trays, but are approved properly and logged."
+    summary: "Leave requests in {{FIRST_APP_NAME}}: employees submit them, the responsible manager decides, and the AI does no more than prepare."
     metric:
-      value: "-70%"
-      label: "Handling time per leave request"
+      value: "3"
+      label: "Roles: employee, manager, HR"
     body: |
-      ### Who is it for?
-      For HR teams and managers who still handle leave by email, spreadsheet or paper form.
+      ## Who is it for?
+      For HR teams and managers in Türkiye who still handle leave by email, spreadsheet or paper form.
 
-      ### The problem
-      One request sits in an in-tray for days, another sinks without trace in an inbox. Nobody sees the current state, and at the end of the year the leave balances do not add up.
+      ## The problem
+      A request sits in an inbox for days. Nobody sees the current state. Later nobody can say who decided what.
+
+      ## What the application offers today
+      The leave request is the first building block of [{{FIRST_APP_NAME}}](product:hrms-tr), the HR application for companies in Türkiye.
+
+      - There are three roles. Employees see their own record. Managers see their team. HR sees every employee of the company.
+      - Employees see who will approve their request.
+      - On a request from their team, a manager changes only the status. The server refuses changes to the dates, the leave type and the description.
+      - Managers and HR cannot approve their own requests.
+      - The leave balance is protected at field level. Managers and HR may read it.
+      - HR can cancel a submitted request and create a corrected copy.
+      - Leave requests cannot be shared directly with other people. So the normal access rule always applies.
+
+      ## The AI prepares, a person decides
+      The AI can prepare an approval. In doing so it only creates a proposal. The preview shows the version of the request and the change of status. When a person approves the proposal, the system checks their rights once more. Only then is the request approved. The AI log records the process. More under [AI with approval](solution:approved-ai).
+
+      ## What is not included
+      Payroll is not part of the application's scope today.
+
+      ## Status
+      {{FIRST_APP_NAME}} is a separate application in its own repository under the GPL-3.0 licence. It is in development. The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "The approach in three steps"
         items:
-          - title: "Request in the panel"
-            text: "Employees submit the request in the panel, on their phone too. No form has to travel from hand to hand any more."
+          - title: "Submit the request"
+            text: "Employees submit the request in the panel. There they see who will approve it."
           - title: "Approval"
-            text: "The manager decides. The AI assistant can prepare the approval, but a person always has the final word."
-          - title: "Log"
-            text: "Every decision is logged. Who decided what, and when, can be traced later."
+            text: "The responsible manager decides. The AI can prepare the approval as a proposal. A person always has the final word."
+          - title: "Traceable"
+            text: "The decision changes the status of the request. If the AI prepared the approval, the AI log records the proposal and the decision."
   tr-TR:
     status: "published"
     slug: "onayli-izin-yonetimi"
     title: "Onaylı izin yönetimi"
-    summary: "Artık e-posta kutularında ve evrak sepetlerinde kaybolmayan, düzgünce onaylanıp kayda geçen izin talepleri."
+    summary: "{{FIRST_APP_NAME}} içinde izin talebini çalışan açar. Kararı ilgili yönetici verir. Yapay zekâ en fazla bu kararı önceden hazırlar."
     metric:
-      value: "-%70"
-      label: "İzin talebi başına işlem süresi"
+      value: "3"
+      label: "ayrı rol: çalışan, yönetici ve insan kaynakları"
     body: |
-      ### Kimler için?
-      İzinleri hâlâ e-postayla, tabloyla ya da kâğıt formla yöneten insan kaynakları ekipleri ve yöneticiler için.
+      ## Kimler için?
+      Bu çözüm, Türkiye'deki insan kaynakları ekipleri ve yöneticiler içindir. Bu ekipler izinleri bugün e-postayla, tabloyla ya da kâğıt formla yönetir.
 
-      ### Sorun
-      Bir talep günlerce bir evrak sepetinde bekler, bir başkası e-posta kutusunda iz bırakmadan kaybolur. Güncel durumu kimse göremez ve yıl sonunda izin bakiyeleri bir türlü tutmaz.
+      ## Sorun
+      Bir talep günlerce e-posta kutusunda bekler. Güncel durumu kimse görmez. Sonra kimin neye karar verdiğini kimse söyleyemez.
+
+      ## Uygulama bugün neler sunuyor?
+      İzin talebi, [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasının ilk parçasıdır. {{FIRST_APP_NAME}}, Türkiye'deki şirketler için insan kaynakları uygulamasıdır.
+
+      - Uygulamada üç rol vardır. Çalışan kendi kaydını görür. Yönetici kendi ekibini görür. İnsan kaynakları şirketin bütün çalışanlarını görür.
+      - Çalışan, talebini kimin onaylayacağını görür.
+      - Yönetici, ekibindeki bir talepte yalnız durumu değiştirir. Sunucu tarih, izin türü ve açıklama değişikliğini reddeder.
+      - Yönetici kendi talebini onaylayamaz. İnsan kaynakları da kendi talebini onaylayamaz.
+      - İzin bakiyesi alan düzeyinde korunur. Bu alanı yönetici ve insan kaynakları okuyabilir.
+      - İnsan kaynakları gönderilmiş bir talebi iptal edebilir. Sonra talebin düzeltilmiş bir kopyasını açabilir.
+      - İzin talepleri başka kişilerle doğrudan paylaşılamaz. Böylece her zaman olağan erişim kuralı geçerli olur.
+
+      ## Yapay zekâ hazırlar, insan karar verir
+      Yapay zekâ bir onayı hazırlayabilir. Yapay zekâ bunu yaparken yalnız bir öneri oluşturur. Önizleme, talebin sürümünü ve durum değişikliğini gösterir. Bir kişi öneriyi onaylarsa sistem bu kişinin yetkisini yeniden denetler. Talep ancak bundan sonra onaylanır. Sistem bu işlemi yapay zekâ kaydına yazar. Ayrıntılar [onaylı yapay zekâ](solution:approved-ai) sayfasındadır.
+
+      ## Kapsam dışında kalanlar
+      Bordro hesabı bugün uygulamanın kapsamında değildir.
+
+      ## Bugünkü durum
+      {{FIRST_APP_NAME}} ayrı bir uygulamadır. Kodu kendi deposunda durur. Uygulama GPL-3.0 lisansını kullanır. Uygulama geliştiriliyor. Platformun kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Üç adımda çözüm"
         items:
-          - title: "Panelden talep"
-            text: "Çalışanlar talebi panelden, gerekirse telefonlarından açar. Hiçbir formun artık elden ele dolaşması gerekmez."
+          - title: "Talebi açma"
+            text: "Çalışan talebini panelde açar. Talebi kimin onaylayacağını da orada görür."
           - title: "Onay"
-            text: "Kararı yönetici verir. AI asistanı onayı hazırlayabilir, ama son söz her zaman bir insanındır."
-          - title: "Kayıt"
-            text: "Her karar kayda geçer. Kimin neye ne zaman karar verdiği sonradan izlenebilir."
+            text: "Kararı ilgili yönetici verir. Yapay zekâ onayı bir öneri olarak hazırlayabilir. Son söz her zaman bir insanındır."
+          - title: "İzlenebilir karar"
+            text: "Karar, talebin durumunu değiştirir. Yapay zekâ onayı hazırladıysa sistem öneriyi ve kararı yapay zekâ kaydına yazar."

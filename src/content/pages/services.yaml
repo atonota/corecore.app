@@ -2,40 +2,40 @@ id: services
 type: page
 owner: marketing
 image: services-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: Dienstleistungen
-    summary: "Einführung, Schulung, Betreuung und Integrationen rund um {{PRODUCT_NAME}} – von Menschen, die erst Ihre Abläufe verstehen wollen, bevor sie etwas einrichten."
+    summary: "Einführung, Schulung, Integrationen sowie Betreuung und Wartung für {{PRODUCT_NAME}}: was jede Leistung umfassen soll. Alle Leistungen sind geplant."
     body: |
-      Gute Software allein verändert noch keinen Arbeitsalltag. Unser Team begleitet Sie vom ersten Gespräch bis zum laufenden Betrieb, und jede Leistung ist auf die Produkte von {{PRODUCT_NAME}} abgestimmt.
+      Jede Leistung baut auf dem auf, was die [Plattform](page:platform) im Code mitbringt. Keine Leistung kann beginnen, bevor die Umgebungen installiert sind. Deshalb sind alle Leistungen heute geplant.
+
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: alle
         layout: services
         heading: Alle Dienstleistungen
       - id: ablauf
         layout: steps
-        demo: true
-        heading: So verläuft eine Zusammenarbeit
-        intro: Kein Projekt beginnt mit einem Formular, sondern mit einem Gespräch. Danach folgen fünf Etappen, und bei jeder wissen Sie, wer gerade am Zug ist.
+        heading: So soll eine Zusammenarbeit verlaufen
+        intro: "Jedes Projekt beginnt mit einem Gespräch. Danach folgen fünf Etappen. Bei jeder wissen Sie, wer gerade am Zug ist."
         items:
           - title: Erstgespräch
-            text: Eine Stunde, ein Bildschirm, Ihre Fragen. Wir hören zu, bevor wir irgendetwas vorschlagen, und sagen offen, was das Produkt heute kann.
+            text: "Sie stellen Ihre Fragen. Wir sagen offen, was im Code vorhanden ist und was geplant ist."
           - title: Bestandsaufnahme
-            text: Wir sitzen mit Ihren Leuten zusammen und zeichnen Abläufe, Rollen und Datenquellen auf. Am Ende steht ein kurzer Plan mit klarem Umfang und festem Preis.
+            text: "Gemeinsam mit Ihren Leuten halten wir Abläufe, Rollen und Datenquellen fest. Am Ende steht ein kurzer Plan mit klarem Umfang."
           - title: Einführung
-            text: Ein festes Team richtet Ihre Umgebung ein, übernimmt Ihre Daten und prüft sie mit Ihnen, Stichprobe für Stichprobe.
+            text: "Ihr Unternehmen erhält einen eigenen Bereich mit eigener Datenbank. Das System prüft Ihre Tabellen vor dem Import."
           - title: Schulung
-            text: Kurze Einheiten mit Ihren eigenen Daten. Führungskräfte entscheiden danach in Sekunden über einen Antrag, auch auf dem Smartphone.
+            text: "Jede Rolle lernt ihre Aufgaben im Panel. Die Hilfe im Produkt erklärt Felder und Seiten."
           - title: Betreuung
-            text: Updates, Sicherungen und Überwachung übernehmen wir. Sie erhalten jeden Monat einen kurzen Bericht und eine feste Ansprechperson.
+            text: "Updates laufen in kleinen Gruppen. Jedes Unternehmen hat ein eigenes Wartungsfenster."
       - id: nach-dem-start
         layout: band
         align: center
         image: support-hero
-        heading: "Wir bleiben, wenn der Alltag beginnt"
-        intro: "Nach dem Start lassen wir Sie nicht allein. Unser Betreuungsteam soll Ihre Einrichtung kennen, in Ihrer Sprache antworten und eingreifen, bevor aus einer Kleinigkeit ein Stillstand wird."
+        heading: "Nach dem Start: Zugriff nur mit Ihrer Freigabe"
+        intro: "Unser Support sieht Ihre Daten nur, wenn Ihr Unternehmen zustimmt. Die Freigabe gilt 3, 6, 12 oder 24 Stunden und endet danach von selbst. Ziehen Sie sie zurück, endet die Sitzung sofort."
         links:
           - label: "Gespräch vereinbaren"
             to: page:contact
@@ -44,41 +44,38 @@ translations:
             to: service:betreuung
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: Was in jeder Leistung steckt
-        intro: Ganz gleich, ob Sie nur eine Schulung buchen oder die ganze Einführung, diese Zusagen gelten immer.
+        heading: Was jede Leistung trägt
+        intro: "Diese Grundsätze stützen sich auf Funktionen, die im Code vorhanden sind. Sie gelten für jede Leistung."
         items:
-          - title: Ein festes Team
-            icon: people
-            text: Dieselben Menschen vom Erstgespräch bis zum Start. Sie müssen Ihre Geschichte nur einmal erzählen.
-          - title: Fester Preis
-            icon: coin
-            text: Umfang und Preis stehen vor dem Start fest, in Euro und ohne Kleingedrucktes.
-          - title: Geprüfte Daten
+          - title: Ehrlicher Stand
             icon: check
-            text: Jede Datenübernahme prüfen wir gemeinsam mit Ihnen in Stichproben.
-          - title: Lernen am eigenen Fall
-            icon: learn
-            text: Geschult wird an Ihren eigenen Daten, nicht an Lehrbuchbeispielen.
-          - title: Dokumentation
+            text: "Wir trennen klar, was im Code vorhanden ist und was geplant ist."
+          - title: Prüfung vor dem Import
+            icon: database
+            text: "Das System prüft eine Tabellendatei, bevor Daten übernommen werden. Die Prüfung schreibt nichts."
+          - title: Zugriff nur mit Freigabe
+            icon: key
+            text: "Der Support arbeitet in Ihren Daten nur mit Ihrer Zustimmung. Der Server prüft die Zustimmung bei jeder Anfrage erneut."
+          - title: Ihre Daten bleiben Ihre
+            icon: transfer
+            text: "Listen lassen sich als CSV exportieren. Eine Administratorin oder ein Administrator kann alle Datensätze und Anhänge als ein Paket anfordern."
+          - title: Offene Verträge
             icon: log
-            text: Jede Einrichtung und jede Integration erhält eine kurze, verständliche Beschreibung.
-          - title: Drei Sprachen
+            text: "Die Schnittstellen sind in 27 OpenAPI-Verträgen beschrieben, gezählt am 25. Dezember 2026."
+          - title: Zwei Produktsprachen
             icon: globe
-            text: Beratung und Unterlagen auf Deutsch, Englisch oder Türkisch, ganz wie Ihr Team es braucht.
+            text: "Die Oberfläche des Produkts gibt es auf Englisch und Türkisch."
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Aus einem Pilotprojekt
+        heading: Unser Grundsatz
         items:
-          - text: Sie haben zuerst zugehört, dann gezeichnet und erst ganz am Ende eingerichtet. Am Starttag wusste jede Schichtleitung, wo sie klicken muss.
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: Leiterin Personal, Nordlicht Logistik GmbH (Demo)
+          - text: "Zuerst verstehen wir Ihren Ablauf. Dann richten wir nur das ein, was der Code wirklich kann."
+            title: Grundsatz unserer Dienstleistungen
+            role: Einführung und Betreuung
       - id: start
         layout: cta
         heading: Erzählen Sie uns von Ihrem Betrieb
-        intro: Ein erstes Gespräch kostet nichts und verpflichtet zu nichts. Danach wissen Sie, welche Leistung Ihnen wirklich hilft und welche Sie getrost weglassen können.
+        intro: "Im ersten Gespräch klären wir, welche Leistung Ihnen hilft und welche Sie weglassen können. Beginnen kann die Leistung, sobald die Umgebungen installiert sind."
         links:
           - label: Gespräch vereinbaren
             to: page:contact
@@ -88,35 +85,36 @@ translations:
   en-GB:
     status: published
     title: Services
-    summary: "Implementation, training, managed support and integrations around {{PRODUCT_NAME}} – from people who want to understand how you work before they set anything up."
+    summary: "Implementation, training, integrations and managed support for {{PRODUCT_NAME}}: what each service is meant to include. All services are planned."
     body: |
-      Good software alone does not change a working day. Our team stays with you from the first conversation to day-to-day operation, and every service is shaped around the {{PRODUCT_NAME}} products.
+      Every service builds on what the [platform](page:platform) brings in its code. No service can start before the environments are installed. That is why all services are planned today.
+
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: alle
         layout: services
         heading: All services
       - id: ablauf
         layout: steps
-        demo: true
-        heading: How an engagement runs
-        intro: No project starts with a form. It starts with a conversation. Five stages follow, and at each one you know whose move it is.
+        heading: How an engagement is meant to run
+        intro: "Every project starts with a conversation. Five stages follow. At each one you know whose move it is."
         items:
           - title: First conversation
-            text: One hour, one screen, your questions. We listen before we suggest anything, and say openly what the product can do today.
+            text: "You ask your questions. We say openly what is in the code and what is planned."
           - title: Discovery
-            text: We sit down with your people and map processes, roles and data sources. At the end comes a short plan with a clear scope and a fixed price.
+            text: "Together with your people we record processes, roles and data sources. At the end comes a short plan with a clear scope."
           - title: Implementation
-            text: A dedicated team sets up your environment, brings your data across and checks it with you, sample by sample.
+            text: "Your company gets its own area with its own database. The system checks your tables before the import."
           - title: Training
-            text: Short sessions using your own data. Afterwards, managers decide on a request in seconds, even on a phone.
+            text: "Each role learns its tasks in the panel. The help in the product explains fields and pages."
           - title: Managed support
-            text: We take care of updates, backups and monitoring. Every month you receive a short report, and you always have a named contact.
+            text: "Updates run in small groups. Every company has its own maintenance window."
       - id: nach-dem-start
         layout: band
         align: center
         image: support-hero
-        heading: "We stay when everyday work begins"
-        intro: "We do not leave you alone after go-live. Our support team is meant to know your set-up, answer in your language and step in before a small snag becomes a standstill."
+        heading: "After the start: access only with your approval"
+        intro: "Our support sees your data only if your company agrees. The approval lasts 3, 6, 12 or 24 hours and then ends by itself. If you withdraw it, the session ends at once."
         links:
           - label: "Arrange a conversation"
             to: page:contact
@@ -125,41 +123,38 @@ translations:
             to: service:betreuung
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: What comes with every service
-        intro: Whether you book a single training session or the full implementation, these promises always hold.
+        heading: What carries every service
+        intro: "These principles rest on functions that exist in the code. They apply to every service."
         items:
-          - title: A dedicated team
-            icon: people
-            text: The same people from the first conversation to go-live. Nobody has to hear your story twice.
-          - title: A fixed price
-            icon: coin
-            text: Scope and price are agreed before work starts, in euros and with no small print.
-          - title: Checked data
+          - title: An honest status
             icon: check
-            text: Every data migration is spot-checked together with you.
-          - title: Learning on real cases
-            icon: learn
-            text: Training uses your own data, not textbook examples.
-          - title: Documentation
+            text: "We separate clearly what is in the code and what is planned."
+          - title: A check before the import
+            icon: database
+            text: "The system checks a table file before data is brought across. The check writes nothing."
+          - title: Access only with approval
+            icon: key
+            text: "Support works in your data only with your consent. The server checks the consent again on every request."
+          - title: Your data stays yours
+            icon: transfer
+            text: "Lists can be exported as CSV. An administrator can request all records and attachments as one package."
+          - title: Open contracts
             icon: log
-            text: Every set-up and every integration comes with a short, readable description.
-          - title: Three languages
+            text: "The interfaces are described in 27 OpenAPI contracts, counted on 25 December 2026."
+          - title: Two product languages
             icon: globe
-            text: Advice and documents in German, English or Turkish, just as your team needs them.
+            text: "The product interface is available in English and Turkish."
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: From a pilot project
+        heading: Our principle
         items:
-          - text: They listened first, then sketched, and only at the very end did they set anything up. On go-live day every shift lead knew exactly where to click.
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: Head of HR, Nordlicht Logistik GmbH (Demo)
+          - text: "First we understand how you work. Then we set up only what the code can really do."
+            title: Principle of our services
+            role: Implementation and support
       - id: start
         layout: cta
         heading: Tell us about your business
-        intro: A first conversation costs nothing and commits you to nothing. Afterwards you will know which service truly helps, and which you can safely leave out.
+        intro: "In a first conversation we clarify which service helps you and which you can leave out. A service can start as soon as the environments are installed."
         links:
           - label: Arrange a conversation
             to: page:contact
@@ -169,35 +164,36 @@ translations:
   tr-TR:
     status: published
     title: Hizmetler
-    summary: "{{PRODUCT_NAME}} platformu için kurulum, eğitim, bakım ve entegrasyon hizmetleri. Bu hizmetleri, tek bir ayara dokunmadan önce işinizi anlamak isteyen bir ekip veriyor."
+    summary: "{{PRODUCT_NAME}} için kurulum, eğitim, entegrasyon, bakım ve destek. Her hizmetin neleri kapsayacağını anlatıyoruz. Hizmetlerin hepsi planlandı."
     body: |
-      İyi bir yazılım, tek başına kimsenin iş gününü değiştirmez. Ekibimiz ilk görüşmeden günlük işleyişe kadar yanınızda durur. Her hizmetimiz {{PRODUCT_NAME}} ürünlerine göre biçimlenir.
+      Her hizmet, [platformun](page:platform) kodda getirdiği parçalara dayanır. Ortamlar kurulmadan hiçbir hizmet başlayamaz. Bu yüzden bugün bütün hizmetler planlandı.
+
+      Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: alle
         layout: services
         heading: Bütün hizmetler
       - id: ablauf
         layout: steps
-        demo: true
-        heading: Bir iş birliği nasıl ilerler?
-        intro: Hiçbir proje bir formla başlamaz, bir sohbetle başlar. Ardından beş aşama gelir. Her aşamada sıranın kimde olduğunu bilirsiniz.
+        heading: Bir iş birliği nasıl ilerleyecek?
+        intro: "Her proje bir görüşmeyle başlar. Ardından beş aşama gelir. Her aşamada sıranın kimde olduğunu bilirsiniz."
         items:
           - title: İlk görüşme
-            text: Bir saat, bir ekran ve sizin sorularınız. Bir şey önermeden önce dinleriz. Ürünün bugün neler yapabildiğini de açıkça söyleriz.
+            text: "Siz sorularınızı sorarsınız. Biz neyin kodda olduğunu açıkça söyleriz. Neyin planlandığını da söyleriz."
           - title: Keşif
-            text: Ekibinizle aynı masaya oturur, süreçlerin, rollerin ve veri kaynaklarının haritasını çıkarırız. Sonunda elinizde kapsamı belli, fiyatı sabit kısa bir plan olur.
+            text: "Ekibinizle birlikte iş akışlarını, rolleri ve veri kaynaklarını yazarız. Sonunda kapsamı belli kısa bir plan çıkar."
           - title: Kurulum
-            text: Size ayrılmış bir ekip ortamınızı kurar, verilerinizi taşır ve sizinle birlikte örnek örnek kontrol eder.
+            text: "Şirketiniz kendine ait bir alan alır. Bu alanın ayrı bir veritabanı vardır. Sistem tablolarınızı aktarımdan önce denetler."
           - title: Eğitim
-            text: Kendi verilerinizle kısa oturumlar. Yöneticiler bundan sonra bir talebi saniyeler içinde, telefondan bile karara bağlar.
+            text: "Her rol paneldeki kendi işini öğrenir. Üründeki yardım metinleri alanları ve sayfaları anlatır."
           - title: Bakım ve destek
-            text: Güncellemeleri, yedekleri ve izlemeyi biz üstleniriz. Her ay kısa bir rapor alırsınız ve her zaman adıyla bildiğiniz bir muhatabınız olur.
+            text: "Güncellemeler küçük gruplar hâlinde yapılır. Her şirketin kendi bakım aralığı vardır."
       - id: nach-dem-start
         layout: band
         align: center
         image: support-hero
-        heading: "Günlük iş başladığında da yanınızdayız"
-        intro: "Canlıya geçtikten sonra sizi yalnız bırakmayız. Destek ekibimiz kurulumunuzu tanıyacak, sizin dilinizde yanıt verecek ve küçük bir aksaklık işi durdurmadan devreye girecek."
+        heading: "Başlangıçtan sonra erişim yalnız sizin onayınızla olur"
+        intro: "Destek ekibimiz verinizi yalnız şirketiniz onay verirse görür. Onay 3, 6, 12 ya da 24 saat sürer. Süre bitince onay kendiliğinden kapanır. Onayı geri alırsanız oturum hemen kapanır."
         links:
           - label: "Görüşme ayarla"
             to: page:contact
@@ -206,41 +202,38 @@ translations:
             to: service:betreuung
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: Her hizmette geçerli sözlerimiz
-        intro: İster yalnızca tek bir eğitim alın, ister kurulumun tamamını bize bırakın, şu sözler her zaman geçerlidir.
+        heading: Her hizmetin dayandığı ilkeler
+        intro: "Bu ilkeler koddaki özelliklere dayanır. Bu ilkeler her hizmette geçerlidir."
         items:
-          - title: Size ayrılmış ekip
-            icon: people
-            text: İlk görüşmeden canlıya geçişe kadar aynı insanlar. Hikâyenizi kimseye iki kez anlatmazsınız.
-          - title: Sabit fiyat
-            icon: coin
-            text: Kapsam ve fiyat, iş başlamadan avro cinsinden belirlenir. Küçük puntolu sürprizler olmaz.
-          - title: Denetlenmiş veri
+          - title: Dürüst durum bilgisi
             icon: check
-            text: Her veri aktarımı sizinle birlikte örnekler üzerinden kontrol edilir.
-          - title: Kendi verilerinizle eğitim
-            icon: learn
-            text: Eğitimde ders kitabı örnekleri değil, sizin kendi verileriniz kullanılır.
-          - title: Belgeler
+            text: "Neyin kodda olduğunu ve neyin planlandığını açıkça ayırırız."
+          - title: Aktarımdan önce denetim
+            icon: database
+            text: "Sistem veriyi aktarmadan önce tablo dosyasını denetler. Bu denetim hiçbir şey yazmaz."
+          - title: Yalnız onayla erişim
+            icon: key
+            text: "Destek ekibi verinizde yalnız sizin onayınızla çalışır. Sunucu bu onayı her istekte yeniden denetler."
+          - title: Veriniz sizin kalır
+            icon: transfer
+            text: "Listeleri CSV dosyası olarak dışa aktarabilirsiniz. CSV, tablo verisini taşıyan düz metin dosyasıdır. Yönetici bütün kayıtları ve ekleri tek bir paket olarak isteyebilir."
+          - title: Açık sözleşmeler
             icon: log
-            text: Her kurulum ve her entegrasyon, kısa ve anlaşılır bir açıklamayla teslim edilir.
-          - title: Üç dil
+            text: "Bağlantılar 27 OpenAPI sözleşmesinde tarif edilir. OpenAPI, bağlantıları tarif eden açık bir standarttır. Bu sayım 25 Aralık 2026 Cuma günü yapıldı."
+          - title: Ürünün iki dili
             icon: globe
-            text: Danışmanlık ve belgeler, ekibinizin ihtiyacına göre Almanca, İngilizce ya da Türkçe.
+            text: "Ürünün ekranları İngilizce ve Türkçe olarak kullanılır."
       - id: stimme
         layout: pullquote
-        demo: true
-        heading: Pilot projeden bir izlenim
+        heading: İlkemiz
         items:
-          - text: Önce dinlediler, sonra çizdiler, ancak en sonunda kuruluma geçtiler. Canlıya geçtiğimiz gün her vardiya amiri nereye tıklayacağını biliyordu.
-            title: M. Hartmann
-            image: portrait-hartmann
-            role: İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)
+          - text: "Önce iş akışınızı anlarız. Sonra yalnız kodun gerçekten yapabildiği işi kurarız."
+            title: Hizmetlerimizin ilkesi
+            role: Kurulum ve destek
       - id: start
         layout: cta
         heading: Bize işletmenizi anlatın
-        intro: İlk görüşme ücretsizdir ve sizi hiçbir şeye bağlamaz. Görüşmenin sonunda hangi hizmetin gerçekten işinize yarayacağını, hangisini gönül rahatlığıyla atlayabileceğinizi bilirsiniz.
+        intro: "İlk görüşmede hangi hizmetin işinize yarayacağını birlikte buluruz. Gerekmeyen hizmeti de birlikte ayırırız. Ortamlar kurulunca hizmet başlayabilir."
         links:
           - label: Görüşme ayarla
             to: page:contact

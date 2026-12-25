@@ -6,81 +6,132 @@ order: 2
 kind: "use_case"
 product_ids:
   - "platform"
-service_ids: []
-demo: true
+service_ids:
+  - "schulung"
 translations:
   de-DE:
     status: "published"
     slug: "ki-mit-freigabe"
     title: "KI mit Freigabe"
-    summary: "Ein KI-Assistent, der Arbeit vorbereitet, Ihnen zeigt, was er ändern würde – und dann wartet, bis eine Person entscheidet."
+    summary: "Eine KI, die Arbeit vorbereitet und zeigt, was sie ändern würde. Jede Änderung wartet, bis eine Person sie prüft und freigibt."
     metric:
-      value: "100 %"
-      label: "Protokollierte und freigegebene KI-Aktionen"
+      value: "0"
+      label: "KI-Änderungen ohne Freigabe durch eine Person (Regel im Code)"
     body: |
-      ### Für wen?
-      Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten aus der Hand zu geben.
+      ## Für wen?
+      Für Unternehmen, die KI nutzen wollen, ohne die Kontrolle über ihre Daten abzugeben.
 
-      ### Das Problem
-      Manche KI-Werkzeuge ändern Daten auf eigene Faust. Wochen später fragt jemand, warum ein Datensatz anders aussieht, und niemand kann sagen, wer das entschieden hat.
+      ## Das Problem
+      Manche KI-Werkzeuge ändern Daten von sich aus. Später kann niemand sagen, wer eine Änderung entschieden hat.
+
+      ## Was die Plattform heute im Code bietet
+      - Jede Änderung durch die KI ist zuerst ein Vorschlag mit Vorschau. Die Vorschau zeigt genau, welche Werte sich ändern.
+      - Eine Person gibt den Vorschlag frei oder lehnt ihn ab. Bei der Freigabe baut der Server die Vorschau neu auf. Hat sich etwas geändert, führt er den Vorschlag nicht aus.
+      - Der Server legt für jede Aktion eine von vier Risikostufen fest. Das Modell kann die Stufe nicht wählen. Bei der höchsten Stufe muss eine zweite Person freigeben.
+      - Rückgängig machen ist wieder ein Vorschlag. Er schreibt die alten Werte zurück und braucht ebenfalls eine Freigabe.
+      - Passwörter und geheime Felder erreichen das Modell nie. Personendaten werden maskiert, bevor sie den Server verlassen. Die KI sieht nur Felder, die die Person lesen darf.
+      - Ein Protokoll hält jeden Aufruf, jede Ablehnung, jede Freigabe und jede Rücknahme fest. Es wird mindestens 365 Tage aufbewahrt.
+      - Jedes Unternehmen kann die KI vollständig abschalten.
+
+      Mehr dazu unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval).
+
+      ## Welches Modell?
+      Sie wählen das Modell. Der Katalog kennt fünf Arten von Anbietern, darunter selbst betriebene Modelle. Jedes Unternehmen hat eigene Zugangsschlüssel und eine eigene monatliche Ausgabengrenze. Mehr dazu unter [KI-Modelle wählen](feature:model-gateway).
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Noch läuft kein KI-Dienst. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Details finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Der Ansatz in drei Schritten"
         items:
           - title: "Vorschlag"
-            text: "Der Assistent zeigt, welcher Datensatz sich wie ändern würde – bevor irgendetwas geschieht."
+            text: "Die KI zeigt, welcher Datensatz sich wie ändern würde. Bis dahin ist nichts geschehen."
           - title: "Freigabe"
-            text: "Eine angemeldete Person prüft den Vorschlag und gibt frei oder lehnt ab. Der Server prüft, ob die Freigabe vorliegt."
+            text: "Eine angemeldete Person prüft den Vorschlag und gibt ihn frei oder lehnt ihn ab. Der Server prüft bei der Freigabe, ob die Vorschau noch stimmt."
           - title: "Protokoll"
-            text: "Die Aktion wird mit Vorschlag und Entscheidung protokolliert. Auch abgelehnte Vorschläge bleiben nachvollziehbar."
+            text: "Das Protokoll hält Vorschlag und Entscheidung fest. Auch abgelehnte Vorschläge bleiben nachvollziehbar."
   en-GB:
     status: "published"
     slug: "ai-with-approval"
     title: "AI with approval"
-    summary: "An AI assistant that prepares the work, shows you what it would change – and then waits until a person decides."
+    summary: "An AI that prepares the work and shows what it would change. Every change waits until a person has reviewed and approved it."
     metric:
-      value: "100%"
-      label: "AI actions logged and approved"
+      value: "0"
+      label: "AI changes without a person's approval (rule in the code)"
     body: |
-      ### Who is it for?
-      For companies that want to use AI without losing control of their data.
+      ## Who is it for?
+      For companies that want to use AI without giving up control of their data.
 
-      ### The problem
-      Some AI tools change data on their own initiative. Weeks later someone asks why a record looks different, and nobody can say who decided it.
+      ## The problem
+      Some AI tools change data on their own. Later nobody can say who decided a change.
+
+      ## What the platform offers in the code today
+      - Every change by the AI is first a proposal with a preview. The preview shows exactly which values change.
+      - A person approves or rejects the proposal. At approval the server rebuilds the preview. If anything has changed, it does not run the proposal.
+      - The server sets one of four risk levels for every action. The model cannot choose the level. At the highest level a second person must approve as well.
+      - Undoing is a proposal too. It writes the old values back and also needs an approval.
+      - Passwords and secret fields never reach the model. Personal data is masked before it leaves the server. The AI sees only fields that the person may read.
+      - A log records every call, rejection, approval and revert. It is kept for at least 365 days.
+      - Every company can switch the AI off completely.
+
+      More under [AI proposes, people decide](feature:ai-approval).
+
+      ## Which model?
+      You choose the model. The catalogue knows five kinds of provider, including self-hosted models. Every company has its own access keys and its own monthly spending limit. More under [Choose AI models](feature:model-gateway).
+
+      ## Status
+      The code is merged into the main branch and tested. No AI service is running yet. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "The approach in three steps"
         items:
           - title: "Proposal"
-            text: "The assistant shows which record would change and how – before anything happens."
+            text: "The AI shows which record would change and how. Until then nothing has happened."
           - title: "Approval"
-            text: "A signed-in person reviews the proposal and approves or rejects it. The server checks that the approval exists."
+            text: "A signed-in person reviews the proposal and approves or rejects it. At approval the server checks that the preview still holds."
           - title: "Log"
-            text: "The action is logged with the proposal and the decision. Rejected proposals stay traceable too."
+            text: "The log records the proposal and the decision. Rejected proposals stay traceable too."
   tr-TR:
     status: "published"
     slug: "onayli-ai"
-    title: "Onaylı AI"
-    summary: "İşi hazırlayan, neyi değiştireceğini size gösteren ve sonra bir insan karar verene kadar bekleyen bir AI asistanı."
+    title: "Onaylı yapay zekâ"
+    summary: "Yapay zekâ işi hazırlar ve neyi değiştireceğini gösterir. Her değişiklik, bir kişi onu inceleyip onaylayana kadar bekler."
     metric:
-      value: "%100"
-      label: "Kayda geçen ve onaylanan AI işlemi"
+      value: "0"
+      label: "kişi onayı olmadan yapay zekâ değişikliği, koddaki kural"
     body: |
-      ### Kimler için?
-      Verilerinin kontrolünü elden bırakmadan AI kullanmak isteyen şirketler için.
+      ## Kimler için?
+      Bu çözüm, yapay zekâ kullanmak isteyen şirketler içindir. Bu şirketler verilerinin kontrolünü elden bırakmak istemez.
 
-      ### Sorun
-      Bazı AI araçları veriyi kendi başlarına değiştirir. Haftalar sonra biri bir kaydın neden farklı göründüğünü sorar ve bu kararı kimin verdiğini kimse söyleyemez.
+      ## Sorun
+      Bazı yapay zekâ araçları veriyi kendi başına değiştirir. Sonra kimse bu değişikliğe kimin karar verdiğini söyleyemez.
+
+      ## Platform bugün kodda neler sunuyor?
+      - Yapay zekânın her değişikliği önce bir öneridir. Önerinin bir önizlemesi vardır. Önizleme, hangi değerlerin değişeceğini tam olarak gösterir.
+      - Bir kişi öneriyi onaylar ya da reddeder. Sunucu onay anında önizlemeyi yeniden hazırlar. Arada bir şey değiştiyse sunucu öneriyi uygulamaz.
+      - Sunucu her işlem için bir risk düzeyi belirler. Dört risk düzeyi vardır. Model bu düzeyi seçemez. Model, metin üreten yapay zekâ programıdır. En yüksek düzeyde ikinci bir kişi de onay verir.
+      - Geri alma da yeni bir öneridir. Bu öneri eski değerleri geri yazar. Bu öneri de onay ister.
+      - Parolalar ve gizli alanlar modele hiç ulaşmaz. Kişisel veri sunucudan çıkmadan önce gizlenir. Yapay zekâ yalnız kişinin okuyabildiği alanları görür.
+      - Sistem her çağrıyı, reddi, onayı ve geri almayı bir kayda yazar. Sistem bu kaydı en az 365 gün saklar.
+      - Her şirket yapay zekâyı tamamen kapatabilir.
+
+      Ayrıntılar [yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasındadır.
+
+      ## Hangi model?
+      Modeli siz seçersiniz. Listede beş tür sağlayıcı vardır. Şirketin kendi sunucusunda çalışan modeller de bu listededir. Her şirketin kendi erişim anahtarları vardır. Her şirketin kendi aylık harcama sınırı da vardır. Ayrıntılar [model seçimi](feature:model-gateway) sayfasındadır.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Henüz hiçbir yapay zekâ hizmeti çalışmıyor. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Üç adımda çözüm"
         items:
           - title: "Öneri"
-            text: "Asistan, hiçbir şey olmadan önce hangi kaydın nasıl değişeceğini gösterir. Önünüze bir taslak koyar ve kararı size bırakır."
+            text: "Yapay zekâ, hangi kaydın nasıl değişeceğini gösterir. Bu ana kadar hiçbir şey değişmez."
           - title: "Onay"
-            text: "Giriş yapmış bir kişi öneriyi inceler, onaylar ya da reddeder. Onayın gerçekten var olup olmadığını sunucu denetler."
+            text: "Giriş yapmış bir kişi öneriyi inceler. Kişi öneriyi onaylar ya da reddeder. Sunucu onay anında önizlemenin hâlâ doğru olduğunu denetler."
           - title: "Kayıt"
-            text: "İşlem, öneri ve kararla birlikte kayda geçer. Reddedilen öneriler de sonradan izlenebilir."
+            text: "Sistem öneriyi ve kararı kayda yazar. Reddedilen öneriler de sonradan izlenebilir."

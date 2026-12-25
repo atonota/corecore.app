@@ -3,7 +3,6 @@ type: "service"
 owner: "services-team"
 image: service-training
 order: 2
-demo: true
 stage: "planned"
 product_ids:
   - "platform"
@@ -12,36 +11,42 @@ translations:
     status: "published"
     slug: "schulung"
     title: "Schulung"
-    summary: "Kurze, praxisnahe Schulungen für Mitarbeitende, Führungskräfte sowie Administratorinnen und Administratoren – mit Ihren eigenen Daten statt mit erfundenen Beispielen."
+    summary: "Schulungen für Mitarbeitende, Führungskräfte und die Administration, mit Ihren eigenen Daten. Jede Rolle lernt ihre Aufgaben. Die Leistung ist geplant."
     body: |
-      Wir schulen Ihr Team online oder vor Ort. Keine Schulung dauert länger als zwei Stunden, und geübt wird an Ihren eigenen Daten statt an Lehrbuchfällen.
+      Jede Gruppe soll lernen, was sie im Alltag braucht. Geübt wird an Ihren eigenen Daten. Die Schulung stützt sich auf Funktionen, die im Code der [Plattform](page:platform) vorhanden sind.
 
-      Administratorinnen und Administratoren lernen, Rollen, Freigaben und Berichte zu pflegen. Führungskräfte lernen, einen Antrag in Sekunden zu prüfen und zu entscheiden – auch zwischen zwei Terminen auf dem Smartphone.
+      ## Was die Schulung umfassen soll
+      - **Anmeldung:** Mitarbeitende lernen die Anmeldung mit {{IDENTITY_NAME}}. Sie richten auf Wunsch einen zweiten Faktor ein, etwa einen Passkey oder einen Einmalcode (TOTP).
+      - **Entscheiden mit KI:** Führungskräfte lernen, einen Vorschlag der KI zu lesen. Sie sehen in der Vorschau, was sich ändert. Dann geben sie frei oder lehnen ab. Mehr dazu unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval).
+      - **Rechte verwalten:** Die Administration lernt Rollen, Zugriffsregeln und gesperrte Felder zu pflegen. Das System erklärt auf Wunsch, warum eine Person ein Recht hat.
+      - **Steuern und abschalten:** Die Administration lernt, Einladungen zu verschicken und die KI für das Unternehmen abzuschalten.
+
+      ## Stand
+      Diese Leistung ist geplant. Sie kann erst beginnen, wenn die Umgebungen installiert sind. Format und Dauer stimmen wir dann mit Ihnen ab. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: formate
         layout: iconlist
-        demo: true
-        heading: "Formate für jede Rolle"
-        intro: "Jede Gruppe lernt, was sie im Alltag braucht, und keine Minute mehr."
+        heading: "Inhalte für jede Rolle"
+        intro: "Jede Gruppe lernt, was sie im Alltag braucht. Die Hilfe im Produkt unterstützt auch nach der Schulung."
         items:
           - title: "Für Mitarbeitende"
             icon: people
-            text: "Anträge stellen, Status verfolgen, Hilfe finden. Kompakt und am Smartphone."
+            text: "Anmelden, einen Antrag stellen und den Status verfolgen."
           - title: "Für Führungskräfte"
             icon: check
-            text: "Anträge prüfen, Vorschläge des Assistenten lesen, sicher freigeben."
-          - title: "Für Administratorinnen und Administratoren"
+            text: "Anträge prüfen, Vorschläge der KI lesen und sicher freigeben."
+          - title: "Für die Administration"
             icon: key
-            text: "Rollen, Berechtigungen, Freigaben und Berichte pflegen."
-          - title: "Online"
-            icon: laptop
-            text: "Live per Video, in kleinen Gruppen, mit Aufzeichnung für später."
-          - title: "Vor Ort"
-            icon: building
-            text: "In Ihrem Haus, an Ihren Geräten, mit Ihren eigenen Daten."
-          - title: "Zum Nachschlagen"
+            text: "Rollen, Zugriffsregeln, gesperrte Felder und Einladungen pflegen."
+          - title: "Hilfe im Produkt"
             icon: learn
-            text: "Kurze Anleitungen auf Deutsch, Englisch oder Türkisch."
+            text: "Das Produkt erklärt einzelne Felder, Bausteine und Seiten."
+          - title: "Geführte Touren"
+            icon: signpost
+            text: "Touren führen durch das Panel. Der Server merkt sich den Fortschritt jeder Person."
+          - title: "Zwei Produktsprachen"
+            icon: globe
+            text: "Die Oberfläche des Produkts gibt es auf Englisch und Türkisch."
       - id: start
         layout: cta
         heading: "Ein Team, das sich sicher fühlt"
@@ -57,36 +62,42 @@ translations:
     status: "published"
     slug: "training"
     title: "Training"
-    summary: "Short, practical training for employees, managers and administrators – using your own data rather than invented examples."
+    summary: "Training for employees, managers and administrators, using your own data. Each role learns its own tasks. This service is planned."
     body: |
-      We train your team online or on site. No session runs longer than two hours, and people practise on your own data, not on textbook cases.
+      Each group is meant to learn what it needs day to day. People practise on your own data. Training rests on functions that exist in the code of the [platform](page:platform).
 
-      Administrators learn to manage roles, approvals and reports. Managers learn to review a request and decide in seconds, even on a phone between two meetings.
+      ## What training is meant to include
+      - **Sign-in:** employees learn to sign in with {{IDENTITY_NAME}}. If they wish, they set up a second factor, such as a passkey or a one-time code (TOTP).
+      - **Deciding with AI:** managers learn to read an AI proposal. The preview shows what changes. Then they approve or reject it. More under [AI proposes, people decide](feature:ai-approval).
+      - **Managing rights:** administrators learn to look after roles, access rules and closed fields. On request, the system explains why a person has a right.
+      - **Control and switch-off:** administrators learn to send invitations and to switch the AI off for the company.
+
+      ## Status
+      This service is planned. It can only start once the environments are installed. We will then agree the format and length with you. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: formate
         layout: iconlist
-        demo: true
-        heading: "Formats for every role"
-        intro: "Each group learns what it needs day to day, and not a minute more."
+        heading: "Content for every role"
+        intro: "Each group learns what it needs day to day. The help in the product supports people after the training too."
         items:
           - title: "For employees"
             icon: people
-            text: "Submit requests, track their status, find help. Compact and on a phone."
+            text: "Sign in, submit a request and follow its status."
           - title: "For managers"
             icon: check
-            text: "Review requests, read the assistant's suggestions, approve with confidence."
+            text: "Review requests, read AI proposals and approve with confidence."
           - title: "For administrators"
             icon: key
-            text: "Look after roles, permissions, approvals and reports."
-          - title: "Online"
-            icon: laptop
-            text: "Live by video, in small groups, recorded for later."
-          - title: "On site"
-            icon: building
-            text: "At your premises, on your devices, with your own data."
-          - title: "For reference"
+            text: "Look after roles, access rules, closed fields and invitations."
+          - title: "Help in the product"
             icon: learn
-            text: "Short guides in German, English or Turkish."
+            text: "The product explains single fields, components and pages."
+          - title: "Guided tours"
+            icon: signpost
+            text: "Tours lead through the panel. The server remembers each person's progress."
+          - title: "Two product languages"
+            icon: globe
+            text: "The product interface is available in English and Turkish."
       - id: start
         layout: cta
         heading: "A team that feels sure of itself"
@@ -102,40 +113,46 @@ translations:
     status: "published"
     slug: "egitim"
     title: "Eğitim"
-    summary: "Çalışanlar, yöneticiler ve sistem yöneticileri için kısa, uygulamalı eğitimler. Uydurma örneklerle değil, sizin kendi verilerinizle."
+    summary: "Çalışanlar, yöneticiler ve sistem yöneticileri için kendi verilerinizle eğitim. Her rol kendi işini öğrenir. Bu hizmet planlandı."
     body: |
-      Ekibinizi çevrim içi ya da yerinde eğitiriz. Hiçbir oturum iki saatten uzun sürmez. Katılımcılar ders kitabı örnekleriyle değil, sizin kendi verilerinizle alıştırma yapar.
+      Her grup günlük işinde gereken bilgiyi öğrenecek. Katılımcılar sizin kendi verilerinizle alıştırma yapar. Eğitim, [platformun](page:platform) kodundaki özelliklere dayanır.
 
-      Sistem yöneticileri rolleri, onayları ve raporları yönetmeyi öğrenir. Yöneticiler ise bir talebi inceleyip saniyeler içinde karar vermeyi öğrenir, iki toplantı arasında ellerindeki telefondan bile.
+      ## Eğitim neleri kapsayacak?
+      - Çalışanlar {{IDENTITY_NAME}} ile girişi öğrenir. İsteyen çalışan ikinci bir giriş adımı kurar. Bu adım bir geçiş anahtarı ya da tek kullanımlık bir kod olabilir. Geçiş anahtarı, parolasız giriş sağlayan dijital anahtardır.
+      - Yöneticiler yapay zekânın önerisini okumayı öğrenir. Önizleme neyin değişeceğini gösterir. Yönetici sonra öneriyi onaylar ya da reddeder. Ayrıntılar [yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasındadır.
+      - Sistem yöneticileri rolleri, erişim kurallarını ve kapalı alanları yönetmeyi öğrenir. Sistem, bir kişinin bir yetkiyi neden taşıdığını açıklayabilir.
+      - Sistem yöneticileri davet göndermeyi öğrenir. Yapay zekâyı şirket için kapatmayı da öğrenir.
+
+      ## Bugünkü durum
+      Bu hizmet planlandı. Hizmet ancak ortamlar kurulunca başlayabilir. Eğitimin biçimine ve süresine o zaman sizinle birlikte karar veririz. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: formate
         layout: iconlist
-        demo: true
-        heading: "Her rol için ayrı eğitim"
-        intro: "Her grup günlük işinde neye ihtiyaç duyuyorsa onu öğrenir, bir dakika fazlasını değil."
+        heading: "Her rol için eğitim konuları"
+        intro: "Her grup günlük işinde gereken bilgiyi öğrenir. Üründeki yardım metinleri eğitimden sonra da yol gösterir."
         items:
           - title: "Çalışanlar için"
             icon: people
-            text: "Talep açmak, durumu izlemek, yardım bulmak. Kısa ve telefondan."
+            text: "Çalışan giriş yapmayı öğrenir. Talep açmayı ve talebin durumunu izlemeyi de öğrenir."
           - title: "Yöneticiler için"
             icon: check
-            text: "Talepleri incelemek, asistanın önerilerini okumak, güvenle onay vermek."
+            text: "Yönetici talepleri incelemeyi öğrenir. Yapay zekânın önerilerini okumayı ve güvenle onay vermeyi de öğrenir."
           - title: "Sistem yöneticileri için"
             icon: key
-            text: "Rolleri, yetkileri, onayları ve raporları yönetmek."
-          - title: "Çevrim içi"
-            icon: laptop
-            text: "Görüntülü ve canlı, küçük gruplarla. Kayıt sonradan da izlenebilir."
-          - title: "Yerinde"
-            icon: building
-            text: "Kendi binanızda, kendi cihazlarınızda, kendi verilerinizle."
-          - title: "Başvuru kaynağı"
+            text: "Sistem yöneticisi rolleri, erişim kurallarını, kapalı alanları ve davetleri yönetmeyi öğrenir."
+          - title: "Üründeki yardım"
             icon: learn
-            text: "Almanca, İngilizce ya da Türkçe kısa kılavuzlar."
+            text: "Ürün tek tek alanları, parçaları ve sayfaları anlatır."
+          - title: "Rehberli turlar"
+            icon: signpost
+            text: "Turlar kişiyi panelde adım adım gezdirir. Sunucu her kişinin turda nerede kaldığını saklar."
+          - title: "Ürünün iki dili"
+            icon: globe
+            text: "Ürünün ekranları İngilizce ve Türkçe olarak kullanılır."
       - id: start
         layout: cta
         heading: "Kendine güvenen bir ekip"
-        intro: "Hangi rolde kaç kişinin öğreneceğini bize söyleyin. İş gününüze uyan bir plan önerelim."
+        intro: "Hangi rolde kaç kişinin öğreneceğini bize söyleyin. Size iş gününüze uyan bir plan önerelim."
         links:
           - label: "Eğitim iste"
             to: page:contact
