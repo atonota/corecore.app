@@ -15,10 +15,10 @@ translations:
       Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben auf der Website sind weder ein Angebot noch ein Vertrag.
 
       ### Änderungen
-      Das Produkt entwickelt sich weiter. Funktionen, Tarife und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
+      Das Produkt entwickelt sich weiter. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Funktionen, Tarife und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
 
       ### Quellcode der Website
-      Der Code dieser Website steht unter der MIT-Lizenz. Sie finden ihn [auf GitHub]({{SITE_REPO_URL}}).
+      Der Code dieser Website steht unter der MIT-Lizenz. Sie finden ihn [im öffentlichen Code-Repository der Website]({{SITE_REPO_URL}}).
 
       ### Andere Websites
       Diese Website verlinkt auf andere Websites. Für deren Inhalte sind ihre Betreiber verantwortlich.
@@ -33,10 +33,10 @@ translations:
       The website presents {{PRODUCT_NAME}}. Its contents are neither an offer nor a contract.
 
       ### Changes
-      The product is still in development. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
+      The product is still developing. The code is merged into the main branch and tested. The environments are not installed yet. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
 
       ### Source code of the website
-      The code of this website is released under the MIT licence. You can find it [on GitHub]({{SITE_REPO_URL}}).
+      The code of this website is released under the MIT licence. You can find it [in the website's public code repository]({{SITE_REPO_URL}}).
 
       ### Other websites
       This website links to other websites. Their operators are responsible for their content.
@@ -51,10 +51,10 @@ translations:
       Bu site {{PRODUCT_NAME}} ürününü tanıtır. Sitedeki bilgiler bir teklif ya da sözleşme değildir.
 
       ### Değişiklikler
-      Ürün gelişmeye devam ediyor. Bu yüzden sitedeki özellikler, planlar ve durumlar değişebilir. Bir özelliğin bugün hangi aşamada olduğunu yanındaki durum etiketi gösterir.
+      Ürün gelişmeye devam ediyor. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Bu yüzden sitedeki özellikler, planlar ve durumlar değişebilir. Bir özelliğin bugün hangi aşamada olduğunu yanındaki durum etiketi gösterir.
 
       ### Sitenin kaynak kodu
-      Bu sitenin kodu MIT lisansıyla yayımlanır. Kodu [GitHub'da]({{SITE_REPO_URL}}) bulabilirsiniz.
+      Bu sitenin kodu MIT lisansıyla yayımlanır. Kodu [sitenin herkese açık kod deposunda]({{SITE_REPO_URL}}) bulabilirsiniz.
 
       ### Başka siteler
       Bu site başka sitelere bağlantı verir. O sitelerin içeriğinden kendi işletmecileri sorumludur.

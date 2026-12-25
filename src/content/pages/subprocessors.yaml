@@ -17,7 +17,7 @@ translations:
         heading: Aktuelle Liste
         columns: [Unternehmen, Zweck, Ort]
         rows:
-          - [Rechenzentrumsbetreiber (Name auf Anfrage), Hosting der Plattform, Deutschland und Finnland (EU)]
+          - [Europäischer Cloud-Anbieter (Name auf Anfrage), Hosting der Plattform mit Servern und Objektspeicher, Europa]
           - [Postwerk Mail GmbH (Demo), Versand von System-E-Mails, Deutschland]
           - [Fehlerblick Monitoring GmbH (Demo), Fehlerüberwachung, Deutschland]
   en-GB:
@@ -32,7 +32,7 @@ translations:
         heading: Current list
         columns: [Company, Purpose, Location]
         rows:
-          - [Data centre operator (name on request), Hosting the platform, Germany and Finland (EU)]
+          - [European cloud provider (name on request), Hosting the platform with servers and object storage, Europe]
           - [Postwerk Mail GmbH (Demo), Sending system emails, Germany]
           - [Fehlerblick Monitoring GmbH (Demo), Error monitoring, Germany]
   tr-TR:
@@ -47,6 +47,6 @@ translations:
         heading: Güncel liste
         columns: [Şirket, Amaç, Konum]
         rows:
-          - [Veri merkezi işletmecisi (adı istek üzerine), Platformun barındırılması, Almanya ve Finlandiya (AB)]
+          - [Avrupa'da bir bulut sağlayıcısı (adı istek üzerine), Platformun sunucularda ve dosya deposunda barındırılması, Avrupa]
           - [Postwerk Mail GmbH (Demo), Sistem e-postalarının gönderilmesi, Almanya]
           - [Fehlerblick Monitoring GmbH (Demo), Hata izleme, Almanya]

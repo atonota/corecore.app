@@ -8,7 +8,7 @@ translations:
   de-DE:
     status: published
     title: Auftragsverarbeitungsvertrag
-    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, von den Weisungen über die Schutzmaßnahmen bis zur Löschung nach Vertragsende.
+    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, von den Weisungen bis zur Löschung nach Vertragsende.
     body: |
       ### Gegenstand
       Die Musterfirma GmbH verarbeitet personenbezogene Daten im Auftrag ihrer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen.
@@ -18,8 +18,8 @@ translations:
 
       ### Technische und organisatorische Maßnahmen
       - Eine eigene Datenbank für jeden Kunden
-      - Verschlüsselte Sicherungen in einem getrennten Speicher
-      - Protokollierung von Zugriffen und Änderungen
+      - Ein Prüfprotokoll, das nur neue Einträge aufnimmt und sich nicht ändern lässt
+      - Eine Sicherung mit Prüfsummen vor jeder Installation. Die Verschlüsselung der Sicherungen ist im Code vorbereitet, aber noch nicht eingeschaltet.
 
       ### Unterauftragsverarbeiter
       Die aktuelle Liste finden Sie auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über Änderungen informieren wir Sie 30 Tage im Voraus.
@@ -39,8 +39,8 @@ translations:
 
       ### Technical and organisational measures
       - A separate database for each customer
-      - Encrypted backups in separate storage
-      - Logging of access and changes
+      - An audit history that only takes new entries and cannot be changed
+      - A backup with checksums before every installation. Backup encryption is prepared in the code but not switched on yet.
 
       ### Sub-processors
       The current list is on the [sub-processors](page:subprocessors) page. We notify you of changes 30 days in advance.
@@ -50,7 +50,7 @@ translations:
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
-    summary: "{{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesinin temel kuralları: talimatlar, güvenlik önlemleri ve sözleşme sona erdiğinde verilerin silinmesi."
+    summary: "Bu sayfa {{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesini özetler. Sayfa talimatları, güvenlik önlemlerini ve sözleşme sonunda silmeyi anlatır."
     body: |
       ### Konu
       Musterfirma GmbH, müşterileri adına kişisel veri işler. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak amacıyla yapar.
@@ -60,8 +60,8 @@ translations:
 
       ### Teknik ve idari önlemler
       - Her müşteri için ayrı bir veri tabanı
-      - Ayrı bir depolama alanında şifrelenmiş yedekler
-      - Erişimlerin ve değişikliklerin kayda alınması
+      - Yalnız yeni kayıt eklenen ve sonradan değişmeyen bir işlem geçmişi
+      - Her kurulumdan önce alınan bir yedek. Yedekleri şifreleyen kod hazır. Bu şifreleme henüz açılmadı.
 
       ### Alt veri işleyenler
       Güncel liste [Alt veri işleyenler](page:subprocessors) sayfasındadır. Değişiklikleri size 30 gün önceden bildiririz.

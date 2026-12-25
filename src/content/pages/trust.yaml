@@ -6,76 +6,81 @@ translations:
   de-DE:
     status: published
     title: Trust Center
-    summary: Wie {{PRODUCT_NAME}} Sicherheit, Datenschutz und Betrieb angeht – Punkt für Punkt und jeweils mit dem Stand, den er heute tatsächlich hat.
+    summary: Wie {{PRODUCT_NAME}} Firmendaten trennt, Anmeldung und Zugriff schützt und Lücken behandelt. Jeder Punkt nennt seinen echten Stand im Code.
     body: |
-      Vertrauen braucht nachprüfbare Angaben, keine großen Worte. Jeder Punkt mit Statusangabe ist eine Anforderung aus den Projektunterlagen. Das Produkt ist noch nicht live. Deshalb ist keiner dieser Punkte ein Zertifikat oder ein Prüfergebnis.
+      Vertrauen braucht nachprüfbare Angaben. Jede Statusangabe auf dieser Seite zeigt den Stand im Code von {{PRODUCT_NAME}}. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+
+      {{PRODUCT_NAME}} hat kein Zertifikat, und es gab keine Prüfung durch Dritte. Einen Überblick gibt die Seite [Plattform](page:platform). Die technischen Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: stand
         layout: legend
         heading: So lesen Sie die Statusangaben
       - id: lage
         layout: statusboard
-        demo: true
         heading: Sicherheitslage auf einen Blick
-        intro: "Ein ehrliches Lagebild statt grüner Haken auf Vorrat: {{PRODUCT_NAME}} ist in Entwicklung, deshalb läuft keine dieser Kontrollen bereits im Live-Betrieb. Die Farbe zeigt, wie weit jede einzelne gediehen ist."
+        intro: Die Farbe zeigt den Stand im Code. Keine dieser Kontrollen läuft schon in einer installierten Umgebung.
         items:
-          - title: Verschlüsselung bei der Übertragung
-            value: In Arbeit
-            status: progress
-            text: Panel und API sollen ausschließlich über verschlüsselte Verbindungen erreichbar sein. Die Konfiguration entsteht zusammen mit den Testumgebungen.
-          - title: Eigene Datenbank je Kunde
-            value: Architektur festgelegt
-            status: progress
-            text: Jedes Unternehmen erhält eine eigene Firmenumgebung mit eigener Datenbank. Die automatische Einrichtung über die Mandanten- und Instanzverwaltung wird gerade gebaut.
-          - title: Verschlüsselte Sicherungen
-            value: In Arbeit
-            status: progress
-            text: Tägliche Sicherungen in einem getrennten Speicher, dazu regelmäßige Testläufe der Wiederherstellung.
-          - title: Protokollierung von Zugriffen
-            value: In Arbeit
-            status: progress
-            text: Aktivitäts- und Zugriffsprotokolle sollen 365 Tage erhalten bleiben. Aktionen der KI werden mitprotokolliert.
-          - title: Meldeweg für Schwachstellen
-            value: Verfügbar
+          - title: Getrennte Daten je Unternehmen
+            value: Im Code
             status: ready
-            text: Sicherheitslücken melden Sie vertraulich über die private Meldefunktion von GitHub. Nur das Projektteam sieht Ihre Meldung.
-          - title: Penetrationstest (Demo)
-            value: Vor dem Start geplant
+            text: Jedes Unternehmen hat eine eigene Umgebung mit eigener Datenbank. Der Server lehnt Anfragen ab, die zu einer anderen Umgebung gehören.
+          - title: Anmeldung über offene Standards
+            value: Im Code
+            status: ready
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}} und den offenen Standard OIDC. Passkeys und Einmalcodes sind eingerichtet.
+          - title: Unveränderliches Prüfprotokoll
+            value: Im Code
+            status: ready
+            text: Das Prüfprotokoll nimmt nur neue Einträge auf. Niemand kann einen Eintrag ändern oder löschen.
+          - title: Meldeweg für Schwachstellen
+            value: Offen
+            status: ready
+            text: Sicherheitslücken melden Sie vertraulich über die private Meldefunktion unserer öffentlichen Code-Repositorys. Diesen Weg gibt es seit dem 1. Dezember 2026.
+          - title: Verschlüsselte Sicherungen
+            value: Teilweise im Code
+            status: progress
+            text: Vor jeder Installation entsteht eine Sicherung mit Prüfsummen. Der Code zum Verschlüsseln ist geschrieben, aber noch nicht eingeschaltet. Zeitgesteuerte Sicherungen sind noch nicht eingerichtet.
+          - title: Installierte Umgebungen
+            value: Installation offen
+            status: progress
+            text: "Vier Umgebungen sind im Code beschrieben: alpha, beta, rc und prod. Noch ist keine installiert. Die Installation übernimmt unsere DevOps-Leitung."
+          - title: Personenbezogene Daten aus der Türkei
+            value: Geplant
             status: planned
-            text: Bevor die erste Firmenumgebung live geht, soll ein unabhängiges Team die Plattform gezielt angreifen.
+            text: Echte personenbezogene Daten aus der Türkei verarbeiten wir erst, wenn eine Schutzmaßnahme für die Übermittlung ins Ausland besteht.
       - id: sicherheit
         layout: cards
         heading: IT-Sicherheit
-        intro: "Alles beginnt mit drei Fragen: Wer meldet sich an, wer sieht was, und was wird festgehalten?"
+        intro: "Alles beginnt mit drei Fragen: Wer meldet sich an, wer sieht was, und was wird festgehalten? Mehr dazu lesen Sie unter [Sichere Anmeldung, klare Rechte](feature:identity-access)."
         items:
           - title: Anmeldung mit {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: Ihr Passwort tippen Sie ausschließlich auf der Anmeldeseite ein. Die Anwendungen bekommen es nie zu sehen. Eine lokale Passwort-Anmeldung in den Firmenumgebungen ist nicht vorgesehen.
+            text: Sie melden sich über den offenen Standard OIDC an. Ihr Passwort tippen Sie nur auf der Anmeldeseite ein. Die Anwendungen bekommen es nie zu sehen. Die Passwort-Anmeldung direkt in einer Firmenumgebung lässt sich abschalten.
           - title: Berechtigungen auf dem Server
             icon: people
             status: ready
-            text: Jede Person sieht nur die Datensätze, für die sie berechtigt ist. Darüber entscheidet der Server, nicht die Oberfläche. Ein ausgeblendeter Knopf ersetzt keine Berechtigungsprüfung.
+            text: Jede Person sieht nur die Datensätze, für die sie berechtigt ist. Darüber entscheidet der Server, nicht die Oberfläche. Ein Administrator kann nachsehen, warum eine Person ein bestimmtes Recht hat.
           - title: Sitzungen mit Grenzen
             icon: log
-            status: progress
-            text: Nach einer Stunde ohne Aktivität endet eine Sitzung, spätestens aber nach 24 Stunden. Wiederholte Fehlversuche bei der Anmeldung werden begrenzt.
+            status: ready
+            text: Nach einer Stunde ohne Aktivität endet eine Sitzung, spätestens aber nach 24 Stunden. Wiederholte Fehlversuche bei der Anmeldung werden gebremst.
           - title: Starke Anmeldung
             icon: key
-            status: progress
-            text: "Passkeys und die Zwei-Faktor-Anmeldung sind in Arbeit. Ein Passkey ersetzt das Passwort: Ihr eigenes Gerät bestätigt, dass Sie es sind."
+            status: ready
+            text: Passkeys und Einmalcodes aus einer App (TOTP) sind eingerichtet. Administratoren der Plattform melden sich immer mit Passkey oder Sicherheitsschlüssel an. Vor heiklen Aktionen fragt das System die Anmeldung erneut ab.
           - title: Prüfprotokolle
             icon: log
-            status: progress
-            text: Änderungen an Datensätzen und Aktionen der KI werden protokolliert. Aktivitäts- und Zugriffsprotokolle bleiben 365 Tage erhalten.
-          - title: Testumgebungen
+            status: ready
+            text: Das Prüfprotokoll nimmt nur neue Einträge auf. Auch Änderungen an Rechten und Rollen stehen dort. Jede Aktion der KI steht in einem eigenen Protokoll, das mindestens 365 Tage erhalten bleibt.
+          - title: Getrennte Umgebungen für Tests
             icon: server
             status: progress
-            text: "Keine Änderung geht direkt live. Jede durchläuft zuvor drei Testumgebungen: alpha, beta und rc."
+            text: "Vier Umgebungen sind vorgesehen: alpha, beta, rc und prod. Eine Änderung kommt nur nach einer Freigabe von Hand in die nächste Umgebung. Noch ist keine Umgebung installiert."
       - id: schwachstellen
         layout: links
         heading: Sicherheitslücke melden
-        intro: Wer eine Schwachstelle entdeckt, hilft uns, sie zu schließen, bevor jemand sie ausnutzt. Melden Sie Sicherheitslücken bitte vertraulich über die private Meldefunktion von GitHub und nicht in einem öffentlichen Issue. Ihre Meldung sieht nur das Projektteam.
+        intro: Wer eine Schwachstelle entdeckt, hilft uns, sie zu schließen, bevor jemand sie ausnutzt. Melden Sie Sicherheitslücken bitte vertraulich über die private Meldefunktion unserer Code-Repositorys und nicht in einem öffentlichen Eintrag. Ihre Meldung sieht nur das Projektteam.
         links:
           - label: Lücke in {{PRODUCT_NAME}} melden
             href: "{{SECURITY_REPORT_URL}}"
@@ -84,39 +89,41 @@ translations:
       - id: datenschutz
         layout: cards
         heading: Datenschutz
-        intro: KVKK ist das türkische Datenschutzgesetz. Das Programm, das wir dafür aufbauen, umfasst die folgenden Punkte.
+        intro: KVKK ist das türkische Datenschutzgesetz. Die folgenden Schutzmaßnahmen stehen im Code oder in der Planung. Mehr dazu lesen Sie unter [Sicherheit beginnt mit Trennung](feature:security).
         items:
-          - title: KVKK-Programm
+          - title: Auskunft über eigene Daten
             icon: privacy
-            status: progress
-            text: Mit jedem Kunden schließen wir künftig einen Vertrag zur Auftragsverarbeitung. Hinzu kommen die Eintragung bei VERBİS, ein Datenverzeichnis und ein Plan für die ersten 72 Stunden nach einer Datenpanne.
+            status: ready
+            text: Eine angemeldete Person kann eine Kopie ihrer personenbezogenen Daten anfordern, wie es das KVKK vorsieht. Das System erlaubt bis zu 10 Anfragen pro Stunde.
           - title: Speicherort der Daten
             icon: server
-            status: progress
-            text: Die Plattformdaten sollen in Rechenzentren in Deutschland und Finnland (EU) liegen. Nach KVKK ist das eine Übermittlung ins Ausland, und das Programm behandelt sie als solche.
+            status: planned
+            text: Die Plattform soll bei einem europäischen Cloud-Anbieter laufen. Nach KVKK ist das eine Übermittlung ins Ausland. Echte personenbezogene Daten aus der Türkei verarbeiten wir erst, wenn eine Schutzmaßnahme dafür besteht.
           - title: Maskierung vor der KI
             icon: assistant
-            status: progress
-            text: Bevor Daten ein externes KI-Modell erreichen, werden persönliche Angaben maskiert. Türkische Identitätsnummern und IBANs werden nie an ein solches Modell gesendet.
-          - title: Hinweis bei der ersten Anmeldung
+            status: ready
+            text: Für jedes Feld gilt eine eigene Regel für die KI. Geheime Felder und Passwörter erreichen nie ein Modell. Personenbezogene Daten werden maskiert, bevor sie den Server verlassen. Mehr dazu lesen Sie unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval).
+          - title: Zustimmung mit Version
             icon: log
-            status: planned
-            text: Wenn Sie das Panel zum ersten Mal öffnen, erscheint ein Datenschutzhinweis. Jede Zustimmung wird mit ihrer Version gespeichert.
+            status: progress
+            text: Wenn eine Person Bedingungen annimmt, hält das System die Version und die angezeigte Sprache fest. Dieser Eintrag lässt sich später nicht ändern. Die Schnittstelle dafür fehlt noch.
           - title: Datenexport
             icon: transfer
-            status: planned
-            text: Sie sollen Ihre Daten vollständig als verschlüsselte Sicherung aus dem Panel herunterladen können.
-          - title: Kündigung und Löschung
+            status: ready
+            text: Ein Administrator fordert alle Datensätze und Anhänge des Unternehmens als ein Paket an. Nur diese Person kann das Paket herunterladen.
+          - title: Schließung und Löschung
             icon: trash
-            status: progress
-            text: Wenn Sie gehen, wird Ihre Umgebung zuerst archiviert. Nach Ablauf der vertraglichen Frist – laut Projektentscheidung 30 Tage – werden die Sicherungen gelöscht. Eine signierte Bestätigung belegt die Löschung.
+            status: ready
+            text: Wird ein Unternehmen geschlossen, enden alle Zugänge und Sitzungen. Freigabelinks zeigen dann nichts mehr. Löscht eine Person ihr Konto, werden die Angaben anonymisiert, die sie erkennbar machen.
       - id: datenschutzfragen
         layout: band
         align: center
         image: guide-data
         heading: "Ihre Datenschutzfragen verdienen genaue Antworten"
-        intro: "Ihre Datenschutzbeauftragten wollen es schwarz auf weiß? Gut so. Schicken Sie uns ihre Fragen, und wir antworten mit Verträgen, Verzeichnissen und dem ehrlichen Stand jeder Maßnahme."
+        intro: "Ihre Datenschutzbeauftragten wollen es schwarz auf weiß? Gut so. Die Seite zu Sicherheit und Datenschutz nennt jede Schutzmaßnahme mit ihrem Stand. Das Kontaktformular ist noch nicht angeschlossen und sendet heute nichts."
         links:
+          - label: "Sicherheit und Datenschutz ansehen"
+            to: feature:security
           - label: "Frage zum Datenschutz stellen"
             to: page:contact
             query: { intent: general }
@@ -125,73 +132,80 @@ translations:
         heading: Betrieb und Support
         intro: "Sicherungen, Wiederherstellung und Support: die Vorkehrungen für den Tag, an dem etwas schiefgeht."
         items:
-          - title: Verschlüsselte Sicherungen
+          - title: Sicherung vor jeder Installation
             icon: layers
             status: progress
-            text: Wir werden jeden Tag eine verschlüsselte Sicherung anlegen und in einem getrennten Speicher aufbewahren.
-          - title: Geprüfte Wiederherstellung
+            text: Vor jeder Installation entsteht eine Sicherung mit Prüfsummen. Für die Umgebungen rc und prod ist eine Kopie außerhalb des Servers Pflicht. Die Verschlüsselung der Sicherungen ist geschrieben, aber noch nicht eingeschaltet.
+          - title: Geprobte Wiederherstellung
             icon: layers
             status: progress
-            text: Eine Sicherung ist nur so gut wie ihre Wiederherstellung. Deshalb wird die Wiederherstellung regelmäßig geprobt.
-          - title: Support-Stufen
-            icon: support
-            status: planned
-            text: Wie schnell Sie eine Antwort erhalten, richtet sich nach Ihrem Tarif. Arbeitszeiten und Feiertage in der Türkei werden dabei berücksichtigt.
+            text: Eine Sicherung ist nur so gut wie ihre Wiederherstellung. Ein Werkzeug probt die Wiederherstellung bisher in einer lokalen Testumgebung. Schlägt eine Sicherung fehl, bleibt die letzte gute Sicherung erhalten.
+          - title: Überwachung
+            icon: chart
+            status: progress
+            text: Regeln für Alarme und Auslastung sind geschrieben. Sie werden noch nicht automatisch angewendet.
           - title: Support-Zugang nur mit Zustimmung
             icon: key
-            status: planned
-            text: Das Support-Team betritt Ihre Umgebung nur mit Ihrer Zustimmung und nur für eine festgelegte Zeit. Jeder Zugang wird mit seinem Grund protokolliert.
+            status: ready
+            text: Das Support-Team sieht Ihre Daten nur mit Ihrer Zustimmung. Sie geben den Zugang für 3, 6, 12 oder 24 Stunden frei. Der Server prüft die Zustimmung bei jeder Anfrage neu. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise).
       - id: organisationen
         layout: cards
         heading: Für große Organisationen
-        intro: Diese Punkte stehen in den Projektunterlagen. Heute ist keiner von ihnen Vertragsbestandteil.
+        intro: Diese Funktionen gehören zur Lieferstufe Unternehmenseinsatz. Ihr Code ist im Hauptzweig. Einzelheiten stehen auf der Seite [Ihre Firma behält die Kontrolle](feature:enterprise).
         items:
           - title: Pflicht zur Firmenanmeldung
             icon: building
-            status: progress
+            status: ready
             text: Ihre Organisation kann die Anmeldung über das Firmenkonto zur Pflicht machen. Dann kann niemand diese Regel mit einem privaten Konto umgehen.
           - title: Sichere Kontoverknüpfung
             icon: link
-            status: progress
-            text: Eine übereinstimmende E-Mail-Adresse allein reicht nie aus, um ein externes Konto zu verknüpfen. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut die eigene Identität.
-          - title: Getrennte Ressourcen
+            status: ready
+            text: Eine übereinstimmende E-Mail-Adresse allein reicht nie aus, um ein externes Konto zu verknüpfen. Wer eine Verknüpfung hinzufügt, bestätigt zuvor erneut das eigene Passwort.
+          - title: Nur aus erlaubten Netzen
+            icon: lock
+            status: ready
+            text: Ihr Unternehmen kann den Zugang auf eigene Netze beschränken. Adressangaben, die der Browser selbst schreibt, umgehen diese Regel nicht. Ist die Regel fehlerhaft, sperrt das System den Zugang.
+          - title: Eigener Server
             icon: database
             status: planned
-            text: "Für sensible Daten sind drei Stufen geplant: gemeinsame Infrastruktur, eine eigene Anwendungsumgebung oder ein eigener Server."
-          - title: Vier-Augen-Prinzip
+            text: Ein eigener Server ist nur im Tarif Enterprise vorgesehen. Der Code, der ein Unternehmen auf einen eigenen Server umzieht, ist noch nicht geschrieben.
+          - title: Zweite Person bei kritischen Schritten
             icon: people
-            status: planned
-            text: Kritische Aktionen von Plattformbetreibern brauchen die Freigabe einer zweiten Person. Ein täglicher Prüfbericht fasst sie zusammen.
+            status: ready
+            text: Eine KI-Aktion der höchsten Risikostufe braucht die Freigabe einer zweiten Person. Niemand kann die eigene Support-Anfrage freigeben.
       - id: zertifikate
         layout: certificates
-        demo: true
-        heading: Zertifikate und Prüfungen
-        intro: Zertifikate sind für die Zeit nach dem Start vorgesehen. Bis ein Audit tatsächlich stattgefunden hat, zeigen die Karten nur, welche Nachweise wir anstreben und in welcher Reihenfolge.
+        heading: Offene Standards, die Sie nachprüfen können
+        intro: "{{PRODUCT_NAME}} hat kein Zertifikat, und es gab keine Prüfung durch Dritte. Die Plattform setzt auf offene Standards. Jeder dieser Standards ist öffentlich beschrieben."
         items:
-          - title: ISO/IEC 27001 (Demo)
+          - title: OIDC und OAuth 2.0
+            icon: key
+            value: Anmeldung
+            text: Die Anmeldung folgt dem offenen Standard OIDC. PKCE mit S256, state und nonce schützen den Ablauf gegen untergeschobene Antworten.
+          - title: WebAuthn und Passkeys
+            icon: lock
+            value: Starke Anmeldung
+            text: Ein Passkey ersetzt das Passwort durch einen Schlüssel auf Ihrem Gerät. Für Administratoren der Plattform ist er Pflicht.
+          - title: TOTP
+            icon: clock
+            value: Zweiter Faktor
+            text: Eine App auf Ihrem Telefon erzeugt sechsstellige Einmalcodes. Wer einen zweiten Faktor einrichtet, wird bei der Anmeldung danach gefragt.
+          - title: OpenAPI 3.1
+            icon: open
+            value: Schnittstellen
+            text: 27 Vertragsdateien beschreiben 241 Operationen der Schnittstellen, gezählt am 25. Dezember 2026. So sehen Sie vorab, was jede Schnittstelle annimmt und zurückgibt.
+          - title: HMAC-Signaturen
             icon: shield
-            value: Audit geplant
-            text: Ein Managementsystem für Informationssicherheit, das Entwicklung und Betrieb der Plattform gleichermaßen umfasst.
-          - title: ISO/IEC 27701 (Demo)
-            icon: shield
-            value: Audit geplant
-            text: "Die Erweiterung für den Datenschutz: Sie regelt, wie personenbezogene Daten verarbeitet und geschützt werden."
-          - title: SOC 2 Typ II (Demo)
-            icon: shield
-            value: Audit geplant
-            text: Ein Prüfbericht über einen längeren Zeitraum, der zeigt, dass Kontrollen nicht nur existieren, sondern dauerhaft wirken.
-          - title: TISAX (Demo)
-            icon: shield
-            value: Bewertung geplant
-            text: Der Nachweis, den Zulieferer der Automobilindustrie für den sicheren Umgang mit Informationen brauchen.
-          - title: BSI C5 (Demo)
-            icon: shield
-            value: Testat geplant
-            text: Der Kriterienkatalog des Bundesamts für Sicherheit in der Informationstechnik für vertrauenswürdige Cloud-Dienste.
+            value: Zahlungsmeldungen
+            text: Jede eingehende Zahlungsmeldung trägt eine HMAC-SHA256-Signatur. Das System prüft sie und fragt den Status danach selbst beim Zahlungsanbieter ab.
+          - title: DNS-TXT-Eintrag
+            icon: globe
+            value: Eigene Domain
+            text: Wer eine eigene Domain verbinden will, belegt den Besitz mit einem DNS-TXT-Eintrag. Die Prüfaufgabe gilt einmal und 24 Stunden lang.
       - id: vertraege
         layout: links
         heading: Verträge zur Datenverarbeitung
-        intro: Hier finden Sie den Auftragsverarbeitungsvertrag und die aktuelle Liste der Unterauftragsverarbeiter – schwarz auf weiß.
+        intro: Hier finden Sie den Entwurf des Auftragsverarbeitungsvertrags und die Liste der Unterauftragsverarbeiter. Beide Texte warten noch auf die rechtliche Prüfung.
         links:
           - label: Auftragsverarbeitungsvertrag lesen
             to: page:data_processing
@@ -200,199 +214,213 @@ translations:
       - id: website
         layout: prose
         heading: Diese Website
-        intro: Diese Website kommt ohne Cookies aus. Sie verfolgt niemanden und erhebt keine personenbezogenen Daten. Ausgeliefert wird sie über GitHub Pages.
+        intro: Diese Website setzt keine Cookies. Sie verfolgt niemanden und lädt keine Skripte anderer Unternehmen. Die Formulare sind noch nicht angeschlossen und senden nichts. Wo die Website gehostet wird, steht im Datenschutzhinweis.
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
   en-GB:
     status: published
     title: Trust centre
-    summary: How {{PRODUCT_NAME}} approaches security, data protection and operations – point by point, each with the status it genuinely has today.
+    summary: How {{PRODUCT_NAME}} keeps company data apart, protects sign-in and access, and handles flaws. Each point shows its real status in the code.
     body: |
-      Trust rests on claims you can check, not on grand words. Every point with a status label is a requirement from the project documents. The product is not live yet, so none of them is a certificate or an audit result.
+      Trust rests on claims you can check. Every status label on this page shows where {{PRODUCT_NAME}} stands in the code. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
+
+      {{PRODUCT_NAME}} holds no certificate, and no third party has audited it. The [platform](page:platform) page gives an overview. The technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: stand
         layout: legend
         heading: How to read the status labels
       - id: lage
         layout: statusboard
-        demo: true
         heading: Security at a glance
-        intro: "An honest picture rather than a premature row of green ticks: {{PRODUCT_NAME}} is in development, so none of these controls is running in live operation yet. The colour shows how far each one has come."
+        intro: The colour shows the status in the code. None of these controls runs in an installed environment yet.
         items:
-          - title: Encryption in transit
-            value: In progress
-            status: progress
-            text: The panel and the API are to be reachable over encrypted connections only. The configuration is taking shape alongside the test environments.
-          - title: Separate database per customer
-            value: Architecture settled
-            status: progress
-            text: Every company receives its own company site with its own database. Automatic provisioning through tenant and site management is being built.
-          - title: Encrypted backups
-            value: In progress
-            status: progress
-            text: Daily backups in separate storage, together with regular test restores.
-          - title: Access logging
-            value: In progress
-            status: progress
-            text: Activity and access logs are to be kept for 365 days. Actions taken by the AI are logged as well.
-          - title: Vulnerability reporting
+          - title: Separate data for each company
+            value: In the code
+            status: ready
+            text: Every company has its own environment with its own database. The server refuses requests that belong to another environment.
+          - title: Sign-in through open standards
+            value: In the code
+            status: ready
+            text: Sign-in runs through {{IDENTITY_NAME}} and the open standard OIDC. Passkeys and one-time codes are set up.
+          - title: Audit history that cannot change
+            value: In the code
+            status: ready
+            text: The audit history only takes new entries. Nobody can change or delete an entry.
+          - title: Route for vulnerability reports
             value: Open
             status: ready
-            text: Report security flaws confidentially through GitHub's private reporting feature. Only the project team sees your report.
-          - title: Penetration test (Demo)
-            value: Planned before launch
+            text: You can report security flaws in confidence through the private reporting function of our public code repositories. This route has been open since 1 December 2026.
+          - title: Encrypted backups
+            value: Partly in the code
+            status: progress
+            text: A backup with checksums is made before every installation. The code for encrypting backups is written but not switched on yet. Scheduled backups are not set up yet.
+          - title: Installed environments
+            value: Installation pending
+            status: progress
+            text: "The code describes four environments: alpha, beta, rc and prod. None is installed yet. Our DevOps lead carries out the installation."
+          - title: Personal data from Türkiye
+            value: Planned
             status: planned
-            text: Before the first company site goes live, an independent team will deliberately attack the platform.
+            text: We will process real personal data from Türkiye only once a safeguard for the transfer abroad is in place.
       - id: sicherheit
         layout: cards
         heading: Information security
-        intro: "Three questions come first: who signs in, who sees what, what gets recorded?"
+        intro: "It all starts with three questions: who signs in, who sees what, and what is recorded? Read more under [Safe sign-in, clear rights](feature:identity-access)."
         items:
           - title: Sign-in with {{IDENTITY_NAME}}
             icon: key
             status: ready
-            text: You type your password on the sign-in page and nowhere else. The applications never see it. Local password sign-in on company sites is switched off.
+            text: You sign in through the open standard OIDC. You type your password on the sign-in page only. The applications never see it. Password sign-in directly on a company site can be switched off.
           - title: Permissions on the server
             icon: people
             status: ready
-            text: Each person sees only the records they are entitled to see. The server decides, not the screen. Hiding a button does not count as a permission.
+            text: Each person sees only the records they are permitted to see. The server decides this, not the screen. An administrator can look up why a person holds a given right.
           - title: Sessions with limits
             icon: log
-            status: progress
-            text: A session ends after an hour without activity, and after 24 hours at the latest. Repeated failed sign-in attempts are limited.
+            status: ready
+            text: A session ends after one hour without activity and after 24 hours at the latest. Repeated failed sign-in attempts are slowed down.
           - title: Strong sign-in
             icon: key
-            status: progress
-            text: "Passkeys and two-factor sign-in are in progress. A passkey replaces the password: your own device confirms that it is you."
+            status: ready
+            text: Passkeys and one-time codes from an app (TOTP) are set up. Platform administrators always sign in with a passkey or a security key. Before sensitive actions, the system asks you to sign in again.
           - title: Audit logs
             icon: log
-            status: progress
-            text: Changes to records and actions taken by the AI are logged. Activity and access logs are kept for 365 days.
-          - title: Test environments
+            status: ready
+            text: The audit history only takes new entries. Changes to rights and roles are recorded there too. Every AI action goes into a log of its own, which is kept for at least 365 days.
+          - title: Separate environments for testing
             icon: server
             status: progress
-            text: "No change goes straight into production. Each one first passes through three test environments: alpha, beta and rc."
+            text: "Four environments are planned: alpha, beta, rc and prod. A change moves to the next environment only after a manual approval. No environment is installed yet."
       - id: schwachstellen
         layout: links
         heading: Report a vulnerability
-        intro: Anyone who finds a weakness helps us close it before someone exploits it. Please report vulnerabilities through GitHub's private reporting feature rather than in a public issue. Only the project team sees your report.
+        intro: Anyone who finds a weakness helps us close it before someone exploits it. Please report security flaws in confidence through the private reporting function of our code repositories, not in a public entry. Only the project team sees your report.
         links:
-          - label: Report a vulnerability in {{PRODUCT_NAME}}
+          - label: Report a flaw in {{PRODUCT_NAME}}
             href: "{{SECURITY_REPORT_URL}}"
-          - label: Report a vulnerability in {{IDENTITY_NAME}}
+          - label: Report a flaw in {{IDENTITY_NAME}}
             href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Data protection
-        intro: KVKK is the Turkish data protection law. The programme we are building around it covers the following points.
+        intro: KVKK is the Turkish data protection law. The following safeguards are in the code or planned. Read more under [Security starts with separation](feature:security).
         items:
-          - title: KVKK programme
+          - title: A copy of your own data
             icon: privacy
-            status: progress
-            text: Each customer signs a data processing agreement. The programme also covers registration with VERBİS, a data inventory and a plan for the first 72 hours after a data breach.
+            status: ready
+            text: A signed-in person can request a copy of their personal data, as the KVKK provides. The system allows up to 10 requests per hour.
           - title: Where the data lives
             icon: server
-            status: progress
-            text: Platform data is to be stored in data centres in Germany and Finland (EU). Under KVKK this counts as a transfer abroad, and the programme treats it as one.
+            status: planned
+            text: The platform is to run with a European cloud provider. Under the KVKK, that is a transfer abroad. We will process real personal data from Türkiye only once a safeguard for it is in place.
           - title: Masking before the AI
             icon: assistant
-            status: progress
-            text: Personal details are masked before data reaches an external AI model. Turkish identity numbers and IBANs are never sent to such a model.
-          - title: Notice at first sign-in
+            status: ready
+            text: Each field has its own rule for the AI. Secret fields and passwords never reach a model. Personal data is masked before it leaves the server. Read more under [AI proposes, people decide](feature:ai-approval).
+          - title: Consent with its version
             icon: log
-            status: planned
-            text: The first time you open the panel, a privacy notice appears. Each consent is stored together with its version.
+            status: progress
+            text: When a person accepts terms, the system records the version and the language shown. This entry cannot be changed later. The interface for it is still missing.
           - title: Data export
             icon: transfer
-            status: planned
-            text: You will be able to download all of your data from the panel as an encrypted backup.
-          - title: Leaving and deletion
+            status: ready
+            text: An administrator requests all records and attachments of the company as one package. Only that person can download the package.
+          - title: Closing and deletion
             icon: trash
-            status: progress
-            text: If you leave, your site is archived first. Once the contractual period ends – 30 days, under the project decision – the backups are deleted. A signed confirmation proves the deletion.
+            status: ready
+            text: When a company is closed, all access and sessions end. Share links then show nothing. When a person deletes their account, the details that identify them are anonymised.
       - id: datenschutzfragen
         layout: band
         align: center
         image: guide-data
         heading: "Your data protection questions deserve precise answers"
-        intro: "Your data protection officer wants it in black and white? Quite right. Send us their questions, and we will reply with contracts, records and the honest status of every measure."
+        intro: "Does your data protection officer want everything in writing? Good. The security and privacy page lists every safeguard with its status. The contact form is not connected yet and sends nothing today."
         links:
-          - label: "Ask about data protection"
+          - label: "See security and privacy"
+            to: feature:security
+          - label: "Ask a data protection question"
             to: page:contact
             query: { intent: general }
       - id: kontinuitaet
         layout: cards
-        heading: Service continuity and support
-        intro: "Backups, restores and support: the provisions for the day something goes wrong."
+        heading: Operations and support
+        intro: "Backups, recovery and support: the precautions for the day something goes wrong."
         items:
-          - title: Encrypted backups
+          - title: Backup before every installation
             icon: layers
             status: progress
-            text: An encrypted backup is made every day and kept in separate storage.
-          - title: Tested restores
+            text: A backup with checksums is made before every installation. For the rc and prod environments, a copy outside the server is mandatory. Backup encryption is written but not switched on yet.
+          - title: Rehearsed recovery
             icon: layers
             status: progress
-            text: A backup is only as good as its restore. That is why we test our restores regularly.
-          - title: Support levels
-            icon: support
-            status: planned
-            text: How quickly you hear back will depend on your plan. Working hours and public holidays in Türkiye are taken into account.
+            text: A backup is only as good as its recovery. A tool rehearses recovery, so far in a local test environment. If a backup fails, the last good backup is kept.
+          - title: Monitoring
+            icon: chart
+            status: progress
+            text: Rules for alerts and load are written. They are not applied automatically yet.
           - title: Support access only with consent
             icon: key
-            status: planned
-            text: The support team accesses your site only with your consent and only for a set period. Every access is logged together with its reason.
+            status: ready
+            text: The support team sees your data only with your consent. You approve access for 3, 6, 12 or 24 hours. The server checks the consent again on every request. Read more under [Your company stays in control](feature:enterprise).
       - id: organisationen
         layout: cards
-        heading: For larger organisations
-        intro: These points appear in the project documents. None of them is a contract term today.
+        heading: For large organisations
+        intro: These features belong to the Enterprise delivery stage. Their code is in the main branch. Details are on the page [Your company stays in control](feature:enterprise).
         items:
           - title: Mandatory company sign-in
             icon: building
-            status: progress
-            text: Your organisation can make company sign-in mandatory. Nobody can then sidestep the rule with a personal account.
+            status: ready
+            text: Your organisation can make sign-in through the company account mandatory. Then nobody can get round this rule with a private account.
           - title: Safe account linking
             icon: link
-            status: progress
-            text: A matching email address alone never links an outside account. Anyone adding a link confirms their identity again first.
-          - title: Separate resources
+            status: ready
+            text: A matching email address alone is never enough to link an external account. Whoever adds a link first confirms their own password again.
+          - title: Only from allowed networks
+            icon: lock
+            status: ready
+            text: Your company can limit access to its own networks. Address details that the browser writes itself do not get round this rule. If the rule is faulty, the system blocks access.
+          - title: Dedicated server
             icon: database
             status: planned
-            text: "Three levels are planned for sensitive data: shared infrastructure, a separate application environment or a dedicated server."
-          - title: Second-person approval
+            text: A dedicated server is intended only for the Enterprise plan. The code that moves a company onto its own server is not written yet.
+          - title: A second person for critical steps
             icon: people
-            status: planned
-            text: Critical actions by platform operators need approval from a second person. A daily audit report sums them up.
+            status: ready
+            text: An AI action at the highest risk level needs approval from a second person. Nobody can approve their own support request.
       - id: zertifikate
         layout: certificates
-        demo: true
-        heading: Certificates and audits
-        intro: Certification is planned for after launch. Until an audit has actually taken place, these cards only show which kinds of evidence we are aiming for, and in what order.
+        heading: Open standards you can check
+        intro: "{{PRODUCT_NAME}} holds no certificate, and no third party has audited it. The platform relies on open standards. Each of these standards is publicly described."
         items:
-          - title: ISO/IEC 27001 (Demo)
+          - title: OIDC and OAuth 2.0
+            icon: key
+            value: Sign-in
+            text: Sign-in follows the open standard OIDC. PKCE with S256, state and nonce protect the flow against forged responses.
+          - title: WebAuthn and passkeys
+            icon: lock
+            value: Strong sign-in
+            text: A passkey replaces the password with a key on your device. It is mandatory for platform administrators.
+          - title: TOTP
+            icon: clock
+            value: Second factor
+            text: An app on your phone creates six-digit one-time codes. Anyone who sets up a second factor is asked for it at sign-in.
+          - title: OpenAPI 3.1
+            icon: open
+            value: Interfaces
+            text: 27 contract files describe 241 interface operations, counted on 25 December 2026. You can see in advance what each interface accepts and returns.
+          - title: HMAC signatures
             icon: shield
-            value: Audit planned
-            text: An information security management system covering both the development and the operation of the platform.
-          - title: ISO/IEC 27701 (Demo)
-            icon: shield
-            value: Audit planned
-            text: "The privacy extension: it governs how personal data is processed and protected."
-          - title: SOC 2 Type II (Demo)
-            icon: shield
-            value: Audit planned
-            text: An audit report covering a longer period, showing that controls do not merely exist but keep working over time.
-          - title: TISAX (Demo)
-            icon: shield
-            value: Assessment planned
-            text: The assessment that suppliers to the automotive industry need for the secure handling of information.
-          - title: BSI C5 (Demo)
-            icon: shield
-            value: Attestation planned
-            text: The criteria catalogue of Germany's Federal Office for Information Security for trustworthy cloud services.
+            value: Payment notices
+            text: Every incoming payment notice carries an HMAC-SHA256 signature. The system checks it and then asks the payment provider for the status itself.
+          - title: DNS TXT record
+            icon: globe
+            value: Own domain
+            text: To connect your own domain, you prove ownership with a DNS TXT record. The challenge works once and for 24 hours.
       - id: vertraege
         layout: links
-        heading: Data processing and sub-processors
-        intro: Here you will find the data processing agreement and the current list of sub-processors, in black and white.
+        heading: Data processing documents
+        intro: Here you will find the draft data processing agreement and the list of sub-processors. Both texts are still waiting for legal review.
         links:
           - label: Read the data processing agreement
             to: page:data_processing
@@ -401,208 +429,222 @@ translations:
       - id: website
         layout: prose
         heading: This website
-        intro: This website does without cookies. It does not track visitors or collect personal data. It is served by GitHub Pages.
+        intro: This website sets no cookies. It tracks no one and loads no scripts from other companies. The forms are not connected yet and send nothing. The privacy notice says where the website is hosted.
         links:
           - label: Read the privacy notice
             to: page:privacy
   tr-TR:
     status: published
     title: Güven merkezi
-    summary: "{{PRODUCT_NAME}} platformu güvenliğe, veri korumaya ve sistemin işletimine nasıl yaklaşıyor? Her maddeyi, bugün gerçekte bulunduğu durumla birlikte burada tek tek okuyabilirsiniz."
+    summary: "{{PRODUCT_NAME}} şirket verilerini ayrı tutar. Girişi ve erişimi korur. Bu sayfa her maddenin koddaki gerçek durumunu gösterir."
     body: |
-      Güven, büyük sözlerle değil, denetlenebilir bilgilerle kurulur. Durum etiketi taşıyan her madde, proje belgelerinde yazılı bir gereksinimdir. Ürün henüz canlıya çıkmadı. Bu yüzden aşağıdaki maddelerin hiçbiri bir sertifika ya da denetim sonucu değildir.
+      Güven, denetlenebilir bilgiyle kurulur. Bu sayfadaki her durum etiketi, {{PRODUCT_NAME}} kodundaki durumu gösterir. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+
+      {{PRODUCT_NAME}} ürününün bir sertifikası yok. Dışarıdan bir kuruluş da ürünü denetlemedi. Genel tanıtım [Platform](page:platform) sayfasındadır. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
     sections:
       - id: stand
         layout: legend
         heading: Durum etiketlerini nasıl okurum?
       - id: lage
         layout: statusboard
-        demo: true
         heading: Tek bakışta güvenlik durumu
-        intro: "Peşin dağıtılmış yeşil onay işaretleri yerine dürüst bir tablo. {{PRODUCT_NAME}} geliştirme aşamasında. Bu yüzden aşağıdaki denetimlerin hiçbiri henüz canlı ortamda çalışmıyor. Renk, her birinin ne kadar yol aldığını gösteriyor."
+        intro: Renk, her maddenin koddaki durumunu gösterir. Bu denetimlerin hiçbiri henüz kurulu bir ortamda çalışmıyor.
         items:
-          - title: Aktarım sırasında şifreleme
-            value: Üzerinde çalışılıyor
-            status: progress
-            text: Panele ve API'ye yalnızca şifreli bağlantılarla ulaşılacak. Yapılandırma, test ortamlarıyla birlikte şekilleniyor.
-          - title: Her müşteriye ayrı veri tabanı
-            value: Mimari belirlendi
-            status: progress
-            text: Her şirket, kendi veri tabanı olan bir şirket sitesi alır. Kiracı ve site yönetimi üzerinden otomatik kurulum şu anda geliştiriliyor.
-          - title: Şifreli yedekler
-            value: Üzerinde çalışılıyor
-            status: progress
-            text: Ayrı bir depolama alanında günlük yedekler ve düzenli aralıklarla yapılan geri yükleme provaları.
-          - title: Erişimlerin kayda geçmesi
-            value: Üzerinde çalışılıyor
-            status: progress
-            text: Etkinlik ve erişim kayıtları 365 gün saklanacak. AI işlemleri de kayda geçecek.
-          - title: Güvenlik açığı bildirimi
-            value: Kullanıma açık
+          - title: Her şirketin verisi ayrı
+            value: Kodda var
             status: ready
-            text: Güvenlik açıklarını GitHub'ın özel bildirim özelliğiyle gizli olarak iletebilirsiniz. Bildiriminizi yalnızca proje ekibi görür.
-          - title: Sızma testi (Demo)
-            value: Açılıştan önce planlandı
+            text: Her şirketin kendi ortamı ve kendi veri tabanı vardır. Sunucu, başka bir ortama ait istekleri reddeder.
+          - title: Açık standartla giriş
+            value: Kodda var
+            status: ready
+            text: Giriş {{IDENTITY_NAME}} ile yapılır. OIDC, güvenli giriş için herkese açık bir standarttır. Giriş ürünümüz bu standardı kullanır.
+          - title: Değişmeyen işlem geçmişi
+            value: Kodda var
+            status: ready
+            text: İşlem geçmişine yalnız yeni kayıt eklenir. Kimse bir kaydı değiştiremez ya da silemez.
+          - title: Güvenlik açığı bildirimi
+            value: Açık
+            status: ready
+            text: Güvenlik açıklarını kod depolarımızın özel bildirim özelliğiyle gizlice iletebilirsiniz. Bu yol 1 Aralık 2026 Salı gününden beri açık.
+          - title: Şifreli yedekler
+            value: Kısmen kodda
+            status: progress
+            text: Sistem her kurulumdan önce bir yedek alır. Şifreleme kodu yazıldı. Bu şifreleme henüz açılmadı. Belli saatlerde kendiliğinden yedek alma da henüz kurulmadı.
+          - title: Kurulu ortamlar
+            value: Kurulum bekliyor
+            status: progress
+            text: Kodda dört ortam tanımlı. Bu ortamların adları alpha, beta, rc ve prod. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+          - title: Türkiye'deki kişisel veriler
+            value: Planlandı
             status: planned
-            text: İlk şirket sitesi canlıya geçmeden önce bağımsız bir ekip platformu hedefli bir saldırıyla sınayacak.
+            text: Yurt dışına veri aktarımı için bir güvence gerekir. Bu güvence kurulmadan Türkiye'deki gerçek kişisel verileri işlemeyiz.
       - id: sicherheit
         layout: cards
         heading: Bilgi güvenliği
-        intro: "Her şey üç soruyla başlar: Kim giriş yapıyor, kim neyi görüyor, neler kayda geçiyor?"
+        intro: Her şey üç soruyla başlar. Kim giriş yapıyor? Kim neyi görüyor? Hangi işlemler kayda geçiyor? Ayrıntıları [Güvenli giriş ve açık yetkiler](feature:identity-access) sayfasında okuyabilirsiniz.
         items:
           - title: "{{IDENTITY_NAME}} ile giriş"
             icon: key
             status: ready
-            text: Parolanızı yalnızca giriş sayfasına yazarsınız, başka hiçbir yere değil. Uygulamalar parolanızı hiçbir zaman görmez. Şirketlere ait sitelerde yerel parolayla giriş kapalıdır.
+            text: Giriş, OIDC adlı açık standartla yapılır. Parolanızı yalnız giriş sayfasına yazarsınız. Uygulamalar parolanızı hiçbir zaman görmez. Şirket sitesinde parolayla doğrudan giriş kapatılabilir.
           - title: Yetkiyi sunucu belirler
             icon: people
             status: ready
-            text: Her kişi yalnızca görmeye yetkili olduğu kayıtları görür. Bu kararı ekran değil, sunucu verir. Ekrandan bir düğmeyi gizlemek yetki sayılmaz.
+            text: Her kişi yalnız görmeye yetkili olduğu kayıtları görür. Bu kararı ekran değil, sunucu verir. Yönetici bir kişinin bir yetkiyi neden taşıdığını görebilir.
           - title: Sınırları belli oturumlar
             icon: log
-            status: progress
-            text: Bir saat boyunca hiçbir işlem yapılmazsa oturum kendiliğinden kapanır. Hiçbir oturum 24 saatten uzun sürmez. Art arda gelen hatalı giriş denemeleri de sınırlanır.
+            status: ready
+            text: Bir saat boyunca hiçbir işlem yapılmazsa oturum kapanır. Hiçbir oturum 24 saatten uzun sürmez. Sistem art arda gelen hatalı girişleri yavaşlatır.
           - title: Güçlü giriş
             icon: key
-            status: progress
-            text: Geçiş anahtarı ve iki adımlı doğrulama üzerinde çalışıyoruz. Geçiş anahtarı parolanın yerini alır. Kimliğinizi o zaman kendi cihazınız doğrular.
+            status: ready
+            text: Geçiş anahtarı, parolanın yerine cihazınızda duran bir anahtardır. Telefon uygulamasının ürettiği tek kullanımlık kodlar da hazırdır. Platform yöneticileri her girişte geçiş anahtarı ya da güvenlik anahtarı kullanır. Hassas işlemlerden önce sistem girişi yeniden sorar.
           - title: Denetim kayıtları
             icon: log
-            status: progress
-            text: Verilerde yapılan değişiklikler ve AI asistanının attığı adımlar kayda geçecek. Etkinlik ve erişim kayıtları 365 gün saklanacak.
-          - title: Deneme ortamları
+            status: ready
+            text: İşlem geçmişine yalnız yeni kayıt eklenir. Yetki ve rol değişiklikleri de bu geçmişe yazılır. Yapay zekânın her işlemi ayrı bir kayda geçer. Sistem bu kaydı en az 365 gün saklar.
+          - title: Testler için ayrı ortamlar
             icon: server
             status: progress
-            text: Hiçbir değişiklik doğrudan canlı ortama çıkmaz. Her değişiklik önce alpha, beta ve rc adlı üç deneme ortamından geçer.
+            text: Dört ortam planlandı. Bu ortamların adları alpha, beta, rc ve prod. Bir değişiklik ancak elle verilen onaydan sonra sonraki ortama geçer. Ortamlar henüz kurulmadı.
       - id: schwachstellen
         layout: links
         heading: Güvenlik açığı bildirin
-        intro: Bir zayıflık bulan herkes, biri onu kötüye kullanmadan önce kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayıtta değil, GitHub'ın özel bildirim özelliğiyle bize iletin. Bildiriminizi yalnız proje ekibi görür.
+        intro: Bir zayıflık bulan kişi, onu kapatmamıza yardım eder. Güvenlik açıklarını herkese açık bir kayda yazmayın. Açıkları kod depolarımızın özel bildirim özelliğiyle bize iletin. Bildiriminizi yalnız proje ekibi görür.
         links:
-          - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildir"
+          - label: "{{PRODUCT_NAME}} platformundaki bir açığı bildirin"
             href: "{{SECURITY_REPORT_URL}}"
-          - label: "{{IDENTITY_NAME}} ürünündeki bir açığı bildir"
+          - label: "{{IDENTITY_NAME}} ürünündeki bir açığı bildirin"
             href: "{{IDENTITY_SECURITY_REPORT_URL}}"
       - id: datenschutz
         layout: cards
         heading: Veri koruma
-        intro: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Bu kanuna uyum için kurduğumuz program aşağıdaki maddeleri kapsıyor.
+        intro: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Aşağıdaki önlemler ya kodda var ya da planlandı. Ayrıntıları [Güvenlik ayrı veriyle başlar](feature:security) sayfasında okuyabilirsiniz.
         items:
-          - title: KVKK programı
+          - title: Kendi verinizin kopyası
             icon: privacy
-            status: progress
-            text: Her müşteriyle bir veri işleme sözleşmesi imzalanacak. Programa VERBİS kaydı ve bir veri envanteri de dâhil. Bir veri ihlalinden sonraki ilk 72 saatte yapılacak işler de yazılı bir plana bağlanıyor.
+            status: ready
+            text: Giriş yapan kişi kendi kişisel verilerinin bir kopyasını isteyebilir. KVKK bu hakkı tanır. Sistem saatte en çok 10 isteğe izin verir.
           - title: Verinin yeri
             icon: server
-            status: progress
-            text: Platform verileri, Almanya ve Finlandiya'daki veri merkezlerinde (AB) tutulur. KVKK'ya göre bu bir yurt dışı aktarımıdır. Program bu aktarımı da tam olarak böyle ele alır.
-          - title: AI'dan önce maskeleme
-            icon: assistant
-            status: progress
-            text: Veriler dışarıdaki bir AI modeline ulaşmadan önce kişisel bilgiler maskelenir. T.C. kimlik numaraları ve IBAN'lar böyle bir modele hiçbir zaman gönderilmez.
-          - title: İlk girişte aydınlatma metni
-            icon: log
             status: planned
-            text: Paneli ilk kez açtığınızda karşınıza bir aydınlatma metni çıkacak. Her onay, onaylanan metnin sürümüyle birlikte saklanacak.
+            text: Platform Avrupa'da bir bulut sağlayıcısında çalışacak. KVKK'ya göre bu bir yurt dışı aktarımıdır. Aktarım için güvence kurulmadan Türkiye'deki gerçek kişisel verileri işlemeyiz.
+          - title: Yapay zekâdan önce maskeleme
+            icon: assistant
+            status: ready
+            text: Her alan için yapay zekâya ayrı bir kural vardır. Gizli alanlar ve parolalar hiçbir modele ulaşmaz. Sistem kişisel verileri sunucudan çıkmadan önce gizler. Ayrıntıları [Yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasında okuyabilirsiniz.
+          - title: Sürümüyle birlikte onay
+            icon: log
+            status: progress
+            text: Bir kişi koşulları kabul ederse sistem metnin sürümünü kaydeder. Sistem ekranda gösterilen dili de kaydeder. Bu kayıt sonradan değişmez. Bu kaydın bağlantı noktası henüz yok.
           - title: Veriyi dışa aktarma
             icon: transfer
-            status: planned
-            text: Verilerinizin tamamını şifreli bir yedek olarak panelden indirebileceksiniz.
-          - title: Ayrılma ve silme
+            status: ready
+            text: Yönetici şirketin bütün kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
+          - title: Kapanış ve silme
             icon: trash
-            status: progress
-            text: Ayrılmaya karar verirseniz siteniz önce arşivlenir. Sözleşmedeki süre dolunca yedekler silinir. Proje kararına göre bu süre 30 gündür. İmzalı bir onay belgesi silme işlemini kanıtlar.
+            status: ready
+            text: Şirket kapanırsa bütün erişimler ve oturumlar biter. Paylaşım bağlantıları artık hiçbir kaydı göstermez. Kişi hesabını silerse sistem kişiyi tanıtan bilgileri anonim yapar.
       - id: datenschutzfragen
         layout: band
         align: center
         image: guide-data
         heading: "Veri koruma sorularınız net yanıtları hak ediyor"
-        intro: "Veri koruma sorumlunuz her şeyi yazılı görmek mi istiyor? Çok haklı. Sorularını bize iletin. Sözleşmeler, kayıtlar ve her önlemin dürüst durumuyla yanıt verelim."
+        intro: Veri koruma sorumlunuz her şeyi yazılı görmek isteyebilir. Güvenlik ve gizlilik sayfası her önlemi durumuyla birlikte gösterir. İletişim formu henüz bağlı değil. Form bugün hiçbir şey göndermez.
         links:
-          - label: "Veri koruma hakkında soru gönder"
+          - label: "Güvenlik ve gizliliği inceleyin"
+            to: feature:security
+          - label: "Veri koruma hakkında soru gönderin"
             to: page:contact
             query: { intent: general }
       - id: kontinuitaet
         layout: cards
         heading: Hizmet sürekliliği ve destek
-        intro: Bir gün bir şeyler ters gidebilir. Yedekler, geri yükleme ve destek, o gün için önceden alınmış önlemlerdir.
+        intro: Bir gün bir şey ters gidebilir. Yedekler, geri yükleme ve destek o gün için alınan önlemlerdir.
         items:
-          - title: Şifreli yedekler
+          - title: Her kurulumdan önce yedek
             icon: layers
             status: progress
-            text: Her gün şifreli bir yedek alınır ve ayrı bir depoda saklanır.
+            text: Sistem her kurulumdan önce bir yedek alır. İki ortamda yedeğin ikinci bir kopyası da gerekir. Bu ortamların adları rc ve prod. İkinci kopya sunucunun dışında durur. Yedekleri şifreleyen kod yazıldı. Bu şifreleme henüz açılmadı.
           - title: Denenmiş geri yükleme
             icon: layers
             status: progress
-            text: Bir yedek, ancak ondan geri dönebildiğiniz kadar değerlidir. Bu yüzden yedekten geri yükleme düzenli olarak prova edilir.
-          - title: Destek düzeyleri
-            icon: support
-            status: planned
-            text: Ne kadar hızlı yanıt alacağınızı planınız belirleyecek. Türkiye'deki çalışma saatleri ve resmî tatiller de hesaba katılacak.
-          - title: Onaylı destek erişimi
+            text: Bir yedek, ancak geri yüklenebildiği kadar değerlidir. Bir araç geri yüklemeyi şimdilik yerel bir test ortamında dener. Bir yedekleme başarısız olursa sistem son sağlam yedeği korur.
+          - title: İzleme
+            icon: chart
+            status: progress
+            text: Uyarı ve yük kuralları yazıldı. Sistem bu kuralları henüz kendiliğinden uygulamıyor.
+          - title: Yalnız onayla destek erişimi
             icon: key
-            status: planned
-            text: Destek ekibi sitenize yalnızca sizin onayınızla ve belirli bir süre için girer. Her erişim, gerekçesiyle birlikte kayda geçer.
+            status: ready
+            text: Destek ekibi verinizi yalnız sizin onayınızla görür. Erişimin süresini siz seçersiniz. Süre 3, 6, 12 ya da 24 saattir. Sunucu onayı her istekte yeniden denetler. Ayrıntıları [Kontrol şirketinizde kalır](feature:enterprise) sayfasında okuyabilirsiniz.
       - id: organisationen
         layout: cards
         heading: Büyük kuruluşlar için
-        intro: Bu maddeler proje belgelerinde yazılı. Bugün hiçbiri bir sözleşme maddesi değil.
+        intro: Bu özellikler kurumsal kullanım aşamasına aittir. Kodları ana dalda. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.
         items:
           - title: Zorunlu kurumsal giriş
             icon: building
-            status: progress
-            text: Kuruluşunuz, kurumsal hesapla girişi zorunlu hâle getirebilecek. O zaman kimse bu kuralı kişisel bir hesapla aşamaz.
+            status: ready
+            text: Kuruluşunuz kurumsal hesapla girişi zorunlu yapabilir. O zaman kimse bu kuralı kişisel bir hesapla aşamaz.
           - title: Güvenli hesap bağlama
             icon: link
-            status: progress
-            text: Bir dış hesap, yalnızca e-posta adresi aynı diye hiçbir zaman bağlanmaz. Yeni bir bağlantı ekleyen kişi, önce kimliğini yeniden doğrular.
-          - title: Ayrılmış kaynaklar
+            status: ready
+            text: Sistem bir dış hesabı yalnız aynı e-posta adresi yüzünden bağlamaz. Yeni bağlantı ekleyen kişi önce parolasını yeniden girer.
+          - title: Yalnız izinli ağlardan erişim
+            icon: lock
+            status: ready
+            text: Şirketiniz erişimi kendi ağlarıyla sınırlayabilir. Tarayıcının kendi yazdığı adres bilgisi bu kuralı aşamaz. Kural hatalıysa sistem erişimi kapatır.
+          - title: Size ayrılmış sunucu
             icon: database
             status: planned
-            text: Hassas veriler için üç kademe planlandı. Bu kademeler ortak altyapı, ayrı bir uygulama ortamı ve size ayrılmış bir sunucudur.
-          - title: İkinci kişi onayı
+            text: Ayrılmış sunucu yalnız Enterprise planında planlandı. Bir şirketi kendi sunucusuna taşıyan kod henüz yazılmadı.
+          - title: Kritik adımlarda ikinci kişi
             icon: people
-            status: planned
-            text: Platform operatörlerinin kritik işlemleri ikinci bir kişinin onayından geçecek. Günlük bir denetim raporu bu işlemleri bir araya getirecek.
+            status: ready
+            text: En yüksek risk düzeyindeki bir yapay zekâ işlemi ikinci bir kişinin onayını ister. Kimse kendi destek isteğini onaylayamaz.
       - id: zertifikate
         layout: certificates
-        demo: true
-        heading: Sertifikalar ve denetimler
-        intro: Sertifikasyon, açılıştan sonraki döneme planlandı. Gerçek bir denetim yapılana kadar bu kartlar yalnızca hangi belgeleri hedeflediğimizi ve hangi sırayla ilerleyeceğimizi gösteriyor.
+        heading: Denetleyebileceğiniz açık standartlar
+        intro: "{{PRODUCT_NAME}} ürününün bir sertifikası yok. Dışarıdan bir kuruluş da ürünü denetlemedi. Platform açık standartları kullanır. Bu standartların her biri herkese açık olarak yazılıdır."
         items:
-          - title: ISO/IEC 27001 (Demo)
+          - title: OIDC ve OAuth 2.0
+            icon: key
+            value: Giriş
+            text: Giriş, OIDC adlı açık standarda uyar. PKCE, giriş adımlarını sahte yanıtlara karşı koruyan bir kuraldır. Sistem PKCE kuralını S256, state ve nonce değerleriyle uygular.
+          - title: WebAuthn ve geçiş anahtarı
+            icon: lock
+            value: Güçlü giriş
+            text: Geçiş anahtarı, parolanın yerine cihazınızda duran bir anahtardır. Platform yöneticileri geçiş anahtarını zorunlu olarak kullanır.
+          - title: TOTP
+            icon: clock
+            value: İkinci adım
+            text: Telefonunuzdaki bir uygulama altı haneli tek kullanımlık kodlar üretir. İkinci adımı kuran kişi girişte bu kodu yazar.
+          - title: OpenAPI 3.1
+            icon: open
+            value: Bağlantı noktaları
+            text: API, programların birbiriyle konuştuğu kapıdır. OpenAPI, bu kapıları tarif eden açık bir biçimdir. 27 dosya 241 işlemi tarif eder. Bu sayılar 25 Aralık 2026 Cuma günü sayıldı.
+          - title: HMAC imzaları
             icon: shield
-            value: Denetim planlandı
-            text: Platformun hem geliştirilmesini hem de işletilmesini kapsayan bir bilgi güvenliği yönetim sistemi.
-          - title: ISO/IEC 27701 (Demo)
-            icon: shield
-            value: Denetim planlandı
-            text: Gizlilik için genişletilmiş standart. Kişisel verilerin nasıl işlendiğini ve nasıl korunduğunu düzenler.
-          - title: SOC 2 Tip II (Demo)
-            icon: shield
-            value: Denetim planlandı
-            text: Uzun bir dönemi kapsayan denetim raporu. Güvenlik kontrollerinin yalnızca kâğıt üzerinde var olmadığını, zaman içinde de işlediğini gösterir.
-          - title: TISAX (Demo)
-            icon: shield
-            value: Değerlendirme planlandı
-            text: Otomotiv tedarikçilerinin bilgiyi güvenle işlediklerini kanıtlamak için ihtiyaç duyduğu değerlendirme.
-          - title: BSI C5 (Demo)
-            icon: shield
-            value: Onay raporu planlandı
-            text: Almanya Federal Bilgi Güvenliği Dairesinin güvenilir bulut hizmetleri için hazırladığı ölçüt kataloğu.
+            value: Ödeme bildirimleri
+            text: Gelen her ödeme bildirimi bir HMAC-SHA256 imzası taşır. Sistem bu imzayı denetler. Sonra ödemenin durumunu ödeme sağlayıcısına kendisi sorar.
+          - title: DNS TXT kaydı
+            icon: globe
+            value: Kendi alan adınız
+            text: Kendi alan adınızı bağlamak için bir DNS TXT kaydı eklersiniz. Bu kayıt alan adının size ait olduğunu kanıtlar. Sistemin verdiği kod bir kez ve 24 saat boyunca geçerlidir.
       - id: vertraege
         layout: links
-        heading: Veri işleme ve alt veri işleyenler
-        intro: Veri işleme sözleşmesini ve alt veri işleyenlerin güncel listesini burada, yazılı olarak bulabilirsiniz.
+        heading: Veri işleme belgeleri
+        intro: Veri işleme sözleşmesinin taslağı ve alt veri işleyenlerin listesi buradadır. İki metin de henüz hukuki incelemeyi bekliyor.
         links:
-          - label: Veri işleme sözleşmesini oku
+          - label: Veri işleme sözleşmesini okuyun
             to: page:data_processing
-          - label: Alt veri işleyenleri gör
+          - label: Alt veri işleyenleri görün
             to: page:subprocessors
       - id: website
         layout: prose
         heading: Bu web sitesi
-        intro: Bu site çerez kullanmaz. Ziyaretçileri izlemez, kişisel veri toplamaz. Site, GitHub Pages üzerinden yayımlanır.
+        intro: Bu site çerez kullanmaz. Site ziyaretçileri izlemez. Site başka şirketlerin betiklerini yüklemez. Formlar henüz bağlı değil ve hiçbir şey göndermez. Sitenin nerede barındırıldığı gizlilik bildiriminde yazılıdır.
         links:
-          - label: Gizlilik bildirimini oku
+          - label: Gizlilik bildirimini okuyun
             to: page:privacy
