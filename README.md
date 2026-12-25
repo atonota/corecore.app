@@ -4,7 +4,7 @@ Bu depo corecore tanıtım sitesinin kaynak kodudur. Site, şirket sahipleri ve 
 
 Site üç dilde yayımlanır. Diller sırasıyla Almanca, İngilizce ve Türkçedir. Almanca ilk dildir.
 
-Sitedeki birçok metin örnek içeriktir. Sahip bu içeriği zamanla gerçek içerikle değiştirir. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
+Sitedeki metinler ürünün gerçek özelliklerini anlatır. Her bilgi ürün deposunda doğrulandı. Bazı bilgiler yalnız site sahibinde vardır. Örneğin şirketin yasal adı, ekip üyeleri ve ofisler böyledir. Bu bilgiler gelene kadar örnek olarak kalır. Nasıl değiştirileceği `ICERIK.md` dosyasında anlatılır.
 
 ## Site nerede yayımlanır?
 
@@ -14,7 +14,7 @@ Alan adı GitHub depo ayarlarında tanımlıdır. Bu yüzden derleme `CNAME` dos
 
 Kök adres ziyaretçiyi Almanca ana sayfaya gönderir. GitHub Pages kalıcı yönlendirme (301) yapamaz. Bu yüzden kök sayfa tarayıcıyı yönlendirir.
 
-Arama motorları siteyi bugün listelemez. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayrıntı `ICERIK.md` dosyasındadır.
+Site 25 Aralık 2026 Cuma günü arama motorlarına açıldı. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Bulunabilirlik kuralları `SEO-CERCEVESI.md` dosyasındadır.
 
 Adreslerin sonunda eğik çizgi yoktur. Örneğin `/de/produkte` adresini `de/produkte.html` dosyası karşılar.
 
@@ -28,7 +28,7 @@ Node.js 24 gerekir. Komutları sırayla çalıştırın:
 2. Siteyi derleyin: `npm run build`
 3. Derlenen siteyi açın: `npm run preview`
 
-`npm run build` iki çıktı üretir. `dist` klasörü yayımlanacak sitedir. `dist-pseudo` klasörü yalnız testler içindir. Bu klasörde bütün arayüz metinleri yüzde 40 uzatılır. Bu klasör arama motoru ayarı açık olarak derlenir. Böylece testler iki durumu da denetler.
+`npm run build` iki çıktı üretir. `dist` klasörü yayımlanacak sitedir. `dist-pseudo` klasörü yalnız testler içindir. Bu klasörde bütün arayüz metinleri yüzde 40 uzatılır.
 
 ## Testler
 
@@ -36,7 +36,9 @@ Testler Playwright ile çalışır. Chromium ve WebKit tarayıcıları kullanıl
 
 1. Tarayıcıları kurun: `npx playwright install chromium webkit`
 2. Siteyi derleyin: `npm run build`
-3. Testleri çalıştırın: `npx playwright test --workers=1`
+3. Testleri çalıştırın: `npx playwright test --project=chromium --project=webkit --workers=2`
+
+Metni derlemeden önce denetlemek için `node scripts/check-content.mjs` komutunu çalıştırın. Komut bağlantıları, açıklama uzunluklarını ve dillerin bölüm sırasını denetler.
 
 Testler 4341 ve 4342 numaralı bağlantı noktalarını kullanır. Bu noktalar doluysa `PW_PORT` ile başka numara verin.
 
@@ -84,11 +86,12 @@ Derleme sitenin köküne şu dosyaları da yazar:
 
 - `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı derleme sonundaki bir denetim yazar. Denetim `src/integrations/machine-files.ts` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
 - `robots.txt` arama botlarına izin verir. Model eğitimi için veri toplayan botlara izin vermez.
+- Her dilin bir haber akışı vardır. Örneğin Türkçe akış `tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır.
 - `ai.txt` ve `.well-known/tdmrep.json` site metinlerinin model eğitiminde kullanılamayacağını söyler.
 - `llms.txt` ve `llms-full.txt` yapay zekâ araçları içindir.
 - `humans.txt` ekibi, kullanılan araçları ve fotoğraf kaynaklarını anlatır.
 - `.well-known/security.txt` güvenlik açığı bildirme yolunu gösterir.
-- IndexNow anahtar dosyası da köktedir. Yayın iş akışı adresleri IndexNow hizmetine yalnız arama ayarı açıkken bildirir.
+- IndexNow anahtar dosyası da köktedir. Yayın iş akışı adresleri IndexNow hizmetine bildirir. Arama ayarı kapalıysa bildirim yapılmaz.
 
 Sayfa tarihleri Git geçmişinden okunur. Bu yüzden iş akışı depoyu bütün geçmişiyle indirir.
 

@@ -8,6 +8,7 @@ Her sayfa ya da kayıt ayrı bir dosyadır. Dosyalar `src/content` klasöründed
 
 - `pages` klasöründe menüdeki sayfalar durur. Örneğin ana sayfa bu klasördedir.
 - `products` klasöründe ürünler durur.
+- `features` klasöründe platformun bölümleri durur. Bölümler "Plattform", "Platform" sayfasında listelenir. Her bölüm bir yeteneği şirket sahipleri için anlatır. Örneğin "Her şirket kendi alanında" bölümü böyledir.
 - `services` klasöründe hizmetler durur.
 - `solutions` klasöründe çözümler durur.
 - `stories` klasöründe müşteri hikâyeleri durur.
@@ -15,6 +16,10 @@ Her sayfa ya da kayıt ayrı bir dosyadır. Dosyalar `src/content` klasöründed
 - `jobs` klasöründe iş ilanları durur.
 
 Dosyanın adı kaydın kimliğidir. Kimliği değiştirmeyin. Diğer kayıtlar bu kimlikle bağlantı kurar.
+
+Metin içinde başka bir sayfaya bağlantı verebilirsiniz. Bağlantı şöyle yazılır: `[etiket](feature:ai-approval)`. Ürüne bağlantı `product:platform` biçimindedir. Sayfaya bağlantı `page:trust` biçimindedir. Hedef yayımlanmamışsa derleme durur.
+
+Metni değiştirince `node scripts/check-content.mjs` komutunu çalıştırın. Komut bağlantıları, açıklama uzunluklarını ve dillerin bölüm sırasını denetler. Açıklama 70 ile 160 karakter arasında olmalıdır.
 
 ## Bir kayıt nasıl görünür?
 
@@ -47,11 +52,13 @@ Bir dilin metni bitince o dilin `status` alanını `published` yapın. Metin bit
 
 Taslak bir dil menüde görünmez. Site haritasında da görünmez. Dil seçicide bu dil "Henüz mevcut değil" notuyla görünür.
 
-Bugün yalnız bir çeviri taslaktır. Bu çeviri, orta ölçekli şirketler raporunun Türkçe sürümüdür. Dosya `src/content/resources/mittelstand-report.yaml` adresindedir.
+Bugün yalnız bir çeviri taslaktır. Bu çeviri, Aralık 2026 durum raporunun Türkçe sürümüdür. Dosya `src/content/resources/mittelstand-report.yaml` adresindedir.
 
 ## Örnek içeriği değiştirmek
 
-Sitedeki birçok metin örnektir. Örneğin müşteri adları, kişiler, rakamlar ve fiyatlar örnektir. Örnek içerik `demo: true` satırı taşır.
+Sitedeki metinlerin çoğu 25 Aralık 2026 Cuma günü gerçek içerikle değiştirildi. Her ürün bilgisi ürün deposunda doğrulandı. Rakamlar yalnız sayılabilen değerlerdir. Rakamın yanında sayım tarihi yazar.
+
+Bazı bilgiler yalnız sizde vardır. Örneğin şirketin yasal adı, ekip üyeleri, ofisler, yatırım tutarları ve iş ilanları böyledir. Bu içerik örnek olarak kaldı. Örnek içerik `demo: true` satırı taşır.
 
 1. `npm run demo:report` komutunu çalıştırın.
 2. Komut `DEMO-ICERIK-LISTESI.md` dosyasını yazar. Bu dosya bütün örnek maddeleri listeler.
@@ -60,21 +67,21 @@ Sitedeki birçok metin örnektir. Örneğin müşteri adları, kişiler, rakamla
 
 Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir. Bu liste bir kilit değildir. Örnek içerik kalsa da site yayımlanır.
 
-Uydurma şirket adlarının sonunda "(Demo)" yazar. Örneğin "Postwerk Mail GmbH (Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
+Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
 
 Gerçek ürün bilgileri örnek değildir. Bu bilgiler `demo` işareti taşımaz. Örneğin ürünlerin durum etiketleri gerçektir.
 
 Durum etiketleri üç dilde şöyledir:
 
-- "Verfügbar", "Available" ve "Hazır" etiketi kodu yazılmış ve test edilmiş parçayı gösterir.
-- "In Entwicklung", "In development" ve "Geliştiriliyor" etiketi üzerinde çalışılan parçayı gösterir.
+- "Verfügbar", "Available" ve "Hazır" etiketi kodu ana dala birleştirilmiş ve test edilmiş parçayı gösterir.
+- "In Entwicklung", "In development" ve "Geliştiriliyor" etiketi kodunun bir kısmı birleştirilmiş parçayı gösterir.
 - "Geplant", "Planned" ve "Planlandı" etiketi planlanan parçayı gösterir.
+
+Ortamlar henüz kurulmadı. Bu yüzden "Hazır" etiketi canlı kullanım anlamına gelmez. Kurulumu DevOps sorumlumuz yapacak.
 
 ## Metinlerin dili
 
-Sayfa metinleri üç dilde zengin bir dille yazıldı. Bu dillerin sırası Almanca, İngilizce ve Türkçedir. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır.
-
-Türkçe sayfa metinlerinde kısa cümle kuralı uygulanmaz. Hitap her dilde "siz" biçimindedir. Menü adları, düğmeler, form metinleri ve hata mesajları kısa kalır. Fotoğraf açıklamaları da kısa kalır.
+Sayfa metinleri 25 Aralık 2026 Cuma günü yeniden yazıldı. Almanca ve İngilizce metinler açık ve kısa cümlelerle yazılır. Türkçe metinler sade Türkçe kurallarına uyar. Her cümle tek bir düşünce anlatır. Zorunlu terim ilk geçtiği yerde açıklanır. Hitap her dilde "siz" biçimindedir. Menü adları, düğmeler, form metinleri ve hata mesajları kısa kalır. Fotoğraf açıklamaları da kısa kalır.
 
 Bu rehber ve diğer sahip rehberleri sade Türkçeyle yazılır.
 
@@ -150,7 +157,7 @@ Yatırım hikâyesi şu dosyalardadır:
 - `src/content/pages/governance.yaml` dosyasında da `investor` bölümü vardır.
 - `src/content/resources/news-investor.yaml` dosyası yatırım haberidir.
 
-Bu metinlerdeki tutarlar, tarihler, oranlar ve sözler örnektir. Bu yüzden `demo: true` taşırlar. Gerçek bilgiyi yazınca işareti silin.
+Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `investor` bölümü ve yatırım haberi bu yüzden örnek değildir. Yatırımcı sayfasındaki tutarlar, oranlar ve kurul üyeleri örnektir. Bu bölümler `demo: true` taşır. Gerçek bilgiyi yazınca işareti silin.
 
 ## Formların adresini girmek
 
@@ -204,19 +211,17 @@ Ortak terimler `src/i18n/glossary.json` dosyasındadır. Yeni metin yazarken bu 
 
 ## Arama motorları
 
-Site bugün yayında. Ama arama motorları siteyi listelemez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır.
+Site 25 Aralık 2026 Cuma günü arama motorlarına açıldı. Bu sizin kararınızdır. Kuralların tamamı `SEO-CERCEVESI.md` dosyasındadır.
 
-Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayar bugün `false` değerindedir. Bu durumda her sayfada bir not vardır. Not arama motorlarına "bu sayfayı listeleme" der. `robots.txt` dosyası ise arama motorlarının siteyi okumasına izin verir. Arama motoru notu ancak sayfayı okuyunca görür.
+Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayar bugün `true` değerindedir. Bu durumda her sayfa arama motorlarına "bu sayfayı listele" der. Teşekkür sayfası, yönlendirme sayfaları, 404 sayfası ve kök adres listelenmez.
 
-Siteyi arama motorlarına açmak için şu adımları izleyin:
+Siteyi arama motorlarına kapatmak için şu adımları izleyin:
 
 1. `src/site.config.mjs` dosyasını açın.
-2. `SEARCH_INDEXING` satırının sonundaki `false` değerini `true` yapın.
+2. `SEARCH_INDEXING` satırının sonundaki `true` değerini `false` yapın.
 3. Değişikliği ana dala gönderin. Yayın iş akışı siteyi yeniden yayımlar.
 
-Bundan sonra sayfalardaki not kalkar. Teşekkür sayfası, 404 sayfası ve kök adres listelenmemeye devam eder.
-
-Ayar `true` olunca yayın iş akışı bir adım daha çalıştırır. Bu adım sitenin adreslerini IndexNow hizmetine bildirir. IndexNow, Bing ve Yandex gibi arama motorlarına değişen sayfaları haber verir. Ayar `false` iken bu adım hiçbir şey göndermez.
+Ayar `true` iken yayın iş akışı bir adım daha çalıştırır. Bu adım sitenin adreslerini IndexNow hizmetine bildirir. IndexNow, değişen sayfaları arama motorlarına haber verir. Ayar `false` iken bu adım hiçbir şey göndermez.
 
 ## Renkler
 
@@ -235,7 +240,7 @@ Her sayfa arama motorları ve sosyal ağlar için ek bilgi taşır. Bu bilgiyi s
 - `llms.txt` ve `llms-full.txt` dosyaları yapay zekâ araçları içindir. Bu dosyalar bütün sayfaları listeler.
 - Uygulama simgeleri `public/icons` klasöründedir. Marka renkleri değişirse `npm run icons` komutunu çalıştırın. Renkler `src/data/brand-colors.mjs` dosyasındadır.
 
-Müşteri sözleri için puan ya da yıldız bilgisi üretilmez. Bu sözler bugün örnek içeriktir.
+Puan ya da yıldız bilgisi üretilmez. Sitede müşteri yorumu yoktur.
 
 ## Hareket ve kaydırma
 
