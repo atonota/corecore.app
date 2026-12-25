@@ -49,6 +49,7 @@ const section = z.object({
     'cards', 'steps', 'facts', 'prose', 'faq', 'legend', 'links', 'table', 'stats', 'logos', 'quotes', 'pricing', 'team',
     'products', 'services', 'solutions', 'stories', 'resources', 'news', 'jobs', 'form',
     // Round 4 components: each is built once in src/components/blocks and styled with tokens.
+    'features',
     'bento', 'tabs', 'timeline', 'comparison', 'iconlist', 'cta', 'pullquote', 'statusboard', 'certificates', 'band',
   ]),
   /** Invented demo content that the owner must replace before publishing. */
@@ -153,6 +154,12 @@ const resources = defineCollection({
   }),
 });
 
+/** Platform capabilities for business readers (listing page "platform"); `related` names other feature ids. */
+const features = defineCollection({
+  loader: loader('features'),
+  schema: z.object({ ...base, type: z.literal('feature'), stage, product_ids: ids, related: ids }),
+});
+
 const jobs = defineCollection({
   loader: loader('jobs'),
   schema: z.object({
@@ -190,4 +197,4 @@ const images = defineCollection({
   }),
 });
 
-export const collections = { pages, products, services, solutions, stories, resources, jobs, images };
+export const collections = { pages, products, features, services, solutions, stories, resources, jobs, images };

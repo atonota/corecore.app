@@ -1,0 +1,161 @@
+id: security
+type: feature
+owner: product-owner
+order: 9
+stage: ready
+product_ids: [platform]
+related: [multi-tenancy, identity-access, enterprise]
+translations:
+  de-DE:
+    status: published
+    slug: sicherheit-und-datenschutz
+    title: Sicherheit beginnt mit Trennung
+    summary: Jede Firma hat eine eigene Datenbank. Der Prüfverlauf lässt sich nicht nachträglich ändern. Uploads werden geprüft, persönliche Daten auf Wunsch kopiert.
+    body: |
+      Sicherheit beginnt bei {{PRODUCT_NAME}} mit Trennung. Jede Firma hat eine eigene Datenbank, wie unter [Jede Firma für sich](feature:multi-tenancy) beschrieben. Darauf bauen weitere Schutzmaßnahmen auf. Weitere Unterlagen finden Sie im [Trust Center](page:trust).
+
+      ## Was das für Sie bedeutet
+
+      - Was einmal im Prüfverlauf steht, bleibt dort.
+      - Ihre Mitarbeitenden bekommen auf Wunsch eine Kopie ihrer persönlichen Daten.
+      - Das System prüft jede hochgeladene Datei, bevor es sie speichert.
+
+      ## Prüfverlauf
+
+      - Der Prüfverlauf zeigt, wer was geändert hat.
+      - Das System fügt nur Einträge hinzu. Niemand kann einen Eintrag ändern, umbenennen, stornieren oder löschen.
+      - Die Einträge sind nicht kryptografisch verkettet.
+
+      ## Persönliche Daten
+
+      - KVKK ist das türkische Gesetz zum Schutz personenbezogener Daten. Eine angemeldete Person kann eine Kopie ihrer Daten anfordern. Bis zu 10 Anfragen pro Stunde sind möglich.
+      - Das Lesen eines Felds kann an einen Zweck gebunden sein. Ein Feld kann zum Beispiel am Bildschirm sichtbar sein, im Export aber fehlen.
+
+      ## Uploads, Exporte und Netzwerke
+
+      - Das System erkennt den Dateityp am Inhalt, nicht am Namen. Eine Datei darf höchstens 25 MB groß sein.
+      - Dateitypen, die Code ausführen können, lehnt das System ab. Aus Bildern entfernt es die EXIF-Daten. Diese Daten können Ort und Gerät verraten.
+      - In CSV-Exporten verhindert das System Zellen, die als Formel laufen würden.
+      - Ihre Firma kann eine Liste erlaubter Netzwerke festlegen. Kann das System die Prüfung nicht durchführen, sperrt es den Zugriff.
+
+      ## Prüfungen und Backups
+
+      - Das Team startet die Sicherheitsscanner von Hand. Sie prüfen den Code und die Abhängigkeiten. Sie suchen auch nach Passwörtern und Schlüsseln im Code. Geplante, automatische Scans gibt es nicht.
+      - Der Code zur Verschlüsselung der Backups je Umgebung ist geschrieben. Diese Verschlüsselung ist noch nicht eingeschaltet.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu Sicherheit und Datenschutz
+        items:
+          - title: Kann jemand einen Eintrag im Prüfverlauf ändern?
+            text: Nein. Niemand kann einen Eintrag ändern, umbenennen, stornieren oder löschen.
+          - title: Laufen die Sicherheitsscans automatisch?
+            text: Nein. Das Team startet die Scanner von Hand. Geplante Scans gibt es nicht.
+          - title: Sind die Backups verschlüsselt?
+            text: Der Code für die Verschlüsselung ist geschrieben. Die Verschlüsselung ist noch nicht eingeschaltet.
+  en-GB:
+    status: published
+    slug: security-and-privacy
+    title: Security starts with separation
+    summary: Every company has its own database. The audit history cannot be changed later. Uploads are checked, and people can request a copy of their data.
+    body: |
+      Security in {{PRODUCT_NAME}} starts with separation. Each company has its own database, as described under [Every company on its own](feature:multi-tenancy). Further protections build on this. More documents are in the [Trust Centre](page:trust).
+
+      ## What this means for you
+
+      - What is once in the audit history stays there.
+      - Your staff can request a copy of their personal data.
+      - The system checks every uploaded file before it stores it.
+
+      ## Audit history
+
+      - The audit history shows who changed what.
+      - The system only adds entries. Nobody can edit, rename, cancel or delete an entry.
+      - The entries are not chained with cryptography.
+
+      ## Personal data
+
+      - KVKK is the Turkish personal data protection law. A signed-in person can request a copy of their data. Up to 10 requests per hour are possible.
+      - Reading a field can be tied to a purpose. For example, a field can be visible on screen but missing from an export.
+
+      ## Uploads, exports and networks
+
+      - The system recognises the file type from the content, not the name. A file may be at most 25 MB.
+      - The system refuses file types that can run code. It removes EXIF data from images. This data can reveal place and device.
+      - In CSV exports the system stops cells from running as formulas.
+      - Your company can set a list of allowed networks. If the system cannot carry out the check, it blocks access.
+
+      ## Checks and backups
+
+      - The team starts the security scanners by hand. They check the code and its dependencies. They also look for passwords and keys in the code. There are no scheduled scans.
+      - The code for encrypting backups per environment is written. This encryption is not switched on yet.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about security and privacy
+        items:
+          - title: Can anyone change an entry in the audit history?
+            text: No. Nobody can edit, rename, cancel or delete an entry.
+          - title: Do the security scans run automatically?
+            text: No. The team starts the scanners by hand. There are no scheduled scans.
+          - title: Are the backups encrypted?
+            text: The code for the encryption is written. The encryption is not switched on yet.
+  tr-TR:
+    status: published
+    slug: guvenlik-ve-gizlilik
+    title: Güvenlik ayrı veriyle başlar
+    summary: Her şirketin kendi veritabanı vardır. Denetim kaydı sonradan değiştirilemez. Sistem dosyaları denetler. Kişi kendi verisinin kopyasını isteyebilir.
+    body: |
+      {{PRODUCT_NAME}} içinde güvenlik ayrı veriyle başlar. Her şirketin kendi veritabanı vardır. Ayrıntılar [her şirket kendi alanında](feature:multi-tenancy) sayfasındadır. Başka korumalar bu ayrılığın üstüne kurulur. Diğer belgeler [güven merkezi](page:trust) sayfasındadır.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Denetim kaydına giren bilgi orada kalır.
+      - Çalışanlarınız kendi kişisel verilerinin kopyasını isteyebilir.
+      - Sistem yüklenen her dosyayı kaydetmeden önce denetler.
+
+      ## Denetim kaydı
+
+      - Denetim kaydı, kimin neyi değiştirdiğini gösterir.
+      - Sistem kayda yalnız yeni satır ekler. Hiç kimse bir satırı düzeltemez, silemez ya da iptal edemez.
+      - Satırlar şifreleme ile birbirine bağlı değildir.
+
+      ## Kişisel veri
+
+      - KVKK, kişisel verileri koruyan Türk yasasıdır. Giriş yapan kişi kendi verisinin kopyasını isteyebilir. Kişi saatte en çok 10 istek gönderebilir.
+      - Bir alanın okunması bir amaca bağlanabilir. Örneğin bir alan ekranda görünür ama dışa aktarılan dosyada yer almaz.
+
+      ## Dosyalar, dışa aktarma ve ağlar
+
+      - Sistem dosya türünü dosyanın içeriğine bakarak anlar. Dosyanın adı tek başına yetmez. Bir dosya en çok 25 MB olabilir.
+      - Sistem kod çalıştırabilen dosya türlerini reddeder. Sistem fotoğraflardaki EXIF bilgisini siler. Bu bilgi çekim yerini ve cihazı gösterebilir.
+      - CSV, tablo verisini taşıyan basit bir dosya türüdür. Sistem CSV dosyalarındaki hücrelerin formül gibi çalışmasını engeller.
+      - Şirketiniz izin verilen ağların listesini belirleyebilir. Sistem bu denetimi yapamazsa erişimi kapatır.
+
+      ## Güvenlik taramaları ve yedekler
+
+      - Ekip güvenlik tarama araçlarını elle çalıştırır. Bu araçlar kodu ve kullanılan paketleri denetler. Araçlar kodda unutulmuş parola ve anahtar da arar. Zamanı gelince kendiliğinden çalışan tarama yoktur.
+      - Yedekleri her ortam için şifreleyen kod yazıldı. Bu şifreleme henüz açılmadı.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Güvenlik ve gizlilik hakkında sorular
+        items:
+          - title: Denetim kaydındaki bir satır değiştirilebilir mi?
+            text: Hayır. Hiç kimse bir satırı düzeltemez, silemez ya da iptal edemez.
+          - title: Güvenlik taramaları kendiliğinden çalışır mı?
+            text: Hayır. Ekip tarama araçlarını elle çalıştırır. Zamanı gelince kendiliğinden çalışan tarama yoktur.
+          - title: Yedekler şifreli mi?
+            text: Şifreleme kodu yazıldı. Bu şifreleme henüz açılmadı.

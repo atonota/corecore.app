@@ -1,0 +1,167 @@
+id: localisation
+type: feature
+owner: product-owner
+order: 8
+stage: ready
+product_ids: [platform]
+related: [billing, notifications, security]
+translations:
+  de-DE:
+    status: published
+    slug: tuerkische-formate
+    title: Gemacht für die Türkei
+    summary: Türkische Formate für Zahlen, Datum, Geld und Telefon. Die Suche kennt das I mit und ohne Punkt. Die Oberfläche gibt es auf Englisch und Türkisch.
+    body: |
+      {{PRODUCT_NAME}} ist für Firmen in der Türkei gebaut. Die Türkei ist heute der einzige offene Markt. Die Oberfläche des Produkts gibt es auf Englisch und Türkisch. Diese Website hat drei Sprachen, das Produkt hat zwei.
+
+      ## Was das für Sie bedeutet
+
+      - Ihr Team sieht Zahlen, Daten und Beträge im gewohnten Format.
+      - Die Suche findet Namen auch mit İ und ı.
+      - Telefonnummern und Adressen folgen einem festen Format.
+
+      ## Zahlen, Daten und Zeitzonen
+
+      - Eine Zahl sieht so aus: 1.234,50.
+      - Ein Datum sieht so aus: 25.12.2026.
+      - Lira-Beträge erscheinen mit dem Lira-Zeichen, dem Punkt als Tausendertrennzeichen und dem Komma vor den Kuruş.
+      - Jede Person sieht Zeiten in ihrer eigenen Zeitzone. Der gespeicherte Zeitpunkt bleibt dabei gleich.
+
+      ## Suche mit İ und ı
+
+      Die Suche folgt den türkischen Regeln für den Buchstaben I. Eine Suche nach "izmir" findet "İZMİR". Das große I ohne Punkt gehört zum kleinen ı ohne Punkt. Fehlt eine Übersetzung, zeigt das System einen lesbaren Text statt eines internen Schlüssels.
+
+      ## Telefon und Adresse
+
+      - Das System speichert türkische Telefonnummern im internationalen Format E.164. Fehlende Ziffern erfindet es nie.
+      - Provinz und Bezirk sind verknüpft. Ändert sich die Provinz, leert das System den alten Bezirk.
+      - Die vollständige amtliche Liste der Provinzen und Bezirke ist nicht enthalten. Eine Administratorin oder ein Administrator lädt eine geprüfte Liste.
+      - Ansichten zeigen von einer Identitätsnummer nur die letzten Ziffern.
+
+      ## Steuer und Wechselkurse
+
+      - Das System bringt Vorlagen für die türkische Mehrwertsteuer mit 20, 10 und 1 Prozent mit. Die Person wählt die passende Vorlage.
+      - Eine berechtigte Person importiert den täglichen Kurszettel der Zentralbank von Hand. Einen Kurszettel, der älter als sieben Tage ist, lehnt das System ab.
+      - Ein Betrag in fremder Währung wird mit Kurs, Kursdatum und Quelle gespeichert.
+      - Die türkische E-Rechnung ist geplant. Mehr dazu lesen Sie unter [Abo und Zahlung](feature:billing).
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu den türkischen Formaten
+        items:
+          - title: In welchen Sprachen gibt es die Oberfläche?
+            text: Die Oberfläche gibt es auf Englisch und Türkisch. Die Standardsprache ist Englisch (en-GB).
+          - title: Findet die Suche Wörter mit İ und ı?
+            text: Ja. Die Suche folgt den türkischen Regeln für das I mit und ohne Punkt.
+          - title: Ist die vollständige Liste der Provinzen und Bezirke enthalten?
+            text: Nein. Eine Administratorin oder ein Administrator lädt eine geprüfte Liste.
+  en-GB:
+    status: published
+    slug: turkish-formats
+    title: Made for Türkiye
+    summary: Turkish formats for numbers, dates, money and phone numbers. Search knows the dotted and the dotless I. The interface is in English and Turkish.
+    body: |
+      {{PRODUCT_NAME}} is built for companies in Türkiye. Today Türkiye is the only open market. The product interface is available in English and Turkish. This website has three languages, the product has two.
+
+      ## What this means for you
+
+      - Your team sees numbers, dates and amounts in the familiar format.
+      - Search finds names with İ and ı too.
+      - Phone numbers and addresses follow a fixed format.
+
+      ## Numbers, dates and time zones
+
+      - A number looks like this: 1.234,50.
+      - A date looks like this: 25.12.2026.
+      - Lira amounts show the lira sign, a dot between thousands and a comma before the kuruş.
+      - Each person sees times in their own time zone. The stored moment stays the same.
+
+      ## Search with İ and ı
+
+      Search follows the Turkish rules for the letter I. A search for "izmir" finds "İZMİR". The dotless capital I pairs with the dotless small ı. If a translation is missing, the system shows a readable text instead of an internal key.
+
+      ## Phone and address
+
+      - The system stores Turkish phone numbers in the international E.164 format. It never invents missing digits.
+      - Province and district are linked. When the province changes, the system clears the old district.
+      - The full official list of provinces and districts is not included. An administrator loads a verified list.
+      - Views show only the last digits of an identity number.
+
+      ## Tax and exchange rates
+
+      - The system brings Turkish VAT templates for 20, 10 and 1 per cent. The person picks the right template.
+      - A person with the right permission imports the central bank's daily rate bulletin by hand. The system refuses a bulletin that is older than seven days.
+      - An amount in a foreign currency is stored with its rate, the rate date and the source.
+      - Turkish e-invoicing is planned. Read more under [Subscription and payment](feature:billing).
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about Turkish formats
+        items:
+          - title: Which languages does the interface have?
+            text: The interface is in English and Turkish. The default language is English (en-GB).
+          - title: Does search find words with İ and ı?
+            text: Yes. Search follows the Turkish rules for the dotted and the dotless I.
+          - title: Is the full list of provinces and districts included?
+            text: No. An administrator loads a verified list.
+  tr-TR:
+    status: published
+    slug: turkiye-bicimleri
+    title: Türkiye için hazır
+    summary: Sayı, tarih, para ve telefon Türkiye biçimiyle görünür. Arama noktalı ve noktasız I harfini tanır. Ürün İngilizce ve Türkçe kullanılır.
+    body: |
+      {{PRODUCT_NAME}}, Türkiye'deki şirketler için yapıldı. Bugün tek açık pazar Türkiye'dir. Ürünün ekranları İngilizce ve Türkçedir. Bu web sitesinin üç dili vardır. Ürünün ise iki dili vardır.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Ekibiniz sayıları, tarihleri ve tutarları alışık olduğu biçimde görür.
+      - Arama, İ ve ı harfli adları da bulur.
+      - Telefon numaraları ve adresler belli bir biçime uyar.
+
+      ## Sayılar, tarihler ve saat dilimleri
+
+      - Sistem bir sayıyı 1.234,50 biçiminde gösterir.
+      - Sistem bir tarihi 25.12.2026 biçiminde gösterir.
+      - Sistem lira tutarını lira işaretiyle gösterir. Binler nokta ile ayrılır. Kuruştan önce virgül gelir.
+      - Her kişi saatleri kendi saat diliminde görür. Kaydedilen an bu sırada değişmez.
+
+      ## İ ve ı ile arama
+
+      Arama, I harfi için Türkçe kurallara uyar. "izmir" araması "İZMİR" kaydını bulur. Noktasız büyük I, noktasız küçük ı ile eşleşir. Bir çeviri eksikse sistem okunabilir bir metin gösterir. Sistem iç kodları ekranda göstermez.
+
+      ## Telefon ve adres
+
+      - E.164, telefon numaraları için uluslararası bir yazım biçimidir. Sistem Türkiye telefon numaralarını bu biçimde saklar. Sistem eksik rakamları hiç uydurmaz.
+      - İl ve ilçe birbirine bağlıdır. İl değişirse sistem eski ilçe seçimini kaldırır.
+      - Resmî il ve ilçe listesinin tamamı üründe yoktur. Bir yönetici doğrulanmış bir listeyi yükler.
+      - Ekranlar kimlik numarasının yalnız son rakamlarını gösterir.
+
+      ## Vergi ve döviz kurları
+
+      - KDV, katma değer vergisidir. Sistem yüzde 20, yüzde 10 ve yüzde 1 için KDV şablonları getirir. Kişi uygun şablonu kendisi seçer.
+      - Yetkili bir kişi Merkez Bankasının günlük kur listesini elle yükler. Liste yedi günden eskiyse sistem listeyi reddeder.
+      - Sistem yabancı paradaki bir tutarı kuruyla birlikte saklar. Sistem kurun tarihini ve kaynağını da saklar.
+      - E-Fatura desteği planlandı. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Türkiye biçimleri hakkında sorular
+        items:
+          - title: Ürünün ekranları hangi dillerde?
+            text: Ürünün ekranları İngilizce ve Türkçedir. Başlangıç dili İngilizcedir.
+          - title: Arama İ ve ı harfli kelimeleri bulur mu?
+            text: Evet. Arama, noktalı ve noktasız I harfi için Türkçe kurallara uyar.
+          - title: İl ve ilçe listesinin tamamı üründe var mı?
+            text: Hayır. Bir yönetici doğrulanmış bir listeyi yükler.

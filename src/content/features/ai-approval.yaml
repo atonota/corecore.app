@@ -1,0 +1,182 @@
+id: ai-approval
+type: feature
+owner: product-owner
+order: 4
+stage: ready
+product_ids: [platform]
+related: [model-gateway, security, identity-access]
+translations:
+  de-DE:
+    status: published
+    slug: ki-mit-freigabe
+    title: KI schlägt vor, Menschen entscheiden
+    summary: Die KI ändert Ihre Daten nie selbst. Jede Änderung ist ein Vorschlag mit Vorschau. Eine Person prüft ihn und gibt ihn frei oder lehnt ihn ab.
+    body: |
+      In {{PRODUCT_NAME}} kann eine KI Felder ausfüllen, Texte zusammenfassen und Datensätze vorbereiten. Sie ändert aber nichts allein. Jede Änderung wird zuerst ein Vorschlag. Eine Person sieht die Vorschau und entscheidet.
+
+      ## Was das für Sie bedeutet
+
+      - Keine Änderung geschieht ohne die Freigabe einer Person.
+      - Besonders riskante Änderungen brauchen auch die Freigabe einer zweiten Person.
+      - Jede Änderung lässt sich zurücknehmen.
+      - Ein Protokoll zeigt Ihnen, was die KI getan hat.
+
+      ## Vorschlag, Vorschau, Freigabe
+
+      1. Die KI erstellt einen Vorschlag mit Vorschau. Die Vorschau zeigt genau, welche Werte sich ändern.
+      2. Eine Person prüft die Vorschau. Sie gibt den Vorschlag frei oder lehnt ihn ab.
+      3. Bei der Freigabe baut der Server die Vorschau neu. Hat sich inzwischen etwas geändert, führt er den Vorschlag nicht aus.
+
+      ## Risikostufen vom Server
+
+      Der Server legt für jede Aktion eine Risikostufe fest. Das Modell kann die Stufe nicht wählen.
+
+      - R0 ist Lesen. Dafür entsteht kein Vorschlag.
+      - R1 ist eine normale Änderung.
+      - R2 ist eine Änderung, die löscht, Kosten verursacht oder die Verwaltung betrifft.
+      - R3 verbindet zwei dieser Risiken. Hier muss eine zweite Person zustimmen.
+
+      ## Welche Daten die KI sieht
+
+      - Jedes Feld gehört zu einer von 11 Gruppen. Jede Gruppe hat eine eigene Regel.
+      - Passwörter und geheime Felder erreichen das Modell nie.
+      - Personenbezogene Daten werden maskiert, bevor sie den Server verlassen.
+      - Die KI sieht nur Felder, die die Person lesen darf.
+
+      ## Rücknahme, Protokoll und Notschalter
+
+      - Eine Rücknahme ist ein neuer Vorschlag. Er schreibt die alten Werte zurück und braucht ebenfalls eine Freigabe.
+      - Ein Protokoll erfasst jeden Aufruf, jede Ablehnung, jede Freigabe und jede Rücknahme.
+      - Jede Umgebung kann die KI vollständig abschalten.
+      - Welche Modelle die KI nutzt, steuern Sie über das [Modell-Gateway](feature:model-gateway).
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zur KI mit Freigabe
+        items:
+          - title: Kann die KI ohne Zustimmung Daten ändern?
+            text: Nein. Jede Änderung ist ein Vorschlag. Erst die Freigabe einer Person führt ihn aus.
+          - title: Wer legt die Risikostufe fest?
+            text: Der Server legt sie fest. Das Modell kann die Stufe weder wählen noch senken.
+          - title: Sieht das Modell Passwörter?
+            text: Nein. Passwörter und geheime Felder erreichen das Modell nie. Personenbezogene Daten werden vorher maskiert.
+  en-GB:
+    status: published
+    slug: ai-with-approval
+    title: AI proposes, people decide
+    summary: The AI never changes your data on its own. Every change is a proposal with a preview. A person checks it and approves or rejects it.
+    body: |
+      In {{PRODUCT_NAME}} an AI can fill in fields, summarise text and prepare records. It does not change anything on its own. Every change becomes a proposal first. A person sees the preview and decides.
+
+      ## What this means for you
+
+      - No change happens without a person's approval.
+      - Changes with a high risk also need a second person's approval.
+      - Every change can be reverted.
+      - A log shows you what the AI has done.
+
+      ## Proposal, preview, approval
+
+      1. The AI creates a proposal with a preview. The preview shows exactly which values change.
+      2. A person checks the preview. They approve or reject the proposal.
+      3. At approval the server rebuilds the preview. If anything has changed in the meantime, it does not run the proposal.
+
+      ## Risk levels set by the server
+
+      The server sets a risk level for every action. The model cannot choose the level.
+
+      - R0 is reading. No proposal is created for it.
+      - R1 is a normal change.
+      - R2 is a change that deletes, causes cost or touches administration.
+      - R3 combines two of these risks. A second person must approve it.
+
+      ## Which data the AI sees
+
+      - Every field belongs to one of 11 groups. Each group has its own rule.
+      - Passwords and secret fields never reach the model.
+      - Personal data is masked before it leaves the server.
+      - The AI sees only fields that the person may read.
+
+      ## Revert, log and kill switch
+
+      - A revert is a new proposal. It writes the old values back and needs an approval as well.
+      - A log records every call, denial, approval and revert.
+      - Each environment can switch the AI off completely.
+      - You control which models the AI uses through the [model gateway](feature:model-gateway).
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about AI with approval
+        items:
+          - title: Can the AI change data without consent?
+            text: No. Every change is a proposal. Only a person's approval runs it.
+          - title: Who sets the risk level?
+            text: The server sets it. The model can neither choose nor lower the level.
+          - title: Does the model see passwords?
+            text: No. Passwords and secret fields never reach the model. Personal data is masked first.
+  tr-TR:
+    status: published
+    slug: onayli-yapay-zeka
+    title: Yapay zekâ önerir, insan karar verir
+    summary: Yapay zekâ verinizi kendi başına değiştirmez. Her değişiklik önizlemeli bir öneridir. Bir kişi öneriyi inceler, sonra onaylar ya da reddeder.
+    body: |
+      {{PRODUCT_NAME}} içinde yapay zekâ alanları doldurabilir. Yapay zekâ metinleri özetleyebilir ve kayıt hazırlayabilir. Ama yapay zekâ hiçbir şeyi kendi başına değiştirmez. Her değişiklik önce bir öneri olur. Bir kişi önizlemeyi görür ve karar verir.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Bir kişi onay vermezse hiçbir değişiklik olmaz.
+      - Riski yüksek değişiklikler ikinci bir kişinin onayını da ister.
+      - Her değişiklik geri alınabilir.
+      - Siz yapay zekânın yaptığı işleri bir kayıtta görürsünüz.
+
+      ## Öneri, önizleme ve onay
+
+      1. Yapay zekâ önizlemeli bir öneri hazırlar. Önizleme hangi değerlerin değişeceğini tam olarak gösterir.
+      2. Bir kişi önizlemeyi inceler. Kişi öneriyi onaylar ya da reddeder.
+      3. Sunucu onay anında önizlemeyi yeniden hazırlar. Arada bir şey değiştiyse sunucu öneriyi uygulamaz.
+
+      ## Risk düzeyini sunucu belirler
+
+      Sunucu her işlem için bir risk düzeyi belirler. Model bu düzeyi seçemez. Model, metin üreten yapay zekâ programıdır.
+
+      - R0 düzeyi yalnız okumadır. Bu düzeyde öneri oluşmaz.
+      - R1 düzeyi olağan bir değişikliktir.
+      - R2 düzeyi silme, ücret ya da yönetim işi içeren bir değişikliktir.
+      - R3 düzeyi bu risklerden ikisini birleştirir. Bu düzeyde ikinci bir kişi de onay verir.
+
+      ## Yapay zekâ hangi veriyi görür?
+
+      - Her alan 11 gruptan birine girer. Her grubun kendi kuralı vardır.
+      - Parolalar ve gizli alanlar modele hiç ulaşmaz.
+      - Kişisel veri sunucudan çıkmadan önce gizlenir.
+      - Yapay zekâ yalnız kişinin okuyabildiği alanları görür.
+
+      ## Geri alma, kayıt ve kapatma düğmesi
+
+      - Geri alma da yeni bir öneridir. Bu öneri eski değerleri geri yazar. Bu öneri de onay ister.
+      - Sistem her çağrıyı, reddi, onayı ve geri almayı bir kayda yazar.
+      - Her ortam yapay zekâyı tamamen kapatabilir.
+      - Yapay zekânın hangi modeli kullanacağını siz seçersiniz. Ayrıntılar [model seçimi](feature:model-gateway) sayfasındadır.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Onaylı yapay zekâ hakkında sorular
+        items:
+          - title: Yapay zekâ onay almadan veriyi değiştirebilir mi?
+            text: Hayır. Her değişiklik bir öneridir. Öneri ancak bir kişi onaylarsa uygulanır.
+          - title: Risk düzeyini kim belirler?
+            text: Risk düzeyini sunucu belirler. Model bu düzeyi seçemez ve düşüremez.
+          - title: Model parolaları görür mü?
+            text: Hayır. Parolalar ve gizli alanlar modele hiç ulaşmaz. Kişisel veri önce gizlenir.

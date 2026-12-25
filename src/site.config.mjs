@@ -97,7 +97,7 @@ export const CONTACT_CHANNELS = {
 export const STATUS_PAGE_URL = '';
 
 /** Names that content records may use as {{PLACEHOLDER}}. */
-export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME, INVESTOR_NAME };
+export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME, INVESTOR_NAME, DEV_DOMAIN };
 
 /** Addresses that content records may use as {{PLACEHOLDER}} in links. */
 export const URLS = {

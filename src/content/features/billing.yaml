@@ -1,0 +1,185 @@
+id: billing
+type: feature
+owner: product-owner
+order: 3
+stage: progress
+product_ids: [platform]
+related: [multi-tenancy, localisation, enterprise]
+translations:
+  de-DE:
+    status: published
+    slug: abo-und-zahlung
+    title: Abo und Zahlung an einem Ort
+    summary: Testphase, Plan, Verlängerung und Rechnung an einem Ort. Das System verbucht jede Zahlung genau einmal. Karten laufen über einen türkischen Anbieter.
+    body: |
+      {{PRODUCT_NAME}} verwaltet das Abonnement Ihrer Firma. Dazu gehören die Testphase, der Plan, die Verlängerung, die Zahlung und die Rechnung. Kartenzahlungen laufen über einen türkischen Anbieter für Kartenzahlungen.
+
+      ## Was das für Sie bedeutet
+
+      - Sie testen 14 Tage lang. Danach können Sie Ihre Daten weiter lesen, aber nicht mehr ändern.
+      - Eine Zahlung wird Ihrem Abonnement genau einmal angerechnet.
+      - Ihre Rechnungen laden Sie selbst herunter.
+      - Auf dieser Website stehen keine Preise. Fragen zu den Plänen stellen Sie uns über [Kontakt](page:contact).
+
+      ## Pläne und Testphase
+
+      Es gibt vier Pläne: Trial, Starter, Growth und Enterprise.
+
+      - Der Plan Trial gilt 14 Tage. Er hat 1 GB Dateispeicher und 1 GB Datenbank.
+      - Der Plan Starter hat je 5 GB Dateispeicher und Datenbank. Er erlaubt 500 E-Mails pro Tag.
+      - Der Plan Growth hat je 10 GB Dateispeicher und Datenbank. Er erlaubt 2000 E-Mails pro Tag.
+      - Der Plan Enterprise hat je 20 GB Dateispeicher und Datenbank. Die Zahl der E-Mails steht im Angebot.
+
+      Der Plan entscheidet, welche Funktionen Ihre Firma nutzt. Nach einem Upgrade gelten die neuen Rechte sofort. Ein Downgrade lehnt das System ab, wenn Ihre Firma mehr aktive Mitglieder hat, als der neue Plan erlaubt.
+
+      ## Zahlung per Karte
+
+      - Das System prüft jede Meldung des Zahlungsanbieters. Es bucht nur, wenn Betrag, Währung und Plan passen.
+      - Eine doppelte Meldung zählt nicht doppelt.
+      - Käufe sind nur in offenen Märkten möglich. Heute ist das die Türkei.
+      - Der Start einer Kartenzahlung über die Schnittstelle ist geplant.
+
+      ## Verlängerung und verspätete Zahlung
+
+      - Die Verlängerung folgt dem Abrechnungszeitraum. Sie können die Verlängerung zum Ende des Zeitraums stoppen.
+      - Bei verspäteter Zahlung gilt eine Schonfrist. Ihre Länge hängt vom Plan ab.
+      - Schlägt eine Zahlung fehl, starten Sie selbst einen neuen Versuch. Automatische Zahlungserinnerungen gibt es nicht.
+
+      ## Rechnungen und Steuern
+
+      - Ihre Firma lädt ihre eigenen Rechnungen herunter.
+      - Das Land der Rechnungsadresse entscheidet über die Steuer. Ist die Steuer unbekannt, stoppt das System den Kauf.
+      - Die türkische E-Rechnung (e-Fatura, e-Arşiv) ist geplant. Mehr zu türkischen Formaten lesen Sie unter [Gemacht für die Türkei](feature:localisation).
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Der Start einer Kartenzahlung über die Schnittstelle und die E-Rechnung sind geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu Abo und Zahlung
+        items:
+          - title: Wie lange dauert die Testphase?
+            text: Die Testphase dauert 14 Tage. Danach können Sie Ihre Daten nur noch lesen.
+          - title: Was passiert, wenn eine Zahlung fehlschlägt?
+            text: Sie starten selbst einen neuen Versuch. Automatische Zahlungserinnerungen gibt es nicht. Bei verspäteter Zahlung gilt eine Schonfrist je Plan.
+          - title: Gibt es die türkische E-Rechnung?
+            text: Die E-Rechnung mit e-Fatura und e-Arşiv ist geplant.
+  en-GB:
+    status: published
+    slug: subscription-and-payment
+    title: Subscription and payment in one place
+    summary: Trial, plan, renewal and invoice in one place. The system books every payment exactly once. Card payments go through a Turkish provider.
+    body: |
+      {{PRODUCT_NAME}} manages your company's subscription. This covers the trial, the plan, renewal, payment and the invoice. Card payments go through a Turkish card payment provider.
+
+      ## What this means for you
+
+      - You test for 14 days. After that you can still read your data, but not change it.
+      - A payment counts towards your subscription exactly once.
+      - You download your invoices yourself.
+      - This website shows no prices. Ask us about the plans through [Contact](page:contact).
+
+      ## Plans and trial
+
+      There are four plans: Trial, Starter, Growth and Enterprise.
+
+      - The Trial plan lasts 14 days. It has 1 GB of file storage and a 1 GB database.
+      - The Starter plan has 5 GB each of file storage and database. It allows 500 emails per day.
+      - The Growth plan has 10 GB each of file storage and database. It allows 2000 emails per day.
+      - The Enterprise plan has 20 GB each of file storage and database. The number of emails is set in the offer.
+
+      The plan decides which features your company can use. After an upgrade the new rights apply at once. The system refuses a downgrade when your company has more active members than the new plan allows.
+
+      ## Payment by card
+
+      - The system checks every report from the payment provider. It books the payment only when amount, currency and plan match.
+      - A repeated report does not count twice.
+      - Purchases are possible only in open markets. Today this is Türkiye.
+      - Starting a card payment through the API is planned.
+
+      ## Renewal and late payment
+
+      - Renewal follows the billing period. You can stop renewal at the end of the period.
+      - A grace period applies to late payments. Its length depends on the plan.
+      - When a payment fails, you start a new attempt yourself. There are no automatic payment reminders.
+
+      ## Invoices and tax
+
+      - Your company downloads its own invoices.
+      - The country of the billing address decides the tax. If the tax is unknown, the system stops the purchase.
+      - Turkish e-invoicing (e-Fatura, e-Arşiv) is planned. Read more about Turkish formats under [Made for Türkiye](feature:localisation).
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. Starting a card payment through the API and e-invoicing are planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about subscription and payment
+        items:
+          - title: How long is the trial?
+            text: The trial lasts 14 days. After that you can only read your data.
+          - title: What happens when a payment fails?
+            text: You start a new attempt yourself. There are no automatic payment reminders. A grace period per plan applies to late payments.
+          - title: Is Turkish e-invoicing included?
+            text: E-invoicing with e-Fatura and e-Arşiv is planned.
+  tr-TR:
+    status: published
+    slug: abonelik-ve-odeme
+    title: Abonelik ve ödeme tek yerde
+    summary: Deneme süresi, plan, yenileme ve fatura tek yerdedir. Sistem her ödemeyi yalnız bir kez işler. Kart ödemesi Türkiye'deki bir ödeme hizmetiyle yapılır.
+    body: |
+      {{PRODUCT_NAME}} şirketinizin aboneliğini yönetir. Deneme süresi, plan, yenileme, ödeme ve fatura bu işe dahildir. Kart ödemeleri Türkiye'deki bir kart ödeme hizmetiyle yapılır.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Siz ürünü 14 gün denersiniz. Sonra verinizi okuyabilirsiniz ama değiştiremezsiniz.
+      - Sistem bir ödemeyi aboneliğinize yalnız bir kez işler.
+      - Siz faturalarınızı kendiniz indirirsiniz.
+      - Bu sitede fiyat yazmaz. Planlar hakkındaki sorularınızı [iletişim](page:contact) sayfasından sorabilirsiniz.
+
+      ## Planlar ve deneme süresi
+
+      Dört plan vardır. Planların adları Deneme, Başlangıç, Büyüme ve Kurumsal şeklindedir.
+
+      - Deneme planı 14 gün sürer. Bu planda 1 GB dosya alanı ve 1 GB veritabanı vardır.
+      - Başlangıç planında 5 GB dosya alanı ve 5 GB veritabanı vardır. Bu planda günde 500 e-posta hakkı vardır.
+      - Büyüme planında 10 GB dosya alanı ve 10 GB veritabanı vardır. Bu planda günde 2000 e-posta hakkı vardır.
+      - Kurumsal planda 20 GB dosya alanı ve 20 GB veritabanı vardır. E-posta sayısı teklifte yazar.
+
+      Plan, şirketinizin hangi özellikleri kullanacağını belirler. Siz planı yükseltirseniz yeni haklar hemen başlar. Etkin üye sayısı yeni planın sınırını aşarsa sistem plan düşürmeyi reddeder.
+
+      ## Kartla ödeme
+
+      - Sistem ödeme hizmetinden gelen her bildirimi denetler. Tutar, para birimi ve plan tutarsa sistem ödemeyi işler.
+      - Aynı bildirim iki kez gelirse sistem ödemeyi iki kez saymaz.
+      - Satın alma yalnız açık pazarlarda yapılır. Bugün tek açık pazar Türkiye'dir.
+      - API, programların birbiriyle konuştuğu kapıdır. Kart ödemesini API ile başlatmak planlandı.
+
+      ## Yenileme ve geciken ödeme
+
+      - Yenileme fatura dönemine bağlıdır. Siz yenilemeyi dönem sonunda durdurabilirsiniz.
+      - Ödeme gecikirse bir ek süre başlar. Ek sürenin uzunluğu plana göre değişir.
+      - Ödeme başarısız olursa siz yeni bir denemeyi kendiniz başlatırsınız. Sistem otomatik ödeme hatırlatması göndermez.
+
+      ## Faturalar ve vergi
+
+      - Şirketiniz kendi faturalarını indirir.
+      - Vergiyi fatura adresindeki ülke belirler. Vergi bilinmiyorsa sistem satın almayı durdurur.
+      - E-Fatura ve e-Arşiv desteği planlandı. Türkiye biçimleri hakkında ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Kart ödemesini API ile başlatmak planlandı. E-Fatura desteği de planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Abonelik ve ödeme hakkında sorular
+        items:
+          - title: Deneme süresi ne kadar sürer?
+            text: Deneme süresi 14 gün sürer. Sonra siz verinizi yalnız okuyabilirsiniz.
+          - title: Ödeme başarısız olursa ne olur?
+            text: Siz yeni bir denemeyi kendiniz başlatırsınız. Sistem otomatik hatırlatma göndermez. Ödeme gecikirse plana göre bir ek süre başlar.
+          - title: E-Fatura desteği var mı?
+            text: E-Fatura ve e-Arşiv desteği planlandı.

@@ -1,0 +1,152 @@
+id: enterprise
+type: feature
+owner: product-owner
+order: 10
+stage: ready
+product_ids: [platform]
+related: [identity-access, security, model-gateway]
+translations:
+  de-DE:
+    status: published
+    slug: kontrolle-fuer-unternehmen
+    title: Ihre Firma behält die Kontrolle
+    summary: Ihre Firma steuert Support-Zugriff, Datenexport und Ausstieg. Regeln für Netzwerke, Speicher, KI-Modelle und Prüfprotokoll gelten je Firma.
+    body: |
+      Die Unternehmensfunktionen geben Ihrer Firma die Kontrolle über den Support-Zugriff, über ihre Daten und über den Ausstieg. Sie gehören zum Enterprise-Plan. Die Bedingungen dieses Plans stehen in einem eigenen Angebot.
+
+      ## Was das für Sie bedeutet
+
+      - Der Support sieht Ihre Daten nur mit Ihrer Freigabe.
+      - Sie können Ihre Daten mitnehmen und die Plattform verlassen.
+      - Ihre IT setzt Regeln für Netzwerke, Speicher und KI.
+
+      ## Support-Zugriff mit Freigabe
+
+      - Der Support sieht Daten nur mit der Freigabe Ihrer Firma. Die Freigabe nennt die Datensätze, die der Support sehen darf.
+      - Die Freigabe gilt 3, 6, 12 oder 24 Stunden. Danach endet die Sitzung von selbst.
+      - Ziehen Sie die Freigabe zurück, endet die Sitzung sofort.
+
+      ## Datenpaket und Ausstieg
+
+      - Eine Administratorin oder ein Administrator fordert ein Paket mit den Datensätzen und Anhängen der Firma an. Nur diese Person darf das Paket herunterladen.
+      - Schließt Ihre Firma ihr Konto, enden neue Anmeldungen und offene Sitzungen. Freigabelinks zeigen keine Daten mehr. Die Daten selbst bleiben erhalten.
+      - Freigegebene Datensätze mit abgelaufener Aufbewahrungsfrist löscht eine berechtigte Person von Hand. Datensätze mit Sperrvermerk bleiben. Die Firmengeschichte zeigt, wie viele Datensätze gelöscht wurden.
+
+      ## Regeln für IT und Compliance
+
+      - Ihre Firma kann eine eigene Modellverbindung vorschreiben. Fällt sie aus, geht keine Anfrage an einen anderen Dienst. Mehr dazu unter [KI-Modelle wählen](feature:model-gateway).
+      - Hochgeladene Dateien landen im Speicher, den Ihre Firma gewählt hat. Es gibt keinen versteckten Ersatzspeicher.
+      - Ihre Firma kann den Zugriff auf erlaubte Netzwerke begrenzen.
+      - Das System sendet Prüfereignisse Ihrer Firma an einen externen Empfänger.
+      - Administratoren können nur Rechte vergeben, die sie selbst haben.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Sechs weitere Aufgaben dieser Stufe sind geplant. Der Umzug einer Firma auf einen eigenen Server ist ebenfalls geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zur Kontrolle für Unternehmen
+        items:
+          - title: Kann der Support unsere Daten sehen, ohne dass wir zustimmen?
+            text: Nein. Der Support braucht Ihre Freigabe. Die Freigabe nennt die Datensätze und endet nach 3, 6, 12 oder 24 Stunden.
+          - title: Können wir unsere Daten mitnehmen?
+            text: Ja. Eine Administratorin oder ein Administrator fordert ein Paket mit Datensätzen und Anhängen an. Nur diese Person kann es herunterladen.
+          - title: Können wir unser eigenes KI-Modell vorschreiben?
+            text: Ja. Ihre Firma kann die eigene Modellverbindung vorschreiben. Fällt sie aus, geht keine Anfrage an einen anderen Dienst.
+  en-GB:
+    status: published
+    slug: controls-for-enterprises
+    title: Your company stays in control
+    summary: Your company controls support access, data export and exit. Rules for networks, storage, AI models and the audit trail apply per company.
+    body: |
+      The enterprise features give your company control over support access, over its data and over leaving the platform. They belong to the Enterprise plan. The terms of this plan are set in an individual offer.
+
+      ## What this means for you
+
+      - Support sees your data only with your approval.
+      - You can take your data with you and leave the platform.
+      - Your IT sets rules for networks, storage and AI.
+
+      ## Support access with approval
+
+      - Support sees data only with your company's approval. The approval names the records support may see.
+      - The approval lasts 3, 6, 12 or 24 hours. After that the session ends by itself.
+      - When you withdraw the approval, the session ends at once.
+
+      ## Data package and exit
+
+      - An administrator requests one package with the company's records and attachments. Only this person may download the package.
+      - When your company closes its account, new sign-ins and open sessions stop. Share links no longer show any data. The data itself is kept.
+      - A person with the right permission removes approved records whose retention period has ended, by hand. Records on hold stay. The company history shows how many records were deleted.
+
+      ## Rules for IT and compliance
+
+      - Your company can make its own model connection mandatory. If it fails, no request goes to another service. Read more under [Choose AI models](feature:model-gateway).
+      - Uploaded files go to the storage your company chose. There is no hidden fallback storage.
+      - Your company can limit access to allowed networks.
+      - The system sends your company's audit events to an external receiver.
+      - Administrators can grant only rights they hold themselves.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. Six further tasks of this stage are planned. Moving a company to its own server is also planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about controls for enterprises
+        items:
+          - title: Can support see our data without our consent?
+            text: No. Support needs your approval. The approval names the records and ends after 3, 6, 12 or 24 hours.
+          - title: Can we take our data with us?
+            text: Yes. An administrator requests one package with records and attachments. Only this person can download it.
+          - title: Can we make our own AI model mandatory?
+            text: Yes. Your company can make its own model connection mandatory. If it fails, no request goes to another service.
+  tr-TR:
+    status: published
+    slug: kurumsal-denetim
+    title: Kontrol şirketinizde kalır
+    summary: Destek erişimini, veri paketini ve ayrılmayı şirketiniz yönetir. Ağ, dosya alanı, yapay zekâ ve denetim kaydı kuralları her şirkete ayrıdır.
+    body: |
+      Kurumsal özellikler şirketinize üç konuda kontrol verir. Birincisi destek ekibinin erişimidir. İkincisi şirketin verisidir. Üçüncüsü platformdan ayrılmaktır. Bu özellikler Kurumsal plana dahildir. Bu planın koşulları şirkete özel teklifte yazar.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Destek ekibi verinizi yalnız sizin onayınızla görür.
+      - Siz verinizi alıp platformdan ayrılabilirsiniz.
+      - Bilgi işlem ekibiniz ağ, dosya alanı ve yapay zekâ için kurallar koyar.
+
+      ## Onaylı destek erişimi
+
+      - Destek ekibi veriyi yalnız şirketinizin onayıyla görür. Onay, destek ekibinin görebileceği kayıtları belirtir.
+      - Onay 3, 6, 12 ya da 24 saat sürer. Süre bitince destek oturumu kendiliğinden kapanır.
+      - Siz onayı geri alırsanız oturum hemen kapanır.
+
+      ## Veri paketi ve ayrılma
+
+      - Bir yönetici şirketin kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
+      - Şirketiniz hesabını kapatırsa yeni girişler ve açık oturumlar durur. Paylaşım bağlantıları artık veri göstermez. Verinin kendisi saklanır.
+      - Saklama süresi biten onaylı kayıtları yetkili bir kişi elle siler. Yasal olarak tutulması gereken kayıtlar kalır. Şirket geçmişi kaç kaydın silindiğini gösterir.
+
+      ## Bilgi işlem ve uyum kuralları
+
+      - Şirketiniz kendi model bağlantısını zorunlu yapabilir. Bu bağlantı çalışmazsa hiçbir istek başka bir hizmete gitmez. Ayrıntılar [model seçimi](feature:model-gateway) sayfasındadır.
+      - Yüklenen dosyalar şirketinizin seçtiği dosya alanına gider. Gizli bir yedek dosya alanı yoktur.
+      - Şirketiniz erişimi izin verilen ağlarla sınırlayabilir.
+      - Sistem şirketinizin denetim olaylarını dışarıdaki bir alıcıya gönderir.
+      - Yönetici yalnız kendi sahip olduğu yetkileri başkasına verebilir.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Bu aşamanın altı işi daha planlandı. Bir şirketi kendine ait bir sunucuya taşımak da planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Kurumsal denetim hakkında sorular
+        items:
+          - title: Destek ekibi onayımız olmadan verimizi görebilir mi?
+            text: Hayır. Destek ekibi sizin onayınıza ihtiyaç duyar. Onay kayıtları belirtir. Onay 3, 6, 12 ya da 24 saat sonra biter.
+          - title: Verimizi alıp gidebilir miyiz?
+            text: Evet. Bir yönetici kayıtları ve ekleri tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
+          - title: Kendi yapay zekâ modelimizi zorunlu yapabilir miyiz?
+            text: Evet. Şirketiniz kendi model bağlantısını zorunlu yapabilir. Bu bağlantı çalışmazsa hiçbir istek başka bir hizmete gitmez.

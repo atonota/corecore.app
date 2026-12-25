@@ -1,0 +1,170 @@
+id: model-gateway
+type: feature
+owner: product-owner
+order: 5
+stage: ready
+product_ids: [platform]
+related: [ai-approval, enterprise, scale]
+translations:
+  de-DE:
+    status: published
+    slug: ki-modelle-waehlen
+    title: KI-Modelle wählen, Kosten begrenzen
+    summary: Alle KI-Anfragen laufen über ein Gateway. Sie wählen den Anbieter, setzen eine Ausgabengrenze und bestimmen die Region der Verarbeitung.
+    body: |
+      Das Modell-Gateway ist die einzige Verbindung zwischen {{PRODUCT_NAME}} und einem KI-Modell. Jede Anfrage läuft hindurch. Das Gateway wählt das Ziel, prüft Grenzen und schützt die Daten Ihrer Firma. Was die KI mit den Antworten tun darf, regelt die [KI mit Freigabe](feature:ai-approval).
+
+      ## Was das für Sie bedeutet
+
+      - Sie sind nicht an einen einzigen KI-Anbieter gebunden.
+      - Ihre Kosten bleiben unter der Grenze, die Sie setzen.
+      - Ihre Daten gehen nur in Regionen, die Sie erlauben.
+      - Fällt ein Modell aus, kann das Gateway ein Ersatzziel nutzen.
+
+      ## Freie Wahl des Anbieters
+
+      Der Katalog kennt fünf Arten von Anbietern:
+
+      - drei große kommerzielle Modellanbieter,
+      - jeden kompatiblen Dienst,
+      - ein Modell, das auf einem eigenen Server läuft.
+
+      Ihre Firma kann eine eigene Modellverbindung speichern und vorher testen. Jede Firma hat ihre eigenen Zugangsschlüssel. Ein Schlüssel gilt nur für die Umgebung, zu der er gehört.
+
+      ## Ausgaben und Kontingent
+
+      - Jede Firma hat eine monatliche Ausgabengrenze. Das Gateway reserviert die geschätzten Kosten vor dem Aufruf. Reicht die Grenze nicht, findet kein Aufruf statt.
+      - Der Plan legt ein monatliches KI-Kontingent fest. Es zählt Nachrichten und Tokens. Tokens sind die kleinen Einheiten, in denen ein Modell Text misst.
+      - Ihre Firma sieht eine monatliche Übersicht der Nutzung.
+
+      ## Ersatzziele und Schutzschalter
+
+      - Das Gateway wählt das Modell nach der Aufgabe. Fällt ein Ziel aus, versucht es das nächste Ziel in einer festen Reihenfolge.
+      - Ein Schutzschalter stoppt ein fehlerhaftes Modell. Nach 3 Fehlern pausiert das Modell für 60 Sekunden. Die Antwort sagt, wann ein neuer Versuch sinnvoll ist.
+
+      ## Datenregion festlegen
+
+      Ihre Firma legt fest, welche Datenregionen erlaubt sind. Das Gateway nutzt dann nur Endpunkte in diesen Regionen. Ein Endpunkt ohne angegebene Region wird nie genutzt. Liegt kein Ziel in einer erlaubten Region, lehnt das Gateway die Anfrage ab.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zum Modell-Gateway
+        items:
+          - title: Kann unsere Firma einen eigenen Modellanbieter nutzen?
+            text: Ja. Ihre Firma speichert eine eigene Verbindung mit eigenem Schlüssel. Das Gateway testet die Verbindung vorher.
+          - title: Was passiert, wenn die Ausgabengrenze erreicht ist?
+            text: Das Gateway lehnt die Anfrage vor dem Aufruf ab. So entstehen keine weiteren Kosten.
+          - title: Können wir bestimmen, wo Anfragen verarbeitet werden?
+            text: Ja. Ihre Firma legt die erlaubten Datenregionen fest. Das Gateway nutzt nur Endpunkte in diesen Regionen.
+  en-GB:
+    status: published
+    slug: choose-ai-models
+    title: Choose AI models, cap the cost
+    summary: All AI requests pass through one gateway. You choose the provider, set a spending limit and decide the region where requests are processed.
+    body: |
+      The model gateway is the only link between {{PRODUCT_NAME}} and an AI model. Every request passes through it. The gateway chooses the target, checks limits and protects your company's data. What the AI may do with the answers is governed by [AI with approval](feature:ai-approval).
+
+      ## What this means for you
+
+      - You are not tied to a single AI provider.
+      - Your costs stay below the limit you set.
+      - Your data goes only to regions you allow.
+      - If a model fails, the gateway can use a fallback target.
+
+      ## Free choice of provider
+
+      The catalogue knows five kinds of provider:
+
+      - three major commercial model vendors,
+      - any compatible service,
+      - a model that runs on your own server.
+
+      Your company can save its own model connection and test it first. Every company has its own access keys. A key works only for the environment it belongs to.
+
+      ## Spending and quota
+
+      - Every company has a monthly spending limit. The gateway reserves the estimated cost before the call. If the limit is not enough, no call is made.
+      - The plan sets a monthly AI quota. It counts messages and tokens. Tokens are the small units in which a model measures text.
+      - Your company sees a monthly summary of its usage.
+
+      ## Fallback targets and circuit breaker
+
+      - The gateway chooses the model by task. If a target fails, it tries the next target in a fixed order.
+      - A circuit breaker stops a failing model. After 3 failures the model pauses for 60 seconds. The answer says when a new attempt makes sense.
+
+      ## Pin the data region
+
+      Your company sets which data regions are allowed. The gateway then uses only endpoints in those regions. An endpoint without a stated region is never used. If no target is in an allowed region, the gateway refuses the request.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about the model gateway
+        items:
+          - title: Can our company use its own model provider?
+            text: Yes. Your company saves its own connection with its own key. The gateway tests the connection first.
+          - title: What happens when the spending limit is reached?
+            text: The gateway refuses the request before the call. No further cost arises.
+          - title: Can we decide where requests are processed?
+            text: Yes. Your company sets the allowed data regions. The gateway uses only endpoints in those regions.
+  tr-TR:
+    status: published
+    slug: yapay-zeka-modeli-secimi
+    title: Modeli seçin, harcamayı sınırlayın
+    summary: Bütün yapay zekâ istekleri tek bir geçitten geçer. Siz sağlayıcıyı seçersiniz. Harcama sınırını ve verinin işleneceği bölgeyi de siz belirlersiniz.
+    body: |
+      Model, metin üreten yapay zekâ programıdır. Model geçidi, {{PRODUCT_NAME}} ile model arasındaki tek kapıdır. Her istek bu kapıdan geçer. Geçit hedefi seçer ve sınırları denetler. Geçit şirketinizin verisini de korur. Yapay zekânın cevaplarla ne yapacağını [onaylı yapay zekâ](feature:ai-approval) kuralları belirler.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Siz tek bir yapay zekâ sağlayıcısına bağlı kalmazsınız.
+      - Harcamanız sizin koyduğunuz sınırı aşmaz.
+      - Veriniz yalnız sizin izin verdiğiniz bölgelere gider.
+      - Bir model çalışmazsa geçit yedek bir hedefi kullanabilir.
+
+      ## Sağlayıcıyı siz seçersiniz
+
+      Sağlayıcı, modeli çalıştıran hizmettir. Listede beş tür sağlayıcı vardır:
+
+      - üç büyük ticari model sağlayıcısı,
+      - bunlarla uyumlu her hizmet,
+      - kendi sunucunuzda çalışan bir model.
+
+      Şirketiniz kendi model bağlantısını kaydedebilir. Şirketiniz bu bağlantıyı önce deneyebilir. Her şirketin kendi erişim anahtarları vardır. Bir anahtar yalnız kendi ortamında çalışır.
+
+      ## Harcama ve kota
+
+      - Her şirketin aylık bir harcama sınırı vardır. Geçit tahmini ücreti çağrıdan önce ayırır. Sınır yetmezse çağrı yapılmaz.
+      - Kota, bir dönemde kullanılabilecek en yüksek miktardır. Plan aylık bir yapay zekâ kotası belirler. Kota mesajları ve jetonları sayar. Jeton, modelin metni ölçtüğü küçük birimdir.
+      - Şirketiniz aylık kullanım özetini görür.
+
+      ## Yedek hedefler ve koruma düzeni
+
+      - Geçit modeli işin türüne göre seçer. Bir hedef çalışmazsa geçit sıradaki hedefi dener.
+      - Bir koruma düzeni bozuk modeli durdurur. Model 3 kez hata verirse 60 saniye bekletilir. Cevap yeniden denemenin zamanını gösterir.
+
+      ## Veri bölgesini belirleyin
+
+      Şirketiniz izin verdiği veri bölgelerini seçer. Geçit yalnız bu bölgelerdeki adresleri kullanır. Bölgesi yazılmamış bir adres hiç kullanılmaz. İzinli bölgede hedef yoksa geçit isteği reddeder.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Model geçidi hakkında sorular
+        items:
+          - title: Şirketimiz kendi model sağlayıcısını kullanabilir mi?
+            text: Evet. Şirketiniz kendi anahtarıyla kendi bağlantısını kaydeder. Geçit bu bağlantıyı önce dener.
+          - title: Harcama sınırı dolarsa ne olur?
+            text: Geçit isteği çağrıdan önce reddeder. Bu yüzden yeni bir ücret doğmaz.
+          - title: İsteklerin işleneceği bölgeyi seçebilir miyiz?
+            text: Evet. Şirketiniz izin verdiği veri bölgelerini seçer. Geçit yalnız bu bölgelerdeki adresleri kullanır.

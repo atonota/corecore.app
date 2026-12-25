@@ -1,0 +1,146 @@
+id: api-sdk
+type: feature
+owner: product-owner
+order: 6
+stage: ready
+product_ids: [platform]
+related: [security, enterprise, notifications]
+translations:
+  de-DE:
+    status: published
+    slug: schnittstellen-und-sdk
+    title: Offene Schnittstellen für Ihre Systeme
+    summary: Ihre Systeme verbinden sich über offen beschriebene Schnittstellen. 27 OpenAPI-Dateien beschreiben 241 Operationen. Webhooks sind signiert.
+    body: |
+      {{PRODUCT_NAME}} bietet Ihrer IT zwei Wege. Über die API verbinden Sie andere Programme mit der Plattform. Mit dem SDK bauen Entwickler eigene Module auf dem Server. Beide halten die Daten jeder Firma getrennt.
+
+      ## Was das für Sie bedeutet
+
+      - Ihre IT sieht vorab, welche Operationen es gibt. Die Verträge sind offen beschrieben.
+      - Andere Systeme erfahren von Ereignissen über signierte Nachrichten.
+      - Eigene Module dürfen nur die Aktionen ausführen, die sie ausdrücklich angeben.
+
+      ## Offene Verträge
+
+      OpenAPI ist ein offener Standard, der Schnittstellen beschreibt. Die API von {{PRODUCT_NAME}} ist in 27 OpenAPI-Dateien beschrieben. Sie enthalten 241 Operationen, gezählt am 25. Dezember 2026.
+
+      - Heute sind alle Operationen als experimentell markiert. Es gibt noch keine stabile Operation.
+      - Eine Änderung, die bestehende Anbindungen bricht, braucht eine neue Hauptversion.
+      - Vor dem Entfernen einer Operation kommt immer zuerst ein Hinweis auf ihr Auslaufen.
+      - Ein Dienstkonto darf nur die Operationen nutzen, die ihm erlaubt sind. Ein widerrufener Schlüssel funktioniert nicht mehr.
+      - Eine wiederholte Anfrage schreibt nicht doppelt.
+
+      ## Signierte Webhooks
+
+      Ein Webhook ist eine Nachricht an ein anderes System, wenn ein Ereignis eintritt. Jede Nachricht trägt eine HMAC-Signatur. So prüft Ihr System, dass die Nachricht echt ist. Das System versucht die Zustellung bis zu 3 Mal. Ein Abonnement gilt immer nur für eine Firma. Eine Schnittstelle zur Verwaltung der Abonnements gibt es noch nicht.
+
+      ## Python-SDK für den Server
+
+      Das SDK ist in Python geschrieben und läuft auf dem Server. Ein Modul meldet sich mit Name, Version und einer festen Liste von Aktionen an. Nur diese Aktionen lassen sich aufrufen. Ein Client-SDK für andere Sprachen gibt es nicht. Das SDK gehört zum Kern von {{PRODUCT_NAME}}. Der Kern steht unter der MIT-Lizenz.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu Schnittstellen und SDK
+        items:
+          - title: Gibt es ein SDK für TypeScript oder für Mobilgeräte?
+            text: Nein. Das SDK ist in Python geschrieben und läuft nur auf dem Server.
+          - title: Sind die Schnittstellen schon stabil?
+            text: Nein. Heute sind alle Operationen experimentell. Es gibt noch keine stabile Operation.
+          - title: Wie erkenne ich eine echte Webhook-Nachricht?
+            text: Jede Nachricht trägt eine HMAC-Signatur. Ihr System prüft die Signatur mit dem gemeinsamen Schlüssel.
+  en-GB:
+    status: published
+    slug: api-and-sdk
+    title: Open interfaces for your systems
+    summary: Your systems connect through openly described interfaces. 27 OpenAPI files describe 241 operations. Webhook messages carry a signature.
+    body: |
+      {{PRODUCT_NAME}} gives your IT two ways in. The API connects other programs to the platform. With the SDK, developers build their own modules on the server. Both keep each company's data separate.
+
+      ## What this means for you
+
+      - Your IT sees in advance which operations exist. The contracts are openly described.
+      - Other systems learn about events through signed messages.
+      - Your own modules may run only the actions they list explicitly.
+
+      ## Open contracts
+
+      OpenAPI is an open standard that describes interfaces. The API of {{PRODUCT_NAME}} is described in 27 OpenAPI files. They hold 241 operations, counted on 25 December 2026.
+
+      - Today every operation is marked as experimental. There is no stable operation yet.
+      - A change that breaks existing integrations needs a new major version.
+      - Before an operation is removed, a deprecation notice always comes first.
+      - A service account may use only the operations granted to it. A revoked key stops working.
+      - A repeated request does not write twice.
+
+      ## Signed webhooks
+
+      A webhook is a message to another system when an event happens. Every message carries an HMAC signature. Your system uses it to check that the message is genuine. The system tries delivery up to 3 times. A subscription always applies to one company only. There is no interface for managing subscriptions yet.
+
+      ## Python SDK for the server
+
+      The SDK is written in Python and runs on the server. A module registers with a name, a version and a fixed list of actions. Only these actions can be called. There is no client SDK in other languages. The SDK is part of the core of {{PRODUCT_NAME}}. The core is under the MIT licence.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about the API and SDK
+        items:
+          - title: Is there an SDK for TypeScript or for mobile devices?
+            text: No. The SDK is written in Python and runs only on the server.
+          - title: Are the interfaces stable yet?
+            text: No. Today every operation is experimental. There is no stable operation yet.
+          - title: How do I know a webhook message is genuine?
+            text: Every message carries an HMAC signature. Your system checks the signature with the shared key.
+  tr-TR:
+    status: published
+    slug: api-ve-sdk
+    title: Sistemleriniz için açık bağlantılar
+    summary: Sistemleriniz açıkça tanımlanmış bağlantılarla çalışır. 27 OpenAPI dosyası 241 işlemi tanımlar. Webhook mesajları imzalıdır.
+    body: |
+      {{PRODUCT_NAME}} bilgi işlem ekibinize iki yol sunar. API, programların birbiriyle konuştuğu kapıdır. Diğer programlar platforma API ile bağlanır. SDK, yazılımcılar için hazır bir araç takımıdır. Yazılımcılar SDK ile sunucuda kendi modüllerini yapar. İki yol da her şirketin verisini ayrı tutar.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Bilgi işlem ekibiniz hangi işlemlerin olduğunu önceden görür. Bu tanımlar herkese açıktır.
+      - Diğer sistemler olaylardan imzalı mesajlarla haberdar olur.
+      - Kendi modülünüz yalnız açıkça yazdığı işlemleri yapabilir.
+
+      ## Açık tanımlar
+
+      OpenAPI, bağlantıları tanımlayan açık bir standarttır. {{PRODUCT_NAME}} API'si 27 OpenAPI dosyasında tanımlıdır. Bu dosyalarda 241 işlem vardır. İşlemler 25 Aralık 2026 Cuma günü sayıldı.
+
+      - Bugün bütün işlemler deneme aşamasındadır. Henüz kararlı bir işlem yoktur.
+      - Bir değişiklik eski bağlantıları bozarsa yeni bir ana sürüm gerekir.
+      - Bir işlem kaldırılmadan önce her zaman bir uyarı yayımlanır.
+      - Hizmet hesabı, bir programın kullandığı hesaptır. Bu hesap yalnız izin verilen işlemleri kullanabilir. İptal edilen anahtar artık çalışmaz.
+      - Aynı istek iki kez gelirse sistem veriyi iki kez yazmaz.
+
+      ## İmzalı webhook mesajları
+
+      Webhook, bir olay olunca başka bir sisteme giden mesajdır. Her mesaj bir HMAC imzası taşır. HMAC, mesajın gerçek olduğunu gösteren bir imzadır. Sisteminiz bu imzayla mesajı denetler. Sistem mesajı en çok 3 kez göndermeyi dener. Her abonelik yalnız bir şirket için geçerlidir. Abonelikleri yönetmek için henüz bir bağlantı yoktur.
+
+      ## Sunucu için Python SDK
+
+      SDK Python diliyle yazıldı. SDK sunucuda çalışır. Bir modül adını, sürümünü ve işlem listesini bildirir. Sistem yalnız bu listedeki işlemleri çalıştırır. Başka diller için SDK yoktur. SDK, {{PRODUCT_NAME}} çekirdeğinin bir parçasıdır. Çekirdek MIT lisansıyla açıktır.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: API ve SDK hakkında sorular
+        items:
+          - title: TypeScript ya da mobil cihazlar için SDK var mı?
+            text: Hayır. SDK Python diliyle yazıldı. SDK yalnız sunucuda çalışır.
+          - title: Bağlantılar artık kararlı mı?
+            text: Hayır. Bugün bütün işlemler deneme aşamasındadır. Henüz kararlı bir işlem yoktur.
+          - title: Webhook mesajının gerçek olduğunu nasıl anlarım?
+            text: Her mesaj bir HMAC imzası taşır. Sisteminiz bu imzayı ortak anahtarla denetler.

@@ -26,7 +26,7 @@ const Heading = `h${level}` as 'h2' | 'h3' | 'h4';
 type Rec = { kind?: string; customer?: string; stage?: 'ready' | 'progress' | 'planned'; date?: string; image?: string; demo?: boolean };
 const eyebrow = (r: Route) => {
   const rec = r.record as Rec;
-  if (r.type === 'customer_story') return fill(rec.customer ?? '');
+  if (r.type === 'customer_story') return fill((r.tr as { eyebrow?: string }).eyebrow ?? rec.customer ?? '');
   if (r.type === 'resource' && rec.kind) return t(locale, `kind.${rec.kind}`);
   if (r.type === 'solution' && rec.kind) return t(locale, `kind.${rec.kind}`);
   return t(locale, `type.${r.type}`);

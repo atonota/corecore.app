@@ -1,0 +1,140 @@
+id: multi-tenancy
+type: feature
+owner: product-owner
+order: 1
+stage: ready
+product_ids: [platform]
+related: [identity-access, enterprise, scale]
+translations:
+  de-DE:
+    status: published
+    slug: getrennte-firmen
+    title: Jede Firma für sich
+    summary: Jede Firma erhält eine eigene Umgebung mit eigener Datenbank. Ihre Daten liegen nie in derselben Tabelle wie die Daten einer anderen Firma.
+    body: |
+      Bei {{PRODUCT_NAME}} arbeitet jede Firma in einer eigenen Umgebung. Jede Umgebung hat eine eigene Datenbank. Die Daten zweier Firmen liegen deshalb nie in derselben Tabelle. Fachleute nennen das Mandantenfähigkeit.
+
+      ## Was das für Sie bedeutet
+
+      - Ihre Mitarbeitenden sehen nur die Daten Ihrer Firma.
+      - Eine Adresse öffnet nur die Umgebung, für die sie eingerichtet ist.
+      - Eine Anmeldung gilt nur, wenn die Person Mitglied Ihrer Firma ist.
+      - Starke Last bei einer anderen Firma soll Ihre Arbeit nicht bremsen. Dafür gibt es Grenzen je Firma.
+
+      ## So beginnt Ihre Firma
+
+      1. Sie beantragen Ihre Umgebung. Sie sehen jeden Schritt: Antrag gespeichert, Umgebung bestellt, Einrichtung abgeschlossen.
+      2. Die Testphase beginnt ohne Passwort. Sie bestätigen nur Ihre E-Mail-Adresse.
+      3. Ihre Firma reserviert eine eigene Adresse.
+      4. Die erste Administratorin oder der erste Administrator lädt das Team ein. Eine Einladung gilt nur einmal.
+
+      ## Ihre eigene Domain
+
+      Sie können Ihre eigene Domain verbinden. Den Besitz beweisen Sie mit einem DNS-Eintrag. Eine Domain, die schon einer anderen Firma gehört, lehnt das System ab.
+
+      ## Für Partner und Wiederverkäufer
+
+      Ein Partner kann mehrere Kundenfirmen betreuen. Er sieht seine Kunden und den Stand ihrer Umgebung. Die Geschäftsdaten der Kunden sieht er nicht.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zur Trennung der Firmen
+        items:
+          - title: Teilen sich zwei Firmen eine Datenbank?
+            text: Nein. Jede Firma hat eine eigene Umgebung mit eigener Datenbank.
+          - title: Kann meine Firma ihre eigene Domain nutzen?
+            text: Ja. Sie beweisen den Besitz mit einem DNS-Eintrag. Danach öffnet die Domain nur Ihre Umgebung.
+          - title: Was sieht ein Partner von meiner Firma?
+            text: Ein Partner sieht nur, dass Ihre Firma sein Kunde ist, und den Stand Ihrer Umgebung. Ihre Geschäftsdaten sieht er nicht.
+  en-GB:
+    status: published
+    slug: separate-companies
+    title: Every company on its own
+    summary: Every company gets its own environment with its own database. Your data never sits in the same table as the data of another company.
+    body: |
+      With {{PRODUCT_NAME}}, each company works in its own environment. Each environment has its own database. The data of two companies therefore never sits in the same table. Specialists call this multi-tenancy.
+
+      ## What this means for you
+
+      - Your staff see only your company's data.
+      - An address opens only the environment it was set up for.
+      - A sign-in counts only when the person is a member of your company.
+      - Heavy use at another company should not slow your work. Limits per company make sure of that.
+
+      ## How your company starts
+
+      1. You request your environment. You see every step: request saved, environment ordered, set-up finished.
+      2. The trial starts without a password. You only confirm your email address.
+      3. Your company reserves its own address.
+      4. The first administrator invites the team. An invitation works only once.
+
+      ## Your own domain
+
+      You can connect your own domain. You prove ownership with a DNS record. The system refuses a domain that already belongs to another company.
+
+      ## For partners and resellers
+
+      A partner can look after several customer companies. It sees its customers and the state of their environments. It does not see their business data.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about keeping companies apart
+        items:
+          - title: Do two companies share a database?
+            text: No. Every company has its own environment with its own database.
+          - title: Can my company use its own domain?
+            text: Yes. You prove ownership with a DNS record. After that the domain opens only your environment.
+          - title: What does a partner see of my company?
+            text: A partner sees only that your company is its customer and the state of your environment. It does not see your business data.
+  tr-TR:
+    status: published
+    slug: ayri-sirketler
+    title: Her şirket kendi alanında
+    summary: Her şirketin kendi ortamı ve kendi veritabanı vardır. Şirketinizin verisi başka bir şirketin verisiyle aynı tabloda durmaz.
+    body: |
+      {{PRODUCT_NAME}} içinde her şirket kendi ortamında çalışır. Her ortamın kendi veritabanı vardır. Bu yüzden iki şirketin verisi aynı tabloda durmaz. Bu yapının adı çok kiracılı yapıdır.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Çalışanlarınız yalnız şirketinizin verisini görür.
+      - Bir adres yalnız kendi ortamını açar.
+      - Kişi şirketinizin üyesi değilse giriş geçerli olmaz.
+      - Başka bir şirketteki yoğun kullanım işinizi yavaşlatmamalı. Bunun için her şirketin kendi sınırları vardır.
+
+      ## Şirketiniz nasıl başlar?
+
+      1. Siz ortamınızı istersiniz. Her adımı görürsünüz: istek kaydedildi, ortam sipariş edildi, kurulum bitti.
+      2. Deneme süresi parolasız başlar. Siz yalnız e-posta adresinizi onaylarsınız.
+      3. Şirketiniz kendi adresini ayırır.
+      4. İlk yönetici ekibi davet eder. Her davet yalnız bir kez kullanılır.
+
+      ## Kendi alan adınız
+
+      Kendi alan adınızı bağlayabilirsiniz. Alan adının sahibi olduğunuzu bir DNS kaydıyla gösterirsiniz. DNS, alan adlarının adres defteridir. Alan adı başka bir şirketteyse sistem bağlantıyı reddeder.
+
+      ## İş ortakları ve bayiler için
+
+      Bir iş ortağı birden çok müşteri şirketle çalışabilir. İş ortağı müşterilerini ve ortamlarının durumunu görür. Müşterilerin iş verisini görmez.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Şirketlerin ayrılığı hakkında sorular
+        items:
+          - title: İki şirket aynı veritabanını kullanır mı?
+            text: Hayır. Her şirketin kendi ortamı ve kendi veritabanı vardır.
+          - title: Şirketim kendi alan adını kullanabilir mi?
+            text: Evet. Siz alan adının sahibi olduğunuzu bir DNS kaydıyla gösterirsiniz. Sonra alan adı yalnız sizin ortamınızı açar.
+          - title: İş ortağı şirketimden neleri görür?
+            text: İş ortağı yalnız şirketinizin müşterisi olduğunu görür. Ortamınızın durumunu da görür. İş verinizi görmez.

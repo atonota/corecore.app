@@ -5,6 +5,7 @@ import { fileDates, recordFile } from './git-dates.mjs';
 export const COLLECTION = {
   page: 'pages',
   product: 'products',
+  feature: 'features',
   service: 'services',
   solution: 'solutions',
   customer_story: 'stories',
