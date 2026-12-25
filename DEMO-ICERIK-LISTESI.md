@@ -91,8 +91,6 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **office-london** fotoğrafı örnektir. Dosya: `src/assets/images/offices/office-london.jpg`
 - **portrait-brandt** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-brandt.jpg`
 - **portrait-kaya** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-kaya.jpg`
-- **portrait-wren** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-wren.jpg`
-- **portrait-aksoy** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-aksoy.jpg`
 - **portrait-feld** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-feld.jpg`
 - **portrait-demir** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-demir.jpg`
 
@@ -100,8 +98,6 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 
 - **Arbeit, die sich sehen lassen kann** sayfasındaki **So läuft die Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
 - **Arbeit, die sich sehen lassen kann** sayfasındaki **Fragen rund um Ihre Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
-- **Ein offenes Fundament für Unternehmenssoftware** sayfasındaki **Führungsteam** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `team`
-- **Ein offenes Fundament für Unternehmenssoftware** sayfasındaki **Standorte** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `standorte`
 - **Sprechen wir miteinander** sayfasındaki **Ihre Anfrage** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Sprechen wir miteinander** sayfasındaki **Weitere Wege zu uns** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Cookie-Richtlinie** sayfasındaki **Verantwortlicher** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -127,8 +123,6 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 
 - **Careers: work you can show the world** sayfasındaki **How the application process works** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
 - **Careers: work you can show the world** sayfasındaki **Questions about your application** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
-- **An open foundation for business software** sayfasındaki **Leadership team** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `team`
-- **An open foundation for business software** sayfasındaki **Offices** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `standorte`
 - **Let's talk** sayfasındaki **Your enquiry** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Let's talk** sayfasındaki **Other ways to reach us** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Cookie policy** sayfasındaki **Controller** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -154,8 +148,6 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 
 - **Kariyer: imzanızı taşıyan işler** sayfasındaki **Başvuru nasıl ilerler?** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
 - **Kariyer: imzanızı taşıyan işler** sayfasındaki **Başvurunuzla ilgili sorular** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
-- **İşletme yazılımları için açık bir temel** sayfasındaki **Yönetim ekibi** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `team`
-- **İşletme yazılımları için açık bir temel** sayfasındaki **Ofisler** bölümü örnektir. Dosya: `src/content/pages/company.yaml`, bölüm: `standorte`
 - **Gelin, konuşalım** sayfasındaki **Talebiniz** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Gelin, konuşalım** sayfasındaki **Bize ulaşmanın diğer yolları** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Çerez politikası** sayfasındaki **Veri sorumlusu** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -177,4 +169,4 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
 - **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 147 madde.
+Toplam: 139 madde.

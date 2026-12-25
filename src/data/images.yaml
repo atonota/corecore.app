@@ -790,38 +790,6 @@ portrait-kaya:
   portrait: true
   demo: true
 
-portrait-wren:
-  file: people/portrait-wren.jpg
-  focus: 50% 18%
-  alt:
-    de-DE: "Porträt einer lächelnden Frau vor einer warmtonigen Wand."
-    en-GB: "Portrait of a smiling woman against a warm-toned wall."
-    tr-TR: "Gülümseyen bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: a-smiling-woman-poses-in-front-of-a-wall-xSEFkIAopxA
-    author: "Brooke Balentine"
-    handle: brookebalentine
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-aksoy:
-  file: people/portrait-aksoy.jpg
-  focus: 50% 20%
-  alt:
-    de-DE: "Porträt eines lächelnden Mannes im blauen Hemd."
-    en-GB: "Portrait of a smiling man in a blue shirt."
-    tr-TR: "Mavi gömlekli, gülümseyen bir adamın portresi."
-  credit:
-    provider: unsplash
-    photo: a-man-in-a-blue-shirt-smiling-at-the-camera-zNxOw2JFNKs
-    author: "Danny Postma"
-    handle: dannypostma
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
 portrait-feld:
   file: people/portrait-feld.jpg
   focus: 50% 30%

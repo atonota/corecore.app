@@ -8,7 +8,7 @@ Fotoğraflar ücretsiz kaynaklardan alındı. Bu kaynakların lisansı ticari ku
 
 Bütün fotoğraflar bugün örnek içeriktir. Yayından önce her fotoğrafı onaylayın ya da değiştirin. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
 
-Toplam: 56 fotoğraf.
+Toplam: 54 fotoğraf.
 
 ## heroes/careers-hero.jpg
 
@@ -260,7 +260,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Christian Ladewig, https://unsplash.com/@dozy_de
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Berlin yanında. „Kıdemli DevOps Mühendisi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Kıdemli DevOps Mühendisi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-istanbul.jpg
@@ -271,7 +271,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Anna Berdnik, https://unsplash.com/@aberdni
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, İstanbul yanında. „Mid-Level Full-stack Geliştirici (Python, TypeScript)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Mid-Level Full-stack Geliştirici (Python, TypeScript)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-london.jpg
@@ -282,19 +282,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Alexander Pemberton, https://unsplash.com/@socios
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında. „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-aksoy.jpg
-
-- Dosya: `src/assets/images/people/portrait-aksoy.jpg`
-- Kimlik: `portrait-aksoy`
-- Kaynak: Unsplash, https://unsplash.com/photos/a-man-in-a-blue-shirt-smiling-at-the-camera-zNxOw2JFNKs
-- Fotoğrafçı: Danny Postma, https://unsplash.com/@dannypostma
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Deniz Aksoy yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
+- Kullanıldığı yer: „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## people/portrait-brandt.jpg
@@ -305,7 +293,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Tony Luginsland, https://unsplash.com/@tonyluginsland
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Lena Brandt yanında. „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Lena Brandt yanında.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Lena Brandt yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
@@ -341,19 +329,7 @@ Toplam: 56 fotoğraf.
 - Fotoğrafçı: Vincenzo De Simone, https://unsplash.com/@foffoxx
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Emre Kaya yanında. „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Emre Kaya yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-wren.jpg
-
-- Dosya: `src/assets/images/people/portrait-wren.jpg`
-- Kimlik: `portrait-wren`
-- Kaynak: Unsplash, https://unsplash.com/photos/a-smiling-woman-poses-in-front-of-a-wall-xSEFkIAopxA
-- Fotoğrafçı: Brooke Balentine, https://unsplash.com/@brookebalentine
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Emre Kaya yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 

@@ -131,24 +131,6 @@ translations:
             href: "{{IDENTITY_REPO_URL}}"
           - label: Lizenzen im Detail
             href: "{{DEV_SITE_URL}}de/ressourcen/lizenzen"
-      - id: team
-        layout: team
-        demo: true
-        heading: Führungsteam
-        intro: Ein kleines Team mit Erfahrung in Unternehmenssoftware, Sicherheit und Personalwesen.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Geschäftsführerin
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Technischer Leiter
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Leiterin Produkt
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Leiter Kundenerfolg
       - id: rollen
         layout: cards
         heading: Rollen im Projekt
@@ -169,24 +151,21 @@ translations:
           - title: Domainverwaltung
             icon: globe
             text: Setzt die DNS-Einträge um, die die DevOps-Leitung vorbereitet hat.
-      - id: standorte
-        layout: cards
-        demo: true
-        heading: Standorte
-        intro: Wir arbeiten verteilt über drei Zeitzonen und treffen uns regelmäßig an drei Standorten.
+      - id: ablauf
+        layout: steps
+        heading: Der Weg einer Änderung
+        intro: Jede Änderung am Produkt nimmt denselben Weg. Der Hauptzweig ist der freigegebene gemeinsame Stand des Codes.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: Istanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: London
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Entscheidung schriftlich festhalten
+            text: Das Team schreibt jede Architekturentscheidung in eine nummerierte Notiz mit Begründung. Am 25. Dezember 2026 waren es 31 Notizen.
+          - title: Zuerst ein scheiternder Test
+            text: Ein Test zeigt das fehlende Verhalten und scheitert. Erst danach entsteht der Code, und der Test besteht.
+          - title: Prüfung vor dem Zusammenführen
+            text: Eine zweite Instanz prüft jede Änderung. Dazu laufen 13 automatische Prüfungen. Erst danach kommt die Änderung in den Hauptzweig.
+          - title: Freigabe der Veröffentlichung
+            text: Der Produktverantwortliche gibt jede Veröffentlichung schriftlich frei.
+          - title: Installation
+            text: Die DevOps-Leitung installiert die Umgebungen und spielt neue Versionen ein. Am 25. Dezember 2026 waren die Umgebungen noch nicht installiert.
       - id: meilensteine
         layout: timeline
         heading: Bisherige Meilensteine
@@ -374,24 +353,6 @@ translations:
             href: "{{IDENTITY_REPO_URL}}"
           - label: Licences in detail
             href: "{{DEV_SITE_URL}}en-gb/resources/licences"
-      - id: team
-        layout: team
-        demo: true
-        heading: Leadership team
-        intro: A small team with experience in business software, security and human resources.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Managing Director
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Chief Technology Officer
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Head of Product
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Head of Customer Success
       - id: rollen
         layout: cards
         heading: Roles in the project
@@ -412,24 +373,21 @@ translations:
           - title: Domain management
             icon: globe
             text: Puts in place the DNS records that the DevOps lead has prepared.
-      - id: standorte
-        layout: cards
-        demo: true
-        heading: Offices
-        intro: We work as a distributed team across three time zones and meet regularly at three offices.
+      - id: ablauf
+        layout: steps
+        heading: The path of a change
+        intro: Every change to the product takes the same path. The main branch is the approved shared state of the code.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: İstanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: London
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Decision in writing
+            text: The team writes every architecture decision into a numbered record with its reasons. On 25 December 2026 there were 31 records.
+          - title: A failing test first
+            text: A test shows the missing behaviour and fails. Only then does the team write the code, and the test passes.
+          - title: Review before merge
+            text: A second reviewer checks every change. 13 automatic checks run as well. Only then does the change go into the main branch.
+          - title: Release approval
+            text: The product owner approves every release in writing.
+          - title: Installation
+            text: The DevOps lead installs the environments and deploys new versions. On 25 December 2026 the environments were not installed yet.
       - id: meilensteine
         layout: timeline
         heading: Milestones so far
@@ -617,24 +575,6 @@ translations:
             href: "{{IDENTITY_REPO_URL}}"
           - label: Lisansların ayrıntılarını okuyun
             href: "{{DEV_SITE_URL}}tr/kaynaklar/lisanslar"
-      - id: team
-        layout: team
-        demo: true
-        heading: Yönetim ekibi
-        intro: Küçük bir ekibiz. Ekip işletme yazılımında, güvenlikte ve insan kaynaklarında deneyimlidir.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Genel müdür
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Teknoloji direktörü
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Ürün direktörü
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Müşteri başarısı direktörü
       - id: rollen
         layout: cards
         heading: Projedeki roller
@@ -655,24 +595,21 @@ translations:
           - title: Alan adı yönetimi
             icon: globe
             text: Alan adı yöneticisi, DevOps sorumlusunun hazırladığı DNS kayıtlarını uygular.
-      - id: standorte
-        layout: cards
-        demo: true
-        heading: Ofisler
-        intro: Ekip üç saat dilimine dağılmış olarak çalışır. Ekip düzenli olarak üç ofiste buluşur.
+      - id: ablauf
+        layout: steps
+        heading: Bir değişikliğin yolu
+        intro: Üründeki her değişiklik aynı yoldan geçer. Ana dal, kodun onaylanmış ortak hâlidir.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: İstanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: Londra
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Karar yazılır
+            text: Mimari karar, yazılımın temel yapısıyla ilgili karardır. Ekip her mimari kararı numaralı bir nota yazar. Notta kararın nedeni de yazılıdır. 25 Aralık 2026 Cuma günü 31 karar notu vardı.
+          - title: Önce başarısız test
+            text: Ekip önce eksik davranışı gösteren testi yazar. Bu test ilk çalışmada başarısız olur. Sonra ekip kodu yazar. Test bu kez geçer.
+          - title: Ana dala girmeden önce inceleme
+            text: İkinci bir inceleyici her değişikliği okur. Her değişiklikte 13 otomatik denetim de çalışır. Değişiklik ancak bundan sonra ana dala girer.
+          - title: Yayın onayı
+            text: Ürün sahibi her yayını yazılı olarak onaylar.
+          - title: Kurulum
+            text: DevOps sorumlusu ortamları kurar ve yeni sürümleri yükler. 25 Aralık 2026 Cuma günü ortamlar henüz kurulu değildi.
       - id: meilensteine
         layout: timeline
         heading: Şimdiye kadarki kilometre taşları
