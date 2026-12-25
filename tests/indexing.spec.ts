@@ -5,12 +5,13 @@ import { spawnSync } from 'node:child_process';
 import { PAGES } from './helpers';
 import { tags } from './html';
 import { SITE_URL, SITE_BASE, SEARCH_INDEXING } from '../src/site.config.mjs';
-import { robotsContent } from '../src/lib/robots.mjs';
+import { robotsContent, ROBOTS_INDEX, ROBOTS_SYSTEM } from '../src/lib/robots.mjs';
 import { SEARCH_BOTS, TRAINING_BOTS } from '../src/data/crawlers.mjs';
 
-// Publishing at the domain root with search engines kept out (owner's decisions, 1 December 2026):
-// one switch, SEARCH_INDEXING in src/site.config.mjs. The site build has it off; the test-only
-// long-text build (dist-pseudo) is made with it on, so both states are checked on real output.
+// Publishing at the domain root (owner's decision, 1 December 2026), open to search engines since
+// 25 December 2026 (findability framework, SEO-CERCEVESI.md): one switch, SEARCH_INDEXING in
+// src/site.config.mjs, on by default. The closed state is checked through robotsContent; the site build
+// and the test-only long-text build (dist-pseudo) are both checked on real output.
 const htmlFiles = (dir: string): string[] =>
   readdirSync(dir).flatMap((name) => {
     const full = join(dir, name);
@@ -23,13 +24,13 @@ const systemFiles = new Set([
   ...PAGES.filter((p) => p.system).flatMap((p) => [`${p.url}.html`, `${p.url}/index.html`]),
 ]);
 
-test('production defaults: the site lives at the root of its own domain; search indexing is off', () => {
+test('production defaults: the site lives at the root of its own domain; search indexing is on', () => {
   const run = spawnSync(
     process.execPath,
     ['--input-type=module', '-e', "import('./src/site.config.mjs').then((c) => console.log(JSON.stringify([c.SITE_URL, c.SITE_BASE, c.SEARCH_INDEXING])))"],
     { encoding: 'utf8', env: { ...process.env, SITE_URL: '', SITE_BASE: '', SEARCH_INDEXING: '' } },
   );
-  expect(JSON.parse(run.stdout)).toEqual(['https://corecore.app', '/', false]);
+  expect(JSON.parse(run.stdout)).toEqual(['https://corecore.app', '/', true]);
   const workflow = readFileSync('.github/workflows/deploy.yml', 'utf8');
   expect(workflow).toMatch(/SITE_URL: https:\/\/corecore\.app\n/);
   expect(workflow).toMatch(/SITE_BASE: \/\n/);
@@ -44,38 +45,28 @@ test('production defaults: the site lives at the root of its own domain; search 
 test('robots content: the switch wins over the page setting', () => {
   expect(robotsContent({ indexing: false })).toBe('noindex, nofollow');
   expect(robotsContent({ indexing: false, noindex: true })).toBe('noindex, nofollow');
-  expect(robotsContent({ indexing: true, noindex: true })).toBe('noindex');
-  expect(robotsContent({ indexing: true })).toBe('max-image-preview:large');
+  expect(robotsContent({ indexing: true, noindex: true })).toBe('noindex, follow');
+  expect(robotsContent({ indexing: true })).toBe('index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 });
 
-test('switch off (site build): every built page says noindex, nofollow to robots and googlebot', () => {
-  expect(SEARCH_INDEXING).toBe(false);
-  const bad: string[] = [];
-  for (const file of htmlFiles('dist')) {
-    const html = readFileSync(file, 'utf8');
-    for (const name of ['robots', 'googlebot']) {
-      const values = metas(html, name);
-      if (values.length !== 1 || values[0] !== 'noindex, nofollow') bad.push(`${file}: ${name} ${JSON.stringify(values)}`);
+for (const dir of ['dist', 'dist-pseudo']) {
+  test(`switch on (${dir}): normal pages say index and follow with full previews, system pages say noindex, follow`, () => {
+    expect(SEARCH_INDEXING).toBe(true);
+    const bad: string[] = [];
+    for (const file of htmlFiles(dir)) {
+      const rel = file.slice(`${dir}/`.length);
+      const html = readFileSync(file, 'utf8');
+      // Forwarding pages for former addresses (meta refresh) are system pages too.
+      const forwarding = /<meta\s+http-equiv="refresh"/i.test(html);
+      const expected = systemFiles.has(rel) || forwarding ? [ROBOTS_SYSTEM] : [ROBOTS_INDEX];
+      for (const name of ['robots', 'googlebot']) {
+        const values = metas(html, name);
+        if (JSON.stringify(values) !== JSON.stringify(expected)) bad.push(`${rel}: ${name} ${JSON.stringify(values)}`);
+      }
     }
-  }
-  expect(bad).toEqual([]);
-});
-
-test('switch on (long-text build): normal pages allow large image previews, system pages say noindex', () => {
-  const bad: string[] = [];
-  for (const file of htmlFiles('dist-pseudo')) {
-    const rel = file.slice('dist-pseudo/'.length);
-    const html = readFileSync(file, 'utf8');
-    // Forwarding pages for former addresses (meta refresh) are system pages too.
-    const forwarding = /<meta\s+http-equiv="refresh"/i.test(html);
-    const expected = systemFiles.has(rel) || forwarding ? ['noindex'] : ['max-image-preview:large'];
-    for (const name of ['robots', 'googlebot']) {
-      const values = metas(html, name);
-      if (JSON.stringify(values) !== JSON.stringify(expected)) bad.push(`${rel}: ${name} ${JSON.stringify(values)}`);
-    }
-  }
-  expect(bad).toEqual([]);
-});
+    expect(bad).toEqual([]);
+  });
+}
 
 test('robots.txt: search and answer bots may crawl in both states, training bots may not; strict syntax', () => {
   for (const dir of ['dist', 'dist-pseudo']) {

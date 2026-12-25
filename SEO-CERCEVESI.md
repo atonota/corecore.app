@@ -1,0 +1,156 @@
+# Bulunabilirlik çerçevesi
+
+Bu belge site sahibi ve siteyi geliştiren herkes için yazıldı. Belge arama motoru uyumunu anlatır. Yapay zekâ aramalarına uyum da bu belgededir.
+
+Çerçeve 25 Aralık 2026 Cuma günü kuruldu. Site o gün arama motorlarına açıldı.
+
+## Çerçeve neyi korur?
+
+Çerçeve üç işi korur:
+
+1. Arama motoru her sayfayı bulur.
+2. Arama motoru her sayfayı okur.
+3. Arama motoru sayfanın neyi anlattığını anlar.
+
+Yapay zekâ yanıt araçları da siteyi aynı kurallarla okur. Sohbet tabanlı arama hizmetleri bu araçlara örnektir.
+
+## Kurallar kodda nerede durur?
+
+Her kuralın tek bir kaynağı vardır. Sayfalar bu kaynağı kullanır.
+
+- Dizine açma ayarı `src/site.config.mjs` dosyasındadır. Ayarın adı `SEARCH_INDEXING` olur.
+- Robot bilgisini `src/lib/robots.mjs` dosyası yazar.
+- Sayfa başındaki bilgileri `src/layouts/Base.astro` dosyası yazar.
+- Yapısal veriyi `src/lib/seo.ts` dosyası üretir. Yapısal veri, sayfanın ne anlattığını makineye söyler.
+- Tarayıcı botlarının listesi `src/data/crawlers.mjs` dosyasındadır.
+- Site haritasını `src/integrations/machine-files.ts` dosyası yazar.
+- Yapay zekâ rehberini `src/pages/llms.txt.ts` dosyası yazar.
+- Haber akışını `src/pages/[lang]/feed.xml.ts` dosyası yazar.
+- Sayfa tarihlerini `src/lib/dates.mjs` dosyası Git geçmişinden okur.
+
+## Her sayfada ne olur?
+
+Her sayfa şu bilgileri taşır:
+
+- Sayfanın kendi başlığı vardır. Başlık aynı dilde başka sayfada geçmez.
+- Sayfanın kendi açıklaması vardır. Açıklama 70 ile 160 karakter arasındadır. Açıklama aynı dilde başka sayfada geçmez.
+- Sayfa kendi asıl adresini gösterir. Bu bilginin adı `canonical` olur.
+- Sayfa öteki dillerdeki kopyalarını gösterir. Bu bilginin adı `hreflang` olur. Her kopya ötekilere geri bağlantı verir.
+- Paylaşım kartı bilgileri vardır. Kartın adresi asıl adresle aynıdır.
+- Yapısal veri vardır. Yapısal veri kurumu, siteyi, sayfayı ve sayfa yolunu tanımlar.
+- Kurum her sayfada aynı kimlikle geçer. Kurumun kod sayfası da yapısal veride durur.
+- Ürün sayfası bir yazılım ürününü tanımlar.
+- Platform sayfası teknik bir makaleyi tanımlar.
+- Sık sorulan soru sayfada görünüyorsa yapısal veri soruları da taşır. Görünmeyen soru yapısal veriye girmez.
+- Sayfada tek bir ana başlık vardır. Alt başlıklar sırayı atlamaz.
+- Değişiklik tarihi sayfada görünür. Aynı tarih yapısal veride ve site haritasında da durur.
+- Sayfa başında yalnız sayfa başına ait öğeler durur. Başka bir öğe arama motorunun okumasını bozar.
+
+## Dizine açma kuralı
+
+Dizine açık sayfa şu robot bilgisini taşır:
+
+`index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`
+
+Bu bilgi arama motoruna dört şey söyler:
+
+- Arama motoru sayfayı listeler.
+- Arama motoru bağlantıları izler.
+- Özet metin istenen uzunlukta olabilir.
+- Büyük görsel önizleme açıktır.
+
+Dört tür sayfa dizine girmez:
+
+1. Teşekkür sayfası.
+2. Eski adresten yeni adrese yönlendiren sayfa.
+3. Bulunamayan sayfa.
+4. Kök adres. Kök adres ziyaretçiyi Almanca ana sayfaya gönderir.
+
+Bu sayfalar `noindex, follow` bilgisini taşır.
+
+Siteyi yeniden kapatmak isterseniz şu adımları izleyin:
+
+1. `src/site.config.mjs` dosyasını açın.
+2. `SEARCH_INDEXING` satırının sonundaki `true` değerini `false` yapın.
+3. Değişikliği ana dala gönderin.
+
+Bundan sonra her sayfa `noindex, nofollow` bilgisini taşır.
+
+Çerez bandı, tablo penceresi ve alt bilgi notları `data-nosnippet` işaretini taşır. Bu işaret metnin arama özetine girmesini engeller. Yapay zekâ yanıtları da bu metni kullanmaz.
+
+## Botlar
+
+Arama motorları siteyi okur. Yapay zekâ arama botları da siteyi okur. Model eğitimi yapan botlar siteyi kullanamaz. Bu, sahibin 1 Aralık 2026 Salı günkü kararıdır.
+
+Bir bot eklemek için şu adımları izleyin:
+
+1. `src/data/crawlers.mjs` dosyasını açın.
+2. Botun adını doğru listeye yazın.
+3. Testleri çalıştırın.
+
+Barındırma tarafında bir güvenlik duvarı olabilir. Duvarın botları engellemediğini denetleyin. Duvar botları engellerse site yapay zekâ aramalarında görünmez.
+
+## Site içi bağlantılar
+
+Her dizine açık sayfaya en az bir başka sayfadan gerçek bir bağlantı gider. Bağlantısız sayfaya "yetim sayfa" denir. Sitede yetim sayfa olmaz.
+
+- Menü, alt bilgi ve site haritası sayfası ana sayfalara bağlanır.
+- Sayfa yolu bağlantıları her sayfanın üstündedir.
+- Platform sayfası bütün platform bölümlerine bağlanır.
+- Her platform bölümü ilgili bölümlere ve ürünlere bağlanır.
+- Her platform bölümüne en az üç başka sayfadan bağlantı gider.
+- Teknik ayrıntı isteyen okur `corecore.dev` sitesine gönderilir.
+
+Metin içi bağlantı şu biçimle yazılır: `[etiket](feature:kimlik)`. Ürüne bağlantı `product:kimlik`, sayfaya bağlantı `page:kimlik` biçimindedir. Hedef yayımlanmamışsa derleme durur.
+
+Yazarlar metni derlemeden önce denetleyebilir. Komut şudur: `node scripts/check-content.mjs`. Komut bağlantıları, açıklama uzunluklarını ve dillerin bölüm sırasını denetler.
+
+## Yapay zekâ araçları için dosyalar
+
+Site şu dosyaları yayımlar:
+
+1. `llms.txt` dosyası bütün sayfaları listeler. Platform sayfaları şirket sayfalarından önce gelir. Dosya ürünün bugünkü durumunu da söyler.
+2. `llms-full.txt` dosyası bütün sayfaların metnini taşır.
+3. Her dilin bir haber akışı vardır. Örneğin Türkçe akış `/tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır. Her sayfanın başı kendi dilinin akışını gösterir.
+
+Site haritası `sitemap.xml` adresindedir. Haritadaki her adres gerçek değişiklik tarihini taşır. Tarih, kaydın dosyasındaki son Git değişikliğinden gelir. Derleme tarihi kullanılmaz.
+
+Yayından sonra yayın akışı adresleri IndexNow ile bildirir. IndexNow, değişen adresleri arama motorlarına hemen haber veren bir yöntemdir.
+
+## Metin kuralları
+
+- Her bölümün ilk paragrafı konuyu tek başına anlatır. Örneğin paragraf "bu sistem" gibi bir sözle başlamaz.
+- Karşılaştırma ve teknik değerler gerçek tabloda durur.
+- Telefonda tablo yana kaymaz. Ekran 48rem genişlikten darsa tablo satırları listeye döner.
+- Listede bir satıra dokununca alttan bir pencere açılır. Pencere ekranın yüzde 80'ini kaplar. Pencere satırın her bilgisini sütun adıyla gösterir.
+- Uydurma müşteri, kişi, rakam ve tarih yazılmaz. Her ürün bilgisi ürün deposunda doğrulanır.
+- Rakam yalnız "yayımlanabilir sayılar" listesinden gelir. Rakamın yanında sayım tarihi yazar.
+- Fiyat, ürün sahibi onaylayınca yayımlanır.
+
+## Kurallar nasıl korunur?
+
+Testler her kuralı denetler. Bir kural bozulursa test düşer. Yayın akışı testler geçmeden siteyi yayımlamaz.
+
+1. Siteyi derleyin: `npm run build`
+2. Çerçeve testlerini çalıştırın: `npx playwright test tests/seo-framework.spec.ts tests/seo.spec.ts tests/indexing.spec.ts tests/table-sheet.spec.ts --project=chromium`
+3. İçerik denetimini çalıştırın: `node scripts/check-content.mjs`
+
+Çerçeve testleri `tests/seo-framework.spec.ts` dosyasındadır. Dosyadaki her test bir kuralı korur.
+
+## Bilerek yapılmayanlar
+
+- Sayfalarda anahtar kelime etiketi yoktur. Arama motorları bu etiketi okumaz.
+- Sayfalama için `rel="next"` ve `rel="prev"` yoktur. Google bunları artık kullanmaz.
+- Dublin Core etiketleri durur. Genel aramada etkileri azdır. Kütüphane ve arşiv araçları bu etiketleri okur.
+- Sık sorulan soru verisi durur. Google bu veriyi 2026 yılından beri zengin sonuç olarak göstermez. Yapay zekâ yanıt araçları bu veriyi yine okuyabilir.
+- Müşteri yorumu ve puan verisi yoktur. Sitede müşteri yorumu yoktur.
+
+## Sahibin tamamlayacağı işler
+
+Bazı bilgiler yalnız site sahibinde vardır. Bu bilgiler gelene kadar örnek olarak kalır. Liste `DEMO-ICERIK-LISTESI.md` dosyasındadır.
+
+- Şirketin yasal adı ve adresi.
+- Gerçek iletişim adresi ve form adresi.
+- Ekip üyeleri, ofisler ve iş ilanları.
+- Yatırım tutarları ve yönetim kurulu bilgileri.
+- Fotoğrafların onayı.

@@ -8,11 +8,12 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MinimalChrome from '../components/MinimalChrome.astro';
 import Consent from '../components/Consent.astro';
+import TableSheet from '../components/TableSheet.astro';
 import { t } from '../i18n/index.mjs';
 import { absolute, type Route } from '../lib/site';
-import { SITE_BASE, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL } from '../site.config.mjs';
+import { SITE_BASE, SITE_URL, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
-import { DEFAULT_LOCALE } from '../data/registry.mjs';
+import { DEFAULT_LOCALE, LOCALES } from '../data/registry.mjs';
 import { BRAND_COLORS } from '../data/brand-colors.mjs';
 import { socialImage, structuredData, routeDates, companyName, jsonForHtml, BUILD_DATE } from '../lib/seo';
 import { plain } from '../lib/text.mjs';
@@ -42,7 +43,10 @@ const ogLocale = locale.replace('-', '_');
 const robots = robotsContent({ indexing: SEARCH_INDEXING, noindex });
 // Social and machine-readable data from the same record as the visible page.
 const image = await socialImage(route, locale);
-const ogType = route && ['resource', 'news_item', 'customer_story'].includes(route.type) ? 'article' : 'website';
+const ogType = route && ['resource', 'news_item', 'customer_story', 'feature'].includes(route.type) ? 'article' : 'website';
+// Atom feed of this language (src/pages/[lang]/feed.xml.ts): guides, news and platform pages.
+const feedLocale = LOCALES.find((l) => l.code === locale);
+const feedUrl = feedLocale ? new URL(`${SITE_BASE}${feedLocale.prefix}/feed.xml`, SITE_URL).href : null;
 const pageName = route ? (route.type === 'page' ? t(locale, `page.${route.id}`) : plain(route.tr.title)) : title;
 const jsonLd = route && !noindex ? await structuredData(route, title, description, image) : null;
 const dates = route ? routeDates(route) : null;
@@ -63,6 +67,7 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     {canonical && !noindex && <link rel="canonical" href={canonical} />}
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
     {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}
+    {feedUrl && <link rel="alternate" type="application/atom+xml" href={feedUrl} title={t(locale, 'feed.title', { product: PRODUCT_NAME })} />}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content={BRAND_COLORS.light.bg} media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content={BRAND_COLORS.dark.bg} media="(prefers-color-scheme: dark)" />
@@ -149,6 +154,7 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
       <slot />
     </main>
     {minimal ? <MinimalChrome part="footer" /> : <Footer locale={locale} />}
+    {!minimal && <TableSheet locale={locale} />}
     <script>
       // The shared scrim (motion.css) shows whenever an overlay is open. A press on it closes the overlay:
       // header menus and dropdowns close like with Escape, form dropdowns close on blur, consent settings fold.

@@ -18,11 +18,12 @@ export const SITE_URL = process.env.SITE_URL || 'https://corecore.app';
 export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/');
 
 /**
- * Search engine switch. While it is false, every page carries `noindex, nofollow` for robots and googlebot;
- * robots.txt still allows crawling so crawlers can read that. Set it to true when the owner opens the site
- * to search engines. (The SEARCH_INDEXING environment variable overrides it; the test-only long-text build uses it.)
+ * Search engine switch (owner's order, 25 December 2026: the site is open to search engines). While it is true,
+ * normal pages say `index, follow` with full snippets and large image previews; system pages say `noindex, follow`.
+ * Set it to false to close the whole site again: every page then says `noindex, nofollow`.
+ * (The SEARCH_INDEXING environment variable overrides it; the test-only long-text build sets it explicitly.)
  */
-export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_INDEXING === 'true' : false;
+export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_INDEXING === 'true' : true;
 
 /**
  * IndexNow (Bing, Yandex and others): the key is public by design and served as /<key>.txt.
@@ -67,6 +68,7 @@ export const DC_TERMS_URL = 'http://purl.org/dc/terms/';
 export const SITEMAP_IMAGE_NS = 'http://www.google.com/schemas/sitemap-image/1.1';
 export const SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 export const XHTML_NS = 'http://www.w3.org/1999/xhtml';
+export const ATOM_NS = 'http://www.w3.org/2005/Atom';
 
 /**
  * Company settings. The footer and the legal pages show a field only when it has a value.

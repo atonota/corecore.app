@@ -13,6 +13,7 @@ const published = new Set(PAGES.map((p) => `${SITE_BASE}${p.url}`));
 
 test('every internal link resolves to a published page; anchors exist; no trailing slashes', async ({ request }) => {
   const checked = new Map<string, number>();
+  const targets = new Map<string, string>();
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
     const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
@@ -30,8 +31,9 @@ test('every internal link resolves to a published page; anchors exist; no traili
       if (!checked.has(clean)) checked.set(clean, (await request.get(clean.slice(SITE_BASE.length))).status());
       expect(checked.get(clean), href).toBe(200);
       if (rest) {
-        const target = await (await request.get(clean.slice(SITE_BASE.length))).text();
-        expect(target, `${p.url} -> ${href}`).toContain(`id="${rest}"`);
+        // Each target page is read once; the platform section added many anchored links.
+        if (!targets.has(clean)) targets.set(clean, await (await request.get(clean.slice(SITE_BASE.length))).text());
+        expect(targets.get(clean), `${p.url} -> ${href}`).toContain(`id="${rest}"`);
       }
     }
   }
@@ -138,9 +140,10 @@ test('collections are filled like a complete template', () => {
 });
 
 test('the demo report lists the demo items; demo markers are a checklist, not a publish lock', () => {
-  const demoLeft = readContent().files.some(
-    ({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)),
-  );
+  // Every record that is still demo (or holds a demo section) is on the owner's list.
+  const demoFiles = readContent()
+    .files.filter(({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)))
+    .map(({ path }: any) => path);
   // Owner's decision (1 December 2026): the publish lock is removed; nothing blocks a deploy.
   const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
   expect(pkg.scripts['check:publish']).toBeUndefined();
@@ -149,7 +152,7 @@ test('the demo report lists the demo items; demo markers are a checklist, not a 
   execFileSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
   const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
   for (const l of LOCALE_CODES) expect(report).toContain(`## Örnek bölümler: ${l}`);
-  if (demoLeft) expect(report).toContain('src/content/stories/nordlicht.yaml');
+  for (const path of demoFiles) expect(report, path).toContain(path);
 });
 
 test('brand values and addresses live only in src/site.config.mjs', () => {
