@@ -1,0 +1,136 @@
+id: "help-billing"
+type: "resource"
+owner: "product-owner"
+image: "products-hero"
+order: 9
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "abo-und-rechnung"
+    title: "Abo und Rechnung: Tarife, Testphase, Verlängerung und Download"
+    summary: "Wie Tarife, Testphase, Zahlungsverzug, das Ende der Verlängerung und der Rechnungsdownload in {{PRODUCT_NAME}} funktionieren und was noch fehlt."
+    body: |
+      Dieser Leitfaden beschreibt, wie {{PRODUCT_NAME}} das Abo Ihres Unternehmens verwaltet. Einige Schritte der Zahlung sind noch nicht angeschlossen. Der letzte Abschnitt nennt sie.
+
+      ## Tarife und Testphase
+      Es gibt vier Tarife: Trial, Starter, Growth und Enterprise. Preise zeigen wir nur in US-Dollar. Preise und Grenzen stehen bei den [Tarifen der Plattform](product:platform#preise).
+
+      - Die Testphase dauert 14 Tage und ist kostenlos.
+      - Danach kann Ihr Unternehmen seine Daten lesen, aber nicht ändern. Das gilt, bis Ihr Unternehmen einen Tarif wählt.
+
+      ## Tarif wechseln
+      - Nach einem Wechsel in einen höheren Tarif gelten die neuen Rechte sofort.
+      - Das System lehnt einen Wechsel nach unten ab, wenn Ihr Unternehmen mehr aktive Mitglieder hat, als der neue Tarif erlaubt.
+
+      ## Zahlung
+      - In der Türkei laufen Kartenzahlungen über einen türkischen Zahlungsanbieter.
+      - Außerhalb der Türkei verkauft ein Zahlungspartner das Abo als Verkäufer im eigenen Namen. Dieser Partner stellt auch die Rechnung aus. Seinen Namen nennen die [Nutzungsbedingungen](page:terms).
+      - Das System bucht eine Zahlung nur, wenn Betrag, Währung und Tarif übereinstimmen. Jede Zahlung zählt genau einmal.
+
+      ## Verlängerung und Zahlungsverzug
+      - Das Abo verlängert sich mit dem Abrechnungszeitraum.
+      - Der Inhaber oder ein Administrator Ihres Teams kann die Verlängerung beenden. Das Abo endet dann nach dem letzten Tag der laufenden Rechnung.
+      - Kommt eine Zahlung zu spät, gilt eine Schonfrist. Jeder Tarif legt ihre Länge fest. Nach der Schonfrist schließen sich die Funktionen des bezahlten Tarifs.
+      - Schlägt eine Zahlung fehl, starten Sie selbst einen neuen Versuch. Automatische Zahlungserinnerungen gibt es nicht.
+
+      ## Rechnungen
+      - Ein Administrator Ihres Unternehmens lädt ausgestellte Rechnungen als CSV- oder XLSX-Datei herunter. Die Datei zeigt Unternehmen, Zeitraum, Rechnungsnummer, Datum, Positionen, Summen und Währung.
+      - Die Rechnungsnummer eines anderen Unternehmens lehnt das System ab.
+      - Für Käufe in der Türkei stellen wir unsere eigenen Rechnungen als e-Fatura oder e-Arşiv aus. Das sind die türkischen Formen der elektronischen Rechnung. {{PRODUCT_NAME}} stellt keine E-Rechnungen für Ihr Unternehmen aus.
+      - Für Käufe außerhalb der Türkei stellt der Zahlungspartner die Rechnung aus.
+
+      ## Was noch nicht angeschlossen ist
+      - Für den Start einer Zahlung gibt es im Code noch keine Schnittstelle.
+      - Käufe sind nur in offenen Märkten möglich. Heute ist das nur die Türkei. Die Zahlung außerhalb der Türkei ist noch nicht im Code.
+
+      ## Stand
+      Der Code für die übrigen Schritte ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu lesen Sie unter [Abo und Zahlung an einem Ort](feature:billing).
+  en-GB:
+    status: "published"
+    slug: "subscription-and-invoices"
+    title: "Subscription and invoices: plans, trial, renewal and download"
+    summary: "How plans, the trial, late payment, stopping renewal and invoice downloads work in {{PRODUCT_NAME}}, and which payment steps are still missing."
+    body: |
+      This guide describes how {{PRODUCT_NAME}} manages your company's subscription. Some payment steps are not connected yet. The last section names them.
+
+      ## Plans and trial
+      There are four plans: Trial, Starter, Growth and Enterprise. We show prices only in US dollars. Prices and limits are in the [platform plans](product:platform#preise).
+
+      - The trial lasts 14 days and is free.
+      - After that, your company can read its data but cannot change it. This lasts until your company chooses a plan.
+
+      ## Changing the plan
+      - After a move to a higher plan, the new rights apply at once.
+      - The system refuses a move to a lower plan if your company has more active members than the new plan allows.
+
+      ## Payment
+      - In Türkiye, card payments go through a Turkish payment provider.
+      - Outside Türkiye, a payment partner sells the subscription in its own name as the seller of record. This partner also issues the invoice. The [terms of use](page:terms) name the partner.
+      - The system books a payment only when amount, currency and plan match. Each payment counts exactly once.
+
+      ## Renewal and late payment
+      - The subscription renews with the billing period.
+      - The owner or an administrator of your team can stop the renewal. The subscription then ends after the last day of the current invoice.
+      - If a payment is late, a grace period applies. Each plan sets its length. After the grace period, the features of the paid plan close.
+      - If a payment fails, you start a new attempt yourself. There are no automatic payment reminders.
+
+      ## Invoices
+      - An administrator of your company downloads issued invoices as a CSV or XLSX file. The file shows company, period, invoice number, date, lines, totals and currency.
+      - The system refuses the invoice number of another company.
+      - For purchases in Türkiye, we issue our own invoices as e-Fatura or e-Arşiv. These are the Turkish forms of the electronic invoice. {{PRODUCT_NAME}} does not issue e-invoices for your company.
+      - For purchases outside Türkiye, the payment partner issues the invoice.
+
+      ## What is not connected yet
+      - The code has no interface yet for starting a payment.
+      - Purchases are possible only in open markets. Today this is only Türkiye. Payment outside Türkiye is not in the code yet.
+
+      ## Status
+      The code for the other steps is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [Subscription and payment in one place](feature:billing).
+  tr-TR:
+    status: "published"
+    slug: "abonelik-ve-fatura"
+    title: "Abonelik ve fatura: planlar, deneme, yenileme ve indirme"
+    summary: "Bu rehber {{PRODUCT_NAME}} planlarını, denemeyi, geciken ödemeyi, yenilemeyi durdurmayı ve fatura indirmeyi anlatır. Eksik adımları da söyler."
+    body: |
+      Bu rehber, {{PRODUCT_NAME}} ürününün şirketinizin aboneliğini nasıl yönettiğini anlatır. Ödemenin bazı adımları henüz bağlanmadı. Son bölüm bu adımları sayar.
+
+      ## Planlar ve deneme
+      Dört plan vardır: Trial, Starter, Growth ve Enterprise. Fiyatları yalnız ABD doları ile gösteriyoruz. Fiyatlar ve sınırlar [platformun planlarında](product:platform#preise) yazılıdır.
+
+      - Deneme 14 gün sürer ve ücretsizdir.
+      - Deneme bitince şirketiniz verisini okuyabilir. Şirketiniz bir plan seçene kadar veriyi değiştiremez.
+
+      ## Planı değiştirmek
+      - Daha yüksek bir plana geçince yeni haklar hemen başlar.
+      - Şirketinizin etkin üye sayısı yeni planın sınırını aşabilir. Bu durumda sistem daha düşük plana geçişi reddeder.
+
+      ## Ödeme
+      - Türkiye'de kartla ödemeler Türk bir ödeme şirketi üzerinden yapılır.
+      - Türkiye dışında aboneliği bir ödeme ortağı kendi adıyla satar. Faturayı da bu ortak keser. Ortağın adı [kullanım koşullarında](page:terms) yazılıdır.
+      - Sistem bir ödemeyi ancak tutar, para birimi ve plan uyarsa kaydeder. Her ödeme yalnız bir kez sayılır.
+
+      ## Yenileme ve geciken ödeme
+      - Abonelik her fatura döneminde yenilenir.
+      - Ekibinizin sahibi ya da bir yönetici yenilemeyi durdurabilir. O zaman abonelik geçerli faturanın son gününden sonra biter.
+      - Bir ödeme gecikirse bir ek süre başlar. Ek sürenin uzunluğunu plan belirler. Ek süre bitince ücretli planın özellikleri kapanır.
+      - Bir ödeme başarısız olursa yeni denemeyi siz başlatırsınız. Sistem kendiliğinden ödeme hatırlatması göndermez.
+
+      ## Faturalar
+      - Şirketinizin yöneticisi kesilen faturaları CSV ya da XLSX dosyası olarak indirir.
+      - Dosyada şirket, dönem, fatura numarası, tarih, satırlar, toplamlar ve para birimi yazar.
+      - Başka bir şirketin fatura numarasını sistem reddeder.
+      - Türkiye'deki satışlarda kendi faturalarımızı e-Fatura ya da e-Arşiv olarak keseriz. Bunlar elektronik faturanın Türkiye'deki biçimleridir.
+      - {{PRODUCT_NAME}} şirketiniz adına e-fatura kesmez.
+      - Türkiye dışındaki satışlarda faturayı ödeme ortağı keser.
+
+      ## Henüz bağlanmayan adımlar
+      - Ödemeyi başlatan bağlantı kodda henüz yoktur.
+      - Satın alma yalnız açık pazarlarda yapılabilir. Bugün tek açık pazar Türkiye'dir.
+      - Türkiye dışındaki ödeme henüz kodda yoktur.
+
+      ## Bugünkü durum
+      Diğer adımların kodu ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ayrıntılar [Abonelik ve ödeme tek yerde](feature:billing) sayfasındadır.

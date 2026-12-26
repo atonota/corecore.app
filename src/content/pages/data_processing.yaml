@@ -10,7 +10,7 @@ translations:
     summary: Die wichtigsten Regeln der Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, mit den Schutzmaßnahmen im Code und den Speicherfristen.
     body: |
       ### Gegenstand
-      Wir verarbeiten personenbezogene Daten im Auftrag unserer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen. Die Angaben zu unserem Unternehmen stehen im [Impressum](page:impressum).
+      Wir, die {{COMPANY_NAME}}, verarbeiten personenbezogene Daten im Auftrag unserer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen. Die Angaben zu unserem Unternehmen stehen im [Impressum](page:impressum).
 
       Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Heute verarbeiten wir deshalb noch keine Kundendaten. Die Regeln auf dieser Seite gelten ab dem ersten Kunden.
 
@@ -30,7 +30,7 @@ translations:
       - Vor jeder Installation entsteht eine Sicherung mit Prüfsummen. Die Verschlüsselung der Sicherungen ist im Code vorbereitet, aber noch nicht eingeschaltet.
 
       ### Speicherfristen
-      - **Anmeldeprotokolle:** 25 Monate.
+      - **Anmeldeprotokolle:** 2 Jahre.
       - **Sitzung in der Anwendung:** endet nach 1 Stunde ohne Aktivität und spätestens nach 24 Stunden.
       - **Protokoll der KI-Aktionen:** mindestens 365 Tage.
       - **Vorschläge der KI:** 30 Tage nach der Entscheidung oder nach dem Ablauf.
@@ -38,8 +38,36 @@ translations:
       - **Sicherungen archivierter Sites:** mindestens 6 Monate.
       - **Gelöschte Konten:** Das System anonymisiert die Angaben zur Person. Geschäftsdatensätze der Firma bleiben erhalten.
 
+      ### Rollen
+      - Ihre Firma ist für die Daten verantwortlich, die sie in {{PRODUCT_NAME}} speichert. Wir verarbeiten diese Daten als Auftragsverarbeiter.
+      - Für die Daten Ihres Kundenkontos sind wir selbst verantwortlich, zum Beispiel für Rechnungen und Supportanfragen.
+
       ### Unterauftragsverarbeiter
-      Heute verarbeitet kein Unterauftragsverarbeiter Kundendaten. Die Liste steht auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über jede geplante Änderung informieren wir Sie vorab. Sie können der Änderung widersprechen.
+      Heute verarbeitet kein Unterauftragsverarbeiter Kundendaten. Sobald das Produkt startet, arbeiten wir mit diesen Unternehmen:
+
+      - **Hetzner**, ein Hosting-Unternehmen mit Sitz in Deutschland: Server und Speicher in Deutschland.
+      - **Amazon Web Services (AWS):** Server. Die Region ist noch nicht festgelegt.
+
+      Für die Zahlung Ihres Abonnements arbeiten wir mit zwei weiteren Unternehmen. Sie erhalten die Daten Ihres Kaufs, nicht die Daten in Ihrer Umgebung:
+
+      - **iyzico** nimmt Zahlungen in der Türkei entgegen.
+      - **Paddle** ist bei Käufen außerhalb der Türkei der Verkäufer (Merchant of Record). Paddle nimmt die Zahlung entgegen und stellt die Rechnung aus.
+
+      Die Liste steht auch auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über jede geplante Änderung informieren wir Sie vorab. Sie können der Änderung widersprechen.
+
+      ### Anwendbare Gesetze
+      Dieser Vertrag richtet sich nach den Gesetzen der Länder, in denen wir verkaufen wollen. Wo ein Punkt noch offen ist, steht das hier:
+
+      - **Türkei (KVKK):** Ihre Firma ist Verantwortlicher (veri sorumlusu), wir sind Auftragsverarbeiter (veri işleyen). Die Server bei Hetzner stehen in Deutschland. Das ist eine Übermittlung ins Ausland. Den dafür nötigen Standardvertrag nach dem KVKK bereiten wir vor.
+      - **EU (DSGVO, Art. 28):** Dieser Vertrag regelt die Auftragsverarbeitung. Bei Hetzner liegen die Daten auf Servern in Deutschland. Unser Team arbeitet in der Türkei. Die Standardvertragsklauseln der EU für einen Zugriff aus der Türkei bereiten wir vor.
+      - **Vereinigtes Königreich (UK GDPR):** Es gelten dieselben Regeln wie in der EU. Den Zusatz für das Vereinigte Königreich bereiten wir vor.
+      - **Schweiz (revDSG):** Es gelten dieselben Rollen. Den Zusatz für die Schweiz bereiten wir vor.
+      - **USA (CCPA und CPRA):** Wir sind Dienstleister (service provider). Wir verwenden die Daten nur, um {{PRODUCT_NAME}} für Sie bereitzustellen. Den Zusatz für die USA bereiten wir vor.
+      - **Kanada (PIPEDA):** Wir verarbeiten die Daten nur in Ihrem Auftrag. Den Zusatz für Kanada bereiten wir vor.
+      - **Australien (Privacy Act 1988):** Wir verarbeiten die Daten nur in Ihrem Auftrag. Den Zusatz für Australien bereiten wir vor.
+
+      ### Datenpannen
+      Ein schriftlicher Ablauf für den Fall einer Datenpanne ist in Vorbereitung. Er wird festlegen, wie und wie schnell wir Sie informieren.
 
       ### Ende des Vertrags
       Nach Vertragsende archivieren wir Ihre Umgebung. Die Sicherungen einer archivierten Site bewahren wir mindestens 6 Monate auf.
@@ -49,7 +77,7 @@ translations:
     summary: The main rules of data processing for {{PRODUCT_NAME}} customers, with the safeguards built into the code and the retention periods.
     body: |
       ### Subject
-      We process personal data on behalf of our customers. We do so solely to provide {{PRODUCT_NAME}}. Our company details are in the [legal notice](page:impressum).
+      We, {{COMPANY_NAME}}, process personal data on behalf of our customers. We do so solely to provide {{PRODUCT_NAME}}. Our company details are in the [legal notice](page:impressum).
 
       The {{PRODUCT_NAME}} environments are not installed yet. So we do not process any customer data today. The rules on this page apply from the first customer.
 
@@ -69,7 +97,7 @@ translations:
       - Before every installation a backup with checksums is made. Backup encryption is prepared in the code but not switched on yet.
 
       ### Retention periods
-      - **Sign-in logs:** 25 months.
+      - **Sign-in logs:** 2 years.
       - **Session in the application:** ends after 1 hour without activity and after 24 hours at the latest.
       - **Log of AI actions:** at least 365 days.
       - **AI proposals:** 30 days after the decision or after they expire.
@@ -77,8 +105,36 @@ translations:
       - **Backups of archived sites:** at least 6 months.
       - **Deleted accounts:** the system anonymises the personal details. The company's business records are kept.
 
+      ### Roles
+      - Your company is responsible for the data it stores in {{PRODUCT_NAME}}. We process that data as a processor.
+      - We are responsible ourselves for the data of your customer account, for example invoices and support requests.
+
       ### Sub-processors
-      No sub-processor processes customer data today. The list is on the [sub-processors](page:subprocessors) page. We shall tell you in advance about every planned change. You can object to the change.
+      No sub-processor processes customer data today. Once the product starts, we shall work with these companies:
+
+      - **Hetzner**, a hosting company based in Germany: servers and storage in Germany.
+      - **Amazon Web Services (AWS):** servers. The region has not been decided yet.
+
+      For the payment of your subscription we work with two more companies. They receive the details of your purchase, not the data in your environment:
+
+      - **iyzico** takes payments in Türkiye.
+      - **Paddle** is the seller (merchant of record) for purchases outside Türkiye. Paddle takes the payment and issues the invoice.
+
+      The list is also on the [sub-processors](page:subprocessors) page. We shall tell you in advance about every planned change. You can object to the change.
+
+      ### Applicable laws
+      This agreement follows the laws of the countries where we intend to sell. Where a point is still open, this section says so:
+
+      - **Türkiye (KVKK):** your company is the controller (veri sorumlusu), we are the processor (veri işleyen). The Hetzner servers are in Germany. That is a transfer abroad. We are preparing the standard contract under the KVKK that it requires.
+      - **EU (GDPR, Article 28):** this agreement governs the processing on your behalf. At Hetzner the data is stored on servers in Germany. Our team works in Türkiye. We are preparing the EU standard contractual clauses for access from Türkiye.
+      - **United Kingdom (UK GDPR):** the same rules apply as in the EU. We are preparing the UK addendum.
+      - **Switzerland (nFADP):** the same roles apply. We are preparing the Swiss addendum.
+      - **United States (CCPA and CPRA):** we are a service provider. We use the data only to provide {{PRODUCT_NAME}} to you. We are preparing the US addendum.
+      - **Canada (PIPEDA):** we process the data only on your behalf. We are preparing the Canadian addendum.
+      - **Australia (Privacy Act 1988):** we process the data only on your behalf. We are preparing the Australian addendum.
+
+      ### Data breaches
+      A written procedure for a data breach is being prepared. It will set out how and how quickly we inform you.
 
       ### End of the agreement
       When the agreement ends, we archive your site. We keep the backups of an archived site for at least 6 months.
@@ -88,7 +144,7 @@ translations:
     summary: "Bu sayfa {{PRODUCT_NAME}} müşterileri için veri işleme kurallarını özetler. Sayfa koddaki güvenlik önlemlerini ve saklama sürelerini anlatır."
     body: |
       ### Konu
-      Biz müşterilerimiz adına kişisel veri işleriz. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak için yaparız. Şirketimizin bilgileri [künyede](page:impressum) yazar.
+      Biz {{COMPANY_NAME}} olarak müşterilerimiz adına kişisel veri işleriz. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak için yaparız. Şirketimizin bilgileri [künyede](page:impressum) yazar.
 
       {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden bugün hiçbir müşteri verisi işlemeyiz. Bu sayfadaki kurallar ilk müşteriyle başlar.
 
@@ -110,7 +166,7 @@ translations:
       ### Saklama süreleri
       Sistem verileri şu sürelerle saklar:
 
-      - Sistem giriş kayıtlarını 25 ay saklar.
+      - Sistem giriş kayıtlarını 2 yıl saklar.
       - Kişi uygulamada 1 saat işlem yapmazsa oturum kapanır. Oturum en geç 24 saat sonra kapanır.
       - Sistem yapay zekânın işlem kaydını en az 365 gün saklar.
       - Sistem yapay zekânın önerisini 30 gün saklar. Bu süre karardan ya da önerinin süresi bitince başlar.
@@ -118,8 +174,37 @@ translations:
       - Sistem arşivlenen sitelerin yedeklerini en az 6 ay saklar.
       - Bir hesap silinirse sistem kişiyi tanıtan bilgileri anonim yapar. Anonim bilgi kimseyi tanıtmaz. Şirketin iş kayıtları kalır. İş kaydı, şirketin işine ait kayıttır.
 
+      ### Roller
+      - Şirketiniz {{PRODUCT_NAME}} içinde sakladığı verinin veri sorumlusudur. Veri sorumlusu, verinin neden ve nasıl işleneceğine karar verir.
+      - Biz bu veriyi şirketiniz adına işleriz. Bu yüzden biz veri işleyeniz.
+      - Müşteri hesabınızın verisinden biz sorumluyuz. Faturalar ve destek talepleri bu veriye örnektir.
+
       ### Alt veri işleyenler
-      Bugün hiçbir alt veri işleyen müşteri verisi işlemez. Liste [Alt veri işleyenler](page:subprocessors) sayfasındadır. Biz her planlı değişikliği size önceden bildiririz. Siz bu değişikliğe itiraz edebilirsiniz.
+      Bugün hiçbir alt veri işleyen müşteri verisi işlemez. Ürün başlayınca biz şu şirketlerle çalışacağız:
+
+      - **Hetzner** sunucuları ve depolama alanını sağlar. Sunucular Almanya'dadır. Hetzner, merkezi Almanya'da olan bir barındırma şirketidir.
+      - **Amazon Web Services (AWS)** sunucu sağlar. AWS sunucularının bölgesi henüz belirlenmedi.
+
+      Aboneliğinizin ödemesi için iki şirketle daha çalışırız. Bu şirketler satış bilgilerinizi alır. Ortamınızdaki veriyi almazlar.
+
+      - **iyzico** Türkiye'deki ödemeleri alır.
+      - **Paddle** Türkiye dışındaki satışlarda satıcı olur. Bu rolün adı “merchant of record” şeklindedir. Paddle ödemeyi alır ve faturayı düzenler.
+
+      Liste [Alt veri işleyenler](page:subprocessors) sayfasında da yer alır. Biz her planlı değişikliği size önceden bildiririz. Siz bu değişikliğe itiraz edebilirsiniz.
+
+      ### Geçerli yasalar
+      Bu sözleşme satış yapmak istediğimiz ülkelerin yasalarına göre yazıldı. Bir konu henüz açıksa bu bölüm bunu söyler.
+
+      - **Türkiye (KVKK):** Şirketiniz veri sorumlusudur. Biz veri işleyeniz. Hetzner sunucuları Almanya'dadır. Bu yüzden veri yurt dışına aktarılır. Biz bu aktarım için KVKK'nın standart sözleşmesini hazırlıyoruz.
+      - **AB (GDPR madde 28):** Bu sözleşme sizin adınıza yaptığımız işlemeyi düzenler. Hetzner'deki veri Almanya'daki sunucularda durur. Ekibimiz Türkiye'de çalışır. Biz Türkiye'den erişim için AB'nin standart sözleşmesini hazırlıyoruz.
+      - **Birleşik Krallık (UK GDPR):** AB'deki kurallar burada da geçerlidir. Biz Birleşik Krallık ekini hazırlıyoruz.
+      - **İsviçre (nFADP):** Roller burada da aynıdır. Biz İsviçre ekini hazırlıyoruz.
+      - **ABD (CCPA ve CPRA):** Biz hizmet sağlayıcıyız. Bu rolün adı “service provider” şeklindedir. Biz veriyi yalnız size {{PRODUCT_NAME}} hizmetini sunmak için kullanırız. Biz ABD ekini hazırlıyoruz.
+      - **Kanada (PIPEDA):** Biz veriyi yalnız sizin adınıza işleriz. Biz Kanada ekini hazırlıyoruz.
+      - **Avustralya (Privacy Act 1988):** Biz veriyi yalnız sizin adınıza işleriz. Biz Avustralya ekini hazırlıyoruz.
+
+      ### Veri ihlali
+      Veri ihlali, verinin izinsiz kişilerin eline geçmesidir. Biz veri ihlali için yazılı bir süreç hazırlıyoruz. Süreç size nasıl ve ne kadar hızlı haber vereceğimizi belirleyecek.
 
       ### Sözleşmenin sona ermesi
       Sözleşme sona erince biz sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız.

@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import { PAGES, model, open, pageOverflow, setRootFontSize } from './helpers';
-import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL } from '../src/site.config.mjs';
+import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
 
 // Round 4 (owner's feedback, 1 December 2026): consent banner, combobox, listing grids,
 // sitemap, legal clean-up, investor story and the richer components.
@@ -383,15 +383,12 @@ test('home page uses the richer components', async ({ page }) => {
   expect(new Set(hidden)).toEqual(new Set(hidden.filter((h) => [messages['de-DE']['compare.yes'], messages['de-DE']['compare.no'], messages['de-DE']['compare.partial']].includes(h))));
 });
 
-test('trust centre: status board and certificate cards; company: timeline; customer stories: pull quote', async ({ page }) => {
+test('trust centre: status board and certificate cards; company and investors: timeline and pull quote', async ({ page }) => {
   await open(page, url('page:trust', 'en-GB'));
   expect(await page.locator('.statusboard .status-tile').count()).toBeGreaterThanOrEqual(4);
   expect(await page.locator('.certs .cert').count()).toBeGreaterThanOrEqual(3);
-  // The sample investor page is no longer built (owner's decision, 26 December 2026); the real company page
-  // and the customer stories page carry the same two components.
-  await open(page, url('page:company', 'en-GB'));
+  await open(page, url('page:investors', 'en-GB'));
   expect(await page.locator('.timeline .timeline-item').count()).toBeGreaterThanOrEqual(3);
-  await open(page, url('page:customers', 'en-GB'));
   await expect(page.locator('.pullquote')).toHaveCount(1);
 });
 
@@ -417,10 +414,18 @@ test('human sitemap: grouped, described, counted, multi-column on wide screens, 
 });
 
 // ---------- Legal ----------
-test('no register, tax or representative details anywhere; the privacy page links the cookie policy', async ({ request }) => {
+test('real company and tax data on the legal notice; no register or representative details the owner has not given; the privacy page links the cookie policy', async ({ request }) => {
+  // Owner's data of 26 December 2026: legal name, address, tax office and tax number. The trade register, MERSİS
+  // number and representatives are not given yet, so no page may show them or a placeholder for them.
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
-    expect(html, p.url).not.toMatch(/Registergericht|Amtsgericht|HRB \d|Umsatzsteuer-Identifikationsnummer|USt-IdNr|DE123456789|Vertreten durch|Represented by|Temsile yetkili|Ticaret sicili|Sicil ve vergi|Şirketi temsil eden|Commercial register|VAT identification/);
+    expect(html, p.url).not.toMatch(/Registergericht|Amtsgericht|HRB \d|Umsatzsteuer-Identifikationsnummer|USt-IdNr|DE123456789|Vertreten durch|Represented by|Temsile yetkili|Ticaret sicili|MERSİS|Şirketi temsil eden|Commercial register|VAT identification|Musterfirma|Musterstraße|info@example\.com|datenschutz@example\.com|\+49 30 1234567/);
+  }
+  expect(COMPANY.demo).toBe(false);
+  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+    const html = await (await request.get(url('page:impressum', locale))).text();
+    for (const value of [COMPANY.legal_company_name, COMPANY.tax_office, COMPANY.tax_number, '34490 Başakşehir']) expect(html, `${locale} ${value}`).toContain(value);
+    expect(html, locale).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
   }
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
     const html = await (await request.get(url('page:privacy', locale))).text();
@@ -443,27 +448,28 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
     expect(html).toContain(messages[locale]['legal.draft_title']);
-    // The policy itself is real. The controller and rights blocks carry the sample company, so the build leaves them out.
-    expect(html).not.toMatch(/<main[^>]*data-demo/);
-    expect(html).not.toContain('id="controller"');
-    expect(html).not.toContain('id="rights"');
+    // The controller is the real company (owner's data, 26 December 2026): no block of the policy is demo-marked.
+    expect(html).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
+    expect(html).toContain(COMPANY.legal_company_name);
+    expect(html).not.toMatch(/Musterfirma|datenschutz@example\.com/);
   }
 });
 
 // ---------- Investor story ----------
-test('the company page and the news name the holding and link to it; the sample investor page is not built', async ({ request }) => {
+test('investor relations tells the investor story with a link to the holding; news and company mention it', async ({ request }) => {
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
-    // The investor page is sample content (demo: true), so the build leaves it out (owner's decision, 26 December 2026).
-    expect(model.get('page:investors', locale), locale).toBeFalsy();
+    const html = await (await request.get(url('page:investors', locale))).text();
+    expect(html, locale).toContain(INVESTOR_NAME);
+    expect(html, locale).toContain(`href="${INVESTOR_URL}"`);
     const company = await (await request.get(url('page:company', locale))).text();
     expect(company, locale).toContain(INVESTOR_NAME);
-    expect(company, locale).toContain(`href="${INVESTOR_URL}"`);
+    expect(company, locale).toContain(`href="${SITE_BASE}${url('page:investors', locale)}"`);
     expect(model.get('news_item:news-investor', locale), locale).toBeTruthy();
   }
 });
 
 // ---------- Hyphenation fallback (Linux WebKit in CI has no German dictionary) ----------
-for (const path of ['de', 'de/unternehmen', 'de/trust-center', 'de/kontakt', 'de/rechtliches/cookies', 'de/sitemap', 'de/loesungen']) {
+for (const path of ['de', 'de/unternehmen', 'de/trust-center', 'de/kontakt', 'de/rechtliches/cookies', 'de/sitemap', 'de/unternehmen/investor-relations', 'de/loesungen']) {
   test(`without a hyphenation dictionary /${path} still fits 320 px at 200 % text`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, path);

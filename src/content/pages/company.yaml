@@ -103,11 +103,11 @@ translations:
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        heading: "{{INVESTOR_NAME}}, die Holding hinter beiden Produkten"
+        heading: "{{INVESTOR_NAME}}, das Unternehmen hinter beiden Produkten"
         intro: |
-          Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Der Quellcode beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
+          Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Es heißt rechtlich {{COMPANY_NAME}} und hat seinen Sitz in Başakşehir, Istanbul. Der Quellcode beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
 
-          Mehr über {{INVESTOR_NAME}} und über den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
+          Beträge, Beteiligungen und Prognosen veröffentlichen wir nicht, weil wir sie hier nicht belegen können. Mehr über {{INVESTOR_NAME}} und über den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
         links:
           - label: Zu Investor Relations
             to: page:investors
@@ -216,7 +216,7 @@ translations:
             text: Das erste Unternehmen arbeitet mit Modulen, erlaubten Feldern und freigegebenen Vorschlägen. 92 Aufgaben, 64 davon mit zusammengeführter Änderung.
           - title: Post-MVP
             text: Abonnement und Zahlung kommen hinzu, dazu Erweiterungen, Verknüpfungen und generierte Oberflächen. 62 Aufgaben, 35 davon mit zusammengeführter Änderung.
-          - title: Skalierung
+          - title: Scale
             text: Starke Nutzung durch ein Unternehmen darf andere nicht bremsen. 25 Aufgaben, 19 davon mit zusammengeführter Änderung.
           - title: Unternehmenseinsatz
             text: Die Organisation steuert den Supportzugang, kann ihre Daten mitnehmen und das Produkt verlassen. 29 Aufgaben, 23 davon mit zusammengeführter Änderung.
@@ -325,11 +325,11 @@ translations:
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        heading: "{{INVESTOR_NAME}}, the holding company behind both products"
+        heading: "{{INVESTOR_NAME}}, the company behind both products"
         intro: |
-          The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. The source code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
+          The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. Its legal name is {{COMPANY_NAME}}, and it is based in Başakşehir, Istanbul. The source code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
 
-          The [investor relations](page:investors) page tells you more about {{INVESTOR_NAME}} and about the state of the product.
+          We publish no amounts, shareholdings or forecasts, because we cannot prove them here. The [investor relations](page:investors) page tells you more about {{INVESTOR_NAME}} and about the state of the product.
         links:
           - label: Go to investor relations
             to: page:investors
@@ -547,11 +547,11 @@ translations:
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        heading: "{{INVESTOR_NAME}}: iki ürünün arkasındaki holding"
+        heading: "{{INVESTOR_NAME}} iki ürünün arkasındadır"
         intro: |
-          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Holding, başka şirketlere ortak olan şirkettir. İki ürünün kaynak kodu kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. İki ürünün kaynak kodu kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
 
-          {{INVESTOR_NAME}} ve ürünün bugünkü durumu hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
+          Para tutarı, ortaklık payı ve tahmin yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız. {{INVESTOR_NAME}} hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır. Ürünün bugünkü durumu da o sayfadadır.
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors
@@ -660,7 +660,7 @@ translations:
             text: İlk şirket modüllerle, izinli alanlarla ve onaylı önerilerle çalışır. Aşamada 92 görev var. 64 görev ana dala birleşti.
           - title: "Post-MVP: İlk sürümden sonra"
             text: Abonelik ve ödeme eklenir. Eklentiler, bağlantılar ve üretilen ekranlar da gelir. Aşamada 62 görev var. 35 görev ana dala birleşti.
-          - title: Artan kullanım
+          - title: "Scale: Artan kullanım"
             text: Bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalı. Aşamada 25 görev var. 19 görev ana dala birleşti.
           - title: Kurumsal kullanım
             text: Kurum, destek erişimini kendisi yönetir. Kurum verisini dışa alabilir ve üründen ayrılabilir. Aşamada 29 görev var. 23 görev ana dala birleşti.

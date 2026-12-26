@@ -45,6 +45,14 @@ export const PAGES = {
     parent: 'trust',
     paths: { 'de-DE': '/rechtliches/unterauftragsverarbeiter', 'en-GB': '/legal/sub-processors', 'tr-TR': '/yasal/alt-veri-isleyenler' },
   },
+  service_levels: {
+    parent: 'trust',
+    paths: { 'de-DE': '/trust-center/service-level', 'en-GB': '/trust-centre/service-levels', 'tr-TR': '/guven-merkezi/hizmet-duzeyi' },
+  },
+  security_questions: {
+    parent: 'trust',
+    paths: { 'de-DE': '/trust-center/sicherheitsfragen', 'en-GB': '/trust-centre/security-questions', 'tr-TR': '/guven-merkezi/guvenlik-sorulari' },
+  },
   impressum: { parent: 'home', paths: { 'de-DE': '/impressum', 'en-GB': '/legal/imprint', 'tr-TR': '/yasal/kunye' } },
   thank_you: { parent: 'contact', system: true, paths: { 'de-DE': '/danke', 'en-GB': '/thank-you', 'tr-TR': '/tesekkurler' } },
 };

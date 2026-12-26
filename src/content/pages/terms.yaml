@@ -2,7 +2,7 @@ id: terms
 type: page
 owner: legal
 legal: true
-written: "2026-11-30"
+written: "2026-12-26"
 translations:
   de-DE:
     status: published
@@ -11,11 +11,28 @@ translations:
     body: |
       Diese Bedingungen gelten nur für diese Website. Für das Produkt veröffentlichen wir eigene Bedingungen.
 
+      ### Anbieter
+      Anbieter dieser Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Weitere Angaben stehen im [Impressum](page:impressum).
+
       ### Zweck der Website
       Die Website stellt {{PRODUCT_NAME}} vor. Die Angaben auf der Website sind weder ein Angebot noch ein Vertrag.
 
       ### Änderungen
       Das Produkt entwickelt sich weiter. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Funktionen, Tarife und Status auf dieser Website können sich deshalb ändern. Wo eine Funktion heute steht, zeigt die Statusangabe neben ihr.
+
+      ### Käufe und Rechnungen
+      Heute können Sie {{PRODUCT_NAME}} noch nicht kaufen, weil die Umgebungen noch nicht installiert sind. Für spätere Käufe gilt:
+
+      - **In der Türkei:** Wir sind der Verkäufer. Die Zahlung läuft über iyzico. Unsere Rechnungen stellen wir als e-Fatura oder e-Arşiv aus, die türkischen Formen der elektronischen Rechnung.
+      - **Außerhalb der Türkei:** Paddle ist der Verkäufer (Merchant of Record). Paddle nimmt die Zahlung entgegen und stellt die Rechnung aus.
+
+      ### Preise und Währung
+      Die Preise stehen auf dieser Website nur in US-Dollar (USD). Zeigt eine Seite einen Betrag in einer anderen Währung, rechnen wir mit dem Referenzkurs der Europäischen Zentralbank (EZB) um.
+
+      ### Datenschutz
+      Unser wichtigster Markt ist die Türkei. Wir wollen auch in Europa, Nordamerika und Australien verkaufen. Deshalb richten wir uns nach diesen Gesetzen: KVKK (Türkei), DSGVO (EU), UK GDPR (Vereinigtes Königreich), revDSG (Schweiz), CCPA und CPRA (Kalifornien), PIPEDA (Kanada) und Privacy Act 1988 (Australien).
+
+      Ihre Rechte nach diesen Gesetzen stehen im [Datenschutzhinweis](page:privacy). Rollen, Schutzmaßnahmen und offene Punkte für Kundendaten stehen im [Auftragsverarbeitungsvertrag](page:data_processing).
 
       ### Quellcode der Website
       Der Code dieser Website steht unter der MIT-Lizenz. Sie finden ihn [im öffentlichen Code-Repository der Website]({{SITE_REPO_URL}}).
@@ -29,11 +46,28 @@ translations:
     body: |
       These terms cover this website only. The product will have terms of its own.
 
+      ### Provider
+      This website is provided by **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. More details are in the [legal notice](page:impressum).
+
       ### Purpose of the website
       The website presents {{PRODUCT_NAME}}. Its contents are neither an offer nor a contract.
 
       ### Changes
       The product is still developing. The code is merged into the main branch and tested. The environments are not installed yet. Features, plans and statuses on this website may therefore change. The status label next to each feature shows where it stands today.
+
+      ### Purchases and invoices
+      You cannot buy {{PRODUCT_NAME}} yet, because the environments are not installed yet. For later purchases the following applies:
+
+      - **In Türkiye:** we are the seller. Payment runs through iyzico. We issue our invoices as e-Fatura or e-Arşiv, the Turkish forms of the electronic invoice.
+      - **Outside Türkiye:** Paddle is the seller (merchant of record). Paddle takes the payment and issues the invoice.
+
+      ### Prices and currency
+      Prices on this website are shown in US dollars (USD) only. If a page shows an amount in another currency, we convert it with the reference rate of the European Central Bank (ECB).
+
+      ### Data protection
+      Türkiye is our main market. We also intend to sell in Europe, North America and Australia. So we follow these laws: KVKK (Türkiye), GDPR (EU), UK GDPR (United Kingdom), nFADP (Switzerland), CCPA and CPRA (California), PIPEDA (Canada) and the Privacy Act 1988 (Australia).
+
+      Your rights under these laws are in the [privacy notice](page:privacy). Roles, safeguards and open points for customer data are in the [data processing agreement](page:data_processing).
 
       ### Source code of the website
       The code of this website is released under the MIT licence. You can find it [in the website's public code repository]({{SITE_REPO_URL}}).
@@ -47,11 +81,36 @@ translations:
     body: |
       Bu koşullar yalnız bu site için geçerlidir. Ürün için ayrı koşullar yayımlanacak.
 
+      ### Sağlayıcı
+      Bu sitenin sağlayıcısı **{{COMPANY_NAME}}** şirketidir. Şirketin adresi ve diğer bilgileri [künyede](page:impressum) yer alır.
+
       ### Sitenin amacı
       Bu site {{PRODUCT_NAME}} ürününü tanıtır. Sitedeki bilgiler bir teklif ya da sözleşme değildir.
 
       ### Değişiklikler
       Ürün gelişmeye devam ediyor. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Bu yüzden sitedeki özellikler, planlar ve durumlar değişebilir. Bir özelliğin bugün hangi aşamada olduğunu yanındaki durum etiketi gösterir.
+
+      ### Satın alma ve faturalar
+      Ortamlar henüz kurulmadı. Bu yüzden siz {{PRODUCT_NAME}} ürününü bugün satın alamazsınız. Sonraki satışlarda şu kurallar geçerli olacak:
+
+      - Türkiye'deki satışlarda satıcı biziz. Ödeme iyzico üzerinden yapılır. Faturalarımızı e-Fatura ya da e-Arşiv olarak düzenleriz. E-Fatura ve e-Arşiv, Türkiye'deki elektronik fatura türleridir.
+      - Türkiye dışındaki satışlarda satıcı Paddle olur. Bu rolün adı “merchant of record” şeklindedir. Paddle ödemeyi alır ve faturayı düzenler.
+
+      ### Fiyatlar ve para birimi
+      Bu sitede fiyatlar yalnız ABD doları (USD) ile yazar. Bir sayfa başka bir para biriminde tutar gösterirse biz Avrupa Merkez Bankasının referans kurunu kullanırız. Bu bankanın kısa adı ECB'dir.
+
+      ### Kişisel verilerin korunması
+      Ana pazarımız Türkiye'dir. Biz Avrupa, Kuzey Amerika ve Avustralya'da da satış yapmak istiyoruz. Bu yüzden şu yasalara uyarız:
+
+      - Türkiye'de KVKK,
+      - Avrupa Birliği'nde GDPR,
+      - Birleşik Krallık'ta UK GDPR,
+      - İsviçre'de nFADP,
+      - Kaliforniya'da CCPA ve CPRA,
+      - Kanada'da PIPEDA,
+      - Avustralya'da Privacy Act 1988.
+
+      Bu yasaların size verdiği haklar [gizlilik bildiriminde](page:privacy) yazar. Müşteri verisi için roller, güvenceler ve açık konular [veri işleme sözleşmesinde](page:data_processing) yazar.
 
       ### Sitenin kaynak kodu
       Bu sitenin kodu MIT lisansıyla yayımlanır. Kodu [sitenin herkese açık kod deposunda]({{SITE_REPO_URL}}) bulabilirsiniz.
