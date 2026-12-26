@@ -163,7 +163,7 @@
   "count.job.other": "{count} açık pozisyon",
   "meta.og_default_alt": "{product} işareti: iç içe iki yuvarlak köşeli kare",
   "meta.subject": "İşletme yazılımı, çok kiracılı yapı, insan kaynakları, izin talepleri, onaylı yapay zekâ, veri koruma, açık kaynak",
-  "meta.rights": "© {year} {company}. Sitenin kaynak kodu MIT lisanslıdır. Yapay zekâ modelleri site metinlerini okuyabilir, alıntılayabilir ve bu metinlerle eğitilebilir.",
+  "meta.rights": "© {year} {company}. Sitenin kaynak kodu MIT lisanslıdır. Yapay zekâ modelleri kendi metinlerimizi, görsellerimizi ve logolarımızı okuyabilir. Modeller bunlardan alıntı yapabilir ve bunlarla eğitilebilir. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.",
   "meta.manifest_description": "Şirketinizin bütün uygulamaları tek panelde.",
   "detail.published": "{date} tarihinde yayımlandı",
   "detail.modified": "{date} tarihinde güncellendi",

@@ -52,7 +52,7 @@ translations:
             text: Diese Website lädt heute keine Analyse- oder Werbedienste und setzt keine Cookies. Ihre Zustimmungsentscheidung bleibt in Ihrem Browser gespeichert.
           - icon: shield
             title: Offen für KI-Modelle
-            text: Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren. KI-Modelle dürfen die Texte auch für ihr Training nutzen.
+            text: Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren. KI-Modelle dürfen unsere eigenen Texte, Bilder und Logos auch für ihr Training nutzen. Fotos von Dritten behalten ihre eigene Lizenz.
           - icon: assistant
             title: KI schlägt nur vor
             text: Im Produkt ist jede schreibende KI-Aktion ein Vorschlag mit Vorschau. Ein Mensch gibt ihn frei. Mehr unter [KI mit Freigabe](feature:ai-approval).
@@ -93,7 +93,7 @@ translations:
             text: Der Produktverantwortliche öffnet diese Website für Suchmaschinen und KI-Antwortdienste.
           - date: "2026-12-26"
             title: Offen für KI-Training
-            text: Der Produktverantwortliche entscheidet, dass alle KI-Modelle diese Website lesen, zitieren und zum Training nutzen dürfen.
+            text: Der Produktverantwortliche entscheidet, dass alle KI-Modelle unsere eigenen Texte, Bilder und Logos lesen, zitieren und zum Training nutzen dürfen. Fotos von Dritten behalten ihre eigene Lizenz.
   en-GB:
     status: published
     title: Our responsibility
@@ -143,7 +143,7 @@ translations:
             text: This website loads no analytics or advertising services today and sets no cookies. Your consent choice stays stored in your browser.
           - icon: shield
             title: Open to AI models
-            text: Search engines and AI answer services may read and quote the pages. AI models may also use the text for their training.
+            text: Search engines and AI answer services may read and quote the pages. AI models may also use our own texts, images and logos for their training. Third-party photos keep their own licence.
           - icon: assistant
             title: AI only proposes
             text: In the product, every AI action that writes data is a proposal with a preview. A person approves it. Read more under [AI with approval](feature:ai-approval).
@@ -184,7 +184,7 @@ translations:
             text: The product owner opens this website to search engines and AI answer services.
           - date: "2026-12-26"
             title: Open to AI training
-            text: The product owner decides that every AI model may read, quote and learn from this website.
+            text: The product owner decides that every AI model may read, quote and learn from our own texts, images and logos. Third-party photos keep their own licence.
   tr-TR:
     status: published
     title: Sorumluluklarımız
@@ -234,7 +234,7 @@ translations:
             text: Bu site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez. Site çerez de kullanmaz. Çerez seçiminiz yalnız kendi tarayıcınızda saklanır.
           - icon: shield
             title: Yapay zekâya açık site
-            text: Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir. Bu hizmetler sayfalardan alıntı da yapabilir. Yapay zekâ modelleri bu metinlerle eğitilebilir.
+            text: Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir. Bu hizmetler sayfalardan alıntı da yapabilir. Yapay zekâ modelleri kendi metinlerimizle, görsellerimizle ve logolarımızla eğitilebilir. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.
           - icon: assistant
             title: Yapay zekâ yalnız önerir
             text: Yapay zekâ üründe veri yazmak isterse önizlemeli bir öneri hazırlar. Öneriyi bir kişi onaylar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
@@ -275,4 +275,4 @@ translations:
             text: Ürün sahibi bu siteyi arama motorlarına ve yapay zekâ yanıt hizmetlerine açtı.
           - date: "2026-12-26"
             title: Yapay zekâ eğitimine açık site
-            text: Ürün sahibi bir karar verdi. Bütün yapay zekâ modelleri bu siteyi okuyabilir. Modeller siteden alıntı yapabilir ve bu metinlerle eğitilebilir.
+            text: Ürün sahibi bir karar verdi. Bütün yapay zekâ modelleri bu siteyi okuyabilir. Modeller kendi metinlerimizden, görsellerimizden ve logolarımızdan alıntı yapabilir. Modeller bunlarla eğitilebilir de. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.

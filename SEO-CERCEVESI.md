@@ -82,6 +82,8 @@ Bundan sonra her sayfa `noindex, nofollow` bilgisini taşır.
 
 Arama motorları siteyi okur. Yapay zekâ arama botları da siteyi okur. Model eğitimi yapan botlar da siteyi okur ve kullanır. Bu, sahibin 26 Aralık 2026 Cumartesi günkü kararıdır. Bu karar 1 Aralık 2026 Salı günkü eski kararın yerine geçer.
 
+İzin yalnız şirketin kendi içeriğini kapsar. Bu içerik site metinleri, kendi görsellerimiz, logolarımız ve koddur. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır. Örneğin Unsplash fotoğrafları böyledir. Bu sınır botların erişimini kısıtlamaz.
+
 Hiçbir bota engel konmaz. Şu dört kural bu yüzden geçerlidir:
 
 1. `robots.txt` dosyasına `Disallow` satırı yazmayın.

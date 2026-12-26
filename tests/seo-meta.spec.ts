@@ -307,15 +307,21 @@ test('machine files: security.txt, no TDM reservation, ai.txt allows training, h
   expect(ai).toMatch(/^User-Agent: \*\nAllow: \/$/m);
   expect(ai).not.toMatch(/^Disallow:/m);
   expect(ai).not.toMatch(/may not|must not|reservation/i);
+  // The permission covers only what the company owns; third-party photos keep their own licence.
+  expect(ai).toMatch(/third-party photos[^\n]*keep their own licen[cs]e/i);
   const llms = readFileSync('dist/llms.txt', 'utf8');
   expect(llms).not.toMatch(/may not be used to train|must not be used to train/i);
+  expect(llms).toMatch(/third-party photos[^\n]*keep their own licen[cs]e/i);
   const humans = readFileSync('dist/humans.txt', 'utf8');
   for (const part of ['/* TEAM */', '/* THANKS */', '/* SITE */', 'GORSEL-KAYNAKLARI.md', 'WCAG 2.2 AA']) expect(humans).toContain(part);
   for (const file of [...PAGES.map((p) => fileOf(p.url)), 'dist/index.html', 'dist/404.html']) {
     const page = readFileSync(file, 'utf8');
     expect(meta(page, 'name', 'tdm-reservation'), file).toEqual([]);
     for (const name of ['robots', 'googlebot']) for (const value of meta(page, 'name', name)) expect(value, `${file} ${name}`).not.toMatch(/noai|noimageai/i);
-    for (const value of meta(page, 'name', 'DC.rights')) expect(value, file).not.toMatch(/nicht zum Training|must not be used|eğitiminde kullanılamaz/i);
+    for (const value of meta(page, 'name', 'DC.rights')) {
+      expect(value, file).not.toMatch(/nicht zum Training|must not be used|eğitiminde kullanılamaz/i);
+      expect(value, file).toMatch(/Fotos von Dritten|Third-party photos|Başkalarına ait fotoğraflar/);
+    }
     // No page text forbids AI training any more (footer, principles, timeline).
     expect(page, file).not.toMatch(/No AI training|Kein KI-Training|yapay zekâ eğitimi yok|eğitiminde kullanılamaz|nicht zum Training|must not be used to train|stay shut out|bleiben ausgesperrt|sperrt diese Website aus|dışarıda kalır|içeri almaz|siteyi okuyamaz/i);
     if (!file.endsWith('dist/index.html')) expect(tags(page, 'link').some((l) => l.rel === 'author' && l.href === `${SITE_BASE}humans.txt`), file).toBe(true);
