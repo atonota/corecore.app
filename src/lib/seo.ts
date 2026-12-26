@@ -1,6 +1,7 @@
 // Machine-readable page data built from the same records as the visible page:
 // the social image (Open Graph, X), schema.org JSON-LD and Dublin Core.
-// No ratings, reviews or offers are emitted: the site publishes no customer reviews and no prices.
+// No ratings, reviews or offers are emitted: the site publishes no customer reviews, and plan prices stay page text
+// because nothing can be bought before the environments are installed.
 import { getImage } from 'astro:assets';
 import type { Route } from './site';
 import { getModel, absolute } from './site';

@@ -35,7 +35,7 @@ translations:
         items:
           - id: intent-sales
             title: Vertrieb
-            text: Wir klären mit Ihnen, welche Bereiche im Code fertig sind und welche Tarifgrenzen gelten. Preise veröffentlichen wir noch nicht.
+            text: Wir klären mit Ihnen, welche Bereiche im Code fertig sind und welche Tarifgrenzen gelten. Die Preise stehen bei den Tarifen der Plattform.
           - id: intent-demo
             title: Demo
             text: Die Umgebungen sind noch nicht installiert. Deshalb zeigen wir Ihnen, was gebaut ist, anhand von Code, Tests und Dokumentation.
@@ -86,7 +86,7 @@ translations:
         items:
           - id: intent-sales
             title: Sales
-            text: We go through which areas are finished in the code and which plan limits apply. We do not publish prices yet.
+            text: We go through which areas are finished in the code and which plan limits apply. The prices are listed with the platform plans.
           - id: intent-demo
             title: Demo
             text: The environments are not installed yet. So we show you what is built through the code, the tests and the documentation.
@@ -137,7 +137,7 @@ translations:
         items:
           - id: intent-sales
             title: Satış
-            text: Hangi bölümlerin kodda hazır olduğunu sizinle birlikte konuşuruz. Plan sınırlarını da anlatırız. Fiyatları henüz yayımlamıyoruz.
+            text: Hangi bölümlerin kodda hazır olduğunu sizinle birlikte konuşuruz. Plan sınırlarını da anlatırız. Fiyatlar platform planlarında yazar.
           - id: intent-demo
             title: Tanıtım
             text: Ortamlar henüz kurulmadı. Bu yüzden hazır olan işi size kod, testler ve belgelerle gösteririz.

@@ -93,7 +93,9 @@ test('detail pages link back to their listing; relations show on both sides', as
   }
 });
 
-test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in euros', async ({ page }) => {
+test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in US dollars', async ({ page }) => {
+  // The real plan prices are US dollars (the product stores no other currency). A euro amount is
+  // invented and must sit in a demo-marked block. A bare "$" that does not say which dollar never appears.
   for (const p of PAGES) {
     await page.goto(p.url);
     const report = await page.evaluate(() => {
@@ -110,7 +112,12 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
     });
     expect(report.bad, p.url).toEqual([]);
     for (const email of report.text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) || []) expect(email, p.url).toMatch(/@example\.(com|org|net)$/);
-    expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bUSD\b|\bTRY\b/);
+    // Euro amounts appear only in invented, demo-marked blocks (investor figures); every other currency never.
+    expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bTRY\b/);
+    // Only the two published plan prices appear as amounts: 400 and 750 US dollars a month.
+    for (const m of report.text.matchAll(/(\d[\d.,]*)\s?(?:USD|US-Dollar|US dollars|ABD doları)|USD\s?(\d[\d.,]*)/g)) {
+      expect(['400', '750'], `${p.url}: ${m[0]}`).toContain((m[1] || m[2]).replace(/[.,]/g, ''));
+    }
   }
 });
 
@@ -132,7 +139,8 @@ test('collections are filled like a complete template', () => {
   expect(count('customer_story')).toBeGreaterThanOrEqual(3);
   expect(count('resource')).toBeGreaterThanOrEqual(6);
   expect(count('news_item')).toBeGreaterThanOrEqual(4);
-  expect(count('job')).toBeGreaterThanOrEqual(4);
+  // Jobs may be empty: no approved open position exists (owner's decision, 26 December 2026).
+  // The careers page then says so in words (see batch2.spec.ts).
   // Every registry page is built in the default locale.
   for (const key of PAGES.filter((p) => p.type === 'page' && p.locale === 'en-GB').map((p) => p.key)) {
     expect(model.get(key, 'de-DE'), key).toBeTruthy();

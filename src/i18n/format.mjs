@@ -13,9 +13,13 @@ export function formatNumber(locale, value) {
   return new Intl.NumberFormat(locale).format(value);
 }
 
-/** Prices are always in euros; the language never changes the currency. */
+/**
+ * Plan prices are always in US dollars, the currency the product stores its plans in.
+ * The language never changes the currency. The ISO code ("400 USD", "USD 400") is shown
+ * instead of "$", because "$" alone does not say which dollar.
+ */
 export function formatPrice(locale, value) {
-  return new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(value);
+  return new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD', currencyDisplay: 'code', maximumFractionDigits: 0 }).format(value);
 }
 
 /** Pseudo-localisation: accented letters and about 40 percent more length, placeholders kept. */

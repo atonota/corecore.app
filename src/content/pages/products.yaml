@@ -89,7 +89,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Tarife
-        intro: "Die Tarife und ihre Grenzen sind im Code hinterlegt. Preise veröffentlichen wir noch nicht. Buchen können Sie erst, wenn die Umgebungen installiert sind. Käufe sind zuerst nur in der Türkei möglich. Mehr dazu unter [Abo und Zahlung](feature:billing)."
+        intro: "Die Tarife und ihre Grenzen sind im Code hinterlegt. Die Preise gelten pro Monat und stehen in US-Dollar (USD). Buchen können Sie erst, wenn die Umgebungen installiert sind. Käufe sind zuerst nur in der Türkei möglich. Mehr dazu unter [Abo und Zahlung](feature:billing)."
         items:
           - title: Trial
             value: 14 Tage, kostenlos
@@ -103,18 +103,20 @@ translations:
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Starter
-            value: Preis auf Anfrage
+            price: 400
+            value: pro Monat, in US-Dollar
             text: Für Firmen, die mit einer Anwendung beginnen.
             features:
               - 5 GB Dateispeicher
               - 5 GB Datenbank
               - 500 E-Mails pro Tag
             link:
-              label: Preis anfragen
+              label: Nach diesem Tarif fragen
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Growth
-            value: Preis auf Anfrage
+            price: 750
+            value: pro Monat, in US-Dollar
             featured: true
             text: Für Firmen mit mehr Daten und mehr Nachrichten.
             features:
@@ -122,11 +124,11 @@ translations:
               - 10 GB Datenbank
               - 2.000 E-Mails pro Tag
             link:
-              label: Preis anfragen
+              label: Nach diesem Tarif fragen
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Enterprise
-            value: Preis auf Anfrage
+            value: Preis nach Angebot
             text: Für Organisationen mit eigenen Anforderungen.
             features:
               - 20 GB Dateispeicher
@@ -248,7 +250,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Plans
-        intro: "The plans and their limits are set in the code. We do not publish prices yet. You can book only once the environments are installed. Purchases are first possible in Türkiye only. Read more under [subscription and payment](feature:billing)."
+        intro: "The plans and their limits are set in the code. Prices are per month, in US dollars (USD). You can book only once the environments are installed. Purchases are first possible in Türkiye only. Read more under [subscription and payment](feature:billing)."
         items:
           - title: Trial
             value: 14 days, free
@@ -262,18 +264,20 @@ translations:
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Starter
-            value: Price on request
+            price: 400
+            value: per month, in US dollars
             text: For companies that begin with one application.
             features:
               - 5 GB file storage
               - 5 GB database
               - 500 emails per day
             link:
-              label: Ask for a price
+              label: Ask about this plan
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Growth
-            value: Price on request
+            price: 750
+            value: per month, in US dollars
             featured: true
             text: For companies with more data and more messages.
             features:
@@ -281,11 +285,11 @@ translations:
               - 10 GB database
               - 2,000 emails per day
             link:
-              label: Ask for a price
+              label: Ask about this plan
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Enterprise
-            value: Price on request
+            value: Price set in the offer
             text: For organisations with their own requirements.
             features:
               - 20 GB file storage
@@ -407,7 +411,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Planlar
-        intro: "Planlar ve sınırları kodda tanımlıdır. Fiyatları henüz yayımlamıyoruz. Ortamlar kurulunca plan satın alabilirsiniz. Satın alma ilk aşamada yalnız Türkiye'de açıktır. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır."
+        intro: "Planlar ve sınırları kodda tanımlıdır. Fiyatlar aylıktır. Fiyatlar ABD doları (USD) ile yazılır. Ortamlar kurulunca plan satın alabilirsiniz. Satın alma ilk aşamada yalnız Türkiye'de açıktır. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır."
         items:
           - title: Deneme
             value: 14 gün, ücretsiz
@@ -421,18 +425,20 @@ translations:
               to: page:contact
               query: { intent: demo, product_id: platform }
           - title: Başlangıç
-            value: Fiyat için bize yazın
+            price: 400
+            value: Aylık ücret, ABD doları
             text: Bu plan tek uygulamayla başlayan şirketler içindir.
             features:
               - 5 GB dosya alanı
               - 5 GB veritabanı
               - Günde 500 e-posta
             link:
-              label: Fiyat sor
+              label: Bu planı sorun
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Büyüme
-            value: Fiyat için bize yazın
+            price: 750
+            value: Aylık ücret, ABD doları
             featured: true
             text: Bu plan verisi ve mesajı daha çok olan şirketler içindir.
             features:
@@ -440,11 +446,11 @@ translations:
               - 10 GB veritabanı
               - Günde 2.000 e-posta
             link:
-              label: Fiyat sor
+              label: Bu planı sorun
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Kurumsal
-            value: Fiyat için bize yazın
+            value: Fiyat teklifte yazar
             text: Bu plan kendi kuralları olan kurumlar içindir.
             features:
               - 20 GB dosya alanı

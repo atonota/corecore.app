@@ -19,16 +19,16 @@ translations:
       - Sie testen 14 Tage lang. Danach können Sie Ihre Daten weiter lesen, aber nicht mehr ändern.
       - Eine Zahlung wird Ihrem Abonnement genau einmal angerechnet.
       - Ihre Rechnungen laden Sie selbst herunter.
-      - Auf dieser Website stehen keine Preise. Fragen zu den Plänen stellen Sie uns über [Kontakt](page:contact).
+      - Die Preise gelten pro Monat und stehen in US-Dollar. Fragen zu den Plänen stellen Sie uns über [Kontakt](page:contact).
 
       ## Pläne und Testphase
 
       Es gibt vier Pläne: Trial, Starter, Growth und Enterprise.
 
-      - Der Plan Trial gilt 14 Tage. Er hat 1 GB Dateispeicher und 1 GB Datenbank.
-      - Der Plan Starter hat je 5 GB Dateispeicher und Datenbank. Er erlaubt 500 E-Mails pro Tag.
-      - Der Plan Growth hat je 10 GB Dateispeicher und Datenbank. Er erlaubt 2000 E-Mails pro Tag.
-      - Der Plan Enterprise hat je 20 GB Dateispeicher und Datenbank. Die Zahl der E-Mails steht im Angebot.
+      - Der Plan Trial gilt 14 Tage und ist kostenlos. Er hat 1 GB Dateispeicher und 1 GB Datenbank.
+      - Der Plan Starter kostet 400 US-Dollar pro Monat. Er hat je 5 GB Dateispeicher und Datenbank. Er erlaubt 500 E-Mails pro Tag.
+      - Der Plan Growth kostet 750 US-Dollar pro Monat. Er hat je 10 GB Dateispeicher und Datenbank. Er erlaubt 2000 E-Mails pro Tag.
+      - Der Plan Enterprise hat je 20 GB Dateispeicher und Datenbank. Den Preis und die Zahl der E-Mails nennt das Angebot.
 
       Der Plan entscheidet, welche Funktionen Ihre Firma nutzt. Nach einem Upgrade gelten die neuen Rechte sofort. Ein Downgrade lehnt das System ab, wenn Ihre Firma mehr aktive Mitglieder hat, als der neue Plan erlaubt.
 
@@ -78,16 +78,16 @@ translations:
       - You test for 14 days. After that you can still read your data, but not change it.
       - A payment counts towards your subscription exactly once.
       - You download your invoices yourself.
-      - This website shows no prices. Ask us about the plans through [Contact](page:contact).
+      - Prices are per month, in US dollars. Ask us about the plans through [Contact](page:contact).
 
       ## Plans and trial
 
       There are four plans: Trial, Starter, Growth and Enterprise.
 
-      - The Trial plan lasts 14 days. It has 1 GB of file storage and a 1 GB database.
-      - The Starter plan has 5 GB each of file storage and database. It allows 500 emails per day.
-      - The Growth plan has 10 GB each of file storage and database. It allows 2000 emails per day.
-      - The Enterprise plan has 20 GB each of file storage and database. The number of emails is set in the offer.
+      - The Trial plan lasts 14 days and is free. It has 1 GB of file storage and a 1 GB database.
+      - The Starter plan costs 400 US dollars per month. It has 5 GB each of file storage and database. It allows 500 emails per day.
+      - The Growth plan costs 750 US dollars per month. It has 10 GB each of file storage and database. It allows 2000 emails per day.
+      - The Enterprise plan has 20 GB each of file storage and database. The offer sets the price and the number of emails.
 
       The plan decides which features your company can use. After an upgrade the new rights apply at once. The system refuses a downgrade when your company has more active members than the new plan allows.
 
@@ -137,16 +137,16 @@ translations:
       - Siz ürünü 14 gün denersiniz. Sonra verinizi okuyabilirsiniz ama değiştiremezsiniz.
       - Sistem bir ödemeyi aboneliğinize yalnız bir kez işler.
       - Siz faturalarınızı kendiniz indirirsiniz.
-      - Bu sitede fiyat yazmaz. Planlar hakkındaki sorularınızı [iletişim](page:contact) sayfasından sorabilirsiniz.
+      - Fiyatlar aylıktır. Fiyatlar ABD doları ile yazılır. Planlar hakkındaki sorularınızı [iletişim](page:contact) sayfasından sorabilirsiniz.
 
       ## Planlar ve deneme süresi
 
       Dört plan vardır. Planların adları Deneme, Başlangıç, Büyüme ve Kurumsal şeklindedir.
 
-      - Deneme planı 14 gün sürer. Bu planda 1 GB dosya alanı ve 1 GB veritabanı vardır.
-      - Başlangıç planında 5 GB dosya alanı ve 5 GB veritabanı vardır. Bu planda günde 500 e-posta hakkı vardır.
-      - Büyüme planında 10 GB dosya alanı ve 10 GB veritabanı vardır. Bu planda günde 2000 e-posta hakkı vardır.
-      - Kurumsal planda 20 GB dosya alanı ve 20 GB veritabanı vardır. E-posta sayısı teklifte yazar.
+      - Deneme planı 14 gün sürer ve ücretsizdir. Bu planda 1 GB dosya alanı ve 1 GB veritabanı vardır.
+      - Başlangıç planı ayda 400 ABD doları tutar. Bu planda 5 GB dosya alanı ve 5 GB veritabanı vardır. Bu planda günde 500 e-posta hakkı vardır.
+      - Büyüme planı ayda 750 ABD doları tutar. Bu planda 10 GB dosya alanı ve 10 GB veritabanı vardır. Bu planda günde 2000 e-posta hakkı vardır.
+      - Kurumsal planda 20 GB dosya alanı ve 20 GB veritabanı vardır. Fiyat ve e-posta sayısı teklifte yazar.
 
       Plan, şirketinizin hangi özellikleri kullanacağını belirler. Siz planı yükseltirseniz yeni haklar hemen başlar. Etkin üye sayısı yeni planın sınırını aşarsa sistem plan düşürmeyi reddeder.
 

@@ -145,7 +145,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Tarife
-        intro: "Die Tarife und ihre Grenzen sind im Code hinterlegt. Preise veröffentlichen wir noch nicht. Buchen können Sie erst, wenn die Umgebungen installiert sind. Mehr dazu unter [Abo und Zahlung](feature:billing)."
+        intro: "Die Tarife und ihre Grenzen sind im Code hinterlegt. Die Preise gelten pro Monat und stehen in US-Dollar (USD). Buchen können Sie erst, wenn die Umgebungen installiert sind. Mehr dazu unter [Abo und Zahlung](feature:billing)."
         items:
           - title: Trial
             value: 14 Tage, kostenlos
@@ -154,18 +154,20 @@ translations:
               - Kein E-Mail-Versand
               - Nach 14 Tagen nur noch Lesen
           - title: Starter
-            value: Preis auf Anfrage
+            price: 400
+            value: pro Monat, in US-Dollar
             text: |
               - 5 GB Dateispeicher und 5 GB Datenbank
               - 500 E-Mails pro Tag
           - title: Growth
-            value: Preis auf Anfrage
+            price: 750
+            value: pro Monat, in US-Dollar
             featured: true
             text: |
               - 10 GB Dateispeicher und 10 GB Datenbank
               - 2.000 E-Mails pro Tag
           - title: Enterprise
-            value: Preis auf Anfrage
+            value: Preis nach Angebot
             text: |
               - 20 GB Dateispeicher und 20 GB Datenbank
               - E-Mail-Menge laut Angebot
@@ -337,7 +339,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Plans
-        intro: "The plans and their limits are set in the code. We do not publish prices yet. You can book only once the environments are installed. Read more under [subscription and payment](feature:billing)."
+        intro: "The plans and their limits are set in the code. Prices are per month, in US dollars (USD). You can book only once the environments are installed. Read more under [subscription and payment](feature:billing)."
         items:
           - title: Trial
             value: 14 days, free
@@ -346,18 +348,20 @@ translations:
               - No email sending
               - Read-only after 14 days
           - title: Starter
-            value: Price on request
+            price: 400
+            value: per month, in US dollars
             text: |
               - 5 GB file storage and 5 GB database
               - 500 emails per day
           - title: Growth
-            value: Price on request
+            price: 750
+            value: per month, in US dollars
             featured: true
             text: |
               - 10 GB file storage and 10 GB database
               - 2,000 emails per day
           - title: Enterprise
-            value: Price on request
+            value: Price set in the offer
             text: |
               - 20 GB file storage and 20 GB database
               - Email volume set in the offer
@@ -529,7 +533,7 @@ translations:
       - id: preise
         layout: pricing
         heading: Planlar
-        intro: "Planlar ve sınırları kodda tanımlıdır. Fiyatları henüz yayımlamıyoruz. Ortamlar kurulunca plan satın alabilirsiniz. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır."
+        intro: "Planlar ve sınırları kodda tanımlıdır. Fiyatlar aylıktır. Fiyatlar ABD doları (USD) ile yazılır. Ortamlar kurulunca plan satın alabilirsiniz. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır."
         items:
           - title: Deneme
             value: 14 gün, ücretsiz
@@ -538,18 +542,20 @@ translations:
               - E-posta gönderimi yok
               - 14 gün sonra yalnız okuma
           - title: Başlangıç
-            value: Fiyat için bize yazın
+            price: 400
+            value: Aylık ücret, ABD doları
             text: |
               - 5 GB dosya alanı ve 5 GB veritabanı
               - Günde 500 e-posta
           - title: Büyüme
-            value: Fiyat için bize yazın
+            price: 750
+            value: Aylık ücret, ABD doları
             featured: true
             text: |
               - 10 GB dosya alanı ve 10 GB veritabanı
               - Günde 2.000 e-posta
           - title: Kurumsal
-            value: Fiyat için bize yazın
+            value: Fiyat teklifte yazar
             text: |
               - 20 GB dosya alanı ve 20 GB veritabanı
               - E-posta sayısı teklifte yazar

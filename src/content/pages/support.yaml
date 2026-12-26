@@ -114,7 +114,7 @@ translations:
               Die KI arbeitet mit Ihren Berechtigungen, nie mit mehr, und jede Aktion steht im Protokoll. Mehr dazu lesen Sie unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval) und im [Leitfaden zur Freigabe](resource:ai-approval).
           - title: Was kosten die Tarife?
             text: |
-              Preise veröffentlichen wir noch nicht. Die Tarife heißen Starter, Growth und Enterprise, dazu kommt die Testphase Trial. Die Grenzen der Tarife stehen bei den [Tarifen der Plattform](product:platform#preise).
+              Starter kostet 400 US-Dollar pro Monat. Growth kostet 750 US-Dollar pro Monat. Den Preis für Enterprise nennen wir im Angebot. Die Testphase Trial dauert 14 Tage und ist kostenlos. Buchen können Sie erst, wenn die Umgebungen installiert sind. Die Grenzen der Tarife stehen bei den [Tarifen der Plattform](product:platform#preise).
           - title: Gibt es eine Testphase?
             text: |
               Ja. Die Testphase dauert 14 Tage. Danach können Sie die Anwendung nur noch lesen, bis Sie einen Tarif wählen.
@@ -248,7 +248,7 @@ translations:
               The AI works with your permissions, never more, and every action is logged. Read more under [AI proposes, people decide](feature:ai-approval) and in the [approval guide](resource:ai-approval).
           - title: How much do the plans cost?
             text: |
-              We do not publish prices yet. The plans are called Starter, Growth and Enterprise, plus the Trial. The plan limits are listed under the [platform plans](product:platform#preise).
+              Starter costs 400 US dollars per month. Growth costs 750 US dollars per month. We give the Enterprise price in the offer. The Trial lasts 14 days and is free. You can book only once the environments are installed. The plan limits are listed under the [platform plans](product:platform#preise).
           - title: Is there a trial?
             text: |
               Yes. The trial lasts 14 days. After that, you can only read the application until you choose a plan.
@@ -382,7 +382,7 @@ translations:
               Yapay zekâ sizin yetkilerinizin dışına çıkmaz. Sistem her işlemi kayda geçirir. Ayrıntılar [Yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasındadır. [Onay rehberi](resource:ai-approval) onayı adım adım anlatır.
           - title: Planların fiyatı ne kadar?
             text: |
-              Fiyatları henüz yayımlamıyoruz. Planların adları Starter, Growth ve Enterprise. Bunlara Trial adlı deneme dönemi eklenir. Planların sınırları [platform planlarında](product:platform#preise) yer alır.
+              Başlangıç planı ayda 400 ABD doları tutar. Büyüme planı ayda 750 ABD doları tutar. Kurumsal planın fiyatını teklifte yazarız. Deneme planı 14 gün sürer ve ücretsizdir. Ortamlar kurulunca plan satın alabilirsiniz. Planların sınırları [platform planlarında](product:platform#preise) yazar.
           - title: Deneme süresi var mı?
             text: |
               Evet. Deneme süresi 14 gündür. Deneme bitince bir plan seçene kadar uygulamayı yalnız okuyabilirsiniz.

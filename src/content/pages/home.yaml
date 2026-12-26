@@ -186,7 +186,7 @@ translations:
       - id: plaene
         layout: pricing
         heading: Tarife
-        intro: Der Code ist offen. Für den Betrieb von {{PRODUCT_NAME}} als Dienst sind vier Tarife eingerichtet. Die Preise veröffentlichen wir, sobald die Umgebungen laufen. Fragen Sie uns schon heute nach einem Tarif.
+        intro: Der Code ist offen. Für den Betrieb von {{PRODUCT_NAME}} als Dienst sind vier Tarife eingerichtet. Die Preise gelten pro Monat und stehen in US-Dollar (USD). Buchen können Sie erst, wenn die Umgebungen installiert sind. Fragen Sie uns schon heute nach einem Tarif.
         items:
           - title: Trial
             value: 14 Tage kostenlos
@@ -199,7 +199,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Starter
-            value: Preis auf Anfrage
+            price: 400
+            value: pro Monat, in US-Dollar
             text: Für kleine Teams mit einer ersten Anwendung.
             features:
               - 5 GB Dateispeicher
@@ -210,7 +211,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Growth
-            value: Preis auf Anfrage
+            price: 750
+            value: pro Monat, in US-Dollar
             featured: true
             text: Für Teams mit mehr Daten und mehr Nutzung.
             features:
@@ -222,7 +224,7 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Enterprise
-            value: Preis auf Anfrage
+            value: Preis nach Angebot
             text: Für Organisationen mit eigenen Regeln und eigenen Anwendungen.
             features:
               - 20 GB Dateispeicher
@@ -274,7 +276,7 @@ translations:
           - title: Was tut die KI ohne meine Freigabe?
             text: Sie schreibt nichts. Die KI liest nur, was Sie selbst lesen dürfen. Jede Änderung ist ein Vorschlag mit Vorschau. Bei der Freigabe prüft der Server die Vorschau erneut. Geheime Felder wie Passwörter erreichen das Modell nie. [Mehr zu KI mit Freigabe](feature:ai-approval)
           - title: Was kostet {{PRODUCT_NAME}}?
-            text: Die Preise veröffentlichen wir, sobald die Umgebungen laufen. Es gibt vier Tarife, Trial, Starter, Growth und Enterprise. Die Testphase dauert 14 Tage. [Fragen Sie uns nach einem Tarif](page:contact).
+            text: Starter kostet 400 US-Dollar pro Monat. Growth kostet 750 US-Dollar pro Monat. Den Preis für Enterprise nennen wir im Angebot. Die Testphase Trial dauert 14 Tage und ist kostenlos. Buchen können Sie erst, wenn die Umgebungen installiert sind. [Fragen Sie uns nach einem Tarif](page:contact).
       - id: ressourcen
         layout: resources
         heading: Leitfäden
@@ -472,7 +474,7 @@ translations:
       - id: plaene
         layout: pricing
         heading: Plans
-        intro: The code is open. Four plans are set up for running {{PRODUCT_NAME}} as a service. We will publish the prices once the environments run. You can ask us about a plan today.
+        intro: The code is open. Four plans are set up for running {{PRODUCT_NAME}} as a service. Prices are per month, in US dollars (USD). You can book only once the environments are installed. You can ask us about a plan today.
         items:
           - title: Trial
             value: 14 days free
@@ -485,7 +487,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Starter
-            value: Price on request
+            price: 400
+            value: per month, in US dollars
             text: For small teams with a first application.
             features:
               - 5 GB file storage
@@ -496,7 +499,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Growth
-            value: Price on request
+            price: 750
+            value: per month, in US dollars
             featured: true
             text: For teams with more data and more use.
             features:
@@ -508,7 +512,7 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Enterprise
-            value: Price on request
+            value: Price set in the offer
             text: For organisations with their own rules and their own applications.
             features:
               - 20 GB file storage
@@ -560,7 +564,7 @@ translations:
           - title: What does the AI do without my approval?
             text: It writes nothing. The AI reads only what you may read yourself. Every change is a proposal with a preview. At approval the server checks the preview again. Secret fields such as passwords never reach the model. [More on AI with approval](feature:ai-approval)
           - title: What does {{PRODUCT_NAME}} cost?
-            text: We will publish the prices once the environments run. There are four plans, Trial, Starter, Growth and Enterprise. The trial lasts 14 days. [Ask us about a plan](page:contact).
+            text: Starter costs 400 US dollars per month. Growth costs 750 US dollars per month. We give the Enterprise price in the offer. The Trial lasts 14 days and is free. You can book only once the environments are installed. [Ask us about a plan](page:contact).
       - id: ressourcen
         layout: resources
         heading: Guides
@@ -758,7 +762,7 @@ translations:
       - id: plaene
         layout: pricing
         heading: Planlar
-        intro: Ürünün kodu herkese açıktır. Ürünü hizmet olarak kullanmak için dört plan hazırlandı. Ortamlar çalışınca fiyatları yayımlayacağız. Bir plan hakkında bize bugün de sorabilirsiniz.
+        intro: Ürünün kodu herkese açıktır. Ürünü hizmet olarak kullanmak için dört plan hazırlandı. Fiyatlar aylıktır. Fiyatlar ABD doları (USD) ile yazılır. Ortamlar kurulunca plan satın alabilirsiniz. Bir plan hakkında bize bugün de sorabilirsiniz.
         items:
           - title: Deneme
             value: 14 gün ücretsiz
@@ -771,7 +775,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Başlangıç
-            value: Fiyatı bize sorun
+            price: 400
+            value: Aylık ücret, ABD doları
             text: İlk uygulamasıyla başlayan küçük ekipler için.
             features:
               - 5 GB dosya alanı
@@ -782,7 +787,8 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Büyüme
-            value: Fiyatı bize sorun
+            price: 750
+            value: Aylık ücret, ABD doları
             featured: true
             text: Verisi ve kullanımı artan ekipler için.
             features:
@@ -794,7 +800,7 @@ translations:
               to: page:contact
               query: { intent: sales, product_id: platform }
           - title: Kurumsal
-            value: Fiyatı bize sorun
+            value: Fiyat teklifte yazar
             text: Kendi kuralları ve kendi uygulamaları olan kurumlar için.
             features:
               - 20 GB dosya alanı
@@ -846,7 +852,7 @@ translations:
           - title: Yapay zekâ benim onayım olmadan ne yapar?
             text: Yapay zekâ onayınız olmadan hiçbir veri yazmaz. Yapay zekâ yalnız sizin okuyabildiğiniz kayıtları okur. Her değişiklik önizlemesi olan bir öneridir. Sunucu, onay anında önizlemeyi yeniden denetler. Model, yapay zekânın yanıt üreten parçasıdır. Parola gibi gizli alanlar modele hiç gitmez. [Onaylı yapay zekâ hakkında bilgi](feature:ai-approval)
           - title: "{{PRODUCT_NAME}} ne kadar tutar?"
-            text: Ortamlar çalışınca fiyatları yayımlayacağız. Dört plan var. Planların adları Deneme, Başlangıç, Büyüme ve Kurumsal şeklindedir. Deneme 14 gün sürer. Bir plan hakkında [bize yazın](page:contact).
+            text: Başlangıç planı ayda 400 ABD doları tutar. Büyüme planı ayda 750 ABD doları tutar. Kurumsal planın fiyatını teklifte yazarız. Deneme planı 14 gün sürer ve ücretsizdir. Ortamlar kurulunca plan satın alabilirsiniz. Bir plan hakkında [bize yazın](page:contact).
       - id: ressourcen
         layout: resources
         heading: Rehberler
