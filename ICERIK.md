@@ -221,10 +221,15 @@ Ziyaretçi izni sonra geri alabilir. O zaman yükleyici araçlara "izin yok" bil
 
 404 sayfasında çerez kutusu yoktur. Bu yüzden 404 sayfası GTM'yi hiç yüklemez.
 
-GTM kapsayıcısını yöneten kişi iki kurala uymalıdır:
+Kapsayıcı 26 Aralık 2026 Cumartesi günü yayımlandı. Kapsayıcının ayarları şunlardır:
 
-1. Yandex Metrica ve Microsoft Clarity etiketlerine `analytics_storage` iznini zorunlu yapın.
-2. Kapsayıcıya yeni bir araç eklemeden önce çerez politikasını genişletin.
+- Üç etiketin her biri `analytics_storage` iznini zorunlu tutar.
+- Clarity sayfa açılınca izin bilgisini alır. Ret gelince Clarity `consent_update` olayıyla "izin yok" bilgisini alır.
+- Google Analytics olay verilerini 14 ay saklar.
+- Google Signals kapalıdır. Reklam hesabı bağlantıları da kapalıdır.
+- Yandex Metrica'da oturum kaydı (Webvisor) kapalıdır.
+
+Bu ayarlardan biri değişirse çerez politikasını da değiştirin. Kapsayıcıya yeni bir araç eklemeden önce çerez politikasını genişletin.
 
 Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Yükleyici bu olayı dinler.
 

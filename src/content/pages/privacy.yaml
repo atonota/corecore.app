@@ -23,7 +23,7 @@ translations:
       - **Yandex Metrica** von Yandex zählt Besuche und zeigt, wie Besucher die Seiten nutzen.
       - **Microsoft Clarity** von Microsoft zeigt Klicks und Scrollen als Heatmaps und Aufzeichnungen.
 
-      Zweck: Wir wollen sehen, wie Besucher die Website nutzen, und sie verbessern. Die Werkzeuge erhalten dabei Ihre IP-Adresse, Angaben zu Browser und Gerät und die aufgerufenen Seiten. Sie setzen Cookies auf Ihrem Gerät. Die [Cookie-Richtlinie](page:cookies) nennt jedes Cookie mit seiner Speicherdauer.
+      Zweck: Wir wollen sehen, wie Besucher die Website nutzen, und sie verbessern. Die Werkzeuge erhalten dabei Ihre IP-Adresse, Angaben zu Browser und Gerät und die aufgerufenen Seiten. Sie setzen Cookies auf Ihrem Gerät. Google Analytics speichert Ereignisdaten 14 Monate. Die [Cookie-Richtlinie](page:cookies) nennt jedes Cookie mit seiner Speicherdauer.
 
       Rechtsgrundlage ist Ihre Einwilligung (§ 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO, in der Türkei Art. 5 Abs. 1 KVKK). Die Anbieter können die Daten außerhalb der EU und der Türkei verarbeiten. Ohne Ihre Einwilligung lädt keines der Werkzeuge. Sie können die Einwilligung jederzeit widerrufen.
 
@@ -68,7 +68,7 @@ translations:
       - **Yandex Metrica** by Yandex counts visits and shows how visitors use the pages.
       - **Microsoft Clarity** by Microsoft shows clicks and scrolling as heatmaps and recordings.
 
-      Purpose: we want to see how visitors use the website, and improve it. The tools receive your IP address, details of your browser and device, and the pages you open. They set cookies on your device. The [cookie policy](page:cookies) lists each cookie with its lifetime.
+      Purpose: we want to see how visitors use the website, and improve it. The tools receive your IP address, details of your browser and device, and the pages you open. They set cookies on your device. Google Analytics keeps event data for 14 months. The [cookie policy](page:cookies) lists each cookie with its lifetime.
 
       The legal basis is your consent (Section 25(1) TDDDG and Article 6(1)(a) GDPR, in Türkiye Article 5(1) KVKK). The providers may process the data outside the EU and Türkiye. Without your consent, none of the tools loads. You can withdraw your consent at any time.
 
@@ -113,7 +113,7 @@ translations:
       - **Yandex Metrica** Yandex'in aracıdır. Araç ziyaretleri sayar. Araç ziyaretçilerin sayfaları nasıl kullandığını da gösterir.
       - **Microsoft Clarity** Microsoft'un aracıdır. Araç tıklamaları ve kaydırmaları ısı haritası ve kayıt olarak gösterir.
 
-      Amacımız şudur: Ziyaretçilerin siteyi nasıl kullandığını görmek ve siteyi iyileştirmek istiyoruz. Araçlar IP adresinizi alır. Araçlar tarayıcınızın ve cihazınızın bilgilerini de alır. Araçlar açtığınız sayfaları da görür. Araçlar cihazınızda çerez kullanır. [Çerez politikası](page:cookies) her çerezi saklama süresiyle birlikte yazar.
+      Amacımız şudur: Ziyaretçilerin siteyi nasıl kullandığını görmek ve siteyi iyileştirmek istiyoruz. Araçlar IP adresinizi alır. Araçlar tarayıcınızın ve cihazınızın bilgilerini de alır. Araçlar açtığınız sayfaları da görür. Araçlar cihazınızda çerez kullanır. Google Analytics olay verilerini 14 ay saklar. [Çerez politikası](page:cookies) her çerezi saklama süresiyle birlikte yazar.
 
       Bu işlemenin hukuki dayanağı sizin rızanızdır. Türkiye'de dayanak KVKK madde 5 fıkra 1 hükmüdür. Avrupa Birliği'nde iki dayanak vardır. Birincisi TDDDG madde 25 fıkra 1 hükmüdür. İkincisi GDPR madde 6 fıkra 1 bent (a) hükmüdür. Bu şirketler verileri Türkiye dışına ve Avrupa Birliği dışına aktarabilir. Rıza vermezseniz bu araçların hiçbiri yüklenmez. Rızanızı istediğiniz an geri alabilirsiniz.
 

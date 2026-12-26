@@ -78,8 +78,8 @@ translations:
           - ["_ga_<ID>", "Google Analytics (Google)", "Speichert den Stand Ihres Besuchs.", "2 Jahre"]
           - ["_ym_uid", "Yandex Metrica (Yandex)", "Unterscheidet Besucher mit einer zufälligen Kennung.", "1 Jahr"]
           - ["_ym_d", "Yandex Metrica (Yandex)", "Speichert das Datum Ihres ersten Besuchs.", "1 Jahr"]
-          - ["_ym_isad", "Yandex Metrica (Yandex)", "Prüft, ob ein Werbeblocker aktiv ist.", "2 Tage"]
-          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Wird für die Aufzeichnung eines Besuchs genutzt.", "30 Minuten"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Prüft, ob ein Werbeblocker aktiv ist.", "20 Stunden"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Gehört zur Sitzungsaufzeichnung (Webvisor). Diese Aufzeichnung ist bei uns ausgeschaltet.", "30 Minuten"]
           - ["_clck", "Microsoft Clarity (Microsoft)", "Speichert eine zufällige Kennung und Ihre Clarity-Einstellungen.", "1 Jahr"]
           - ["_clsk", "Microsoft Clarity (Microsoft)", "Verbindet die Seitenaufrufe eines Besuchs zu einer Sitzung.", "1 Tag"]
       - id: analytics
@@ -92,12 +92,14 @@ translations:
           - **Yandex Metrica** von Yandex zählt Besuche und zeigt, wie Besucher die Seiten nutzen.
           - **Microsoft Clarity** von Microsoft zeigt Klicks und Scrollen als Heatmaps und Aufzeichnungen.
 
+          Jedes der drei Werkzeuge läuft nur mit der Einwilligung „Analyse“. Bei Google Analytics sind Google Signals und die Verknüpfung mit Werbekonten ausgeschaltet. Bei Yandex Metrica ist die Sitzungsaufzeichnung (Webvisor) ausgeschaltet.
+
           Die Werkzeuge erhalten dabei Ihre IP-Adresse, Angaben zu Browser und Gerät und die aufgerufenen Seiten. Die Anbieter können diese Daten außerhalb der EU und der Türkei verarbeiten. Wir nutzen die Ergebnisse nur, um die Website zu verbessern.
       - id: marketing
         layout: prose
         heading: Marketing
         intro: |
-          Heute setzt die Website kein Werbewerkzeug und kein Zählpixel ein. Erlauben Sie nur „Marketing“, lädt der Google Tag Manager. Er gibt dann nur Ihre Werbe-Einwilligung weiter. Die Analysewerkzeuge dürfen ihre Cookies nur mit der Einwilligung „Analyse“ setzen. Bevor wir ein Werbewerkzeug einsetzen, nennen wir es in dieser Richtlinie.
+          Heute setzt die Website kein Werbewerkzeug und kein Zählpixel ein. Erlauben Sie nur „Marketing“, lädt der Google Tag Manager. Er gibt dann nur Ihre Werbe-Einwilligung weiter. Die drei Analysewerkzeuge laufen nur mit der Einwilligung „Analyse“. Bevor wir ein Werbewerkzeug einsetzen, nennen wir es in dieser Richtlinie.
       - id: retention
         layout: prose
         heading: Speicherdauer
@@ -105,7 +107,7 @@ translations:
           - **Ihre Cookie-Entscheidung:** 365 Tage. Danach fragt die Website erneut.
           - **Ihre Design-Auswahl:** bis Sie zum automatischen Design zurückkehren oder die Website-Daten löschen.
           - **Die Cookies der Analysewerkzeuge:** so lange, wie die Tabelle oben angibt, oder bis Sie Ihre Einwilligung widerrufen.
-          - **Bei den Anbietern:** Die Messdaten liegen bei Google, Yandex und Microsoft. Dort gelten die Speicherfristen der Anbieter.
+          - **Bei den Anbietern:** Die Messdaten liegen bei Google, Yandex und Microsoft. Google Analytics speichert Ereignisdaten 14 Monate. Für Yandex Metrica und Microsoft Clarity gelten die Speicherfristen der Anbieter.
       - id: consent
         layout: steps
         heading: So funktioniert Ihre Einwilligung
@@ -232,8 +234,8 @@ translations:
           - ["_ga_<ID>", "Google Analytics (Google)", "Keeps the state of your visit.", "2 years"]
           - ["_ym_uid", "Yandex Metrica (Yandex)", "Tells visitors apart with a random identifier.", "1 year"]
           - ["_ym_d", "Yandex Metrica (Yandex)", "Stores the date of your first visit.", "1 year"]
-          - ["_ym_isad", "Yandex Metrica (Yandex)", "Checks whether an ad blocker is active.", "2 days"]
-          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Used to record a visit.", "30 minutes"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Checks whether an ad blocker is active.", "20 hours"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Belongs to session recording (Webvisor). We have switched this recording off.", "30 minutes"]
           - ["_clck", "Microsoft Clarity (Microsoft)", "Stores a random identifier and your Clarity settings.", "1 year"]
           - ["_clsk", "Microsoft Clarity (Microsoft)", "Joins the page views of one visit into a session.", "1 day"]
       - id: analytics
@@ -246,12 +248,14 @@ translations:
           - **Yandex Metrica** by Yandex counts visits and shows how visitors use the pages.
           - **Microsoft Clarity** by Microsoft shows clicks and scrolling as heatmaps and recordings.
 
+          Each of the three tools runs only with “Analytics” consent. In Google Analytics, Google Signals and links to advertising accounts are switched off. In Yandex Metrica, session recording (Webvisor) is switched off.
+
           The tools receive your IP address, details of your browser and device, and the pages you open. The providers may process these data outside the EU and Türkiye. We use the results only to improve the website.
       - id: marketing
         layout: prose
         heading: Marketing
         intro: |
-          Today the website uses no advertising tool and no tracking pixel. If you allow “Marketing” only, Google Tag Manager loads. It then passes on only your advertising consent. The analytics tools may set their cookies only with “Analytics” consent. Before we use an advertising tool, we shall name it in this policy.
+          Today the website uses no advertising tool and no tracking pixel. If you allow “Marketing” only, Google Tag Manager loads. It then passes on only your advertising consent. The three analytics tools run only with “Analytics” consent. Before we use an advertising tool, we shall name it in this policy.
       - id: retention
         layout: prose
         heading: Retention
@@ -259,7 +263,7 @@ translations:
           - **Your cookie choice:** 365 days. After that, the website asks again.
           - **Your theme choice:** until you return to the automatic theme or clear the site data.
           - **The cookies of the analytics tools:** as long as the table above states, or until you withdraw your consent.
-          - **With the providers:** the measurements are held by Google, Yandex and Microsoft. Their own retention periods apply there.
+          - **With the providers:** the measurements are held by Google, Yandex and Microsoft. Google Analytics keeps event data for 14 months. For Yandex Metrica and Microsoft Clarity, the providers' own retention periods apply.
       - id: consent
         layout: steps
         heading: How your consent works
@@ -388,8 +392,8 @@ translations:
           - ["_ga_<ID>", "Google Analytics (Google)", "Ziyaretinizin durumunu saklar.", "2 yıl"]
           - ["_ym_uid", "Yandex Metrica (Yandex)", "Ziyaretçileri rastgele bir numarayla birbirinden ayırır.", "1 yıl"]
           - ["_ym_d", "Yandex Metrica (Yandex)", "İlk ziyaretinizin tarihini saklar.", "1 yıl"]
-          - ["_ym_isad", "Yandex Metrica (Yandex)", "Reklam engelleyicinin açık olup olmadığını denetler.", "2 gün"]
-          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Bir ziyaretin kaydı için kullanılır.", "30 dakika"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Reklam engelleyicinin açık olup olmadığını denetler.", "20 saat"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Oturum kaydına (Webvisor) aittir. Biz bu kaydı kapattık.", "30 dakika"]
           - ["_clck", "Microsoft Clarity (Microsoft)", "Rastgele bir numarayı ve Clarity ayarlarınızı saklar.", "1 yıl"]
           - ["_clsk", "Microsoft Clarity (Microsoft)", "Bir ziyaretteki sayfa görüntülemelerini tek bir oturumda birleştirir.", "1 gün"]
       - id: analytics
@@ -402,12 +406,14 @@ translations:
           - **Yandex Metrica** Yandex'in aracıdır. Araç ziyaretleri sayar. Araç ziyaretçilerin sayfaları nasıl kullandığını da gösterir.
           - **Microsoft Clarity** Microsoft'un aracıdır. Araç tıklamaları ve kaydırmaları ısı haritası ve kayıt olarak gösterir.
 
+          Üç aracın her biri yalnız “Analiz” izniyle çalışır. Google Analytics'te Google Signals kapalıdır. Google Analytics reklam hesaplarına da bağlı değildir. Yandex Metrica'da oturum kaydı (Webvisor) kapalıdır.
+
           Araçlar IP adresinizi alır. Araçlar tarayıcınızın ve cihazınızın bilgilerini de alır. Araçlar açtığınız sayfaları da görür. Bu şirketler verileri Avrupa Birliği ve Türkiye dışında işleyebilir. Biz sonuçları yalnız siteyi iyileştirmek için kullanırız.
       - id: marketing
         layout: prose
         heading: Pazarlama
         intro: |
-          Site bugün reklam aracı ya da izleme pikseli kullanmaz. İzleme pikseli, ziyareti başka bir şirkete bildiren görünmez bir resimdir. Yalnız “Pazarlama” kategorisine izin verirseniz Google Tag Manager yüklenir. Google Tag Manager o zaman yalnız reklam iznini iletir. Analiz araçları çerezlerini yalnız “Analiz” izniyle kullanabilir. Biz bir reklam aracı kullanmadan önce aracı bu politikaya yazarız.
+          Site bugün reklam aracı ya da izleme pikseli kullanmaz. İzleme pikseli, ziyareti başka bir şirkete bildiren görünmez bir resimdir. Yalnız “Pazarlama” kategorisine izin verirseniz Google Tag Manager yüklenir. Google Tag Manager o zaman yalnız reklam iznini iletir. Üç analiz aracı yalnız “Analiz” izniyle çalışır. Biz bir reklam aracı kullanmadan önce aracı bu politikaya yazarız.
       - id: retention
         layout: prose
         heading: Saklama süreleri
@@ -415,7 +421,7 @@ translations:
           - Tarayıcınız çerez tercihinizi 365 gün kullanır. Sonra site size yeniden sorar.
           - Tarayıcınız tema seçiminizi siz otomatik temaya dönene kadar saklar. Site verilerini silerseniz kayıt da silinir.
           - Analiz araçlarının çerezleri yukarıdaki tabloda yazan süre kadar kalır. Rızanızı geri alırsanız çerezler daha önce silinir.
-          - Ölçülen bilgiler Google, Yandex ve Microsoft şirketlerinde durur. Bu şirketlerin kendi saklama süreleri geçerlidir.
+          - Ölçülen bilgiler Google, Yandex ve Microsoft şirketlerinde durur. Google Analytics olay verilerini 14 ay saklar. Yandex Metrica ve Microsoft Clarity için şirketlerin kendi saklama süreleri geçerlidir.
       - id: consent
         layout: steps
         heading: Rızanız nasıl işler?
