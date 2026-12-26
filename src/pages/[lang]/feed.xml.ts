@@ -6,7 +6,8 @@ import { t } from '../../i18n/index.mjs';
 import { LOCALES } from '../../data/registry.mjs';
 import { PRODUCT_NAME, SITE_URL, SITE_BASE, ATOM_NS } from '../../site.config.mjs';
 
-// One Atom feed per language (/de/feed.xml, /en-gb/feed.xml, /tr/feed.xml): guides, news and the
+// One Atom feed per language (/de/feed.xml, /en-gb/feed.xml, /tr/feed.xml, /ru/feed.xml; the Russian one is
+// prepared for the coming Russia region): guides, news and the
 // platform pages, newest change first. Feed readers and AI news collectors find new and changed pages
 // here without crawling the whole site. Every page head links to its language's feed (Base.astro).
 export function getStaticPaths() {

@@ -54,6 +54,12 @@ export default defineConfig({
   integrations: [folderIndexCopies(), machineFiles()],
   // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).
   vite: {
+    resolve: {
+      alias: {
+        // Cyrillic font files for the Russian version (src/styles/fonts.css); Vite fingerprints them.
+        '@font-onest': fileURLToPath(new URL('./node_modules/@fontsource-variable/onest/files', import.meta.url)),
+      },
+    },
     build: {
       rollupOptions: {
         output: {

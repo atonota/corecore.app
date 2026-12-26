@@ -14,3 +14,7 @@ translations:
     status: published
     title: Site haritası
     summary: Bu sitede Türkçe yayımlanan bütün sayfalar burada bölümlere göre sıralanır. Ne aradığınızı biliyorsanız en kısa yol bu sayfadır.
+  ru-RU:
+    status: published
+    title: Карта сайта
+    summary: Все страницы этого сайта, опубликованные на русском языке, по разделам. Это самый короткий путь, если вы уже знаете, что ищете.

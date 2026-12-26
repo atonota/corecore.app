@@ -140,6 +140,8 @@ const LEVELS: Record<string, RegExp> = {
   'de-DE': /^(Junior|Mid-Level|Senior|Lead) .+\(m\/w\/d\)$/,
   'en-GB': /^(Junior|Mid-level|Senior|Lead) /,
   'tr-TR': /^(Junior|Mid-Level|Kıdemli|Lead) /,
+  // Russian job ads use the usual IT level words, as on corecore.dev ("Middle-инженер", "Senior Python ...").
+  'ru-RU': /^(Junior|Middle|Senior|Lead)[ -]/,
 };
 // Every job record, published or draft: a draft is the next ad, so its title follows the same rule.
 const JOB_RECORDS: any[] = readContent().collections.jobs;

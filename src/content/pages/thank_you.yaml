@@ -26,3 +26,11 @@ translations:
       Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
 
       Bize bugün ulaşmak isterseniz [künyedeki](page:impressum) adrese posta ile yazın. Site hakkındaki soruları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Formlar bağlandığında talebiniz doğrudan ekibimize gidecek.
+  ru-RU:
+    status: published
+    title: Спасибо за интерес
+    summary: Эта форма пока только образец. Она ничего не отправила и ничего не сохранила. Пока форма не подключена, напишите нам, пожалуйста, обычной почтой.
+    body: |
+      Формы на этом сайте ещё не подключены. Введённые вами данные не покинули ваше устройство. К нам не пришло ни одного сообщения.
+
+      Если вы хотите связаться с нами уже сегодня, напишите нам, пожалуйста, обычной почтой. Адрес указан в [сведениях о компании](page:impressum). Вопросы о сайте можно также [отправить как обращение на GitHub]({{SITE_ISSUES_URL}}). Когда формы будут подключены, ваш запрос будет сразу попадать к нашей команде.

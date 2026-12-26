@@ -1,17 +1,15 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
-import { PAGES, model, open, pageOverflow, setRootFontSize } from './helpers';
+import { PAGES, LOCALE_CODES, model, open, pageOverflow, setRootFontSize } from './helpers';
 import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
 
 // Round 4 (owner's feedback, 1 December 2026): consent banner, combobox, listing grids,
 // sitemap, legal clean-up, investor story and the richer components.
 
-const messages: Record<string, Record<string, string>> = {
-  'de-DE': JSON.parse(readFileSync('src/i18n/de-DE.json', 'utf8')),
-  'en-GB': JSON.parse(readFileSync('src/i18n/en-GB.json', 'utf8')),
-  'tr-TR': JSON.parse(readFileSync('src/i18n/tr-TR.json', 'utf8')),
-};
+const messages: Record<string, Record<string, string>> = Object.fromEntries(
+  LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]),
+);
 const url = (key: string, locale: string) => model.get(key, locale).url as string;
 const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 
@@ -173,7 +171,7 @@ test.describe('consent banner', () => {
     [390, 664],
     [320, 568],
   ]) {
-    for (const locale of ['de', 'en-gb', 'tr']) {
+    for (const locale of ['de', 'en-gb', 'tr', 'ru']) {
       test(`phone with browser bars ${width}x${height} /${locale}: every button visible and clickable, settings closed and open`, async ({ page }) => {
         await page.setViewportSize({ width, height });
         await open(page, locale);
@@ -394,7 +392,7 @@ test('trust centre: status board and certificate cards; company and investors: t
 
 // ---------- Sitemap ----------
 test('human sitemap: grouped, described, counted, multi-column on wide screens, every page linked', async ({ page }) => {
-  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+  for (const locale of LOCALE_CODES) {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, url('page:site_map', locale));
     const groups = page.locator('.sitemap-group');
@@ -406,8 +404,8 @@ test('human sitemap: grouped, described, counted, multi-column on wide screens, 
     }
     const lefts = await groups.evaluateAll((els) => new Set(els.map((e) => Math.round(e.getBoundingClientRect().left))).size);
     expect(lefts).toBeGreaterThanOrEqual(2);
-    // The other two languages are one click away.
-    expect(await page.locator('.sitemap-langs a').count()).toBe(2);
+    // The other languages are one click away.
+    expect(await page.locator('.sitemap-langs a').count()).toBe(LOCALE_CODES.length - 1);
     const links = new Set(await page.locator('.sitemap-group a').evaluateAll((els) => els.map((e) => e.getAttribute('href'))));
     for (const p of PAGES.filter((p) => p.locale === locale && !p.system)) expect(links.has(`${SITE_BASE}${p.url}`), p.url).toBe(true);
   }
@@ -422,12 +420,12 @@ test('real company and tax data on the legal notice; no register or representati
     expect(html, p.url).not.toMatch(/Registergericht|Amtsgericht|HRB \d|Umsatzsteuer-Identifikationsnummer|USt-IdNr|DE123456789|Vertreten durch|Represented by|Temsile yetkili|Ticaret sicili|MERSİS|Şirketi temsil eden|Commercial register|VAT identification|Musterfirma|Musterstraße|info@example\.com|datenschutz@example\.com|\+49 30 1234567/);
   }
   expect(COMPANY.demo).toBe(false);
-  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+  for (const locale of LOCALE_CODES) {
     const html = await (await request.get(url('page:impressum', locale))).text();
     for (const value of [COMPANY.legal_company_name, COMPANY.tax_office, COMPANY.tax_number, '34490 Başakşehir']) expect(html, `${locale} ${value}`).toContain(value);
     expect(html, locale).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
   }
-  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+  for (const locale of LOCALE_CODES) {
     const html = await (await request.get(url('page:privacy', locale))).text();
     expect(html, locale).toContain(`href="${SITE_BASE}${url('page:cookies', locale)}"`);
   }
@@ -440,7 +438,7 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
   const days = Number(consent.match(/const MAX_AGE = (\d+) \* 24 \* 60 \* 60 \* 1000/)![1]);
   const themeKey = readFileSync('src/components/Header.astro', 'utf8').match(/const KEY = '([^']+)'/)![1];
   expect(readFileSync('src/layouts/Base.astro', 'utf8')).toContain(`localStorage.getItem('${themeKey}')`);
-  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+  for (const locale of LOCALE_CODES) {
     const html = await (await request.get(url('page:cookies', locale))).text();
     for (const word of [consentKey, themeKey, String(days), 'KVKK']) expect(html, `${locale} ${word}`).toContain(word);
     // The site loads none of these, so the policy does not describe them.
@@ -457,7 +455,7 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
 
 // ---------- Investor story ----------
 test('investor relations tells the investor story with a link to the holding; news and company mention it', async ({ request }) => {
-  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+  for (const locale of LOCALE_CODES) {
     const html = await (await request.get(url('page:investors', locale))).text();
     expect(html, locale).toContain(INVESTOR_NAME);
     expect(html, locale).toContain(`href="${INVESTOR_URL}"`);

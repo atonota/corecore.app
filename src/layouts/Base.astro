@@ -11,7 +11,7 @@ import Consent from '../components/Consent.astro';
 import TableSheet from '../components/TableSheet.astro';
 import { t } from '../i18n/index.mjs';
 import { absolute, type Route } from '../lib/site';
-import { SITE_BASE, SITE_URL, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL } from '../site.config.mjs';
+import { SITE_BASE, SITE_URL, SEARCH_INDEXING, PRODUCT_NAME, DC_ELEMENTS_URL, DC_TERMS_URL, YANDEX_VERIFICATION } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
 import { DEFAULT_LOCALE, LOCALES } from '../data/registry.mjs';
 import { BRAND_COLORS } from '../data/brand-colors.mjs';
@@ -31,7 +31,7 @@ interface Props {
   noindex?: boolean;
   /** The whole page is invented demo content (marker only, nothing visible). */
   demo?: boolean;
-  /** Language-neutral header and footer (404 page): logo and the three locale homes only. */
+  /** Language-neutral header and footer (404 page): logo and the locale homes only. */
   minimal?: boolean;
 }
 const { locale, title, description, route, alternates, noindex = false, demo = false, minimal = false } = Astro.props;
@@ -62,12 +62,15 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {/* Yandex.Webmaster ownership check for the Russian version: written only once the owner sets the code. */}
+    {YANDEX_VERIFICATION && <meta name="yandex-verification" content={YANDEX_VERIFICATION} />}
     {robots && <meta name="robots" content={robots} />}
     {robots && <meta name="googlebot" content={robots} />}
     {canonical && !noindex && <link rel="canonical" href={canonical} />}
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
     {/* Language-only codes for target markets outside the locale's region (USA, Canada and Australia read
-        en-GB; Switzerland and Austria read de-DE): each language has exactly one version. */}
+        en-GB; Switzerland and Austria read de-DE; "ru" for Russian readers anywhere): each language has exactly
+        one version. */}
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale.slice(0, 2)} href={absolute(a.route!)} />)}
     {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}
     {feedUrl && <link rel="alternate" type="application/atom+xml" href={feedUrl} title={t(locale, 'feed.title', { product: PRODUCT_NAME })} />}
@@ -137,7 +140,7 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
           var s = document.createElement('span');
           s.lang = d.lang;
           s.style.cssText = 'position:absolute;visibility:hidden;display:block;width:6em;font-size:16px;white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:auto;-webkit-hyphens:auto;';
-          var words = { en: 'internationalisation', tr: 'sorumluluklarımızdan' };
+          var words = { en: 'internationalisation', tr: 'sorumluluklarımızdan', ru: 'интернационализация' };
           s.textContent = words[d.lang.slice(0, 2)] || 'Auftragsverarbeitungsvertrag';
           d.appendChild(s);
           d.classList.toggle('no-hyphenation', s.scrollWidth > s.clientWidth + 1);

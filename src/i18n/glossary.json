@@ -1,149 +1,173 @@
 {
-  "_note": "Agreed terms in the three languages. Use them the same way in every record and message. Brand and product names are never translated.",
+  "_note": "Agreed terms in every site language. Use them the same way in every record and message. Brand and product names are never translated.",
   "terms": [
     {
       "id": "saas",
       "de-DE": "SaaS (Software als Dienst über das Internet)",
       "en-GB": "SaaS (software delivered as a service over the internet)",
-      "tr-TR": "SaaS (internet üzerinden abonelikle kullanılan yazılım)"
+      "tr-TR": "SaaS (internet üzerinden abonelikle kullanılan yazılım)",
+      "ru-RU": "SaaS (программы по подписке через интернет)"
     },
     {
       "id": "sdk",
       "de-DE": "SDK (Werkzeugsatz für Entwickler)",
       "en-GB": "SDK (a toolkit for developers)",
-      "tr-TR": "SDK (yazılımcılar için araç takımı)"
+      "tr-TR": "SDK (yazılımcılar için araç takımı)",
+      "ru-RU": "SDK (набор инструментов для разработчиков)"
     },
     {
       "id": "tenant",
       "de-DE": "Mandant",
       "en-GB": "tenant",
-      "tr-TR": "kiracı"
+      "tr-TR": "kiracı",
+      "ru-RU": "арендатор"
     },
     {
       "id": "company_site",
       "de-DE": "Firmenumgebung",
       "en-GB": "company site",
-      "tr-TR": "şirket sitesi"
+      "tr-TR": "şirket sitesi",
+      "ru-RU": "сайт компании"
     },
     {
       "id": "sign_in",
       "de-DE": "Anmeldung",
       "en-GB": "sign-in",
-      "tr-TR": "giriş"
+      "tr-TR": "giriş",
+      "ru-RU": "вход"
     },
     {
       "id": "permission",
       "de-DE": "Berechtigung",
       "en-GB": "permission",
-      "tr-TR": "yetki"
+      "tr-TR": "yetki",
+      "ru-RU": "право доступа"
     },
     {
       "id": "role",
       "de-DE": "Rolle",
       "en-GB": "role",
-      "tr-TR": "rol"
+      "tr-TR": "rol",
+      "ru-RU": "роль"
     },
     {
       "id": "approval",
       "de-DE": "Freigabe",
       "en-GB": "approval",
-      "tr-TR": "onay"
+      "tr-TR": "onay",
+      "ru-RU": "одобрение"
     },
     {
       "id": "action_log",
       "de-DE": "Aktionsprotokoll",
       "en-GB": "action log",
-      "tr-TR": "işlem kaydı"
+      "tr-TR": "işlem kaydı",
+      "ru-RU": "журнал действий"
     },
     {
       "id": "audit_log",
       "de-DE": "Prüfprotokoll",
       "en-GB": "audit log",
-      "tr-TR": "denetim kaydı"
+      "tr-TR": "denetim kaydı",
+      "ru-RU": "журнал аудита"
     },
     {
       "id": "panel",
       "de-DE": "Panel",
       "en-GB": "panel",
-      "tr-TR": "panel"
+      "tr-TR": "panel",
+      "ru-RU": "панель"
     },
     {
       "id": "headless",
       "de-DE": "Headless (Oberfläche getrennt vom Server)",
       "en-GB": "headless (interface separate from the server)",
-      "tr-TR": "sunucudan ayrı çalışan arayüz"
+      "tr-TR": "sunucudan ayrı çalışan arayüz",
+      "ru-RU": "headless (интерфейс отдельно от сервера)"
     },
     {
       "id": "ai_assistant",
       "de-DE": "KI-Assistent",
       "en-GB": "AI assistant",
-      "tr-TR": "AI asistanı"
+      "tr-TR": "AI asistanı",
+      "ru-RU": "ИИ-ассистент"
     },
     {
       "id": "leave_request",
       "de-DE": "Urlaubsantrag",
       "en-GB": "leave request",
-      "tr-TR": "izin talebi"
+      "tr-TR": "izin talebi",
+      "ru-RU": "заявка на отпуск"
     },
     {
       "id": "kvkk",
       "de-DE": "KVKK (türkisches Datenschutzgesetz)",
       "en-GB": "KVKK (the Turkish data protection law)",
-      "tr-TR": "KVKK (Kişisel Verilerin Korunması Kanunu)"
+      "tr-TR": "KVKK (Kişisel Verilerin Korunması Kanunu)",
+      "ru-RU": "KVKK (турецкий закон о защите персональных данных)"
     },
     {
       "id": "data_export",
       "de-DE": "Datenexport",
       "en-GB": "data export",
-      "tr-TR": "verinin dışa aktarılması"
+      "tr-TR": "verinin dışa aktarılması",
+      "ru-RU": "выгрузка данных"
     },
     {
       "id": "backup",
       "de-DE": "Sicherung",
       "en-GB": "backup",
-      "tr-TR": "yedek"
+      "tr-TR": "yedek",
+      "ru-RU": "резервная копия"
     },
     {
       "id": "plan_trial",
       "de-DE": "Testphase",
       "en-GB": "trial",
-      "tr-TR": "deneme"
+      "tr-TR": "deneme",
+      "ru-RU": "пробный период"
     },
     {
       "id": "plan_starter",
       "de-DE": "Başlangıç (Einstieg)",
       "en-GB": "Başlangıç (Starter)",
-      "tr-TR": "Başlangıç"
+      "tr-TR": "Başlangıç",
+      "ru-RU": "Başlangıç (Starter)"
     },
     {
       "id": "plan_growth",
       "de-DE": "Büyüme (Wachstum)",
       "en-GB": "Büyüme (Growth)",
-      "tr-TR": "Büyüme"
+      "tr-TR": "Büyüme",
+      "ru-RU": "Büyüme (Growth)"
     },
     {
       "id": "plan_enterprise",
       "de-DE": "Kurumsal (Enterprise)",
       "en-GB": "Kurumsal (Enterprise)",
-      "tr-TR": "Kurumsal"
+      "tr-TR": "Kurumsal",
+      "ru-RU": "Kurumsal (Enterprise)"
     },
     {
       "id": "status_ready",
       "de-DE": "Verfügbar",
       "en-GB": "Available",
-      "tr-TR": "Hazır"
+      "tr-TR": "Hazır",
+      "ru-RU": "Доступно"
     },
     {
       "id": "status_progress",
       "de-DE": "In Entwicklung",
       "en-GB": "In development",
-      "tr-TR": "Geliştiriliyor"
+      "tr-TR": "Geliştiriliyor",
+      "ru-RU": "В разработке"
     },
     {
       "id": "status_planned",
       "de-DE": "Geplant",
       "en-GB": "Planned",
-      "tr-TR": "Planlandı"
+      "tr-TR": "Planlandı",
+      "ru-RU": "Запланировано"
     }
   ]
 }

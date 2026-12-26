@@ -96,12 +96,15 @@
       "de/rechtliches/unterauftragsverarbeiter.html",
       "en-gb/legal/sub-processors.html",
       "tr/yasal/alt-veri-isleyenler.html",
+      "ru/pravovaya-informaciya/subobrabotchiki.html",
       "de/rechtliches/datenschutz.html",
       "en-gb/legal/privacy.html",
       "tr/yasal/gizlilik.html",
+      "ru/pravovaya-informaciya/konfidencialnost.html",
       "de/rechtliches/auftragsverarbeitungsvertrag.html",
       "en-gb/legal/data-processing-agreement.html",
       "tr/yasal/veri-isleme-sozlesmesi.html",
+      "ru/pravovaya-informaciya/soglashenie-ob-obrabotke-dannyh.html",
       "llms-full.txt"
     ]
   }

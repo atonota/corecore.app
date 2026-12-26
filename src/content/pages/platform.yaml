@@ -74,3 +74,27 @@ translations:
             text: Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitemizdedir. Geliştiriciler arayüzleri, sözleşmeleri ve kararları orada bulur.
           - title: Kaynak kodu açık mı?
             text: Evet. Çekirdek MIT lisanslıdır. Barındırma panelinin bir eklentisi AGPL-3.0 lisanslıdır. Türkiye için insan kaynakları uygulaması GPL-3.0 lisanslıdır.
+  ru-RU:
+    status: published
+    title: Платформа коротко
+    summary: "Что уже сегодня умеет в коде платформа под {{PRODUCT_NAME}}: раздельные компании, надёжный вход, ИИ с одобрением, оплата и защита данных."
+    body: |
+      Все приложения на {{PRODUCT_NAME}} используют одну и ту же платформу. Платформа хранит данные каждой компании отдельно, отвечает за вход и проверяет каждое право доступа. Здесь каждая область описана простыми словами. Технические подробности приведены на [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: bereiche
+        layout: features
+        heading: Все области платформы
+      - id: stand
+        layout: legend
+        heading: Что означают метки
+        intro: У каждой области есть метка. Код всех пяти этапов поставки влит в основную ветку и протестирован. Среды ещё не установлены. Установку выполняет наш руководитель DevOps.
+      - id: fragen
+        layout: faq
+        heading: Частые вопросы о платформе
+        items:
+          - title: Можно ли пользоваться платформой уже сегодня?
+            text: Пока нет. Код влит и протестирован. Среды ещё не установлены. Как только они заработают, мы сообщим об этом на странице [новостей](page:news).
+          - title: Где найти технические подробности?
+            text: На нашем техническом сайте [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}). Там разработчики найдут интерфейсы, контракты и решения.
+          - title: Открыт ли исходный код?
+            text: Да. Ядро распространяется по лицензии MIT. Одно расширение для панели управления хостингом распространяется по AGPL-3.0. HR-приложение для Турции распространяется по GPL-3.0.

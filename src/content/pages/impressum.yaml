@@ -53,3 +53,19 @@ translations:
 
       ### İletişim
       Bize yukarıdaki adrese posta ile yazabilirsiniz. Bu siteyle ilgili soruları ve hataları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Bu bildirimin adı “issue” olur. Issue herkese açıktır.
+  ru-RU:
+    status: published
+    title: Правовая информация
+    summary: "Правовая информация о владельце этого сайта: название компании, почтовый адрес в Стамбуле, налоговые данные и как связаться с нами сегодня."
+    body: |
+      ### Владелец сайта
+      **{{COMPANY_NAME}}**
+
+      {{COMPANY_ADDRESS}}
+
+      ### Налоговые данные
+      - Налоговая инспекция (Vergi Dairesi): {{COMPANY_TAX_OFFICE}}
+      - Налоговый номер (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
+
+      ### Связь
+      Пожалуйста, пишите нам по почте на адрес выше. Вопросы и ошибки по этому сайту также можно [отправить как обращение (issue) на GitHub]({{SITE_ISSUES_URL}}). Обращение видно всем.

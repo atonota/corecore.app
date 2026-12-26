@@ -73,3 +73,25 @@ translations:
         form: "application"
         demo: true
         heading: "Hemen başvurun"
+  ru-RU:
+    status: "draft"
+    slug: "senior-python-backend-razrabotchik"
+    title: "Senior Python Backend-разработчик"
+    summary: "Вы создаёте приложения и API на фреймворке приложений с ERP-системой. На этой основе стоит сайт каждой компании."
+    location: "Стамбул или удалённо"
+    team: "Разработка"
+    body: |
+      ### Ваши задачи
+      - Вы создаёте приложения и API на фреймворке приложений на Python с ERP-системой.
+      - Сначала вы пишете тест, потом код, который его проходит.
+      - Вы объясняете свои решения так, чтобы их понимали и не разработчики.
+
+      ### Что вы приносите
+      - Несколько лет опыта с Python и реляционными базами данных
+      - Хороший немецкий или английский, турецкий будет плюсом
+    sections:
+      - id: "bewerbung"
+        layout: "form"
+        form: "application"
+        demo: true
+        heading: "Откликнуться"

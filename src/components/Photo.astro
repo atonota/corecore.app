@@ -36,7 +36,7 @@ const VARIANTS: Record<Variant, { widths: number[]; sizes: string }> = {
 const { id, locale, variant, decorative = false, priority = false, class: className } = Astro.props;
 const { data, source } = await photo(id);
 const entry = { data };
-const alt = decorative ? '' : entry.data.alt[locale as 'de-DE' | 'en-GB' | 'tr-TR'];
+const alt = decorative ? '' : entry.data.alt[locale as 'de-DE' | 'en-GB' | 'tr-TR' | 'ru-RU'];
 if (alt === undefined) throw new Error(`Photo "${id}" has no alt text for ${locale}`);
 const { sizes } = VARIANTS[variant];
 const offered = VARIANTS[variant].widths.filter((w) => w <= source.width);

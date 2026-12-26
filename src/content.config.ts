@@ -89,7 +89,7 @@ const translation = z.object({
   sections: z.array(section).optional(),
 });
 
-const translations = z.object({ 'de-DE': translation, 'en-GB': translation, 'tr-TR': translation });
+const translations = z.object({ 'de-DE': translation, 'en-GB': translation, 'tr-TR': translation, 'ru-RU': translation });
 const ids = z.array(z.string()).default([]);
 const base = {
   id: z.string(),
@@ -183,7 +183,7 @@ const images = defineCollection({
     file: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+\.(jpe?g|png|webp)$/),
     /** object-position that keeps the subject in frame when the photo is cropped. */
     focus: z.string().regex(/^\d{1,3}% \d{1,3}%$/),
-    alt: z.object({ 'de-DE': z.string().min(1), 'en-GB': z.string().min(1), 'tr-TR': z.string().min(1) }),
+    alt: z.object({ 'de-DE': z.string().min(1), 'en-GB': z.string().min(1), 'tr-TR': z.string().min(1), 'ru-RU': z.string().min(1) }),
     credit: z.object({
       provider: z.enum(['unsplash', 'pexels', 'pixabay', 'openverse', 'own']),
       photo: z.string().optional(),

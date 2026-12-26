@@ -122,10 +122,10 @@ test.describe('5. 404 page', () => {
 
   test.describe('without JavaScript', () => {
     test.use({ javaScriptEnabled: false });
-    test('shows the three language blocks in the owner order', async ({ page }) => {
+    test('shows every language block in the owner order', async ({ page }) => {
       await page.goto('en-gb/missing');
       const langs = await page.locator('main [lang]').evaluateAll((els) => els.map((e) => e.getAttribute('lang')));
-      expect(langs).toEqual(['de-DE', 'en-GB', 'tr-TR']);
+      expect(langs).toEqual(LOCALE_CODES);
       await expect(page.locator('h1')).toHaveCount(1);
     });
   });
@@ -241,12 +241,14 @@ test('B. no built file name contains ".."', () => {
   expect(bad).toEqual([]);
 });
 
-test('C. theme button wording matches corecore.dev in all three languages', () => {
+test('C. theme button wording matches corecore.dev in every language', () => {
   const expected: Record<string, [string, string, string]> = {
     'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Systemeinstellung verwenden'],
     'en-GB': ['Use the light theme', 'Use the dark theme', 'Use the system theme'],
     'tr-TR': ['Açık temayı kullan', 'Koyu temayı kullan', 'Sistem temasını kullan'],
+    'ru-RU': ['Включить светлую тему', 'Включить тёмную тему', 'Использовать тему системы'],
   };
+  expect(Object.keys(expected)).toEqual(LOCALE_CODES);
   for (const [l, [light, dark, auto]] of Object.entries(expected)) {
     expect(messages[l]['theme.to_light'], l).toBe(light);
     expect(messages[l]['theme.to_dark'], l).toBe(dark);

@@ -11,7 +11,7 @@ import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, SCHEMA_ORG_CONTEXT, GITHUB_ORG_URL } from '../site.config.mjs';
 import { LOCALE_CODES } from '../data/registry.mjs';
 
-type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
+type Locale = 'de-DE' | 'en-GB' | 'tr-TR' | 'ru-RU';
 export const siteAddress = (path = '') => new URL(`${SITE_BASE}${path}`, SITE_URL).href;
 /**
  * Name of the organisation in machine-readable data. While the company settings hold placeholder values

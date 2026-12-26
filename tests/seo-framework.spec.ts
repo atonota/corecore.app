@@ -249,7 +249,7 @@ test('no published page shows the old demo or "not available" statements', () =>
 });
 
 // Target markets (26 December 2026): the USA, Canada and Australia read English, Switzerland and
-// Austria German. A language-only hreflang ("en", "de", "tr") next to the regional one lets search
+// Austria German. A language-only hreflang ("en", "de", "tr", "ru") next to the regional one lets search
 // engines serve the right version there too.
 test('every language version also carries a language-only hreflang to the same address', () => {
   const problems: string[] = [];

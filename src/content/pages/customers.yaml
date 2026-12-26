@@ -210,3 +210,72 @@ translations:
             query: { intent: demo }
           - label: Çözümleri inceleyin
             to: page:solutions
+  ru-RU:
+    status: published
+    title: Примеры применения
+    summary: "Три типичных бизнеса и польза кода {{PRODUCT_NAME}} для них: отпуска при сменной работе, ясные права на заводах и ИИ с твёрдыми правилами."
+    body: |
+      На этой странице нет клиентов. У {{PRODUCT_NAME}} пока нет клиентов, потому что среды ещё не установлены. Каждый пример описывает один вид бизнеса. Он показывает, какие функции из кода там помогают. Все функции вы найдёте на странице [платформы](page:platform).
+
+      Код влит в основную ветку и протестирован. Среды ещё не установлены. Установку выполняет наш руководитель DevOps.
+    sections:
+      - id: alle
+        layout: stories
+        heading: Все примеры применения
+      - id: zahlen
+        layout: stats
+        heading: Примеры применения в цифрах
+        intro: Эти цифры взяты из кода. Подсчёт сделан 25 декабря 2026 г.
+        items:
+          - value: "3"
+            title: роли в {{FIRST_APP_NAME}}, от сотрудников до отдела кадров
+          - value: "4"
+            title: уровня риска для предложений ИИ, их задаёт сервер
+          - value: "2"
+            title: языка интерфейса продукта, английский и турецкий
+          - value: "19"
+            title: встроенных инструментов ИИ
+      - id: stimme
+        layout: pullquote
+        heading: Один принцип в каждом примере
+        items:
+          - text: "ИИ предлагает. Человек решает. Сервер проверяет одобрение, а журнал записывает каждый шаг."
+            title: Принцип платформы
+            role: ИИ с одобрением
+      - id: wo-gearbeitet-wird
+        layout: band
+        align: start
+        image: solution-manufacturing
+        heading: "От цеха до офиса"
+        intro: "Эти примеры служат отправной точкой, а не обещанием. Расскажите нам о своём бизнесе. Мы честно скажем, что уже есть в коде, а что только запланировано."
+        links:
+          - label: "Обсудить ваш случай"
+            to: page:contact
+            query: { intent: demo }
+          - label: "Посмотреть платформу"
+            to: page:platform
+      - id: marken
+        layout: logos
+        heading: Открытые стандарты в каждом примере
+        intro: Примеры применения опираются на открытые стандарты. Поэтому любой может независимо проверить вход, интерфейсы и выгрузку данных.
+        items:
+          - title: OIDC
+          - title: OAuth 2.0
+          - title: PKCE
+          - title: TOTP
+          - title: WebAuthn
+          - title: OpenAPI 3.1
+          - title: JSON
+          - title: CSV
+          - title: HMAC
+          - title: MCP
+      - id: kontakt
+        layout: cta
+        heading: Вашего случая нет среди примеров?
+        intro: Расскажите нам о своём бизнесе. Мы ответим, что код умеет уже сегодня, и честно скажем, что ещё запланировано.
+        links:
+          - label: Попросить о разговоре
+            to: page:contact
+            query: { intent: demo }
+          - label: Посмотреть решения
+            to: page:solutions

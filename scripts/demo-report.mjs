@@ -3,8 +3,8 @@
 import { writeFileSync } from 'node:fs';
 import { demoItems } from './content-data.mjs';
 import { COMPANY, CONTACT_CHANNELS, SOCIAL_LINKS } from '../src/site.config.mjs';
+import { LOCALE_CODES as LOCALES } from '../src/data/registry.mjs';
 
-const LOCALES = ['de-DE', 'en-GB', 'tr-TR'];
 const SETTINGS = {
   'COMPANY.demo': 'Şirket bilgileri (`COMPANY`) örnek değerler taşıyor.',
   'CONTACT_CHANNELS.demo': 'İletişim kanalları (`CONTACT_CHANNELS`) örnek değerler taşıyor.',

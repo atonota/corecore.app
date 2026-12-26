@@ -3,7 +3,8 @@ import { readFileSync, existsSync } from 'node:fs';
 import sharp from 'sharp';
 import { PAGES, model, LOCALE_CODES } from './helpers';
 import { tags, absoluteUrl, decode } from './html';
-import { SITE_URL, SITE_BASE, COMPANY, PRODUCT_NAME } from '../src/site.config.mjs';
+import { SITE_URL, SITE_BASE, COMPANY, PRODUCT_NAME, YANDEX_VERIFICATION } from '../src/site.config.mjs';
+import { LOCALES } from '../src/data/registry.mjs';
 import { BRAND_COLORS } from '../src/data/brand-colors.mjs';
 
 // Search and social metadata (YAYIN.md phase B): basic meta, Open Graph and X, schema.org JSON-LD,
@@ -311,11 +312,16 @@ test('machine files: security.txt, TDM reservation, ai.txt, humans.txt; every pa
     expect(meta(page, 'name', 'tdm-reservation'), file).toEqual(['1']);
     if (!file.endsWith('dist/index.html')) expect(tags(page, 'link').some((l) => l.rel === 'author' && l.href === `${SITE_BASE}humans.txt`), file).toBe(true);
   }
-  // No advertising files, no verification tags, no analytics.
+  // No advertising files, no analytics, and no verification tag except the Yandex one, which is written only
+  // once the owner sets YANDEX_VERIFICATION (src/site.config.mjs; Russian version).
   expect(existsSync('dist/ads.txt')).toBe(false);
   expect(existsSync('dist/app-ads.txt')).toBe(false);
   const home = html('de');
-  expect(home).not.toMatch(/google-site-verification|msvalidate\.01|yandex-verification|gtag\(|googletagmanager|metrika/i);
+  expect(home).not.toMatch(/google-site-verification|msvalidate\.01|gtag\(|googletagmanager|metrika/i);
+  for (const url of ['de', 'ru']) {
+    const tagsFound = meta(html(url), 'name', 'yandex-verification');
+    expect(tagsFound, url).toEqual(YANDEX_VERIFICATION ? [YANDEX_VERIFICATION] : []);
+  }
 });
 
 test('llms.txt follows the llmstxt.org layout', () => {
@@ -324,7 +330,9 @@ test('llms.txt follows the llmstxt.org layout', () => {
   expect(lines[0]).toMatch(/^# \S/);
   expect(lines[2]).toMatch(/^> \S/);
   const sections = lines.filter((l) => l.startsWith('## ')).map((l) => l.slice(3));
-  expect(sections).toEqual(['Deutsch', 'English (UK)', 'Türkçe', 'Optional']);
+  expect(sections).toEqual([...LOCALES.map((l: any) => l.name), 'Optional']);
+  // The Russian version is named as prepared for the coming Russia region, which is not live.
+  expect(llms).toMatch(/Russian version is prepared for the coming Russia region, which is not live yet/);
   for (const l of lines.filter((x) => x.startsWith('- '))) expect(l).toMatch(/^- \[[^\]]+\]\(https:\/\/[^)]+\)(: .+)?$/);
   expect(llms).toContain(`(${SITE_URL}${SITE_BASE}llms-full.txt)`);
 });

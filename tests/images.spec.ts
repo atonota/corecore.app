@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, statSync, existsSync, mkdtempSync, mkdirSync
 import { join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse, stringify } from 'yaml';
-import { PAGES, TEMPLATE_PAGES, model, open } from './helpers';
+import { PAGES, TEMPLATE_PAGES, LOCALE_CODES, model, open } from './helpers';
 import { tags, attrs } from './html';
 import { SITE_BASE, COMPANY, CONTACT_CHANNELS } from '../src/site.config.mjs';
 import { readImages, imageFiles, imageUsage, creditsMarkdown, PROVIDERS, IMAGE_DIR, CREDITS_FILE } from '../scripts/image-data.mjs';
@@ -13,7 +13,7 @@ import { demoItems, imageBlock } from '../scripts/content-data.mjs';
 // rules, the first-view image budget and the owner's photo checklist.
 const images = readImages();
 const ids = Object.keys(images);
-const LOCALES = ['de-DE', 'en-GB', 'tr-TR'];
+const LOCALES = LOCALE_CODES;
 
 const htmlFiles = (dir: string): string[] =>
   readdirSync(dir).flatMap((name) => {
@@ -49,7 +49,7 @@ test.describe('credits and catalogue', () => {
     expect(readFileSync(CREDITS_FILE, 'utf8')).toBe(creditsMarkdown());
   });
 
-  test('catalogue entries: file, focus point, alt text in three locales, allowed source and licence', () => {
+  test('catalogue entries: file, focus point, alt text in every locale, allowed source and licence', () => {
     const files = new Set(imageFiles());
     for (const id of ids) {
       const img = images[id];

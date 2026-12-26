@@ -6,7 +6,8 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 // Sizes: gzip (zlib default level) of the response body for HTML, CSS and JS;
 // raw bytes for fonts, which are already compressed (woff2).
 const BUDGET = { js: 10 * 1024, css: 30 * 1024, font: 90 * 1024, html: 40 * 1024 };
-const ROUTES = ['de', 'de/produkte', 'de/trust-center'];
+// The Russian home page loads one more face (Onest for the Cyrillic letters) and must still fit the font budget.
+const ROUTES = ['de', 'de/produkte', 'de/trust-center', 'ru'];
 const WIDTHS = [320, 1366];
 
 type Row = { url: string; type: string; status: number; raw: number; gzip: number };
@@ -85,15 +86,18 @@ for (const route of ROUTES) {
       expect(measured.css, 'CSS gzip').toBeLessThanOrEqual(BUDGET.css);
       expect(measured.js, 'JS gzip').toBeLessThanOrEqual(BUDGET.js);
       expect(measured.font, 'font bytes').toBeLessThanOrEqual(BUDGET.font);
-      // Only the latin and latin-ext Outfit faces may load; no code font on these pages.
+      // Only the latin and latin-ext Outfit faces may load; no code font on these pages. Russian pages also load
+      // the Cyrillic Onest faces, declared under the same family name (src/styles/fonts.css).
       const fonts = rows.filter((r) => r.type === 'font').map((r) => new URL(r.url).pathname);
-      for (const f of fonts) expect(f).toMatch(/outfit-latin(-ext)?-wght-normal/);
+      const allowed = route.startsWith('ru') ? /outfit-latin(-ext)?-wght-normal|onest-cyrillic(-ext)?-wght-normal/ : /outfit-latin(-ext)?-wght-normal/;
+      for (const f of fonts) expect(f).toMatch(allowed);
+      if (route.startsWith('ru')) expect(fonts.some((f) => /onest-cyrillic-wght-normal/.test(f)), 'Cyrillic face loads').toBe(true);
       // Photos have their own budget (tests/images.spec.ts); here they only have to come from this site.
     });
   }
 }
 
-test('fonts: one preloaded face, swap display, latin and latin-ext files only', async ({ request }) => {
+test('fonts: one preloaded face, swap display, latin and latin-ext files plus the Cyrillic faces only', async ({ request }) => {
   const html = await (await request.get('de')).text();
   const preloads = [...html.matchAll(/<link[^>]+rel="preload"[^>]*>/g)].map((m) => m[0]).filter((l) => /as="font"/.test(l));
   expect(preloads).toHaveLength(1);
@@ -107,7 +111,12 @@ test('fonts: one preloaded face, swap display, latin and latin-ext files only', 
       faces++;
       expect(block, block.slice(0, 120)).toMatch(/font-display:\s*swap/);
       const files = [...block.matchAll(/url\(([^)]+)\)/g)].map((m) => m[1]);
-      for (const f of files) expect(f).toMatch(/(outfit|jetbrains-mono)-latin(-ext)?-/);
+      for (const f of files) expect(f).toMatch(/(outfit|jetbrains-mono)-latin(-ext)?-|onest-cyrillic(-ext)?-wght-normal/);
+      // Onest only ever stands in for Outfit, and only for Cyrillic code points.
+      if (/onest-/.test(block)) {
+        expect(block).toMatch(/font-family:\s*["']?Outfit Variable["']?/);
+        expect(block).not.toMatch(/U\+0000|U\+00[0-9A-F]{2}-/i);
+      }
     }
   }
   expect(faces).toBeGreaterThan(0);

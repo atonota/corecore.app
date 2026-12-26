@@ -26,6 +26,12 @@ export const SITE_BASE = normaliseBase(process.env.SITE_BASE || '/');
 export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_INDEXING === 'true' : true;
 
 /**
+ * Yandex.Webmaster site verification code (Russian version). It needs the owner's Yandex account; while it is
+ * empty, no verification tag is written. Paste only the code (the content value), not the whole tag.
+ */
+export const YANDEX_VERIFICATION = '';
+
+/**
  * IndexNow (Bing, Yandex and others): the key is public by design and served as /<key>.txt.
  * After each deploy the workflow sends the sitemap addresses, but only while SEARCH_INDEXING is true.
  */

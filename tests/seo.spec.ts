@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { PAGES, model, LOCALE_CODES } from './helpers';
+import { LOCALES } from '../src/data/registry.mjs';
 import { tags, absoluteUrl, section, textOf } from './html';
 import { SITE_BASE } from '../src/site.config.mjs';
 
@@ -13,7 +14,7 @@ test('every page: canonical, hreflang and language selector follow the content m
     const html = await (await request.get(p.url)).text();
     const links = tags(html, 'link');
     const canonical = links.filter((l) => l.rel === 'canonical').map((l) => l.href);
-    // Regional codes and x-default; the language-only codes (en, de, tr) repeat them (tests/seo-framework.spec.ts).
+    // Regional codes and x-default; the language-only codes (en, de, tr, ru) repeat them (tests/seo-framework.spec.ts).
     const alternates = Object.fromEntries(links.filter((l) => l.rel === 'alternate' && l.hreflang && (l.hreflang.includes('-'))).map((l) => [l.hreflang, l.href]));
     const published = model.alternates(p.key).filter((a: any) => a.route);
     if (p.noindex) {
@@ -29,10 +30,10 @@ test('every page: canonical, hreflang and language selector follow the content m
       for (const href of Object.values(alternates)) expect(href, p.url).toMatch(/^https:\/\//);
       seen.set(absoluteUrl(p.url), alternates);
     }
-    // Language selector: Deutsch, English (UK), Türkçe; links go to the same record in the other locale.
+    // Language selector: Deutsch, English (UK), Türkçe, Русский; links go to the same record in the other locale.
     const list = section(html, /<ul class="sub-list" id="sub-language"[^>]*>/, '</ul>');
     const items = [...list.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => m[1]);
-    expect(items.map((i) => textOf(i.replace(/<span class="lang-note">[\s\S]*?<\/span>/, ''))), p.url).toEqual(['Deutsch', 'English (UK)', 'Türkçe']);
+    expect(items.map((i) => textOf(i.replace(/<span class="lang-note">[\s\S]*?<\/span>/, ''))), p.url).toEqual(LOCALES.map((l: any) => l.name));
     LOCALE_CODES.forEach((locale, i) => {
       const target = model.get(p.key, locale);
       if (locale === p.locale) expect(items[i], p.url).toContain('aria-current="true"');
@@ -90,12 +91,12 @@ test('root page forwards to the German home page, is not indexed and has a visib
   await expect(page).toHaveURL(/\/de$/);
 });
 
-test('unknown address: status 404 with the page in all three languages', async ({ page }) => {
+test('unknown address: status 404 with the page in every language', async ({ page }) => {
   const res = await page.goto('tr/olmayan-sayfa');
   expect(res?.status()).toBe(404);
   await expect(page.locator('h1')).toHaveCount(1);
   for (const lang of LOCALE_CODES) await expect(page.locator(`main [lang="${lang}"]`)).toHaveCount(1);
-  await expect(page.locator('main a.btn')).toHaveCount(3);
+  await expect(page.locator('main a.btn')).toHaveCount(LOCALE_CODES.length);
   // Addresses with a trailing slash answer with an identical copy whose canonical has no slash.
   const copy = await page.request.get('de/produkte/');
   expect(copy.status()).toBe(200);

@@ -9,19 +9,34 @@ import { formatDate, formatPrice } from '../src/i18n/format.mjs';
 const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]));
 
 test('message files have identical, non-empty keys', () => {
-  const keys = (l: string) => Object.keys(messages[l]).sort();
+  // Plural messages ("<key>.one", "<key>.other") follow each language's Intl.PluralRules categories: German,
+  // English and Turkish need one and other, Russian needs one, few, many and other. So the category part is
+  // compared as "<plural>", and each language must hold every category it needs.
+  const CATEGORY = /\.(zero|one|two|few|many|other)$/;
+  const pluralBases = (l: string) => new Set(Object.keys(messages[l]).filter((k) => k.endsWith('.one')).map((k) => k.slice(0, -'.one'.length)));
+  const sourcePlurals = pluralBases('de-DE');
+  const baseOf = (k: string) => k.replace(CATEGORY, '');
+  const shape = (l: string) => [...new Set(Object.keys(messages[l]).map((k) => (sourcePlurals.has(baseOf(k)) ? `${baseOf(k)}.<plural>` : k)))].sort();
+  const names = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
   for (const l of LOCALE_CODES) {
-    expect(keys(l), l).toEqual(keys('de-DE'));
+    expect(shape(l), l).toEqual(shape('de-DE'));
     for (const [k, v] of Object.entries(messages[l])) expect(String(v).trim(), `${l} ${k}`).not.toBe('');
-    // Named placeholders match the source locale.
-    for (const k of keys(l)) {
-      const names = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
-      expect(names(messages[l][k]), `${l} ${k}`).toEqual(names(messages['de-DE'][k]));
+    const needed = new Intl.PluralRules(l).resolvedOptions().pluralCategories;
+    for (const base of sourcePlurals) {
+      for (const c of needed) expect(messages[l], `${l} ${base}.${c}`).toHaveProperty([`${base}.${c}`]);
+      // No category the language does not use.
+      const extra = Object.keys(messages[l]).filter((k) => baseOf(k) === base && !needed.includes(k.slice(base.length + 1) as Intl.LDMLPluralRule));
+      expect(extra, `${l} ${base}`).toEqual([]);
+    }
+    // Named placeholders match the source locale (a plural form matches the source's "other" form).
+    for (const k of Object.keys(messages[l])) {
+      const source = sourcePlurals.has(baseOf(k)) ? `${baseOf(k)}.other` : k;
+      expect(names(messages[l][k]), `${l} ${k}`).toEqual(names(messages['de-DE'][source]));
     }
   }
 });
 
-test('glossary has every term in all three languages', () => {
+test('glossary has every term in every site language', () => {
   const glossary = JSON.parse(readFileSync('src/i18n/glossary.json', 'utf8'));
   expect(glossary.terms.length).toBeGreaterThan(10);
   for (const term of glossary.terms) for (const l of LOCALE_CODES) expect(String(term[l] || '').trim(), `${term.id} ${l}`).not.toBe('');
@@ -31,6 +46,7 @@ const STOPWORDS: Record<string, RegExp> = {
   'de-DE': /(?<!\p{L})(und|der|die|das|nicht|mit|für|ist|eine|oder|Sie)(?!\p{L})/u,
   'en-GB': /(?<!\p{L})(the|The|and|with|your|you|You|are|this|This|that|from|which|our|Our)(?!\p{L})/u,
   'tr-TR': /(?<!\p{L})(ve|bir|bu|Bu|için|ile|değil|olarak|gibi|daha)(?!\p{L})/u,
+  'ru-RU': /(?<!\p{L})(и|не|что|для|это|Это|как|или|если|Если)(?!\p{L})/u,
 };
 
 test('every page: right lang, dates and prices in the page locale, no other language in the main text', async ({ request }) => {

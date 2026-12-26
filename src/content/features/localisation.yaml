@@ -12,7 +12,7 @@ translations:
     title: Gemacht für die Türkei
     summary: Türkische Formate für Zahlen, Datum, Geld und Telefon. Die Suche kennt das I mit und ohne Punkt. Die Oberfläche gibt es auf Englisch und Türkisch.
     body: |
-      {{PRODUCT_NAME}} ist für Firmen in der Türkei gebaut. Die Türkei ist heute der einzige offene Markt. Die Oberfläche des Produkts gibt es auf Englisch und Türkisch. Diese Website hat drei Sprachen, das Produkt hat zwei.
+      {{PRODUCT_NAME}} ist für Firmen in der Türkei gebaut. Die Türkei ist heute der einzige offene Markt. Die Oberfläche des Produkts gibt es auf Englisch und Türkisch. Diese Website hat vier Sprachen, das Produkt hat zwei.
 
       ## Was das für Sie bedeutet
 
@@ -65,7 +65,7 @@ translations:
     title: Made for Türkiye
     summary: Turkish formats for numbers, dates, money and phone numbers. Search knows the dotted and the dotless I. The interface is in English and Turkish.
     body: |
-      {{PRODUCT_NAME}} is built for companies in Türkiye. Today Türkiye is the only open market. The product interface is available in English and Turkish. This website has three languages, the product has two.
+      {{PRODUCT_NAME}} is built for companies in Türkiye. Today Türkiye is the only open market. The product interface is available in English and Turkish. This website has four languages, the product has two.
 
       ## What this means for you
 
@@ -118,7 +118,7 @@ translations:
     title: Türkiye için hazır
     summary: Sayı, tarih, para ve telefon Türkiye biçimiyle görünür. Arama noktalı ve noktasız I harfini tanır. Ürün İngilizce ve Türkçe kullanılır.
     body: |
-      {{PRODUCT_NAME}}, Türkiye'deki şirketler için yapıldı. Bugün tek açık pazar Türkiye'dir. Ürünün ekranları İngilizce ve Türkçedir. Bu web sitesinin üç dili vardır. Ürünün ise iki dili vardır.
+      {{PRODUCT_NAME}}, Türkiye'deki şirketler için yapıldı. Bugün tek açık pazar Türkiye'dir. Ürünün ekranları İngilizce ve Türkçedir. Bu web sitesinin dört dili vardır. Ürünün ise iki dili vardır.
 
       ## Bu sizin için ne anlama gelir?
 
@@ -165,3 +165,56 @@ translations:
             text: Evet. Arama, noktalı ve noktasız I harfi için Türkçe kurallara uyar.
           - title: İl ve ilçe listesinin tamamı üründe var mı?
             text: Hayır. Bir yönetici doğrulanmış bir listeyi yükler.
+  ru-RU:
+    status: published
+    slug: turetskie-formaty
+    title: Сделано для Турции
+    summary: Турецкие форматы для чисел, дат, денег и телефонов. Поиск различает I с точкой и без точки. Интерфейс продукта на английском и турецком.
+    body: |
+      {{PRODUCT_NAME}} создан для компаний в Турции. Сегодня Турция единственный открытый рынок. Интерфейс продукта доступен на английском и турецком языках. У этого сайта четыре языка, у продукта два. Русского интерфейса у продукта пока нет.
+
+      ## Что это значит для вас
+
+      - Ваша команда видит числа, даты и суммы в привычном формате.
+      - Поиск находит и имена с буквами İ и ı.
+      - Телефоны и адреса следуют постоянному формату.
+
+      ## Числа, даты и часовые пояса
+
+      - Число выглядит так: 1.234,50.
+      - Дата выглядит так: 25.12.2026.
+      - Суммы в лирах показывают знак лиры, точку между тысячами и запятую перед курушами.
+      - Каждый человек видит время в своём часовом поясе. Сохранённый момент при этом не меняется.
+
+      ## Поиск с İ и ı
+
+      Поиск следует турецким правилам для буквы I. Поиск по слову «izmir» находит «İZMİR». Заглавная I без точки соответствует строчной ı без точки. Если перевода нет, система показывает понятный текст вместо внутреннего ключа.
+
+      ## Телефон и адрес
+
+      - Система хранит турецкие номера телефонов в международном формате E.164. Недостающие цифры она никогда не придумывает.
+      - Провинция и район связаны. Когда провинция меняется, система очищает старый район.
+      - Полного официального списка провинций и районов в комплекте нет. Администратор загружает проверенный список.
+      - Экраны показывают только последние цифры идентификационного номера.
+
+      ## Налоги и курсы валют
+
+      - Система приносит турецкие шаблоны НДС на 20, 10 и 1 процент. Человек выбирает нужный шаблон.
+      - Человек с нужным правом вручную загружает ежедневный бюллетень курсов центрального банка. Система отклоняет бюллетень старше семи дней.
+      - Сумма в иностранной валюте хранится вместе с курсом, датой курса и источником.
+      - {{PRODUCT_NAME}} не выставляет турецкие электронные счета от имени вашей компании. Подробнее в разделе [«Подписка и оплата»](feature:billing).
+
+      ## Текущее состояние
+
+      Код этих функций влит в основную ветку и покрыт тестами. Среды пока не установлены. Установку выполняет наш руководитель DevOps. Технические подробности есть на сайте [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Вопросы о турецких форматах
+        items:
+          - title: На каких языках доступен интерфейс?
+            text: Интерфейс доступен на английском и турецком. Язык по умолчанию английский (en-GB). Русского интерфейса пока нет.
+          - title: Находит ли поиск слова с İ и ı?
+            text: Да. Поиск следует турецким правилам для I с точкой и без точки.
+          - title: Входит ли в комплект полный список провинций и районов?
+            text: Нет. Администратор загружает проверенный список.

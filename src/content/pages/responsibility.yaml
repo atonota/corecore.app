@@ -57,7 +57,7 @@ translations:
             title: KI schlägt nur vor
             text: Im Produkt ist jede schreibende KI-Aktion ein Vorschlag mit Vorschau. Ein Mensch gibt ihn frei. Mehr unter [KI mit Freigabe](feature:ai-approval).
           - icon: globe
-            title: Drei Sprachen auf dieser Website
+            title: Vier Sprachen auf dieser Website
             text: Deutsch, Englisch und Türkisch sind auf dieser Website gleichwertig. Die Produktoberfläche spricht Englisch und Türkisch.
       - id: nachpruefbar
         layout: band
@@ -145,7 +145,7 @@ translations:
             title: AI only proposes
             text: In the product, every AI action that writes data is a proposal with a preview. A person approves it. Read more under [AI with approval](feature:ai-approval).
           - icon: globe
-            title: Three languages on this website
+            title: Four languages on this website
             text: German, English and Turkish have equal standing on this website. The product interface speaks English and Turkish.
       - id: nachpruefbar
         layout: band
@@ -233,7 +233,7 @@ translations:
             title: Yapay zekâ yalnız önerir
             text: Yapay zekâ üründe veri yazmak isterse önizlemeli bir öneri hazırlar. Öneriyi bir kişi onaylar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
           - icon: globe
-            title: Bu sitede üç dil
+            title: Bu sitede dört dil
             text: Bu sitede Almanca, İngilizce ve Türkçe eşit değerdedir. Ürünün ekranları İngilizce ve Türkçedir.
       - id: nachpruefbar
         layout: band
@@ -267,3 +267,91 @@ translations:
           - date: "2026-12-25"
             title: Arama motorlarına açık site
             text: Ürün sahibi bu siteyi arama motorlarına ve yapay zekâ yanıt hizmetlerine açtı. Yapay zekâ eğitimi için metin toplayan programlar dışarıda kalır.
+  ru-RU:
+    status: published
+    title: Наша ответственность
+    summary: Открытый код, доступные страницы, мало данных и ИИ, который только предлагает. Здесь названы только принципы, которые можно проверить в коде и на сайте.
+    body: |
+      Программы влияют на то, как люди проводят свой рабочий день. Поэтому нам важны открытый код, доступность и бережное обращение с данными. На этой странице перечислены только принципы, которые вы можете проверить в коде или на этом сайте.
+    sections:
+      - id: zahlen
+        layout: stats
+        heading: Цифры этого сайта и продукта
+        intro: По состоянию на 25 декабря 2026 г.
+        items:
+          - value: "320 px"
+            title: самая узкая ширина экрана, на которой проверяется этот сайт
+          - value: "0"
+            title: cookie, которые этот сайт устанавливает сегодня
+          - value: "4"
+            title: "языка этого сайта: немецкий, английский, турецкий и русский"
+          - value: "2"
+            title: "языка интерфейса продукта: английский и турецкий"
+      - id: felder
+        layout: cards
+        heading: Где мы действуем
+        items:
+          - title: Доступность
+            icon: people
+            text: Этот сайт стремится соответствовать WCAG 2.2 на уровне AA. Автоматические проверки проходят при ширине 320 и 1366 пикселей. Подробнее читайте в [заявлении о доступности](page:accessibility).
+          - title: Мало данных в продукте
+            icon: privacy
+            text: Секретные поля и пароли никогда не попадают в модель ИИ. Персональные данные маскируются, прежде чем покинуть сервер. Номера удостоверений личности видны только в сокращённом виде. Из загруженных изображений удаляются метаданные.
+          - title: Открытые программы
+            icon: open
+            text: Исходный код открыт. Ядро распространяется по лицензии MIT. Одно расширение для панели управления хостингом распространяется по лицензии AGPL-3.0. Документация ядра распространяется по лицензии CC BY 4.0.
+      - id: grundsaetze
+        layout: iconlist
+        heading: Наши принципы в повседневной работе
+        intro: Каждый из этих принципов вы можете проверить в коде или на этом сайте.
+        items:
+          - icon: people
+            title: Удобно для всех
+            text: Страницы должны работать с клавиатурой, с программой экранного доступа и с увеличенным текстом. Если вы выберете это в настройках системы, анимации станет меньше.
+          - icon: phone
+            title: Сначала маленькие экраны
+            text: Мы начинаем с ширины 320 пикселей. Так никому не нужно покупать новое устройство.
+          - icon: lock
+            title: Без отслеживания
+            text: Сегодня этот сайт не загружает сервисы аналитики и рекламы и не устанавливает cookie. Ваш выбор согласия хранится в вашем браузере.
+          - icon: shield
+            title: Наши тексты не используются для обучения ИИ
+            text: Этот сайт закрыт для роботов, которые собирают тексты для обучения моделей ИИ. Поисковые системы и сервисы ответов на базе ИИ могут читать и цитировать страницы.
+          - icon: assistant
+            title: ИИ только предлагает
+            text: В продукте каждое действие ИИ, которое записывает данные, является предложением с предварительным просмотром. Его одобряет человек. Подробнее читайте в разделе [ИИ с одобрением](feature:ai-approval).
+          - icon: globe
+            title: Четыре языка на этом сайте
+            text: Немецкий, английский, турецкий и русский языки на этом сайте равноправны. Интерфейс продукта доступен на английском и турецком языках. Русского языка в интерфейсе пока нет.
+      - id: nachpruefbar
+        layout: band
+        align: end
+        image: report-mittelstand
+        heading: "Ответственность, которую можно проверить"
+        intro: "Принципы на стене ничего не стоят. Поэтому мы показываем, как обращаемся с данными, кодом и людьми. Проверяйте нас по каждому предложению."
+        links:
+          - label: "Открыть центр доверия"
+            to: page:trust
+          - label: "Поговорить с нами"
+            to: page:contact
+            query: { intent: general }
+      - id: meilensteine
+        layout: timeline
+        heading: Шаги, которые мы уже сделали
+        intro: Каждый шаг вы можете проверить в записях проекта, в репозитории продукта или на этом сайте.
+        items:
+          - date: "2026-11-22"
+            title: Требования безопасности записаны
+            text: "Проект записывает свои требования безопасности. До начала любой работы даются ответы на три вопроса. Кому это разрешено? Чьи это данные? Что видно человеку без входа?"
+          - date: "2026-11-30"
+            title: Независимость от бренда
+            text: Запись решения 0024 устанавливает правило. В коде продукта нет названий брендов.
+          - date: "2026-12-01"
+            title: Тексты этого сайта не используются для обучения ИИ
+            text: Владелец продукта решает, что роботы для обучения ИИ не могут читать этот сайт. Для репозиториев обоих продуктов включено закрытое сообщение об уязвимостях.
+          - date: "2026-12-22"
+            title: Ответы не раскрывают инфраструктуру
+            text: Запись решения 0030 устанавливает правило. Ответы сервера, cookie и страницы ошибок не показывают, какие программы работают внутри.
+          - date: "2026-12-25"
+            title: Открыт для поисковых систем
+            text: Владелец продукта открывает этот сайт для поисковых систем и сервисов ответов на базе ИИ. Роботы для обучения ИИ по-прежнему не допускаются.

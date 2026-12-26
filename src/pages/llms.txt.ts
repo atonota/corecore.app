@@ -16,7 +16,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${plain(home.tr.summary)}`,
     '',
-    `This is the customer site of ${PRODUCT_NAME} for company owners and IT managers, in German (the main language), British English and Turkish. Each page exists in all three languages; the links below are grouped by language. The technical documentation lives on the sister site ${DEV_SITE_URL}.`,
+    `This is the customer site of ${PRODUCT_NAME} for company owners and IT managers, in German (the main language), British English, Turkish and Russian. Each page exists in every language; the links below are grouped by language. The Russian version is prepared for the coming Russia region, which is not live yet. No service is offered there yet. The technical documentation lives on the sister site ${DEV_SITE_URL}.`,
     '',
     `Product status: the code of all five delivery stages (PoC, MVP, post-MVP, Scale, Enterprise) is merged into the main branch and tested. The environments are not installed yet; the DevOps lead carries out the installation. Status labels on the pages say what is built, in progress or planned. The product interface is in English and Turkish. The core is open source under the MIT licence; one hosting control panel extension is under AGPL-3.0 and the HR application for Türkiye is under GPL-3.0. The site names no customers: the use cases describe kinds of companies.`,
     '',
@@ -29,7 +29,7 @@ export const GET: APIRoute = async () => {
     lines.push('');
   }
   lines.push('## Optional', '');
-  lines.push(`- [Full text of every page](${new URL('llms-full.txt', site).href}): the main text of all published pages in the three languages, as plain text`);
+  lines.push(`- [Full text of every page](${new URL('llms-full.txt', site).href}): the main text of all published pages in every language, as plain text`);
   for (const { prefix, name } of LOCALES) lines.push(`- [News feed, ${name}](${new URL(`${prefix}/feed.xml`, site).href}): guides, news and platform pages as an Atom feed`);
   lines.push(`- [Sitemap](${new URL('sitemap.xml', site).href}): every page with its language versions and last change`);
   lines.push('');

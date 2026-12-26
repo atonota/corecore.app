@@ -8,6 +8,7 @@ home-hero:
     de-DE: Vorschlag in AI Studio wartet auf Freigabe. Beispieldaten.
     en-GB: AI Studio proposal awaiting approval. Sample data.
     tr-TR: Asistan bir değişiklik öneriyor. Örnek veri.
+    ru-RU: "Предложение в AI Studio ждёт одобрения. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai (mode Take action, delivery date change)
@@ -22,6 +23,7 @@ products-hero:
     de-DE: Startseite „Ausstehend“ des Panels. Beispieldaten.
     en-GB: Panel home page 'Pending'. Sample data.
     tr-TR: Panelin ana sayfası görünüyor. Örnek veri.
+    ru-RU: "Главная страница панели «Pending». Данные условные."
   credit:
     provider: own
     photo: panel screen /
@@ -36,6 +38,7 @@ services-hero:
     de-DE: Formular für allgemeine Einstellungen. Beispieldaten.
     en-GB: "General settings form: language and region, time zone, date, time and number formats, and session. Sample data."
     tr-TR: Genel ayarlar formu görünüyor. Örnek veri.
+    ru-RU: "Форма общих настроек: язык и регион, часовой пояс, форматы даты, времени и чисел, сеанс. Данные условные."
   credit:
     provider: own
     photo: panel screen /settings
@@ -50,6 +53,7 @@ solutions-hero:
     de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Beispieldaten.
     en-GB: Leave requests list with status filters and one pending request in a table. Sample data.
     tr-TR: İzin talepleri listesi görünüyor. Örnek veri.
+    ru-RU: "Список заявок на отпуск с фильтрами по статусу. В таблице одна заявка ждёт решения. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr
@@ -64,6 +68,7 @@ customers-hero:
     de-DE: Wiederverkäuferansicht der Kundenseite. Beispieldaten.
     en-GB: Reseller view of the Customers page. Sample data.
     tr-TR: Bayi hesabıyla müşteriler sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница клиентов в режиме реселлера. Данные условные."
   credit:
     provider: own
     photo: panel screen /customers (scenario rol-reseller-admin)
@@ -78,6 +83,7 @@ resources-hero:
     de-DE: Startansicht von AI Studio. Türkische Oberfläche. Beispieldaten.
     en-GB: AI Studio start screen. Turkish interface. Sample data.
     tr-TR: AI Studio açılış ekranı görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Стартовый экран AI Studio. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai
@@ -92,6 +98,7 @@ company-hero:
     de-DE: Verwaltungsseite. Beispieldaten.
     en-GB: "Administration page: user list with active and disabled users, an Invite button and the roles section. Sample data."
     tr-TR: Yönetim sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница администрирования: активные и отключённые пользователи, кнопка приглашения и роли. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration
@@ -106,6 +113,7 @@ trust-hero:
     de-DE: Vorschlag mit hohem Risiko. Beispieldaten.
     en-GB: High-risk proposal. Sample data.
     tr-TR: Asistan bir siparişi iptal etmeyi öneriyor. Örnek veri.
+    ru-RU: "Предложение с высоким риском. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai (mode Take action, order cancellation)
@@ -120,6 +128,7 @@ support-hero:
     de-DE: Befehlsfeld im Suchmodus mit gefundenen Datensätzen zur Suche „örnek veri“ (Beispieldaten). Beispieldaten.
     en-GB: Command field in search mode with matching records for the query 'örnek veri' (sample data). Sample data.
     tr-TR: Arama kutusuna “örnek veri” yazılmış. Örnek veri.
+    ru-RU: "Поле команд в режиме поиска: найденные записи по запросу «örnek veri» (пример данных). Данные условные."
   credit:
     provider: own
     photo: panel screen / (command field in Search mode)
@@ -134,6 +143,7 @@ contact-hero:
     de-DE: Anmeldebildschirm mit der Hauptschaltfläche zur Anmeldung und Schaltflächen für weitere Anmeldeplattformen. Beispieldaten.
     en-GB: Sign-in screen with the main sign-in button and buttons for other sign-in platforms. Sample data.
     tr-TR: Oturum açma ekranı görünüyor. Örnek veri.
+    ru-RU: "Экран входа: главная кнопка входа и кнопки других платформ для входа. Данные условные."
   credit:
     provider: own
     photo: panel screen / (scenario oturum-kapali)
@@ -148,6 +158,7 @@ news-hero:
     de-DE: Startseite mit einem Zähler für ungelesene Benachrichtigungen in der oberen Leiste. Beispieldaten.
     en-GB: Home page with an unread notifications counter showing 3 in the top bar. Sample data.
     tr-TR: Üst çubukta okunmamış bildirim sayacı var. Örnek veri.
+    ru-RU: "Главная страница. В верхней панели счётчик показывает 3 непрочитанных уведомления. Данные условные."
   credit:
     provider: own
     photo: panel screen / (scenario uc-okunmamis-bildirim)
@@ -162,6 +173,7 @@ careers-hero:
     de-DE: Datensatzformular eines Beispieldatensatzes. Beispieldaten.
     en-GB: "Record form for a sample record: title, description and linked record fields, draft status and a Save button. Sample data."
     tr-TR: Bir kaydın formu açık. Örnek veri.
+    ru-RU: "Форма записи: название, описание, связанные записи, статус черновика и кнопка сохранения. Данные условные."
   credit:
     provider: own
     photo: panel screen /ornek/örnek-kayıt/ORNEK-0003
@@ -176,6 +188,7 @@ partners-hero:
     de-DE: Kundenseite für die Rolle Reseller Assistant. Beispieldaten.
     en-GB: Customers page for the Reseller Assistant role. Sample data.
     tr-TR: Bayi asistanı rolüyle müşteriler sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница клиентов для роли Reseller Assistant. Данные условные."
   credit:
     provider: own
     photo: panel screen /customers (scenario rol-reseller-assistant)
@@ -190,6 +203,7 @@ suppliers-hero:
     de-DE: Seite Datenübertragung. Beispieldaten.
     en-GB: "Data transfer page: import records from a file, export a list, and request a copy of your personal data. Sample data."
     tr-TR: Veri aktarımı sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница переноса данных: импорт из файла, выгрузка списка и запрос копии ваших персональных данных. Данные условные."
   credit:
     provider: own
     photo: panel screen /data-transfer
@@ -204,6 +218,7 @@ responsibility-hero:
     de-DE: "Einstellungen zum Markenauftritt: Logo hochladen sowie Haupt- und Akzentfarbe. Beispieldaten."
     en-GB: "Branding settings: logo upload and primary and accent colours. Sample data."
     tr-TR: Marka ayarları görünüyor. Örnek veri.
+    ru-RU: "Настройки фирменного стиля: загрузка логотипа, основной и акцентный цвета. Данные условные."
   credit:
     provider: own
     photo: panel screen /settings/branding
@@ -218,6 +233,7 @@ governance-hero:
     de-DE: Verwaltungsseite, gescrollt zu Benutzerberechtigungen, Zugriffsregeln und Änderungsprotokoll. Beispieldaten.
     en-GB: Administration page scrolled to user permissions, access rules and the change log. Sample data.
     tr-TR: Yönetim sayfasında kullanıcı izinleri görünüyor. Örnek veri.
+    ru-RU: "Страница администрирования: права пользователей, правила доступа и журнал изменений. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration (scrolled)
@@ -232,6 +248,7 @@ investors-hero:
     de-DE: "Startseite ohne offene Freigaben: Statt der Freigabekarte erscheint ein Hinweis auf den leeren Zustand. Beispieldaten."
     en-GB: "Home page with nothing awaiting approval: an empty-state message replaces the approval card. Sample data."
     tr-TR: Ana sayfada onay bekleyen iş yok. Örnek veri.
+    ru-RU: "Главная страница без заявок на одобрение: вместо карточки одобрения показано сообщение. Данные условные."
   credit:
     provider: own
     photo: panel screen / (scenario ana-sayfa-bos)
@@ -246,6 +263,7 @@ speak-up-hero:
     de-DE: Dialog „Berechtigung hinzufügen“ mit Feldern für Benutzer, Datensatztyp und Wert sowie drei Optionen. Beispieldaten.
     en-GB: "'Add permission' dialog with user, record type and value fields and three options. Sample data."
     tr-TR: İzin ekleme penceresi açık. Örnek veri.
+    ru-RU: "Окно «Add permission»: поля пользователя, типа записи и значения, три варианта. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration (Add permission)
@@ -260,6 +278,7 @@ product-platform:
     de-DE: Allgemeine Datensatzliste für einen Beispieltyp mit gespeicherter Ansicht. Beispieldaten.
     en-GB: Generic record list for a sample record type, with saved view, search, sorting and linked record IDs. Sample data.
     tr-TR: Örnek kayıtların listesi görünüyor. Örnek veri.
+    ru-RU: "Общий список записей: сохранённое представление, поиск, сортировка и связанные записи. Данные условные."
   credit:
     provider: own
     photo: panel screen /ornek/örnek-kayıt
@@ -274,6 +293,7 @@ product-hrms:
     de-DE: Liste der Urlaubsanträge mit geöffneter Prüfung eines Antrags. Beispieldaten.
     en-GB: "Leave requests list with the review section open for one request: dates, leave type and an approval checkbox. Sample data."
     tr-TR: Bir izin talebinin inceleme bölümü açık. Örnek veri.
+    ru-RU: "Список заявок на отпуск с открытой проверкой одной заявки: даты, вид отпуска, флажок одобрения. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr (Review button)
@@ -288,6 +308,7 @@ product-crm:
     de-DE: Liste der Kommunikationsdatensätze mit Typfilter und zwei Beispieleinträgen, einer E-Mail und einem Anruf. Beispieldaten.
     en-GB: Communication records list with a type filter and two sample entries, one email and one phone call. Sample data.
     tr-TR: İletişim kayıtları listesi görünüyor. Örnek veri.
+    ru-RU: "Список записей о коммуникациях с фильтром по типу: письмо и телефонный звонок. Данные условные."
   credit:
     provider: own
     photo: panel screen /crm/Communication
@@ -302,6 +323,7 @@ product-webshop:
     de-DE: Antwort von AI Studio auf eine Anfrage nach der Wochenübersicht. Beispieldaten.
     en-GB: "AI Studio answer to a weekly sales summary request: tool steps, key figures and a daily revenue bar chart. Sample data."
     tr-TR: Asistan haftalık satış özetini gösteriyor. Örnek veri.
+    ru-RU: "Ответ AI Studio на запрос недельной сводки продаж: шаги, ключевые цифры и график выручки. Данные условные."
   credit:
     provider: own
     photo: "panel screen /panel/ai (prompt: weekly sales summary)"
@@ -316,6 +338,7 @@ service-rollout:
     de-DE: Personaleinstellungen mit zwei Optionen für Urlaubsbenachrichtigungen. Beispieldaten.
     en-GB: HR settings with two leave notification options. Sample data.
     tr-TR: İnsan kaynakları ayarları görünüyor. Örnek veri.
+    ru-RU: "Кадровые настройки с двумя вариантами уведомлений об отпуске. Данные условные."
   credit:
     provider: own
     photo: panel screen /settings/hr
@@ -330,6 +353,7 @@ service-training:
     de-DE: Seitenleiste des Assistenten neben der Startseite mit einem sechsstufigen Beispielablauf. Beispieldaten.
     en-GB: Assistant side panel next to the home page. Sample data.
     tr-TR: Asistan paneli sağda açık. Örnek veri.
+    ru-RU: "Боковая панель ассистента рядом с главной страницей. Данные условные."
   credit:
     provider: own
     photo: panel screen / (assistant button in the top bar)
@@ -344,6 +368,7 @@ service-integration:
     de-DE: Seite der KI-Anbieter mit geöffnetem Formular für eine neue Verbindung beim Schritt Kategorie. Beispieldaten.
     en-GB: AI providers page with the new connection form open at the category step. Sample data.
     tr-TR: Yeni bağlantı formu açık. Örnek veri.
+    ru-RU: "Страница поставщиков ИИ: форма нового подключения открыта на шаге выбора категории. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration/ai-providers (Add API)
@@ -358,6 +383,7 @@ service-care:
     de-DE: Seite der KI-Anbieter. Beispieldaten.
     en-GB: AI providers page. Sample data.
     tr-TR: Yapay zekâ sağlayıcıları sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница поставщиков ИИ. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration/ai-providers
@@ -372,6 +398,7 @@ solution-ai:
     de-DE: Startansicht von AI Studio. Beispieldaten.
     en-GB: AI Studio start screen. Sample data.
     tr-TR: AI Studio açılış ekranı görünüyor. Örnek veri.
+    ru-RU: "Стартовый экран AI Studio. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai
@@ -386,6 +413,7 @@ solution-leave:
     de-DE: "Formular für einen neuen Urlaubsantrag: Person, Resturlaub, Urlaubsart, Beginn, Ende und Beschreibung. Beispieldaten."
     en-GB: "New leave request form: person, remaining leave, leave type, start and end date and a description. Sample data."
     tr-TR: Yeni izin talebi formu görünüyor. Örnek veri.
+    ru-RU: "Форма новой заявки на отпуск: сотрудник, остаток отпуска, вид отпуска, даты и описание. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr/new
@@ -400,6 +428,7 @@ solution-manufacturing:
     de-DE: AI Studio schlägt eine Regel für Bestandswarnungen als bearbeitbares Formular vor (Name, Schwelle, Kanal). Beispieldaten.
     en-GB: AI Studio proposes a stock alert rule as an editable form. Sample data.
     tr-TR: Asistan stok uyarısı için bir kural öneriyor. Örnek veri.
+    ru-RU: "AI Studio предлагает правило оповещения об остатках в виде редактируемой формы. Данные условные."
   credit:
     provider: own
     photo: "panel screen /panel/ai (prompt: stock alert automation)"
@@ -414,6 +443,7 @@ solution-retail:
     de-DE: "AI Studio nach der Freigabe: Hinweis, dass die Freigabe gesendet wurde, und eine Ergebniskarte. Beispieldaten."
     en-GB: "AI Studio after approval: a note that the approval was sent and a result card. Sample data."
     tr-TR: Onay verildi. Örnek veri.
+    ru-RU: "AI Studio после одобрения: сообщение об отправке одобрения и карточка результата. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai (after Approve)
@@ -428,6 +458,7 @@ story-nordlicht:
     de-DE: Formular für einen neuen Urlaubsantrag mit geöffneter Liste der Urlaubsarten. Beispieldaten.
     en-GB: New leave request form with the leave type list open. Sample data.
     tr-TR: İzin talebi formunda izin türü listesi açık. Örnek veri.
+    ru-RU: "Форма новой заявки на отпуск с открытым списком видов отпуска. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr/new (leave type list open)
@@ -442,6 +473,7 @@ story-atlas:
     de-DE: Wiederverkäuferansicht der Kundenseite. Türkische Oberfläche. Beispieldaten.
     en-GB: Reseller view of the Customers page. Turkish interface. Sample data.
     tr-TR: Bayi hesabıyla müşteriler sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Страница клиентов в режиме реселлера. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /customers (scenario rol-reseller-admin)
@@ -456,6 +488,7 @@ story-brightwell:
     de-DE: Kontoseite. Beispieldaten.
     en-GB: Account page. Sample data.
     tr-TR: Hesap sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница учётной записи. Данные условные."
   credit:
     provider: own
     photo: panel screen /account
@@ -470,6 +503,7 @@ guide-ai-approval:
     de-DE: "Seite für KI-Vorgänge: Der Verlauf der Vorschläge ist leer („Keine Datensätze gefunden“). Beispieldaten."
     en-GB: "AI operations page: the proposal history is empty ('No records were found'). Sample data."
     tr-TR: Yapay zekâ işlemleri sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница операций ИИ: история предложений пуста («No records were found»). Данные условные."
   credit:
     provider: own
     photo: panel screen /ai-operations
@@ -484,6 +518,7 @@ guide-data:
     de-DE: Seite Datenübertragung. Türkische Oberfläche. Beispieldaten.
     en-GB: Data transfer page. Turkish interface. Sample data.
     tr-TR: Veri aktarımı sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Страница переноса данных. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /data-transfer
@@ -498,6 +533,7 @@ guide-headless:
     de-DE: Seite der Urlaubsanträge mit auf eine schmale Symbolleiste eingeklappter Seitenleiste. Beispieldaten.
     en-GB: Leave requests page with the sidebar collapsed to a narrow icon rail. Sample data.
     tr-TR: Yan menü daraltılmış. Örnek veri.
+    ru-RU: "Страница заявок на отпуск: боковая панель свёрнута в узкую полосу значков. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr (narrow sidebar)
@@ -512,6 +548,7 @@ report-mittelstand:
     de-DE: Startseite „Ausstehend“ des Panels. Türkische Oberfläche. Beispieldaten.
     en-GB: Panel home page 'Pending'. Turkish interface. Sample data.
     tr-TR: Panelin ana sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Главная страница панели «Pending». Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /
@@ -526,6 +563,7 @@ article-personnel-file:
     de-DE: Kontoseite. Türkische Oberfläche. Beispieldaten.
     en-GB: Account page. Turkish interface. Sample data.
     tr-TR: Hesap sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Страница учётной записи. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /account
@@ -540,6 +578,7 @@ event-webinar:
     de-DE: Seite Website und Tarif. Beispieldaten.
     en-GB: Site and plan page. Sample data.
     tr-TR: Site ve plan sayfası görünüyor. Örnek veri.
+    ru-RU: "Страница сайта и тарифа. Данные условные."
   credit:
     provider: own
     photo: panel screen /site-plan
@@ -554,6 +593,7 @@ news-istanbul:
     de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Türkische Oberfläche. Beispieldaten.
     en-GB: Leave requests list with status filters and one pending request in a table. Turkish interface. Sample data.
     tr-TR: İzin talepleri listesi görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Список заявок на отпуск с фильтрами по статусу и одной заявкой в ожидании. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr
@@ -568,6 +608,7 @@ news-partners:
     de-DE: Formular für eine neue Kundenanfrage mit Kundenname und Kontaktadresse. Beispieldaten.
     en-GB: New customer request form with customer name and contact address. Sample data.
     tr-TR: Yeni müşteri isteği formu açık. Örnek veri.
+    ru-RU: "Форма заявки на нового клиента: имя клиента и контактный адрес. Данные условные."
   credit:
     provider: own
     photo: panel screen /customers (New customer request)
@@ -582,6 +623,7 @@ news-preview:
     de-DE: Startseite des Panels im dunklen Design. Beispieldaten.
     en-GB: Panel home page in the dark theme. Sample data.
     tr-TR: Ana sayfa koyu temayla görünüyor. Örnek veri.
+    ru-RU: "Главная страница панели в тёмной теме. Данные условные."
   credit:
     provider: own
     photo: panel screen / (dark theme button)
@@ -596,6 +638,7 @@ news-security:
     de-DE: Hilfebereich neben dem Formular für einen neuen Urlaubsantrag mit Seitenhilfe. Beispieldaten.
     en-GB: Help panel open next to the new leave request form, with page help, frequent tasks and a self-help mode switch. Sample data.
     tr-TR: Yardım paneli sağda açık. Örnek veri.
+    ru-RU: "Панель помощи рядом с формой заявки на отпуск: справка, частые задачи и режим самопомощи. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr/new (Help tab)
@@ -610,6 +653,7 @@ job-backend:
     de-DE: Formular für allgemeine Einstellungen. Türkische Oberfläche. Beispieldaten.
     en-GB: General settings form. Turkish interface. Sample data.
     tr-TR: Genel ayarlar formu görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Форма общих настроек. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /settings
@@ -624,6 +668,7 @@ job-customer-success:
     de-DE: Verwaltungsseite. Türkische Oberfläche. Beispieldaten.
     en-GB: Administration page. Turkish interface. Sample data.
     tr-TR: Yönetim sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Страница администрирования. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration
@@ -638,6 +683,7 @@ job-design:
     de-DE: Seite der KI-Anbieter. Türkische Oberfläche. Beispieldaten.
     en-GB: AI providers page. Turkish interface. Sample data.
     tr-TR: Yapay zekâ sağlayıcıları sayfası görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Страница поставщиков ИИ. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /administration/ai-providers
@@ -652,6 +698,7 @@ job-frontend:
     de-DE: Datensatzformular eines Beispieldatensatzes. Beispieldaten.
     en-GB: "Record form for a sample record: title, description and linked record fields, draft status and a Save button. Sample data."
     tr-TR: Bir kaydın formu açık. Örnek veri.
+    ru-RU: "Форма записи: название, описание, связанные записи, статус черновика и кнопка сохранения. Данные условные."
   credit:
     provider: own
     photo: panel screen /ornek/örnek-kayıt/ORNEK-0003
@@ -666,6 +713,7 @@ office-berlin:
     de-DE: Formular für einen neuen Urlaubsantrag. Türkische Oberfläche. Beispieldaten.
     en-GB: New leave request form. Turkish interface. Sample data.
     tr-TR: Yeni izin talebi formu görünüyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Форма новой заявки на отпуск. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /hr/new
@@ -680,6 +728,7 @@ office-istanbul:
     de-DE: Startseite für die Rolle Tenant Admin Assistant. Beispieldaten.
     en-GB: Home page for the Tenant Admin Assistant role. Sample data.
     tr-TR: Yönetici asistanı rolüyle ana sayfa görünüyor. Örnek veri.
+    ru-RU: "Главная страница для роли Tenant Admin Assistant. Данные условные."
   credit:
     provider: own
     photo: panel screen / (scenario rol-tenant-admin-assistant)
@@ -694,6 +743,7 @@ office-london:
     de-DE: Vorschlag in AI Studio wartet auf Freigabe. Türkische Oberfläche. Beispieldaten.
     en-GB: AI Studio proposal awaiting approval. Turkish interface. Sample data.
     tr-TR: Asistan bir değişiklik öneriyor. Ekran Türkçe. Örnek veri.
+    ru-RU: "Предложение в AI Studio ждёт одобрения. Интерфейс на турецком. Данные условные."
   credit:
     provider: own
     photo: panel screen /panel/ai (mode Take action, delivery date change)
