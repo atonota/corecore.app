@@ -5,7 +5,7 @@ translations:
   de-DE:
     status: published
     title: Danke für Ihr Interesse
-    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert."
+    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Bei uns ist keine Nachricht angekommen."
     body: |
       Die Formulare dieser Website sind noch nicht angeschlossen. Ihre Eingaben haben Ihr Gerät nicht verlassen, und bei uns ist keine Nachricht angekommen.
 
@@ -13,7 +13,7 @@ translations:
   en-GB:
     status: published
     title: Thank you for your interest
-    summary: "This form is still a preview: it sent nothing and stored nothing."
+    summary: "This form is still a preview: it sent nothing and stored nothing. No message has reached us."
     body: |
       The forms on this website are not connected yet. What you entered never left your device, and no message has reached us.
 
@@ -21,7 +21,7 @@ translations:
   tr-TR:
     status: published
     title: İlginiz için teşekkür ederiz
-    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi.
+    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize hiçbir mesaj ulaşmadı.
     body: |
       Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
 
