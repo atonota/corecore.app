@@ -199,13 +199,38 @@ Kabul ve ret düğmeleri aynı büyüklükte ve aynı renktedir. Avrupa veri kor
 
 Ziyaretçinin seçimi yalnız kendi tarayıcısında saklanır. Kaydın adı `site-consent` şeklindedir. Kutu 365 gün boyunca yeniden açılmaz. Süre `src/components/Consent.astro` dosyasındaki `MAX_AGE` değeridir. Tema seçiminin kaydı `corecore-theme` adını taşır. Ziyaretçi sayfanın altındaki "Çerez ayarları" bağlantısıyla seçimini değiştirebilir.
 
-Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Kabul düğmesi de bir hizmet yüklemez. Seçim yalnız ileride kullanılmak üzere saklanır.
+## Ölçüm araçları
 
-Bir hizmeti eklemek isterseniz bir geliştiriciye şunu söyleyin: Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Hizmet yalnız ilgili tür kabul edildiyse yüklenmelidir.
+Site sahibi 26 Aralık 2026 Cumartesi günü bir karar verdi. Site artık üç analiz aracıyla ölçülür:
 
-Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Metin sitenin bugünkü davranışını anlatır. Site çerez kullanmaz. Tarayıcı yalnız iki kayıt saklar. Bu kayıtlar çerez tercihi ve tema seçimidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+- Google Analytics 4,
+- Yandex Metrica,
+- Microsoft Clarity.
 
-Bir hizmet eklemeden önce politikayı genişletin. Hizmetin sağlayıcısını, çerezlerini ve saklama sürelerini yazın. Verinin gittiği ülkeyi de yazın.
+Üç aracı da Google Tag Manager yükler. Kısa adı GTM'dir. Eski kural "site hiçbir analiz aracı yüklemez" idi. Bu karar eski kuralın yerine geçer.
+
+GTM'nin kapsayıcı numarası `GTM-P7XJ6GKZ` şeklindedir. Numara yalnız `src/site.config.mjs` dosyasındaki `GTM_ID` değerindedir. Numara herkese açıktır.
+
+Ziyaretçi “Analiz” ya da “Pazarlama” türüne izin verebilir. Site GTM'yi yalnız bu izinle yükler. Ziyaretçi karar vermediyse site GTM'yi yüklemez. Ziyaretçi iki türü de reddettiyse site GTM'yi yüklemez. Bu durumlarda site çerez de kullanmaz.
+
+Yükleyici `src/lib/measurement.ts` dosyasındadır. Tarayıcı bu dosyayı yalnız izin gelince indirir. Yükleyici GTM'den önce Google'ın rıza modunu kurar. Rıza modu, Google araçlarına hangi izinlerin verildiğini bildirir.
+
+Ziyaretçi izni sonra geri alabilir. O zaman yükleyici araçlara "izin yok" bilgisini gönderir. Yükleyici araçların çerezlerini de siler. Sayfa yeniden yüklenmez. Ziyaretçi izni başka bir sekmede de geri alabilir. Açık sayfa bu kararı hemen uygular.
+
+Çerez tercihinin sürümü 2'dir. Sürüm 1 kayıtları araçlar gelmeden önce verildi. Bu yüzden site sürüm 1 kaydı olan ziyaretçiye yeniden sorar.
+
+404 sayfasında çerez kutusu yoktur. Bu yüzden 404 sayfası GTM'yi hiç yüklemez.
+
+GTM kapsayıcısını yöneten kişi iki kurala uymalıdır:
+
+1. Yandex Metrica ve Microsoft Clarity etiketlerine `analytics_storage` iznini zorunlu yapın.
+2. Kapsayıcıya yeni bir araç eklemeden önce çerez politikasını genişletin.
+
+Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Yükleyici bu olayı dinler.
+
+Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+
+Çerez politikası her çerezi adıyla yazar. Politika aracın şirketini, amacını ve saklama süresini de yazar. Gizlilik bildirimi üç aracı, amacı ve hukuki dayanağı yazar. Testler bu metinleri ve yükleyicinin davranışını denetler. Testlerin adresi `tests/measurement.spec.ts` dosyasıdır.
 
 ## Sosyal medya bağlantıları
 

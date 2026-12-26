@@ -7,13 +7,13 @@ translations:
   de-DE:
     status: published
     title: Cookie-Richtlinie
-    summary: "Entwurf der Cookie-Richtlinie: Diese Website setzt keine Cookies und lädt keine Analyse- oder Werbedienste. Ihr Browser speichert nur zwei Einträge."
+    summary: "Entwurf: welche Einträge diese Website speichert und welche Cookies drei Analysewerkzeuge erst nach Ihrer Einwilligung setzen."
     body: |
-      Diese Website setzt keine Cookies. Sie lädt kein Analysewerkzeug und keinen Werbedienst. Kein Skript eines anderen Unternehmens läuft in Ihrem Browser.
+      Diese Website misst ihre Nutzung mit drei Analysewerkzeugen: Google Analytics, Yandex Metrica und Microsoft Clarity. Alle drei lädt der Google Tag Manager. Er lädt erst, wenn Sie „Analyse“ oder „Marketing“ erlauben. Vorher setzt die Website keine Cookies und lädt kein Skript eines anderen Unternehmens.
 
-      Ihr Browser speichert für diese Website nur zwei Einträge im lokalen Speicher Ihres Geräts: Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl. Beide Einträge verlassen Ihr Gerät nicht.
+      Ohne Einwilligung speichert Ihr Browser für diese Website nur zwei Einträge im lokalen Speicher Ihres Geräts: Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl. Beide Einträge verlassen Ihr Gerät nicht.
 
-      Das Hinweisfenster fragt trotzdem nach zwei weiteren Kategorien, Analyse und Marketing. Wir halten diese Kategorien für Werkzeuge bereit, die wir vielleicht später einsetzen. Ein solches Werkzeug würde erst nach Ihrer Zustimmung geladen. Vorher ergänzen wir diese Richtlinie.
+      Ein Werbewerkzeug setzt die Website heute nicht ein. Die Kategorie „Marketing“ ist trotzdem schon im Hinweisfenster.
 
       Dieser Text ist ein Entwurf und wartet auf die rechtliche Prüfung.
     sections:
@@ -37,7 +37,9 @@ translations:
         intro: |
           Ein Cookie ist eine kleine Textdatei, die eine Website über Ihren Browser auf Ihrem Gerät ablegt und bei späteren Aufrufen wieder ausliest. Ganz ähnlich arbeitet der lokale Speicher des Browsers (Local Storage). Wenn diese Richtlinie von „Cookies“ spricht, meint sie beide Techniken.
 
-          Diese Website nutzt nur den lokalen Speicher. Die Einträge darin sendet Ihr Browser nicht mit, wenn er eine Seite abruft. Nur das Skript dieser Website liest sie auf Ihrem Gerät.
+          Für Ihre Cookie-Entscheidung und Ihre Design-Auswahl nutzt diese Website nur den lokalen Speicher. Diese Einträge sendet Ihr Browser nicht mit, wenn er eine Seite abruft.
+
+          Die drei Analysewerkzeuge setzen echte Cookies, aber erst nach Ihrer Einwilligung. Es sind Cookies dieser Website (First-Party-Cookies). Die Werkzeuge senden ihre Messdaten an ihre Anbieter.
       - id: legal-basis
         layout: prose
         heading: Rechtsgrundlagen
@@ -45,19 +47,19 @@ translations:
           Nach § 25 Abs. 1 Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG) dürfen Informationen auf Ihrem Gerät nur mit Ihrer Einwilligung gespeichert oder von dort ausgelesen werden. Ausgenommen sind nach § 25 Abs. 2 Nr. 2 TDDDG Einträge, die unbedingt erforderlich sind, damit wir einen von Ihnen ausdrücklich gewünschten Dienst bereitstellen können.
 
           - **Die zwei Einträge dieser Website:** § 25 Abs. 2 Nr. 2 TDDDG. Soweit Ihre gespeicherte Einwilligungsentscheidung personenbezogen ist, dient sie dem Nachweis nach Art. 7 Abs. 1 DSGVO (Art. 6 Abs. 1 lit. c DSGVO).
-          - **Ein künftiges Analyse- oder Marketingwerkzeug:** Es bräuchte Ihre Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO.
-          - **Besucher in der Türkei:** Ein künftiges Analyse- oder Marketingwerkzeug bräuchte Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 des Gesetzes Nr. 6698 (KVKK). Die zwei Einträge dieser Website stützen sich auf Art. 5 Abs. 2 lit. f KVKK (berechtigtes Interesse).
+          - **Google Tag Manager, Google Analytics, Yandex Metrica und Microsoft Clarity:** Ihre Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO.
+          - **Besucher in der Türkei:** Die Analysewerkzeuge brauchen Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 des Gesetzes Nr. 6698 (KVKK). Die zwei Einträge dieser Website stützen sich auf Art. 5 Abs. 2 lit. f KVKK (berechtigtes Interesse).
 
           Ihre Einwilligung ist freiwillig. Lehnen Sie ab, steht Ihnen die Website ohne jede Einschränkung zur Verfügung.
       - id: categories
         layout: table
         heading: Kategorien im Überblick
         intro: Das Hinweisfenster zeigt drei Kategorien. Sie entscheiden je Kategorie, nicht pauschal für alles.
-        columns: ["Kategorie", "Zweck", "Werkzeuge heute", "Einwilligung"]
+        columns: ["Kategorie", "Zweck", "Werkzeuge", "Einwilligung"]
         rows:
           - ["Unbedingt erforderlich", "Merkt sich Ihre Cookie-Entscheidung und Ihre Design-Auswahl.", "Nur diese Website, kein Dienst Dritter", "Nicht nötig, immer aktiv"]
-          - ["Analyse", "Für ein Werkzeug, das zeigen würde, wie Besucher die Website nutzen.", "Keines", "Nötig, anfangs ausgeschaltet"]
-          - ["Marketing", "Für ein Werkzeug, das den Erfolg von Werbung messen würde.", "Keines", "Nötig, anfangs ausgeschaltet"]
+          - ["Analyse", "Zeigt, wie Besucher die Website nutzen.", "Google Analytics, Yandex Metrica und Microsoft Clarity, geladen über den Google Tag Manager", "Nötig, anfangs ausgeschaltet"]
+          - ["Marketing", "Für ein Werkzeug, das den Erfolg von Werbung messen würde.", "Heute keines", "Nötig, anfangs ausgeschaltet"]
       - id: necessary
         layout: table
         heading: Die zwei Einträge im lokalen Speicher
@@ -66,23 +68,44 @@ translations:
         rows:
           - ["Cookie-Entscheidung", "site-consent", "Ob Sie „Analyse“ und „Marketing“ erlaubt haben, dazu Datum und Uhrzeit Ihrer Entscheidung. So erscheint das Hinweisfenster nicht bei jedem Aufruf.", "365 Tage. Danach fragt die Website erneut."]
           - ["Design-Auswahl", "corecore-theme", "Ob Sie das helle oder das dunkle Design gewählt haben. Der Eintrag entsteht nur, wenn Sie die Schaltfläche für das Design nutzen.", "Bis Sie zum automatischen Design zurückkehren oder die Website-Daten löschen"]
+      - id: analytics-cookies
+        layout: table
+        heading: Die Cookies der Analysewerkzeuge
+        intro: Diese Cookies gehören zur Kategorie „Analyse“. Die Werkzeuge setzen sie erst, nachdem Sie „Analyse“ erlaubt haben. Bei „_ga_<ID>“ steht „<ID>“ für die Kennung unseres Messkontos.
+        columns: ["Cookie", "Werkzeug und Anbieter", "Zweck", "Speicherdauer"]
+        rows:
+          - ["_ga", "Google Analytics (Google)", "Unterscheidet Besucher mit einer zufälligen Kennung.", "2 Jahre"]
+          - ["_ga_<ID>", "Google Analytics (Google)", "Speichert den Stand Ihres Besuchs.", "2 Jahre"]
+          - ["_ym_uid", "Yandex Metrica (Yandex)", "Unterscheidet Besucher mit einer zufälligen Kennung.", "1 Jahr"]
+          - ["_ym_d", "Yandex Metrica (Yandex)", "Speichert das Datum Ihres ersten Besuchs.", "1 Jahr"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Prüft, ob ein Werbeblocker aktiv ist.", "2 Tage"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Wird für die Aufzeichnung eines Besuchs genutzt.", "30 Minuten"]
+          - ["_clck", "Microsoft Clarity (Microsoft)", "Speichert eine zufällige Kennung und Ihre Clarity-Einstellungen.", "1 Jahr"]
+          - ["_clsk", "Microsoft Clarity (Microsoft)", "Verbindet die Seitenaufrufe eines Besuchs zu einer Sitzung.", "1 Tag"]
       - id: analytics
         layout: prose
         heading: Analyse
         intro: |
-          Diese Kategorie ist heute leer. Die Website lädt kein Analysewerkzeug, auch nicht nach Ihrer Zustimmung. Bevor wir ein Werkzeug einsetzen, nennen wir es hier mit Anbieter, Cookies, Speicherdauer und Datenübermittlung. Erst danach würde es geladen, und nur, wenn Sie „Analyse“ erlaubt haben.
+          Erlauben Sie „Analyse“, lädt die Website den Google Tag Manager. Der Tag Manager selbst setzt keine Cookies. Er lädt die drei Analysewerkzeuge:
+
+          - **Google Analytics** von Google zählt Besuche und Seitenaufrufe.
+          - **Yandex Metrica** von Yandex zählt Besuche und zeigt, wie Besucher die Seiten nutzen.
+          - **Microsoft Clarity** von Microsoft zeigt Klicks und Scrollen als Heatmaps und Aufzeichnungen.
+
+          Die Werkzeuge erhalten dabei Ihre IP-Adresse, Angaben zu Browser und Gerät und die aufgerufenen Seiten. Die Anbieter können diese Daten außerhalb der EU und der Türkei verarbeiten. Wir nutzen die Ergebnisse nur, um die Website zu verbessern.
       - id: marketing
         layout: prose
         heading: Marketing
         intro: |
-          Auch diese Kategorie ist heute leer. Die Website lädt keinen Werbedienst und kein Zählpixel, auch nicht nach Ihrer Zustimmung. Für ein künftiges Werkzeug gilt dieselbe Regel wie bei der Analyse: Erst steht es in dieser Richtlinie, dann fragt die Website Sie.
+          Heute setzt die Website kein Werbewerkzeug und kein Zählpixel ein. Erlauben Sie nur „Marketing“, lädt der Google Tag Manager. Er gibt dann nur Ihre Werbe-Einwilligung weiter. Die Analysewerkzeuge dürfen ihre Cookies nur mit der Einwilligung „Analyse“ setzen. Bevor wir ein Werbewerkzeug einsetzen, nennen wir es in dieser Richtlinie.
       - id: retention
         layout: prose
         heading: Speicherdauer
         intro: |
           - **Ihre Cookie-Entscheidung:** 365 Tage. Danach fragt die Website erneut.
           - **Ihre Design-Auswahl:** bis Sie zum automatischen Design zurückkehren oder die Website-Daten löschen.
-          - **Bei uns:** nichts. Die Einträge bleiben auf Ihrem Gerät.
+          - **Die Cookies der Analysewerkzeuge:** so lange, wie die Tabelle oben angibt, oder bis Sie Ihre Einwilligung widerrufen.
+          - **Bei den Anbietern:** Die Messdaten liegen bei Google, Yandex und Microsoft. Dort gelten die Speicherfristen der Anbieter.
       - id: consent
         layout: steps
         heading: So funktioniert Ihre Einwilligung
@@ -95,13 +118,15 @@ translations:
             text: Unter „Einstellungen“ schalten Sie die Kategorien „Analyse“ und „Marketing“ einzeln ein oder aus. „Unbedingt erforderlich“ bleibt immer aktiv. Alle übrigen Schalter stehen anfangs auf Aus.
           - title: Ihre Wahl wird gespeichert
             text: Ihr Browser speichert die Entscheidung 365 Tage lang im lokalen Speicher Ihres Geräts. Danach fragt die Website erneut.
-          - title: Heute wird nichts geladen
-            text: Heute lädt die Website auch nach einer Zustimmung kein Werkzeug, denn es gibt keines. Ein künftiges Werkzeug würde erst geladen, nachdem Sie seiner Kategorie zugestimmt haben.
+          - title: Erst dann lädt der Tag Manager
+            text: Der Google Tag Manager lädt erst, wenn Sie „Analyse“ oder „Marketing“ erlaubt haben. Vorher lädt die Website kein Werkzeug und setzt kein Cookie.
       - id: settings
         layout: prose
         heading: Cookie-Einstellungen ändern oder widerrufen
         intro: |
           Ihre Entscheidung ist nie endgültig. Über den Link „Cookie-Einstellungen“ in der Fußzeile jeder Seite öffnen Sie das Hinweisfenster jederzeit erneut. Dort widerrufen Sie erteilte Einwilligungen ganz oder für einzelne Kategorien, und dort erlauben Sie nachträglich Kategorien, die Sie zuvor abgelehnt haben. Der Widerruf ist so einfach wie die Einwilligung selbst.
+
+          Widerrufen Sie „Analyse“, teilt die Website das den Werkzeugen sofort mit. Sie löscht dann die Analyse-Cookies aus der Tabelle oben. Ab dem nächsten Seitenaufruf lädt der Tag Manager nicht mehr.
 
           Alternativ löschen Sie die Daten dieser Website in den Einstellungen Ihres Browsers. Damit entfernen Sie auch Ihre gespeicherte Entscheidung, und das Hinweisfenster erscheint beim nächsten Besuch wieder.
 
@@ -120,29 +145,29 @@ translations:
         layout: faq
         heading: Häufige Fragen
         items:
-          - title: Setzt diese Website heute Cookies?
-            text: Nein. Ihr Browser speichert nur Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl im lokalen Speicher. Die Website lädt kein Werkzeug eines anderen Unternehmens.
+          - title: Setzt diese Website Cookies?
+            text: Nur mit Ihrer Einwilligung. Erlauben Sie „Analyse“, setzen Google Analytics, Yandex Metrica und Microsoft Clarity die Cookies aus der Tabelle oben. Ohne Einwilligung speichert Ihr Browser nur Ihre Cookie-Entscheidung und Ihre Design-Auswahl im lokalen Speicher.
           - title: Was geschieht, wenn ich alles ablehne?
-            text: Nichts zu Ihrem Nachteil. Sie können jede Seite vollständig nutzen. Ihr Browser speichert lediglich, dass Sie abgelehnt haben, damit Sie nicht bei jedem Aufruf erneut gefragt werden.
-          - title: Warum fragt die Website nach Analyse und Marketing, wenn sie nichts lädt?
-            text: Wir halten die Kategorien für Werkzeuge bereit, die wir vielleicht später einsetzen. Bevor ein Werkzeug kommt, nennen wir es in dieser Richtlinie. Ohne Ihre Zustimmung würde es nie geladen.
+            text: Nichts zu Ihrem Nachteil. Sie können jede Seite vollständig nutzen. Die Website lädt dann kein Analysewerkzeug. Ihr Browser speichert lediglich, dass Sie abgelehnt haben, damit Sie nicht bei jedem Aufruf erneut gefragt werden.
+          - title: Was geschieht, wenn ich meine Einwilligung später widerrufe?
+            text: Die Website teilt den Werkzeugen sofort mit, dass Sie nicht mehr zustimmen. Sie löscht die Analyse-Cookies. Ab dem nächsten Seitenaufruf lädt der Google Tag Manager nicht mehr.
           - title: Gilt diese Richtlinie auch für das Produkt?
             text: Nein. Sie gilt nur für diese Website. Für das Produkt {{PRODUCT_NAME}} erscheint ein eigener Text.
       - id: changes
         layout: prose
         heading: Stand und Änderungen
         intro: |
-          Stand: 26. Dezember 2026. Diese Richtlinie ist ein Entwurf, dessen rechtliche Prüfung noch aussteht. Bevor ein Werkzeug eingeschaltet wird, ergänzen wir diesen Text. Danach bitten wir Sie erneut um Ihre Einwilligung.
+          Stand: 26. Dezember 2026. Diese Richtlinie ist ein Entwurf, dessen rechtliche Prüfung noch aussteht. Kommt ein neues Werkzeug hinzu, ergänzen wir diesen Text zuerst. Danach bitten wir Sie erneut um Ihre Einwilligung.
   en-GB:
     status: published
     title: Cookie policy
-    summary: "Draft cookie policy: this website sets no cookies and loads no analytics or advertising service. Your browser stores only two entries."
+    summary: "Draft cookie policy: which entries this website stores, and which cookies three analytics tools set only after your consent."
     body: |
-      This website sets no cookies. It loads no analytics tool and no advertising service. No script belonging to another company runs in your browser.
+      This website measures how it is used with three analytics tools: Google Analytics, Yandex Metrica and Microsoft Clarity. Google Tag Manager loads all three. It loads only when you allow “Analytics” or “Marketing”. Before that, the website sets no cookies and loads no script from another company.
 
-      For this website your browser stores only two entries in the local storage of your device: your cookie choice and, if you made one, your theme choice. Neither entry leaves your device.
+      Without consent, your browser stores only two entries for this website in the local storage of your device: your cookie choice and, if you made one, your theme choice. Neither entry leaves your device.
 
-      The banner still asks about the “Analytics” and “Marketing” categories. We keep these categories ready for tools we might use later. Such a tool would load only after your consent. Before that, we would add it to this policy.
+      The website uses no advertising tool today. The “Marketing” category is already in the banner all the same.
 
       This text is a draft awaiting legal review.
     sections:
@@ -166,7 +191,9 @@ translations:
         intro: |
           A cookie is a small text file that a website places on your device through your browser and reads back on later visits. Your browser's local storage works in much the same way. Whenever this policy speaks of “cookies”, it means both techniques.
 
-          This website uses local storage only. Your browser does not send these entries when it requests a page. Only this website's own script reads them, on your device.
+          For your cookie choice and your theme choice this website uses local storage only. Your browser does not send these entries when it requests a page.
+
+          The three analytics tools set real cookies, but only after your consent. They are cookies of this website (first-party cookies). The tools send their measurements to their providers.
       - id: legal-basis
         layout: prose
         heading: Legal basis
@@ -174,19 +201,19 @@ translations:
           Under Section 25(1) of the German Telecommunications Digital Services Data Protection Act (TDDDG), information may be stored on your device, or read from it, only with your consent. Section 25(2) no. 2 TDDDG exempts entries that are strictly necessary for us to provide a service you have expressly requested.
 
           - **The two entries of this website:** Section 25(2) no. 2 TDDDG. Insofar as your stored consent choice counts as personal data, it serves to demonstrate consent under Article 7(1) GDPR (Article 6(1)(c) GDPR).
-          - **A future analytics or marketing tool:** it would need your consent under Section 25(1) TDDDG and Article 6(1)(a) GDPR.
-          - **Visitors in Türkiye:** a future analytics or marketing tool would need your explicit consent under Article 5(1) of Law No. 6698 (KVKK). The two entries of this website rely on Article 5(2)(f) KVKK (legitimate interest).
+          - **Google Tag Manager, Google Analytics, Yandex Metrica and Microsoft Clarity:** your consent under Section 25(1) TDDDG and Article 6(1)(a) GDPR.
+          - **Visitors in Türkiye:** the analytics tools need your explicit consent under Article 5(1) of Law No. 6698 (KVKK). The two entries of this website rely on Article 5(2)(f) KVKK (legitimate interest).
 
           Consent is voluntary. If you decline, the website remains fully available to you.
       - id: categories
         layout: table
         heading: Categories at a glance
         intro: The banner shows three categories. You decide category by category, not once for everything.
-        columns: ["Category", "Purpose", "Tools today", "Consent"]
+        columns: ["Category", "Purpose", "Tools", "Consent"]
         rows:
           - ["Strictly necessary", "Remembers your cookie choice and your theme choice.", "This website only, no third-party service", "Not required, always active"]
-          - ["Analytics", "For a tool that would show how visitors use the website.", "None", "Required, off by default"]
-          - ["Marketing", "For a tool that would measure how well advertising works.", "None", "Required, off by default"]
+          - ["Analytics", "Shows how visitors use the website.", "Google Analytics, Yandex Metrica and Microsoft Clarity, loaded through Google Tag Manager", "Required, off by default"]
+          - ["Marketing", "For a tool that would measure how well advertising works.", "None today", "Required, off by default"]
       - id: necessary
         layout: table
         heading: The two entries in local storage
@@ -195,23 +222,44 @@ translations:
         rows:
           - ["Cookie choice", "site-consent", "Whether you allowed “Analytics” and “Marketing”, with the date and time of your decision. This keeps the banner from reappearing on every visit.", "365 days. After that, the website asks again."]
           - ["Theme choice", "corecore-theme", "Whether you chose the light or the dark theme. The entry exists only if you use the theme button.", "Until you return to the automatic theme or clear the site data"]
+      - id: analytics-cookies
+        layout: table
+        heading: The cookies of the analytics tools
+        intro: These cookies belong to the “Analytics” category. The tools set them only after you have allowed “Analytics”. In “_ga_<ID>”, “<ID>” stands for the identifier of our measurement account.
+        columns: ["Cookie", "Tool and provider", "Purpose", "Lifetime"]
+        rows:
+          - ["_ga", "Google Analytics (Google)", "Tells visitors apart with a random identifier.", "2 years"]
+          - ["_ga_<ID>", "Google Analytics (Google)", "Keeps the state of your visit.", "2 years"]
+          - ["_ym_uid", "Yandex Metrica (Yandex)", "Tells visitors apart with a random identifier.", "1 year"]
+          - ["_ym_d", "Yandex Metrica (Yandex)", "Stores the date of your first visit.", "1 year"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Checks whether an ad blocker is active.", "2 days"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Used to record a visit.", "30 minutes"]
+          - ["_clck", "Microsoft Clarity (Microsoft)", "Stores a random identifier and your Clarity settings.", "1 year"]
+          - ["_clsk", "Microsoft Clarity (Microsoft)", "Joins the page views of one visit into a session.", "1 day"]
       - id: analytics
         layout: prose
         heading: Analytics
         intro: |
-          This category is empty today. The website loads no analytics tool, not even after you consent. Before we use a tool, we shall name it here with its provider, cookies, lifetimes and data transfers. Only then would it load, and only if you have allowed “Analytics”.
+          If you allow “Analytics”, the website loads Google Tag Manager. Tag Manager itself sets no cookies. It loads the three analytics tools:
+
+          - **Google Analytics** by Google counts visits and page views.
+          - **Yandex Metrica** by Yandex counts visits and shows how visitors use the pages.
+          - **Microsoft Clarity** by Microsoft shows clicks and scrolling as heatmaps and recordings.
+
+          The tools receive your IP address, details of your browser and device, and the pages you open. The providers may process these data outside the EU and Türkiye. We use the results only to improve the website.
       - id: marketing
         layout: prose
         heading: Marketing
         intro: |
-          This category is empty today too. The website loads no advertising service and no tracking pixel, not even after you consent. A future tool follows the same rule as in analytics: first it appears in this policy, then the website asks you.
+          Today the website uses no advertising tool and no tracking pixel. If you allow “Marketing” only, Google Tag Manager loads. It then passes on only your advertising consent. The analytics tools may set their cookies only with “Analytics” consent. Before we use an advertising tool, we shall name it in this policy.
       - id: retention
         layout: prose
         heading: Retention
         intro: |
           - **Your cookie choice:** 365 days. After that, the website asks again.
           - **Your theme choice:** until you return to the automatic theme or clear the site data.
-          - **With us:** nothing. The entries stay on your device.
+          - **The cookies of the analytics tools:** as long as the table above states, or until you withdraw your consent.
+          - **With the providers:** the measurements are held by Google, Yandex and Microsoft. Their own retention periods apply there.
       - id: consent
         layout: steps
         heading: How your consent works
@@ -224,13 +272,15 @@ translations:
             text: Under “Settings” you switch the “Analytics” and “Marketing” categories on or off individually. “Strictly necessary” always stays on. Every other switch starts in the off position.
           - title: Your choice is stored
             text: Your browser stores the decision for 365 days in your device's local storage. After that, the website asks again.
-          - title: Nothing loads today
-            text: Today the website loads no tool even after you consent, because there is none. A future tool would load only after you have agreed to its category.
+          - title: Only then does Tag Manager load
+            text: Google Tag Manager loads only after you have allowed “Analytics” or “Marketing”. Before that, the website loads no tool and sets no cookie.
       - id: settings
         layout: prose
         heading: Changing or withdrawing your cookie settings
         intro: |
           Your decision is never final. The “Cookie settings” link in the footer of every page reopens the banner at any time. There you can withdraw consent entirely or for individual categories, and allow categories you previously declined. Withdrawing consent is as easy as giving it.
+
+          If you withdraw “Analytics”, the website tells the tools at once. It then deletes the analytics cookies listed above. From the next page view on, Tag Manager no longer loads.
 
           Alternatively, you can delete this website's data in your browser settings. Doing so also removes your stored choice, and the banner will appear again on your next visit.
 
@@ -249,29 +299,31 @@ translations:
         layout: faq
         heading: Frequently asked questions
         items:
-          - title: Does this website set cookies today?
-            text: No. Your browser stores only your cookie choice and, if you made one, your theme choice in local storage. The website loads no tool from another company.
+          - title: Does this website set cookies?
+            text: Only with your consent. If you allow “Analytics”, Google Analytics, Yandex Metrica and Microsoft Clarity set the cookies in the table above. Without consent, your browser stores only your cookie choice and your theme choice in local storage.
           - title: What happens if I reject everything?
-            text: Nothing bad. You can use every page in full. Your browser simply stores that you declined, so that you are not asked again on every visit.
-          - title: Why does the website ask about analytics and marketing if it loads nothing?
-            text: We keep the categories ready for tools we might use later. Before a tool arrives, we name it in this policy. Without your consent it would never load.
+            text: Nothing bad. You can use every page in full. The website then loads no analytics tool. Your browser simply stores that you declined, so that you are not asked again on every visit.
+          - title: What happens if I withdraw my consent later?
+            text: The website tells the tools at once that you no longer agree. It deletes the analytics cookies. From the next page view on, Google Tag Manager no longer loads.
           - title: Does this policy also cover the product?
             text: No. It covers this website only. The {{PRODUCT_NAME}} product will have a policy of its own.
       - id: changes
         layout: prose
         heading: Current version and changes
         intro: |
-          Last updated: 26 December 2026. This policy is a draft awaiting legal review. Before any tool is switched on, we shall extend this text. After that, we shall ask for your consent again.
+          Last updated: 26 December 2026. This policy is a draft awaiting legal review. If we add a new tool, we shall extend this text first. After that, we shall ask for your consent again.
   tr-TR:
     status: published
     title: Çerez politikası
-    summary: "Bu bir taslaktır. Bu site çerez kullanmaz. Site analiz ya da reklam hizmeti yüklemez. Tarayıcınız bu site için yalnız iki kayıt saklar."
+    summary: "Bu bir taslaktır. Site hangi kayıtları saklar? Üç analiz aracı hangi çerezleri kullanır? Araçlar çerezleri yalnız onayınızdan sonra kullanır."
     body: |
-      Bu site çerez kullanmaz. Site analiz aracı ya da reklam hizmeti yüklemez. Tarayıcınızda başka bir şirketin betiği çalışmaz. Betik, tarayıcıda çalışan küçük bir programdır.
+      Bu site, ziyaretçilerin siteyi nasıl kullandığını üç analiz aracıyla ölçer. Araçların adları Google Analytics, Yandex Metrica ve Microsoft Clarity'dir. Üç aracı da Google Tag Manager yükler. Google Tag Manager, araçları siteye yükleyen bir hizmettir.
 
-      Tarayıcınız bu site için yalnız iki kayıt saklar. Birinci kayıt çerez tercihinizdir. İkinci kayıt tema seçiminizdir. Tema kaydı yalnız siz bir tema seçerseniz oluşur. Tarayıcınız iki kaydı da cihazınızın yerel depolama alanında tutar. Kayıtlar cihazınızdan çıkmaz.
+      Google Tag Manager yalnız siz “Analiz” ya da “Pazarlama” kategorisine izin verirseniz yüklenir. İzin vermezseniz site çerez kullanmaz. İzin vermezseniz tarayıcınızda başka bir şirketin betiği de çalışmaz. Betik, tarayıcıda çalışan küçük bir programdır.
 
-      Çerez bildirimi yine de “Analiz” ve “Pazarlama” kategorilerini sorar. Biz bu kategorileri ileride kullanabileceğimiz araçlar için hazır tutarız. Böyle bir araç yalnız sizin onayınızdan sonra yüklenir. Biz aracı önce bu politikaya yazarız.
+      İzin vermezseniz tarayıcınız bu site için yalnız iki kayıt saklar. Birinci kayıt çerez tercihinizdir. İkinci kayıt tema seçiminizdir. Tema kaydı yalnız siz bir tema seçerseniz oluşur. Kayıtlar cihazınızdan çıkmaz.
+
+      Site bugün reklam aracı kullanmaz. Bildirimde “Pazarlama” kategorisi yine de vardır.
 
       Bu metin bir taslaktır. Bir hukukçu metni henüz incelemedi.
     sections:
@@ -295,7 +347,9 @@ translations:
         intro: |
           Çerez küçük bir metin dosyasıdır. Bir site bu dosyayı tarayıcınız aracılığıyla cihazınıza bırakır. Site dosyayı sonraki ziyaretlerde yeniden okur. Tarayıcının yerel depolama alanı da benzer biçimde çalışır. Bu politika “çerez” dediğinde iki tekniği de kasteder.
 
-          Bu site yalnız yerel depolama alanını kullanır. Tarayıcınız bir sayfayı açarken bu kayıtları sunucuya göndermez. Kayıtları yalnız bu sitenin kendi betiği cihazınızda okur.
+          Site, çerez tercihinizi ve tema seçiminizi yerel depolama alanında tutar. Tarayıcınız bir sayfayı açarken bu kayıtları sunucuya göndermez.
+
+          Üç analiz aracı gerçek çerez kullanır. Araçlar çerezleri yalnız onayınızdan sonra kullanır. Bu çerezler bu siteye aittir. Araçlar ölçtükleri bilgileri kendi şirketlerine gönderir.
       - id: legal-basis
         layout: prose
         heading: Hukuki dayanaklar
@@ -303,19 +357,19 @@ translations:
           Almanya'da bir kanun cihazınızdaki bilgiyi korur. Kanunun kısa adı TDDDG'dir. TDDDG'nin 25. maddesinin 1. fıkrası bir kural koyar. Bir site cihazınıza bilgi kaydetmek için rızanızı almalıdır. Site cihazınızdaki bilgiyi okumak için de rızanızı almalıdır. Aynı maddenin 2. fıkrasının 2. bendi bir istisna koyar. Kesinlikle gerekli kayıtlar için rıza gerekmez. Kesinlikle gerekli kayıt, istediğiniz hizmet için şart olan kayıttır.
 
           - Bu sitenin iki kaydı için TDDDG madde 25 fıkra 2 bent 2 uygulanır. Rıza tercihiniz kişisel veri sayılabilir. Bu durumda tercih, rızanın ispatı için saklanır. Bunun dayanağı GDPR madde 7 fıkra 1 ve GDPR madde 6 fıkra 1 bent (c) hükümleridir.
-          - İleride bir analiz ya da pazarlama aracı gelebilir. Böyle bir araç rızanızı ister. Bunun dayanağı TDDDG madde 25 fıkra 1 ve GDPR madde 6 fıkra 1 bent (a) hükümleridir.
-          - Türkiye'deki ziyaretçiler için KVKK uygulanır. Böyle bir araç sizden açık rıza ister. Bunun dayanağı KVKK madde 5 fıkra 1 hükmüdür. Bu sitenin iki kaydı meşru menfaate dayanır. Bunun dayanağı KVKK madde 5 fıkra 2 bent (f) hükmüdür.
+          - Google Tag Manager ve üç analiz aracı rızanıza dayanır. Bunun iki dayanağı vardır. Birincisi TDDDG madde 25 fıkra 1 hükmüdür. İkincisi GDPR madde 6 fıkra 1 bent (a) hükmüdür.
+          - Türkiye'deki ziyaretçiler için KVKK uygulanır. Analiz araçları sizden açık rıza ister. Bunun dayanağı KVKK madde 5 fıkra 1 hükmüdür. Bu sitenin iki kaydı meşru menfaate dayanır. Bunun dayanağı KVKK madde 5 fıkra 2 bent (f) hükmüdür.
 
           Rıza vermek tamamen isteğinize bağlıdır. Reddederseniz siteyi hiçbir kısıtlama olmadan kullanabilirsiniz.
       - id: categories
         layout: table
         heading: Kategorilere genel bakış
         intro: Bildirim üç kategori gösterir. Siz her kategori için ayrı karar verirsiniz.
-        columns: ["Kategori", "Amaç", "Bugünkü araçlar", "Rıza"]
+        columns: ["Kategori", "Amaç", "Araçlar", "Rıza"]
         rows:
           - ["Kesinlikle gerekli", "Çerez tercihinizi ve tema seçiminizi hatırlar.", "Yalnız bu site, başka şirketin hizmeti yok", "Gerekmez, her zaman açık"]
-          - ["Analiz", "Ziyaretçilerin siteyi nasıl kullandığını gösterecek bir araç içindir.", "Yok", "Gerekir, başlangıçta kapalı"]
-          - ["Pazarlama", "Reklamın başarısını ölçecek bir araç içindir.", "Yok", "Gerekir, başlangıçta kapalı"]
+          - ["Analiz", "Ziyaretçilerin siteyi nasıl kullandığını gösterir.", "Google Analytics, Yandex Metrica ve Microsoft Clarity. Üç aracı Google Tag Manager yükler.", "Gerekir, başlangıçta kapalı"]
+          - ["Pazarlama", "Reklamın başarısını ölçecek bir araç içindir.", "Bugün yok", "Gerekir, başlangıçta kapalı"]
       - id: necessary
         layout: table
         heading: Yerel depolama alanındaki iki kayıt
@@ -324,23 +378,44 @@ translations:
         rows:
           - ["Çerez tercihi", "site-consent", "Kayıt, “Analiz” ve “Pazarlama” için verdiğiniz kararı tutar. Kayıt, kararın tarihini ve saatini de tutar. Böylece bildirim her ziyarette yeniden açılmaz.", "365 gün. Sonra site size yeniden sorar."]
           - ["Tema seçimi", "corecore-theme", "Kayıt, açık temayı mı koyu temayı mı seçtiğinizi tutar. Kayıt yalnız siz tema düğmesini kullanırsanız oluşur.", "Siz otomatik temaya dönene ya da site verilerini silene kadar"]
+      - id: analytics-cookies
+        layout: table
+        heading: Analiz araçlarının çerezleri
+        intro: Bu çerezler “Analiz” kategorisindedir. Araçlar bu çerezleri yalnız siz “Analiz” kategorisine izin verirseniz kullanır. “_ga_<ID>” adındaki “<ID>” bizim ölçüm hesabımızın numarasıdır.
+        columns: ["Çerez", "Araç ve şirket", "Amaç", "Saklama süresi"]
+        rows:
+          - ["_ga", "Google Analytics (Google)", "Ziyaretçileri rastgele bir numarayla birbirinden ayırır.", "2 yıl"]
+          - ["_ga_<ID>", "Google Analytics (Google)", "Ziyaretinizin durumunu saklar.", "2 yıl"]
+          - ["_ym_uid", "Yandex Metrica (Yandex)", "Ziyaretçileri rastgele bir numarayla birbirinden ayırır.", "1 yıl"]
+          - ["_ym_d", "Yandex Metrica (Yandex)", "İlk ziyaretinizin tarihini saklar.", "1 yıl"]
+          - ["_ym_isad", "Yandex Metrica (Yandex)", "Reklam engelleyicinin açık olup olmadığını denetler.", "2 gün"]
+          - ["_ym_visorc", "Yandex Metrica (Yandex)", "Bir ziyaretin kaydı için kullanılır.", "30 dakika"]
+          - ["_clck", "Microsoft Clarity (Microsoft)", "Rastgele bir numarayı ve Clarity ayarlarınızı saklar.", "1 yıl"]
+          - ["_clsk", "Microsoft Clarity (Microsoft)", "Bir ziyaretteki sayfa görüntülemelerini tek bir oturumda birleştirir.", "1 gün"]
       - id: analytics
         layout: prose
         heading: Analiz
         intro: |
-          Bu kategori bugün boştur. Site analiz aracı yüklemez. Siz onay verseniz de site analiz aracı yüklemez. Biz bir araç kullanmadan önce aracı bu sayfaya yazarız. Sayfada aracın sağlayıcısı, çerezleri ve saklama süreleri yazar. Verinin hangi ülkeye gideceği de yazar. Araç ancak bundan sonra yüklenir. Araç yalnız siz “Analiz” kategorisine izin verirseniz yüklenir.
+          “Analiz” kategorisine izin verirseniz site Google Tag Manager'ı yükler. Google Tag Manager kendisi çerez kullanmaz. Google Tag Manager üç analiz aracını yükler:
+
+          - **Google Analytics** Google'ın aracıdır. Araç ziyaretleri ve sayfa görüntülemelerini sayar.
+          - **Yandex Metrica** Yandex'in aracıdır. Araç ziyaretleri sayar. Araç ziyaretçilerin sayfaları nasıl kullandığını da gösterir.
+          - **Microsoft Clarity** Microsoft'un aracıdır. Araç tıklamaları ve kaydırmaları ısı haritası ve kayıt olarak gösterir.
+
+          Araçlar IP adresinizi alır. Araçlar tarayıcınızın ve cihazınızın bilgilerini de alır. Araçlar açtığınız sayfaları da görür. Bu şirketler verileri Avrupa Birliği ve Türkiye dışında işleyebilir. Biz sonuçları yalnız siteyi iyileştirmek için kullanırız.
       - id: marketing
         layout: prose
         heading: Pazarlama
         intro: |
-          Bu kategori de bugün boştur. Site reklam hizmeti ya da izleme pikseli yüklemez. İzleme pikseli, ziyareti başka bir şirkete bildiren görünmez bir resimdir. Siz onay verseniz de site bunları yüklemez. İleride gelecek bir araç için analizdeki kural geçerlidir. Biz aracı önce bu politikaya yazarız. Sonra site size sorar.
+          Site bugün reklam aracı ya da izleme pikseli kullanmaz. İzleme pikseli, ziyareti başka bir şirkete bildiren görünmez bir resimdir. Yalnız “Pazarlama” kategorisine izin verirseniz Google Tag Manager yüklenir. Google Tag Manager o zaman yalnız reklam iznini iletir. Analiz araçları çerezlerini yalnız “Analiz” izniyle kullanabilir. Biz bir reklam aracı kullanmadan önce aracı bu politikaya yazarız.
       - id: retention
         layout: prose
         heading: Saklama süreleri
         intro: |
           - Tarayıcınız çerez tercihinizi 365 gün kullanır. Sonra site size yeniden sorar.
           - Tarayıcınız tema seçiminizi siz otomatik temaya dönene kadar saklar. Site verilerini silerseniz kayıt da silinir.
-          - Biz hiçbir şey saklamayız. Kayıtlar cihazınızda kalır.
+          - Analiz araçlarının çerezleri yukarıdaki tabloda yazan süre kadar kalır. Rızanızı geri alırsanız çerezler daha önce silinir.
+          - Ölçülen bilgiler Google, Yandex ve Microsoft şirketlerinde durur. Bu şirketlerin kendi saklama süreleri geçerlidir.
       - id: consent
         layout: steps
         heading: Rızanız nasıl işler?
@@ -353,13 +428,15 @@ translations:
             text: “Ayarlar” bölümünde “Analiz” ve “Pazarlama” kategorilerini tek tek açıp kapatabilirsiniz. “Kesinlikle gerekli” kategorisi her zaman açıktır. Diğer anahtarlar başlangıçta kapalıdır.
           - title: Seçiminiz saklanır
             text: Tarayıcınız kararınızı cihazınızın yerel depolama alanında saklar. Site 365 gün sonra size yeniden sorar.
-          - title: Bugün hiçbir şey yüklenmez
-            text: Siz onay verseniz de site bugün hiçbir araç yüklemez. Çünkü yüklenecek bir araç yoktur. İleride gelecek bir araç yalnız sizin onayınızdan sonra yüklenir.
+          - title: Google Tag Manager ancak o zaman yüklenir
+            text: Google Tag Manager yalnız siz “Analiz” ya da “Pazarlama” kategorisine izin verirseniz yüklenir. İzin vermezseniz site hiçbir araç yüklemez. İzin vermezseniz site çerez de kullanmaz.
       - id: settings
         layout: prose
         heading: Çerez ayarlarımı nasıl değiştiririm, rızamı nasıl geri alırım?
         intro: |
           Kararınızı her zaman değiştirebilirsiniz. Her sayfanın altında “Çerez tercihleri” bağlantısı vardır. Bu bağlantı bildirimi yeniden açar. Bildirimde verdiğiniz rızayı geri alabilirsiniz. Rızayı tek bir kategori için de geri alabilirsiniz. Önce reddettiğiniz bir kategoriye sonra izin de verebilirsiniz. Rızayı geri almak, rıza vermek kadar kolaydır.
+
+          “Analiz” iznini geri alırsanız site bunu araçlara hemen bildirir. Site sonra yukarıdaki tablodaki analiz çerezlerini siler. Bir sonraki sayfada Google Tag Manager artık yüklenmez.
 
           Tarayıcı ayarlarınızdan bu sitenin verilerini de silebilirsiniz. O zaman kayıtlı tercihiniz de silinir. Bildirim bir sonraki ziyaretinizde yeniden açılır.
 
@@ -389,16 +466,16 @@ translations:
         layout: faq
         heading: Sık sorulan sorular
         items:
-          - title: Bu site bugün çerez kullanıyor mu?
-            text: Hayır. Tarayıcınız yalnız çerez tercihinizi saklar. Bir tema seçtiyseniz tarayıcınız tema seçiminizi de saklar. Site başka bir şirketin aracını yüklemez.
+          - title: Bu site çerez kullanıyor mu?
+            text: Site çerezleri yalnız sizin rızanızla kullanır. “Analiz” kategorisine izin verirseniz üç analiz aracı tablodaki çerezleri kullanır. İzin vermezseniz tarayıcınız yalnız çerez tercihinizi ve tema seçiminizi saklar.
           - title: Her şeyi reddedersem ne olur?
-            text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Tarayıcınız yalnız reddettiğinizi kaydeder. Böylece site size her ziyarette yeniden sormaz.
-          - title: Site hiçbir şey yüklemiyorsa analiz ve pazarlamayı neden soruyor?
-            text: Biz bu kategorileri ileride kullanabileceğimiz araçlar için hazır tutarız. Bir araç gelmeden önce aracı bu politikaya yazarız. Sizin onayınız olmadan araç hiç yüklenmez.
+            text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Site o zaman hiçbir analiz aracı yüklemez. Tarayıcınız yalnız reddettiğinizi kaydeder. Böylece site size her ziyarette yeniden sormaz.
+          - title: Rızamı sonra geri alırsam ne olur?
+            text: Site, artık izin vermediğinizi araçlara hemen bildirir. Site analiz çerezlerini siler. Bir sonraki sayfada Google Tag Manager artık yüklenmez.
           - title: Bu politika ürünü de kapsıyor mu?
             text: Hayır. Politika yalnız bu siteyi kapsar. {{PRODUCT_NAME}} ürünü için ayrı bir metin yayımlanacak.
       - id: changes
         layout: prose
         heading: Güncellik ve değişiklikler
         intro: |
-          Bu politika 26 Aralık 2026 Cumartesi günü güncellendi. Politika bir taslaktır. Bir hukukçu politikayı henüz incelemedi. Bir araç açılmadan önce biz bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.
+          Bu politika 26 Aralık 2026 Cumartesi günü güncellendi. Politika bir taslaktır. Bir hukukçu politikayı henüz incelemedi. Yeni bir araç gelirse biz önce bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.

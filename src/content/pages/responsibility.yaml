@@ -48,8 +48,8 @@ translations:
             title: Zuerst das kleine Display
             text: Wir beginnen bei 320 Pixeln Breite, damit niemand ein neues Gerät braucht.
           - icon: lock
-            title: Kein Tracking
-            text: Diese Website lädt heute keine Analyse- oder Werbedienste und setzt keine Cookies. Ihre Zustimmungsentscheidung bleibt in Ihrem Browser gespeichert.
+            title: Messung nur mit Einwilligung
+            text: Analysewerkzeuge laden auf dieser Website erst nach Ihrer Einwilligung. Ohne Einwilligung setzt die Website keine Cookies. Ihre Zustimmungsentscheidung bleibt in Ihrem Browser gespeichert.
           - icon: shield
             title: Kein KI-Training mit unseren Texten
             text: Crawler, die Texte für das Training von KI-Modellen sammeln, sperrt diese Website aus. Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren.
@@ -136,8 +136,8 @@ translations:
             title: Small screens first
             text: We start at 320 pixels wide so that nobody needs a new device.
           - icon: lock
-            title: No tracking
-            text: This website loads no analytics or advertising services today and sets no cookies. Your consent choice stays stored in your browser.
+            title: Measurement only with consent
+            text: Analytics tools load on this website only after your consent. Without consent, the website sets no cookies. Your consent choice stays stored in your browser.
           - icon: shield
             title: No AI training on our texts
             text: This website shuts out crawlers that collect text to train AI models. Search engines and AI answer services may read and quote the pages.
@@ -224,8 +224,8 @@ translations:
             title: Önce küçük ekran
             text: İşe 320 piksel genişlikten başlarız. Böylece kimse yeni bir cihaz almak zorunda kalmaz.
           - icon: lock
-            title: İzleme yok
-            text: Bu site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez. Site çerez de kullanmaz. Çerez seçiminiz yalnız kendi tarayıcınızda saklanır.
+            title: Ölçüm yalnız rızayla
+            text: Bu sitede analiz araçları yalnız rızanızdan sonra yüklenir. Rıza vermezseniz site çerez kullanmaz. Çerez seçiminiz yalnız kendi tarayıcınızda saklanır.
           - icon: shield
             title: Metinlerimizle yapay zekâ eğitimi yok
             text: Bazı programlar yapay zekâyı eğitmek için metin toplar. Bu site bu programları içeri almaz. Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir.
