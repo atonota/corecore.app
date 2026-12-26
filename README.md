@@ -84,7 +84,8 @@ Her sayfa arama motorları ve sosyal ağlar için bilgi taşır. Bu bilgiler Ope
 
 Derleme sitenin köküne şu dosyaları da yazar:
 
-- `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı derleme sonundaki bir denetim yazar. Denetim `src/integrations/machine-files.ts` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
+- `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı ortak `bulunabilirlik` paketi derlemeden sonra yazar. Ayarlar `bulunabilirlik.config.mjs` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
+- Her sayfanın düz Markdown kopyası vardır. Kopya, sayfanın adresine `.md` eklenerek açılır. Bu kopyaları da paket yazar.
 - `robots.txt` bütün botlara izin verir. Arama botları ve model eğitimi için veri toplayan botlar siteyi okuyabilir.
 - Her dilin bir haber akışı vardır. Örneğin Türkçe akış `tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır.
 - `ai.txt` ve `.well-known/tdmrep.json` dosyaları bir izin bildirir. Şirketin kendi içeriği model eğitiminde kullanılabilir. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.

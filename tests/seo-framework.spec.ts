@@ -212,7 +212,7 @@ test('dates match: visible update date, JSON-LD dateModified, DCTERMS.modified a
     const { modified } = routeDates(route);
     const dc = attr(doc.match(/<meta name="DCTERMS\.modified"[^>]*>/)?.[0] ?? '', 'content');
     const page = graphOf(doc).find((n: any) => n['@id']?.endsWith('#webpage'));
-    const lastmod = sitemap.match(new RegExp(`<loc>${absoluteUrl(p.url).replace(/[.?]/g, '\\$&')}</loc><lastmod>([^<]+)</lastmod>`))?.[1];
+    const lastmod = sitemap.match(new RegExp(`<loc>${absoluteUrl(p.url).replace(/[.?]/g, '\\$&')}</loc>\\s*<lastmod>([^<]+)</lastmod>`))?.[1];
     if (dc !== modified) problems.push(`${p.url}: DC ${dc} vs ${modified}`);
     if (page?.dateModified !== modified) problems.push(`${p.url}: JSON-LD ${page?.dateModified} vs ${modified}`);
     if (lastmod !== modified) problems.push(`${p.url}: sitemap ${lastmod} vs ${modified}`);

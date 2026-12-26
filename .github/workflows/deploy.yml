@@ -37,6 +37,12 @@ jobs:
 
       - name: Build
         run: npm run build
+      # Findability check (bulunabilirlik package): fails when a crawler is blocked, an AI-training
+      # reservation appears, a page has no real content without JavaScript, JSON-LD is invalid,
+      # hreflang is not reciprocal, a canonical or sitemap entry is missing, or llms.txt is stale.
+      # The deploy needs this job, so a failing check stops the deploy.
+      - name: Findability check
+        run: npx bulunabilirlik check --dist dist
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -112,7 +118,9 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
-  # IndexNow (Bing, Yandex): announce the addresses after a deploy, only while SEARCH_INDEXING is true.
+  # IndexNow (Bing, Yandex and the other engines that share it): after a deploy the bulunabilirlik
+  # package waits for the live key file, then sends the addresses of the live sitemap. It sends nothing
+  # while SEARCH_INDEXING is false. A deploy event step, not a scheduled job.
   indexnow:
     name: Notify IndexNow
     needs: deploy
@@ -128,6 +136,9 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24
+          cache: npm
+
+      - run: npm ci
 
       - name: Send the sitemap addresses
-        run: node scripts/indexnow.mjs
+        run: npx bulunabilirlik indexnow
