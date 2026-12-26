@@ -47,6 +47,26 @@ export const SITE_ISSUES_URL = `${SITE_REPO_URL}/issues`;
 export const BACKEND_REPO_URL = 'https://github.com/atonota/corecore';
 export const PANEL_REPO_URL = 'https://github.com/atonota/corecore-web';
 export const IDENTITY_REPO_URL = 'https://github.com/atonota/idpass';
+/** Names of the three public code repositories (repository names on the code host). */
+export const BACKEND_REPO_NAME = 'corecore';
+export const PANEL_REPO_NAME = 'corecore-web';
+export const IDENTITY_REPO_NAME = 'idpass';
+/**
+ * The public repositories of the home page "source code" section, in its order. The home page JSON-LD
+ * (SoftwareSourceCode) reads the same list. `licenses` lists every licence that applies to a part of the code,
+ * as SPDX ids: checked on 26 December 2026 in each repository (LICENSE files and the package metadata of the
+ * hosting control panel extension, which is AGPL-3.0-only).
+ */
+export const REPOSITORIES = [
+  { name: BACKEND_REPO_NAME, url: BACKEND_REPO_URL, licenses: ['MIT', 'AGPL-3.0-only'] },
+  { name: PANEL_REPO_NAME, url: PANEL_REPO_URL, licenses: ['MIT'] },
+  { name: IDENTITY_REPO_NAME, url: IDENTITY_REPO_URL, licenses: ['MIT'] },
+];
+/** SPDX licence pages: stable, machine-readable licence addresses. */
+export const LICENSE_URLS = {
+  MIT: 'https://spdx.org/licenses/MIT.html',
+  'AGPL-3.0-only': 'https://spdx.org/licenses/AGPL-3.0-only.html',
+};
 /** Private vulnerability reporting on GitHub (enabled on both repositories, 1 December 2026). */
 export const SECURITY_REPORT_URL = `${BACKEND_REPO_URL}/security/advisories/new`;
 export const IDENTITY_SECURITY_REPORT_URL = `${IDENTITY_REPO_URL}/security/advisories/new`;
@@ -109,6 +129,9 @@ export const NAMES = {
   GITHUB_ORG_NAME,
   INVESTOR_NAME,
   DEV_DOMAIN,
+  BACKEND_REPO_NAME,
+  PANEL_REPO_NAME,
+  IDENTITY_REPO_NAME,
   COMPANY_NAME: COMPANY.legal_company_name,
   COMPANY_ADDRESS: COMPANY.registered_address,
   COMPANY_TAX_OFFICE: COMPANY.tax_office,

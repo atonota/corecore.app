@@ -7,12 +7,11 @@ import { join } from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { PAGES, model, LOCALE_CODES } from './helpers';
 import { absoluteUrl, mainOf, section, textOf } from './html';
-import { COMPANY, PRODUCT_NAME, GITHUB_ORG_URL } from '../src/site.config.mjs';
+import { COMPANY, PRODUCT_NAME, GITHUB_ORG_URL, REPOSITORIES, LICENSE_URLS } from '../src/site.config.mjs';
 import { formatPrice } from '../src/i18n/format.mjs';
 import { fill, plain } from '../src/lib/text.mjs';
 import { COLLECTION } from '../src/lib/dates.mjs';
 import { fileDates, recordFile } from '../src/lib/git-dates.mjs';
-import { REPOSITORIES, LICENSE_URLS } from '../src/data/repositories.mjs';
 import { pageProblems, knowledgeBase, howToSections } from '../scripts/answer-engine-check.mjs';
 
 const DIST = 'dist';

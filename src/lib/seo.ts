@@ -8,10 +8,9 @@ import { getModel, absolute } from './site';
 import { photo } from './photos';
 import { fill, plain } from './text.mjs';
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, GITHUB_ORG_URL } from '../site.config.mjs';
+import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, GITHUB_ORG_URL, REPOSITORIES, LICENSE_URLS } from '../site.config.mjs';
 import { LOCALE_CODES } from '../data/registry.mjs';
 import { breadcrumbList, faqPage, graph, howTo, jsonLdJson, offer, organization, product, softwareApplication, techArticle, webPage, website } from 'bulunabilirlik/jsonld';
-import { REPOSITORIES, LICENSE_URLS } from '../data/repositories.mjs';
 import { howToSections, knowledgeBase, firstSentence } from './howto.mjs';
 
 type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
