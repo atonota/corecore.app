@@ -15,9 +15,12 @@ translations:
     former_slugs:
       - "holding-beteiligt-sich-an-beiden-produkten"
     title: "Über den Projektträger {{INVESTOR_NAME}}"
-    summary: "{{INVESTOR_NAME}} ist die Holding hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Diese Meldung nennt nur, was wir belegen können, ohne Zahlen und Prognosen."
+    summary: "{{INVESTOR_NAME}} ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Diese Meldung nennt nur, was wir belegen können, ohne Zahlen und Prognosen."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ist die Holding hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Diese Meldung ersetzt einen früheren Beispieltext. Sie enthält nur Angaben, die wir belegen können. Stand: 25. Dezember 2026.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) ist das Unternehmen hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Diese Meldung ersetzt einen früheren Beispieltext. Sie enthält nur Angaben, die wir belegen können. Stand: 25. Dezember 2026.
+
+      ## Das Unternehmen
+      Das Unternehmen heißt rechtlich {{COMPANY_NAME}} und hat seinen Sitz in Başakşehir, Istanbul. Zuständige Steuerbehörde ist {{COMPANY_TAX_OFFICE}}. Die vollständigen Angaben stehen im [Impressum](page:impressum).
 
       ## Zwei Produkte
       - {{PRODUCT_NAME}} ist die Plattform für Geschäftsanwendungen. Jede Firma erhält eine eigene Umgebung mit eigener Datenbank. Mehr dazu unter [Jede Firma für sich](feature:multi-tenancy).
@@ -37,9 +40,12 @@ translations:
     former_slugs:
       - "holding-invests-in-both-products"
     title: "About the project owner {{INVESTOR_NAME}}"
-    summary: "{{INVESTOR_NAME}} is the holding company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. This item states only what we can prove, with no figures or forecasts."
+    summary: "{{INVESTOR_NAME}} is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. This item states only what we can prove, with no figures or forecasts."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is the holding company behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. This item replaces an earlier sample text. It contains only statements we can prove. As of 25 December 2026.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) is the company behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. This item replaces an earlier sample text. It contains only statements we can prove. As of 25 December 2026.
+
+      ## The company
+      The legal name is {{COMPANY_NAME}}, and the company is based in Başakşehir, Istanbul. Its tax office is {{COMPANY_TAX_OFFICE}}. The full details are in the [legal notice](page:impressum).
 
       ## Two products
       - {{PRODUCT_NAME}} is the platform for business applications. Every company gets its own site with its own database. Read more under [Every company on its own](feature:multi-tenancy).
@@ -59,9 +65,12 @@ translations:
     former_slugs:
       - "holding-iki-urune-birden-yatirim-yapti"
     title: "Projenin sahibi: {{INVESTOR_NAME}}"
-    summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Bu haber yalnız kanıtlayabildiğimiz bilgileri verir."
+    summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu haber yalnız kanıtlayabildiğimiz bilgileri verir."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. {{IDENTITY_NAME}} bir kimlik ürünüdür. Bu haber daha önceki örnek metnin yerini alır. Haberde yalnız kanıtlayabildiğimiz bilgiler var. Bilgiler 25 Aralık 2026 Cuma günkü durumu anlatır.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. {{IDENTITY_NAME}} bir kimlik ürünüdür. Bu haber daha önceki örnek metnin yerini alır. Haberde yalnız kanıtlayabildiğimiz bilgiler var. Bilgiler 25 Aralık 2026 Cuma günkü durumu anlatır.
+
+      ## Şirket
+      Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. Şirketin vergi dairesi {{COMPANY_TAX_OFFICE}} olarak kayıtlıdır. Şirketin bütün yasal bilgileri [künye](page:impressum) sayfasındadır.
 
       ## İki ürün
       - {{PRODUCT_NAME}}, iş uygulamaları için bir platformdur. Her şirketin kendi sitesi ve kendi veritabanı olur. Ayrıntılar [her şirket kendi alanında](feature:multi-tenancy) sayfasındadır.

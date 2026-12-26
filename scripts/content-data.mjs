@@ -40,13 +40,29 @@ export function imageBlock(image) {
  * (once each), demo sections (once per translation, draft translations included) and photos still to
  * approve or replace (once each, from src/data/images.yaml). It is data, not a lock: nothing blocks a deploy.
  */
+/** Company and contact fields the owner still has to supply while they are empty (an empty field is never shown). */
+export const COMPANY_FIELDS = [
+  'legal_company_name',
+  'registered_address',
+  'tax_office',
+  'tax_number',
+  'mersis_number',
+  'trade_register_number',
+  'representatives',
+  'content_responsible',
+];
+export const CONTACT_FIELDS = ['email', 'phone'];
+
 export function demoItems(company, contact, root = process.cwd()) {
   const items = [];
   if (company.demo) items.push({ kind: 'setting', key: 'COMPANY.demo', path: 'src/site.config.mjs' });
   if (contact.demo) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.demo', path: 'src/site.config.mjs' });
   if (!contact.form_endpoint) items.push({ kind: 'setting', key: 'CONTACT_CHANNELS.form_endpoint', path: 'src/site.config.mjs' });
-  for (const field of ['legal_company_name', 'registered_address']) {
+  for (const field of COMPANY_FIELDS) {
     if (!company[field]) items.push({ kind: 'setting', key: `COMPANY.${field}`, path: 'src/site.config.mjs' });
+  }
+  for (const field of CONTACT_FIELDS) {
+    if (!contact[field]) items.push({ kind: 'setting', key: `CONTACT_CHANNELS.${field}`, path: 'src/site.config.mjs' });
   }
   for (const { path, data } of readContent(root).files) {
     if (data.demo) items.push({ kind: 'record', path, data });

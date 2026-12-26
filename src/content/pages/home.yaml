@@ -86,7 +86,7 @@ translations:
           1. PoC
           2. MVP
           3. Post-MVP
-          4. Skalierung
+          4. Scale
           5. Unternehmenseinsatz
 
           Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
@@ -662,7 +662,7 @@ translations:
           1. İlk deneme (PoC)
           2. İlk kullanılabilir sürüm (MVP)
           3. İlk sürümden sonraki aşama (post-MVP)
-          4. Artan kullanım
+          4. Artan kullanım (Scale)
           5. Kurumsal kullanım
 
           Beş aşamanın kodu yazıldı. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.

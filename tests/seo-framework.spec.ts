@@ -247,3 +247,17 @@ test('no published page shows the old demo or "not available" statements', () =>
   const hits = real.filter((p) => stale.test(textOf(html(p.url).split('<body')[1] ?? ''))).map((p) => `${p.url}: ${textOf(html(p.url).split('<body')[1]).match(stale)?.[0]}`);
   expect(hits).toEqual([]);
 });
+
+// Target markets (26 December 2026): the USA, Canada and Australia read English, Switzerland and
+// Austria German. A language-only hreflang ("en", "de", "tr") next to the regional one lets search
+// engines serve the right version there too.
+test('every language version also carries a language-only hreflang to the same address', () => {
+  const problems: string[] = [];
+  for (const p of INDEXABLE) {
+    const links = [...html(p.url).matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map((m) => [m[1], m[2]]);
+    for (const [lang, href] of links.filter(([l]) => /^[a-z]{2}-[A-Z]{2}$/.test(l))) {
+      if (!links.some(([l, h]) => l === lang.slice(0, 2) && h === href)) problems.push(`${p.url}: no hreflang ${lang.slice(0, 2)} for ${href}`);
+    }
+  }
+  expect(problems).toEqual([]);
+});

@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import { PAGES, model, open, pageOverflow, setRootFontSize } from './helpers';
-import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL } from '../src/site.config.mjs';
+import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
 
 // Round 4 (owner's feedback, 1 December 2026): consent banner, combobox, listing grids,
 // sitemap, legal clean-up, investor story and the richer components.
@@ -438,10 +438,18 @@ test('human sitemap: grouped, described, counted, multi-column on wide screens, 
 });
 
 // ---------- Legal ----------
-test('no register, tax or representative details anywhere; the privacy page links the cookie policy', async ({ request }) => {
+test('real company and tax data on the legal notice; no register or representative details the owner has not given; the privacy page links the cookie policy', async ({ request }) => {
+  // Owner's data of 26 December 2026: legal name, address, tax office and tax number. The trade register, MERSİS
+  // number and representatives are not given yet, so no page may show them or a placeholder for them.
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
-    expect(html, p.url).not.toMatch(/Registergericht|Amtsgericht|HRB \d|Umsatzsteuer-Identifikationsnummer|USt-IdNr|DE123456789|Vertreten durch|Represented by|Temsile yetkili|Ticaret sicili|Sicil ve vergi|Şirketi temsil eden|Commercial register|VAT identification/);
+    expect(html, p.url).not.toMatch(/Registergericht|Amtsgericht|HRB \d|Umsatzsteuer-Identifikationsnummer|USt-IdNr|DE123456789|Vertreten durch|Represented by|Temsile yetkili|Ticaret sicili|MERSİS|Şirketi temsil eden|Commercial register|VAT identification|Musterfirma|Musterstraße|info@example\.com|datenschutz@example\.com|\+49 30 1234567/);
+  }
+  expect(COMPANY.demo).toBe(false);
+  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+    const html = await (await request.get(url('page:impressum', locale))).text();
+    for (const value of [COMPANY.legal_company_name, COMPANY.tax_office, COMPANY.tax_number, '34490 Başakşehir']) expect(html, `${locale} ${value}`).toContain(value);
+    expect(html, locale).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
   }
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
     const html = await (await request.get(url('page:privacy', locale))).text();
@@ -464,9 +472,10 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
     expect(html).toContain(messages[locale]['legal.draft_title']);
-    // The policy itself is real; only the controller and rights blocks carry the sample company.
-    expect(html).not.toMatch(/<main[^>]*data-demo/);
-    expect(html).toMatch(/<section[^>]*id="controller"[^>]*data-demo|<section[^>]*data-demo[^>]*id="controller"/);
+    // The controller is the real company (owner's data, 26 December 2026): no block of the policy is demo-marked.
+    expect(html).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
+    expect(html).toContain(COMPANY.legal_company_name);
+    expect(html).not.toMatch(/Musterfirma|datenschutz@example\.com/);
   }
 });
 

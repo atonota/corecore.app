@@ -68,6 +68,9 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     {robots && <meta name="googlebot" content={robots} />}
     {/* Canonical and language links come from the shared bulunabilirlik package; noindex pages carry neither. */}
     {!noindex && <Fragment set:html={canonical ? headLinks({ url: canonical, ...languageLinks }) : alternateLinks(languageLinks)} />}
+    {/* Language-only codes for target markets outside the locale's region (USA, Canada and Australia read
+        en-GB; Switzerland and Austria read de-DE): each language has exactly one version, same URL. */}
+    {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale.slice(0, 2)} href={absolute(a.route!)} />)}
     {feedUrl && <link rel="alternate" type="application/atom+xml" href={feedUrl} title={t(locale, 'feed.title', { product: PRODUCT_NAME })} />}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content={BRAND_COLORS.light.bg} media="(prefers-color-scheme: light)" />
