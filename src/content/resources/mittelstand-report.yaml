@@ -25,7 +25,7 @@ translations:
       - PoC: 7 von 27 Aufgaben
       - MVP: 64 von 92 Aufgaben
       - Post-MVP: 35 von 62 Aufgaben
-      - Skalierung: 19 von 25 Aufgaben
+      - Scale: 19 von 25 Aufgaben
       - Unternehmenseinsatz: 23 von 29 Aufgaben
 
       Zwei Hinweise zum Lesen. Viele Funktionen der Stufe PoC entstanden, bevor Pull Requests eine Aufgabennummer trugen, zum Beispiel die eigene Datenbank je Firma. Die Zahl für PoC ist deshalb zu niedrig. Außerdem beweist ein Pull Request mit Aufgabennummer nicht, dass jedes Abnahmekriterium erfüllt ist.
@@ -125,7 +125,7 @@ translations:
       - PoC ilk deneme aşamasıdır. Bu aşamada 27 işin 7 tanesi eklendi.
       - MVP ilk kullanılabilir sürümdür. Bu aşamada 92 işin 64 tanesi eklendi.
       - Post-MVP ilk sürümden sonraki aşamadır. Bu aşamada 62 işin 35 tanesi eklendi.
-      - Artan kullanım aşamasında 25 işin 19 tanesi eklendi.
+      - Scale artan kullanım aşamasıdır. Bu aşamada 25 işin 19 tanesi eklendi.
       - Kurumsal kullanım aşamasında 29 işin 23 tanesi eklendi.
 
       Bu rakamları okurken iki noktaya dikkat edin. PoC aşamasının birçok işlevi iş numarası kullanılmadan önce yazıldı. Örneğin her şirketin ayrı veritabanı bu işlevlerdendir. Bu yüzden PoC rakamı gerçekte olduğundan düşük görünür. Ayrıca iş numarası taşıyan bir değişiklik her kabul koşulunun sağlandığını kanıtlamaz.

@@ -82,7 +82,7 @@ translations:
         intro: |
           CRM und Webshop sind geplant. Für beide gibt es noch keinen Code. Der Produktplan enthält noch keine Aufgaben für sie. CRM steht für Kundenbeziehungsmanagement: Kunden, Kontakte und Verkaufschancen an einem Ort. Ein Webshop ist eine Anwendung für den Verkauf im Internet.
 
-          Der Produktplan der Plattform hat fünf Ausbaustufen: PoC, MVP, Post-MVP, Skalierung und Unternehmenseinsatz. Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Einen Termin für CRM und Webshop nennen wir nicht.
+          Der Produktplan der Plattform hat fünf Ausbaustufen: PoC, MVP, Post-MVP, Scale und Unternehmenseinsatz. Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Einen Termin für CRM und Webshop nennen wir nicht.
         links:
           - label: Fahrplan auf {{DEV_DOMAIN}} ansehen
             href: "{{DEV_SITE_URL}}de/ressourcen/fahrplan"
@@ -404,7 +404,7 @@ translations:
         intro: |
           CRM ve Webshop planlandı. İkisi için de henüz kod yok. Ürün planında da onlar için henüz görev yok. CRM, müşteri ilişkileri yönetimi demektir. CRM müşterileri, kişileri ve satış fırsatlarını tek yerde toplar. Webshop internetten satış için bir uygulamadır.
 
-          Platformun ürün planında beş aşama vardır. Bu aşamalar PoC, MVP, MVP sonrası, Artan kullanım ve Kurumsal kullanımdır. PoC ilk deneme demektir. MVP ilk kullanılabilir sürüm demektir. Beş aşamanın kodu da ana dala birleştirildi ve test edildi. CRM ve Webshop için bir tarih vermiyoruz.
+          Platformun ürün planında beş aşama vardır. Bu aşamalar PoC, MVP, MVP sonrası, Scale ve Kurumsal kullanımdır. PoC ilk deneme demektir. MVP ilk kullanılabilir sürüm demektir. Scale artan kullanım demektir. Beş aşamanın kodu da ana dala birleştirildi ve test edildi. CRM ve Webshop için bir tarih vermiyoruz.
         links:
           - label: Yol haritasını {{DEV_DOMAIN}} sitesinde görün
             href: "{{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi"

@@ -1,0 +1,117 @@
+id: "help-delete"
+type: "resource"
+owner: "product-owner"
+image: "guide-data"
+order: 11
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "konto-loeschen"
+    title: "Konto löschen und Organisation schließen"
+    summary: "Was passiert, wenn Sie Ihr Konto in {{PRODUCT_NAME}} löschen oder Ihre Organisation schließen: Anonymisierung, gesperrter Zugang und Löschung nach Fristablauf."
+    body: |
+      Dieser Leitfaden beschreibt drei Vorgänge: ein eigenes Konto löschen, eine Organisation schließen und abgelaufene Datensätze löschen. Exportieren Sie Ihre Daten bitte vorher. Wie das geht, steht im Leitfaden [Daten exportieren](resource:help-export).
+
+      ## Das eigene Konto löschen
+      1. Sie beantragen auf der Seite zur Kontolöschung die Löschung Ihres eigenen Kontos.
+      2. Das System bittet Sie, sich erneut anzumelden. Diese Anmeldung darf höchstens 5 Minuten alt sein.
+      3. Das System sperrt Ihr Konto überall. Es löscht Ihre Zugangsschlüssel und gespeicherten Geheimnisse. Es beendet alle Ihre Sitzungen.
+      4. Danach anonymisiert das System die Felder, die Sie erkennbar machen. Anonym heißt, dass niemand Sie mehr erkennen kann. Ihr Name wird durch einen anonymen Namen ersetzt.
+      5. Zuletzt löscht das System Ihr Konto beim Anmeldedienst {{IDENTITY_NAME}}.
+
+      Geschäftsdatensätze bleiben erhalten. Die Löschung lässt sich nicht rückgängig machen. Schlägt ein Schritt fehl, wartet der Antrag in einer Warteschlange. Eine Person aus unserem Team startet ihn neu. Er geht dann beim ersten offenen Schritt weiter.
+
+      ## Eine Organisation schließen
+      Wird eine Organisation geschlossen, endet der Zugang:
+
+      - Das System sperrt das Team der Organisation.
+      - Das System lehnt jede neue Anmeldung bei dieser Organisation ab.
+      - Offene Sitzungen enden.
+      - Freigabelinks zeigen nichts mehr.
+
+      Wer auch zu einer anderen offenen Organisation gehört, behält dort den Zugang. Die Daten der geschlossenen Organisation bleiben erhalten. Eine geschlossene Organisation lässt sich nicht wieder öffnen.
+
+      ## Datensätze nach Ablauf der Frist löschen
+      Ein Datensatz lässt sich löschen, wenn seine Aufbewahrungsfrist freigegeben und abgelaufen ist. Ein Datensatz mit rechtlicher Sperre wird nie gelöscht. Ein berechtigter Administrator startet diesen Schritt von Hand. Er läuft nicht zeitgesteuert. Das System schreibt die Zahl der gelöschten Datensätze in die Geschichte der Organisation.
+
+      ## Was noch nicht im Code ist
+      Eine ganze Firmenumgebung samt Datenbank zu löschen, ist noch nicht im Code.
+
+      ## Stand
+      Der übrige Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise) und [Sicherheit beginnt mit Trennung](feature:security).
+  en-GB:
+    status: "published"
+    slug: "deleting-your-account"
+    title: "Deleting your account and closing your organisation"
+    summary: "What happens when you delete your {{PRODUCT_NAME}} account or close your organisation: anonymisation, closed access and deletion after retention."
+    body: |
+      This guide describes three steps: deleting your own account, closing an organisation and deleting expired records. Please export your data first. The guide [Exporting your data](resource:help-export) explains how.
+
+      ## Deleting your own account
+      1. You ask for the deletion of your own account on the account deletion page.
+      2. The system asks you to sign in again. This sign-in may be at most 5 minutes old.
+      3. The system disables your account everywhere. It deletes your access keys and stored secrets. It ends all your sessions.
+      4. Then the system anonymises the fields that identify you. Anonymous means that no one can recognise you any more. An anonymous name replaces your name.
+      5. Last, the system deletes your account at the sign-in service {{IDENTITY_NAME}}.
+
+      Business records are kept. The deletion cannot be undone. If a step fails, the request waits in a queue. A person on our team starts it again. It then continues at the first step that is not done.
+
+      ## Closing an organisation
+      When an organisation is closed, access ends:
+
+      - The system disables the team of the organisation.
+      - The system refuses every new sign-in to this organisation.
+      - Open sessions end.
+      - Share links show nothing any more.
+
+      People who also belong to another open organisation keep their access there. The data of the closed organisation is kept. A closed organisation cannot be opened again.
+
+      ## Deleting records after the retention period
+      A record can be deleted once its retention period is approved and over. A record with a legal hold is never deleted. An authorised administrator starts this step by hand. It does not run on a schedule. The system writes the number of deleted records into the organisation's history.
+
+      ## What is not in the code yet
+      Deleting a whole company site together with its database is not in the code yet.
+
+      ## Status
+      The rest of the code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [Your company stays in control](feature:enterprise) and [Security starts with separation](feature:security).
+  tr-TR:
+    status: "published"
+    slug: "hesabi-silmek"
+    title: "Hesabı silmek ve kuruluşu kapatmak"
+    summary: "{{PRODUCT_NAME}} hesabınızı silince ya da kuruluşunuzu kapatınca ne olur? Bu rehber anonim yapmayı, erişimin bitmesini ve süre dolunca silmeyi anlatır."
+    body: |
+      Bu rehber üç işi anlatır. Birincisi kendi hesabınızı silmektir. İkincisi bir kuruluşu kapatmaktır. Üçüncüsü süresi dolan kayıtları silmektir. Lütfen önce verinizi dışa aktarın. Bunun yolu [Verileri dışa aktarmak](resource:help-export) rehberindedir.
+
+      ## Kendi hesabınızı silmek
+      1. Hesap silme sayfasında kendi hesabınızın silinmesini isteyin.
+      2. Sistem sizden yeniden giriş yapmanızı ister. Bu giriş en çok 5 dakika önce yapılmış olmalıdır.
+      3. Sistem hesabınızı her yerde kapatır.
+      4. Sistem erişim anahtarlarınızı ve saklanan gizli bilgilerinizi siler.
+      5. Sistem bütün oturumlarınızı kapatır.
+      6. Sistem sizi tanıtan alanları anonim yapar. Anonim, kişinin artık tanınamaması demektir. Sistem adınızın yerine anonim bir ad yazar.
+      7. Sistem en sonda hesabınızı {{IDENTITY_NAME}} giriş hizmetinden siler.
+
+      İş kayıtları silinmez. Silme işi geri alınamaz. Bir adım başarısız olursa istek bir sırada bekler. Ekibimizden bir kişi isteği yeniden başlatır. İstek bitmemiş ilk adımdan sürer.
+
+      ## Bir kuruluşu kapatmak
+      Bir kuruluş kapanınca erişim biter:
+
+      - Sistem kuruluşun ekibini kapatır.
+      - Sistem bu kuruluşa yeni girişleri reddeder.
+      - Açık oturumlar kapanır.
+      - Paylaşım bağlantıları artık hiçbir şey göstermez.
+
+      Bir kişi başka bir açık kuruluşa da üye olabilir. Bu kişinin o kuruluştaki erişimi sürer. Kapanan kuruluşun verisi saklanır. Kapanan bir kuruluş yeniden açılamaz.
+
+      ## Süresi dolan kayıtları silmek
+      Bir kaydın saklama süresi onaylanmış ve dolmuş olabilir. O zaman kayıt silinebilir. Yasal bir engeli olan kayıt hiç silinmez. Silme işini yetkili bir yönetici elle başlatır. Bu iş belli saatlerde kendiliğinden çalışmaz. Sistem silinen kayıtların sayısını kuruluşun geçmişine yazar.
+
+      ## Henüz kodda olmayan iş
+      Bir şirket sitesini veritabanıyla birlikte tümden silen kod henüz yoktur.
+
+      ## Bugünkü durum
+      Kalan kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) ve [Güvenlik ayrı veriyle başlar](feature:security) sayfalarındadır.

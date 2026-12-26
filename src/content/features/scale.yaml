@@ -8,11 +8,13 @@ related: [multi-tenancy, model-gateway, enterprise]
 translations:
   de-DE:
     status: published
-    slug: fairer-anteil-fuer-jede-firma
+    slug: scale
+    former_slugs:
+      - fairer-anteil-fuer-jede-firma
     title: Ein fairer Anteil für jede Firma
     summary: Starke Last bei einer Firma soll die anderen nicht bremsen. Grenzen, Uploads und Updates wirken deshalb für jede Firma getrennt.
     body: |
-      Wenn eine Firma {{PRODUCT_NAME}} stark nutzt, sollen andere Firmen nicht warten. Die Lieferstufe dafür heißt Skalierung. Deshalb wirken Grenzen, Warteschlangen und Updates je Firma. Die Trennung der Daten beschreibt [Jede Firma für sich](feature:multi-tenancy).
+      Wenn eine Firma {{PRODUCT_NAME}} stark nutzt, sollen andere Firmen nicht warten. Die Lieferstufe dafür heißt Scale. Deshalb wirken Grenzen, Warteschlangen und Updates je Firma. Die Trennung der Daten beschreibt [Jede Firma für sich](feature:multi-tenancy).
 
       ## Was das für Sie bedeutet
 
@@ -57,7 +59,9 @@ translations:
             text: Nein. Der Test ist ein lokales Werkzeug. Der Lauf auf echten Servern ist eine eigene Aufgabe unserer DevOps-Leitung.
   en-GB:
     status: published
-    slug: fair-share-for-every-company
+    slug: scale
+    former_slugs:
+      - fair-share-for-every-company
     title: A fair share for every company
     summary: Heavy use by one company should not slow down the others. That is why limits, uploads and upgrades work separately for each company.
     body: |
@@ -106,11 +110,13 @@ translations:
             text: No. The test is a local tool. Running it on real servers is a separate task for our DevOps lead.
   tr-TR:
     status: published
-    slug: her-sirkete-adil-pay
+    slug: scale
+    former_slugs:
+      - her-sirkete-adil-pay
     title: Her şirkete adil pay
     summary: Bir şirketteki yoğun kullanım diğer şirketleri yavaşlatmamalı. Bu yüzden sınırlar, dosya yüklemeleri ve güncellemeler her şirket için ayrı çalışır.
     body: |
-      Bir şirket {{PRODUCT_NAME}} ürününü yoğun kullanabilir. Bu durumda diğer şirketler beklememeli. Bu teslim aşamasına "Artan kullanım" denir. Bu yüzden sınırlar, iş sıraları ve güncellemeler her şirket için ayrı çalışır. Verinin ayrılığı [her şirket kendi alanında](feature:multi-tenancy) sayfasında anlatılır.
+      Bir şirket {{PRODUCT_NAME}} ürününü yoğun kullanabilir. Bu durumda diğer şirketler beklememeli. Bu yüzden sınırlar, iş sıraları ve güncellemeler her şirket için ayrı çalışır. Bu teslim aşamasının adı "Scale" şeklindedir. Scale artan kullanım demektir. Verinin ayrılığı [her şirket kendi alanında](feature:multi-tenancy) sayfasında anlatılır.
 
       ## Bu sizin için ne anlama gelir?
 

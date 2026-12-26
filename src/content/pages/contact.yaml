@@ -17,18 +17,17 @@ translations:
         heading: Ihre Anfrage
       - id: wege
         layout: cards
-        demo: true
         heading: Weitere Wege zu uns
         items:
-          - title: E-Mail
-            icon: support
-            text: info@example.com
-          - title: Telefon
-            icon: phone
-            text: +49 30 1234567, werktags von 9 bis 18 Uhr
           - title: Anschrift
             icon: building
-            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Schreiben Sie uns per Post."
+          - title: Fragen zur Website
+            icon: link
+            text: Fragen und Fehler zu dieser Website können Sie als Issue auf GitHub melden. Ein Issue ist öffentlich.
+            link:
+              label: Issue auf GitHub melden
+              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: Was mit Ihrer Anfrage geschieht
@@ -68,18 +67,17 @@ translations:
         heading: Your enquiry
       - id: wege
         layout: cards
-        demo: true
         heading: Other ways to reach us
         items:
-          - title: Email
-            icon: support
-            text: info@example.com
-          - title: Phone
-            icon: phone
-            text: +49 30 1234567, on working days, 9am to 6pm
           - title: Address
             icon: building
-            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Please write to us by post."
+          - title: Questions about the website
+            icon: link
+            text: You can report questions and errors about this website as an issue on GitHub. An issue is public.
+            link:
+              label: Report an issue on GitHub
+              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: What happens to your enquiry
@@ -119,18 +117,17 @@ translations:
         heading: Talebiniz
       - id: wege
         layout: cards
-        demo: true
         heading: Bize ulaşmanın diğer yolları
         items:
-          - title: E-posta
-            icon: support
-            text: info@example.com
-          - title: Telefon
-            icon: phone
-            text: +49 30 1234567, hafta içi 09.00 ile 18.00 arası
           - title: Adres
             icon: building
-            text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+            text: "Adresimiz şudur: {{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Bize bu adrese posta ile yazabilirsiniz."
+          - title: Site hakkında sorular
+            icon: link
+            text: Bu siteyle ilgili soruları ve hataları GitHub'da bildirebilirsiniz. Bu bildirimin adı “issue” olur. Issue herkese açıktır.
+            link:
+              label: GitHub'da issue açın
+              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: Talebiniz bize ulaşınca ne olur?

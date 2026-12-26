@@ -11,6 +11,14 @@ const SETTINGS = {
   'CONTACT_CHANNELS.form_endpoint': 'Form adresi (`form_endpoint`) boş. Formlar hiçbir şey göndermez.',
   'COMPANY.legal_company_name': 'Şirketin yasal adı boş.',
   'COMPANY.registered_address': 'Şirketin kayıtlı adresi boş.',
+  'COMPANY.tax_office': 'Şirketin vergi dairesi boş.',
+  'COMPANY.tax_number': 'Şirketin vergi kimlik numarası boş.',
+  'COMPANY.mersis_number': 'Şirketin MERSİS numarası boş. Künye bu satırı göstermez.',
+  'COMPANY.trade_register_number': 'Şirketin ticaret sicil numarası boş. Künye bu satırı göstermez.',
+  'COMPANY.representatives': 'Şirketi temsil eden kişilerin adları boş. Künye bu satırı göstermez.',
+  'COMPANY.content_responsible': 'İçerikten sorumlu kişinin adı boş. Künye bu satırı göstermez.',
+  'CONTACT_CHANNELS.email': 'E-posta adresi boş. Site hiçbir sayfada e-posta adresi göstermez.',
+  'CONTACT_CHANNELS.phone': 'Telefon numarası boş. Site hiçbir sayfada telefon numarası göstermez.',
 };
 const items = demoItems(COMPANY, CONTACT_CHANNELS);
 const title = (data, locale) => data.translations?.[locale]?.title ?? data.id;
