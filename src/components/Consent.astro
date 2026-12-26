@@ -2,12 +2,14 @@
 // Cookie consent banner. It slides in from the bottom, covers 30 to 45 percent of the viewport and uses
 // the inverse theme. "Accept all" and "Reject all" carry the same weight; "Settings" opens the category
 // switches. The choice is stored on this device (localStorage) and exposed as window.consent plus a
-// "consentchange" event for later use. No tracker is ever loaded by this site. It is a labelled region,
+// "consentchange" event. Google Tag Manager (src/lib/measurement.ts) follows that event and loads only after
+// "Analytics" or "Marketing" is allowed; the container ID comes from src/site.config.mjs. It is a labelled region,
 // not a modal: nothing is trapped and the page stays usable. Without JavaScript it stays hidden, because
 // without JavaScript nothing could be loaded anyway.
 import { t } from '../i18n/index.mjs';
 import { getModel, href } from '../lib/site';
 import Checkbox from './Checkbox.astro';
+import { GTM_ID } from '../site.config.mjs';
 
 interface Props {
   locale: string;
@@ -22,7 +24,7 @@ const categories = [
 ];
 ---
 
-<section class="consent" aria-labelledby="consent-title" data-consent data-nosnippet hidden>
+<section class="consent" aria-labelledby="consent-title" data-consent data-gtm={GTM_ID} data-nosnippet hidden>
   <div class="wrap consent-inner">
     <div class="consent-body">
     <div class="consent-head consent-text">
@@ -64,8 +66,15 @@ const categories = [
 </section>
 
 <script>
-  type Choice = { v: 1; analytics: boolean; marketing: boolean; date: string };
+  import { removeMeasurementCookies } from '../lib/measurement-cookies';
+
+  type Choice = { v: 2; analytics: boolean; marketing: boolean; date: string };
   const KEY = 'site-consent';
+  /**
+   * Version 2 since Google Tag Manager arrived (26 December 2026). A version 1 choice was given while the
+   * site loaded no tool, so it does not count: the banner asks again.
+   */
+  const VERSION = 2;
   /** A stored choice is asked again after twelve months. */
   const MAX_AGE = 365 * 24 * 60 * 60 * 1000;
   const banner = document.querySelector<HTMLElement>('[data-consent]');
@@ -81,7 +90,7 @@ const categories = [
     const read = (): Choice | null => {
       try {
         const value = JSON.parse(localStorage.getItem(KEY) || 'null');
-        if (value && value.v === 1 && Date.now() - Date.parse(value.date) < MAX_AGE) return value;
+        if (value && value.v === VERSION && Date.now() - Date.parse(value.date) < MAX_AGE) return value;
       } catch (e) {}
       return null;
     };
@@ -133,7 +142,7 @@ const categories = [
       returnTo = null;
     };
     const decide = (analytics: boolean, marketing: boolean) => {
-      const choice: Choice = { v: 1, analytics, marketing, date: new Date().toISOString() };
+      const choice: Choice = { v: VERSION, analytics, marketing, date: new Date().toISOString() };
       try {
         localStorage.setItem(KEY, JSON.stringify(choice));
       } catch (e) {}
@@ -155,8 +164,31 @@ const categories = [
       });
     }
 
+    // The tag manager loader is a separate file. The browser fetches it only once "Analytics" or "Marketing"
+    // is allowed; it then reads window.consent and follows every later "consentchange" event itself.
+    const gtm = banner.dataset.gtm;
+    let measuring = false;
+    addEventListener('consentchange', (event) => {
+      const state = (event as CustomEvent).detail;
+      // Without "Analytics", cookies left from an earlier consent go, even when the loader never runs.
+      if (state.decided && !state.analytics) removeMeasurementCookies();
+      if (measuring || !gtm || !(state.analytics || state.marketing)) return;
+      measuring = true;
+      import('../lib/measurement')
+        .then((m) => m.startMeasurement(gtm))
+        .catch(() => {
+          measuring = false;
+        });
+    });
     const stored = read();
     expose(stored);
+    // A choice made in another tab, or while this page sat in the back-forward cache, applies here too.
+    addEventListener('storage', (event) => {
+      if (event.key === KEY || event.key === null) expose(read());
+    });
+    addEventListener('pageshow', (event) => {
+      if (event.persisted) expose(read());
+    });
     if (!stored) open(false, null);
   }
 </script>

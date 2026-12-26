@@ -32,6 +32,13 @@ export const SEARCH_INDEXING = process.env.SEARCH_INDEXING ? process.env.SEARCH_
 export const INDEXNOW_KEY = '5d74b98d26f7c2fae42395a81fb26d68';
 export const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
 
+/**
+ * Google Tag Manager container of this site (owner's decision, 26 December 2026). The container loads
+ * Google Analytics 4, Yandex Metrica and Microsoft Clarity. The banner script (src/lib/measurement.ts)
+ * loads it only after the visitor allows "Analytics" or "Marketing". The ID is public by design.
+ */
+export const GTM_ID = 'GTM-P7XJ6GKZ';
+
 /** Public addresses of the sister sites. */
 export const DEV_SITE_URL = 'https://corecore.dev/';
 export const IDENTITY_SITE_URL = 'https://idpass.dev/';
