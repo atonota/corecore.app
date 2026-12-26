@@ -1,37 +1,55 @@
 id: impressum
 type: page
 owner: legal
-demo: true
 legal: true
-written: "2026-12-01"
+written: "2026-12-26"
 translations:
   de-DE:
     status: published
     title: Impressum
-    summary: "Angaben zum Anbieter dieser Website: Firmenname, Anschrift und die Wege, auf denen Sie uns schnell und direkt erreichen."
+    summary: "Angaben zum Anbieter dieser Website: der Name des Unternehmens, die Anschrift in Istanbul, die Steuerangaben und die Wege, auf denen Sie uns heute erreichen."
     body: |
       ### Anbieter
-      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      **{{COMPANY_NAME}}**
+
+      {{COMPANY_ADDRESS}}
+
+      ### Steuerangaben
+      - Finanzamt (Vergi Dairesi): {{COMPANY_TAX_OFFICE}}
+      - Steuernummer (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
 
       ### Kontakt
-      Telefon: +49 30 1234567, E-Mail: info@example.com
+      Schreiben Sie uns per Post an die oben genannte Anschrift. Fragen und Fehler zu dieser Website können Sie auch [als Issue auf GitHub melden]({{SITE_ISSUES_URL}}). Ein Issue ist öffentlich.
   en-GB:
     status: published
     title: Legal notice
-    summary: "Legal information about the provider of this website: company name, postal address and the quickest ways to reach us."
+    summary: "Legal information about the provider of this website: the company name, the postal address in Istanbul, the tax details and how to reach us today."
     body: |
       ### Provider
-      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      **{{COMPANY_NAME}}**
+
+      {{COMPANY_ADDRESS}}
+
+      ### Tax details
+      - Tax office (Vergi Dairesi): {{COMPANY_TAX_OFFICE}}
+      - Tax number (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
 
       ### Contact
-      Telephone: +49 30 1234567, email: info@example.com
+      Please write to us by post at the address above. You can also [report questions and errors about this website as an issue on GitHub]({{SITE_ISSUES_URL}}). An issue is public.
   tr-TR:
     status: published
     title: Künye
-    summary: Bu sayfa sitenin sağlayıcısını yasal olarak tanıtır. Sayfada şirket adı, posta adresi ve bize ulaşabileceğiniz yollar yer alır.
+    summary: Bu sayfa sitenin sağlayıcısını yasal olarak tanıtır. Sayfada şirketin unvanı, İstanbul'daki adresi, vergi bilgileri ve bize ulaşma yolları yer alır.
     body: |
       ### Sağlayıcı
-      Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
+      Bu sitenin sağlayıcısı şu şirkettir:
+
+      **{{COMPANY_NAME}}**
+
+      {{COMPANY_ADDRESS}}
+
+      ### Vergi bilgileri
+      Vergi dairemizin adı {{COMPANY_TAX_OFFICE}} şeklindedir. Vergi kimlik numaramız {{COMPANY_TAX_NUMBER}} şeklindedir. Bu numaranın kısa adı VKN'dir.
 
       ### İletişim
-      Telefon numaramız +49 30 1234567. E-posta adresimiz info@example.com.
+      Bize yukarıdaki adrese posta ile yazabilirsiniz. Bu siteyle ilgili soruları ve hataları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Bu bildirimin adı “issue” olur. Issue herkese açıktır.

@@ -43,7 +43,7 @@ translations:
       - Das System bringt Vorlagen für die türkische Mehrwertsteuer mit 20, 10 und 1 Prozent mit. Die Person wählt die passende Vorlage.
       - Eine berechtigte Person importiert den täglichen Kurszettel der Zentralbank von Hand. Einen Kurszettel, der älter als sieben Tage ist, lehnt das System ab.
       - Ein Betrag in fremder Währung wird mit Kurs, Kursdatum und Quelle gespeichert.
-      - Die türkische E-Rechnung ist geplant. Mehr dazu lesen Sie unter [Abo und Zahlung](feature:billing).
+      - {{PRODUCT_NAME}} erstellt keine türkischen E-Rechnungen für Ihre Firma. Mehr dazu lesen Sie unter [Abo und Zahlung](feature:billing).
 
       ## Stand
 
@@ -96,7 +96,7 @@ translations:
       - The system brings Turkish VAT templates for 20, 10 and 1 per cent. The person picks the right template.
       - A person with the right permission imports the central bank's daily rate bulletin by hand. The system refuses a bulletin that is older than seven days.
       - An amount in a foreign currency is stored with its rate, the rate date and the source.
-      - Turkish e-invoicing is planned. Read more under [Subscription and payment](feature:billing).
+      - {{PRODUCT_NAME}} does not issue Turkish e-invoices for your company. Read more under [Subscription and payment](feature:billing).
 
       ## Status
 
@@ -149,7 +149,7 @@ translations:
       - KDV, katma değer vergisidir. Sistem yüzde 20, yüzde 10 ve yüzde 1 için KDV şablonları getirir. Kişi uygun şablonu kendisi seçer.
       - Yetkili bir kişi Merkez Bankasının günlük kur listesini elle yükler. Liste yedi günden eskiyse sistem listeyi reddeder.
       - Sistem yabancı paradaki bir tutarı kuruyla birlikte saklar. Sistem kurun tarihini ve kaynağını da saklar.
-      - E-Fatura desteği planlandı. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır.
+      - E-Fatura, Türkiye'deki elektronik faturadır. {{PRODUCT_NAME}} sizin şirketiniz için e-Fatura düzenlemez. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır.
 
       ## Bugünkü durum
 

@@ -23,7 +23,7 @@ translations:
       - **PoC:** Die Daten zweier Firmen bleiben getrennt. Die Anmeldung läuft über den Identitätsdienst.
       - **MVP:** Die erste Firma arbeitet mit Modulen, erlaubten Feldern und freigegebenen Vorschlägen.
       - **Post-MVP:** Abonnement und Zahlung kommen hinzu. Pakete, Verknüpfungen und die erzeugte Oberfläche wachsen.
-      - **Skalierung:** Starke Nutzung durch eine Firma soll die anderen Firmen nicht ausbremsen.
+      - **Scale:** Starke Nutzung durch eine Firma soll die anderen Firmen nicht ausbremsen.
       - **Unternehmenseinsatz:** Die Organisation steuert den Supportzugang. Sie kann ihre Daten exportieren und den Dienst verlassen.
 
       Mehr dazu unter [Ein fairer Anteil für jede Firma](feature:scale) und [Ihre Firma behält die Kontrolle](feature:enterprise).
@@ -77,7 +77,7 @@ translations:
       - **PoC** ilk deneme aşamasıdır. Bu aşamada iki şirketin verisi ayrı durur. Giriş kimlik hizmetiyle yapılır.
       - **MVP** ilk kullanılabilir sürümdür. Bu aşamada ilk şirket modüllerle, izinli alanlarla ve onaylı önerilerle çalışır.
       - **Post-MVP** ilk sürümden sonraki aşamadır. Bu aşamada abonelik ve ödeme eklenir. Paketler, bağlantılar ve üretilen ekranlar genişler.
-      - **Artan kullanım** aşamasının hedefi açıktır. Bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalıdır.
+      - **Scale** artan kullanım aşamasıdır. Bu aşamada bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalıdır.
       - **Kurumsal kullanım** aşamasında kuruluş destek erişimini kendisi yönetir. Kuruluş verisini dışa aktarabilir ve hizmetten ayrılabilir.
 
       Ayrıntılar [her şirkete adil pay](feature:scale) ve [kontrol şirketinizde kalır](feature:enterprise) sayfalarındadır.

@@ -1,0 +1,136 @@
+id: "help-account"
+type: "resource"
+owner: "product-owner"
+image: "product-platform"
+order: 7
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "konto-eroeffnen"
+    title: "Konto eröffnen: Testphase, E-Mail-Bestätigung und Firmenumgebung"
+    summary: "So beginnt die Testphase von {{PRODUCT_NAME}}: Anfrage ohne Passwort, Bestätigung der E-Mail-Adresse und die Schritte bis zur eigenen Firmenumgebung."
+    body: |
+      Dieser Leitfaden beschreibt die Schritte, die der Code von {{PRODUCT_NAME}} ausführt, wenn ein Unternehmen ein Konto eröffnet. Die Umgebungen sind noch nicht installiert. Deshalb ist die Anmeldung zur Testphase noch nicht offen.
+
+      ## Testphase anfragen
+      1. Sie öffnen die Seite für die Testphase und geben Ihre E-Mail-Adresse ein.
+      2. Sie wählen das Produkt, das Sie testen möchten.
+      3. Sie stimmen dem Datenschutzhinweis zu. Ohne diese Zustimmung nimmt das System die Anfrage nicht an.
+
+      Für die Anfrage brauchen Sie kein Passwort. Das System lehnt Wegwerf-Adressen ab. Es gibt jeder Adresse dieselbe Antwort. So kann niemand über das Formular herausfinden, ob ein Konto besteht.
+
+      ## E-Mail-Adresse bestätigen
+      1. Der Anmeldedienst {{IDENTITY_NAME}} eröffnet für Sie ein Konto ohne Passwort.
+      2. Sie erhalten eine E-Mail mit einem Link.
+      3. Über den Link bestätigen Sie Ihre E-Mail-Adresse und legen Ihr Passwort fest.
+
+      Der Link gilt eine Stunde. Eine Adresse erhält höchstens 3 Links pro Stunde. Besteht schon ein Konto mit dieser Adresse, ändert das System dieses Konto nicht.
+
+      ## Die Firmenumgebung entsteht
+      Nach der Anmeldung starten Sie die Testphase. Das System eröffnet dann eine eigene Umgebung für Ihr Unternehmen. Sie hat eine eigene Datenbank. Die Einrichtung läuft in drei Schritten:
+
+      1. Das System speichert die Anfrage.
+      2. Das System beauftragt die neue Umgebung.
+      3. Das System schließt die Einrichtung ab.
+
+      Sie können verfolgen, bei welchem Schritt die Einrichtung steht. Schlägt ein Schritt fehl, geht die Einrichtung beim ersten offenen Schritt weiter. Eine Anfrage eröffnet höchstens eine Umgebung.
+
+      ## Firmenadresse und Team
+      - Ihr Unternehmen reserviert eine Adresse pro Anwendung. Namen, die die Plattform selbst nutzt, sind gesperrt.
+      - Ein Administrator lädt weitere Personen ein. Jede Einladung gilt nur einmal und lässt sich zurückziehen.
+      - Das System schützt den letzten Administrator. So bleibt ein Unternehmen nie ohne Administrator.
+
+      ## Die Testphase
+      Die Testphase dauert 14 Tage und ist kostenlos. Danach kann Ihr Unternehmen seine Daten noch lesen, aber nicht mehr ändern. Das gilt, bis Ihr Unternehmen einen Tarif wählt. Mehr dazu lesen Sie im Leitfaden [Abo und Rechnung](resource:help-billing) und unter [Jede Firma für sich](feature:multi-tenancy).
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Der Code, der Tarif- und Testdaten an das Hosting-Kontrollpanel übergibt, ist geschrieben, aber noch nicht angeschlossen. Das Hosting-Kontrollpanel ist die Software, die die Firmenumgebungen einrichtet und verwaltet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+  en-GB:
+    status: "published"
+    slug: "opening-an-account"
+    title: "Opening an account: trial, email check and company site"
+    summary: "How a {{PRODUCT_NAME}} trial starts: a request without a password, the check of your email address and the steps until your company site is ready."
+    body: |
+      This guide describes the steps that the {{PRODUCT_NAME}} code carries out when a company opens an account. The environments are not installed yet. So trial sign-up is not open yet.
+
+      ## Requesting a trial
+      1. You open the trial page and enter your email address.
+      2. You choose the product you want to try.
+      3. You accept the privacy notice. Without this consent, the system does not accept the request.
+
+      The request needs no password. The system refuses throwaway email addresses. It gives every address the same answer. So no one can find out through the form whether an account exists.
+
+      ## Confirming your email address
+      1. The sign-in service {{IDENTITY_NAME}} opens an account without a password for you.
+      2. You receive an email with a link.
+      3. Through the link, you confirm your email address and set your password.
+
+      The link is valid for one hour. One address receives at most 3 links per hour. If an account with this address already exists, the system does not change it.
+
+      ## Setting up your company site
+      After you sign in, you start the trial. The system then opens a site of its own for your company. It has its own database. The setup runs in three steps:
+
+      1. The system saves the request.
+      2. The system orders the new site.
+      3. The system finishes the setup.
+
+      You can follow which step the setup has reached. If a step fails, the setup continues at the first step that is not done. One request opens at most one site.
+
+      ## Your company address and your team
+      - Your company reserves one address per application. Names that the platform uses itself are blocked.
+      - An administrator invites further people. Each invitation works only once and can be cancelled.
+      - The system protects the last administrator. So a company never stays without an administrator.
+
+      ## The trial
+      The trial lasts 14 days and is free. After that, your company can still read its data but can no longer change it. This lasts until your company chooses a plan. Read more in the guide [Subscription and invoices](resource:help-billing) and under [Every company on its own](feature:multi-tenancy).
+
+      ## Status
+      The code is merged into the main branch and tested. The code that hands plan and trial dates to the hosting control panel is written but not connected yet. The hosting control panel is the software that sets up and manages the company sites. The environments are not installed yet. Our DevOps lead carries out the installation.
+  tr-TR:
+    status: "published"
+    slug: "hesap-acmak"
+    title: "Hesap açmak: deneme, e-posta onayı ve şirket sitesi"
+    summary: "{{PRODUCT_NAME}} denemesi parola istemeden başlar. Bu rehber e-posta onayını ve şirket siteniz hazır olana kadarki adımları anlatır."
+    body: |
+      Bu rehber, bir şirket hesap açınca {{PRODUCT_NAME}} kodunun yaptığı adımları anlatır. Ortamlar henüz kurulmadı. Bu yüzden deneme başvurusu henüz açık değildir.
+
+      ## Deneme istemek
+      1. Deneme sayfasını açın.
+      2. E-posta adresinizi yazın.
+      3. Denemek istediğiniz ürünü seçin.
+      4. Gizlilik bildirimini onaylayın.
+
+      Onay vermezseniz sistem isteği almaz. İstek için parola gerekmez. Sistem geçici e-posta adreslerini kabul etmez. Sistem her adrese aynı yanıtı verir. Böylece kimse formdan bir hesabın var olup olmadığını öğrenemez.
+
+      ## E-posta adresinizi onaylamak
+      1. {{IDENTITY_NAME}} giriş hizmeti sizin için parolasız bir hesap açar.
+      2. Size bağlantılı bir e-posta gelir.
+      3. Bağlantıyı açın.
+      4. E-posta adresinizi onaylayın.
+      5. Parolanızı belirleyin.
+
+      Bağlantı bir saat geçerlidir. Bir adrese bir saatte en çok 3 bağlantı gider. Bu adresle bir hesap zaten varsa sistem o hesabı değiştirmez.
+
+      ## Şirket sitenizin kurulması
+      Giriş yaptıktan sonra denemeyi başlatın. Sistem şirketiniz için ayrı bir site açar. Bu sitenin kendi veritabanı vardır. Kurulum üç adımda ilerler:
+
+      1. Sistem isteği kaydeder.
+      2. Sistem yeni sitenin açılmasını ister.
+      3. Sistem kurulumu bitirir.
+
+      Kurulumun hangi adımda olduğunu izleyebilirsiniz. Bir adım başarısız olursa kurulum bitmemiş ilk adımdan sürer. Bir istek en çok bir site açar.
+
+      ## Şirket adresi ve ekibiniz
+      - Şirketiniz her uygulama için bir adres ayırır. Platformun kendi kullandığı adlar ayrılamaz.
+      - Yönetici ekibe yeni kişileri davet eder. Her davet yalnız bir kez kullanılır. Yönetici bir daveti iptal edebilir.
+      - Sistem son yöneticiyi korur. Böylece şirket hiçbir zaman yöneticisiz kalmaz.
+
+      ## Deneme süresi
+      Deneme 14 gün sürer ve ücretsizdir. Deneme bitince şirketiniz verisini okuyabilir. Şirketiniz bir plan seçene kadar veriyi değiştiremez. Ayrıntılar [Abonelik ve fatura](resource:help-billing) rehberindedir. [Her şirket kendi alanında](feature:multi-tenancy) sayfasını da okuyabilirsiniz.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Barındırma paneli, şirket sitelerini kuran ve yöneten yazılımdır. Plan ve deneme tarihlerini bu panele aktaran kod yazıldı. Bu kod henüz bağlanmadı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.

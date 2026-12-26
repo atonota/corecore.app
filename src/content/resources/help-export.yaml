@@ -1,0 +1,112 @@
+id: "help-export"
+type: "resource"
+owner: "product-owner"
+image: "article-personnel-file"
+order: 10
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "daten-exportieren"
+    title: "Daten exportieren: Paket der Organisation und eigene Datenkopie"
+    summary: "Wie ein Administrator alle Datensätze und Anhänge einer Organisation als ein Paket exportiert und wie jede Person eine Kopie der eigenen Daten anfordert."
+    body: |
+      Mit {{PRODUCT_NAME}} nehmen Sie Ihre Daten auf mehreren Wegen mit. Dieser Leitfaden beschreibt sie.
+
+      ## Das Paket Ihrer Organisation
+      Ein Administrator fordert ein Paket mit allen Daten Ihrer Organisation an. Das Paket ist ein ZIP-Archiv. Es enthält:
+
+      - jeden Datensatz der installierten Anwendungen als JSON-Datei, einem verbreiteten Textformat für Daten,
+      - jeden gespeicherten Anhang dieser Datensätze,
+      - ein Inhaltsverzeichnis mit der Zahl der Datensätze und Dateien und einer Prüfsumme je Datei.
+
+      Eine Prüfsumme zeigt, ob eine Datei unverändert angekommen ist. Für das Paket gelten diese Regeln:
+
+      - Das Paket geht direkt an den Administrator, der es anfordert. Das System speichert keinen Link zum Herunterladen.
+      - Das Paket ist vollständig, oder es wird nicht gesendet. Kann der Administrator nicht jeden Datensatz lesen, lehnt das System das Paket ab.
+      - Die Anhänge dürfen zusammen höchstens 256 MiB groß sein.
+      - Ein Administrator kann höchstens 5 Pakete pro Stunde anfordern.
+      - Interne Sicherungen und Links auf Dateien an anderen Orten gehören nicht zum Paket.
+
+      ## Eine Kopie Ihrer eigenen Daten
+      Jede angemeldete Person kann eine Kopie ihrer eigenen personenbezogenen Daten anfordern. Dieses Recht gibt das türkische Datenschutzgesetz KVKK. Das System schickt den Link zum Herunterladen per E-Mail. Eine Person kann bis zu 10 Anfragen pro Stunde stellen.
+
+      ## Eine Liste exportieren
+      Sie können eine Liste als CSV-Datei exportieren. CSV ist ein einfaches Tabellenformat. Das System entschärft Zellen, die wie Formeln aussehen. So startet keine Formel, wenn Sie die Datei in einer Tabellenkalkulation öffnen. Ihr Tarif legt fest, welche Listen Sie exportieren dürfen.
+
+      ## Sicherungen Ihrer Umgebung
+      Ein eigenes Werkzeug lädt die Sicherungen Ihrer Firmenumgebung herunter. Dazu gehören die Datenbank, öffentliche Dateien und private Dateien. Das Werkzeug nimmt nur verschlüsselte Sicherungen an. Die Verschlüsselung der Sicherungen ist geschrieben, aber noch nicht eingeschaltet. Das Werkzeug läuft von Hand und ist noch nicht an das Panel angeschlossen.
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Wie Sie ein Konto löschen, lesen Sie im Leitfaden [Konto löschen](resource:help-delete). Mehr dazu lesen Sie auch unter [Ihre Firma behält die Kontrolle](feature:enterprise).
+  en-GB:
+    status: "published"
+    slug: "exporting-your-data"
+    title: "Exporting your data: the organisation package and your own copy"
+    summary: "How an administrator exports all records and attachments of an organisation in one package, and how each person asks for a copy of their own data."
+    body: |
+      {{PRODUCT_NAME}} gives you several ways to take your data with you. This guide describes them.
+
+      ## The package of your organisation
+      An administrator requests one package with all the data of your organisation. The package is a ZIP archive. It contains:
+
+      - every record of the installed applications as a JSON file, a common text format for data,
+      - every stored attachment of these records,
+      - a contents list with the number of records and files and a checksum for each file.
+
+      A checksum shows whether a file arrived unchanged. These rules apply to the package:
+
+      - The package goes straight to the administrator who requests it. The system stores no download link.
+      - The package is complete, or it is not sent. If the administrator cannot read every record, the system refuses the package.
+      - The attachments may be at most 256 MiB in total.
+      - An administrator can request at most 5 packages per hour.
+      - Internal backups and links to files stored elsewhere are not part of the package.
+
+      ## A copy of your own data
+      Every signed-in person can ask for a copy of their own personal data. The Turkish data protection law KVKK gives this right. The system sends the download link by email. One person can make up to 10 requests per hour.
+
+      ## Exporting a list
+      You can export a list as a CSV file. CSV is a simple table format. The system makes cells harmless that look like formulas. So no formula runs when you open the file in a spreadsheet program. Your plan decides which lists you may export.
+
+      ## Backups of your site
+      A separate tool downloads the backups of your company site. They include the database, public files and private files. The tool accepts only encrypted backups. Backup encryption is written but not switched on yet. The tool runs by hand and is not connected to the panel yet.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. To delete an account, read the guide [Deleting your account](resource:help-delete). Read more under [Your company stays in control](feature:enterprise).
+  tr-TR:
+    status: "published"
+    slug: "verileri-disa-aktarmak"
+    title: "Verileri dışa aktarmak: kuruluş paketi ve kendi veri kopyanız"
+    summary: "Yönetici kuruluşun bütün kayıtlarını ve eklerini tek pakette alır. Her kişi kendi verisinin kopyasını ister. Bu rehber iki yolu da anlatır."
+    body: |
+      {{PRODUCT_NAME}} ile verinizi birkaç yolla yanınıza alabilirsiniz. Bu rehber bu yolları anlatır.
+
+      ## Kuruluşunuzun paketi
+      Yönetici, kuruluşunuzun bütün verisini tek bir paket olarak ister. Paket bir ZIP arşividir. ZIP, birçok dosyayı tek dosyada toplayan biçimdir. Pakette şunlar vardır:
+
+      - Kurulu uygulamaların bütün kayıtları JSON dosyası olarak durur. JSON, veri için yaygın bir metin biçimidir.
+      - Bu kayıtlara eklenmiş bütün dosyalar pakette durur.
+      - Bir içerik listesi kayıtların ve dosyaların sayısını gösterir. Liste her dosya için bir sağlama değeri de gösterir.
+
+      Sağlama değeri, dosyanın değişmeden gelip gelmediğini gösterir. Paket için şu kurallar geçerlidir:
+
+      - Paket doğrudan isteyen yöneticiye gider. Sistem bir indirme bağlantısı saklamaz.
+      - Paket ya tam gider ya da hiç gitmez. Yönetici her kaydı okuyamıyorsa sistem paketi reddeder.
+      - Eklerin toplam boyutu en çok 256 MiB olabilir.
+      - Bir yönetici saatte en çok 5 paket isteyebilir.
+      - Sitenin iç yedekleri pakete girmez. Başka yerlerde duran dosyaların bağlantıları da pakete girmez.
+
+      ## Kendi verinizin kopyası
+      Giriş yapan her kişi kendi kişisel verisinin bir kopyasını isteyebilir. Bu hak KVKK'dan gelir. KVKK, Kişisel Verilerin Korunması Kanunu'dur. Sistem indirme bağlantısını e-postayla gönderir. Bir kişi saatte en çok 10 istek gönderebilir.
+
+      ## Bir listeyi dışa aktarmak
+      Bir listeyi CSV dosyası olarak dışa aktarabilirsiniz. CSV, basit bir tablo biçimidir. Sistem formüle benzeyen hücreleri zararsız yapar. Böylece dosyayı bir tablo programında açınca hiçbir formül çalışmaz. Hangi listeleri dışa aktarabileceğinizi planınız belirler.
+
+      ## Sitenizin yedekleri
+      Ayrı bir araç şirket sitenizin yedeklerini indirir. Yedeklerde veritabanı, herkese açık dosyalar ve özel dosyalar vardır. Araç yalnız şifreli yedekleri kabul eder. Yedekleri şifreleyen kod yazıldı. Bu şifreleme henüz açılmadı. Araç elle çalışır. Araç panele henüz bağlanmadı.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Hesap silmeyi [Hesabı silmek](resource:help-delete) rehberinde okuyabilirsiniz. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.

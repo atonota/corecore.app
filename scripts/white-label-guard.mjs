@@ -11,7 +11,7 @@
 // A hit prints the family, the file and the matching word, and the script exits with code 1.
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { basename, extname, join, relative } from 'node:path';
+import { basename, extname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -29,6 +29,18 @@ const LENGTHS = [...new Set(DATA.substringLengths)].sort((a, b) => a - b);
 // The bulunabilirlik package writes both files from its crawler list. Only the AI family is skipped there.
 const CRAWLER_FILES = new Set(['robots.txt', 'ai.txt']);
 const CRAWLER_FAMILY = 'F6-ai';
+
+// Legal exception (owner's decision, 26 December 2026): the law requires the legal pages to name the companies that
+// process data for us, so the hosting provider family (F4) may appear in the sub-processor list, the privacy notice
+// and the data processing agreement only. scripts/white-label-hashes.json `allowIn` lists, per family, the files
+// where that family is allowed: the three content records, their built HTML in each language (dist and dist-pseudo)
+// and llms-full.txt, which repeats the full text of every page. A path matches when it ends with a listed entry.
+// Every other file, every other family and every file path itself are still checked.
+const ALLOW_IN = Object.entries(DATA.allowIn ?? {});
+const allowedFamilies = (rel) => {
+  const path = rel.split(sep).join('/');
+  return new Set(ALLOW_IN.filter(([, list]) => list.some((entry) => path.endsWith(entry))).map(([family]) => family));
+};
 
 const TEXT = new Set(['.html', '.htm', '.txt', '.xml', '.json', '.webmanifest', '.js', '.mjs', '.css', '.svg', '.md', '.yaml', '.yml', '.astro', '.ts', '.map']);
 
@@ -56,16 +68,17 @@ function phrases(text) {
   return out;
 }
 
-/** Families found in a text, with the word or phrase that matched. */
+/** Families found in a text, with the word or phrase that matched. `skipFamily` is one family or a Set of families. */
 export function findBanned(text, { skipFamily } = {}) {
+  const skip = skipFamily instanceof Set ? skipFamily : new Set(skipFamily ? [skipFamily] : []);
   const hits = [];
   for (const p of phrases(text)) {
     const f = PHRASE.get(sha(p));
-    if (f && f !== skipFamily) hits.push({ family: f, word: p });
+    if (f && !skip.has(f)) hits.push({ family: f, word: p });
   }
   for (const w of words(text)) {
     const whole = FAMILY.get(sha(w));
-    if (whole && whole !== skipFamily) {
+    if (whole && !skip.has(whole)) {
       hits.push({ family: whole, word: w });
       continue;
     }
@@ -76,7 +89,7 @@ export function findBanned(text, { skipFamily } = {}) {
       if (n >= w.length) break;
       for (let i = 0; i + n <= w.length; i++) {
         const f = FAMILY.get(sha(w.slice(i, i + n)));
-        if (f && f !== skipFamily && DATA.substringFamilies.includes(f)) {
+        if (f && !skip.has(f) && DATA.substringFamilies.includes(f)) {
           hits.push({ family: f, word: w });
           break search;
         }
@@ -104,7 +117,8 @@ export function scan(paths) {
     if (!existsSync(p)) continue;
     for (const f of files(p)) {
       const rel = relative(ROOT, f);
-      const skipFamily = CRAWLER_FILES.has(basename(f)) ? CRAWLER_FAMILY : undefined;
+      const skipFamily = allowedFamilies(rel);
+      if (CRAWLER_FILES.has(basename(f))) skipFamily.add(CRAWLER_FAMILY);
       for (const h of findBanned(rel)) hits.push({ ...h, file: rel, where: 'path' });
       if (!TEXT.has(extname(f).toLowerCase())) continue;
       for (const h of findBanned(readFileSync(f, 'utf8'), { skipFamily })) hits.push({ ...h, file: rel, where: 'text' });
