@@ -29,7 +29,7 @@ const TEMPLATE_KEYS = [
   'customer_story:nordlicht',
   'resource:ai-approval',
   'news_item:news-istanbul-office',
-  'job:frontend',
+  'job:frontend', // only while a role is published; no role is open today (26 December 2026)
 ];
 export const TEMPLATE_PAGES = PAGES.filter((p) => TEMPLATE_KEYS.includes(p.key));
 export const GERMAN_PAGES = PAGES.filter((p) => p.locale === 'de-DE');

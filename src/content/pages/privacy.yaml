@@ -2,7 +2,7 @@ id: privacy
 type: page
 owner: legal
 legal: true
-written: "2026-12-01"
+written: "2026-12-26"
 translations:
   de-DE:
     status: published
@@ -18,9 +18,9 @@ translations:
       - Sie lädt keine Skripte anderer Unternehmen.
 
       ### Cookies und ähnliche Technologien
-      Heute lädt diese Website weder Analyse- noch Werbedienste. Beim ersten Besuch bittet Sie ein Hinweisfenster am unteren Bildschirmrand um Ihre Entscheidung über Cookies. Ihre Wahl legt Ihr Browser ausschließlich im lokalen Speicher (Local Storage) Ihres Geräts ab. Die Wahl wird weder als Cookie gesetzt noch an uns übertragen.
+      Heute lädt diese Website weder Analyse- noch Werbedienste. Beim ersten Besuch bittet Sie ein Hinweisfenster am unteren Bildschirmrand um Ihre Entscheidung über Cookies. Ihre Wahl legt Ihr Browser ausschließlich im lokalen Speicher (Local Storage) Ihres Geräts ab, unter dem Namen „site-consent“. Gespeichert werden nur Ihre Entscheidung je Kategorie sowie Datum und Uhrzeit. Die Wahl wird weder als Cookie gesetzt noch an uns übertragen. Nach 365 Tagen fragt die Website erneut.
 
-      Ihre Entscheidung können Sie jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen. Welche Dienste künftig in Frage kämen, welche Cookies sie setzen würden und wie lange diese gespeichert blieben, erläutert unsere [Cookie-Richtlinie](page:cookies) im Einzelnen.
+      Ihre Entscheidung können Sie jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen. Die Kategorien „Analyse“ und „Marketing“ sind heute leer. Unsere [Cookie-Richtlinie](page:cookies) erklärt beide Einträge im Einzelnen.
 
       ### Formulare
       Die Formulare dieser Website sind noch nicht angeschlossen. Heute senden sie nichts, und Ihre Eingaben verlassen Ihr Gerät nicht. Sobald sie angeschlossen sind, gilt: Wenn Sie ein Formular absenden, verwenden wir Ihre Angaben ausschließlich, um Ihre Anfrage zu beantworten. Wenn sie dafür nicht mehr nötig sind, löschen wir sie.
@@ -29,10 +29,13 @@ translations:
       Die Schriftdateien liegen auf dieser Website selbst. Ihr Browser baut dafür keine Verbindung zu einem anderen Unternehmen auf.
 
       ### Design-Auswahl
-      Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl auf Ihrem Gerät. Die Information wird nicht an uns übertragen. Sie entfernen sie, indem Sie die Website-Daten in Ihrem Browser löschen.
+      Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl auf Ihrem Gerät, unter dem Namen „corecore-theme“. Kehren Sie zum automatischen Design zurück, entfernt die Website den Eintrag. Die Information wird nicht an uns übertragen. Sie entfernen sie, indem Sie die Website-Daten in Ihrem Browser löschen.
 
       ### Hosting
       Die Website wird über GitHub Pages ausgeliefert. GitHub kann dabei Ihre IP-Adresse zu Sicherheitszwecken protokollieren. Einzelheiten stehen im [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
+
+      ### Meldungen auf GitHub
+      Fragen und Fehler zu dieser Website können Sie als Issue auf GitHub melden. Ein Issue ist öffentlich. Dafür gilt der [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
 
       ### Verantwortlicher
       Die Angaben zum Verantwortlichen finden Sie im [Impressum](page:impressum).
@@ -50,9 +53,9 @@ translations:
       - It loads no scripts from other companies.
 
       ### Cookies and similar technologies
-      Today this website loads no analytics or advertising service. On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device: it is neither set as a cookie nor sent to us.
+      Today this website loads no analytics or advertising service. On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device, under the name “site-consent”. Only your decision per category and its date and time are stored. The choice is neither set as a cookie nor sent to us. After 365 days the website asks again.
 
-      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. Our [cookie policy](page:cookies) explains in detail which services we might use in future, which cookies they would set and how long those would be kept.
+      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. The “Analytics” and “Marketing” categories are empty today. Our [cookie policy](page:cookies) explains both entries in detail.
 
       ### Forms
       The forms on this website are not connected yet. Today they send nothing, and what you enter does not leave your device. Once they are connected, the following applies: if you send a form, we use your details solely to answer your enquiry. When they are no longer needed for that purpose, we delete them.
@@ -61,10 +64,13 @@ translations:
       The font files are stored on this website itself. Your browser does not connect to any other company to load them.
 
       ### Theme choice
-      If you choose a light or dark theme, your browser stores that choice on your device. It is not sent to us. You can remove it by clearing the site data in your browser.
+      If you choose a light or dark theme, your browser stores that choice on your device, under the name “corecore-theme”. If you return to the automatic theme, the website removes the entry. It is not sent to us. You can remove it by clearing the site data in your browser.
 
       ### Hosting
       The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}).
+
+      ### Reports on GitHub
+      You can report questions and errors about this website as an issue on GitHub. An issue is public. [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}) applies to it.
 
       ### Controller
       Details of the controller are in the [legal notice](page:impressum).
@@ -82,9 +88,9 @@ translations:
       - Site başka şirketlerin betiklerini yüklemez.
 
       ### Çerezler ve benzeri teknolojiler
-      Bu site bugün hiçbir analiz ya da reklam hizmeti yüklemez. İlk ziyaretinizde ekranın alt kenarında beliren bir bildirim, çerezlere ilişkin kararınızı sorar. Tarayıcınız bu seçimi yalnızca cihazınızın yerel depolama alanında (local storage) saklar. Seçiminiz çerez olarak kaydedilmez ve bize gönderilmez.
+      Bu site bugün hiçbir analiz ya da reklam hizmeti yüklemez. İlk ziyaretinizde ekranın alt kenarında beliren bir bildirim, çerezlere ilişkin kararınızı sorar. Tarayıcınız bu seçimi yalnız cihazınızın yerel depolama alanında (local storage) saklar. Kaydın adı “site-consent” şeklindedir. Kayıt her kategori için kararınızı tutar. Kayıt kararın tarihini ve saatini de tutar. Seçiminiz çerez olarak kaydedilmez ve bize gönderilmez. Site 365 gün sonra size yeniden sorar.
 
-      Kararınızı istediğiniz an değiştirebilir ya da geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını kullanın. İleride bazı hizmetler kullanılabilir. [Çerez politikası](page:cookies) bu hizmetleri anlatır. Politika, her hizmetin bırakacağı çerezleri ve saklama sürelerini de anlatır.
+      Kararınızı istediğiniz an değiştirebilir ya da geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını kullanın. “Analiz” ve “Pazarlama” kategorileri bugün boştur. [Çerez politikası](page:cookies) iki kaydı ayrıntılı anlatır.
 
       ### Formlar
       Bu sitedeki formlar henüz bağlı değil. Formlar bugün hiçbir şey göndermez. Yazdıklarınız cihazınızdan çıkmaz. Formlar bağlandıktan sonra şu kural geçerli olacak. Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bilgiler bu amaç için artık gerekli olmadığında onları sileriz.
@@ -93,10 +99,13 @@ translations:
       Yazı tipi dosyaları bu sitenin kendi dosyaları arasında yer alır. Tarayıcınız yazı tiplerini yüklemek için başka bir şirkete bağlanmaz.
 
       ### Tema seçimi
-      Açık ya da koyu temayı seçerseniz tarayıcınız bu seçimi cihazınızda saklar. Bu bilgi bize gönderilmez. Bilgiyi silmek için tarayıcınızdaki site verilerini temizleyebilirsiniz.
+      Açık ya da koyu temayı seçerseniz tarayıcınız bu seçimi cihazınızda saklar. Kaydın adı “corecore-theme” şeklindedir. Otomatik temaya dönerseniz site bu kaydı siler. Bu bilgi bize gönderilmez. Bilgiyi silmek için tarayıcınızdaki site verilerini temizleyebilirsiniz.
 
       ### Barındırma
       Site GitHub Pages üzerinden yayımlanır. GitHub bu sırada IP adresinizi güvenlik amacıyla kayda alabilir. Ayrıntılar [GitHub gizlilik bildiriminde]({{GITHUB_PRIVACY_URL}}) yer alır.
+
+      ### GitHub üzerinden bildirimler
+      Bu siteyle ilgili soruları ve hataları GitHub'da bildirebilirsiniz. Bu bildirimin adı “issue” olur. Issue herkese açıktır. Issue için [GitHub gizlilik bildirimi]({{GITHUB_PRIVACY_URL}}) geçerlidir.
 
       ### Veri sorumlusu
       Veri sorumlusuna ilişkin bilgiler [künyede](page:impressum) yer alır.

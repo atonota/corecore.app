@@ -53,13 +53,6 @@ export const IDENTITY_SECURITY_REPORT_URL = `${IDENTITY_REPO_URL}/security/advis
 export const GITHUB_PRIVACY_URL =
   'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement';
 export const WCAG_URL = 'https://www.w3.org/TR/WCAG22/';
-/** Privacy notices of the services named in the cookie policy (the site loads none of them). */
-export const YANDEX_PRIVACY_URL = 'https://yandex.com/legal/confidential/';
-export const GOOGLE_PRIVACY_URL = 'https://policies.google.com/privacy';
-export const META_PRIVACY_URL = 'https://www.facebook.com/privacy/policy/';
-export const CRITEO_PRIVACY_URL = 'https://www.criteo.com/privacy/';
-export const ADROLL_PRIVACY_URL = 'https://www.adroll.com/about/privacy';
-export const TABOOLA_PRIVACY_URL = 'https://www.taboola.com/policies/privacy-policy';
 
 /** Vocabularies for machine-readable page data (JSON-LD and Dublin Core). */
 export const SCHEMA_ORG_CONTEXT = 'https://schema.org';
@@ -116,12 +109,6 @@ export const URLS = {
   GITHUB_PRIVACY_URL,
   WCAG_URL,
   INVESTOR_URL,
-  YANDEX_PRIVACY_URL,
-  GOOGLE_PRIVACY_URL,
-  META_PRIVACY_URL,
-  CRITEO_PRIVACY_URL,
-  ADROLL_PRIVACY_URL,
-  TABOOLA_PRIVACY_URL,
 };
 
 /** Ensure the base path starts and ends with a slash. */

@@ -58,7 +58,7 @@ Bugün yalnız bir çeviri taslaktır. Bu çeviri, Aralık 2026 durum raporunun 
 
 Sitedeki metinlerin çoğu 25 Aralık 2026 Cuma günü gerçek içerikle değiştirildi. Her ürün bilgisi ürün deposunda doğrulandı. Rakamlar yalnız sayılabilen değerlerdir. Rakamın yanında sayım tarihi yazar.
 
-Bazı bilgiler yalnız sizde vardır. Örneğin şirketin yasal adı, ekip üyeleri, ofisler, yatırım tutarları ve iş ilanları böyledir. Bu içerik örnek olarak kaldı. Örnek içerik `demo: true` satırı taşır.
+Bazı bilgiler yalnız sizde vardır. Örneğin şirketin yasal adı, ekip üyeleri, ofisler ve yatırım tutarları böyledir. Bu içerik örnek olarak kaldı. Örnek içerik `demo: true` satırı taşır.
 
 1. `npm run demo:report` komutunu çalıştırın.
 2. Komut `DEMO-ICERIK-LISTESI.md` dosyasını yazar. Bu dosya bütün örnek maddeleri listeler.
@@ -144,7 +144,15 @@ Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada 
 - İlan adına çerçeve, ürün ya da sağlayıcı adı yazmayın. İlanda da bu adları yazmayın. Gereksinimler yalnız alanı ve dili söyler. Örneğin "Python" ya da "ERP sistemleri" yazın.
 - Bir ilanın adını değiştirirseniz adresi de değişir. Eski adresi `former_slugs` listesine yazın. Site eski adreste küçük bir yönlendirme sayfası üretir.
 
-Örnek ilanlar iş arama sitelerine bildirilmez. İlan gerçek olunca `demo: true` satırını silin. O zaman ilan sayfası arama motorları için iş ilanı bilgisini de taşır.
+Bugün onaylı açık pozisyon yoktur. Bu, ürün sahibinin 26 Aralık 2026 Cumartesi günkü kararıdır. Bu yüzden klasördeki yedi örnek ilanın bütün dilleri `draft` durumundadır. Kariyer sayfası açık pozisyon olmadığını yazar. Bu yazı kariyer sayfasındaki `jobs` bölümünün `empty` alanındadır.
+
+Gerçek bir pozisyon açılınca şu adımları izleyin:
+
+1. İlanı yazın. Uydurma bilgi yazmayın.
+2. İlanın `demo: true` satırını silin.
+3. Hazır olan dillerde `status` alanını `published` yapın.
+
+Örnek ilanlar iş arama sitelerine bildirilmez. Gerçek ilan sayfası arama motorları için iş ilanı bilgisini de taşır. Yayımlanmayan ilanın adresi yoktur. Eski adresleri de yönlendirme sayfası üretmez.
 
 ## Yatırımcı bilgileri
 
@@ -189,13 +197,15 @@ Kutuda üç düğme vardır:
 
 Kabul ve ret düğmeleri aynı büyüklükte ve aynı renktedir. Avrupa veri koruma kuralları bunu ister.
 
-Ziyaretçinin seçimi yalnız kendi tarayıcısında saklanır. Kutu 12 ay boyunca yeniden açılmaz. Ziyaretçi sayfanın altındaki "Çerez ayarları" bağlantısıyla seçimini değiştirebilir.
+Ziyaretçinin seçimi yalnız kendi tarayıcısında saklanır. Kaydın adı `site-consent` şeklindedir. Kutu 365 gün boyunca yeniden açılmaz. Süre `src/components/Consent.astro` dosyasındaki `MAX_AGE` değeridir. Tema seçiminin kaydı `corecore-theme` adını taşır. Ziyaretçi sayfanın altındaki "Çerez ayarları" bağlantısıyla seçimini değiştirebilir.
 
 Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Kabul düğmesi de bir hizmet yüklemez. Seçim yalnız ileride kullanılmak üzere saklanır.
 
 Bir hizmeti eklemek isterseniz bir geliştiriciye şunu söyleyin: Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Hizmet yalnız ilgili tür kabul edildiyse yüklenmelidir.
 
-Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Metin şu hizmetleri anlatır: Yandex Metrica, Google Analytics, Meta Pixel, Criteo, AdRoll ve Taboola. Çerez adları ve süreleri bu hizmetlerin Aralık 2026 bilgisine göre yazıldı. Hizmeti açmadan önce bu bilgileri yeniden denetleyin.
+Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Metin sitenin bugünkü davranışını anlatır. Site çerez kullanmaz. Tarayıcı yalnız iki kayıt saklar. Bu kayıtlar çerez tercihi ve tema seçimidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+
+Bir hizmet eklemeden önce politikayı genişletin. Hizmetin sağlayıcısını, çerezlerini ve saklama sürelerini yazın. Verinin gittiği ülkeyi de yazın.
 
 ## Sosyal medya bağlantıları
 

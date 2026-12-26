@@ -32,7 +32,7 @@ const item = z.object({
   value: z.string().optional(),
   /** People and quotes: the role or company line. */
   role: z.string().optional(),
-  /** Pricing: price in euros, formatted with Intl.NumberFormat for the page locale. */
+  /** Pricing: monthly price in US dollars, formatted with Intl.NumberFormat for the page locale. */
   price: z.number().optional(),
   /** Pricing: marks the highlighted plan. */
   featured: z.boolean().optional(),
@@ -58,6 +58,8 @@ const section = z.object({
   form: z.enum(['contact', 'support', 'speak_up', 'application']).optional(),
   heading: z.string(),
   intro: z.string().optional(),
+  /** Listing layouts (jobs, news, ...): Markdown shown in place of the list while it has no published entries. Without it the empty block is left out. */
+  empty: z.string().optional(),
   items: z.array(item).optional(),
   /** Photo band: where the text sits on the photo; "split" adds a stat or quote from the first item. */
   align: z.enum(['start', 'end', 'center', 'split']).optional(),

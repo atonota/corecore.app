@@ -5,6 +5,10 @@ import { PAGES, DETAILS, LOCALES, LOCALE_CODES, DEFAULT_LOCALE } from '../data/r
 /** Listing pages that must not be published without at least one published child. */
 const LISTINGS = { products: 'product', platform: 'feature', services: 'service', solutions: 'solution', customers: 'customer_story', resources: 'resource', news: 'news_item', careers: 'job' };
 
+/** Listings that may have no entries; their list section must then carry an "empty" text. */
+const EMPTY_ALLOWED = new Set(['careers']);
+const LIST_LAYOUT = { job: 'jobs' };
+
 /** Detail type of a record (resources split into news items and other resources). */
 function detailType(collection, record) {
   if (collection === 'resources') return record.kind === 'news' ? 'news_item' : 'resource';
@@ -102,7 +106,12 @@ export function buildModel(collections) {
     for (const locale of LOCALE_CODES) {
       if (!get(`page:${listing}`, locale)) continue;
       const count = routes.filter((r) => r.type === type && r.locale === locale).length;
-      if (count === 0) throw new Error(`Listing "${listing}" (${locale}) is published but has no published entries`);
+      if (count > 0) continue;
+      // A listing may be empty only when its list section says so in words (careers with no open role,
+      // owner's decision of 26 December 2026). Every other empty listing stops the build.
+      const sections = get(`page:${listing}`, locale).tr.sections || [];
+      const saysEmpty = EMPTY_ALLOWED.has(listing) && sections.some((s) => s.layout === LIST_LAYOUT[type] && s.empty);
+      if (!saysEmpty) throw new Error(`Listing "${listing}" (${locale}) is published but has no published entries`);
     }
   }
   const relationFields = { product_ids: 'product', service_ids: 'service', solution_ids: 'solution', related: 'feature' };

@@ -347,7 +347,10 @@ test('page characters: news timeline with a featured story, resources with type 
   await expect(page.locator('.cards--featured .card')).toHaveCount(1);
   expect(await page.locator('.news-rail .news-entry').count()).toBeGreaterThanOrEqual(3);
   await open(page, url('page:careers', 'de-DE'));
-  expect(await page.locator('table.jobs tbody tr').count()).toBeGreaterThanOrEqual(7);
+  // Jobs as a table while roles are open; with no open role the page says so (owner's decision, 26 December 2026).
+  const openRoles = model.children('job', 'de-DE').length;
+  if (openRoles > 0) expect(await page.locator('table.jobs tbody tr').count()).toBe(openRoles);
+  else await expect(page.locator('main .list-empty')).toBeVisible();
   await open(page, url('page:resources', 'de-DE'));
   const chips = page.locator('.chips .chip-choice');
   expect(await chips.count()).toBeGreaterThanOrEqual(3);
@@ -422,14 +425,24 @@ test('no register, tax or representative details anywhere; the privacy page link
   }
 });
 
-test('cookie policy: all six services, legal bases under GDPR and KVKK, settings anchor, draft and demo-marked', async ({ request }) => {
+test('cookie policy follows the code: the real storage names and lifetime, no tracking service, legal bases, settings anchor, draft', async ({ request }) => {
+  // The names and the lifetime come from the code that stores them, so the policy cannot drift from it.
+  const consent = readFileSync('src/components/Consent.astro', 'utf8');
+  const consentKey = consent.match(/const KEY = '([^']+)'/)![1];
+  const days = Number(consent.match(/const MAX_AGE = (\d+) \* 24 \* 60 \* 60 \* 1000/)![1]);
+  const themeKey = readFileSync('src/components/Header.astro', 'utf8').match(/const KEY = '([^']+)'/)![1];
+  expect(readFileSync('src/layouts/Base.astro', 'utf8')).toContain(`localStorage.getItem('${themeKey}')`);
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
     const html = await (await request.get(url('page:cookies', locale))).text();
-    for (const word of ['Yandex Metrica', 'Google Analytics', 'Meta', 'Criteo', 'AdRoll', 'Taboola', '_ga', '_ym_uid', '_fbp', 'KVKK']) expect(html, `${locale} ${word}`).toContain(word);
+    for (const word of [consentKey, themeKey, String(days), 'KVKK']) expect(html, `${locale} ${word}`).toContain(word);
+    // The site loads none of these, so the policy does not describe them.
+    for (const word of ['Yandex', 'Google Analytics', 'Meta Pixel', 'Meta-Pixel', 'Criteo', 'AdRoll', 'Taboola', '_ga', '_ym_uid', '_fbp']) expect(html, `${locale} ${word}`).not.toContain(word);
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
     expect(html).toContain(messages[locale]['legal.draft_title']);
-    expect(html).toMatch(/<main[^>]*data-demo/);
+    // The policy itself is real; only the controller and rights blocks carry the sample company.
+    expect(html).not.toMatch(/<main[^>]*data-demo/);
+    expect(html).toMatch(/<section[^>]*id="controller"[^>]*data-demo|<section[^>]*data-demo[^>]*id="controller"/);
   }
 });
 

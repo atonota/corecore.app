@@ -8,7 +8,7 @@ date: "2026-11-25"
 level: "senior"
 translations:
   de-DE:
-    status: "published"
+    status: "draft"
     slug: "senior-devops-engineer"
     former_slugs: ["plattformbetrieb-devops"]
     title: "Senior DevOps Engineer (m/w/d)"
@@ -32,7 +32,7 @@ translations:
         demo: true
         heading: "Jetzt bewerben"
   en-GB:
-    status: "published"
+    status: "draft"
     slug: "senior-devops-engineer"
     former_slugs: ["platform-operations-devops"]
     title: "Senior DevOps Engineer"
@@ -56,7 +56,7 @@ translations:
         demo: true
         heading: "Apply now"
   tr-TR:
-    status: "published"
+    status: "draft"
     slug: "kidemli-devops-muhendisi"
     former_slugs: ["platform-operasyon-devops"]
     title: "Kıdemli DevOps Mühendisi"

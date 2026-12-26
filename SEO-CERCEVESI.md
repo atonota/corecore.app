@@ -125,7 +125,7 @@ Yayından sonra yayın akışı adresleri IndexNow ile bildirir. IndexNow, deği
 - Listede bir satıra dokununca alttan bir pencere açılır. Pencere ekranın yüzde 80'ini kaplar. Pencere satırın her bilgisini sütun adıyla gösterir.
 - Uydurma müşteri, kişi, rakam ve tarih yazılmaz. Her ürün bilgisi ürün deposunda doğrulanır.
 - Rakam yalnız "yayımlanabilir sayılar" listesinden gelir. Rakamın yanında sayım tarihi yazar.
-- Fiyat, ürün sahibi onaylayınca yayımlanır.
+- Plan fiyatları ürünün kodundaki değerlerdir. Fiyatlar aylıktır ve ABD doları ile yazılır. Ürün sahibi yayına 26 Aralık 2026 Cumartesi günü karar verdi. KDV bilgisi kaynakta yoktur. Bu yüzden sitede KDV yazmaz.
 
 ## Kurallar nasıl korunur?
 
@@ -151,6 +151,7 @@ Bazı bilgiler yalnız site sahibinde vardır. Bu bilgiler gelene kadar örnek o
 
 - Şirketin yasal adı ve adresi.
 - Gerçek iletişim adresi ve form adresi.
-- Ekip üyeleri, ofisler ve iş ilanları.
+- Ekip üyeleri ve ofisler.
+- Gerçek bir açık pozisyon. Bugün onaylı açık pozisyon yoktur.
 - Yatırım tutarları ve yönetim kurulu bilgileri.
 - Fotoğrafların onayı.

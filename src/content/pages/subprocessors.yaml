@@ -1,52 +1,69 @@
 id: subprocessors
 type: page
 owner: legal
-demo: true
 legal: true
-written: "2026-11-30"
+written: "2026-12-26"
 translations:
   de-DE:
     status: published
     title: Unterauftragsverarbeiter
-    summary: Diese Unternehmen verarbeiten im Auftrag der Musterfirma GmbH Daten für {{PRODUCT_NAME}}, jeweils mit Zweck und Standort.
+    summary: Wer heute Daten für uns verarbeitet. Diese Website liegt bei GitHub Pages. Das Produkt ist noch nicht installiert und hat noch keine Unterauftragsverarbeiter.
     body: |
-      Über jeden neuen Unterauftragsverarbeiter informieren wir unsere Kunden 30 Tage im Voraus.
+      Diese Seite trennt zwei Dinge: diese Website und das Produkt {{PRODUCT_NAME}}.
     sections:
-      - id: liste
+      - id: website
         layout: table
-        heading: Aktuelle Liste
+        heading: Diese Website
+        intro: Ein Dienst liefert diese Website aus. Beim Abruf einer Seite erhält er technische Daten wie Ihre IP-Adresse. Einzelheiten stehen im [Datenschutzhinweis](page:privacy).
         columns: [Unternehmen, Zweck, Ort]
         rows:
-          - [Europäischer Cloud-Anbieter (Name auf Anfrage), Hosting der Plattform mit Servern und Objektspeicher, Europa]
-          - [Postwerk Mail GmbH (Demo), Versand von System-E-Mails, Deutschland]
-          - [Fehlerblick Monitoring GmbH (Demo), Fehlerüberwachung, Deutschland]
+          - ["GitHub, Inc. (GitHub Pages)", Auslieferung dieser Website, USA]
+      - id: produkt
+        layout: prose
+        heading: Das Produkt
+        intro: |
+          Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Deshalb verarbeitet heute kein Unterauftragsverarbeiter Daten von Kunden.
+
+          Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen. Bevor das Produkt die ersten Kundendaten verarbeitet, veröffentlichen wir hier die vollständige Liste. Sie nennt jedes Unternehmen mit Zweck und Ort.
   en-GB:
     status: published
     title: Sub-processors
-    summary: These companies process data for {{PRODUCT_NAME}} on behalf of Musterfirma GmbH, each listed with its purpose and location.
+    summary: Who processes data for us today. This website is hosted on GitHub Pages. The product is not installed yet and has no sub-processors yet.
     body: |
-      We will notify customers of every new sub-processor 30 days in advance.
+      This page keeps two things apart: this website and the {{PRODUCT_NAME}} product.
     sections:
-      - id: liste
+      - id: website
         layout: table
-        heading: Current list
+        heading: This website
+        intro: One service delivers this website. When you request a page, it receives technical data such as your IP address. Details are in the [privacy notice](page:privacy).
         columns: [Company, Purpose, Location]
         rows:
-          - [European cloud provider (name on request), Hosting the platform with servers and object storage, Europe]
-          - [Postwerk Mail GmbH (Demo), Sending system emails, Germany]
-          - [Fehlerblick Monitoring GmbH (Demo), Error monitoring, Germany]
+          - ["GitHub, Inc. (GitHub Pages)", Delivering this website, USA]
+      - id: produkt
+        layout: prose
+        heading: The product
+        intro: |
+          The {{PRODUCT_NAME}} environments are not installed yet. So no sub-processor processes customer data today.
+
+          The environments are to run with a European cloud provider. Before the product processes the first customer data, we shall publish the full list here. It will name every company with its purpose and location.
   tr-TR:
     status: published
     title: Alt veri işleyenler
-    summary: Bu şirketler, Musterfirma GmbH adına {{PRODUCT_NAME}} için veri işler. Listede her şirketin hangi amaçla ve nerede veri işlediği görünür.
+    summary: Bugün bizim için kim veri işler? Bu site GitHub Pages üzerinde durur. Ürün henüz kurulmadı. Ürünün henüz alt veri işleyeni yoktur.
     body: |
-      Her yeni alt veri işleyeni müşterilerimize 30 gün önceden bildiririz.
+      Bu sayfa iki şeyi ayrı anlatır. Birincisi bu sitedir. İkincisi {{PRODUCT_NAME}} ürünüdür. Alt veri işleyen, bizim adımıza veri işleyen başka bir şirkettir.
     sections:
-      - id: liste
+      - id: website
         layout: table
-        heading: Güncel liste
+        heading: Bu site
+        intro: Bu siteyi bir hizmet yayımlar. Siz bir sayfa açınca bu hizmet IP adresiniz gibi teknik bilgileri alır. Ayrıntılar [gizlilik bildiriminde](page:privacy) yazar.
         columns: [Şirket, Amaç, Konum]
         rows:
-          - [Avrupa'da bir bulut sağlayıcısı (adı istek üzerine), Platformun sunucularda ve dosya deposunda barındırılması, Avrupa]
-          - [Postwerk Mail GmbH (Demo), Sistem e-postalarının gönderilmesi, Almanya]
-          - [Fehlerblick Monitoring GmbH (Demo), Hata izleme, Almanya]
+          - ["GitHub, Inc. (GitHub Pages)", Bu sitenin yayımlanması, ABD]
+      - id: produkt
+        layout: prose
+        heading: Ürün
+        intro: |
+          {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden bugün hiçbir alt veri işleyen müşteri verisi işlemez.
+
+          Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak. Ürün ilk müşteri verisini işlemeden önce biz tam listeyi bu sayfada yayımlayacağız. Liste her şirketin amacını ve konumunu da yazacak.

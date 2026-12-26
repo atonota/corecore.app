@@ -3,7 +3,10 @@ import { PAGES, open } from './helpers';
 
 // Forms are complete but in demo mode send nothing: controls carry no names,
 // submitting opens the thank-you page, and no request carries the entered data.
-const FORM_PAGES = ['de/kontakt', 'en-gb/support', 'tr/sirket/etik-bildirim', 'de/unternehmen/karriere/junior-frontend-entwickler'];
+// The application form sits on a role page; it is checked on the first published role. Today no
+// role is open (owner's decision, 26 December 2026), so there is no page to check it on.
+const ROLE_PAGE = PAGES.find((p) => p.type === 'job' && p.locale === 'de-DE')?.url;
+const FORM_PAGES = ['de/kontakt', 'en-gb/support', 'tr/sirket/etik-bildirim', ...(ROLE_PAGE ? [ROLE_PAGE] : [])];
 
 test('demo mode: no form control has a name, so nothing can be submitted', async ({ request }) => {
   for (const p of PAGES) {

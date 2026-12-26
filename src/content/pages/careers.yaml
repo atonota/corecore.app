@@ -2,18 +2,18 @@ id: careers
 type: page
 owner: people-team
 image: careers-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: "Arbeit, die sich sehen lassen kann"
-    summary: Arbeiten Sie mit uns an offenem Code für Unternehmenssoftware. Hier finden Sie offene Stellen, unsere Arbeitsweise und den Ablauf der Bewerbung.
+    summary: Wir bauen offenen Code für Unternehmenssoftware. Hier lesen Sie, wie wir arbeiten. Offene Stellen veröffentlichen wir auf dieser Seite.
     body: |
-      Wir bauen ein offenes Fundament für Unternehmenssoftware. Dafür suchen wir Menschen, die gründlich arbeiten, gern erklären und lieber einmal zu oft fragen als einmal zu wenig.
+      Wir bauen ein offenes Fundament für Unternehmenssoftware. Wir arbeiten gründlich, erklären gern und fragen lieber einmal zu oft als einmal zu wenig.
     sections:
       - id: stellen
         layout: jobs
         heading: Offene Stellen
+        empty: Im Moment ist keine Stelle offen. Neue Stellen veröffentlichen wir auf dieser Seite.
       - id: werte
         layout: iconlist
         heading: Woran wir uns halten
@@ -76,44 +76,27 @@ translations:
           - text: "Ein Unternehmen kann die Daten eines anderen nicht sehen, weil jedes eine eigene Datenbank hat."
             title: Sicherheitsanforderungen von {{PRODUCT_NAME}}
             role: Grundsatz der Entwicklung
-      - id: ablauf
-        layout: steps
-        demo: true
-        heading: So läuft die Bewerbung
-        items:
-          - title: Bewerbung senden
-            text: Sie bewerben sich über das Formular der Stelle. Ein Anschreiben ist willkommen, aber keine Pflicht.
-          - title: Lesen
-            text: Das Team liest Ihre Bewerbung vollständig.
-          - title: Gespräch
-            text: Passt die Bewerbung, laden wir Sie zu einem Gespräch ein. Sie fragen uns dabei ebenso viel wie wir Sie.
-          - title: Entscheidung
-            text: Sie erhalten eine klare Antwort, auch wenn sie Nein lautet.
       - id: fragen
         layout: faq
-        demo: true
-        heading: Fragen rund um Ihre Bewerbung
+        heading: Fragen zu Stellen und Arbeit
         items:
-          - title: Muss ich Deutsch sprechen?
-            text: Nicht für jede Stelle. Jede Ausschreibung nennt die Sprachen, die die Rolle braucht. Die Oberfläche des Produkts spricht Englisch und Türkisch.
-          - title: Kann ich vollständig remote arbeiten?
-            text: Jede Ausschreibung nennt den Arbeitsort. Bei vielen Stellen steht dort auch „remote“.
-          - title: Wie sieht die Arbeit am Code aus?
-            text: Jede Änderung ist ein Pull Request mit Tests. Automatische Prüfungen laufen, bevor die Änderung in den Hauptzweig kommt.
-          - title: Stellen Sie auch Berufseinsteigerinnen und -einsteiger ein?
-            text: Ja. Unter den Stellen ist auch eine Junior-Stelle. Was zählt, ist die Art, wie Sie denken und lernen.
-          - title: Kann ich mich initiativ bewerben?
-            text: Sehr gern. Schreiben Sie uns über das Kontaktformular, was Sie gut können und was Sie bei uns bewegen möchten.
+          - title: "Gibt es gerade offene Stellen?"
+            text: "Nein. Im Moment ist keine Stelle offen. Neue Stellen veröffentlichen wir auf dieser Seite."
+          - title: "Wie sieht die Arbeit am Code aus?"
+            text: "Jede Änderung ist ein Pull Request mit Tests. Automatische Prüfungen laufen, bevor die Änderung in den Hauptzweig kommt."
+          - title: "Kann ich mir den Code vorher ansehen?"
+            text: "Ja. Der [Quellcode]({{GITHUB_ORG_URL}}) ist öffentlich. Dort sehen Sie auch die Änderungen und die Prüfungen."
   en-GB:
     status: published
     title: "Careers: work you can show the world"
-    summary: Work with us on open code for business software. Here you will find open roles, the way we work and how the application process runs.
+    summary: We build open code for business software. Here you can read how we work. We publish open roles on this page.
     body: |
-      We are building an open foundation for business software. We are looking for people who work thoroughly, enjoy explaining things and would rather ask one question too many than one too few.
+      We are building an open foundation for business software. We work thoroughly, enjoy explaining things and would rather ask one question too many than one too few.
     sections:
       - id: stellen
         layout: jobs
         heading: Open roles
+        empty: There is no open role right now. We will publish new roles on this page.
       - id: werte
         layout: iconlist
         heading: What we hold ourselves to
@@ -176,44 +159,27 @@ translations:
           - text: "One company cannot see another company's data, because each has its own database."
             title: Security requirements of {{PRODUCT_NAME}}
             role: Principle of development
-      - id: ablauf
-        layout: steps
-        demo: true
-        heading: How the application process works
-        items:
-          - title: Send your application
-            text: You apply through the form on the job page. A cover letter is welcome but not required.
-          - title: Reading
-            text: The team reads your application in full.
-          - title: Conversation
-            text: If your application fits, we invite you to a conversation. You ask us as many questions as we ask you.
-          - title: Decision
-            text: You receive a clear answer, even if it is a no.
       - id: fragen
         layout: faq
-        demo: true
-        heading: Questions about your application
+        heading: Questions about roles and work
         items:
-          - title: Do I need to speak German?
-            text: Not for every role. Each job ad names the languages the role needs. The product interface speaks English and Turkish.
-          - title: Can I work fully remotely?
-            text: Each job ad names the place of work. For many roles it also says “remote”.
-          - title: What does work on the code look like?
-            text: Every change is a pull request with tests. Automated checks run before the change reaches the main branch.
-          - title: Do you hire people at the start of their career?
-            text: Yes. The open roles include a junior role. What matters is how you think and learn.
-          - title: Can I send a speculative application?
-            text: Please do. Write to us through the contact form about what you are good at and what you would like to move forward with us.
+          - title: "Are there open roles right now?"
+            text: "No. There is no open role right now. We will publish new roles on this page."
+          - title: "What does work on the code look like?"
+            text: "Every change is a pull request with tests. Automated checks run before the change reaches the main branch."
+          - title: "Can I look at the code first?"
+            text: "Yes. The [source code]({{GITHUB_ORG_URL}}) is public. There you can also see the changes and the checks."
   tr-TR:
     status: published
     title: "Kariyer: imzanızı taşıyan işler"
-    summary: İşletme yazılımları için açık kodu bizimle birlikte geliştirin. Bu sayfada açık pozisyonları, çalışma biçimimizi ve başvuru adımlarını bulursunuz.
+    summary: İşletme yazılımları için açık kod geliştiriyoruz. Bu sayfa çalışma biçimimizi anlatır. Açık pozisyonları da bu sayfada yayımlarız.
     body: |
-      İşletme yazılımları için açık bir temel kuruyoruz. Bunun için titiz çalışan insanlar arıyoruz. Anlatmayı seven insanlar arıyoruz. Gerekirse bir soruyu fazladan soran insanlar arıyoruz.
+      İşletme yazılımları için açık bir temel kuruyoruz. Biz titiz çalışırız. Anlatmayı severiz. Gerekirse bir soruyu fazladan sorarız.
     sections:
       - id: stellen
         layout: jobs
         heading: Açık pozisyonlar
+        empty: Şu anda açık pozisyon yok. Yeni pozisyonları bu sayfada yayımlayacağız.
       - id: werte
         layout: iconlist
         heading: Nelere bağlıyız?
@@ -276,31 +242,13 @@ translations:
           - text: "Hiçbir şirket başka bir şirketin verisini göremez. Çünkü her şirketin kendi veritabanı vardır."
             title: "{{PRODUCT_NAME}} güvenlik gereksinimleri"
             role: Yazılım geliştirme ilkesi
-      - id: ablauf
-        layout: steps
-        demo: true
-        heading: Başvuru nasıl ilerler?
-        items:
-          - title: Başvurunuzu gönderin
-            text: Pozisyon sayfasındaki formdan başvurun. Ön yazı ekleyebilirsiniz. Ön yazı zorunlu değildir.
-          - title: Okuma
-            text: Ekip başvurunuzu baştan sona okur.
-          - title: Görüşme
-            text: Başvurunuz uygunsa sizi bir görüşmeye çağırırız. Bu görüşmede siz de bize soru sorarsınız.
-          - title: Karar
-            text: Size açık bir yanıt veririz. Yanıt olumsuz olsa da veririz.
       - id: fragen
         layout: faq
-        demo: true
-        heading: Başvurunuzla ilgili sorular
+        heading: Pozisyonlar ve iş hakkında sorular
         items:
-          - title: Almanca bilmem gerekiyor mu?
-            text: Her pozisyon için gerekmiyor. Her ilan, pozisyonun istediği dilleri yazar. Ürünün ekranları İngilizce ve Türkçedir.
-          - title: Tamamen uzaktan çalışabilir miyim?
-            text: Her ilan çalışma yerini yazar. Birçok ilanda uzaktan çalışma da yazılıdır.
-          - title: Kod üzerindeki iş nasıl yürür?
-            text: Her değişiklik testleriyle birlikte bir pull request olur. Değişiklik ana dala girmeden önce otomatik denetimler çalışır.
-          - title: Mesleğe yeni başlayanları da işe alıyor musunuz?
-            text: Evet. Açık pozisyonlar arasında bir junior pozisyonu da var. Junior, mesleğe yeni başlayan kişidir. Bizim için önemli olan düşünme ve öğrenme biçiminizdir.
-          - title: Açık pozisyon olmadan başvurabilir miyim?
-            text: Elbette. Bize iletişim formundan yazın. Neleri iyi yaptığınızı ve bizimle neyi ilerletmek istediğinizi anlatın.
+          - title: "Şu anda açık pozisyon var mı?"
+            text: "Hayır. Şu anda açık pozisyon yok. Yeni pozisyonları bu sayfada yayımlayacağız."
+          - title: "Kod üzerindeki iş nasıl yürür?"
+            text: "Her değişiklik testleriyle birlikte bir pull request olur. Değişiklik ana dala girmeden önce otomatik denetimler çalışır."
+          - title: "Kodu önceden görebilir miyim?"
+            text: "Evet. [Kaynak kod]({{GITHUB_ORG_URL}}) herkese açıktır. Değişiklikleri ve denetimleri de orada görebilirsiniz."

@@ -16,13 +16,9 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 
 ## Bütünüyle örnek kayıtlar
 
-- **Arbeit, die sich sehen lassen kann** kaydının tamamı örnektir. Dosya: `src/content/pages/careers.yaml`
-- **Cookie-Richtlinie** kaydının tamamı örnektir. Dosya: `src/content/pages/cookies.yaml`
-- **Auftragsverarbeitungsvertrag** kaydının tamamı örnektir. Dosya: `src/content/pages/data_processing.yaml`
 - **Unternehmensführung** kaydının tamamı örnektir. Dosya: `src/content/pages/governance.yaml`
 - **Impressum** kaydının tamamı örnektir. Dosya: `src/content/pages/impressum.yaml`
 - **Investor Relations: {{INVESTOR_NAME}} und der Stand von {{PRODUCT_NAME}}** kaydının tamamı örnektir. Dosya: `src/content/pages/investors.yaml`
-- **Unterauftragsverarbeiter** kaydının tamamı örnektir. Dosya: `src/content/pages/subprocessors.yaml`
 - **Lieferanten: Verlässlichkeit auf beiden Seiten** kaydının tamamı örnektir. Dosya: `src/content/pages/suppliers.yaml`
 - **Danke für Ihr Interesse** kaydının tamamı örnektir. Dosya: `src/content/pages/thank_you.yaml`
 - **Senior Python-Backend-Entwickler (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/backend.yaml`
@@ -96,8 +92,6 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 
 ## Örnek bölümler: de-DE
 
-- **Arbeit, die sich sehen lassen kann** sayfasındaki **So läuft die Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
-- **Arbeit, die sich sehen lassen kann** sayfasındaki **Fragen rund um Ihre Bewerbung** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
 - **Sprechen wir miteinander** sayfasındaki **Ihre Anfrage** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Sprechen wir miteinander** sayfasındaki **Weitere Wege zu uns** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Cookie-Richtlinie** sayfasındaki **Verantwortlicher** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -111,18 +105,16 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Hinweisgebersystem** sayfasındaki **Hinweis abgeben** bölümü örnektir. Dosya: `src/content/pages/speak_up.yaml`, bölüm: `meldung`
 - **Lieferanten: Verlässlichkeit auf beiden Seiten** sayfasındaki **Ablauf der Aufnahme** bölümü örnektir. Dosya: `src/content/pages/suppliers.yaml`, bölüm: `aufnahme`
 - **Support: Wege von heute und Support-Zugang im Produkt** sayfasındaki **Support-Anfrage senden** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
-- **Senior Python-Backend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Mid-Level Customer Success Manager (Türkei) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Mid-Level Product Designer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Junior Frontend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Mid-Level Full-Stack-Entwickler (Python, TypeScript) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
-- **Senior DevOps Engineer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Mid-Level Technical Writer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Senior Python-Backend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Customer Success Manager (Türkei) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-Level Product Designer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend-Entwickler (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Full-Stack-Entwickler (Python, TypeScript) (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Senior DevOps Engineer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-Level Technical Writer (m/w/d)** sayfasındaki **Jetzt bewerben** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
 ## Örnek bölümler: en-GB
 
-- **Careers: work you can show the world** sayfasındaki **How the application process works** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
-- **Careers: work you can show the world** sayfasındaki **Questions about your application** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
 - **Let's talk** sayfasındaki **Your enquiry** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Let's talk** sayfasındaki **Other ways to reach us** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Cookie policy** sayfasındaki **Controller** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -136,18 +128,16 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Speak up** sayfasındaki **Make a report** bölümü örnektir. Dosya: `src/content/pages/speak_up.yaml`, bölüm: `meldung`
 - **Suppliers: reliability on both sides** sayfasındaki **How onboarding works** bölümü örnektir. Dosya: `src/content/pages/suppliers.yaml`, bölüm: `aufnahme`
 - **Support: channels today and support access in the product** sayfasındaki **Send a support request** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
-- **Senior Python Backend Developer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Mid-level Customer Success Manager (Türkiye)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Mid-level Product Designer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Junior Frontend Developer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Mid-level Full-stack Developer (Python, TypeScript)** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
-- **Senior DevOps Engineer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Mid-level Technical Writer** sayfasındaki **Apply now** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Senior Python Backend Developer** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-level Customer Success Manager (Türkiye)** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-level Product Designer** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend Developer** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-level Full-stack Developer (Python, TypeScript)** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Senior DevOps Engineer** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-level Technical Writer** sayfasındaki **Apply now** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
 ## Örnek bölümler: tr-TR
 
-- **Kariyer: imzanızı taşıyan işler** sayfasındaki **Başvuru nasıl ilerler?** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `ablauf`
-- **Kariyer: imzanızı taşıyan işler** sayfasındaki **Başvurunuzla ilgili sorular** bölümü örnektir. Dosya: `src/content/pages/careers.yaml`, bölüm: `fragen`
 - **Gelin, konuşalım** sayfasındaki **Talebiniz** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
 - **Gelin, konuşalım** sayfasındaki **Bize ulaşmanın diğer yolları** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `wege`
 - **Çerez politikası** sayfasındaki **Veri sorumlusu** bölümü örnektir. Dosya: `src/content/pages/cookies.yaml`, bölüm: `controller`
@@ -161,12 +151,12 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Etik bildirim** sayfasındaki **Bildirimde bulunun** bölümü örnektir. Dosya: `src/content/pages/speak_up.yaml`, bölüm: `meldung`
 - **Tedarikçiler: iki yönlü güven** sayfasındaki **Kabul süreci** bölümü örnektir. Dosya: `src/content/pages/suppliers.yaml`, bölüm: `aufnahme`
 - **Destek yolları ve üründe destek erişimi** sayfasındaki **Destek talebi gönderin** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
-- **Kıdemli Python Backend Geliştirici** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
-- **Mid-Level Customer Success Yöneticisi (Türkiye)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
-- **Mid-Level Ürün Tasarımcısı** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
-- **Junior Frontend Geliştirici** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
-- **Mid-Level Full-stack Geliştirici (Python, TypeScript)** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
-- **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
-- **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+- **Kıdemli Python Backend Geliştirici** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Customer Success Yöneticisi (Türkiye)** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Mid-Level Ürün Tasarımcısı** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend Geliştirici** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Mid-Level Full-stack Geliştirici (Python, TypeScript)** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 139 madde.
+Toplam: 129 madde.

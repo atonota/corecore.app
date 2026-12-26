@@ -200,7 +200,7 @@ translations:
             title: "Entscheidungen schriftlich"
             role: "Grundsatz aus den Projektunterlagen"
         links:
-          - label: "Offene Stellen ansehen"
+          - label: "Zur Karriereseite"
             to: page:careers
           - label: "Schreiben Sie uns"
             to: page:contact
@@ -422,7 +422,7 @@ translations:
             title: "Decisions in writing"
             role: "Principle from the project records"
         links:
-          - label: "See open roles"
+          - label: "Go to the careers page"
             to: page:careers
           - label: "Write to us"
             to: page:contact
@@ -644,7 +644,7 @@ translations:
             title: "Yazılı kararlar"
             role: "Proje belgelerindeki bir ilke"
         links:
-          - label: "Açık pozisyonları gör"
+          - label: "Kariyer sayfasına gidin"
             to: page:careers
           - label: "Bize yazın"
             to: page:contact

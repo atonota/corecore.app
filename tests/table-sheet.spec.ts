@@ -3,10 +3,16 @@
 // sheet that covers 80 % of the screen height and shows every cell of that row with its column name.
 // Wide screens keep the normal table.
 import { expect, test, type Page } from '@playwright/test';
-import { open, pageOverflow } from './helpers';
+import { model, open, pageOverflow } from './helpers';
 
-// One page per table kind: a plain table, the licence table, the comparison matrix and the open roles table.
-const TABLE_PAGES = ['de/rechtliches/unterauftragsverarbeiter', 'en-gb/company', 'tr/urunler', 'de/unternehmen/karriere'];
+// The open roles table exists only while a role is published. Today no role is open (owner's
+// decision, 26 December 2026), so its checks are skipped and reported, not passed silently.
+const ROLES_PAGE = 'de/unternehmen/karriere';
+const OPEN_ROLES = model.children('job', 'de-DE').length > 0;
+const NO_ROLES = 'no open role is published, so the careers page has no roles table';
+
+// One page per table kind: a plain table, the licence table, the comparison matrix and (while roles are open) the open roles table.
+const TABLE_PAGES = ['de/rechtliches/unterauftragsverarbeiter', 'en-gb/company', 'tr/urunler', ...(OPEN_ROLES ? [ROLES_PAGE] : [])];
 
 async function settle(page: Page) {
   // Scroll-driven animations never finish; only time-based ones are awaited.
@@ -160,8 +166,9 @@ test('the sheet moves with the central easeInOut curve both ways, keeps 14 px te
 });
 
 test('turning the phone sideways keeps the open sheet and the list; wide screens get the table back after closing', async ({ page }) => {
+  test.skip(!OPEN_ROLES, NO_ROLES);
   await page.setViewportSize({ width: 390, height: 844 });
-  await open(page, TABLE_PAGES[3]);
+  await open(page, ROLES_PAGE);
   const sheet = page.locator('dialog.sheet');
   const wrap = page.locator('.table-wrap').first();
   const first = wrap.locator('tbody tr .row-open').first();
@@ -188,8 +195,9 @@ test('turning the phone sideways keeps the open sheet and the list; wide screens
 });
 
 test('the level filter of the open roles works in list mode at 320 px', async ({ page }) => {
+  test.skip(!OPEN_ROLES, NO_ROLES);
   await page.setViewportSize({ width: 320, height: 640 });
-  await open(page, TABLE_PAGES[3]);
+  await open(page, ROLES_PAGE);
   const wrap = page.locator('.table-wrap').first();
   await expect(wrap).toHaveAttribute('data-table-list', '');
   const chip = page.locator('.chips .chip-choice').nth(1);
