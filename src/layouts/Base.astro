@@ -53,7 +53,15 @@ const jsonLd = route && !noindex ? await structuredData(route, title, descriptio
 const dates = route ? routeDates(route) : null;
 const year = new Date().getUTCFullYear();
 const company = companyName();
-const languageLinks = { alternates: published.map((a) => ({ hreflang: a.locale, href: absolute(a.route!) })), xDefault: xDefault ? absolute(xDefault) : undefined };
+// Each version also carries its language-only code for the target markets outside the locale's own
+// region (USA, Canada and Australia read en-GB; Switzerland and Austria read de-DE). Each language has one version.
+const languageLinks = {
+  alternates: published.flatMap((a) => [
+    { hreflang: a.locale, href: absolute(a.route!) },
+    { hreflang: a.locale.slice(0, 2), href: absolute(a.route!) },
+  ]),
+  xDefault: xDefault ? absolute(xDefault) : undefined,
+};
 const alternateLocales = published.filter((a) => a.locale !== locale).map((a) => a.locale.replace('-', '_'));
 ---
 
@@ -68,9 +76,6 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     {robots && <meta name="googlebot" content={robots} />}
     {/* Canonical and language links come from the shared bulunabilirlik package; noindex pages carry neither. */}
     {!noindex && <Fragment set:html={canonical ? headLinks({ url: canonical, ...languageLinks }) : alternateLinks(languageLinks)} />}
-    {/* Language-only codes for target markets outside the locale's region (USA, Canada and Australia read
-        en-GB; Switzerland and Austria read de-DE): each language has exactly one version, same URL. */}
-    {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale.slice(0, 2)} href={absolute(a.route!)} />)}
     {feedUrl && <link rel="alternate" type="application/atom+xml" href={feedUrl} title={t(locale, 'feed.title', { product: PRODUCT_NAME })} />}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content={BRAND_COLORS.light.bg} media="(prefers-color-scheme: light)" />
@@ -151,7 +156,7 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     <a class="skip-link" href="#main">{t(locale, 'skip.link')}</a>
     {/* The consent banner sits at the end of <body>, after the main content, so crawlers and screen
         readers meet the page first. While the banner is shown, this second skip link leads to it. */}
-    {!minimal && <a class="skip-link" href="#consent-title" data-consent-skip hidden>{t(locale, 'consent.skip')}</a>}
+    {!minimal && <a class="consent-skip" href="#consent-title" data-consent-skip hidden>{t(locale, 'consent.skip')}</a>}
     {minimal ? <MinimalChrome part="header" /> : <Header locale={locale} route={route} alternates={alternates} />}
     {!minimal && <div class="reading-progress" aria-hidden="true" />}
     <div class="scrim" aria-hidden="true" data-scrim></div>

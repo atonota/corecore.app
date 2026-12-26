@@ -24,11 +24,78 @@ export function prefixOf(locale) {
 /** Content collections with detail pages, in the order their routes are built. */
 export const DETAIL_COLLECTIONS = ['products', 'features', 'services', 'solutions', 'stories', 'resources', 'jobs'];
 
+/** Content links in Markdown text: [label](target). */
+const LINK = /\[[^\]]*\]\(([^)\s]+)\)/g;
+const targetKey = (target) => target.split('#')[0].split('?')[0];
+
+/**
+ * Sample content stays out of production builds (owner's decision, 26 December 2026: the site carries only
+ * real data, and search engines and AI crawlers read everything that is published). Nothing is deleted:
+ * the records stay in src/content as the template for real content, and the dev server still shows them.
+ * - A record marked demo (the whole record is invented) is treated as a draft in every language,
+ *   so it gets no page, no sitemap entry, no llms.txt line, no feed item, no card and no menu link.
+ * - A section marked demo is left out. A form section stays: it is marked demo only because no form
+ *   address is set, and the page says in words that the form sends nothing yet.
+ * - Links to a hidden record are removed: a link object goes, and in running text the whole sentence
+ *   with the link goes, because a sentence that sends the reader to a missing page is no longer true.
+ *   A band or call-to-action section that only pointed to a hidden page goes as well.
+ * @param {Record<string, any[]>} collections
+ */
+export function withoutDemo(collections) {
+  const hidden = new Set();
+  for (const p of collections.pages || []) if (p.demo) hidden.add(`page:${p.id}`);
+  for (const collection of DETAIL_COLLECTIONS) {
+    for (const r of collections[collection] || []) if (r.demo) hidden.add(`${detailType(collection, r)}:${r.id}`);
+  }
+  const isHidden = (target) => hidden.has(targetKey(target));
+  const cleanText = (text) =>
+    text
+      .split('\n')
+      .flatMap((line) => {
+        if (![...line.matchAll(LINK)].some((m) => isHidden(m[1]))) return [line];
+        const [, lead, rest] = /^(\s*(?:[-*]|\d+\.)\s+|\s*)(.*)$/.exec(line);
+        const kept = rest.split(/(?<=[.!?])\s+/).filter((sentence) => ![...sentence.matchAll(LINK)].some((m) => isHidden(m[1])));
+        return kept.length ? [`${lead}${kept.join(' ')}`] : [];
+      })
+      .join('\n');
+  const clean = (value) => {
+    if (typeof value === 'string') return cleanText(value);
+    if (Array.isArray(value)) return value.map(clean);
+    if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, clean(v)]));
+    return value;
+  };
+  const cleanLink = (link) => (link?.to && isHidden(link.to) ? undefined : link);
+  const cleanSection = (section) => {
+    if (section.demo && section.layout !== 'form') return null;
+    const out = clean(section);
+    if (section.links) {
+      out.links = section.links.filter(cleanLink);
+      if (!out.links.length && ['band', 'cta'].includes(section.layout) && !section.items?.length) return null;
+    }
+    if (section.items) out.items = out.items.map((item) => (item.link && !cleanLink(item.link) ? { ...item, link: undefined } : item));
+    return out;
+  };
+  const cleanTranslation = (tr) => {
+    const out = clean({ ...tr, sections: undefined });
+    if (tr.sections) out.sections = tr.sections.map(cleanSection).filter(Boolean);
+    return out;
+  };
+  const cleanRecord = (record) => ({
+    ...record,
+    translations: Object.fromEntries(
+      Object.entries(record.translations || {}).map(([locale, tr]) => [locale, record.demo ? { ...tr, status: 'draft' } : cleanTranslation(tr)]),
+    ),
+  });
+  return Object.fromEntries(Object.entries(collections).map(([name, records]) => [name, (records || []).map(cleanRecord)]));
+}
+
 /**
  * Build the model.
  * @param {Record<string, any[]>} collections record data by collection name (pages, products, features, services, solutions, stories, resources, jobs)
+ * @param {{ demo?: boolean }} [options] demo: true keeps sample content (dev server only); production builds and tests leave it out
  */
-export function buildModel(collections) {
+export function buildModel(input, { demo = false } = {}) {
+  const collections = demo ? input : withoutDemo(input);
   const routes = [];
   const byKey = new Map();
   const records = new Map();
@@ -58,8 +125,7 @@ export function buildModel(collections) {
         record,
         tr,
         system: !!page.system,
-        // Sample content (demo: true) is published but never indexed (owner's order, 25 December
-        // 2026): search engines and AI answers see only real content.
+        // Sample content (demo: true) reaches only the dev server, and there it is never indexed.
         noindex: !!page.system || !!record.demo,
       });
     }

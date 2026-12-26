@@ -1,7 +1,8 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
-import { PAGES, model, open, pageOverflow, setRootFontSize } from './helpers';
+import { PAGES, model, open, pageOverflow, setRootFontSize, blockMeasurement } from './helpers';
+import { GTM_ID } from '../src/site.config.mjs';
 import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
 
 // Round 4 (owner's feedback, 1 December 2026): consent banner, combobox, listing grids,
@@ -18,6 +19,10 @@ const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-
 // ---------- Consent banner ----------
 test.describe('consent banner', () => {
   test.use({ storageState: { cookies: [], origins: [] } });
+  // Accepting loads Google Tag Manager; the test answers that request itself, so nothing reaches the network.
+  test.beforeEach(async ({ page }) => {
+    await blockMeasurement(page);
+  });
 
   const bannerOpen = (page: Page) => page.locator('[data-consent][data-open]');
 
@@ -75,7 +80,7 @@ test.describe('consent banner', () => {
     const state = await page.evaluate(() => ({ consent: (window as any).consent, events: (window as any).__events, stored: localStorage.getItem('site-consent') }));
     expect(state.consent).toMatchObject({ decided: true, necessary: true, analytics: true, marketing: true });
     expect(state.events.length).toBe(1);
-    expect(JSON.parse(state.stored!)).toMatchObject({ v: 1, analytics: true, marketing: true });
+    expect(JSON.parse(state.stored!)).toMatchObject({ v: 2, analytics: true, marketing: true });
     await page.reload();
     await page.waitForTimeout(300);
     await expect(bannerOpen(page)).toHaveCount(0);
@@ -138,16 +143,20 @@ test.describe('consent banner', () => {
     expect(following).toBe(true);
     const html = await (await request.get('de')).text();
     expect(html.indexOf('data-consent ')).toBeGreaterThan(html.indexOf('</main>'));
-    expect(html).toMatch(/<a class="skip-link" href="#consent-title" data-consent-skip hidden>/);
+    expect(html).toMatch(/<a class="consent-skip" href="#consent-title" data-consent-skip hidden>/);
   });
 
-  test('loads nothing: no request to another host after accepting', async ({ page }) => {
-    const hosts = new Set<string>();
-    page.on('request', (r) => hosts.add(new URL(r.url()).host));
+  test('after accepting, the only other host is Google Tag Manager, requested once', async ({ page }) => {
+    const others: string[] = [];
+    page.on('request', (r) => {
+      if (!new URL(r.url()).host.startsWith('127.0.0.1')) others.push(r.url());
+    });
     await open(page, 'de');
+    await page.waitForTimeout(300);
+    expect(others).toEqual([]);
     await page.getByRole('button', { name: messages['de-DE']['consent.accept'] }).click();
     await page.waitForTimeout(500);
-    expect([...hosts].every((h) => h.startsWith('127.0.0.1'))).toBe(true);
+    expect(others).toEqual([`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`]);
   });
 
   for (const scheme of ['light', 'dark'] as const) {
@@ -457,7 +466,10 @@ test('real company and tax data on the legal notice; no register or representati
   }
 });
 
-test('cookie policy follows the code: the real storage names and lifetime, no tracking service, legal bases, settings anchor, draft', async ({ request }) => {
+const MEASUREMENT_WORDS = ['Google Tag Manager', 'Google Analytics', 'Yandex Metrica', 'Microsoft Clarity', '_ga', '_ga_', '_ym_uid', '_ym_d', '_ym_isad', '_ym_visorc', '_clck', '_clsk'];
+const UNUSED_VENDORS = ['Meta Pixel', 'Meta-Pixel', 'Criteo', 'AdRoll', 'Taboola', '_fbp'];
+
+test('cookie policy follows the code: the real storage names and lifetime, the three measurement tools and their cookies, legal bases, settings anchor, draft', async ({ request }) => {
   // The names and the lifetime come from the code that stores them, so the policy cannot drift from it.
   const consent = readFileSync('src/components/Consent.astro', 'utf8');
   const consentKey = consent.match(/const KEY = '([^']+)'/)![1];
@@ -467,8 +479,13 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
     const html = await (await request.get(url('page:cookies', locale))).text();
     for (const word of [consentKey, themeKey, String(days), 'KVKK']) expect(html, `${locale} ${word}`).toContain(word);
+    // Owner's decision, 26 December 2026: these tools load through Google Tag Manager after consent. The policy names
+    // each tool and each cookie it sets.
+    for (const word of MEASUREMENT_WORDS) expect(html, `${locale} ${word}`).toContain(word);
     // The site loads none of these, so the policy does not describe them.
-    for (const word of ['Yandex', 'Google Analytics', 'Meta Pixel', 'Meta-Pixel', 'Criteo', 'AdRoll', 'Taboola', '_ga', '_ym_uid', '_fbp']) expect(html, `${locale} ${word}`).not.toContain(word);
+    for (const word of UNUSED_VENDORS) expect(html, `${locale} ${word}`).not.toContain(word);
+    // The old "nothing loads today" promise is gone.
+    expect(html, locale).not.toMatch(/Nothing loads today|Heute wird nichts geladen|Bugün hiçbir şey yüklenmez/);
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
     expect(html).toContain(messages[locale]['legal.draft_title']);
@@ -476,6 +493,20 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
     expect(html).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
     expect(html).toContain(COMPANY.legal_company_name);
     expect(html).not.toMatch(/Musterfirma|datenschutz@example\.com/);
+  }
+});
+
+test('privacy notice names the three measurement tools, consent as legal basis and the transfer abroad', async ({ request }) => {
+  const words: Record<string, RegExp[]> = {
+    'de-DE': [/Einwilligung/, /außerhalb der EU/],
+    'en-GB': [/consent/, /outside the EU/],
+    'tr-TR': [/rıza/, /Türkiye dışına/],
+  };
+  for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
+    const html = await (await request.get(url('page:privacy', locale))).text();
+    for (const word of ['Google Tag Manager', 'Google Analytics', 'Yandex Metrica', 'Microsoft Clarity']) expect(html, `${locale} ${word}`).toContain(word);
+    for (const pattern of words[locale]) expect(html, `${locale} ${pattern}`).toMatch(pattern);
+    for (const word of UNUSED_VENDORS) expect(html, `${locale} ${word}`).not.toContain(word);
   }
 });
 
