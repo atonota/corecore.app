@@ -73,12 +73,14 @@ test('robots.txt: every search, answer and training bot may crawl in both states
   for (const dir of ['dist', 'dist-pseudo']) {
     const robots = readFileSync(join(dir, 'robots.txt'), 'utf8');
     // Every line is a comment, empty, or a known record with a value.
-    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|Allow|Disallow|Sitemap|Clean-param|Content-Signal): \S.*)$/);
+    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|User-Agent|Allow|Disallow|Sitemap|Clean-param|Content-Signal|Content-Usage): \S.*)$/);
     // Groups: consecutive User-agent lines followed by their rules.
     const groups: { agents: string[]; rules: string[] }[] = [];
     let current: { agents: string[]; rules: string[] } | null = null;
     for (const line of robots.split('\n')) {
-      const [field, value] = line.split(/:\s*/, 2);
+      // RFC 9309: field names compare without case ("User-Agent" is the form Bing documents).
+      const [raw, value] = line.split(/:\s*/, 2);
+      const field = raw.toLowerCase() === 'user-agent' ? 'User-agent' : raw;
       if (field === 'User-agent') {
         if (!current || current.rules.length) groups.push((current = { agents: [], rules: [] }));
         current.agents.push(value);
