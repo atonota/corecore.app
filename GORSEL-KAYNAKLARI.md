@@ -18,7 +18,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Kâğıt formdan onaya: hazırlık için beş adım“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Verileri dışa aktarmak: kuruluş paketi ve kendi veri kopyanız“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Kâğıt formdan onaya: hazırlık için beş adım“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/careers-hero.jpg
@@ -106,7 +106,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Hesabı silmek ve kuruluşu kapatmak“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/guide-headless.jpg
@@ -117,7 +117,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „“Headless” nedir? Panel ile sunucu neden ayrı çalışır?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „“Headless” nedir? Panel ile sunucu neden ayrı çalışır?“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Giriş yapmak: geçiş anahtarı, tek kullanımlık kod ve e-posta bağlantısı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/home-hero.jpg
@@ -315,7 +315,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „{{PRODUCT_NAME}} platformu“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „{{PRODUCT_NAME}} platformu“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Hesap açmak: deneme, e-posta onayı ve şirket sitesi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/product-webshop.jpg
@@ -337,7 +337,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Ürünler“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Ürünler“ sayfasının üst fotoğrafı. „Abonelik ve fatura: planlar, deneme, yenileme ve indirme“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/report-mittelstand.jpg

@@ -2,7 +2,6 @@ id: governance
 type: page
 owner: management
 image: governance-hero
-demo: true
 translations:
   de-DE:
     status: published
@@ -29,32 +28,25 @@ translations:
             icon: privacy
             text: Muss zustimmen, bevor echte personenbezogene Daten verarbeitet werden.
       - id: gremien
-        layout: team
-        demo: true
-        heading: Geschäftsführung und Beirat
+        layout: facts
+        heading: Das Unternehmen
+        intro: Diese Angaben stammen vom Unternehmen selbst.
         items:
-          - title: Lena Brandt
-            role: Geschäftsführerin
-          - title: Emre Kaya
-            role: Geschäftsführer Technik
-          - title: Dr. Jonas Feld
-            role: Vorsitzender des Beirats
-          - title: Ayla Demir
-            role: Datenschutzbeauftragte
-          - title: Selin Arıkan
-            role: Mitglied des Beirats, entsandt von {{INVESTOR_NAME}}
+          - title: Rechtlicher Name
+            text: "{{COMPANY_NAME}}"
+          - title: Sitz
+            text: Başakşehir, Istanbul, Türkei. Die vollständige Anschrift steht im [Impressum](page:impressum).
+          - title: Steuerangaben
+            text: "Steuerbehörde {{COMPANY_TAX_OFFICE}}, Steuernummer (VKN) {{COMPANY_TAX_NUMBER}}."
+          - title: Gremien
+            text: Die Projektunterlagen nennen Rollen, aber keinen Beirat und keine anderen Gremien. Deshalb nennen wir hier keine.
       - id: investor
         layout: prose
-        demo: true
-        heading: Der Sitz von {{INVESTOR_NAME}} im Beirat
+        heading: "{{INVESTOR_NAME}} und die Produkte"
         intro: |
-          Mit der Beteiligung von {{INVESTOR_NAME}} ist der Beirat gewachsen, nicht aber sein Auftrag. Selin Arıkan, Managing Partner der Holding, berät dort gemeinsam mit zwei unabhängigen Mitgliedern. Den Vorsitz führt Dr. Jonas Feld.
+          Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Der Code beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
 
-          - **Berichte:** Monatlich erhält der Beirat einen kurzen Kennzahlenbericht, vierteljährlich einen ausführlichen Bericht zu Produkt, Finanzen und Risiken.
-          - **Informationsrechte:** Die Holding erhält Einsicht in Jahresabschluss, Budget, Planung und alle Prüfberichte zur Sicherheit.
-          - **Grenzen:** Lizenz, Plan und technische Entscheidungen bleiben beim Projekt. Nur wenige, vertraglich benannte Fragen brauchen die Zustimmung des Beirats.
-
-          Mehr über {{INVESTOR_NAME}} lesen Sie auf der Seite [Investor Relations](page:investors).
+          Beteiligungen, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie auf dieser Website nicht belegen können. Mehr über {{INVESTOR_NAME}} und den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
         links:
           - label: Zu Investor Relations
             to: page:investors
@@ -124,32 +116,25 @@ translations:
             icon: privacy
             text: Must agree before real personal data is processed.
       - id: gremien
-        layout: team
-        demo: true
-        heading: Management and advisory board
+        layout: facts
+        heading: The company
+        intro: These details come from the company itself.
         items:
-          - title: Lena Brandt
-            role: Managing Director
-          - title: Emre Kaya
-            role: Chief Technology Officer
-          - title: Dr Jonas Feld
-            role: Chair of the Advisory Board
-          - title: Ayla Demir
-            role: Data Protection Officer
-          - title: Selin Arıkan
-            role: Advisory Board member, appointed by {{INVESTOR_NAME}}
+          - title: Legal name
+            text: "{{COMPANY_NAME}}"
+          - title: Registered office
+            text: Başakşehir, Istanbul, Türkiye. The full address is in the [legal notice](page:impressum).
+          - title: Tax details
+            text: "Tax office {{COMPANY_TAX_OFFICE}}, tax number (VKN) {{COMPANY_TAX_NUMBER}}."
+          - title: Boards
+            text: The project records name roles, but no advisory board and no other boards. So we name none here.
       - id: investor
         layout: prose
-        demo: true
-        heading: The {{INVESTOR_NAME}} seat on the advisory board
+        heading: "{{INVESTOR_NAME}} and the products"
         intro: |
-          With the investment by {{INVESTOR_NAME}}, the advisory board has grown, but its remit has not. Selin Arıkan, Managing Partner of the holding company, advises alongside two independent members. Dr Jonas Feld is chair.
+          The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. The code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
 
-          - **Reports:** each month the board receives a short set of key figures, and each quarter a full report on product, finances and risks.
-          - **Information rights:** the holding company sees the annual accounts, budget, plans and every security audit report.
-          - **Limits:** licence, plan and technical decisions stay with the project. Only a few questions named in the contract need the board's consent.
-
-          Read more about {{INVESTOR_NAME}} on the [investor relations](page:investors) page.
+          We name no shareholdings, board seats or reporting duties here, because we cannot prove them on this website. Read more about {{INVESTOR_NAME}} and the state of the product on the [investor relations](page:investors) page.
         links:
           - label: Go to investor relations
             to: page:investors
@@ -219,32 +204,25 @@ translations:
             icon: privacy
             text: Gerçek kişisel veriler işlenmeden önce hukuk sorumlusu onay vermelidir.
       - id: gremien
-        layout: team
-        demo: true
-        heading: Yönetim ve danışma kurulu
+        layout: facts
+        heading: Şirket
+        intro: Bu bilgileri şirketin kendisi verdi.
         items:
-          - title: Lena Brandt
-            role: Genel müdür
-          - title: Emre Kaya
-            role: Teknolojiden sorumlu genel müdür
-          - title: Dr. Jonas Feld
-            role: Danışma kurulu başkanı
-          - title: Ayla Demir
-            role: Veri koruma sorumlusu
-          - title: Selin Arıkan
-            role: "Danışma kurulu üyesi, {{INVESTOR_NAME}} atadı"
+          - title: Yasal ad
+            text: "Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır."
+          - title: Merkez
+            text: Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. Açık adres [künye](page:impressum) sayfasındadır.
+          - title: Vergi bilgileri
+            text: "Vergi dairesi {{COMPANY_TAX_OFFICE}} olarak kayıtlıdır. Vergi numarası {{COMPANY_TAX_NUMBER}} olarak kayıtlıdır."
+          - title: Kurullar
+            text: Proje belgeleri rolleri anlatır. Belgelerde danışma kurulu ya da başka bir kurul yoktur. Bu yüzden burada kurul adı vermiyoruz.
       - id: investor
         layout: prose
-        demo: true
-        heading: "{{INVESTOR_NAME}} holdinginin danışma kurulundaki koltuğu"
+        heading: "{{INVESTOR_NAME}} ve ürünler"
         intro: |
-          Holding yatırım yaptıktan sonra danışma kurulu büyüdü. Kurulun görevi ise değişmedi. Holdingin yönetici ortağı Selin Arıkan kurulda görüş bildirir. Kurulda iki bağımsız üye daha vardır. Kurulun başkanı Dr. Jonas Feld'dir.
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) bir şirkettir. Şirket {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasında durur. {{IDENTITY_NAME}} bir kimlik ürünüdür. İki ürünün kodu da kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
 
-          - Kurul her ay kısa bir rapor alır. Her çeyrekte ürün, para ve riskler için ayrıntılı bir rapor gelir.
-          - Holding yıllık mali tabloları, bütçeyi ve planı görür. Holding güvenlik denetim raporlarını da görür.
-          - Lisans, plan ve teknik kararlar projede kalır. Kurulun onayı yalnız sözleşmedeki birkaç konu için gerekir.
-
-          Holding hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
+          Bu sayfada ortaklık payı yazmıyoruz. Kurul üyeliği ve rapor yükümlülüğü de yazmıyoruz. Bu bilgileri bu sitede kanıtlayamayız. Şirket ve ürünün durumu hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors

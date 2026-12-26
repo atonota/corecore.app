@@ -7,7 +7,7 @@ export const PRODUCT_NAME = 'corecore';
 export const WORDMARK = ['core', 'core'];
 /** Name of the identity product that provides sign-in. */
 export const IDENTITY_NAME = 'idp pass';
-/** The holding that invested in the product (investor relations, company and news pages). */
+/** The company behind the products (investor relations, company and news pages). */
 export const INVESTOR_NAME = 'AtonotA';
 export const INVESTOR_URL = 'https://atonota.com';
 /** First application. */
@@ -73,7 +73,7 @@ export const COMPANY = {
   demo: false,
   legal_company_name: 'AtonotA Arge Teknolojileri A.Ş.',
   registered_address:
-    'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir/İstanbul, Türkiye',
+    'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye',
   tax_office: 'Halkalı Vergi Dairesi',
   tax_number: '5050332467',
   mersis_number: '',
