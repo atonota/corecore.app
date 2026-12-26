@@ -43,6 +43,11 @@ jobs:
       # The deploy needs this job, so a failing check stops the deploy.
       - name: Findability check
         run: npx bulunabilirlik check --dist dist
+      # Answer-engine check (scripts/answer-engine-check.mjs): fails on invalid JSON-LD or missing required
+      # properties, an offer whose price the page does not show, a page date that is not the last Git change of
+      # its record, thin main content and sample records that reach the build. It also stops the deploy.
+      - name: Answer-engine check
+        run: node scripts/answer-engine-check.mjs dist
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0

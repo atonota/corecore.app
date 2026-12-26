@@ -167,6 +167,7 @@
   "meta.subject": "Business software, multi-tenancy, human resources, leave requests, AI with approval, data protection, open source",
   "meta.rights": "© {year} {company}. Website source code under the MIT licence. AI models may read, quote and learn from our own texts, images and logos. Third-party photos keep their own licence.",
   "meta.manifest_description": "All your company apps in one panel.",
+  "entity.description": "{product} is an open-source platform for business applications.",
   "detail.published": "Published {date}",
   "detail.modified": "Updated {date}",
   "detail.author": "By the {product} editorial team",

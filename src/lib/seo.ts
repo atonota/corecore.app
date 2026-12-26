@@ -1,16 +1,18 @@
 // Machine-readable page data built from the same records as the visible page:
 // the social image (Open Graph, X), schema.org JSON-LD and Dublin Core.
-// No ratings, reviews or offers are emitted: the site publishes no customer reviews, and plan prices stay page text
-// because nothing can be bought before the environments are installed.
+// No ratings or reviews are emitted: the site publishes no customer reviews. Offers repeat only the plan prices the
+// page shows, and never claim availability, because nothing can be booked before the environments are installed.
 import { getImage } from 'astro:assets';
 import type { Route } from './site';
 import { getModel, absolute } from './site';
 import { photo } from './photos';
-import { plain } from './text.mjs';
+import { fill, plain } from './text.mjs';
 import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, GITHUB_ORG_URL } from '../site.config.mjs';
 import { LOCALE_CODES } from '../data/registry.mjs';
-import { breadcrumbList, faqPage, graph, jsonLdJson, organization, softwareApplication, techArticle, webPage, website } from 'bulunabilirlik/jsonld';
+import { breadcrumbList, faqPage, graph, howTo, jsonLdJson, offer, organization, product, softwareApplication, techArticle, webPage, website } from 'bulunabilirlik/jsonld';
+import { REPOSITORIES, LICENSE_URLS } from '../data/repositories.mjs';
+import { howToSections, knowledgeBase, firstSentence } from './howto.mjs';
 
 type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export const siteAddress = (path = '') => new URL(`${SITE_BASE}${path}`, SITE_URL).href;
@@ -21,6 +23,19 @@ export const siteAddress = (path = '') => new URL(`${SITE_BASE}${path}`, SITE_UR
 export const companyName = () => (COMPANY.demo ? PRODUCT_NAME : COMPANY.legal_company_name || PRODUCT_NAME);
 /** Day of the build (YYYY-MM-DD), used where a page has no date of its own. */
 export const BUILD_DATE = new Date().toISOString().slice(0, 10);
+
+/**
+ * The registered address as a schema.org PostalAddress, split from the one line the footer and the legal pages
+ * show ("street, 34490 District, Province, Country"). Every part is a piece of that visible line.
+ */
+export function postalAddress(line: string) {
+  const parts = line.split(', ');
+  const country = parts.pop();
+  const region = parts.pop();
+  const place = parts.pop()?.match(/^(\d{5})\s+(.+)$/);
+  if (!country || !region || !place || !parts.length) return { '@type': 'PostalAddress', streetAddress: line };
+  return { '@type': 'PostalAddress', streetAddress: parts.join(', '), postalCode: place[1], addressLocality: place[2], addressRegion: region, addressCountry: country };
+}
 
 export interface SocialImage {
   url: string;
@@ -74,13 +89,16 @@ export async function structuredData(route: Route, title: string, description: s
     name: companyName(),
     url: home ? absolute(home) : siteAddress(),
     logo: { url: siteAddress('icons/icon-512.png'), width: 512, height: 512 },
+    legalName: COMPANY.demo ? undefined : COMPANY.legal_company_name || undefined,
     brand: { '@type': 'Brand', name: PRODUCT_NAME },
-    address: COMPANY.registered_address && !COMPANY.demo ? COMPANY.registered_address : undefined,
+    address: COMPANY.registered_address && !COMPANY.demo ? postalAddress(COMPANY.registered_address) : undefined,
+    taxID: COMPANY.tax_number && !COMPANY.demo ? COMPANY.tax_number : undefined,
     github: GITHUB_ORG_URL,
     sameAs: SOCIAL_LINKS.map((l: { url: string }) => l.url),
   });
 
-  const site = website({ id: siteId, url: siteAddress(), name: PRODUCT_NAME, inLanguage: LOCALE_CODES, publisher: orgId });
+  // One sentence per language says what the product is; the home page shows the same sentence.
+  const site = website({ id: siteId, url: siteAddress(), name: PRODUCT_NAME, description: t(locale, 'entity.description', { product: PRODUCT_NAME }), inLanguage: LOCALE_CODES, publisher: orgId });
 
   let pageType = 'WebPage';
   if (faq.length) pageType = 'FAQPage';
@@ -107,6 +125,68 @@ export async function structuredData(route: Route, title: string, description: s
   );
 
   const nodes: Record<string, unknown>[] = [org, site, webpage, breadcrumb];
+
+  // Home page: the public repositories of its "source code" section, with their licences.
+  if (route.key === 'page:home') {
+    const items: any[] = sections.find((s) => s.id === 'quellcode')?.items ?? [];
+    for (const repo of REPOSITORIES) {
+      const item = items.find((i) => i.link?.href && fill(i.link.href) === repo.url);
+      if (!item) throw new Error(`Home page (${locale}): the source code section has no card for ${repo.url}`);
+      nodes.push({
+        '@type': 'SoftwareSourceCode',
+        '@id': `${siteAddress()}#code-${repo.name}`,
+        name: plain(item.title),
+        description: plain(item.text),
+        codeRepository: repo.url,
+        url: repo.url,
+        license: repo.licenses.map((l) => LICENSE_URLS[l as keyof typeof LICENSE_URLS]),
+        publisher: { '@id': orgId },
+      });
+    }
+  }
+
+  // Plans with a price shown on this page: one product, one offer per priced plan, in US dollars per month.
+  for (const s of sections.filter((x) => x.layout === 'pricing')) {
+    const priced = (s.items ?? []).filter((i: any) => typeof i.price === 'number');
+    if (!priced.length) continue;
+    const at = `${url}#${s.id}`;
+    nodes.push(
+      product({
+        id: `${url}#plans`,
+        name: PRODUCT_NAME,
+        description: s.intro ? plain(s.intro) : undefined,
+        url: at,
+        brand: { '@type': 'Brand', name: PRODUCT_NAME },
+        offers: priced.map((i: any) =>
+          offer({
+            name: plain(i.title),
+            price: i.price,
+            priceCurrency: 'USD',
+            url: at,
+            // The environments are not installed: no stock or availability claim.
+            availability: null,
+            priceSpecification: { '@type': 'UnitPriceSpecification', price: String(i.price), priceCurrency: 'USD', unitCode: 'MON', unitText: i.value ? plain(i.value) : undefined },
+          }),
+        ),
+      }),
+    );
+  }
+
+  // Knowledge base guides: one HowTo per heading that is followed by numbered steps.
+  if (knowledgeBase(model).some((r: Route) => r.key === route.key && r.locale === locale)) {
+    for (const s of howToSections(tr.body)) {
+      nodes.push(
+        howTo({
+          id: `${url}#howto-${s.id}`,
+          name: plain(s.heading),
+          url: `${url}#${s.id}`,
+          inLanguage: locale,
+          steps: s.steps.map((step) => ({ name: firstSentence(plain(step)), text: plain(step) })),
+        }),
+      );
+    }
+  }
+
   const name = plain(tr.title);
   const summary = plain(tr.summary);
   const pictured = ownImage ? { image: image.url } : {};

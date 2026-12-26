@@ -172,7 +172,8 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
     const graph: any[] = blocks[0]['@graph'];
     const byType = (type: string) => graph.filter((n) => n['@type'] === type);
     for (const [type, props] of Object.entries(required)) for (const n of byType(type)) for (const prop of props) expect(n[prop], `${p.url} ${type}.${prop}`).toBeTruthy();
-    expect(JSON.stringify(blocks)).not.toMatch(/AggregateRating|"Review"|"Rating"|"offers"/);
+    // Offers appear only where a price is shown (tests/answer-engine.spec.ts); never ratings or reviews.
+    expect(JSON.stringify(blocks)).not.toMatch(/AggregateRating|"Review"|"Rating"/);
     expect(byType('Organization')).toHaveLength(1);
     expect(byType('WebSite')).toHaveLength(1);
     const webpage = graph.find((n) => pageTypes.includes(n['@type']));

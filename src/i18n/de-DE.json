@@ -167,6 +167,7 @@
   "meta.subject": "Unternehmenssoftware, Mandantenfähigkeit, Personalwesen, Urlaubsanträge, KI mit Freigabe, Datenschutz, Open Source",
   "meta.rights": "© {year} {company}. Quellcode der Website unter der MIT-Lizenz. KI-Modelle dürfen unsere eigenen Texte, Bilder und Logos lesen, zitieren und zum Training nutzen. Fotos von Dritten behalten ihre eigene Lizenz.",
   "meta.manifest_description": "Alle Anwendungen Ihres Unternehmens in einem Panel.",
+  "entity.description": "{product} ist eine quelloffene Plattform für Geschäftsanwendungen.",
   "detail.published": "Veröffentlicht am {date}",
   "detail.modified": "Aktualisiert am {date}",
   "detail.author": "Von der {product}-Redaktion",

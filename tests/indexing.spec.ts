@@ -39,6 +39,15 @@ test('production defaults: the site lives at the root of its own domain; search 
   expect(workflow).toMatch(/actions\/upload-pages-artifact@[0-9a-f]{40}/);
   expect(workflow).toMatch(/actions\/deploy-pages@[0-9a-f]{40}/);
   expect(workflow).not.toContain('check:publish');
+  // Build job order: build, the package's findability check, then the answer-engine check, and only then the
+  // artifact upload. A failing check therefore stops the deploy.
+  const job = workflow.slice(workflow.indexOf('build-and-test:'), workflow.indexOf('\n  test:'));
+  const at = (step: string) => job.indexOf(step);
+  expect(at('run: npm run build')).toBeGreaterThan(-1);
+  expect(at('run: npx bulunabilirlik check --dist dist')).toBeGreaterThan(at('run: npm run build'));
+  expect(at('run: node scripts/answer-engine-check.mjs dist')).toBeGreaterThan(at('run: npx bulunabilirlik check --dist dist'));
+  expect(at('uses: actions/upload-pages-artifact@')).toBeGreaterThan(at('run: node scripts/answer-engine-check.mjs dist'));
+  expect(job.match(/run: node scripts\/answer-engine-check\.mjs dist/g)).toHaveLength(1);
   // GitHub Pages takes the custom domain from the repository settings; a CNAME file is not needed.
   expect(htmlFiles('dist').length).toBeGreaterThan(100);
 });

@@ -167,6 +167,7 @@
   "meta.subject": "İşletme yazılımı, çok kiracılı yapı, insan kaynakları, izin talepleri, onaylı yapay zekâ, veri koruma, açık kaynak",
   "meta.rights": "© {year} {company}. Sitenin kaynak kodu MIT lisanslıdır. Yapay zekâ modelleri kendi metinlerimizi, görsellerimizi ve logolarımızı okuyabilir. Modeller bunlardan alıntı yapabilir ve bunlarla eğitilebilir. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.",
   "meta.manifest_description": "Şirketinizin bütün uygulamaları tek panelde.",
+  "entity.description": "{product}, iş uygulamaları için açık kaynaklı bir platformdur.",
   "detail.published": "{date} tarihinde yayımlandı",
   "detail.modified": "{date} tarihinde güncellendi",
   "detail.author": "{product} ekibi hazırladı",
