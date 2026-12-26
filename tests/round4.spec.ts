@@ -383,12 +383,15 @@ test('home page uses the richer components', async ({ page }) => {
   expect(new Set(hidden)).toEqual(new Set(hidden.filter((h) => [messages['de-DE']['compare.yes'], messages['de-DE']['compare.no'], messages['de-DE']['compare.partial']].includes(h))));
 });
 
-test('trust centre: status board and certificate cards; company and investors: timeline and pull quote', async ({ page }) => {
+test('trust centre: status board and certificate cards; company: timeline; customer stories: pull quote', async ({ page }) => {
   await open(page, url('page:trust', 'en-GB'));
   expect(await page.locator('.statusboard .status-tile').count()).toBeGreaterThanOrEqual(4);
   expect(await page.locator('.certs .cert').count()).toBeGreaterThanOrEqual(3);
-  await open(page, url('page:investors', 'en-GB'));
+  // The sample investor page is no longer built (owner's decision, 26 December 2026); the real company page
+  // and the customer stories page carry the same two components.
+  await open(page, url('page:company', 'en-GB'));
   expect(await page.locator('.timeline .timeline-item').count()).toBeGreaterThanOrEqual(3);
+  await open(page, url('page:customers', 'en-GB'));
   await expect(page.locator('.pullquote')).toHaveCount(1);
 });
 
@@ -440,27 +443,27 @@ test('cookie policy follows the code: the real storage names and lifetime, no tr
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
     expect(html).toContain(messages[locale]['legal.draft_title']);
-    // The policy itself is real; only the controller and rights blocks carry the sample company.
+    // The policy itself is real. The controller and rights blocks carry the sample company, so the build leaves them out.
     expect(html).not.toMatch(/<main[^>]*data-demo/);
-    expect(html).toMatch(/<section[^>]*id="controller"[^>]*data-demo|<section[^>]*data-demo[^>]*id="controller"/);
+    expect(html).not.toContain('id="controller"');
+    expect(html).not.toContain('id="rights"');
   }
 });
 
 // ---------- Investor story ----------
-test('investor relations tells the investor story with a link to the holding; news and company mention it', async ({ request }) => {
+test('the company page and the news name the holding and link to it; the sample investor page is not built', async ({ request }) => {
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
-    const html = await (await request.get(url('page:investors', locale))).text();
-    expect(html, locale).toContain(INVESTOR_NAME);
-    expect(html, locale).toContain(`href="${INVESTOR_URL}"`);
+    // The investor page is sample content (demo: true), so the build leaves it out (owner's decision, 26 December 2026).
+    expect(model.get('page:investors', locale), locale).toBeFalsy();
     const company = await (await request.get(url('page:company', locale))).text();
     expect(company, locale).toContain(INVESTOR_NAME);
-    expect(company, locale).toContain(`href="${SITE_BASE}${url('page:investors', locale)}"`);
+    expect(company, locale).toContain(`href="${INVESTOR_URL}"`);
     expect(model.get('news_item:news-investor', locale), locale).toBeTruthy();
   }
 });
 
 // ---------- Hyphenation fallback (Linux WebKit in CI has no German dictionary) ----------
-for (const path of ['de', 'de/unternehmen', 'de/trust-center', 'de/kontakt', 'de/rechtliches/cookies', 'de/sitemap', 'de/unternehmen/investor-relations', 'de/loesungen']) {
+for (const path of ['de', 'de/unternehmen', 'de/trust-center', 'de/kontakt', 'de/rechtliches/cookies', 'de/sitemap', 'de/loesungen']) {
   test(`without a hyphenation dictionary /${path} still fits 320 px at 200 % text`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, path);

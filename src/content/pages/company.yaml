@@ -551,7 +551,7 @@ translations:
         intro: |
           [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Holding, başka şirketlere ortak olan şirkettir. İki ürünün kaynak kodu kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
 
-          {{INVESTOR_NAME}} hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır. Ürünün bugünkü durumu da o sayfadadır.
+          {{INVESTOR_NAME}} ve ürünün bugünkü durumu hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors

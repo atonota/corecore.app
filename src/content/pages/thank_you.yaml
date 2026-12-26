@@ -1,29 +1,28 @@
 id: thank_you
 type: page
 owner: product-owner
-demo: true
 translations:
   de-DE:
     status: published
     title: Danke für Ihr Interesse
-    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Bis es angeschlossen ist, schreiben Sie uns bitte per E-Mail."
+    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert."
     body: |
       Die Formulare dieser Website sind noch nicht angeschlossen. Ihre Eingaben haben Ihr Gerät nicht verlassen, und bei uns ist keine Nachricht angekommen.
 
-      Wenn Sie uns schon heute erreichen möchten, schreiben Sie bitte an info@example.com. Sobald die Formulare angeschlossen sind, landet Ihre Anfrage direkt bei unserem Team.
+      Sobald die Formulare angeschlossen sind, landet Ihre Anfrage direkt bei unserem Team.
   en-GB:
     status: published
     title: Thank you for your interest
-    summary: "This form is still a preview: it sent nothing and stored nothing. Until it is connected, please write to us by email instead."
+    summary: "This form is still a preview: it sent nothing and stored nothing."
     body: |
       The forms on this website are not connected yet. What you entered never left your device, and no message has reached us.
 
-      If you would like to reach us today, please write to info@example.com. Once the forms are connected, your request will go straight to our team.
+      Once the forms are connected, your request will go straight to our team.
   tr-TR:
     status: published
     title: İlginiz için teşekkür ederiz
-    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize şimdilik lütfen e-postayla yazın.
+    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi.
     body: |
       Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
 
-      Bize bugün ulaşmak isterseniz lütfen info@example.com adresine yazın. Formlar bağlandığında talebiniz doğrudan ekibimize gidecek.
+      Formlar bağlandığında talebiniz doğrudan ekibimize gidecek.

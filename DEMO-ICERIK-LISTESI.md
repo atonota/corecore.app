@@ -20,7 +20,6 @@ Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizl
 - **Impressum** kaydının tamamı örnektir. Dosya: `src/content/pages/impressum.yaml`
 - **Investor Relations: {{INVESTOR_NAME}} und der Stand von {{PRODUCT_NAME}}** kaydının tamamı örnektir. Dosya: `src/content/pages/investors.yaml`
 - **Lieferanten: Verlässlichkeit auf beiden Seiten** kaydının tamamı örnektir. Dosya: `src/content/pages/suppliers.yaml`
-- **Danke für Ihr Interesse** kaydının tamamı örnektir. Dosya: `src/content/pages/thank_you.yaml`
 - **Senior Python-Backend-Entwickler (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/backend.yaml`
 - **Mid-Level Customer Success Manager (Türkei) (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/customer-success.yaml`
 - **Mid-Level Product Designer (m/w/d)** kaydının tamamı örnektir. Dosya: `src/content/jobs/design.yaml`
@@ -159,4 +158,4 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
 - **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 129 madde.
+Toplam: 128 madde.
