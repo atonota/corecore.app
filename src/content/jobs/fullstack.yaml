@@ -79,7 +79,7 @@ translations:
   ru-RU:
     status: "draft"
     slug: "mid-level-full-stack-razrabotchik"
-    title: "Mid-level Full-stack-разработчик (Python, TypeScript)"
+    title: "Middle Full-stack-разработчик (Python, TypeScript)"
     summary: "Вы создаёте функции от модели данных до кнопки: Python на сервере, TypeScript в панели и тесты с обеих сторон соединения."
     location: "Стамбул или удалённо"
     team: "Разработка"

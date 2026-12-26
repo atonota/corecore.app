@@ -12,6 +12,8 @@ const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readF
 const published = new Set(PAGES.map((p) => `${SITE_BASE}${p.url}`));
 
 test('every internal link resolves to a published page; anchors exist; no trailing slashes', async ({ request }) => {
+  // One pass over every page in four languages: the limit grows with the page count.
+  test.setTimeout(Math.max(120_000, PAGES.length * 1_000));
   const checked = new Map<string, number>();
   const targets = new Map<string, string>();
   for (const p of PAGES) {
@@ -94,6 +96,8 @@ test('detail pages link back to their listing; relations show on both sides', as
 });
 
 test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in US dollars', async ({ page }) => {
+  // One pass over every page in four languages: the limit grows with the page count.
+  test.setTimeout(Math.max(120_000, PAGES.length * 1_000));
   // The real plan prices are US dollars (the product stores no other currency). A euro amount is
   // invented and must sit in a demo-marked block. A bare "$" that does not say which dollar never appears.
   for (const p of PAGES) {
