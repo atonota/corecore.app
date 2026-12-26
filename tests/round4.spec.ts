@@ -138,7 +138,7 @@ test.describe('consent banner', () => {
     expect(following).toBe(true);
     const html = await (await request.get('de')).text();
     expect(html.indexOf('data-consent ')).toBeGreaterThan(html.indexOf('</main>'));
-    expect(html).toMatch(/<a class="skip-link" href="#consent-title" data-consent-skip hidden>/);
+    expect(html).toMatch(/<a class="consent-skip" href="#consent-title" data-consent-skip hidden>/);
   });
 
   test('loads nothing: no request to another host after accepting', async ({ page }) => {

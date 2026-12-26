@@ -284,7 +284,9 @@ ol[role='list'] {
 }
 
 /* ---------- Skip link ---------- */
-.skip-link {
+/* The consent skip link has its own class, so `.skip-link` stays the one main skip link. */
+.skip-link,
+.consent-skip {
   position: absolute;
   inset-block-start: var(--sp-2);
   inset-inline-start: var(--sp-2);
@@ -302,7 +304,8 @@ ol[role='list'] {
   transition: transform var(--dur-fast) var(--ease);
 }
 
-.skip-link:focus {
+.skip-link:focus,
+.consent-skip:focus {
   transform: translateY(0);
   color: var(--c-bg);
 }
