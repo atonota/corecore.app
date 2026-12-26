@@ -1,823 +1,703 @@
-# Photo catalogue: one entry per file in src/assets/images (the id is the key).
-# The content records point to these ids with `image:`. How to replace a photo: ICERIK.md (Turkish).
-# - file: path below src/assets/images
-# - focus: object-position that keeps the subject in frame when the photo is cropped
-# - alt: short description per locale (cards and portraits next to a name are decorative and show no alt)
-# - credit: provider (unsplash, pexels, pixabay, openverse, own), photo page slug, author, author handle, download date
-# - portrait: a person shown next to a name, quote or role (stock portraits must be replaced before publishing)
-# - demo: true until the owner approves the photo (then false); `npm run demo:report` lists every photo still to check
-# GORSEL-KAYNAKLARI.md is generated from this file: run `npm run images:credits` after every change.
+# Since 26 December 2026 every image is a real screenshot of the product panel (its own repository, sample
+# data). Stock photos and stock portraits are not used (owner's order). The ids are the old photo ids.
 
 home-hero:
-  file: heroes/home-hero.jpg
-  focus: 50% 45%
+  file: screens/home-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Kollegen besprechen am Laptop eine Idee."
-    en-GB: "Two colleagues talk through an idea at a laptop."
-    tr-TR: "İki iş arkadaşı dizüstü bilgisayar başında bir fikri konuşuyor."
+    de-DE: Vorschlag in AI Studio wartet auf Freigabe. Beispieldaten.
+    en-GB: AI Studio proposal awaiting approval. Sample data.
+    tr-TR: Asistan bir değişiklik öneriyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-colleagues-collaborating-on-a-project-at-a-laptop-tRvuRPE8cr4
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /panel/ai (mode Take action, delivery date change)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 products-hero:
-  file: heroes/products-hero.jpg
-  focus: 32% 50%
+  file: screens/products-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau arbeitet in einem hellen Büro am Laptop."
-    en-GB: "A woman works on a laptop in a bright office."
-    tr-TR: "Bir kadın aydınlık bir ofiste dizüstü bilgisayarla çalışıyor."
+    de-DE: Startseite „Ausstehend“ des Panels. Beispieldaten.
+    en-GB: Panel home page 'Pending'. Sample data.
+    tr-TR: Panelin ana sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-working-on-laptop-in-modern-office-environment--sAOq0b7PFE
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 services-hero:
-  file: heroes/services-hero.jpg
-  focus: 50% 40%
+  file: screens/services-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Männer ordnen Notizzettel an einem Whiteboard."
-    en-GB: "Two men sort sticky notes on a whiteboard."
-    tr-TR: "İki adam beyaz tahtadaki yapışkan notları düzenliyor."
+    de-DE: Formular für allgemeine Einstellungen. Beispieldaten.
+    en-GB: "General settings form: language and region, time zone, date, time and number formats, and session. Sample data."
+    tr-TR: Genel ayarlar formu görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: man-in-gray-shirt-facing-sticky-notes-UIpFY1Umamw
-    author: "Sebastien Bonneval"
-    handle: sebastien_bonneval
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /settings
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 solutions-hero:
-  file: heroes/solutions-hero.jpg
-  focus: 55% 45%
+  file: screens/solutions-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Mann und eine Frau arbeiten im Büro gemeinsam an einem Laptop."
-    en-GB: "A man and a woman work together at a laptop in an office."
-    tr-TR: "Bir adam ve bir kadın ofiste aynı dizüstü bilgisayarda çalışıyor."
+    de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Beispieldaten.
+    en-GB: Leave requests list with status filters and one pending request in a table. Sample data.
+    tr-TR: İzin talepleri listesi görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-colleagues-collaborating-on-a-project-at-a-desk-UUcgVSq2m3g
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 customers-hero:
-  file: heroes/customers-hero.jpg
-  focus: 50% 40%
+  file: screens/customers-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Kolleginnen klatschen sich am Schreibtisch ab."
-    en-GB: "Two colleagues give each other a high five at their desk."
-    tr-TR: "İki iş arkadaşı masa başında beşlik çakıyor."
+    de-DE: Wiederverkäuferansicht der Kundenseite. Beispieldaten.
+    en-GB: Reseller view of the Customers page. Sample data.
+    tr-TR: Bayi hesabıyla müşteriler sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-women-celebrate-success-with-a-high-five-8N0oIGSSNcU
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /customers (scenario rol-reseller-admin)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 resources-hero:
-  file: heroes/resources-hero.jpg
-  focus: 55% 50%
+  file: screens/resources-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein aufgeschlagenes Buch und ein Cappuccino auf einem Holztisch."
-    en-GB: "An open book and a cappuccino on a wooden table."
-    tr-TR: "Ahşap masada açık bir kitap ve bir fincan kahve."
+    de-DE: Startansicht von AI Studio. Türkische Oberfläche. Beispieldaten.
+    en-GB: AI Studio start screen. Turkish interface. Sample data.
+    tr-TR: AI Studio açılış ekranı görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: cafe-latte-on-table-tVugl_rtvHA
-    author: "Fernando Hernandez"
-    handle: _ferh97
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /panel/ai
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 company-hero:
-  file: heroes/company-hero.jpg
-  focus: 50% 40%
+  file: screens/company-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Team versammelt sich lachend um einen Laptop."
-    en-GB: "A team gathers round a laptop, laughing."
-    tr-TR: "Bir ekip gülerek bir dizüstü bilgisayarın başında toplanmış."
+    de-DE: Verwaltungsseite. Beispieldaten.
+    en-GB: "Administration page: user list with active and disabled users, an Invite button and the roles section. Sample data."
+    tr-TR: Yönetim sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-team-collaborating-around-a-laptop-in-office-yd_RKGH_RH4
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 trust-hero:
-  file: heroes/trust-hero.jpg
-  focus: 50% 50%
+  file: screens/trust-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein langer, heller Gang zwischen Serverschränken in einem Rechenzentrum."
-    en-GB: "A long, bright aisle between server racks in a data centre."
-    tr-TR: "Veri merkezinde sunucu dolapları arasında uzun ve aydınlık bir koridor."
+    de-DE: Vorschlag mit hohem Risiko. Beispieldaten.
+    en-GB: High-risk proposal. Sample data.
+    tr-TR: Asistan bir siparişi iptal etmeyi öneriyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: a-long-hallway-with-glass-doors-leading-to-another-room-s0XabTAKvak
-    author: "Paul Hanaoka"
-    handle: plhnk
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /panel/ai (mode Take action, order cancellation)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 support-hero:
-  file: heroes/support-hero.jpg
-  focus: 45% 40%
+  file: screens/support-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Mitarbeiterinnen mit Headset in einem hellen Büro."
-    en-GB: "Two support staff wearing headsets in a bright office."
-    tr-TR: "Aydınlık bir ofiste kulaklık takan iki destek çalışanı."
+    de-DE: Befehlsfeld im Suchmodus mit gefundenen Datensätzen zur Suche „örnek veri“ (Beispieldaten). Beispieldaten.
+    en-GB: Command field in search mode with matching records for the query 'örnek veri' (sample data). Sample data.
+    tr-TR: Arama kutusuna “örnek veri” yazılmış. Örnek veri.
   credit:
-    provider: unsplash
-    photo: women-wearing-headsets-in-workspace-mHusyBu4bxM
-    author: "Charanjeet Dhiman"
-    handle: charanjeet_dhiman
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (command field in Search mode)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 contact-hero:
-  file: heroes/contact-hero.jpg
-  focus: 50% 45%
+  file: screens/contact-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Frauen im Gespräch an einem Tisch vor einem großen Fenster."
-    en-GB: "Two women in conversation at a table by a large window."
-    tr-TR: "İki kadın büyük bir pencerenin önündeki masada sohbet ediyor."
+    de-DE: Anmeldebildschirm mit der Hauptschaltfläche zur Anmeldung und Schaltflächen für weitere Anmeldeplattformen. Beispieldaten.
+    en-GB: Sign-in screen with the main sign-in button and buttons for other sign-in platforms. Sample data.
+    tr-TR: Oturum açma ekranı görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-women-sitting-beside-table-and-talking-LQ1t-8Ms5PY
-    author: "Christina @ wocintechchat.com M"
-    handle: wocintechchat
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (scenario oturum-kapali)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 news-hero:
-  file: heroes/news-hero.jpg
-  focus: 50% 40%
+  file: screens/news-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein aufmerksames Publikum bei einem Vortrag."
-    en-GB: "An attentive audience at a talk."
-    tr-TR: "Bir konuşmayı dikkatle dinleyen kalabalık."
+    de-DE: Startseite mit einem Zähler für ungelesene Benachrichtigungen in der oberen Leiste. Beispieldaten.
+    en-GB: Home page with an unread notifications counter showing 3 in the top bar. Sample data.
+    tr-TR: Üst çubukta okunmamış bildirim sayacı var. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-group-at-professional-seminar-zt6OxRORM2g
-    author: "wes lewis"
-    handle: westhmus
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (scenario uc-okunmamis-bildirim)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 careers-hero:
-  file: heroes/careers-hero.jpg
-  focus: 50% 40%
+  file: screens/careers-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Team feiert am Schreibtisch lachend einen Erfolg."
-    en-GB: "A team celebrates a success at a desk."
-    tr-TR: "Bir ekip masa başında bir başarıyı kutluyor."
+    de-DE: Datensatzformular eines Beispieldatensatzes. Beispieldaten.
+    en-GB: "Record form for a sample record: title, description and linked record fields, draft status and a Save button. Sample data."
+    tr-TR: Bir kaydın formu açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-team-celebrating-success-at-office-desk-jPLvaZ06uy0
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /ornek/örnek-kayıt/ORNEK-0003
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 partners-hero:
-  file: heroes/partners-hero.jpg
-  focus: 45% 40%
+  file: screens/partners-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Geschäftsleute besprechen sich an einem Laptop."
-    en-GB: "Two business people confer over a laptop."
-    tr-TR: "İki iş insanı bir dizüstü bilgisayar başında görüşüyor."
+    de-DE: Kundenseite für die Rolle Reseller Assistant. Beispieldaten.
+    en-GB: Customers page for the Reseller Assistant role. Sample data.
+    tr-TR: Bayi asistanı rolüyle müşteriler sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-businessmen-collaborating-on-a-laptop-n0WOanjDMeA
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /customers (scenario rol-reseller-assistant)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 suppliers-hero:
-  file: heroes/suppliers-hero.jpg
-  focus: 50% 50%
+  file: screens/suppliers-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Person geht durch einen langen Lagergang mit Kartons in hohen Regalen."
-    en-GB: "A person walks down a long warehouse aisle lined with boxes."
-    tr-TR: "Bir kişi, yüksek raflarında koliler duran uzun bir depo koridorunda yürüyor."
+    de-DE: Seite Datenübertragung. Beispieldaten.
+    en-GB: "Data transfer page: import records from a file, export a list, and request a copy of your personal data. Sample data."
+    tr-TR: Veri aktarımı sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-walking-at-the-hallway-vzdFzNNgt1k
-    author: "Sikai Gu"
-    handle: gentle_kay
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /data-transfer
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 responsibility-hero:
-  file: heroes/responsibility-hero.jpg
-  focus: 50% 50%
+  file: screens/responsibility-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Regenbogen über einer Siedlung mit Solaranlagen auf den Dächern."
-    en-GB: "A rainbow over a neighbourhood with solar panels on the roofs."
-    tr-TR: "Çatılarında güneş panelleri olan bir mahallenin üzerinde gökkuşağı."
+    de-DE: "Einstellungen zum Markenauftritt: Logo hochladen sowie Haupt- und Akzentfarbe. Beispieldaten."
+    en-GB: "Branding settings: logo upload and primary and accent colours. Sample data."
+    tr-TR: Marka ayarları görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: rainbow-over-a-suburban-neighborhood-with-solar-panels-VNIjztzKF_U
-    author: "Lara John"
-    handle: lara_j
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /settings/branding
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 governance-hero:
-  file: heroes/governance-hero.jpg
-  focus: 50% 40%
+  file: screens/governance-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Fünf Menschen beraten an einem Besprechungstisch."
-    en-GB: "Five people in discussion round a meeting table."
-    tr-TR: "Beş kişi bir toplantı masasında görüşüyor."
+    de-DE: Verwaltungsseite, gescrollt zu Benutzerberechtigungen, Zugriffsregeln und Änderungsprotokoll. Beispieldaten.
+    en-GB: Administration page scrolled to user permissions, access rules and the change log. Sample data.
+    tr-TR: Yönetim sayfasında kullanıcı izinleri görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-business-team-collaborating-in-a-modern-office-_4tpElFQemQ
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration (scrolled)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 investors-hero:
-  file: heroes/investors-hero.jpg
-  focus: 50% 50%
+  file: screens/investors-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Besprechungsraum mit Holztisch und Blick über die Stadt."
-    en-GB: "A meeting room with a wooden table and a view over the city."
-    tr-TR: "Ahşap masalı ve şehre bakan bir toplantı odası."
+    de-DE: "Startseite ohne offene Freigaben: Statt der Freigabekarte erscheint ein Hinweis auf den leeren Zustand. Beispieldaten."
+    en-GB: "Home page with nothing awaiting approval: an empty-state message replaces the approval card. Sample data."
+    tr-TR: Ana sayfada onay bekleyen iş yok. Örnek veri.
   credit:
-    provider: unsplash
-    photo: beige-wooden-conference-table-_-KLkj7on_c
-    author: "Dane Deaner"
-    handle: danedeaner
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (scenario ana-sayfa-bos)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 speak-up-hero:
-  file: heroes/speak-up-hero.jpg
-  focus: 40% 40%
+  file: screens/speak-up-hero.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Kolleginnen im vertrauten Gespräch im Büro."
-    en-GB: "Two colleagues talking in confidence in the office."
-    tr-TR: "İki iş arkadaşı ofiste içtenlikle konuşuyor."
+    de-DE: Dialog „Berechtigung hinzufügen“ mit Feldern für Benutzer, Datensatztyp und Wert sowie drei Optionen. Beispieldaten.
+    en-GB: "'Add permission' dialog with user, record type and value fields and three options. Sample data."
+    tr-TR: İzin ekleme penceresi açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: women-laughing-in-office-workspace-JUZlC3G4Y6c
-    author: "Mushvig Niftaliyev"
-    handle: mushvig95
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration (Add permission)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 product-platform:
-  file: products/product-platform.jpg
-  focus: 50% 45%
+  file: screens/product-platform.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau und ein Mann besprechen an ihren Schreibtischen eine Auswertung."
-    en-GB: "A woman and a man discuss a report at their desks."
-    tr-TR: "Bir kadın ve bir adam masalarında bir raporu konuşuyor."
+    de-DE: Allgemeine Datensatzliste für einen Beispieltyp mit gespeicherter Ansicht. Beispieldaten.
+    en-GB: Generic record list for a sample record type, with saved view, search, sorting and linked record IDs. Sample data.
+    tr-TR: Örnek kayıtların listesi görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-colleagues-discussing-work-at-their-desks-so2ol7Wv0D0
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /ornek/örnek-kayıt
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 product-hrms:
-  file: products/product-hrms.jpg
-  focus: 40% 40%
+  file: screens/product-hrms.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Zwei Frauen im Personalgespräch an einem runden Tisch."
-    en-GB: "Two women in an HR conversation at a round table."
-    tr-TR: "İki kadın yuvarlak bir masada insan kaynakları görüşmesi yapıyor."
+    de-DE: Liste der Urlaubsanträge mit geöffneter Prüfung eines Antrags. Beispieldaten.
+    en-GB: "Leave requests list with the review section open for one request: dates, leave type and an approval checkbox. Sample data."
+    tr-TR: Bir izin talebinin inceleme bölümü açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: two-women-sitting-on-chair-eF7HN40WbAQ
-    author: "Christina @ wocintechchat.com M"
-    handle: wocintechchat
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr (Review button)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 product-crm:
-  file: products/product-crm.jpg
-  focus: 55% 40%
+  file: screens/product-crm.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Mann telefoniert lächelnd an seinem Laptop."
-    en-GB: "A man smiles as he takes a call at his laptop."
-    tr-TR: "Bir adam dizüstü bilgisayarının başında gülümseyerek telefonla konuşuyor."
+    de-DE: Liste der Kommunikationsdatensätze mit Typfilter und zwei Beispieleinträgen, einer E-Mail und einem Anruf. Beispieldaten.
+    en-GB: Communication records list with a type filter and two sample entries, one email and one phone call. Sample data.
+    tr-TR: İletişim kayıtları listesi görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: man-using-smartphone-on-chair-8YG31Xn4dSw
-    author: "bruce mars"
-    handle: brucemars
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /crm/Communication
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 product-webshop:
-  file: products/product-webshop.jpg
-  focus: 55% 40%
+  file: screens/product-webshop.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau prüft zwischen Versandkartons eine Bestellung auf dem Smartphone."
-    en-GB: "A woman checks an order on her phone, surrounded by parcels."
-    tr-TR: "Bir kadın kolilerin arasında telefonundan bir siparişi kontrol ediyor."
+    de-DE: Antwort von AI Studio auf eine Anfrage nach der Wochenübersicht. Beispieldaten.
+    en-GB: "AI Studio answer to a weekly sales summary request: tool steps, key figures and a daily revenue bar chart. Sample data."
+    tr-TR: Asistan haftalık satış özetini gösteriyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-checking-package-with-phone-near-laptop-and-boxes-k63Or81F8-M
-    author: "Rifki Kurniawan"
-    handle: kurniawann
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: "panel screen /panel/ai (prompt: weekly sales summary)"
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 service-rollout:
-  file: services/service-rollout.jpg
-  focus: 60% 40%
+  file: screens/service-rollout.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau ordnet Notizzettel an einer Glaswand."
-    en-GB: "A woman arranges sticky notes on a glass wall."
-    tr-TR: "Bir kadın cam duvardaki yapışkan notları düzenliyor."
+    de-DE: Personaleinstellungen mit zwei Optionen für Urlaubsbenachrichtigungen. Beispieldaten.
+    en-GB: HR settings with two leave notification options. Sample data.
+    tr-TR: İnsan kaynakları ayarları görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-analyzes-sticky-notes-on-glass-jfYazFxTqTQ
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /settings/hr
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 service-training:
-  file: services/service-training.jpg
-  focus: 45% 45%
+  file: screens/service-training.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Teilnehmende einer Schulung sitzen mit Laptops an einem Tisch."
-    en-GB: "Participants in a training session sit with laptops at a table."
-    tr-TR: "Bir eğitimin katılımcıları dizüstü bilgisayarlarıyla masada oturuyor."
+    de-DE: Seitenleiste des Assistenten neben der Startseite mit einem sechsstufigen Beispielablauf. Beispieldaten.
+    en-GB: Assistant side panel next to the home page. Sample data.
+    tr-TR: Asistan paneli sağda açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: a-group-of-men-sitting-at-a-table-with-laptops-O5XSoGuKrXw
-    author: "Jeremy"
-    handle: jcqm
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (assistant button in the top bar)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 service-integration:
-  file: services/service-integration.jpg
-  focus: 45% 40%
+  file: screens/service-integration.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Team bespricht sich vor einem Bildschirm."
-    en-GB: "A team talks things over in front of a screen."
-    tr-TR: "Bir ekip bir ekranın önünde konuşuyor."
+    de-DE: Seite der KI-Anbieter mit geöffnetem Formular für eine neue Verbindung beim Schritt Kategorie. Beispieldaten.
+    en-GB: AI providers page with the new connection form open at the category step. Sample data.
+    tr-TR: Yeni bağlantı formu açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: team-collaborating-around-a-computer-in-an-office-UikYLDQj9_I
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration/ai-providers (Add API)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 service-care:
-  file: services/service-care.jpg
-  focus: 70% 40%
+  file: screens/service-care.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau mit Headset arbeitet lächelnd am Laptop."
-    en-GB: "A woman wearing a headset works at her laptop, smiling."
-    tr-TR: "Kulaklık takan bir kadın gülümseyerek dizüstü bilgisayarında çalışıyor."
+    de-DE: Seite der KI-Anbieter. Beispieldaten.
+    en-GB: AI providers page. Sample data.
+    tr-TR: Yapay zekâ sağlayıcıları sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-typing-on-laptop-in-workspace-mNcK6DZIrNo
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration/ai-providers
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 solution-ai:
-  file: solutions/solution-ai.jpg
-  focus: 50% 40%
+  file: screens/solution-ai.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau lächelt am Schreibtisch auf ihr Smartphone."
-    en-GB: "A woman at her desk smiles at her phone."
-    tr-TR: "Bir kadın masasında telefonuna bakıp gülümsüyor."
+    de-DE: Startansicht von AI Studio. Beispieldaten.
+    en-GB: AI Studio start screen. Sample data.
+    tr-TR: AI Studio açılış ekranı görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: young-woman-smiling-while-using-her-smartphone-at-desk-5RQnUp_-5OU
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /panel/ai
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 solution-leave:
-  file: solutions/solution-leave.jpg
-  focus: 65% 40%
+  file: screens/solution-leave.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau packt in einem Hotelzimmer ihren Koffer."
-    en-GB: "A woman packs her suitcase in a hotel room."
-    tr-TR: "Bir kadın otel odasında bavulunu topluyor."
+    de-DE: "Formular für einen neuen Urlaubsantrag: Person, Resturlaub, Urlaubsart, Beginn, Ende und Beschreibung. Beispieldaten."
+    en-GB: "New leave request form: person, remaining leave, leave type, start and end date and a description. Sample data."
+    tr-TR: Yeni izin talebi formu görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-packing-yellow-dress-in-suitcase-U7o7YMd7i6M
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr/new
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 solution-manufacturing:
-  file: solutions/solution-manufacturing.jpg
-  focus: 55% 45%
+  file: screens/solution-manufacturing.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Mitarbeiterin in Arbeitskleidung arbeitet lächelnd am Computer in einer Fabrikhalle."
-    en-GB: "A factory worker in overalls smiles as she works at a computer on the shop floor."
-    tr-TR: "İş kıyafetli bir çalışan fabrikada bilgisayar başında gülümsüyor."
+    de-DE: AI Studio schlägt eine Regel für Bestandswarnungen als bearbeitbares Formular vor (Name, Schwelle, Kanal). Beispieldaten.
+    en-GB: AI Studio proposes a stock alert rule as an editable form. Sample data.
+    tr-TR: Asistan stok uyarısı için bir kural öneriyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-works-at-computer-in-a-factory-z2Dp8G_yVWA
-    author: "EqualStock"
-    handle: equalstock
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: "panel screen /panel/ai (prompt: stock alert automation)"
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 solution-retail:
-  file: solutions/solution-retail.jpg
-  focus: 65% 40%
+  file: screens/solution-retail.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau prüft im Modegeschäft den Bestand auf einem Tablet."
-    en-GB: "A woman checks stock on a tablet in a clothing shop."
-    tr-TR: "Bir kadın giyim mağazasında tabletten stoku kontrol ediyor."
+    de-DE: "AI Studio nach der Freigabe: Hinweis, dass die Freigabe gesendet wurde, und eine Ergebniskarte. Beispieldaten."
+    en-GB: "AI Studio after approval: a note that the approval was sent and a result card. Sample data."
+    tr-TR: Onay verildi. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-reviews-inventory-in-a-clothing-store-Pvaaeer8kws
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /panel/ai (after Approve)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 story-nordlicht:
-  file: stories/story-nordlicht.jpg
-  focus: 60% 45%
+  file: screens/story-nordlicht.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Mitarbeiter in Warnweste arbeitet in einer Lagerhalle."
-    en-GB: "A worker in a high-visibility vest at work in a warehouse."
-    tr-TR: "Reflektörlü yelek giyen bir çalışan depoda çalışıyor."
+    de-DE: Formular für einen neuen Urlaubsantrag mit geöffneter Liste der Urlaubsarten. Beispieldaten.
+    en-GB: New leave request form with the leave type list open. Sample data.
+    tr-TR: İzin talebi formunda izin türü listesi açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: man-working-on-glass-panel-36sT8qsdm7U
-    author: "Desmond Charles Mushi"
-    handle: akili_karoli
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr/new (leave type list open)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 story-atlas:
-  file: stories/story-atlas.jpg
-  focus: 55% 50%
+  file: screens/story-atlas.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Hände messen ein Metallteil mit einem digitalen Messschieber."
-    en-GB: "Hands measure a metal part with a digital calliper."
-    tr-TR: "Eller dijital bir kumpasla metal bir parçayı ölçüyor."
+    de-DE: Wiederverkäuferansicht der Kundenseite. Türkische Oberfläche. Beispieldaten.
+    en-GB: Reseller view of the Customers page. Turkish interface. Sample data.
+    tr-TR: Bayi hesabıyla müşteriler sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: hands-using-a-digital-caliper-to-measure-metal-part-_luiFaaZU6k
-    author: "Hans Westbeek"
-    handle: hanswestbeek
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /customers (scenario rol-reseller-admin)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 story-brightwell:
-  file: stories/story-brightwell.jpg
-  focus: 40% 40%
+  file: screens/story-brightwell.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Team bespricht Zahlen an einem Bildschirm."
-    en-GB: "A team discusses figures on a screen."
-    tr-TR: "Bir ekip ekrandaki rakamları konuşuyor."
+    de-DE: Kontoseite. Beispieldaten.
+    en-GB: Account page. Sample data.
+    tr-TR: Hesap sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-team-collaborating-around-a-computer-screen-Y32qbykD69g
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /account
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 guide-ai-approval:
-  file: resources/guide-ai-approval.jpg
-  focus: 50% 35%
+  file: screens/guide-ai-approval.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau mit Brille denkt am Schreibtisch nach."
-    en-GB: "A woman in glasses thinks something over at her desk."
-    tr-TR: "Gözlüklü bir kadın masasında düşünüyor."
+    de-DE: "Seite für KI-Vorgänge: Der Verlauf der Vorschläge ist leer („Keine Datensätze gefunden“). Beispieldaten."
+    en-GB: "AI operations page: the proposal history is empty ('No records were found'). Sample data."
+    tr-TR: Yapay zekâ işlemleri sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-wearing-glasses-thinking-at-desk-VowOZkNUJ1k
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /ai-operations
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 guide-data:
-  file: resources/guide-data.jpg
-  focus: 50% 50%
+  file: screens/guide-data.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Rote Aktenordner stehen ordentlich in einem Regal."
-    en-GB: "Red lever-arch files stand neatly on a shelf."
-    tr-TR: "Kırmızı klasörler rafta düzgünce duruyor."
+    de-DE: Seite Datenübertragung. Türkische Oberfläche. Beispieldaten.
+    en-GB: Data transfer page. Turkish interface. Sample data.
+    tr-TR: Veri aktarımı sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: red-file-folders-are-neatly-arranged-on-a-shelf-SiJt15u6Yw4
-    author: "Zulfugar Karimov"
-    handle: zulfugarkarimov
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /data-transfer
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 guide-headless:
-  file: resources/guide-headless.jpg
-  focus: 50% 40%
+  file: screens/guide-headless.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau arbeitet am Laptop, daneben liegt ihr Smartphone."
-    en-GB: "A woman works on a laptop, her phone beside it."
-    tr-TR: "Bir kadın dizüstü bilgisayarda çalışıyor, telefonu yanında duruyor."
+    de-DE: Seite der Urlaubsanträge mit auf eine schmale Symbolleiste eingeklappter Seitenleiste. Beispieldaten.
+    en-GB: Leave requests page with the sidebar collapsed to a narrow icon rail. Sample data.
+    tr-TR: Yan menü daraltılmış. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-sitting-and-using-macbook-air-and-apple-magic-mouse-eHL0KfDgQRs
-    author: "Marek Levák"
-    handle: designmesk
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr (narrow sidebar)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 report-mittelstand:
-  file: resources/report-mittelstand.jpg
-  focus: 50% 55%
+  file: screens/report-mittelstand.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Werkstatt mit Hobelbänken und Werkzeugen im Sonnenlicht."
-    en-GB: "A workshop with workbenches and tools in the sunlight."
-    tr-TR: "Güneş ışığında tezgâhları ve aletleriyle bir atölye."
+    de-DE: Startseite „Ausstehend“ des Panels. Türkische Oberfläche. Beispieldaten.
+    en-GB: Panel home page 'Pending'. Turkish interface. Sample data.
+    tr-TR: Panelin ana sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: brown-wooden-table-with-white-printer-papers-v13x0qU4afA
-    author: "Adam Patterson"
-    handle: adampatterson
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 article-personnel-file:
-  file: resources/article-personnel-file.jpg
-  focus: 50% 50%
+  file: screens/article-personnel-file.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine geöffnete Schublade eines Karteischranks voller Karteikarten."
-    en-GB: "An open filing-cabinet drawer full of index cards."
-    tr-TR: "Kartlarla dolu, açık bir dosya dolabı çekmecesi."
+    de-DE: Kontoseite. Türkische Oberfläche. Beispieldaten.
+    en-GB: Account page. Turkish interface. Sample data.
+    tr-TR: Hesap sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: file-cabinet-Q9y3LRuuxmg
-    author: "Maksym Kaharlytskyi"
-    handle: qwitka
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /account
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 event-webinar:
-  file: resources/event-webinar.jpg
-  focus: 50% 40%
+  file: screens/event-webinar.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau mit Kopfhörern nimmt am Laptop an einem Online-Termin teil."
-    en-GB: "A woman in headphones joins an online session on her laptop."
-    tr-TR: "Kulaklık takan bir kadın dizüstü bilgisayarından çevrim içi bir oturuma katılıyor."
+    de-DE: Seite Website und Tarif. Beispieldaten.
+    en-GB: Site and plan page. Sample data.
+    tr-TR: Site ve plan sayfası görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-wearing-headphones-works-on-a-laptop-at-desk-RoGw9buwZBg
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /site-plan
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 news-istanbul:
-  file: resources/news-istanbul.jpg
-  focus: 50% 50%
+  file: screens/news-istanbul.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Fähre auf dem Bosporus vor der Altstadt von Istanbul."
-    en-GB: "A ferry on the Bosphorus in front of İstanbul's old town."
-    tr-TR: "İstanbul'un tarihî yarımadası önünde Boğaz'da bir vapur."
+    de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Türkische Oberfläche. Beispieldaten.
+    en-GB: Leave requests list with status filters and one pending request in a table. Turkish interface. Sample data.
+    tr-TR: İzin talepleri listesi görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: ferry-crossing-bosphorus-in-istanbul-WA1u0scVLZU
-    author: "Engin Yapici"
-    handle: yapici
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 news-partners:
-  file: resources/news-partners.jpg
-  focus: 50% 45%
+  file: screens/news-partners.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Gruppe sitzt in einer lockeren Besprechung zusammen."
-    en-GB: "A group sits together in an informal meeting."
-    tr-TR: "Bir grup rahat bir toplantıda bir arada oturuyor."
+    de-DE: Formular für eine neue Kundenanfrage mit Kundenname und Kontaktadresse. Beispieldaten.
+    en-GB: New customer request form with customer name and contact address. Sample data.
+    tr-TR: Yeni müşteri isteği formu açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: diverse-group-of-people-in-a-modern-office-meeting-YyJNda7nsPo
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /customers (New customer request)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 news-preview:
-  file: resources/news-preview.jpg
-  focus: 45% 40%
+  file: screens/news-preview.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau telefoniert lächelnd an ihrem Schreibtisch."
-    en-GB: "A woman smiles on a phone call at her desk."
-    tr-TR: "Bir kadın masasında gülümseyerek telefonla konuşuyor."
+    de-DE: Startseite des Panels im dunklen Design. Beispieldaten.
+    en-GB: Panel home page in the dark theme. Sample data.
+    tr-TR: Ana sayfa koyu temayla görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: woman-talking-on-phone-at-desk-with-laptop-lc4f-fDx6zE
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (dark theme button)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 news-security:
-  file: resources/news-security.jpg
-  focus: 50% 50%
+  file: screens/news-security.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein heller Serverraum mit Reihen von Schränken."
-    en-GB: "A bright server room with rows of cabinets."
-    tr-TR: "Sıra sıra dolaplarla aydınlık bir sunucu odası."
+    de-DE: Hilfebereich neben dem Formular für einen neuen Urlaubsantrag mit Seitenhilfe. Beispieldaten.
+    en-GB: Help panel open next to the new leave request form, with page help, frequent tasks and a self-help mode switch. Sample data.
+    tr-TR: Yardım paneli sağda açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: server-room-with-network-cabinets-aWslrFhs1w4
-    author: "Taylor Vick"
-    handle: tvick
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr/new (Help tab)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 job-backend:
-  file: jobs/job-backend.jpg
-  focus: 35% 40%
+  file: screens/job-backend.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Entwickler denkt am Schreibtisch über eine Lösung nach."
-    en-GB: "A developer thinks through a problem at his desk."
-    tr-TR: "Bir geliştirici masasında bir sorunu düşünüyor."
+    de-DE: Formular für allgemeine Einstellungen. Türkische Oberfläche. Beispieldaten.
+    en-GB: General settings form. Turkish interface. Sample data.
+    tr-TR: Genel ayarlar formu görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: man-with-long-hair-thinking-at-desk-with-laptop-e-TirFaT8rQ
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /settings
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 job-customer-success:
-  file: jobs/job-customer-success.jpg
-  focus: 55% 45%
+  file: screens/job-customer-success.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Eine Frau telefoniert lächelnd an ihrem Laptop."
-    en-GB: "A woman smiles on a phone call at her laptop."
-    tr-TR: "Bir kadın dizüstü bilgisayarının başında gülümseyerek telefonla konuşuyor."
+    de-DE: Verwaltungsseite. Türkische Oberfläche. Beispieldaten.
+    en-GB: Administration page. Turkish interface. Sample data.
+    tr-TR: Yönetim sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: a-woman-talking-on-a-cell-phone-while-using-a-laptop-BXLy_lXu5j0
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 job-design:
-  file: jobs/job-design.jpg
-  focus: 50% 50%
+  file: screens/job-design.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Hände skizzieren Bildschirmentwürfe auf Papier, ringsum Notizzettel."
-    en-GB: "Hands sketch screen layouts on paper among sticky notes."
-    tr-TR: "Eller yapışkan notların arasında kâğıda ekran taslakları çiziyor."
+    de-DE: Seite der KI-Anbieter. Türkische Oberfläche. Beispieldaten.
+    en-GB: AI providers page. Turkish interface. Sample data.
+    tr-TR: Yapay zekâ sağlayıcıları sayfası görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: person-writing-on-printing-paper-wusOJ-2uY6w
-    author: "Amélie Mourichon"
-    handle: amayli
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /administration/ai-providers
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 job-frontend:
-  file: jobs/job-frontend.jpg
-  focus: 55% 45%
+  file: screens/job-frontend.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein Team freut sich im Büro über ein gelungenes Ergebnis am Laptop."
-    en-GB: "A team in a colourful office celebrates a result at a laptop."
-    tr-TR: "Renkli bir ofiste bir ekip dizüstü bilgisayardaki bir sonuca seviniyor."
+    de-DE: Datensatzformular eines Beispieldatensatzes. Beispieldaten.
+    en-GB: "Record form for a sample record: title, description and linked record fields, draft status and a Save button. Sample data."
+    tr-TR: Bir kaydın formu açık. Örnek veri.
   credit:
-    provider: unsplash
-    photo: people-in-colorful-office-workspace-MGsC1rK4MDg
-    author: "Vitaly Gariev"
-    handle: silverkblack
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /ornek/örnek-kayıt/ORNEK-0003
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 office-berlin:
-  file: offices/office-berlin.jpg
-  focus: 55% 55%
+  file: screens/office-berlin.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Ein modernes Bürogebäude am Flussufer."
-    en-GB: "A modern office building on a riverbank."
-    tr-TR: "Nehir kıyısında modern bir ofis binası."
+    de-DE: Formular für einen neuen Urlaubsantrag. Türkische Oberfläche. Beispieldaten.
+    en-GB: New leave request form. Turkish interface. Sample data.
+    tr-TR: Yeni izin talebi formu görünüyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: a-tall-building-in-a-city-1-WV_UYjjIU
-    author: "Christian Ladewig"
-    handle: dozy_de
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen /hr/new
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 office-istanbul:
-  file: offices/office-istanbul.jpg
-  focus: 25% 50%
+  file: screens/office-istanbul.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Der Galataturm über den Dächern von Istanbul."
-    en-GB: "The Galata Tower above the rooftops of İstanbul."
-    tr-TR: "İstanbul'un çatıları üzerinde Galata Kulesi."
+    de-DE: Startseite für die Rolle Tenant Admin Assistant. Beispieldaten.
+    en-GB: Home page for the Tenant Admin Assistant role. Sample data.
+    tr-TR: Yönetici asistanı rolüyle ana sayfa görünüyor. Örnek veri.
   credit:
-    provider: unsplash
-    photo: galata-tower-cityscape-in-istanbul-0n0AHB1fgTQ
-    author: "Anna Berdnik"
-    handle: aberdni
-    downloaded: "2026-12-01"
-  demo: true
-
+    provider: own
+    photo: panel screen / (scenario rol-tenant-admin-assistant)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
 office-london:
-  file: offices/office-london.jpg
-  focus: 45% 55%
+  file: screens/office-london.jpg
+  focus: 50% 0%
   alt:
-    de-DE: "Sessel vor einer Fensterfront mit Blick über die Stadt."
-    en-GB: "Armchairs by a wall of windows overlooking the city."
-    tr-TR: "Şehre bakan geniş pencerelerin önünde koltuklar."
+    de-DE: Vorschlag in AI Studio wartet auf Freigabe. Türkische Oberfläche. Beispieldaten.
+    en-GB: AI Studio proposal awaiting approval. Turkish interface. Sample data.
+    tr-TR: Asistan bir değişiklik öneriyor. Ekran Türkçe. Örnek veri.
   credit:
-    provider: unsplash
-    photo: orange-fabric-padded-armchair-with-black-metal-base-near-round-clear-glass-top-table-and-gray-sofa-skLqGtLrYKc
-    author: "Alexander Pemberton"
-    handle: socios
-    downloaded: "2026-12-01"
-  demo: true
-
-portrait-brandt:
-  file: people/portrait-brandt.jpg
-  focus: 50% 15%
-  alt:
-    de-DE: "Porträt einer Frau im blauen Kleid vor grauem Hintergrund."
-    en-GB: "Portrait of a woman in a blue dress against a grey background."
-    tr-TR: "Mavi elbiseli bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: a-woman-in-a-blue-dress-ODrd-02Q6JI
-    author: "Tony Luginsland"
-    handle: tonyluginsland
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-kaya:
-  file: people/portrait-kaya.jpg
-  focus: 50% 30%
-  alt:
-    de-DE: "Porträt eines jungen Mannes mit Brille in einem Büro."
-    en-GB: "Portrait of a young man in glasses in an office."
-    tr-TR: "Ofiste gözlüklü genç bir adamın portresi."
-  credit:
-    provider: unsplash
-    photo: young-man-in-glasses-wearing-a-black-shirt-indoors-BjnXKceifJA
-    author: "Vincenzo De Simone"
-    handle: foffoxx
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-feld:
-  file: people/portrait-feld.jpg
-  focus: 50% 30%
-  alt:
-    de-DE: "Porträt eines älteren Mannes mit Brille und Hosenträgern."
-    en-GB: "Portrait of an older man with glasses and braces."
-    tr-TR: "Gözlüklü ve askılı, yaşlı bir adamın portresi."
-  credit:
-    provider: unsplash
-    photo: elderly-man-with-glasses-and-suspenders-smiles-qCqJC380gLw
-    author: "Beatriz Cattel"
-    handle: bicattel
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-demir:
-  file: people/portrait-demir.jpg
-  focus: 50% 20%
-  alt:
-    de-DE: "Porträt einer lächelnden Frau mit langen dunklen Haaren."
-    en-GB: "Portrait of a smiling woman with long dark hair."
-    tr-TR: "Uzun koyu saçlı, gülümseyen bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: a-smiling-woman-poses-for-a-portrait-cdZcNIca4w0
-    author: "Brooke Balentine"
-    handle: brookebalentine
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
+    provider: own
+    photo: panel screen /panel/ai (mode Take action, delivery date change)
+    author: Product team
+    handle: ""
+    downloaded: "2026-12-26"
+  demo: false
