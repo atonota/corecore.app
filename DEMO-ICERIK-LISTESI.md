@@ -35,60 +35,6 @@ Bütün fotoğraflar ücretsiz kaynaklardan indirildi. Kaynaklar `GORSEL-KAYNAKL
 
 Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi o sözü söylemedi. Bu fotoğrafları onaylayamazsınız. Gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin. Sonra kaydın `credit` alanına `provider: own` yazın. Fotoğraf ancak bundan sonra bu listeden çıkar.
 
-- **home-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/home-hero.jpg`
-- **products-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/products-hero.jpg`
-- **services-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/services-hero.jpg`
-- **solutions-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/solutions-hero.jpg`
-- **customers-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/customers-hero.jpg`
-- **resources-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/resources-hero.jpg`
-- **company-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/company-hero.jpg`
-- **trust-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/trust-hero.jpg`
-- **support-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/support-hero.jpg`
-- **contact-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/contact-hero.jpg`
-- **news-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/news-hero.jpg`
-- **careers-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/careers-hero.jpg`
-- **partners-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/partners-hero.jpg`
-- **suppliers-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/suppliers-hero.jpg`
-- **responsibility-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/responsibility-hero.jpg`
-- **governance-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/governance-hero.jpg`
-- **investors-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/investors-hero.jpg`
-- **speak-up-hero** fotoğrafı örnektir. Dosya: `src/assets/images/heroes/speak-up-hero.jpg`
-- **product-platform** fotoğrafı örnektir. Dosya: `src/assets/images/products/product-platform.jpg`
-- **product-hrms** fotoğrafı örnektir. Dosya: `src/assets/images/products/product-hrms.jpg`
-- **product-crm** fotoğrafı örnektir. Dosya: `src/assets/images/products/product-crm.jpg`
-- **product-webshop** fotoğrafı örnektir. Dosya: `src/assets/images/products/product-webshop.jpg`
-- **service-rollout** fotoğrafı örnektir. Dosya: `src/assets/images/services/service-rollout.jpg`
-- **service-training** fotoğrafı örnektir. Dosya: `src/assets/images/services/service-training.jpg`
-- **service-integration** fotoğrafı örnektir. Dosya: `src/assets/images/services/service-integration.jpg`
-- **service-care** fotoğrafı örnektir. Dosya: `src/assets/images/services/service-care.jpg`
-- **solution-ai** fotoğrafı örnektir. Dosya: `src/assets/images/solutions/solution-ai.jpg`
-- **solution-leave** fotoğrafı örnektir. Dosya: `src/assets/images/solutions/solution-leave.jpg`
-- **solution-manufacturing** fotoğrafı örnektir. Dosya: `src/assets/images/solutions/solution-manufacturing.jpg`
-- **solution-retail** fotoğrafı örnektir. Dosya: `src/assets/images/solutions/solution-retail.jpg`
-- **story-nordlicht** fotoğrafı örnektir. Dosya: `src/assets/images/stories/story-nordlicht.jpg`
-- **story-atlas** fotoğrafı örnektir. Dosya: `src/assets/images/stories/story-atlas.jpg`
-- **story-brightwell** fotoğrafı örnektir. Dosya: `src/assets/images/stories/story-brightwell.jpg`
-- **guide-ai-approval** fotoğrafı örnektir. Dosya: `src/assets/images/resources/guide-ai-approval.jpg`
-- **guide-data** fotoğrafı örnektir. Dosya: `src/assets/images/resources/guide-data.jpg`
-- **guide-headless** fotoğrafı örnektir. Dosya: `src/assets/images/resources/guide-headless.jpg`
-- **report-mittelstand** fotoğrafı örnektir. Dosya: `src/assets/images/resources/report-mittelstand.jpg`
-- **article-personnel-file** fotoğrafı örnektir. Dosya: `src/assets/images/resources/article-personnel-file.jpg`
-- **event-webinar** fotoğrafı örnektir. Dosya: `src/assets/images/resources/event-webinar.jpg`
-- **news-istanbul** fotoğrafı örnektir. Dosya: `src/assets/images/resources/news-istanbul.jpg`
-- **news-partners** fotoğrafı örnektir. Dosya: `src/assets/images/resources/news-partners.jpg`
-- **news-preview** fotoğrafı örnektir. Dosya: `src/assets/images/resources/news-preview.jpg`
-- **news-security** fotoğrafı örnektir. Dosya: `src/assets/images/resources/news-security.jpg`
-- **job-backend** fotoğrafı örnektir. Dosya: `src/assets/images/jobs/job-backend.jpg`
-- **job-customer-success** fotoğrafı örnektir. Dosya: `src/assets/images/jobs/job-customer-success.jpg`
-- **job-design** fotoğrafı örnektir. Dosya: `src/assets/images/jobs/job-design.jpg`
-- **job-frontend** fotoğrafı örnektir. Dosya: `src/assets/images/jobs/job-frontend.jpg`
-- **office-berlin** fotoğrafı örnektir. Dosya: `src/assets/images/offices/office-berlin.jpg`
-- **office-istanbul** fotoğrafı örnektir. Dosya: `src/assets/images/offices/office-istanbul.jpg`
-- **office-london** fotoğrafı örnektir. Dosya: `src/assets/images/offices/office-london.jpg`
-- **portrait-brandt** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-brandt.jpg`
-- **portrait-kaya** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-kaya.jpg`
-- **portrait-feld** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-feld.jpg`
-- **portrait-demir** fotoğrafı örnektir. Kişi fotoğrafıdır, değiştirin. Dosya: `src/assets/images/people/portrait-demir.jpg`
 
 ## Örnek bölümler: de-DE
 
@@ -159,4 +105,4 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
 - **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 129 madde.
+Toplam: 75 madde.
