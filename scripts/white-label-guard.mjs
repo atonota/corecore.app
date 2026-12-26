@@ -25,9 +25,9 @@ const PHRASE = new Map();
 for (const [family, hashes] of Object.entries(DATA.phrases ?? {})) for (const h of hashes) PHRASE.set(h, family);
 const LENGTHS = [...new Set(DATA.substringLengths)].sort((a, b) => a - b);
 
-// Crawler user-agent names stay in robots.txt and ai.txt: they name the allowed crawlers and say nothing about the stack.
-// src/data/crawlers.mjs is the list both files are built from. Only the AI family is skipped there.
-const CRAWLER_FILES = new Set(['robots.txt', 'ai.txt', 'crawlers.mjs']);
+// Crawler user-agent names stay in robots.txt and ai.txt: they name crawlers and say nothing about the stack.
+// The bulunabilirlik package writes both files from its crawler list. Only the AI family is skipped there.
+const CRAWLER_FILES = new Set(['robots.txt', 'ai.txt']);
 const CRAWLER_FAMILY = 'F6-ai';
 
 // Legal exception (owner's decision, 26 December 2026): the law requires the legal pages to name the companies that

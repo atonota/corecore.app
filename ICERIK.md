@@ -67,7 +67,19 @@ Bazı bilgiler yalnız sizde vardır. Örneğin şirketin yasal adı, ekip üyel
 
 Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir. Bu liste bir kilit değildir. Örnek içerik kalsa da site yayımlanır.
 
-Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
+### Örnek içerik yayına çıkmaz
+
+Site yalnız gerçek bilgi taşır. Bu, site sahibinin 26 Aralık 2026 Cumartesi günkü kararıdır. Arama motorları ve yapay zekâ botları yayındaki her şeyi okur. Bu yüzden derleme örnek içeriği dışarıda bırakır. Derleme şu kurallara uyar:
+
+- `demo: true` taşıyan kaydın sayfası derlenmez. Bu kayıt site haritasında, `llms.txt` dosyasında, haber akışında, menüde ve kartlarda da görünmez.
+- `demo: true` taşıyan bölüm derlenmez. Form bölümü bu kuralın dışındadır. Formun sayfası formun bir şey göndermediğini yazar.
+- Bir cümle derlenmeyen bir sayfaya bağlantı veriyorsa derleme o cümleyi atar. O sayfaya giden düğme de çıkar.
+- Örnek şirket bilgisi alt bilgide görünmez.
+- Geliştirme sunucusu (`npm run dev`) örnek içeriği yine gösterir.
+
+Örnek kayıtları silmeyin. Bu kayıtlar gerçek içerik için kalıptır. Gerçek bilgiyi yazıp `demo: true` satırını silince kayıt yayına çıkar. Kural `src/lib/model.mjs` dosyasındaki `withoutDemo` işlevindedir. `tests/demo-publish.spec.ts` testi derlenen dosyaları denetler.
+
+Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" kaynak dosyada kalır. Bu ad derlenen siteye çıkmaz.
 
 Gerçek ürün bilgileri örnek değildir. Bu bilgiler `demo` işareti taşımaz. Örneğin ürünlerin durum etiketleri gerçektir.
 
@@ -134,7 +146,7 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 
 Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır. Künye sayfasında yalnız sağlayıcı ve iletişim bilgisi kalır.
 
-Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfayı yayından önce gerçek bilgilerle doldurun.
+Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfa bugün örnek bilgi taşır ve derlenmez. Sayfayı gerçek bilgilerle doldurun. Sonra `demo: true` satırını silin.
 
 ## İş ilanları
 
@@ -165,7 +177,7 @@ Yatırım hikâyesi şu dosyalardadır:
 - `src/content/pages/governance.yaml` dosyasında da `investor` bölümü vardır.
 - `src/content/resources/news-investor.yaml` dosyası yatırım haberidir.
 
-Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `investor` bölümü ve yatırım haberi bu yüzden örnek değildir. Yatırımcı sayfasındaki tutarlar, oranlar ve kurul üyeleri örnektir. Bu bölümler `demo: true` taşır. Gerçek bilgiyi yazınca işareti silin.
+Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `investor` bölümü ve yatırım haberi bu yüzden örnek değildir. Yatırımcı sayfasındaki tutarlar, oranlar ve kurul üyeleri örnektir. Bu bölümler `demo: true` taşır. Yatırımcı sayfasının ve kurumsal yönetim sayfasının tamamı da `demo: true` taşır. Bu iki sayfa bugün derlenmez. Gerçek bilgiyi yazınca işareti silin.
 
 ## Formların adresini girmek
 

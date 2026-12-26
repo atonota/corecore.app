@@ -102,6 +102,15 @@
       "de/rechtliches/auftragsverarbeitungsvertrag.html",
       "en-gb/legal/data-processing-agreement.html",
       "tr/yasal/veri-isleme-sozlesmesi.html",
+      "de/rechtliches/unterauftragsverarbeiter.md",
+      "en-gb/legal/sub-processors.md",
+      "tr/yasal/alt-veri-isleyenler.md",
+      "de/rechtliches/datenschutz.md",
+      "en-gb/legal/privacy.md",
+      "tr/yasal/gizlilik.md",
+      "de/rechtliches/auftragsverarbeitungsvertrag.md",
+      "en-gb/legal/data-processing-agreement.md",
+      "tr/yasal/veri-isleme-sozlesmesi.md",
       "llms-full.txt"
     ]
   }
