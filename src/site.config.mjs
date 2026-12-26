@@ -38,6 +38,11 @@ export const INDEXNOW_ENDPOINT = 'https://api.indexnow.org/indexnow';
  * loads it only after the visitor allows "Analytics" or "Marketing". The ID is public by design.
  */
 export const GTM_ID = 'GTM-P7XJ6GKZ';
+/**
+ * Address of the Google Tag Manager script. astro.config.mjs hands it to the loader as __GTM_SCRIPT_URL__,
+ * so it ends up only in the loader's own JavaScript file and never in the HTML of a page.
+ */
+export const GTM_SCRIPT_URL = 'https://www.googletagmanager.com/gtm.js';
 
 /** Public addresses of the sister sites. */
 export const DEV_SITE_URL = 'https://corecore.dev/';

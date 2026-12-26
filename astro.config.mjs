@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import { readdirSync, statSync, copyFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL, SITE_BASE } from './src/site.config.mjs';
+import { SITE_URL, SITE_BASE, GTM_SCRIPT_URL } from './src/site.config.mjs';
 import machineFiles from './src/integrations/machine-files.ts';
 
 /**
@@ -54,6 +54,8 @@ export default defineConfig({
   integrations: [folderIndexCopies(), machineFiles()],
   // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).
   vite: {
+    // The tag manager address for the consent-gated loader (src/lib/measurement.ts); see src/site.config.mjs.
+    define: { __GTM_SCRIPT_URL__: JSON.stringify(GTM_SCRIPT_URL) },
     build: {
       rollupOptions: {
         output: {

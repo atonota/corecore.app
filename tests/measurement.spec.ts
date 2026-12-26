@@ -2,14 +2,14 @@ import { test, expect, type Page } from '@playwright/test';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { open, blockMeasurement, dataLayer } from './helpers';
-import { GTM_ID } from '../src/site.config.mjs';
+import { GTM_ID, GTM_SCRIPT_URL } from '../src/site.config.mjs';
 import { BASE_URL } from '../playwright.config';
 
 // Owner's decision, 26 December 2026: the site is measured with Google Analytics 4, Yandex Metrica and
 // Microsoft Clarity, all loaded through Google Tag Manager, and only after consent. Every request to a
 // measurement host is answered inside the test (blockMeasurement), so nothing reaches the network.
 
-const GTM_URL = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+const GTM_URL = `${GTM_SCRIPT_URL}?id=${GTM_ID}`;
 const de = JSON.parse(readFileSync('src/i18n/de-DE.json', 'utf8'));
 const origin = new URL(BASE_URL).origin;
 const MEASUREMENT_COOKIES = ['_ga', '_ga_TEST123', '_gid', '_ym_uid', '_ym_d', '_ym_isad', '_clck', '_clsk'];
@@ -21,7 +21,7 @@ const stored = (analytics: boolean, marketing: boolean, v = 2) => ({
 });
 
 /** The lazily loaded tag manager loader of this site (dist/_astro/measurement.<hash>.js). */
-const LOADER_CHUNK = /\/_astro\/measurement\.[\w-]+\.js$/;
+const LOADER_CHUNK = /\/_astro\/measurement[.-](?!cookies)[\w-]+\.js$/;
 
 /** Every request that leaves the site's own origin, plus any request for the loader chunk. */
 function foreign(page: Page) {
@@ -269,8 +269,8 @@ test('no built page carries the tag manager in its HTML; the loader lives only i
   walk('dist');
   expect(html).toContain(join('dist', '404.html'));
   for (const file of html) expect(readFileSync(file, 'utf8'), file).not.toMatch(/googletagmanager|gtag\(|GTM-[A-Z0-9]+\.js|metrika/i);
-  const chunks = readdirSync('dist/_astro').filter((f) => f.endsWith('.js') && readFileSync(join('dist/_astro', f), 'utf8').includes('googletagmanager.com/gtm.js'));
+  const chunks = readdirSync('dist/_astro').filter((f) => f.endsWith('.js') && readFileSync(join('dist/_astro', f), 'utf8').includes(GTM_SCRIPT_URL));
   expect(chunks.length).toBe(1);
-  expect(chunks[0]).toMatch(/^measurement\./);
+  expect(chunks[0]).toMatch(/^measurement[.-](?!cookies)/);
   expect(readFileSync('dist/404.html', 'utf8')).not.toContain('data-gtm');
 });

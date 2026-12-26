@@ -6,6 +6,9 @@
 
 import { removeMeasurementCookies } from './measurement-cookies';
 
+/** From src/site.config.mjs (GTM_SCRIPT_URL), set by astro.config.mjs. */
+declare const __GTM_SCRIPT_URL__: string;
+
 type Consent = { decided: boolean; analytics: boolean; marketing: boolean };
 
 const value = (on: boolean) => (on ? 'granted' : 'denied');
@@ -56,7 +59,7 @@ export function startMeasurement(id: string) {
       loaded = true;
       const script = document.createElement('script');
       script.async = true;
-      script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(id)}`;
+      script.src = `${__GTM_SCRIPT_URL__}?id=${encodeURIComponent(id)}`;
       document.head.appendChild(script);
     }
   };
