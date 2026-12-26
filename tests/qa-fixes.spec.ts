@@ -217,11 +217,12 @@ test('12. theme button lives in the menu at narrow widths and in the header on w
   await expect(theme).toBeVisible();
 });
 
-test('13. copyright line from the company setting and the year, demo-marked while invented', async ({ page }) => {
+test('13. copyright line from the company setting and the year; no line while the company data is a placeholder', async ({ page }) => {
   await open(page, 'en-gb');
   const line = page.locator('footer', { hasText: '©' }).locator('p', { hasText: '©' });
-  await expect(line).toHaveText(`© ${new Date().getUTCFullYear()} ${COMPANY.legal_company_name}`);
-  if (COMPANY.demo) expect(await line.evaluate((el) => !!el.closest('[data-demo]'))).toBe(true);
+  // Placeholder company data (COMPANY.demo) never reaches the build (owner's decision, 26 December 2026).
+  if (COMPANY.demo) await expect(line).toHaveCount(0);
+  else await expect(line).toHaveText(`© ${new Date().getUTCFullYear()} ${COMPANY.legal_company_name}`);
 });
 
 // Round 2 (qa/DUZELTME-tur2.md). Item A, 200 % root text on every published page in every

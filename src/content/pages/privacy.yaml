@@ -7,7 +7,7 @@ translations:
   de-DE:
     status: published
     title: Datenschutzhinweis
-    summary: Welche Daten diese Website verarbeitet und welche nicht, wer verantwortlich ist und welche Unternehmen Daten verarbeiten, sobald das Produkt startet.
+    summary: Welche Daten diese Website verarbeitet, wer verantwortlich ist und welche Unternehmen Daten verarbeiten, sobald das Produkt startet. Analysewerkzeuge laden nur mit Ihrer Einwilligung.
     body: |
       Dieser Hinweis gilt für diese Website. Er nennt außerdem die Unternehmen, die Daten verarbeiten werden, sobald das Produkt {{PRODUCT_NAME}} startet. Für das Produkt erscheint zusätzlich ein eigener Datenschutzhinweis.
 
@@ -15,15 +15,25 @@ translations:
       Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Weitere Angaben stehen im [Impressum](page:impressum).
 
       ### Welche Daten erhebt diese Website?
-      - Die Website setzt keine Cookies.
-      - Sie nutzt keine Besucherzählung und keine Analysewerkzeuge.
+      - Ohne Ihre Einwilligung setzt die Website keine Cookies und lädt keine Skripte anderer Unternehmen.
+      - Mit Ihrer Einwilligung misst sie ihre Nutzung mit drei Analysewerkzeugen. Der nächste Abschnitt nennt sie.
       - Sie zeigt keine Werbung.
-      - Sie lädt keine Skripte anderer Unternehmen.
+
+      ### Analysewerkzeuge
+      Erlauben Sie im Hinweisfenster „Analyse“ oder „Marketing“, lädt die Website den **Google Tag Manager** von Google. Er lädt drei Analysewerkzeuge:
+
+      - **Google Analytics** von Google zählt Besuche und Seitenaufrufe.
+      - **Yandex Metrica** von Yandex zählt Besuche und zeigt, wie Besucher die Seiten nutzen.
+      - **Microsoft Clarity** von Microsoft zeigt Klicks und Scrollen als Heatmaps und Aufzeichnungen.
+
+      Zweck: Wir wollen sehen, wie Besucher die Website nutzen, und sie verbessern. Die Werkzeuge erhalten dabei Ihre IP-Adresse, Angaben zu Browser und Gerät und die aufgerufenen Seiten. Sie setzen Cookies auf Ihrem Gerät. Google Analytics speichert Ereignisdaten 14 Monate. Die [Cookie-Richtlinie](page:cookies) nennt jedes Cookie mit seiner Speicherdauer.
+
+      Rechtsgrundlage ist Ihre Einwilligung (§ 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO, in der Türkei Art. 5 Abs. 1 KVKK). Die Anbieter können die Daten außerhalb der EU und der Türkei verarbeiten. Ohne Ihre Einwilligung lädt keines der Werkzeuge. Sie können die Einwilligung jederzeit widerrufen.
 
       ### Cookies und ähnliche Technologien
-      Heute lädt diese Website weder Analyse- noch Werbedienste. Beim ersten Besuch bittet Sie ein Hinweisfenster am unteren Bildschirmrand um Ihre Entscheidung über Cookies. Ihre Wahl legt Ihr Browser ausschließlich im lokalen Speicher (Local Storage) Ihres Geräts ab, unter dem Namen „site-consent“. Gespeichert werden nur Ihre Entscheidung je Kategorie sowie Datum und Uhrzeit. Die Wahl wird weder als Cookie gesetzt noch an uns übertragen. Nach 365 Tagen fragt die Website erneut.
+      Beim ersten Besuch bittet Sie ein Hinweisfenster am unteren Bildschirmrand um Ihre Entscheidung über Cookies. Ihre Wahl legt Ihr Browser ausschließlich im lokalen Speicher (Local Storage) Ihres Geräts ab, unter dem Namen „site-consent“. Gespeichert werden nur Ihre Entscheidung je Kategorie sowie Datum und Uhrzeit. Die Wahl wird weder als Cookie gesetzt noch an uns übertragen. Nach 365 Tagen fragt die Website erneut.
 
-      Ihre Entscheidung können Sie jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen. Die Kategorien „Analyse“ und „Marketing“ sind heute leer. Unsere [Cookie-Richtlinie](page:cookies) erklärt beide Einträge im Einzelnen.
+      Ihre Entscheidung können Sie jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen. Für „Marketing“ setzt die Website heute kein Werkzeug ein. Unsere [Cookie-Richtlinie](page:cookies) erklärt alle Einträge und Cookies im Einzelnen.
 
       ### Formulare
       Die Formulare dieser Website sind noch nicht angeschlossen. Heute senden sie nichts, und Ihre Eingaben verlassen Ihr Gerät nicht. Sobald sie angeschlossen sind, gilt: Wenn Sie ein Formular absenden, verwenden wir Ihre Angaben ausschließlich, um Ihre Anfrage zu beantworten. Wenn sie dafür nicht mehr nötig sind, löschen wir sie.
@@ -70,7 +80,7 @@ translations:
   en-GB:
     status: published
     title: Privacy notice
-    summary: Which data this website processes and which it does not, who is responsible, and which companies will process data once the product starts.
+    summary: Which data this website processes, who is responsible, and which companies will process data once the product starts. Analytics tools load only with your consent.
     body: |
       This notice covers this website. It also names the companies that will process data once the {{PRODUCT_NAME}} product starts. The product will also have a privacy notice of its own.
 
@@ -78,15 +88,25 @@ translations:
       The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. More details are in the [legal notice](page:impressum).
 
       ### What data does this website collect?
-      - The website sets no cookies.
-      - It uses no visitor counters and no analytics tools.
+      - Without your consent, the website sets no cookies and loads no scripts from other companies.
+      - With your consent, it measures how it is used with three analytics tools. The next section names them.
       - It shows no advertising.
-      - It loads no scripts from other companies.
+
+      ### Analytics tools
+      If you allow “Analytics” or “Marketing” in the banner, the website loads **Google Tag Manager** by Google. It loads three analytics tools:
+
+      - **Google Analytics** by Google counts visits and page views.
+      - **Yandex Metrica** by Yandex counts visits and shows how visitors use the pages.
+      - **Microsoft Clarity** by Microsoft shows clicks and scrolling as heatmaps and recordings.
+
+      Purpose: we want to see how visitors use the website, and improve it. The tools receive your IP address, details of your browser and device, and the pages you open. They set cookies on your device. Google Analytics keeps event data for 14 months. The [cookie policy](page:cookies) lists each cookie with its lifetime.
+
+      The legal basis is your consent (Section 25(1) TDDDG and Article 6(1)(a) GDPR, in Türkiye Article 5(1) KVKK). The providers may process the data outside the EU and Türkiye. Without your consent, none of the tools loads. You can withdraw your consent at any time.
 
       ### Cookies and similar technologies
-      Today this website loads no analytics or advertising service. On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device, under the name “site-consent”. Only your decision per category and its date and time are stored. The choice is neither set as a cookie nor sent to us. After 365 days the website asks again.
+      On your first visit, a banner at the bottom of the screen asks for your decision about cookies. Your browser keeps that choice solely in the local storage of your device, under the name “site-consent”. Only your decision per category and its date and time are stored. The choice is neither set as a cookie nor sent to us. After 365 days the website asks again.
 
-      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. The “Analytics” and “Marketing” categories are empty today. Our [cookie policy](page:cookies) explains both entries in detail.
+      You can change or withdraw your decision at any time through the “Cookie settings” link in the footer. The website uses no tool for “Marketing” today. Our [cookie policy](page:cookies) explains every entry and cookie in detail.
 
       ### Forms
       The forms on this website are not connected yet. Today they send nothing, and what you enter does not leave your device. Once they are connected, the following applies: if you send a form, we use your details solely to answer your enquiry. When they are no longer needed for that purpose, we delete them.
@@ -133,7 +153,7 @@ translations:
   tr-TR:
     status: published
     title: Gizlilik bildirimi
-    summary: Bu site hangi verileri işler, hangilerini işlemez? Sorumlu kimdir? Ürün başlayınca hangi şirketler veri işler? Bu sayfa bu soruları yanıtlar.
+    summary: Bu site hangi verileri işler? Sorumlu kimdir? Ürün başlayınca hangi şirketler veri işler? Analiz araçları yalnız sizin rızanızla yüklenir.
     body: |
       Bu bildirim bu siteyi kapsar. Bildirim, {{PRODUCT_NAME}} ürünü başlayınca veri işleyecek şirketleri de sayar. Ürün için ayrıca kendi gizlilik bildirimi yayımlanacak.
 
@@ -147,15 +167,25 @@ translations:
       Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
 
       ### Bu site hangi verileri toplar?
-      - Site çerez kullanmaz.
-      - Site ziyaretçi sayacı ya da analiz aracı kullanmaz.
+      - Rıza vermezseniz site çerez kullanmaz. Site başka şirketlerin betiklerini de yüklemez.
+      - Rıza verirseniz site, kullanımını üç analiz aracıyla ölçer. Sonraki bölüm araçları anlatır.
       - Site reklam göstermez.
-      - Site başka şirketlerin betiklerini yüklemez.
+
+      ### Analiz araçları
+      Bildirimde “Analiz” ya da “Pazarlama” kategorisine izin verebilirsiniz. O zaman site Google'ın **Google Tag Manager** hizmetini yükler. Google Tag Manager üç analiz aracını yükler:
+
+      - **Google Analytics** Google'ın aracıdır. Araç ziyaretleri ve sayfa görüntülemelerini sayar.
+      - **Yandex Metrica** Yandex'in aracıdır. Araç ziyaretleri sayar. Araç ziyaretçilerin sayfaları nasıl kullandığını da gösterir.
+      - **Microsoft Clarity** Microsoft'un aracıdır. Araç tıklamaları ve kaydırmaları ısı haritası ve kayıt olarak gösterir.
+
+      Amacımız şudur: Ziyaretçilerin siteyi nasıl kullandığını görmek ve siteyi iyileştirmek istiyoruz. Araçlar IP adresinizi alır. Araçlar tarayıcınızın ve cihazınızın bilgilerini de alır. Araçlar açtığınız sayfaları da görür. Araçlar cihazınızda çerez kullanır. Google Analytics olay verilerini 14 ay saklar. [Çerez politikası](page:cookies) her çerezi saklama süresiyle birlikte yazar.
+
+      Bu işlemenin hukuki dayanağı sizin rızanızdır. Türkiye'de dayanak KVKK madde 5 fıkra 1 hükmüdür. Avrupa Birliği'nde iki dayanak vardır. Birincisi TDDDG madde 25 fıkra 1 hükmüdür. İkincisi GDPR madde 6 fıkra 1 bent (a) hükmüdür. Bu şirketler verileri Türkiye dışına ve Avrupa Birliği dışına aktarabilir. Rıza vermezseniz bu araçların hiçbiri yüklenmez. Rızanızı istediğiniz an geri alabilirsiniz.
 
       ### Çerezler ve benzeri teknolojiler
-      Bu site bugün hiçbir analiz ya da reklam hizmeti yüklemez. İlk ziyaretinizde ekranın alt kenarında beliren bir bildirim, çerezlere ilişkin kararınızı sorar. Tarayıcınız bu seçimi yalnız cihazınızın yerel depolama alanında (local storage) saklar. Kaydın adı “site-consent” şeklindedir. Kayıt her kategori için kararınızı tutar. Kayıt kararın tarihini ve saatini de tutar. Seçiminiz çerez olarak kaydedilmez ve bize gönderilmez. Site 365 gün sonra size yeniden sorar.
+      İlk ziyaretinizde ekranın alt kenarında beliren bir bildirim, çerezlere ilişkin kararınızı sorar. Tarayıcınız bu seçimi yalnız cihazınızın yerel depolama alanında (local storage) saklar. Kaydın adı “site-consent” şeklindedir. Kayıt her kategori için kararınızı tutar. Kayıt kararın tarihini ve saatini de tutar. Seçiminiz çerez olarak kaydedilmez ve bize gönderilmez. Site 365 gün sonra size yeniden sorar.
 
-      Kararınızı istediğiniz an değiştirebilir ya da geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını kullanın. “Analiz” ve “Pazarlama” kategorileri bugün boştur. [Çerez politikası](page:cookies) iki kaydı ayrıntılı anlatır.
+      Kararınızı istediğiniz an değiştirebilir ya da geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını kullanın. Site bugün “Pazarlama” için hiçbir araç kullanmaz. [Çerez politikası](page:cookies) bütün kayıtları ve çerezleri ayrıntılı anlatır.
 
       ### Formlar
       Bu sitedeki formlar henüz bağlı değil. Formlar bugün hiçbir şey göndermez. Yazdıklarınız cihazınızdan çıkmaz. Formlar bağlandıktan sonra şu kural geçerli olacak. Bir form gönderirseniz bilgilerinizi yalnız talebinizi yanıtlamak için kullanırız. Bilgiler bu amaç için artık gerekli olmadığında onları sileriz.

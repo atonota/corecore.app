@@ -6,7 +6,8 @@ import { PAGES } from './helpers';
 import { tags } from './html';
 import { SITE_URL, SITE_BASE, SEARCH_INDEXING } from '../src/site.config.mjs';
 import { robotsContent, ROBOTS_INDEX, ROBOTS_SYSTEM } from '../src/lib/robots.mjs';
-import { SEARCH_BOTS, TRAINING_BOTS } from '../src/data/crawlers.mjs';
+// The crawler lists live in the shared bulunabilirlik package.
+import { SEARCH_CRAWLERS as SEARCH_BOTS, AI_TRAINING_CRAWLERS as TRAINING_BOTS } from 'bulunabilirlik/crawlers';
 
 // Publishing at the domain root (owner's decision, 1 December 2026), open to search engines since
 // 25 December 2026 (findability framework, SEO-CERCEVESI.md): one switch, SEARCH_INDEXING in
@@ -72,12 +73,14 @@ test('robots.txt: every search, answer and training bot may crawl in both states
   for (const dir of ['dist', 'dist-pseudo']) {
     const robots = readFileSync(join(dir, 'robots.txt'), 'utf8');
     // Every line is a comment, empty, or a known record with a value.
-    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|Allow|Disallow|Sitemap|Clean-param): \S.*)$/);
+    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|User-Agent|Allow|Disallow|Sitemap|Clean-param|Content-Signal|Content-Usage): \S.*)$/);
     // Groups: consecutive User-agent lines followed by their rules.
     const groups: { agents: string[]; rules: string[] }[] = [];
     let current: { agents: string[]; rules: string[] } | null = null;
     for (const line of robots.split('\n')) {
-      const [field, value] = line.split(/:\s*/, 2);
+      // RFC 9309: field names compare without case ("User-Agent" is the form Bing documents).
+      const [raw, value] = line.split(/:\s*/, 2);
+      const field = raw.toLowerCase() === 'user-agent' ? 'User-agent' : raw;
       if (field === 'User-agent') {
         if (!current || current.rules.length) groups.push((current = { agents: [], rules: [] }));
         current.agents.push(value);

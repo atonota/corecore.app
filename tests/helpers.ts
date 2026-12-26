@@ -3,10 +3,10 @@ import { buildModel } from '../src/lib/model.mjs';
 import { readContent } from '../scripts/content-data.mjs';
 import { LOCALES } from '../src/data/registry.mjs';
 
-/** The same model the site is built from. */
+/** The same model the site is built from (production: sample content left out). */
 export const model = buildModel(readContent().collections);
 
-// system: a page that is never indexed (thank-you). noindex: system pages and sample records (demo: true).
+// system: a page that is never indexed (thank-you). noindex: system pages (sample records are not built at all).
 export type TestPage = { key: string; id: string; type: string; locale: string; url: string; system: boolean; noindex: boolean };
 
 /** Every published page in every locale (url is relative to the site base, without a trailing slash). */
@@ -144,4 +144,34 @@ export async function overlaps(page: Page) {
 /** Simulate a user who set the browser's default text size to the given percentage. */
 export async function setRootFontSize(page: Page, percent: number) {
   await page.addStyleTag({ content: `html { font-size: ${percent}% !important; }` });
+}
+
+/** Hosts of the measurement tools behind Google Tag Manager (GA4, Yandex Metrica, Microsoft Clarity). */
+export const MEASUREMENT_HOST = /(^|\.)(googletagmanager\.com|google-analytics\.com|mc\.yandex\.ru|mc\.yandex\.com|clarity\.ms|c\.bing\.com)$/;
+
+/**
+ * Keeps a test hermetic: every request to a measurement host is answered here with an empty script
+ * and never reaches the network. Returns the list of answered addresses.
+ */
+export async function blockMeasurement(page: Page) {
+  const answered: string[] = [];
+  await page.route(
+    (url) => MEASUREMENT_HOST.test(url.hostname),
+    (route) => {
+      answered.push(route.request().url());
+      return route.fulfill({ status: 200, contentType: 'application/javascript', body: '' });
+    },
+  );
+  return answered;
+}
+
+/** window.dataLayer as plain arrays and objects (gtag() pushes Arguments objects). */
+export function dataLayer(page: Page) {
+  return page.evaluate(() => {
+    const layer = (window as any).dataLayer;
+    if (!layer) return null;
+    return Array.from(layer as unknown[]).map((entry) =>
+      Object.prototype.toString.call(entry) === '[object Arguments]' ? Array.from(entry as ArrayLike<unknown>) : entry,
+    ) as any[];
+  });
 }
