@@ -64,14 +64,22 @@ export const XHTML_NS = 'http://www.w3.org/1999/xhtml';
 export const ATOM_NS = 'http://www.w3.org/2005/Atom';
 
 /**
- * Company settings. The footer and the legal pages show a field only when it has a value.
- * Today they hold German placeholder ("Muster") values marked as demo; `npm run demo:report`
- * lists them until the owner replaces them with verified data and removes the demo flag.
+ * Company settings: the real company data the owner gave on 26 December 2026 (it matches the company record in the
+ * legal preparation file). The footer and the legal pages show a field only when it has a value, so an empty field
+ * never shows a placeholder. Fields still empty because the owner has not supplied them yet: `mersis_number`,
+ * `trade_register_number`, `representatives` and `content_responsible`. `npm run demo:report` lists every empty field.
  */
 export const COMPANY = {
-  demo: true,
-  legal_company_name: 'Musterfirma GmbH',
-  registered_address: 'Musterstraße 1, 12345 Musterstadt',
+  demo: false,
+  legal_company_name: 'AtonotA Arge Teknolojileri A.Ş.',
+  registered_address:
+    'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir/İstanbul, Türkiye',
+  tax_office: 'Halkalı Vergi Dairesi',
+  tax_number: '5050332467',
+  mersis_number: '',
+  trade_register_number: '',
+  representatives: '',
+  content_responsible: '',
 };
 
 /** Real social profiles, for example { platform: 'LinkedIn', url: 'https://…' }. Empty today. */
@@ -80,19 +88,32 @@ export const SOCIAL_LINKS = [];
 /**
  * Contact channels. While `form_endpoint` is empty the forms run in demo mode:
  * their controls have no names, nothing is sent, and submitting opens the thank-you page.
+ * The owner has not given an e-mail address or a telephone number yet (26 December 2026), so both stay empty and no
+ * page shows a contact line for them. `npm run demo:report` lists them.
  */
 export const CONTACT_CHANNELS = {
-  demo: true,
+  demo: false,
   form_endpoint: '',
-  email: 'info@example.com',
-  phone: '+49 30 1234567',
+  email: '',
+  phone: '',
 };
 
 /** External service status page. Linked from the trust centre only when set. */
 export const STATUS_PAGE_URL = '';
 
-/** Names that content records may use as {{PLACEHOLDER}}. */
-export const NAMES = { PRODUCT_NAME, IDENTITY_NAME, FIRST_APP_NAME, GITHUB_ORG_NAME, INVESTOR_NAME, DEV_DOMAIN };
+/** Names that content records may use as {{PLACEHOLDER}}. The COMPANY_* values feed the legal pages from COMPANY. */
+export const NAMES = {
+  PRODUCT_NAME,
+  IDENTITY_NAME,
+  FIRST_APP_NAME,
+  GITHUB_ORG_NAME,
+  INVESTOR_NAME,
+  DEV_DOMAIN,
+  COMPANY_NAME: COMPANY.legal_company_name,
+  COMPANY_ADDRESS: COMPANY.registered_address,
+  COMPANY_TAX_OFFICE: COMPANY.tax_office,
+  COMPANY_TAX_NUMBER: COMPANY.tax_number,
+};
 
 /** Addresses that content records may use as {{PLACEHOLDER}} in links. */
 export const URLS = {

@@ -7,9 +7,9 @@ translations:
   de-DE:
     status: published
     title: Unterauftragsverarbeiter
-    summary: Wer heute Daten für uns verarbeitet. Diese Website liegt bei GitHub Pages. Das Produkt ist noch nicht installiert und hat noch keine Unterauftragsverarbeiter.
+    summary: Wer Daten für uns verarbeitet. Ein Dienst liefert diese Website aus. Für Server und Zahlungen des Produkts sind die Unternehmen schon ausgewählt.
     body: |
-      Diese Seite trennt zwei Dinge: diese Website und das Produkt {{PRODUCT_NAME}}.
+      Diese Seite trennt zwei Dinge: diese Website und das Produkt {{PRODUCT_NAME}}. Ein Unterauftragsverarbeiter ist ein anderes Unternehmen, das in unserem Auftrag Daten verarbeitet.
     sections:
       - id: website
         layout: table
@@ -19,18 +19,29 @@ translations:
         rows:
           - ["GitHub, Inc. (GitHub Pages)", Auslieferung dieser Website, USA]
       - id: produkt
-        layout: prose
+        layout: table
         heading: Das Produkt
         intro: |
-          Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Deshalb verarbeitet heute kein Unterauftragsverarbeiter Daten von Kunden.
+          Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Deshalb verarbeitet heute kein Unternehmen dieser Liste Daten von Kunden. Sobald das Produkt startet, arbeiten wir mit diesen Unternehmen.
 
-          Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen. Bevor das Produkt die ersten Kundendaten verarbeitet, veröffentlichen wir hier die vollständige Liste. Sie nennt jedes Unternehmen mit Zweck und Ort.
+          Bei Käufen außerhalb der Türkei ist Paddle der Verkäufer (Merchant of Record). Paddle stellt dann die Rechnung aus. Mehr dazu steht in den [Nutzungsbedingungen](page:terms).
+        columns: [Unternehmen, Zweck, Ort]
+        rows:
+          - [Hetzner, Server und Speicher des Produkts, Deutschland]
+          - [Amazon Web Services (AWS), Server des Produkts, Region noch nicht festgelegt]
+          - [iyzico, Zahlungen in der Türkei, Türkei]
+          - [Paddle, "Verkauf, Zahlung und Rechnung außerhalb der Türkei", Vereinigtes Königreich]
+      - id: aenderungen
+        layout: prose
+        heading: Änderungen an der Liste
+        intro: |
+          Über jede geplante Änderung informieren wir unsere Kunden vorab. Kunden können der Änderung widersprechen. Die Regeln dafür stehen im [Auftragsverarbeitungsvertrag](page:data_processing).
   en-GB:
     status: published
     title: Sub-processors
-    summary: Who processes data for us today. This website is hosted on GitHub Pages. The product is not installed yet and has no sub-processors yet.
+    summary: Who processes data for us. One service delivers this website. For the product's servers and payments, the companies have already been chosen.
     body: |
-      This page keeps two things apart: this website and the {{PRODUCT_NAME}} product.
+      This page keeps two things apart: this website and the {{PRODUCT_NAME}} product. A sub-processor is another company that processes data on our behalf.
     sections:
       - id: website
         layout: table
@@ -40,16 +51,27 @@ translations:
         rows:
           - ["GitHub, Inc. (GitHub Pages)", Delivering this website, USA]
       - id: produkt
-        layout: prose
+        layout: table
         heading: The product
         intro: |
-          The {{PRODUCT_NAME}} environments are not installed yet. So no sub-processor processes customer data today.
+          The {{PRODUCT_NAME}} environments are not installed yet. So no company on this list processes customer data today. Once the product starts, we shall work with these companies.
 
-          The environments are to run with a European cloud provider. Before the product processes the first customer data, we shall publish the full list here. It will name every company with its purpose and location.
+          For purchases outside Türkiye, Paddle is the seller (merchant of record). Paddle then issues the invoice. More on this is in the [terms of use](page:terms).
+        columns: [Company, Purpose, Location]
+        rows:
+          - [Hetzner, Servers and storage for the product, Germany]
+          - [Amazon Web Services (AWS), Servers for the product, Region not decided yet]
+          - [iyzico, Payments in Türkiye, Türkiye]
+          - [Paddle, "Sale, payment and invoice outside Türkiye", United Kingdom]
+      - id: aenderungen
+        layout: prose
+        heading: Changes to the list
+        intro: |
+          We shall tell our customers in advance about every planned change. Customers can object to the change. The rules are in the [data processing agreement](page:data_processing).
   tr-TR:
     status: published
     title: Alt veri işleyenler
-    summary: Bugün bizim için kim veri işler? Bu site GitHub Pages üzerinde durur. Ürün henüz kurulmadı. Ürünün henüz alt veri işleyeni yoktur.
+    summary: Bizim için kim veri işler? Bu siteyi bir hizmet yayımlar. Ürünün sunucuları ve ödemeleri için şirketler seçildi. Bu sayfa bu şirketleri sayar.
     body: |
       Bu sayfa iki şeyi ayrı anlatır. Birincisi bu sitedir. İkincisi {{PRODUCT_NAME}} ürünüdür. Alt veri işleyen, bizim adımıza veri işleyen başka bir şirkettir.
     sections:
@@ -61,9 +83,20 @@ translations:
         rows:
           - ["GitHub, Inc. (GitHub Pages)", Bu sitenin yayımlanması, ABD]
       - id: produkt
-        layout: prose
+        layout: table
         heading: Ürün
         intro: |
-          {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden bugün hiçbir alt veri işleyen müşteri verisi işlemez.
+          {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden listedeki şirketler bugün hiçbir müşteri verisi işlemez. Ürün başlayınca biz bu şirketlerle çalışacağız.
 
-          Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak. Ürün ilk müşteri verisini işlemeden önce biz tam listeyi bu sayfada yayımlayacağız. Liste her şirketin amacını ve konumunu da yazacak.
+          Türkiye dışındaki satışlarda satıcı Paddle olur. Bu rolün adı “merchant of record” şeklindedir. Paddle bu satışların faturasını düzenler. Ayrıntılar [kullanım koşullarında](page:terms) yazar.
+        columns: [Şirket, Amaç, Konum]
+        rows:
+          - [Hetzner, Ürünün sunucuları ve depolama alanı, Almanya]
+          - [Amazon Web Services (AWS), Ürünün sunucuları, Bölge henüz belirlenmedi]
+          - [iyzico, Türkiye'deki ödemeler, Türkiye]
+          - [Paddle, "Türkiye dışındaki satış, ödeme ve fatura", Birleşik Krallık]
+      - id: aenderungen
+        layout: prose
+        heading: Listedeki değişiklikler
+        intro: |
+          Biz her planlı değişikliği müşterilerimize önceden bildiririz. Müşteriler bu değişikliğe itiraz edebilir. Kurallar [veri işleme sözleşmesinde](page:data_processing) yazar.

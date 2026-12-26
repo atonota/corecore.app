@@ -1,0 +1,128 @@
+id: "help-sign-in"
+type: "resource"
+owner: "product-owner"
+image: "guide-headless"
+order: 8
+kind: "guide"
+product_ids:
+  - "platform"
+solution_ids: []
+translations:
+  de-DE:
+    status: "published"
+    slug: "anmelden"
+    title: "Anmelden: Passkeys, Einmalcodes und Links per E-Mail"
+    summary: "So melden Sie sich über {{IDENTITY_NAME}} bei {{PRODUCT_NAME}} an: Passwort, Passkey, Einmalcode, Link per E-Mail und die Prüfung vor heiklen Aktionen."
+    body: |
+      Bei jeder Anwendung von {{PRODUCT_NAME}} melden Sie sich über {{IDENTITY_NAME}} an. Dieser Leitfaden beschreibt die Wege zur Anmeldung, die der Code einrichtet.
+
+      ## So funktioniert die Anmeldung
+      {{IDENTITY_NAME}} nutzt den offenen Standard OIDC. Mit OIDC überlässt eine Anwendung die Anmeldung einem eigenen Dienst. Ihr Passwort tippen Sie nur auf der Anmeldeseite von {{IDENTITY_NAME}} ein. Die Anwendungen bekommen es nie zu sehen.
+
+      ## Wege zur Anmeldung
+      - Ein Passwort hat mindestens 12 Zeichen. Es darf nicht Ihr Benutzername und nicht Ihre E-Mail-Adresse sein. Ihre letzten 5 Passwörter können Sie nicht erneut verwenden.
+      - Ein Passkey ersetzt das Passwort durch einen Schlüssel auf Ihrem Gerät. Passkeys folgen dem offenen Standard WebAuthn.
+      - Eine App auf Ihrem Telefon erzeugt sechsstellige Einmalcodes (TOTP). Das System fragt nur dann nach einem Code, wenn Sie einen eingerichtet haben.
+      - Sie können auch einen Link per E-Mail anfordern. Der Link gilt 5 Minuten, nur einmal und nur im selben Browser.
+
+      ## Regeln für Administratoren
+      Administratoren der Plattform melden sich immer mit einem Passkey oder einem Sicherheitsschlüssel an. Ein Einmalcode reicht für sie nicht aus.
+
+      ## Erneute Prüfung vor heiklen Aktionen
+      Vor einer heiklen Aktion prüft das System, wie alt Ihre Anmeldung ist. Ist sie älter als 5 Minuten, melden Sie sich erneut an. Ein Beispiel ist das Löschen Ihres Kontos.
+
+      ## Sitzungen
+      - Nach einer Stunde ohne Aktivität endet eine Sitzung, spätestens aber nach 24 Stunden.
+      - Wiederholte Fehlversuche bei der Anmeldung werden gebremst.
+      - Sie können Ihre eigenen Sitzungen ansehen und einzelne beenden. Dieser Teil ist mit einem laufenden Anmeldeserver noch nicht erprobt.
+
+      ## Regeln Ihres Unternehmens
+      - Die Passwort-Anmeldung direkt in Ihrer Firmenumgebung lässt sich abschalten. Dann läuft jede Anmeldung über {{IDENTITY_NAME}}.
+      - Ihr Unternehmen kann die Anmeldung über das eigene Firmenkonto zur Pflicht machen.
+      - Wer ein externes Konto verknüpft, braucht eine bestätigte E-Mail-Adresse und bestätigt erneut das eigene Passwort. Eine gleiche E-Mail-Adresse allein verknüpft nie zwei Konten.
+      - Die Anmeldung mit externen Konten ist vorbereitet, aber abgeschaltet.
+
+      ## Wenn Sie Ihren Schlüssel verlieren
+      Verlieren Sie Ihren Passkey oder Sicherheitsschlüssel, beantragen Sie die Wiederherstellung. Eine zweite Person prüft den Antrag und gibt ihn frei.
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu lesen Sie unter [Sichere Anmeldung, klare Rechte](feature:identity-access).
+  en-GB:
+    status: "published"
+    slug: "signing-in"
+    title: "Signing in: passkeys, one-time codes and email links"
+    summary: "How you sign in to {{PRODUCT_NAME}} through {{IDENTITY_NAME}}: password, passkey, one-time code, email link and the check before sensitive actions."
+    body: |
+      You sign in to every {{PRODUCT_NAME}} application through {{IDENTITY_NAME}}. This guide describes the ways to sign in that the code sets up.
+
+      ## How sign-in works
+      {{IDENTITY_NAME}} uses the open standard OIDC. With OIDC, an application leaves sign-in to a separate service. You type your password only on the {{IDENTITY_NAME}} sign-in page. The applications never see it.
+
+      ## Ways to sign in
+      - A password has at least 12 characters. It must not be your user name or your email address. You cannot reuse your last 5 passwords.
+      - A passkey replaces the password with a key on your device. Passkeys follow the open standard WebAuthn.
+      - An app on your phone creates 6-digit one-time codes (TOTP). The system asks for a code only if you have set one up.
+      - You can also ask for a link by email. The link is valid for 5 minutes, works once and only in the same browser.
+
+      ## Rules for administrators
+      Platform administrators always sign in with a passkey or a security key. A one-time code is not enough for them.
+
+      ## A second check before sensitive actions
+      Before a sensitive action, the system checks how old your sign-in is. If it is older than 5 minutes, you sign in again. Deleting your account is one example.
+
+      ## Sessions
+      - A session ends after one hour without activity, and after 24 hours at the latest.
+      - Repeated failed sign-in attempts are slowed down.
+      - You can see your own sessions and end a single one. This part has not been tried against a running sign-in server yet.
+
+      ## Rules of your company
+      - Password sign-in directly in your company site can be switched off. Then every sign-in goes through {{IDENTITY_NAME}}.
+      - Your company can make sign-in through its own company account mandatory.
+      - Linking an outside account needs a confirmed email address and your password again. A matching email address alone never links two accounts.
+      - Sign-in with outside accounts is prepared but switched off.
+
+      ## If you lose your key
+      If you lose your passkey or security key, you ask for recovery. A second person checks the request and approves it.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [Safe sign-in, clear rights](feature:identity-access).
+  tr-TR:
+    status: "published"
+    slug: "giris-yapmak"
+    title: "Giriş yapmak: geçiş anahtarı, tek kullanımlık kod ve e-posta bağlantısı"
+    summary: "{{PRODUCT_NAME}} ürününe {{IDENTITY_NAME}} ile girersiniz. Bu rehber parolayı, geçiş anahtarını, tek kullanımlık kodu ve e-posta bağlantısını anlatır."
+    body: |
+      {{PRODUCT_NAME}} uygulamalarının hepsine {{IDENTITY_NAME}} ile girersiniz. Bu rehber, kodun hazırladığı giriş yollarını anlatır.
+
+      ## Giriş nasıl çalışır?
+      {{IDENTITY_NAME}}, OIDC adlı açık standardı kullanır. OIDC ile bir uygulama giriş işini ayrı bir hizmete bırakır. Parolanızı yalnız {{IDENTITY_NAME}} giriş sayfasına yazarsınız. Uygulamalar parolanızı hiç görmez.
+
+      ## Giriş yolları
+      - Parola en az 12 karakter olmalıdır. Parola kullanıcı adınız ya da e-posta adresiniz olamaz. Son 5 parolanızı yeniden kullanamazsınız.
+      - Geçiş anahtarı, parolanın yerini alan bir anahtardır. Bu anahtar cihazınızda durur. Geçiş anahtarları WebAuthn adlı açık standarda uyar.
+      - Telefonunuzdaki bir uygulama 6 haneli tek kullanımlık kodlar üretir. Bu yönteme TOTP denir. Kod kurduysanız sistem girişte kodu sorar.
+      - Bir e-posta bağlantısı da isteyebilirsiniz. Bağlantı 5 dakika geçerlidir. Bağlantı bir kez ve yalnız aynı tarayıcıda çalışır.
+
+      ## Yöneticiler için kurallar
+      Platform yöneticileri her girişte geçiş anahtarı ya da güvenlik anahtarı kullanır. Tek kullanımlık kod onlar için yeterli değildir.
+
+      ## Önemli işlerden önce ikinci denetim
+      Sistem önemli bir işten önce girişinizin ne kadar eski olduğuna bakar. Giriş 5 dakikadan eskiyse yeniden giriş yaparsınız. Hesabınızı silmek böyle bir iştir.
+
+      ## Oturumlar
+      - Bir saat hiçbir şey yapmazsanız oturum kapanır.
+      - Oturum en geç 24 saatte kapanır.
+      - Sistem art arda yapılan hatalı girişleri yavaşlatır.
+      - Kendi oturumlarınızı görebilir ve birini kapatabilirsiniz. Bu bölüm çalışan bir giriş sunucusunda henüz denenmedi.
+
+      ## Şirketinizin kuralları
+      - Şirket sitenizin kendi parolalı girişi kapatılabilir. O zaman her giriş {{IDENTITY_NAME}} ile yapılır.
+      - Şirketiniz kendi şirket hesabıyla girişi zorunlu yapabilir.
+      - Dışarıdaki bir hesabı bağlamak için onaylı bir e-posta adresi gerekir. Siz de parolanızı yeniden yazarsınız. Aynı e-posta adresi tek başına iki hesabı hiç bağlamaz.
+      - Dışarıdaki hesaplarla giriş hazırdır ama kapalıdır.
+
+      ## Anahtarınızı kaybederseniz
+      Geçiş anahtarınızı ya da güvenlik anahtarınızı kaybederseniz kurtarma isteyin. İkinci bir kişi isteği denetler ve onaylar.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ayrıntılar [Güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır.

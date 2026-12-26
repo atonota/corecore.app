@@ -7,9 +7,12 @@ translations:
   de-DE:
     status: published
     title: Datenschutzhinweis
-    summary: Welche Daten diese Website verarbeitet und welche nicht. Sie setzt keine Cookies, verfolgt keine Besucher und lädt keine Skripte anderer Unternehmen.
+    summary: Welche Daten diese Website verarbeitet und welche nicht, wer verantwortlich ist und welche Unternehmen Daten verarbeiten, sobald das Produkt startet.
     body: |
-      Dieser Hinweis gilt nur für diese Website. Für das Produkt {{PRODUCT_NAME}} erscheint ein eigener Datenschutzhinweis.
+      Dieser Hinweis gilt für diese Website. Er nennt außerdem die Unternehmen, die Daten verarbeiten werden, sobald das Produkt {{PRODUCT_NAME}} startet. Für das Produkt erscheint zusätzlich ein eigener Datenschutzhinweis.
+
+      ### Verantwortlicher
+      Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Weitere Angaben stehen im [Impressum](page:impressum).
 
       ### Welche Daten erhebt diese Website?
       - Die Website setzt keine Cookies.
@@ -37,14 +40,42 @@ translations:
       ### Meldungen auf GitHub
       Fragen und Fehler zu dieser Website können Sie als Issue auf GitHub melden. Ein Issue ist öffentlich. Dafür gilt der [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
 
-      ### Verantwortlicher
-      Die Angaben zum Verantwortlichen finden Sie im [Impressum](page:impressum).
+      ### Wenn das Produkt startet
+      Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Heute verarbeitet das Produkt deshalb keine Daten von Kunden. Sobald es startet, gilt Folgendes:
+
+      - Ihre Firma entscheidet über die Daten ihrer Beschäftigten und Kunden. Wir verarbeiten diese Daten nur in ihrem Auftrag. Die Regeln dafür stehen im [Auftragsverarbeitungsvertrag](page:data_processing).
+      - Für die Daten Ihres Kundenkontos sind wir selbst verantwortlich, zum Beispiel für Rechnungen und Supportanfragen.
+      - Die Server stehen bei Hetzner, einem Hosting-Unternehmen mit Sitz in Deutschland, und bei Amazon Web Services (AWS). Die Region der AWS-Server ist noch nicht festgelegt.
+      - Bei jeder Anmeldung speichert das System die IP-Adresse und die Uhrzeit. Diese Anmeldeprotokolle bewahren wir 2 Jahre auf.
+      - Bei Käufen in der Türkei sind wir der Verkäufer. Die Zahlung läuft über iyzico. Unsere Rechnungen stellen wir als e-Fatura oder e-Arşiv aus.
+      - Bei Käufen außerhalb der Türkei ist Paddle der Verkäufer (Merchant of Record). Paddle nimmt die Zahlung entgegen und stellt die Rechnung aus. Dafür erhält Paddle die Angaben zu Kauf, Zahlung und Rechnung.
+
+      Die vollständige Liste steht auf der Seite [Unterauftragsverarbeiter](page:subprocessors).
+
+      ### Ihre Rechte
+      Welche Rechte Sie haben, hängt vom Gesetz Ihres Landes ab:
+
+      - **Türkei (KVKK, Art. 11):** Auskunft, Berichtigung, Löschung, Angabe der Empfänger im In- und Ausland, Widerspruch gegen eine allein automatisierte Auswertung und Schadensersatz.
+      - **EU (DSGVO) und Vereinigtes Königreich (UK GDPR):** Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.
+      - **Schweiz (revDSG):** Auskunft, Berichtigung, Löschung, Herausgabe Ihrer Daten und Beschwerde beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB).
+      - **Kalifornien (CCPA und CPRA):** Auskunft, Löschung, Berichtigung, Widerspruch gegen Verkauf oder Weitergabe und Schutz vor Benachteiligung.
+      - **Kanada (PIPEDA):** Auskunft, Berichtigung und Beschwerde beim Datenschutzbeauftragten Kanadas (OPC).
+      - **Australien (Privacy Act 1988):** Auskunft, Berichtigung und Beschwerde bei der australischen Datenschutzbehörde (OAIC).
+
+      Senden Sie Ihre Anfrage bitte schriftlich per Post an die Anschrift im Abschnitt „Verantwortlicher“. Wir antworten innerhalb der Frist, die Ihr Gesetz vorsieht. Nach dem KVKK sind das 30 Tage.
+
+      ### Was wir noch vorbereiten
+      - Die Schutzmaßnahmen für Übermittlungen in andere Länder bereiten wir vor. Dazu gehören die Standardvertragsklauseln der EU, der Zusatz für das Vereinigte Königreich und der Standardvertrag nach dem KVKK.
+      - Ein schriftlicher Ablauf für den Fall einer Datenpanne ist in Vorbereitung.
   en-GB:
     status: published
     title: Privacy notice
-    summary: Which data this website processes, and which it does not. It sets no cookies, does not track visitors and loads no scripts from other companies.
+    summary: Which data this website processes and which it does not, who is responsible, and which companies will process data once the product starts.
     body: |
-      This notice covers this website only. The {{PRODUCT_NAME}} product will have a privacy notice of its own.
+      This notice covers this website. It also names the companies that will process data once the {{PRODUCT_NAME}} product starts. The product will also have a privacy notice of its own.
+
+      ### Controller
+      The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. More details are in the [legal notice](page:impressum).
 
       ### What data does this website collect?
       - The website sets no cookies.
@@ -72,14 +103,48 @@ translations:
       ### Reports on GitHub
       You can report questions and errors about this website as an issue on GitHub. An issue is public. [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}) applies to it.
 
-      ### Controller
-      Details of the controller are in the [legal notice](page:impressum).
+      ### When the product starts
+      The {{PRODUCT_NAME}} environments are not installed yet. So the product processes no customer data today. Once it starts, the following applies:
+
+      - Your company decides about the data of its staff and customers. We process that data only on its behalf. The rules are in the [data processing agreement](page:data_processing).
+      - We are responsible ourselves for the data of your customer account, for example invoices and support requests.
+      - The servers run at Hetzner, a hosting company based in Germany, and at Amazon Web Services (AWS). The region of the AWS servers has not been decided yet.
+      - At every sign-in the system stores the IP address and the time. We keep these sign-in logs for 2 years.
+      - For purchases in Türkiye, we are the seller. Payment runs through iyzico. We issue our invoices as e-Fatura or e-Arşiv.
+      - For purchases outside Türkiye, Paddle is the seller (merchant of record). Paddle takes the payment and issues the invoice. For this, Paddle receives the purchase, payment and invoice details.
+
+      The full list is on the [sub-processors](page:subprocessors) page.
+
+      ### Your rights
+      Your rights depend on the law of your country:
+
+      - **Türkiye (KVKK, Article 11):** access, correction, erasure, the names of recipients in Türkiye and abroad, objection to a purely automated analysis, and compensation.
+      - **EU (GDPR) and United Kingdom (UK GDPR):** access, rectification, erasure, restriction, data portability, objection and a complaint to a supervisory authority.
+      - **Switzerland (nFADP):** access, correction, erasure, a copy of your data and a complaint to the Federal Data Protection and Information Commissioner (FDPIC).
+      - **California (CCPA and CPRA):** to know, to delete, to correct, to opt out of sale or sharing, and not to be treated worse for using these rights.
+      - **Canada (PIPEDA):** access, correction and a complaint to the Office of the Privacy Commissioner of Canada (OPC).
+      - **Australia (Privacy Act 1988):** access, correction and a complaint to the Office of the Australian Information Commissioner (OAIC).
+
+      Please send your request in writing by post to the address in the “Controller” section. We reply within the time your law sets. Under the KVKK this is 30 days.
+
+      ### What we are still preparing
+      - We are preparing the safeguards for transfers to other countries. They include the EU standard contractual clauses, the UK addendum and the standard contract under the KVKK.
+      - A written procedure for a data breach is being prepared.
   tr-TR:
     status: published
     title: Gizlilik bildirimi
-    summary: Bu site hangi verileri işler, hangilerini işlemez? Site çerez kullanmaz, ziyaretçileri izlemez ve başka şirketlerin betiklerini yüklemez.
+    summary: Bu site hangi verileri işler, hangilerini işlemez? Sorumlu kimdir? Ürün başlayınca hangi şirketler veri işler? Bu sayfa bu soruları yanıtlar.
     body: |
-      Bu bildirim yalnız bu siteyi kapsar. {{PRODUCT_NAME}} ürünü için ayrı bir gizlilik bildirimi yayımlanacak.
+      Bu bildirim bu siteyi kapsar. Bildirim, {{PRODUCT_NAME}} ürünü başlayınca veri işleyecek şirketleri de sayar. Ürün için ayrıca kendi gizlilik bildirimi yayımlanacak.
+
+      ### Veri sorumlusu
+      Veri sorumlusu, verinin neden ve nasıl işleneceğine karar veren kişidir. Bu sitenin veri sorumlusu şu şirkettir:
+
+      **{{COMPANY_NAME}}**
+
+      {{COMPANY_ADDRESS}}
+
+      Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
 
       ### Bu site hangi verileri toplar?
       - Site çerez kullanmaz.
@@ -107,5 +172,30 @@ translations:
       ### GitHub üzerinden bildirimler
       Bu siteyle ilgili soruları ve hataları GitHub'da bildirebilirsiniz. Bu bildirimin adı “issue” olur. Issue herkese açıktır. Issue için [GitHub gizlilik bildirimi]({{GITHUB_PRIVACY_URL}}) geçerlidir.
 
-      ### Veri sorumlusu
-      Veri sorumlusuna ilişkin bilgiler [künyede](page:impressum) yer alır.
+      ### Ürün başlayınca
+      {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden ürün bugün hiçbir müşteri verisi işlemez. Ürün başlayınca şu kurallar geçerli olacak:
+
+      - Şirketiniz çalışanlarının ve müşterilerinin verisine kendisi karar verir. Biz bu veriyi yalnız şirketiniz adına işleriz. Kurallar [veri işleme sözleşmesinde](page:data_processing) yazar.
+      - Müşteri hesabınızın verisinden biz sorumluyuz. Faturalar ve destek talepleri bu veriye örnektir.
+      - Sunucular Hetzner'de ve Amazon Web Services'te (AWS) durur. Hetzner, merkezi Almanya'da olan bir barındırma şirketidir. AWS sunucularının bölgesi henüz belirlenmedi.
+      - Sistem her girişte IP adresini ve saati kaydeder. Biz bu giriş kayıtlarını 2 yıl saklarız.
+      - Türkiye'deki satışlarda satıcı biziz. Ödeme iyzico üzerinden yapılır. Faturalarımızı e-Fatura ya da e-Arşiv olarak düzenleriz. E-Fatura ve e-Arşiv, Türkiye'deki elektronik fatura türleridir.
+      - Türkiye dışındaki satışlarda satıcı Paddle olur. Bu rolün adı “merchant of record” şeklindedir. Paddle ödemeyi alır ve faturayı düzenler. Bunun için Paddle satış, ödeme ve fatura bilgilerini alır.
+
+      Tam liste [Alt veri işleyenler](page:subprocessors) sayfasındadır.
+
+      ### Haklarınız
+      Haklarınız ülkenizin yasasına göre değişir. Yasalar size şu hakları verir:
+
+      - **Türkiye (KVKK madde 11):** Verinizi öğrenebilirsiniz. Verinin düzeltilmesini ya da silinmesini isteyebilirsiniz. Verinin yurt içinde ve yurt dışında kime aktarıldığını sorabilirsiniz. Yalnız otomatik bir incelemenin sonucuna itiraz edebilirsiniz. Zarar görürseniz zararın giderilmesini isteyebilirsiniz.
+      - **AB (GDPR) ve Birleşik Krallık (UK GDPR):** Verinizi öğrenebilir, düzeltebilir ve sildirebilirsiniz. İşlemeyi sınırlatabilir ve verinizi başka yere taşıyabilirsiniz. İşlemeye itiraz edebilirsiniz. Bir denetim kurumuna da şikâyet edebilirsiniz.
+      - **İsviçre (nFADP):** Verinizi öğrenebilir, düzeltebilir ve sildirebilirsiniz. Verinizin bir kopyasını isteyebilirsiniz. İsviçre veri koruma kurumuna da şikâyet edebilirsiniz. Kurumun kısa adı FDPIC'tir.
+      - **Kaliforniya (CCPA ve CPRA):** Verinizi öğrenebilir, sildirebilir ve düzeltebilirsiniz. Verinizin satılmasını ya da paylaşılmasını durdurabilirsiniz. Bu hakları kullandığınız için size kötü davranılamaz.
+      - **Kanada (PIPEDA):** Verinizi öğrenebilir ve düzeltebilirsiniz. Kanada gizlilik kurumuna da şikâyet edebilirsiniz. Kurumun kısa adı OPC'dir.
+      - **Avustralya (Privacy Act 1988):** Verinizi öğrenebilir ve düzeltebilirsiniz. Avustralya gizlilik kurumuna da şikâyet edebilirsiniz. Kurumun kısa adı OAIC'dir.
+
+      Başvurunuzu “Veri sorumlusu” bölümündeki adrese posta ile gönderin. Biz yasanızın verdiği süre içinde yanıt veririz. KVKK'ya göre bu süre 30 gündür.
+
+      ### Hazırladığımız konular
+      - Biz yurt dışına aktarım için güvenceleri hazırlıyoruz. AB'nin standart sözleşmesi bu güvencelerden biridir. Birleşik Krallık eki ve KVKK'nın standart sözleşmesi de bu güvencelerdendir.
+      - Biz veri ihlali için yazılı bir süreç hazırlıyoruz. Veri ihlali, verinin izinsiz kişilerin eline geçmesidir.
