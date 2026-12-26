@@ -2,8 +2,8 @@
 import Wordmark from './Wordmark.astro';
 import { FOOTER } from '../data/registry.mjs';
 import { t } from '../i18n/index.mjs';
-import { getModel, href } from '../lib/site';
-import { COMPANY, SOCIAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
+import { getModel, href, SHOWN_COMPANY as COMPANY } from '../lib/site';
+import { SOCIAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
 
 interface Props {
   locale: string;
