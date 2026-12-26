@@ -107,7 +107,6 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
     <link rel="author" href={`${base}humans.txt`} />
-    <meta name="tdm-reservation" content="1" />
     {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForHtml(jsonLd)} />}
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>

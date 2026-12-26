@@ -1,5 +1,7 @@
-// Crawler policy (owner's decision, 1 December 2026): search engines and AI search or user-fetch bots may
-// read the site; crawlers that collect text for model training or datasets may not.
+// Crawler policy (owner's decision, 26 December 2026, replaces the decision of 1 December 2026):
+// every crawler may read the site. Search engines, AI search and user-fetch bots may read and cite it.
+// AI model training and dataset crawlers may read it and learn from it too. Do not add a Disallow rule
+// or a training reservation for any bot. The two lists only name the bots; robots.txt allows both.
 export const SEARCH_BOTS = [
   'Googlebot',
   'Bingbot',
@@ -13,6 +15,7 @@ export const SEARCH_BOTS = [
   'PerplexityBot',
   'Perplexity-User',
 ];
+// AI model training and dataset crawlers: allowed (owner's decision, 26 December 2026).
 export const TRAINING_BOTS = [
   'GPTBot',
   'ClaudeBot',

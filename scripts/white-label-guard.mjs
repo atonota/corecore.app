@@ -25,7 +25,7 @@ const PHRASE = new Map();
 for (const [family, hashes] of Object.entries(DATA.phrases ?? {})) for (const h of hashes) PHRASE.set(h, family);
 const LENGTHS = [...new Set(DATA.substringLengths)].sort((a, b) => a - b);
 
-// Crawler user-agent names stay in robots.txt and ai.txt: they block crawlers and say nothing about the stack.
+// Crawler user-agent names stay in robots.txt and ai.txt: they name the allowed crawlers and say nothing about the stack.
 // src/data/crawlers.mjs is the list both files are built from. Only the AI family is skipped there.
 const CRAWLER_FILES = new Set(['robots.txt', 'ai.txt', 'crawlers.mjs']);
 const CRAWLER_FAMILY = 'F6-ai';

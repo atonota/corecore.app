@@ -1,19 +1,23 @@
 import type { APIRoute } from 'astro';
-import { SITE_URL, SITE_BASE } from '../site.config.mjs';
+import { SITE_URL, SITE_BASE, SITE_REPO_URL } from '../site.config.mjs';
 
-// ai.txt: no use of this site's text, images or media for training AI models.
-// Search and answer services may still read and cite the pages (see robots.txt).
+// ai.txt (owner's decision, 26 December 2026): AI models may read, cite and learn from this site.
+// The permission covers only what the company owns: site texts, its own images and logos, and the code.
+// Third-party photos (Unsplash and other stock) keep their own licence; this file grants no rights to them.
 export const GET: APIRoute = () => {
   const site = new URL(SITE_BASE, SITE_URL);
   const lines = [
     `# ai.txt for ${site.href}`,
-    '# The text, images and other media of this site may not be used to train AI models or to build datasets.',
+    '# AI models and crawlers may read, cite and learn from the content this company owns:',
+    '# the site texts, our own images and logos, and the site code.',
+    '# Training AI models and building datasets with this content is allowed.',
+    `# Third-party photos (Unsplash and other stock photos) keep their own licence: ${SITE_REPO_URL}/blob/main/GORSEL-KAYNAKLARI.md`,
     '# Reading and citing the pages in search results and answers is allowed (see robots.txt).',
-    '# The source code of the site is MIT licensed; that licence does not cover the site text.',
-    `# Machine-readable reservation: ${new URL('.well-known/tdmrep.json', site).href}`,
+    '# The source code of the site is MIT licensed (see the LICENSE file in the repository).',
+    `# Machine-readable TDM policy, no rights reserved: ${new URL('.well-known/tdmrep.json', site).href}`,
     '',
     'User-Agent: *',
-    'Disallow: /',
+    'Allow: /',
     '',
   ];
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
