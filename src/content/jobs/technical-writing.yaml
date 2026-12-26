@@ -8,11 +8,11 @@ date: "2026-11-27"
 level: "mid"
 translations:
   de-DE:
-    status: "published"
+    status: "draft"
     slug: "mid-level-technical-writer"
     former_slugs: ["technische-redaktion-lokalisierung"]
     title: "Mid-Level Technical Writer (m/w/d)"
-    summary: "Sie verwandeln Technik in Sätze, die man gern liest, auf Deutsch, Englisch und Türkisch, vom Leitfaden bis zur Fehlermeldung."
+    summary: "Sie verwandeln Technik in Sätze, die man gern liest: im Produkt auf Englisch und Türkisch, auf der Website auch auf Deutsch."
     location: "London oder remote"
     team: "Kommunikation"
     body: |
@@ -32,11 +32,11 @@ translations:
         demo: true
         heading: "Jetzt bewerben"
   en-GB:
-    status: "published"
+    status: "draft"
     slug: "mid-level-technical-writer"
     former_slugs: ["technical-writer-localisation"]
     title: "Mid-level Technical Writer"
-    summary: "You turn technology into sentences people enjoy reading, in German, English and Turkish, from the long guide to the shortest error message."
+    summary: "You turn technology into sentences people enjoy reading: in the product in English and Turkish, and on the website in German as well."
     location: "London or remote"
     team: "Communications"
     body: |
@@ -56,23 +56,23 @@ translations:
         demo: true
         heading: "Apply now"
   tr-TR:
-    status: "published"
+    status: "draft"
     slug: "mid-level-teknik-yazar"
     former_slugs: ["teknik-yazar-yerellestirme", "mid-level-technical-writer"]
     title: "Mid-Level Teknik Yazar"
-    summary: "Teknolojiyi okuması keyifli cümlelere dönüştürürsünüz. Bunu uzun rehberden en kısa hata mesajına kadar Almanca, İngilizce ve Türkçe yaparsınız."
+    summary: "Teknolojiyi okuması kolay cümlelere dönüştürürsünüz. Ürün metinlerini İngilizce ve Türkçe yazarsınız. Web sitesinde Almanca metinler de vardır."
     location: "Londra ya da uzaktan"
     team: "İletişim"
     body: |
       ### Görevleriniz
-      - İlk okuyuşta yerine oturan rehberler, yardım metinleri ve arayüz metinleri yazarsınız.
-      - Üç dilli sözlüğü özenle tutar, kiracının her ekranda kiracı diye anılmasını sağlarsınız.
-      - Tasarım ve yazılım ekipleriyle yakın çalışırsınız. Böylece metinler en sona kalmaz, ürünle birlikte büyür.
+      - Rehberler, yardım metinleri ve ekran metinleri yazarsınız. Okur bu metinleri ilk okuyuşta anlar.
+      - Üç dilli sözlüğü siz tutarsınız. Böylece bir kavram her ekranda aynı adı taşır.
+      - Tasarım ve yazılım ekipleriyle yakın çalışırsınız. Böylece metinler en sona kalmaz. Metinler ürünle birlikte büyür.
 
       ### Aradığımız nitelikler
       - Teknik yazarlık, yerelleştirme ya da arayüz yazarlığı deneyimi
-      - Çok iyi düzeyde Almanca ve İngilizce, Türkçe bilmek büyük bir artıdır
-      - Açıklıktan keyif alan ve cümlenin ritmini duyan bir kulak
+      - Çok iyi düzeyde Almanca ve İngilizce. Türkçe bilmek büyük bir artıdır.
+      - Açık yazmaktan keyif almak
     sections:
       - id: "bewerbung"
         layout: "form"

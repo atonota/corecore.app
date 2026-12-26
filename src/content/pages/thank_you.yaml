@@ -22,7 +22,7 @@ translations:
   tr-TR:
     status: published
     title: İlginiz için teşekkür ederiz
-    summary: "Bu form henüz bir önizleme: Hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize şimdilik lütfen e-postayla yazın."
+    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize şimdilik lütfen e-postayla yazın.
     body: |
       Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
 

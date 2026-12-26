@@ -15,6 +15,7 @@ export const LOCALE_CODES = LOCALES.map((l) => l.code);
 export const PAGES = {
   home: { parent: null, paths: { 'de-DE': '', 'en-GB': '', 'tr-TR': '' } },
   products: { parent: 'home', paths: { 'de-DE': '/produkte', 'en-GB': '/products', 'tr-TR': '/urunler' } },
+  platform: { parent: 'home', paths: { 'de-DE': '/plattform', 'en-GB': '/platform', 'tr-TR': '/platform' } },
   services: { parent: 'home', paths: { 'de-DE': '/dienstleistungen', 'en-GB': '/services', 'tr-TR': '/hizmetler' } },
   solutions: { parent: 'home', paths: { 'de-DE': '/loesungen', 'en-GB': '/solutions', 'tr-TR': '/cozumler' } },
   customers: { parent: 'home', paths: { 'de-DE': '/kundengeschichten', 'en-GB': '/customer-stories', 'tr-TR': '/musteri-hikayeleri' } },
@@ -51,6 +52,7 @@ export const PAGES = {
 /** Detail templates: collection, listing page and path pattern per locale. */
 export const DETAILS = {
   product: { collection: 'products', parent: 'products', paths: { 'de-DE': '/produkte/{slug}', 'en-GB': '/products/{slug}', 'tr-TR': '/urunler/{slug}' } },
+  feature: { collection: 'features', parent: 'platform', paths: { 'de-DE': '/plattform/{slug}', 'en-GB': '/platform/{slug}', 'tr-TR': '/platform/{slug}' } },
   service: {
     collection: 'services',
     parent: 'services',
@@ -74,7 +76,7 @@ export const DETAILS = {
 /** Header navigation. Dropdowns hide pages that are not published and disappear when empty. */
 export const HEADER = {
   navigation: [
-    { id: 'offerings_menu', type: 'dropdown', label: 'header.offerings', pages: ['products', 'services'] },
+    { id: 'offerings_menu', type: 'dropdown', label: 'header.offerings', pages: ['products', 'platform', 'services'] },
     { id: 'solutions_link', type: 'link', page: 'solutions' },
     { id: 'customers_link', type: 'link', page: 'customers' },
     { id: 'resources_menu', type: 'dropdown', label: 'header.resources', pages: ['resources', 'news', 'support'] },
@@ -91,7 +93,7 @@ export const HEADER = {
 /** Footer columns and bottom links. Empty columns are removed. */
 export const FOOTER = {
   columns: [
-    { id: 'explore', label: 'footer.explore', pages: ['products', 'services', 'solutions', 'customers'] },
+    { id: 'explore', label: 'footer.explore', pages: ['products', 'platform', 'services', 'solutions', 'customers'] },
     { id: 'resources', label: 'footer.resources', pages: ['resources', 'news', 'support'] },
     { id: 'company', label: 'footer.company', pages: ['company', 'careers', 'partners', 'suppliers', 'contact'] },
     { id: 'trust', label: 'footer.trust', pages: ['trust', 'responsibility', 'governance', 'investors', 'speak_up'] },

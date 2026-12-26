@@ -10,80 +10,130 @@ product_ids:
   - "webshop"
 service_ids:
   - "integration"
-demo: true
 translations:
   de-DE:
     status: "published"
     slug: "handel"
     title: "Handel"
-    summary: "Filialen, Kundenkontakte und Onlineverkauf in einem Panel – damit die Kasse in der Altstadt und der Onlineshop dieselbe Kundschaft kennen."
+    summary: "Was die Plattform heute für Händler mit Filialen bietet und was geplant ist. CRM und Webshop sind noch nicht im Code, die Grundlage schon."
     metric:
-      value: "-60 %"
-      label: "Doppelte Kundendatensätze"
+      value: "14"
+      label: "Tage Testphase, danach nur noch Lesen (im Code)"
     body: |
-      ### Für wen?
-      Für Händler mit mehreren Filialen und einem eigenen Onlineshop.
+      ## Für wen?
+      Für Händler mit mehreren Filialen und einem eigenen Onlineverkauf.
 
-      ### Das Problem
-      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen. Was die Filiale über ihre Stammkundschaft weiß, erfährt der Onlineshop nie.
+      ## Das Problem
+      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen. Zahlen werden von einem Bildschirm in den nächsten abgetippt.
+
+      ## Was die Plattform heute im Code bietet
+      - Jedes Unternehmen hat eine eigene Datenbank. Kein anderes Unternehmen sieht Ihre Daten.
+      - Zugriffsregeln grenzen Datensätze ein, zum Beispiel auf die eigene Filiale. Einzelne Felder lassen sich je Rolle schließen.
+      - Offene Schnittstellen verbinden andere Systeme. Es gibt 27 OpenAPI-Verträge mit 241 Operationen, gezählt am 25. Dezember 2026. Mehr dazu unter [Offene Schnittstellen für Ihre Systeme](feature:api-sdk).
+      - Signierte Webhooks melden Ereignisse an andere Systeme. Ein Webhook ist eine Nachricht, die beim Ereignis von selbst verschickt wird.
+      - Das System prüft eine Tabellendatei vor dem Import. Beim Export als CSV entschärft es Formeln in Zellen.
+      - Zahlen, Datum und Währung erscheinen im türkischen Format. Beträge in Fremdwährung werden mit ihrer Quelle gespeichert. Mehr dazu unter [Gemacht für die Türkei](feature:localisation).
+
+      ## Was geplant ist
+      - [CRM](product:crm) für Kundenkontakte ist geplant. Es ist noch nicht im Code.
+      - [Webshop](product:webshop) für den Onlineverkauf ist geplant. Er ist noch nicht im Code.
+      - Die elektronische Rechnung für die Türkei ist geplant.
+      - Ein Modul speziell für Filialen oder Kassen gibt es nicht.
+
+      ## Stand
+      Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Der Ansatz in drei Schritten"
         items:
-          - title: "Ein Panel"
-            text: "Die Filialverwaltung öffnet sich in diesem Panel. CRM und Webshop sind geplant und kommen hinzu, sobald sie verfügbar sind."
+          - title: "Heute die Grundlage"
+            text: "Getrennte Daten, klare Rechte und offene Schnittstellen sind im Code. CRM und Webshop sollen darauf aufbauen. Beide sind geplant."
           - title: "Klare Berechtigungen"
-            text: "Jede Filiale sieht nur ihre eigenen Daten. Die Zentrale sieht das ganze Bild."
+            text: "Eine Zugriffsregel kann Datensätze auf eine Filiale eingrenzen. Die Zentrale kann alle Filialen sehen."
           - title: "Anbindung"
-            text: "Bestehende Kassensysteme werden über die API angebunden. Was an der Kasse geschieht, steht kurz darauf im Panel."
+            text: "Bestehende Systeme, etwa eine Kasse, lassen sich über die API anbinden. Eine solche Anbindung ist ein Integrationsprojekt. Die Dienstleistung dafür ist geplant."
   en-GB:
     status: "published"
     slug: "retail"
     title: "Retail"
-    summary: "Branches, customer contacts and online sales in one panel – so the till in the old town and the online shop know the same customers."
+    summary: "What the platform offers retailers with branches today and what is planned. CRM and Webshop are not in the code yet, the foundation is."
     metric:
-      value: "-60%"
-      label: "Duplicate customer records"
+      value: "14"
+      label: "day trial, then read-only (in the code)"
     body: |
-      ### Who is it for?
-      For retailers with several branches and an online shop of their own.
+      ## Who is it for?
+      For retailers with several branches and online sales of their own.
 
-      ### The problem
-      Customer data, orders and staff planning live in separate systems. What a branch knows about its regulars, the online shop never learns.
+      ## The problem
+      Customer data, orders and staff planning sit in separate systems. Figures are retyped from one screen into the next.
+
+      ## What the platform offers in the code today
+      - Every company has its own database. No other company sees your data.
+      - Access rules narrow records, for example to the user's own branch. Single fields can be closed per role.
+      - Open interfaces connect other systems. There are 27 OpenAPI contracts with 241 operations, counted on 25 December 2026. More under [Open interfaces for your systems](feature:api-sdk).
+      - Signed webhooks report events to other systems. A webhook is a message that is sent automatically when an event happens.
+      - The system checks a table file before the import. When exporting as CSV, it neutralises formulas in cells.
+      - Numbers, dates and currency appear in Turkish format. Amounts in a foreign currency are stored with their source. More under [Made for Türkiye](feature:localisation).
+
+      ## What is planned
+      - [CRM](product:crm) for customer contacts is planned. It is not in the code yet.
+      - [Webshop](product:webshop) for online sales is planned. It is not in the code yet.
+      - Electronic invoicing for Türkiye is planned.
+      - There is no module specifically for branches or tills.
+
+      ## Status
+      The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "The approach in three steps"
         items:
-          - title: "One panel"
-            text: "Branch management opens in this panel. CRM and Webshop are planned and will join as soon as they are available."
+          - title: "The foundation today"
+            text: "Separate data, clear rights and open interfaces are in the code. CRM and Webshop are meant to build on them. Both are planned."
           - title: "Clear permissions"
-            text: "Each branch sees only its own data. Head office sees the whole picture."
+            text: "An access rule can narrow records to one branch. Head office can see all branches."
           - title: "Connection"
-            text: "Existing till systems connect through the API. What happens at the till appears in the panel shortly afterwards."
+            text: "Existing systems, such as a till, can be connected through the API. Such a connection is an integration project. The service for it is planned."
   tr-TR:
     status: "published"
     slug: "perakende"
     title: "Perakende"
-    summary: "Şubeler, müşteri ilişkileri ve internetten satış tek panelde. Böylece çarşıdaki kasa da internet mağazası da aynı müşterileri tanır."
+    summary: "Platform şubeli perakendecilere bugün neler sunuyor? Neler planlandı? CRM ve Webshop henüz kodda yok, ama temel hazır."
     metric:
-      value: "-%60"
-      label: "Yinelenen müşteri kaydı"
+      value: "14"
+      label: "günlük deneme süresi vardır. Sonra uygulama salt okunur olur"
     body: |
-      ### Kimler için?
-      Birden çok şubesi ve kendine ait bir internet mağazası olan perakendeciler için.
+      ## Kimler için?
+      Bu çözüm, birden çok şubesi olan perakendeciler içindir. Bu şirketler internetten de satış yapar.
 
-      ### Sorun
-      Müşteri verileri, siparişler ve personel planlaması ayrı sistemlerde yaşar. Bir şubenin müdavimleri hakkında bildiklerini internet mağazası hiçbir zaman öğrenmez.
+      ## Sorun
+      Müşteri verileri, siparişler ve personel planı ayrı sistemlerde durur. Çalışanlar rakamları bir ekrandan öbür ekrana elle yazar.
+
+      ## Platform bugün kodda neler sunuyor?
+      - Her şirketin ayrı bir veritabanı vardır. Başka hiçbir şirket sizin verinizi görmez.
+      - Erişim kuralı kayıtları daraltır. Örneğin kayıtları kişinin kendi şubesiyle sınırlar. Yönetici tek tek alanları belli rollere kapatabilir.
+      - Açık bağlantılar başka sistemleri platforma bağlar. Kodda 27 OpenAPI sözleşmesi ve 241 işlem vardır. Bu sayım 25 Aralık 2026 Cuma günü yapıldı. OpenAPI, bağlantıları tarif eden açık bir standarttır. Ayrıntılar [sistemleriniz için açık bağlantılar](feature:api-sdk) sayfasındadır.
+      - İmzalı web kancaları olayları başka sistemlere bildirir. Web kancası, bir olay olunca kendiliğinden giden mesajdır.
+      - Sistem tablo dosyasını aktarımdan önce denetler. Sistem CSV dosyasındaki formülleri dışa aktarırken etkisiz yapar. CSV, tablo verisini taşıyan düz metin dosyasıdır.
+      - Sayılar, tarihler ve para tutarları Türkiye biçimiyle görünür. Sistem yabancı paradaki tutarı kaynağıyla birlikte saklar. Ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+
+      ## Neler planlandı?
+      - Müşteri ilişkileri için [CRM](product:crm) planlandı. CRM henüz kodda yok.
+      - İnternetten satış için [Webshop](product:webshop) planlandı. Webshop henüz kodda yok.
+      - Türkiye için elektronik fatura planlandı.
+      - Şubeye ya da kasaya özel bir modül yoktur.
+
+      ## Bugünkü durum
+      Platformun kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Üç adımda çözüm"
         items:
-          - title: "Tek panel"
-            text: "Şube yönetimi bu panelde açılır. CRM ve Webshop planlandı. İkisi de hazır olur olmaz bu panele katılacak."
-          - title: "Net yetkiler"
-            text: "Her şube yalnızca kendi verisini görür. Genel merkez ise resmin tamamını görür."
+          - title: "Bugün hazır olan temel"
+            text: "Ayrı veri, açık yetkiler ve açık bağlantılar kodda hazırdır. CRM ve Webshop bu temelin üstüne kurulacak. İkisi de planlandı."
+          - title: "Açık yetkiler"
+            text: "Erişim kuralı kayıtları tek bir şubeyle sınırlayabilir. Genel merkez bütün şubeleri görebilir."
           - title: "Bağlantı"
-            text: "Var olan kasa sistemleri API üzerinden bağlanır. Kasada olan biten, kısa bir süre sonra panelde görünür."
+            text: "Kasa gibi mevcut sistemler API üzerinden bağlanabilir. API, programların birbiriyle konuştuğu kapıdır. Böyle bir bağlantı bir entegrasyon işidir. Bu hizmet planlandı."

@@ -8,16 +8,16 @@ date: "2026-11-25"
 level: "senior"
 translations:
   de-DE:
-    status: "published"
+    status: "draft"
     slug: "senior-devops-engineer"
     former_slugs: ["plattformbetrieb-devops"]
     title: "Senior DevOps Engineer (m/w/d)"
-    summary: "Sie sorgen dafür, dass die Server hinter jeder Firmenumgebung ruhig und sicher laufen: mit Testumgebungen, Sicherungen und Updates, die bereitstehen, lange bevor jemand sie vermisst."
+    summary: "Sie helfen unserer DevOps-Leitung, die Server hinter jeder Firmenumgebung ruhig und sicher zu betreiben: mit Testumgebungen, Sicherungen und Updates."
     location: "Berlin oder remote"
     team: "Plattform & Betrieb"
     body: |
       ### Ihre Aufgaben
-      - Sie betreiben die Plattform in Rechenzentren in der EU und bauen die Testumgebungen alpha, beta und rc so, dass jede Änderung denselben Weg nimmt.
+      - Sie helfen unserer DevOps-Leitung, die Umgebungen alpha, beta, rc und prod bei einem europäischen Cloud-Anbieter zu installieren. Jede Änderung nimmt dabei denselben Weg.
       - Sie automatisieren Sicherungen und proben die Wiederherstellung, bis sie langweilig wird. Genau dann ist sie zuverlässig.
       - Sie schreiben Betriebshandbücher, mit denen auch die Kollegin um drei Uhr nachts den richtigen Hebel findet.
 
@@ -32,16 +32,16 @@ translations:
         demo: true
         heading: "Jetzt bewerben"
   en-GB:
-    status: "published"
+    status: "draft"
     slug: "senior-devops-engineer"
     former_slugs: ["platform-operations-devops"]
     title: "Senior DevOps Engineer"
-    summary: "You keep the servers beneath every company site calm and secure: test environments, backups and updates, long before anyone misses them."
+    summary: "You help our DevOps lead keep the servers beneath every company site calm and secure: test environments, backups and updates."
     location: "Berlin or remote"
     team: "Platform & Operations"
     body: |
       ### Your tasks
-      - You run the platform in EU data centres and shape the alpha, beta and rc test environments so that every change travels the same road.
+      - You help our DevOps lead install the alpha, beta, rc and prod environments with a European cloud provider, so that every change travels the same road.
       - You automate backups and rehearse restores until they become boring. That is precisely when they become reliable.
       - You write runbooks that let a colleague find the right lever at three in the morning.
 
@@ -56,23 +56,23 @@ translations:
         demo: true
         heading: "Apply now"
   tr-TR:
-    status: "published"
+    status: "draft"
     slug: "kidemli-devops-muhendisi"
     former_slugs: ["platform-operasyon-devops"]
     title: "Kıdemli DevOps Mühendisi"
-    summary: "Her şirket sitesinin altındaki sunucuları sakin ve güvenli tutarsınız. Test ortamları, yedekler ve güncellemeler, kimse aramadan yerinde olur."
+    summary: "Şirket sitelerinin altındaki sunucuları güvenli tutarsınız. Bu işte DevOps sorumlumuza yardım edersiniz. Test ortamları ve yedekler de sizin işinizdir."
     location: "Berlin ya da uzaktan"
     team: "Platform ve operasyon"
     body: |
       ### Görevleriniz
-      - Platformu AB'deki veri merkezlerinde işletir, alpha, beta ve rc test ortamlarını her değişikliğin aynı yoldan geçeceği biçimde kurarsınız.
-      - Yedeklemeyi otomatikleştirir, geri yüklemeyi sıradanlaşana kadar prova edersiniz. Güvenilirlik tam da o noktada başlar.
-      - Gece üçte nöbetteki arkadaşınızın doğru düğmeye basmasını sağlayan işletim kılavuzları yazarsınız.
+      - DevOps sorumlumuzun ortamları kurmasına yardım edersiniz. Ortamların adları alpha, beta, rc ve prod'dur. Ortamlar Avrupa'da bir bulut sağlayıcısında kurulur. Her değişiklik bu ortamlardan aynı sırayla geçer.
+      - Yedeklemeyi otomatik hâle getirirsiniz. Geri yüklemeyi sık sık denersiniz. Deneme sıradan olunca güvenilirlik başlar.
+      - İşletim kılavuzları yazarsınız. Gece üçte nöbetteki arkadaşınız bu kılavuzla doğru düğmeyi bulur.
 
       ### Aradığımız nitelikler
       - Linux, konteynerler ve kod olarak altyapı konusunda birkaç yıllık deneyim
-      - Kriz anında soğukkanlılık ve her müdahaleyi kayda geçirme alışkanlığı
-      - İyi düzeyde Almanca ya da İngilizce, Türkçe bilmek artıdır
+      - Kriz anında sakin kalmak ve her müdahaleyi kayda geçirmek
+      - İyi düzeyde Almanca ya da İngilizce. Türkçe bilmek artıdır.
     sections:
       - id: "bewerbung"
         layout: "form"

@@ -3,66 +3,118 @@ type: product
 owner: product-owner
 image: product-platform
 order: 1
-stage: progress
+stage: ready
 translations:
   de-DE:
     status: published
     slug: plattform
     title: "{{PRODUCT_NAME}}-Plattform"
-    summary: Ein Panel für alle Anwendungen Ihres Unternehmens – mit Rollen, Berichten und einem KI-Assistenten, der Vorschläge macht und erst nach Ihrer Freigabe handelt.
+    summary: Die Grundlage für alle Anwendungen. Getrennte Daten je Firma, sichere Anmeldung, Rechte bis zum Feld und KI, die erst nach Ihrer Freigabe handelt.
     body: |
-      Viele Unternehmen arbeiten mit einem Flickenteppich aus Programmen. Jedes verlangt eine eigene Anmeldung und hat eine eigene Bedienlogik. Die {{PRODUCT_NAME}}-Plattform führt die Anwendungen in einem gemeinsamen Panel zusammen.
+      Viele Firmen arbeiten mit vielen Programmen. Jedes hat eine eigene Anmeldung und eigene Regeln. Die {{PRODUCT_NAME}}-Plattform gibt allen Anwendungen dieselbe Grundlage. Dazu gehören Anmeldung, Rechte, KI mit Freigabe, Abo und Datenschutz.
 
-      Listen und Formulare entstehen aus Belegdefinitionen. Eine Belegdefinition beschreibt, aus welchen Feldern ein Datensatz besteht, und das Panel baut daraus die Oberfläche. Deshalb sieht jede Anwendung gleich aus und lässt sich gleich bedienen.
+      Jede Firma erhält eine eigene Site mit eigener Datenbank. Listen und Formulare entstehen aus Datentypen. Ein Datentyp beschreibt, aus welchen Feldern ein Datensatz besteht. Deshalb sehen die Anwendungen gleich aus und lassen sich gleich bedienen.
+
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "Was ist {{PRODUCT_NAME}}?"
-        intro: "{{PRODUCT_NAME}} ist eine quelloffene Plattform für Unternehmensanwendungen. Sie vereint Anwendungen wie {{FIRST_APP_NAME}} in einem Panel, das zuerst für das Smartphone gebaut wird, und ihr KI-Assistent handelt erst, wenn eine Person zugestimmt hat. {{PRODUCT_NAME}} ist noch nicht verfügbar."
+        intro: |
+          {{PRODUCT_NAME}} ist eine quelloffene Plattform für Geschäftsanwendungen. Sie ist in Python geschrieben und baut auf einem offenen Anwendungs-Framework auf. Die erste Anwendung darauf ist {{FIRST_APP_NAME}} für Urlaubsanträge.
+
+          Die Oberfläche der Produkte gibt es auf Englisch und Türkisch. Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen. Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0.
+        links:
+          - label: Alle Bereiche der Plattform
+            to: page:platform
+          - label: Technische Einzelheiten auf {{DEV_DOMAIN}}
+            href: "{{DEV_SITE_URL}}"
       - id: funktionen
         layout: cards
         heading: Funktionen im Überblick
         items:
-          - title: Ein Panel
-            icon: panel
-            status: progress
-            text: Alle Anwendungen öffnen sich im selben Panel. Das Seitenmenü baut sich aus den installierten Anwendungen auf. Kommt eine hinzu, erscheint sie dort.
-          - title: Listen und Ansichten
-            icon: log
-            status: progress
-            text: Filtern, sortieren und blättern Sie in Listen. Ansichten, die Sie oft brauchen, speichern Sie. Listen exportieren Sie als Datei.
-          - title: Rollen und Berechtigungen
-            icon: people
+          - title: Getrennte Firmen
+            icon: database
             status: ready
-            text: Jede Person sieht nur, was sie sehen darf. Der Server prüft jede Berechtigung, bis hinunter zum einzelnen Feld.
-          - title: Berichte und Dashboards
-            icon: chart
-            status: planned
-            text: Berichte mit Filtern, Dashboards mit Diagrammen und Kennzahlen, dazu Druckansichten als PDF. So wird aus Daten ein Bild, über das sich reden lässt.
-          - title: KI-Assistent
-            icon: assistant
-            status: progress
-            text: Der Assistent öffnet sich am Rand des Panels. Bevor etwas geschieht, zeigt er Ihnen, welcher Datensatz sich wie ändern würde.
-          - title: Freigabe durch eine Person
+            text: Jede Firma hat eine eigene Site und eine eigene Datenbank. Eine Domain öffnet nur die Site, die sie registriert hat.
+            link:
+              label: Mehr zu getrennten Firmen
+              to: feature:multi-tenancy
+          - title: Anmeldung und Rechte
             icon: key
             status: ready
-            text: Jede schreibende KI-Aktion braucht die Freigabe einer angemeldeten Person. Der Server prüft diese Freigabe. Ohne sie geschieht nichts.
-          - title: Aktionsprotokoll
-            icon: log
+            text: Ihr Team meldet sich über {{IDENTITY_NAME}} an, auch mit Passkey oder zweitem Faktor. Rechte wirken bis zum einzelnen Feld.
+            link:
+              label: Mehr zu Anmeldung und Rechten
+              to: feature:identity-access
+          - title: KI mit Freigabe
+            icon: assistant
+            status: ready
+            text: Die KI macht nur Vorschläge mit Vorschau. Eine Person gibt frei. Jeder Schritt kommt in das Protokoll der KI-Aktionen.
+            link:
+              label: Mehr zu KI mit Freigabe
+              to: feature:ai-approval
+          - title: KI-Modelle und Kosten
+            icon: sparkle
+            status: ready
+            text: Sie wählen das KI-Modell. Ein monatliches Ausgabenlimit gilt je Firma. Fällt ein Modell aus, übernimmt ein Ersatzmodell.
+            link:
+              label: Mehr zur Modellwahl
+              to: feature:model-gateway
+          - title: Abo und Zahlung
+            icon: coin
             status: progress
-            text: Jede Aktion des Assistenten wird protokolliert, auch die Vorschläge, die abgelehnt wurden.
-          - title: Hilfe und Touren
-            icon: signpost
-            status: planned
-            text: Jede Seite hat ihre eigene Hilfe. Beim ersten Besuch einer Seite führt eine kurze Tour durch das Wichtigste.
-          - title: Datenimport und -export
-            icon: transfer
-            status: planned
-            text: Vorhandene Daten importieren Sie aus Dateien. Alle Daten laden Sie als verschlüsselte Sicherung herunter.
-          - title: Mehrsprachig
+            text: Testphase, Tarifwechsel, Verlängerung und Rechnung sind im Code. Der Start einer Kartenzahlung über die Schnittstelle ist noch geplant.
+            link:
+              label: Mehr zu Abo und Zahlung
+              to: feature:billing
+          - title: Benachrichtigungen
+            icon: support
+            status: ready
+            text: Nachrichten kommen im Panel und per E-Mail. Jede Person wählt ihre Kanäle je Ereignis. Die Sprache richtet sich nach der Person, die die Nachricht erhält.
+            link:
+              label: Mehr zu Benachrichtigungen
+              to: feature:notifications
+          - title: Türkische Formate
             icon: local
+            status: ready
+            text: Zahlen, Datum und Währung erscheinen im türkischen Format. Die Suche findet Wörter mit und ohne Punkt auf dem I.
+            link:
+              label: Mehr zu türkischen Formaten
+              to: feature:localisation
+          - title: Sicherheit und Datenschutz
+            icon: shield
+            status: ready
+            text: Der Server prüft hochgeladene Dateien nach ihrem Inhalt. Eine Person kann eine Kopie ihrer Daten anfordern.
+            link:
+              label: Mehr zu Sicherheit
+              to: feature:security
+          - title: Kontrolle für Unternehmen
+            icon: building
+            status: ready
+            text: Der Support kommt nur mit Ihrer Zustimmung in Ihre Umgebung. Zugriff ist auf erlaubte Netze begrenzbar. Beim Abschied erhalten Sie Ihre Daten in einem Paket.
+            link:
+              label: Mehr zur Kontrolle
+              to: feature:enterprise
+          - title: Fairer Anteil für jede Firma
+            icon: growth
+            status: ready
+            text: Grenzen je Firma gelten für Anfragen und Massenaktionen. Starke Nutzung einer Firma soll die anderen nicht bremsen.
+            link:
+              label: Mehr zum fairen Anteil
+              to: feature:scale
+          - title: Listen, Ansichten und Export
+            icon: log
+            status: ready
+            text: Jede Person speichert eigene Listenansichten. Der CSV-Export entschärft Formeln in Zellen. Vor einem Import prüft der Server die Tabelle, ohne etwas zu schreiben.
+          - title: Hilfe und nächster Schritt
+            icon: signpost
             status: progress
-            text: Jeder Text der Oberfläche stammt aus einer Übersetzungsdatei, nichts ist fest eingebaut. Türkisch ist die erste Sprache.
+            text: Hilfe gibt es je Feld, Bauteil und Seite. Der Server schlägt die nächste Aufgabe vor. Die geführten Touren sind noch in Arbeit.
+          - title: Panel
+            icon: panel
+            status: progress
+            text: Das Panel ist die Weboberfläche für alle Anwendungen. Der Server liefert ihm Listen, Formulare und ein Menü nach Rechten. Das Panel selbst wird noch weiterentwickelt.
       - id: integrationen
         layout: cards
         heading: Integrationen und Kompatibilität
@@ -70,48 +122,56 @@ translations:
           - title: Anmeldung über OIDC
             icon: key
             status: ready
-            text: Standardmäßig melden Sie sich mit {{IDENTITY_NAME}} an. Weil die Anmeldung über OIDC läuft, den offenen Standard dafür, lässt sich der Anbieter austauschen.
-          - title: Anwendungs-Framework und ERP
-            icon: layers
-            status: progress
-            text: Die Plattform baut auf einem offenen Anwendungs-Framework und einem offenen ERP-System auf. Eine eigene Mandanten- und Instanzverwaltung verwaltet Umgebungen, Tarife und Rechnungen.
+            text: Die Anmeldung nutzt den offenen Standard OIDC mit PKCE. Ihre Firma kann die Anmeldung über den eigenen Identitätsanbieter vorschreiben.
           - title: Offene API
             icon: link
-            status: progress
-            text: Das Panel spricht ausschließlich über die API mit dem Server. Dieselbe API steht auch Ihren eigenen Programmen offen.
+            status: ready
+            text: 27 OpenAPI-Verträge beschreiben 241 Operationen, gezählt am 25. Dezember 2026. Alle Endpunkte sind heute noch als experimentell markiert.
+            link:
+              label: Mehr zu den Schnittstellen
+              to: feature:api-sdk
+          - title: Signierte Webhooks
+            icon: transfer
+            status: ready
+            text: Anwendungen auf der Plattform können Ereignisse an Ihre Systeme senden. Jede Nachricht trägt eine HMAC-Signatur.
+          - title: KI-Agenten über MCP
+            icon: assistant
+            status: ready
+            text: KI-Agenten verbinden sich über MCP (Model Context Protocol). Ein Agent erhält einen kurzlebigen Schlüssel aus der Sitzung einer Person.
+          - title: Anwendungs-Framework und ERP
+            icon: layers
+            status: ready
+            text: Die Plattform baut auf einem offenen Anwendungs-Framework mit ERP- und HR-Anwendungen auf. Ein Hosting-Kontrollpanel verwaltet Sites, Tarife und Testphasen.
       - id: preise
         layout: pricing
-        demo: true
-        heading: Tarife und Preise
-        intro: "**Vorläufige Preise.** Die endgültige Preisliste ist noch nicht veröffentlicht. Alle Preise in Euro pro Person und Monat, zuzüglich Umsatzsteuer. Ob Deutsch, Englisch oder Türkisch: Der Preis bleibt derselbe."
+        heading: Tarife
+        intro: "Die Tarife und ihre Grenzen sind im Code hinterlegt. Die Preise gelten pro Monat und stehen in US-Dollar (USD). Buchen können Sie erst, wenn die Umgebungen installiert sind. Mehr dazu unter [Abo und Zahlung](feature:billing)."
         items:
-          - title: Testphase
-            price: 0
-            value: 14 Tage, alle Funktionen
+          - title: Trial
+            value: 14 Tage, kostenlos
             text: |
-              - Bis zu 5 Personen
-              - Keine Zahlungsangaben nötig
-          - title: Başlangıç (Einstieg)
-            price: 19
-            value: pro Person und Monat
+              - 1 GB Dateispeicher und 1 GB Datenbank
+              - Kein E-Mail-Versand
+              - Nach 14 Tagen nur noch Lesen
+          - title: Starter
+            price: 400
+            value: pro Monat, in US-Dollar
             text: |
-              - {{FIRST_APP_NAME}} mit Urlaub und Freigaben
-              - 10 GB Dateiablage
-              - Support per E-Mail
-          - title: Büyüme (Wachstum)
-            price: 39
-            value: pro Person und Monat
+              - 5 GB Dateispeicher und 5 GB Datenbank
+              - 500 E-Mails pro Tag
+          - title: Growth
+            price: 750
+            value: pro Monat, in US-Dollar
             featured: true
             text: |
-              - Alle Anwendungen
-              - KI-Assistent mit Freigabe
-              - 100 GB Dateiablage
-          - title: Kurumsal (Enterprise)
-            value: Preis auf Anfrage
+              - 10 GB Dateispeicher und 10 GB Datenbank
+              - 2.000 E-Mails pro Tag
+          - title: Enterprise
+            value: Preis nach Angebot
             text: |
-              - Eigene Umgebung oder eigener Server
-              - Antwort im Support binnen vier Stunden
-              - Vier-Augen-Prinzip für Betreiber
+              - 20 GB Dateispeicher und 20 GB Datenbank
+              - E-Mail-Menge laut Angebot
+              - Eigene Anwendungen nur in diesem Tarif
             link:
               label: Angebot anfragen
               to: page:contact
@@ -121,17 +181,19 @@ translations:
         heading: Häufige Fragen
         items:
           - title: Muss ich etwas installieren?
-            text: Nein. Das Panel läuft im Browser – auf dem Smartphone ebenso wie auf Tablet und Computer.
-          - title: Wie trennt die Plattform die Daten der Unternehmen?
-            text: Jedes Unternehmen erhält eine eigene Umgebung mit einer eigenen Datenbank. Die Daten verschiedener Kunden teilen sich nie eine Datenbank.
+            text: Nein. Das Panel ist eine Webanwendung und läuft im Browser. Die Umgebungen installiert unsere DevOps-Leitung.
+          - title: Wie trennt die Plattform die Daten der Firmen?
+            text: Jede Firma erhält eine eigene Site mit eigener Datenbank. Anfragen an die Site einer anderen Firma lehnt der Server ab. Eine Sitzung öffnet sich nur, wenn die Person Mitglied dieser Firma ist.
           - title: Kann die KI Daten ohne mich ändern?
-            text: Nein. Jede schreibende Aktion wartet auf die Freigabe einer Person, und der Server lehnt Aktionen ohne Freigabe ab.
+            text: Nein. Jede schreibende Aktion der KI ist ein Vorschlag. Eine Person muss ihn freigeben. Bei hohem Risiko muss eine zweite Person zustimmen.
+          - title: Wo wird die Plattform betrieben?
+            text: Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen. Sie sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
       - id: start
         layout: cta
-        heading: Sehen Sie das Panel mit eigenen Augen
-        intro: In einer kurzen Vorführung zeigen wir Ihnen den heutigen Stand der Plattform, ohne Folienschlacht und ohne geschönte Bildschirme. Was noch wächst, nennen wir beim Namen.
+        heading: Sprechen Sie mit uns über die Plattform
+        intro: In einem Gespräch zeigen wir Ihnen, was im Code fertig ist. Wir sagen Ihnen auch, was noch fehlt.
         links:
-          - label: Demo anfragen
+          - label: Gespräch anfragen
             to: page:contact
             query: { intent: demo, product_id: platform }
           - label: Alle Produkte ansehen
@@ -141,60 +203,112 @@ translations:
     status: published
     slug: platform
     title: "{{PRODUCT_NAME}} platform"
-    summary: One panel for every application in your company – with roles, reports and an AI assistant that makes proposals and acts only once you approve.
+    summary: The foundation for every application. Separate data per company, safe sign-in, rights down to the field and AI that acts only after your approval.
     body: |
-      Many companies run on a patchwork of programs. Each demands its own sign-in and follows its own way of working. The {{PRODUCT_NAME}} platform brings the applications together in one shared panel.
+      Many companies work with many programs. Each has its own sign-in and its own rules. The {{PRODUCT_NAME}} platform gives every application the same foundation. It covers sign-in, rights, AI with approval, subscription and data protection.
 
-      Lists and forms are built from document definitions. A document definition describes which fields a record has, and the panel builds the screen from it. That is why every application looks and behaves the same.
+      Each company gets its own site with its own database. Lists and forms are built from data types. A data type describes which fields a record has. That is why the applications look alike and work alike.
+
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "What is {{PRODUCT_NAME}}?"
-        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. It brings applications such as {{FIRST_APP_NAME}} together in one panel built for phones first, and its AI assistant acts only after a person has approved its proposal. {{PRODUCT_NAME}} is not available yet."
+        intro: |
+          {{PRODUCT_NAME}} is an open-source platform for business applications. It is written in Python and builds on an open application framework. The first application on it is {{FIRST_APP_NAME}}, for leave requests.
+
+          The product interface comes in English and Turkish. The environments are to run on a European cloud provider. The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0.
+        links:
+          - label: Every area of the platform
+            to: page:platform
+          - label: Technical details on {{DEV_DOMAIN}}
+            href: "{{DEV_SITE_URL}}"
       - id: funktionen
         layout: cards
         heading: Capabilities at a glance
         items:
-          - title: One panel
-            icon: panel
-            status: progress
-            text: All applications open in the same panel. The side menu is built from the installed applications. Add one, and it appears there.
-          - title: Lists and views
-            icon: log
-            status: progress
-            text: Filter, sort and page through lists. Save the views you use often, and export lists as files.
-          - title: Roles and permissions
-            icon: people
+          - title: Separate companies
+            icon: database
             status: ready
-            text: Each person sees only what they are allowed to see. The server checks every permission, right down to single fields.
-          - title: Reports and dashboards
-            icon: chart
-            status: planned
-            text: Reports with filters, dashboards with charts and key figures, and print views as PDF. Data becomes a picture people can talk about.
-          - title: AI assistant
-            icon: assistant
-            status: progress
-            text: The assistant opens at the side of the panel. Before anything happens, it shows you which record would change and how.
-          - title: Approval by a person
+            text: Each company has its own site and its own database. A domain opens only the site that registered it.
+            link:
+              label: More on separate companies
+              to: feature:multi-tenancy
+          - title: Sign-in and rights
             icon: key
             status: ready
-            text: Every AI action that writes data needs approval from a signed-in person. The server checks that approval. Without it, nothing happens.
-          - title: Action log
-            icon: log
+            text: Your team signs in through {{IDENTITY_NAME}}, also with a passkey or a second factor. Rights reach down to a single field.
+            link:
+              label: More on sign-in and rights
+              to: feature:identity-access
+          - title: AI with approval
+            icon: assistant
+            status: ready
+            text: The AI only makes proposals with a preview. A person approves. Every step goes into the log of AI actions.
+            link:
+              label: More on AI with approval
+              to: feature:ai-approval
+          - title: AI models and cost
+            icon: sparkle
+            status: ready
+            text: You choose the AI model. A monthly spending limit applies per company. If a model fails, a fallback model takes over.
+            link:
+              label: More on choosing models
+              to: feature:model-gateway
+          - title: Subscription and payment
+            icon: coin
             status: progress
-            text: Every action the assistant takes is logged, including the proposals that were rejected.
-          - title: Help and tours
-            icon: signpost
-            status: planned
-            text: Every page has its own help. The first time you visit a page, a short tour walks you through what matters.
-          - title: Data import and export
-            icon: transfer
-            status: planned
-            text: Import existing data from files. Download all your data as an encrypted backup.
-          - title: Multilingual
+            text: Trial, plan change, renewal and invoice are in the code. Starting a card payment through the interface is still planned.
+            link:
+              label: More on subscription and payment
+              to: feature:billing
+          - title: Notifications
+            icon: support
+            status: ready
+            text: Messages arrive in the panel and by email. Each person chooses channels per event. The language follows the person who receives the message.
+            link:
+              label: More on notifications
+              to: feature:notifications
+          - title: Turkish formats
             icon: local
+            status: ready
+            text: Numbers, dates and currency appear in Turkish format. Search finds words with and without the dot on the I.
+            link:
+              label: More on Turkish formats
+              to: feature:localisation
+          - title: Security and privacy
+            icon: shield
+            status: ready
+            text: The server checks uploaded files by their content. A person can request a copy of their data.
+            link:
+              label: More on security
+              to: feature:security
+          - title: Control for enterprises
+            icon: building
+            status: ready
+            text: Support enters your environment only with your consent. Access can be limited to allowed networks. When you leave, you get your data in one package.
+            link:
+              label: More on control
+              to: feature:enterprise
+          - title: A fair share for every company
+            icon: growth
+            status: ready
+            text: Limits per company apply to requests and bulk actions. Heavy use by one company should not slow the others.
+            link:
+              label: More on the fair share
+              to: feature:scale
+          - title: Lists, views and export
+            icon: log
+            status: ready
+            text: Each person saves their own list views. The CSV export defuses formulas in cells. Before an import, the server checks the table without writing anything.
+          - title: Help and next step
+            icon: signpost
             status: progress
-            text: All interface text comes from translation files, so nothing is hard-wired. Turkish comes first.
+            text: Help exists per field, component and page. The server suggests the next task. The guided tours are still in progress.
+          - title: Panel
+            icon: panel
+            status: progress
+            text: The panel is the web interface for every application. The server sends it lists, forms and a menu based on rights. The panel itself is still being developed.
       - id: integrationen
         layout: cards
         heading: Integrations and compatibility
@@ -202,48 +316,56 @@ translations:
           - title: Sign-in over OIDC
             icon: key
             status: ready
-            text: By default you sign in with {{IDENTITY_NAME}}. Because sign-in runs over OIDC, the open standard for it, the provider can be replaced.
-          - title: Application framework and ERP
-            icon: layers
-            status: progress
-            text: The platform is built on an open application framework and an open ERP system. A dedicated tenant and site management component handles sites, plans and invoices.
+            text: Sign-in uses the open OIDC standard with PKCE. Your company can require sign-in through its own identity provider.
           - title: Open API
             icon: link
-            status: progress
-            text: The panel talks to the server only through the API. The same API is open to your own programs too.
+            status: ready
+            text: 27 OpenAPI contracts describe 241 operations, counted on 25 December 2026. Every endpoint is still marked as experimental today.
+            link:
+              label: More on the interfaces
+              to: feature:api-sdk
+          - title: Signed webhooks
+            icon: transfer
+            status: ready
+            text: Applications on the platform can send events to your systems. Every message carries an HMAC signature.
+          - title: AI agents over MCP
+            icon: assistant
+            status: ready
+            text: AI agents connect over MCP (Model Context Protocol). An agent gets a short-lived key from a person's session.
+          - title: Application framework and ERP
+            icon: layers
+            status: ready
+            text: The platform builds on an open application framework with ERP and HR applications. A hosting control panel manages sites, plans and trials.
       - id: preise
         layout: pricing
-        demo: true
-        heading: Plans and prices
-        intro: "**Provisional prices.** The final price list has not been published yet. All prices in euros per person per month, excluding VAT. Whether you read in German, English or Turkish, the price stays the same."
+        heading: Plans
+        intro: "The plans and their limits are set in the code. Prices are per month, in US dollars (USD). You can book only once the environments are installed. Read more under [subscription and payment](feature:billing)."
         items:
           - title: Trial
-            price: 0
-            value: 14 days, every feature
+            value: 14 days, free
             text: |
-              - Up to 5 people
-              - No payment details needed
-          - title: Başlangıç (Starter)
-            price: 19
-            value: per person per month
+              - 1 GB file storage and 1 GB database
+              - No email sending
+              - Read-only after 14 days
+          - title: Starter
+            price: 400
+            value: per month, in US dollars
             text: |
-              - {{FIRST_APP_NAME}} with leave and approvals
-              - 10 GB file storage
-              - Support by email
-          - title: Büyüme (Growth)
-            price: 39
-            value: per person per month
+              - 5 GB file storage and 5 GB database
+              - 500 emails per day
+          - title: Growth
+            price: 750
+            value: per month, in US dollars
             featured: true
             text: |
-              - Every application
-              - AI assistant with approval
-              - 100 GB file storage
-          - title: Kurumsal (Enterprise)
-            value: Price on request
+              - 10 GB file storage and 10 GB database
+              - 2,000 emails per day
+          - title: Enterprise
+            value: Price set in the offer
             text: |
-              - A separate environment or a dedicated server
-              - Support replies within four hours
-              - Second-person approval for operators
+              - 20 GB file storage and 20 GB database
+              - Email volume set in the offer
+              - Custom applications only on this plan
             link:
               label: Request a quote
               to: page:contact
@@ -253,17 +375,19 @@ translations:
         heading: Frequently asked questions
         items:
           - title: Do I need to install anything?
-            text: No. The panel runs in the browser – on a phone just as well as on a tablet or computer.
+            text: No. The panel is a web application and runs in the browser. Our DevOps lead installs the environments.
           - title: How does the platform keep companies' data apart?
-            text: Each company gets its own site with its own database. Different customers' data never share a database.
+            text: Each company gets its own site with its own database. The server refuses requests to another company's site. A session opens only if the person is a member of that company.
           - title: Can the AI change data without me?
-            text: No. Every action that writes data waits for a person's approval, and the server rejects actions without it.
+            text: No. Every AI action that writes data is a proposal. A person has to approve it. At high risk, a second person has to agree.
+          - title: Where will the platform run?
+            text: The environments are to run on a European cloud provider. They are not installed yet. Our DevOps lead carries out the installation.
       - id: start
         layout: cta
-        heading: See the panel for yourself
-        intro: In a short walkthrough we show you where the platform stands today, with no slide marathon and no polished mock-ups. Where something is still unfinished, we say so plainly.
+        heading: Talk to us about the platform
+        intro: In a call we show you what is finished in code. We also tell you what is still missing.
         links:
-          - label: Request a demo
+          - label: Request a call
             to: page:contact
             query: { intent: demo, product_id: platform }
           - label: All products
@@ -273,109 +397,169 @@ translations:
     status: published
     slug: platform
     title: "{{PRODUCT_NAME}} platformu"
-    summary: Şirketinizdeki bütün uygulamalar için tek bir panel. Roller, raporlar ve öneride bulunan ama ancak siz onay verince harekete geçen bir AI asistanı da bu panelde.
+    summary: Bütün uygulamalar için ortak temel. Her şirketin verisi ayrıdır. Giriş güvenlidir. Yapay zekâ ancak siz onay verince bir şeyi değiştirir.
     body: |
-      Pek çok şirket, yamalı bir bohça gibi birbirine eklenmiş programlarla çalışır. Her programın kendi girişi, kendi alışkanlıkları vardır. {{PRODUCT_NAME}} platformu bu uygulamaları ortak bir panelde bir araya getirir.
+      Pek çok şirket birçok programla çalışır. Her programın kendi girişi ve kendi kuralları vardır. {{PRODUCT_NAME}} platformu bütün uygulamalara aynı temeli verir. Bu temelde giriş, yetkiler, onaylı yapay zekâ, abonelik ve veri koruma vardır.
 
-      Listeler ve formlar belge tanımlarından oluşur. Belge tanımı, bir kaydın hangi alanlardan oluştuğunu anlatır. Panel de ekranı bu tanıma bakarak kurar. Her uygulamanın aynı biçimde görünmesi ve aynı biçimde davranması bundandır.
+      Her şirket kendi veritabanıyla birlikte kendi sitesini alır. Listeler ve formlar veri türlerinden oluşur. Veri türü, bir kaydın hangi alanlardan oluştuğunu anlatır. Bu yüzden uygulamalar aynı görünür ve aynı biçimde kullanılır.
+
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "{{PRODUCT_NAME}} nedir?"
-        intro: "{{PRODUCT_NAME}}, işletme uygulamaları için açık kaynaklı bir platformdur. {{FIRST_APP_NAME}} gibi uygulamaları önce telefon için tasarlanan tek bir panelde toplar. Platformdaki AI asistanı ancak bir kişi onay verdikten sonra harekete geçer. {{PRODUCT_NAME}} henüz kullanıma açık değil."
+        intro: |
+          {{PRODUCT_NAME}}, iş uygulamaları için açık kaynaklı bir platformdur. Açık kaynak, kodun herkese açık olduğu anlamına gelir. Platform Python diliyle yazıldı. Platform açık kaynaklı bir uygulama çatısının üzerine kuruldu. Platformdaki ilk uygulama {{FIRST_APP_NAME}} uygulamasıdır. Bu uygulama izin taleplerini yönetir.
+
+          Ürün ekranları İngilizce ve Türkçe açılır. Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak. Çekirdek MIT lisansını kullanır. Barındırma yönetim panelinin bir eklentisi AGPL-3.0 lisansını kullanır.
+        links:
+          - label: Platformun bütün bölümleri
+            to: page:platform
+          - label: Teknik ayrıntılar {{DEV_DOMAIN}} sitesinde
+            href: "{{DEV_SITE_URL}}"
       - id: funktionen
         layout: cards
         heading: Özelliklere kısa bir bakış
         items:
-          - title: Tek panel
-            icon: panel
-            status: progress
-            text: Bütün uygulamalar aynı panelde açılır. Yan menü, kurulu uygulamalardan kendiliğinden oluşur. Yeni bir uygulama eklediğinizde menüde onun yeri de hazırdır.
-          - title: Listeler ve görünümler
-            icon: log
-            status: progress
-            text: Listeleri süzebilir, sıralayabilir ve sayfa sayfa gezebilirsiniz. Sık kullandığınız görünümleri kaydedebilir, listeleri dosya olarak dışa aktarabilirsiniz.
-          - title: Roller ve yetkiler
-            icon: people
+          - title: Ayrı şirketler
+            icon: database
             status: ready
-            text: Her kişi yalnızca görmesine izin verilen bilgiyi görür. Sunucu her yetkiyi, tek tek alanlara varıncaya dek denetler.
-          - title: Raporlar ve panolar
-            icon: chart
-            status: planned
-            text: Süzgeçli raporlar, grafiklerle ve temel sayılarla dolu panolar, PDF olarak alınabilen baskı görünümleri planlandı. Böylece veriler, üzerine konuşulabilen bir resme dönüşecek.
-          - title: AI asistanı
-            icon: assistant
-            status: progress
-            text: Asistan panelin yan tarafında açılır. Hiçbir şey olmadan önce, hangi kaydın nasıl değişeceğini size gösterir.
-          - title: İnsan onayı
+            text: Her şirketin kendi sitesi ve kendi veritabanı vardır. Bir alan adı yalnız onu kaydeden siteyi açar.
+            link:
+              label: Ayrı şirketler hakkında
+              to: feature:multi-tenancy
+          - title: Giriş ve yetkiler
             icon: key
             status: ready
-            text: Veri yazan her AI işlemi, giriş yapmış bir kişinin onayını bekler. Bu onayı sunucu denetler. Onay yoksa hiçbir şey olmaz.
-          - title: İşlem kaydı
-            icon: log
+            text: Ekibiniz {{IDENTITY_NAME}} ile giriş yapar. Ekip geçiş anahtarı ya da ikinci bir kod da kullanabilir. Geçiş anahtarı, parola yerine kullanılan dijital bir anahtardır. Yetkiler tek tek alanlara kadar işler.
+            link:
+              label: Giriş ve yetkiler hakkında
+              to: feature:identity-access
+          - title: Onaylı yapay zekâ
+            icon: assistant
+            status: ready
+            text: Yapay zekâ yalnız önizlemeli öneri hazırlar. Bir kişi öneriyi onaylar. Sistem her adımı yapay zekâ işlem kaydına yazar.
+            link:
+              label: Onaylı yapay zekâ hakkında
+              to: feature:ai-approval
+          - title: Yapay zekâ modeli ve harcama
+            icon: sparkle
+            status: ready
+            text: Yapay zekâ modelini siz seçersiniz. Her şirket için aylık bir harcama sınırı vardır. Bir model çalışmazsa yedek model işi alır.
+            link:
+              label: Model seçimi hakkında
+              to: feature:model-gateway
+          - title: Abonelik ve ödeme
+            icon: coin
             status: progress
-            text: Asistanın attığı her adım kayda geçer. Reddedilen öneriler de bu kayıtta yerini alır.
-          - title: Yardım ve tanıtım turları
-            icon: signpost
-            status: planned
-            text: Her sayfanın kendi yardım metni olacak. Bir sayfayı ilk kez açtığınızda kısa bir tur, önemli olanı size adım adım gösterecek.
-          - title: Veri aktarma
-            icon: transfer
-            status: planned
-            text: Var olan verilerinizi dosyalardan içeri alabileceksiniz. Verilerinizin tamamını da şifreli bir yedek olarak indirebileceksiniz.
-          - title: Çok dilli yapı
+            text: Deneme süresi, plan değişikliği, yenileme ve fatura kodda hazırdır. Kart ödemesini başlatan adım ise planlandı.
+            link:
+              label: Abonelik ve ödeme hakkında
+              to: feature:billing
+          - title: Bildirimler
+            icon: support
+            status: ready
+            text: Mesajlar panelde ve e-postayla gelir. Her kişi her olay için kanallarını seçer. Mesajın dilini mesajı alan kişinin dili belirler.
+            link:
+              label: Bildirimler hakkında
+              to: feature:notifications
+          - title: Türkiye biçimleri
             icon: local
+            status: ready
+            text: Sayılar, tarihler ve para tutarları Türkiye biçiminde görünür. Arama, noktalı ve noktasız i harfini doğru bulur.
+            link:
+              label: Türkiye biçimleri hakkında
+              to: feature:localisation
+          - title: Güvenlik ve gizlilik
+            icon: shield
+            status: ready
+            text: Sunucu yüklenen dosyaları içeriğine bakarak denetler. Her kişi kendi verisinin bir kopyasını isteyebilir.
+            link:
+              label: Güvenlik hakkında
+              to: feature:security
+          - title: Şirketler için denetim
+            icon: building
+            status: ready
+            text: Destek ekibi ortamınıza yalnız sizin izninizle girer. Erişimi izin verilen ağlarla sınırlayabilirsiniz. Ayrılırken verinizi tek bir paket olarak alırsınız.
+            link:
+              label: Şirket denetimi hakkında
+              to: feature:enterprise
+          - title: Her şirkete adil pay
+            icon: growth
+            status: ready
+            text: İstekler ve toplu işlemler için her şirkete ayrı sınır vardır. Bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalıdır.
+            link:
+              label: Adil pay hakkında
+              to: feature:scale
+          - title: Listeler, görünümler ve dışa aktarma
+            icon: log
+            status: ready
+            text: Her kişi kendi liste görünümlerini kaydeder. CSV dosyası bir tablo dosyasıdır. Sistem CSV dosyasındaki formülleri zararsız hâle getirir. Sunucu bir tabloyu içeri almadan önce denetler.
+          - title: Yardım ve sonraki adım
+            icon: signpost
             status: progress
-            text: Ekrandaki her metin bir dil listesinden gelir, hiçbiri koda gömülü değildir. İlk dil Türkçedir.
+            text: Her alan, her parça ve her sayfa için yardım metni vardır. Sunucu sıradaki işi önerir. Rehberli turlar üzerinde çalışma sürüyor.
+          - title: Panel
+            icon: panel
+            status: progress
+            text: Panel bütün uygulamaların web ekranıdır. Sunucu panele listeleri, formları ve yetkiye göre menüyü gönderir. Panelin kendisi üzerinde çalışma sürüyor.
       - id: integrationen
         layout: cards
-        heading: Entegrasyonlar ve uyumluluk
+        heading: Bağlantılar ve uyumluluk
         items:
           - title: OIDC ile giriş
             icon: key
             status: ready
-            text: Varsayılan olarak {{IDENTITY_NAME}} ile giriş yaparsınız. Giriş, bu iş için kullanılan açık standart OIDC üzerinden çalışır. Bu sayede giriş sağlayıcısı değiştirilebilir.
-          - title: Uygulama çatısı ve ERP
-            icon: layers
-            status: progress
-            text: Platform, açık kaynaklı bir uygulama çatısı ve açık kaynaklı bir ERP sistemi üzerine kuruluyor. Siteleri, planları ve faturaları ayrı bir kiracı ve site yönetimi yapı taşı yönetir.
+            text: OIDC, giriş için kullanılan açık bir standarttır. Platform bu standardı PKCE ile kullanır. PKCE, girişi araya girenlere karşı koruyan bir yöntemdir. Şirketiniz kendi kimlik sağlayıcısıyla girişi zorunlu kılabilir.
           - title: Açık API
             icon: link
-            status: progress
-            text: Panel, sunucuyla yalnızca API üzerinden konuşur. Aynı API, sizin kendi programlarınıza da açıktır.
+            status: ready
+            text: API, programların birbiriyle konuştuğu kapıdır. 27 OpenAPI sözleşmesi 241 işlemi anlatır. OpenAPI, API'yi anlatan açık bir standarttır. Bu sayı 25 Aralık 2026 Cuma günü sayıldı. Bütün işlemler bugün deneme durumundadır. Bu yüzden işlemler ileride değişebilir.
+            link:
+              label: Açık bağlantılar hakkında
+              to: feature:api-sdk
+          - title: İmzalı bildirimler
+            icon: transfer
+            status: ready
+            text: Platformdaki uygulamalar sizin sistemlerinize olay bildirimi gönderebilir. Her bildirim bir HMAC imzası taşır. Bu imza bildirimin değiştirilmediğini gösterir.
+          - title: MCP ile yapay zekâ ajanları
+            icon: assistant
+            status: ready
+            text: Ajan, sizin adınıza iş yapan bir yapay zekâ programıdır. Ajanlar MCP (Model Context Protocol) ile bağlanır. Ajan, bir kişinin oturumundan kısa ömürlü bir anahtar alır.
+          - title: Uygulama çatısı ve ERP
+            icon: layers
+            status: ready
+            text: Platform açık kaynaklı bir uygulama çatısının üzerine kuruldu. Bu çatıda ERP ve insan kaynakları uygulamaları vardır. Bir barındırma yönetim paneli siteleri, planları ve deneme sürelerini yönetir.
       - id: preise
         layout: pricing
-        demo: true
-        heading: Planlar ve fiyatlar
-        intro: "**Geçici fiyatlar.** Kesin fiyat listesi henüz yayımlanmadı. Bütün fiyatlar avro cinsinden, kişi başına ve aylıktır. KDV fiyata dâhil değildir. Sayfayı Almanca, İngilizce ya da Türkçe okumanız fiyatı değiştirmez."
+        heading: Planlar
+        intro: "Planlar ve sınırları kodda tanımlıdır. Fiyatlar aylıktır. Fiyatlar ABD doları (USD) ile yazılır. Ortamlar kurulunca plan satın alabilirsiniz. Ayrıntılar [abonelik ve ödeme](feature:billing) sayfasındadır."
         items:
           - title: Deneme
-            price: 0
-            value: 14 gün, bütün özellikler
+            value: 14 gün, ücretsiz
             text: |
-              - En çok 5 kişi
-              - Ödeme bilgisi gerekmez
+              - 1 GB dosya alanı ve 1 GB veritabanı
+              - E-posta gönderimi yok
+              - 14 gün sonra yalnız okuma
           - title: Başlangıç
-            price: 19
-            value: kişi başına, aylık
+            price: 400
+            value: Aylık ücret, ABD doları
             text: |
-              - İzin ve onaylarıyla {{FIRST_APP_NAME}} uygulaması
-              - 10 GB dosya alanı
-              - E-postayla destek
+              - 5 GB dosya alanı ve 5 GB veritabanı
+              - Günde 500 e-posta
           - title: Büyüme
-            price: 39
-            value: kişi başına, aylık
+            price: 750
+            value: Aylık ücret, ABD doları
             featured: true
             text: |
-              - Bütün uygulamalar
-              - Onay bekleyen AI asistanı
-              - 100 GB dosya alanı
+              - 10 GB dosya alanı ve 10 GB veritabanı
+              - Günde 2.000 e-posta
           - title: Kurumsal
-            value: Teklif üzerine
+            value: Fiyat teklifte yazar
             text: |
-              - Ayrı bir ortam ya da size ayrılmış bir sunucu
-              - Destekte dört saat içinde yanıt
-              - Operatörler için ikinci kişi onayı
+              - 20 GB dosya alanı ve 20 GB veritabanı
+              - E-posta sayısı teklifte yazar
+              - Özel uygulamalar yalnız bu planda
             link:
               label: Teklif iste
               to: page:contact
@@ -385,17 +569,19 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: Bir şey kurmam gerekir mi?
-            text: Hayır. Panel tarayıcıda çalışır. Telefonda da tablette ve bilgisayarda olduğu kadar rahat kullanılır.
+            text: Hayır. Panel bir web uygulamasıdır ve tarayıcıda çalışır. Ortamları DevOps sorumlumuz kuracak.
           - title: Platform şirketlerin verilerini nasıl ayırır?
-            text: Her şirket, kendi veri tabanıyla birlikte kendine ait bir site alır. Farklı müşterilerin verileri hiçbir zaman aynı veri tabanını paylaşmaz.
-          - title: AI benim onayım olmadan veri değiştirebilir mi?
-            text: Hayır. Veri yazan her işlem bir kişinin onayını bekler. Sunucu, onayı olmayan işlemleri geri çevirir.
+            text: Her şirket kendi veritabanıyla birlikte kendi sitesini alır. Başka bir şirketin sitesine gelen isteği sunucu reddeder. Kişi o şirketin üyesi değilse oturum açılmaz.
+          - title: Yapay zekâ benim onayım olmadan veri değiştirebilir mi?
+            text: Hayır. Yapay zekânın her değişikliği bir öneridir. Bir kişi öneriyi onaylamalıdır. Risk yüksekse ikinci bir kişi de onay vermelidir.
+          - title: Platform nerede çalışacak?
+            text: Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
       - id: start
         layout: cta
-        heading: Paneli kendi gözlerinizle görün
-        intro: Kısa bir tanıtımda platformun bugünkü durumunu gösteriyoruz. Slayt yağmuru da, süslenmiş ekranlar da yok. Hâlâ büyüyen ne varsa adını açıkça koyuyoruz.
+        heading: Platform hakkında bizimle konuşun
+        intro: Bir görüşmede kodda neyin hazır olduğunu gösteriyoruz. Neyin eksik olduğunu da söylüyoruz.
         links:
-          - label: Tanıtım iste
+          - label: Görüşme iste
             to: page:contact
             query: { intent: demo, product_id: platform }
           - label: Bütün ürünler

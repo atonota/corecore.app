@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
-export const COLLECTIONS = ['pages', 'products', 'services', 'solutions', 'stories', 'resources', 'jobs'];
+export const COLLECTIONS = ['pages', 'products', 'features', 'services', 'solutions', 'stories', 'resources', 'jobs'];
 
 export function readContent(root = process.cwd()) {
   const out = {};

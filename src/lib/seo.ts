@@ -1,18 +1,23 @@
 // Machine-readable page data built from the same records as the visible page:
 // the social image (Open Graph, X), schema.org JSON-LD and Dublin Core.
-// No ratings, reviews or offers are emitted: testimonials and prices on this site are sample content.
+// No ratings, reviews or offers are emitted: the site publishes no customer reviews, and plan prices stay page text
+// because nothing can be bought before the environments are installed.
 import { getImage } from 'astro:assets';
 import type { Route } from './site';
 import { getModel, absolute } from './site';
 import { photo } from './photos';
 import { plain } from './text.mjs';
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, SCHEMA_ORG_CONTEXT } from '../site.config.mjs';
+import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, SCHEMA_ORG_CONTEXT, GITHUB_ORG_URL } from '../site.config.mjs';
 import { LOCALE_CODES } from '../data/registry.mjs';
 
 type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export const siteAddress = (path = '') => new URL(`${SITE_BASE}${path}`, SITE_URL).href;
-export const companyName = () => COMPANY.legal_company_name || PRODUCT_NAME;
+/**
+ * Name of the organisation in machine-readable data. While the company settings hold placeholder values
+ * (COMPANY.demo), search engines and AI answers get the product name, never an invented legal entity.
+ */
+export const companyName = () => (COMPANY.demo ? PRODUCT_NAME : COMPANY.legal_company_name || PRODUCT_NAME);
 /** Day of the build (YYYY-MM-DD), used where a page has no date of its own. */
 export const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
@@ -39,7 +44,7 @@ export { contentDate, routeDates } from './dates.mjs';
 import { routeDates } from './dates.mjs';
 
 /** Pages that read as articles: they show a byline with dates and author. */
-export const isArticle = (route: Route | null) => !!route && ['resource', 'news_item', 'customer_story'].includes(route.type);
+export const isArticle = (route: Route | null) => !!route && ['resource', 'news_item', 'customer_story', 'feature'].includes(route.type);
 
 const label = (r: Route) => (r.type === 'page' ? t(r.locale, `page.${r.id}`) : plain(r.tr.title));
 
@@ -67,8 +72,10 @@ export async function structuredData(route: Route, title: string, description: s
     logo: { '@type': 'ImageObject', url: siteAddress('icons/icon-512.png'), width: 512, height: 512 },
     brand: { '@type': 'Brand', name: PRODUCT_NAME },
   };
-  if (COMPANY.registered_address) organization.address = COMPANY.registered_address;
-  if (SOCIAL_LINKS.length) organization.sameAs = SOCIAL_LINKS.map((l: { url: string }) => l.url);
+  if (COMPANY.registered_address && !COMPANY.demo) organization.address = COMPANY.registered_address;
+  // One organisation entity on every page, tied to its public profiles: the code host organisation first,
+  // then any social profiles the owner adds in site.config.mjs.
+  organization.sameAs = [GITHUB_ORG_URL, ...SOCIAL_LINKS.map((l: { url: string }) => l.url)];
 
   const website = {
     '@type': 'WebSite',
@@ -129,9 +136,9 @@ export async function structuredData(route: Route, title: string, description: s
     });
   } else if (route.type === 'service') {
     graph.push({ '@type': 'Service', '@id': `${url}#service`, name, description: summary, url, provider: { '@id': orgId }, mainEntityOfPage: { '@id': pageId }, ...pictured });
-  } else if (route.type === 'resource' || route.type === 'news_item' || route.type === 'customer_story') {
+  } else if (['resource', 'news_item', 'customer_story', 'feature'].includes(route.type)) {
     const article: Record<string, unknown> = {
-      '@type': route.type === 'news_item' ? 'NewsArticle' : 'Article',
+      '@type': route.type === 'news_item' ? 'NewsArticle' : route.type === 'feature' ? 'TechArticle' : 'Article',
       '@id': `${url}#article`,
       headline: name.slice(0, 110),
       description: summary,

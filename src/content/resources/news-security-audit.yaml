@@ -4,30 +4,104 @@ owner: "marketing"
 image: "news-security"
 order: 4
 kind: "news"
-demo: true
-date: "2026-10-21"
+date: "2026-12-25"
 product_ids:
   - "platform"
 solution_ids: []
 translations:
   de-DE:
     status: "published"
-    slug: "sicherheitspruefung-abgeschlossen"
-    title: "Unabhängige Sicherheitsprüfung abgeschlossen (Demo)"
-    summary: "Drei Wochen lang hat ein unabhängiges Prüfteam versucht, Anmeldung, Berechtigungen und Protokolle der Plattform zu überlisten. Das Ergebnis: Alle kritischen Befunde sind behoben."
+    slug: "sicherheit-im-code"
+    former_slugs:
+      - "sicherheitspruefung-abgeschlossen"
+    title: "Sicherheit im Code: feste Regeln, Prüfwerkzeuge, ein festes Protokoll"
+    summary: "Wie wir an der Sicherheit von {{PRODUCT_NAME}} arbeiten: feste Anforderungen, Prüfwerkzeuge von Hand und ein Prüfprotokoll, das niemand ändern kann."
     body: |
-      Das Prüfteam hat die Plattform so angegriffen, wie es ein Fremder tun würde, nur mit Erlaubnis und Protokoll. Alle kritischen Befunde sind behoben, die übrigen eingeplant. Mehr im [Trust Center](page:trust).
+      Am Freitag, 25. Dezember 2026, wurde ein Prüfprotokoll in den Hauptzweig zusammengeführt, das sich nachträglich nicht ändern lässt. Diese Meldung fasst zusammen, wie wir an der Sicherheit arbeiten. Eine Prüfung durch eine unabhängige Stelle hat noch nicht stattgefunden.
+
+      ## Feste Anforderungen
+      Eine Liste von Sicherheitsanforderungen gilt für jede Schnittstelle. Einige Beispiele:
+
+      - Jede Firma hat eine eigene Datenbank. Eine Firma sieht nie die Daten einer anderen.
+      - Beträge rechnet der Server selbst nach.
+      - Rohe SQL-Abfragen im Code sind verboten.
+      - Der Server schickt keine Anfragen in interne Netze.
+      - Wiederholte Anmeldeversuche werden gebremst. Jede Person hat ein Limit für Anfragen.
+
+      Für jede Schnittstelle sind zwei Tests Pflicht. Ein anonymer Aufruf wird abgelehnt. Die Daten eines anderen Kontos bleiben unsichtbar.
+
+      ## Prüfwerkzeuge
+      Wir prüfen den Code mit statischer Analyse, einer Suche nach Geheimnissen im Code und einer Prüfung der Abhängigkeiten. Dazu kommt ein passiver Angriffstest gegen lokale Ziele. Diese Werkzeuge starten wir von Hand. Regelmäßige, geplante Prüfläufe gibt es noch nicht.
+
+      ## Ein Prüfprotokoll, das bleibt
+      Einträge im Prüfprotokoll können nur hinzukommen. Niemand kann einen Eintrag bearbeiten, umbenennen, stornieren oder löschen. Die Einträge sind nicht kryptografisch verkettet.
+
+      ## Hochgeladene Dateien
+      Der Server prüft den Inhalt einer Datei, nicht nur ihren Namen. Eine Datei darf höchstens 25 MB groß sein. Bild-Metadaten (EXIF) entfernt der Server. Aktive Dateitypen lehnt er ab.
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Eine Sicherheitslücke melden Sie über [unseren Meldeweg]({{SECURITY_REPORT_URL}}). Mehr dazu unter [Sicherheit beginnt mit Trennung](feature:security) und im [Trust Center](page:trust).
   en-GB:
     status: "published"
-    slug: "security-review-completed"
-    title: "Independent security review completed"
-    summary: "For three weeks an independent team of testers tried to outwit the platform's sign-in, permissions and logs. The outcome in this demo scenario: every critical finding has been fixed."
+    slug: "security-in-the-code"
+    former_slugs:
+      - "security-review-completed"
+    title: "Security in the code: firm rules, testing tools and a fixed audit log"
+    summary: "How we work on the security of {{PRODUCT_NAME}}: fixed requirements, testing tools run by hand and an audit log that nobody can change."
     body: |
-      The testers attacked the platform as an outsider would, only with permission and a written record. Every critical finding has been fixed, and the rest are scheduled. More in the [trust centre](page:trust).
+      On Friday, 25 December 2026, an audit log that cannot be changed afterwards was merged into the main branch. This item sums up how we work on security. No review by an independent party has taken place yet.
+
+      ## Fixed requirements
+      A list of security requirements applies to every interface. Some examples:
+
+      - Every company has its own database. A company never sees another company's data.
+      - The server recalculates amounts itself.
+      - Raw SQL queries are banned in the code.
+      - The server sends no requests into internal networks.
+      - Repeated sign-in attempts are slowed down. Every person has a limit on requests.
+
+      Two tests are mandatory for every interface. An anonymous call is refused. Another account's data stays invisible.
+
+      ## Testing tools
+      We check the code with static analysis, a search for secrets in the code and a check of the dependencies. A passive attack test against local targets comes on top. We start these tools by hand. There are no regular, scheduled scans yet.
+
+      ## An audit log that stays
+      Entries in the audit log can only be added. Nobody can edit, rename, cancel or delete an entry. The entries are not cryptographically chained.
+
+      ## Uploaded files
+      The server checks the content of a file, not just its name. A file may be at most 25 MB. The server removes image metadata (EXIF). It refuses active file types.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Report a security flaw through [our reporting channel]({{SECURITY_REPORT_URL}}). Read more under [Security starts with separation](feature:security) and in the [trust centre](page:trust).
   tr-TR:
     status: "published"
-    slug: "guvenlik-denetimi-tamamlandi"
-    title: "Bağımsız güvenlik denetimi tamamlandı (Demo)"
-    summary: "Bağımsız bir denetim ekibi üç hafta boyunca platformun giriş adımını, yetkilerini ve kayıtlarını aşmaya çalıştı. Sonuç: Kritik bulguların hepsi giderildi."
+    slug: "koddaki-guvenlik"
+    former_slugs:
+      - "guvenlik-denetimi-tamamlandi"
+    title: "Koddaki güvenlik: net kurallar, denetim araçları ve değişmeyen kayıt"
+    summary: "{{PRODUCT_NAME}} güvenliği için net kurallarımız var. Denetim araçlarını elle çalıştırıyoruz. Denetim kaydını kimse değiştiremez."
     body: |
-      Denetim ekibi platforma dışarıdan gelen bir saldırgan gibi yüklendi, tek bir farkla: Her adım izinliydi ve kayda geçti. Kritik bulguların hepsi giderildi, kalanlar da iş planına alındı. Ayrıntıları [güven merkezinde](page:trust) bulabilirsiniz.
+      Ekibimiz 25 Aralık 2026 Cuma günü ana dala yeni bir denetim kaydı ekledi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Bu kayıt sonradan değiştirilemez. Bu haber güvenlik çalışmamızı özetler. Bağımsız bir kuruluş kodu henüz denetlemedi.
+
+      ## Net kurallar
+      Her bağlantı noktası için bir güvenlik kuralları listesi var. Bağlantı noktası, programların sisteme bağlandığı yerdir. Listeden bazı örnekler şunlardır:
+
+      - Her şirketin kendi veritabanı vardır. Bir şirket başka şirketin verisini hiç görmez.
+      - Sunucu tutarları kendisi yeniden hesaplar.
+      - Kodda ham SQL sorgusu yazmak yasaktır. SQL, veritabanına soru sormak için kullanılan bir dildir.
+      - Sunucu iç ağlara istek göndermez.
+      - Sistem art arda gelen giriş denemelerini yavaşlatır. Her kişinin istek sayısı için bir sınır vardır.
+
+      Her bağlantı noktası için iki test zorunludur. Birinci test şunu denetler: Sistem kimliksiz çağrıyı reddeder. İkinci test şunu denetler: Başka bir hesabın verisi görünmez.
+
+      ## Denetim araçları
+      Ekibimiz kodu birkaç araçla denetler. Bir araç kodu çalıştırmadan inceler. Bir araç kodda unutulmuş gizli anahtarları arar. Bir araç kullanılan dış kod paketlerini denetler. Bir araç da yerel ortamda zararsız bir saldırı denemesi yapar. Ekibimiz bu araçları elle çalıştırır. Düzenli ve zamanlı denetim henüz yok.
+
+      ## Değişmeyen denetim kaydı
+      Denetim kaydına yalnız yeni satır eklenir. Hiç kimse bir satırı düzenleyemez, adını değiştiremez, iptal edemez ve silemez. Satırlar şifreli bir zincirle birbirine bağlı değildir.
+
+      ## Yüklenen dosyalar
+      Sunucu dosyanın yalnız adına bakmaz. Sunucu dosyanın içeriğini de denetler. Bir dosya en çok 25 MB olabilir. Sunucu fotoğraftaki ek bilgileri siler. Bu bilgilere EXIF denir. Sunucu kod çalıştırabilen dosya türlerini reddeder.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Bir güvenlik açığı bulursanız [bildirim sayfamızdan]({{SECURITY_REPORT_URL}}) bize yazın. Ayrıntılar [güvenlik ayrı veriyle başlar](feature:security) sayfasındadır. [Güven merkezi](page:trust) sayfasını da okuyabilirsiniz.

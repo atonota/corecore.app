@@ -49,7 +49,7 @@ for (const p of listingPages) {
       await expect(count).toHaveText(expected);
       const gap = await page.evaluate(() => {
         const head = document.querySelector('.page-head .lead-block')!.getBoundingClientRect().bottom;
-        const card = document.querySelector('main :is(.chips, .card, table.jobs)')!.getBoundingClientRect().top;
+        const card = document.querySelector('main :is(.chips, .card, table.jobs, .list-empty)')!.getBoundingClientRect().top;
         const probe = document.createElement('div');
         probe.style.paddingTop = matchMedia('(min-width: 60rem)').matches ? 'var(--sp-9)' : 'var(--sp-7)';
         document.body.append(probe);
@@ -61,7 +61,7 @@ for (const p of listingPages) {
       // The count sits directly above the first card list.
       const order = await page.evaluate(() => {
         const c = document.querySelector('main p.count')!;
-        const list = document.querySelector('main :is(.cards, table.jobs)')!;
+        const list = document.querySelector('main :is(.cards, table.jobs, .list-empty)')!;
         return !!(c.compareDocumentPosition(list) & Node.DOCUMENT_POSITION_FOLLOWING);
       });
       expect(order).toBe(true);

@@ -1,0 +1,76 @@
+id: platform
+type: page
+owner: product-owner
+translations:
+  de-DE:
+    status: published
+    title: Die Plattform im Überblick
+    summary: "Was die Plattform unter {{PRODUCT_NAME}} heute im Code kann: getrennte Firmen, sichere Anmeldung, KI mit Freigabe, Abrechnung und Datenschutz."
+    body: |
+      Jede Anwendung auf {{PRODUCT_NAME}} nutzt dieselbe Plattform. Die Plattform trennt die Daten der Firmen, regelt die Anmeldung und prüft jede Berechtigung. Hier finden Sie jeden Bereich in Alltagssprache. Die technischen Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: bereiche
+        layout: features
+        heading: Alle Bereiche der Plattform
+      - id: stand
+        layout: legend
+        heading: Was die Etiketten bedeuten
+        intro: Jeder Bereich trägt ein Etikett. Der Code aller fünf Ausbaustufen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+      - id: fragen
+        layout: faq
+        heading: Häufige Fragen zur Plattform
+        items:
+          - title: Kann ich die Plattform heute schon nutzen?
+            text: Noch nicht. Der Code ist fertig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Sobald sie laufen, melden wir es auf der Seite [Neuigkeiten](page:news).
+          - title: Wo stehen die technischen Einzelheiten?
+            text: Auf unserer technischen Website [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}). Dort finden Entwicklerinnen und Entwickler die Schnittstellen, Verträge und Entscheidungen.
+          - title: Ist der Quellcode offen?
+            text: Ja. Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. Die Personalanwendung für die Türkei steht unter GPL-3.0.
+  en-GB:
+    status: published
+    title: The platform at a glance
+    summary: "What the platform under {{PRODUCT_NAME}} does in code today: separate companies, secure sign-in, AI with approval, billing and data protection."
+    body: |
+      Every application on {{PRODUCT_NAME}} uses the same platform. The platform keeps the data of each company apart, handles sign-in and checks every permission. Here you find each area in plain language. The technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: bereiche
+        layout: features
+        heading: Every area of the platform
+      - id: stand
+        layout: legend
+        heading: What the labels mean
+        intro: Each area carries a label. The code of all five delivery stages is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
+      - id: fragen
+        layout: faq
+        heading: Common questions about the platform
+        items:
+          - title: Can I use the platform today?
+            text: Not yet. The code is merged and tested. The environments are not installed yet. As soon as they run, we announce it on the [news](page:news) page.
+          - title: Where are the technical details?
+            text: On our technical website [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}). Developers find the interfaces, contracts and decisions there.
+          - title: Is the source code open?
+            text: Yes. The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. The HR application for Türkiye is under GPL-3.0.
+  tr-TR:
+    status: published
+    title: Platforma genel bakış
+    summary: "{{PRODUCT_NAME}} platformu her şirketin verisini ayrı tutar. Platform girişi korur. Yapay zekâ yalnız sizin onayınızla değişiklik yapar."
+    body: |
+      {{PRODUCT_NAME}} üzerindeki her uygulama aynı platformu kullanır. Platform her şirketin verisini ayrı tutar. Platform girişi yönetir ve her yetkiyi denetler. Bu sayfada her bölüm günlük dille anlatılır. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: bereiche
+        layout: features
+        heading: Platformun bütün bölümleri
+      - id: stand
+        layout: legend
+        heading: Etiketler ne anlatır?
+        intro: Her bölümün bir etiketi vardır. Beş aşamanın kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+      - id: fragen
+        layout: faq
+        heading: Platform hakkında sık sorulan sorular
+        items:
+          - title: Platformu bugün kullanabilir miyim?
+            text: Henüz kullanamazsınız. Kod birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Ortamlar çalışınca bunu [haberler](page:news) sayfasında duyuracağız.
+          - title: Teknik ayrıntılar nerede?
+            text: Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitemizdedir. Geliştiriciler arayüzleri, sözleşmeleri ve kararları orada bulur.
+          - title: Kaynak kodu açık mı?
+            text: Evet. Çekirdek MIT lisanslıdır. Barındırma panelinin bir eklentisi AGPL-3.0 lisanslıdır. Türkiye için insan kaynakları uygulaması GPL-3.0 lisanslıdır.

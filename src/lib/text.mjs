@@ -48,9 +48,10 @@ export function metaDescription(text, max = 160) {
 /**
  * Technical strings (e-mail addresses, domains, cookie names with underscores) are wrapped in
  * <span class="token">, which never hyphenates them: a hyphen inside "info@example.com" or
- * "facebook.com" would change what the reader copies. Only text outside tags is touched.
+ * "facebook.com" would change what the reader copies. Product-style names in camel case ("TypeScript")
+ * are marked too: a hyphen inside them reads as a typo. Only text outside tags is touched.
  */
-const TOKEN = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\b[a-z0-9-]+(?:\.[a-z]{2,})+\b|\b\w+_\w+(?:_\w+)*(?:<[A-Z]+>)?/g;
+const TOKEN = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\b[a-z0-9-]+(?:\.[a-z]{2,})+\b|\b\w+_\w+(?:_\w+)*(?:<[A-Z]+>)?|\b[A-Z][a-z]+[A-Z][a-z]+\b/g;
 export function markTokens(html) {
   return String(html)
     .split(/(<[^>]+>)/)

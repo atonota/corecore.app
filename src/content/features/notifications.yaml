@@ -1,0 +1,173 @@
+id: notifications
+type: feature
+owner: product-owner
+order: 7
+stage: ready
+product_ids: [platform]
+related: [localisation, identity-access, api-sdk]
+translations:
+  de-DE:
+    status: published
+    slug: benachrichtigungen
+    title: Nachrichten, die die Richtigen erreichen
+    summary: Benachrichtigungen kommen in der App und per E-Mail. Jede Person wählt ihre Kanäle. Die Nachricht erscheint in der Sprache der Person.
+    body: |
+      {{PRODUCT_NAME}} benachrichtigt Ihr Team auf zwei Wegen: in der App und per E-Mail. Vor jeder Zustellung prüft der Server, wer die Nachricht bekommt. Er prüft auch den Kanal und die Sprache.
+
+      ## Was das für Sie bedeutet
+
+      - Ehemalige Mitglieder bekommen keine Inhalte mehr.
+      - Jede Person bekommt nur Nachrichten zu Datensätzen, die sie lesen darf.
+      - Niemand bekommt Nachrichten über einen Kanal, den er abgeschaltet hat.
+
+      ## Zwei Kanäle
+
+      Es gibt zwei Kanäle: die App und die E-Mail. SMS und Push-Nachrichten gibt es nicht.
+
+      Vor jeder E-Mail prüft das System mehrere Bedingungen:
+
+      - Die Absenderadresse ist freigegeben.
+      - Die DNS-Prüfungen für SPF, DKIM und DMARC sind bestanden.
+      - Die Verbindung ist verschlüsselt.
+      - Das tägliche E-Mail-Kontingent des Plans ist nicht verbraucht.
+
+      Fehlt eine Bedingung, geht die E-Mail nicht hinaus.
+
+      ## Einstellungen je Kanal und Ereignis
+
+      Jede Person wählt ihre Kanäle selbst. App-Nachrichten und E-Mails lassen sich getrennt abschalten. Für E-Mails gibt es zusätzlich Schalter je Ereignisart, zum Beispiel für Zuweisungen und Erinnerungen. Jedes Mitglied hat einen eigenen Zähler für ungelesene Nachrichten.
+
+      ## In der Sprache der Empfänger
+
+      Der Server wählt die Sprache in dieser Reihenfolge:
+
+      1. die Sprache der empfangenden Person,
+      2. sonst die Sprache der Firma,
+      3. sonst Englisch (en-GB).
+
+      Die Sprache des Absenders entscheidet nie. Die Produktsprachen sind Englisch und Türkisch. Neun wichtige Meldungen gibt es fest in jeder Produktsprache, zum Beispiel für eine fehlgeschlagene Anmeldung. Mehr zu Sprachen und Formaten lesen Sie unter [Gemacht für die Türkei](feature:localisation).
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu Benachrichtigungen
+        items:
+          - title: Welche Kanäle gibt es?
+            text: Es gibt zwei Kanäle. Eine Nachricht erscheint in der App oder kommt per E-Mail. SMS und Push-Nachrichten gibt es nicht.
+          - title: Bekommt ein ehemaliges Mitglied noch Nachrichten?
+            text: Nein. Der Server prüft die Mitgliedschaft beim Versand. Ein ehemaliges Mitglied bekommt keine Inhalte.
+          - title: In welcher Sprache kommt eine Nachricht an?
+            text: In der Sprache der empfangenden Person. Fehlt sie, gilt die Sprache der Firma. Fehlt auch diese, gilt Englisch.
+  en-GB:
+    status: published
+    slug: notifications
+    title: Messages that reach the right people
+    summary: Notifications appear in the app and arrive by email. Each person chooses their channels. The message appears in the person's language.
+    body: |
+      {{PRODUCT_NAME}} notifies your team in two ways: in the app and by email. Before every delivery the server checks who receives the message. It also checks the channel and the language.
+
+      ## What this means for you
+
+      - Former members receive no content.
+      - Each person receives only messages about records they may read.
+      - Nobody receives messages through a channel they have switched off.
+
+      ## Two channels
+
+      There are two channels: the app and email. There are no SMS or push notifications.
+
+      Before every email the system checks several conditions:
+
+      - The sender address is approved.
+      - The DNS checks for SPF, DKIM and DMARC have passed.
+      - The connection is encrypted.
+      - The plan's daily email quota is not used up.
+
+      If one condition fails, the email does not go out.
+
+      ## Preferences per channel and event
+
+      Each person chooses their own channels. In-app messages and emails can be switched off separately. For emails there are also switches per event type, for example for assignments and reminders. Each member has their own unread counter.
+
+      ## In the recipient's language
+
+      The server picks the language in this order:
+
+      1. the recipient's language,
+      2. otherwise the company's language,
+      3. otherwise English (en-GB).
+
+      The sender's language never decides. The product languages are English and Turkish. Nine important messages exist in every product language, for example a failed sign-in. Read more about languages and formats under [Made for Türkiye](feature:localisation).
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about notifications
+        items:
+          - title: Which channels are there?
+            text: There are two channels. A message appears in the app or arrives by email. There are no SMS or push notifications.
+          - title: Does a former member still receive messages?
+            text: No. The server checks membership at the moment of sending. A former member receives no content.
+          - title: In which language does a message arrive?
+            text: In the recipient's language. If that is missing, the company's language applies. If that is missing too, English applies.
+  tr-TR:
+    status: published
+    slug: bildirimler
+    title: Mesaj doğru kişiye ulaşır
+    summary: Bildirimler uygulamada görünür ya da e-postayla gelir. Her kişi kendi kanallarını seçer. Mesaj, alan kişinin dilinde görünür.
+    body: |
+      {{PRODUCT_NAME}} ekibinize iki yoldan haber verir. Mesaj uygulamada görünür ya da e-postayla gelir. Sunucu her gönderimden önce mesajı kimin alacağını denetler. Sunucu kanalı ve dili de denetler.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Eski üyeler artık içerik almaz.
+      - Her kişi yalnız okuyabildiği kayıtlarla ilgili mesaj alır.
+      - Kişi bir kanalı kapattıysa o kanaldan mesaj almaz.
+
+      ## İki kanal
+
+      Kanal, mesajın geldiği yoldur. İki kanal vardır. Birincisi uygulamadır. İkincisi e-postadır. SMS ve anlık telefon bildirimi yoktur.
+
+      Sistem her e-postadan önce şu koşulları denetler:
+
+      - Gönderen adresi onaylıdır.
+      - SPF, DKIM ve DMARC denetimleri geçmiştir. Bu denetimler e-postanın gerçek gönderenini doğrular.
+      - Bağlantı şifrelidir.
+      - Planın günlük e-posta hakkı bitmemiştir.
+
+      Bir koşul eksikse sistem e-postayı göndermez.
+
+      ## Kanal ve olay ayarları
+
+      Her kişi kendi kanallarını seçer. Kişi uygulama mesajlarını ve e-postaları ayrı ayrı kapatabilir. E-postalar için olay türüne göre ayrı düğmeler de vardır. Görev atama ve hatırlatma bu olaylara örnektir. Her üyenin okunmamış mesajlar için kendi sayacı vardır.
+
+      ## Alan kişinin dilinde
+
+      Sunucu dili şu sırayla seçer:
+
+      1. Önce mesajı alan kişinin dilini seçer.
+      2. Bu dil yoksa şirketin dilini seçer.
+      3. Şirketin dili de yoksa İngilizceyi seçer.
+
+      Gönderen kişinin dili seçimi hiç etkilemez. Ürünün dilleri İngilizce ve Türkçedir. Dokuz önemli mesaj her ürün dilinde hazırdır. Başarısız giriş uyarısı bu mesajlara bir örnektir. Diller ve biçimler hakkında ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Bildirimler hakkında sorular
+        items:
+          - title: Hangi kanallar var?
+            text: İki kanal vardır. Mesaj uygulamada görünür ya da e-postayla gelir. SMS ve anlık telefon bildirimi yoktur.
+          - title: Eski bir üye hâlâ mesaj alır mı?
+            text: Hayır. Sunucu üyeliği gönderim anında denetler. Eski bir üye içerik almaz.
+          - title: Mesaj hangi dilde gelir?
+            text: Mesaj, alan kişinin dilinde gelir. Bu dil yoksa şirketin dili kullanılır. O da yoksa İngilizce kullanılır.

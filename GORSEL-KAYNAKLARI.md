@@ -8,7 +8,7 @@ Fotoğraflar ücretsiz kaynaklardan alındı. Bu kaynakların lisansı ticari ku
 
 Bütün fotoğraflar bugün örnek içeriktir. Yayından önce her fotoğrafı onaylayın ya da değiştirin. Nasıl yapılacağı `ICERIK.md` dosyasında anlatılır.
 
-Toplam: 59 fotoğraf.
+Toplam: 54 fotoğraf.
 
 ## heroes/careers-hero.jpg
 
@@ -51,7 +51,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Müşteri hikâyeleri“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Kullanım örnekleri“ sayfasının üst fotoğrafı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/governance-hero.jpg
@@ -73,7 +73,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Bütün şirketiniz tek panelde, son söz her zaman sizde“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Şirket uygulamalarınız tek platformda ve son karar sizde“ sayfasının üst fotoğrafı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/investors-hero.jpg
@@ -84,7 +84,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Dane Deaner, https://unsplash.com/@danedeaner
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Açık bir temele uzun soluklu sermaye“ sayfasının üst fotoğrafı. „{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerine ortak oldu“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu“ sayfasının üst fotoğrafı. „Projenin sahibi: {{INVESTOR_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/news-hero.jpg
@@ -106,7 +106,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İş ortağımız olun: sizin müşterileriniz, bizim temelimiz“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „İş ortağı olun: sizin müşterileriniz, bizim temelimiz“ sayfasının üst fotoğrafı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/products-hero.jpg
@@ -194,7 +194,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Charanjeet Dhiman, https://unsplash.com/@charanjeet_dhiman
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Destek: bugünün yanıtları, yarının yolları“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Destek yolları ve üründe destek erişimi“ sayfasının üst fotoğrafı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## heroes/trust-hero.jpg
@@ -249,7 +249,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Junior Frontend Geliştirici (React, TypeScript)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Junior Frontend Geliştirici“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-berlin.jpg
@@ -260,7 +260,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Christian Ladewig, https://unsplash.com/@dozy_de
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Berlin yanında. „Kıdemli DevOps Mühendisi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Kıdemli DevOps Mühendisi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-istanbul.jpg
@@ -271,7 +271,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Anna Berdnik, https://unsplash.com/@aberdni
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, İstanbul yanında. „Mid-Level Full-stack Geliştirici (Python, React)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Mid-Level Full-stack Geliştirici (Python, TypeScript)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## offices/office-london.jpg
@@ -282,31 +282,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Alexander Pemberton, https://unsplash.com/@socios
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Ofisler“ bölümü, Londra yanında. „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-aksoy.jpg
-
-- Dosya: `src/assets/images/people/portrait-aksoy.jpg`
-- Kimlik: `portrait-aksoy`
-- Kaynak: Unsplash, https://unsplash.com/photos/a-man-in-a-blue-shirt-smiling-at-the-camera-zNxOw2JFNKs
-- Fotoğrafçı: Danny Postma, https://unsplash.com/@dannypostma
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Deniz Aksoy yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-ashdown.jpg
-
-- Dosya: `src/assets/images/people/portrait-ashdown.jpg`
-- Kimlik: `portrait-ashdown`
-- Kaynak: Unsplash, https://unsplash.com/photos/smiling-woman-sitting-on-black-chair-kXmKqYOGA4Y
-- Fotoğrafçı: Christina @ wocintechchat.com M, https://unsplash.com/@wocintechchat
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Bütün şirketiniz tek panelde, son söz her zaman sizde“ sayfası, „Pilot dönemden sesler“ bölümü, R. Ashdown yanında. „Brightwell Analytics: açık kurallarla AI“ sayfası, „Kendi sözleriyle“ bölümü, R. Ashdown yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
+- Kullanıldığı yer: „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## people/portrait-brandt.jpg
@@ -317,7 +293,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Tony Luginsland, https://unsplash.com/@tonyluginsland
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Lena Brandt yanında. „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Lena Brandt yanında.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Lena Brandt yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
@@ -345,18 +321,6 @@ Toplam: 59 fotoğraf.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
-## people/portrait-hartmann.jpg
-
-- Dosya: `src/assets/images/people/portrait-hartmann.jpg`
-- Kimlik: `portrait-hartmann`
-- Kaynak: Unsplash, https://unsplash.com/photos/woman-on-focus-photography-SJvDxw0azqw
-- Fotoğrafçı: Christina @ wocintechchat.com M, https://unsplash.com/@wocintechchat
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Müşteri hikâyeleri“ sayfası, „Akılda kalan bir ses“ bölümü, M. Hartmann yanında. „Bütün şirketiniz tek panelde, son söz her zaman sizde“ sayfası, „Pilot dönemden sesler“ bölümü, M. Hartmann yanında. „Hizmetler“ sayfası, „Pilot projeden bir izlenim“ bölümü, M. Hartmann yanında. „Nordlicht Logistik: izinler artık günlerde değil, dakikalarda“ sayfası, „Kendi sözleriyle“ bölümü, M. Hartmann yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
 ## people/portrait-kaya.jpg
 
 - Dosya: `src/assets/images/people/portrait-kaya.jpg`
@@ -365,31 +329,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vincenzo De Simone, https://unsplash.com/@foffoxx
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Emre Kaya yanında. „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Emre Kaya yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-wren.jpg
-
-- Dosya: `src/assets/images/people/portrait-wren.jpg`
-- Kimlik: `portrait-wren`
-- Kaynak: Unsplash, https://unsplash.com/photos/a-smiling-woman-poses-in-front-of-a-wall-xSEFkIAopxA
-- Fotoğrafçı: Brooke Balentine, https://unsplash.com/@brookebalentine
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfası, „Ekipten bir ses“ bölümü, Sophie Wren yanında. „İşletme yazılımları için açık bir temel“ sayfası, „Yönetim ekibi“ bölümü, Sophie Wren yanında.
-- Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
-- Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
-
-## people/portrait-yildiz.jpg
-
-- Dosya: `src/assets/images/people/portrait-yildiz.jpg`
-- Kimlik: `portrait-yildiz`
-- Kaynak: Unsplash, https://unsplash.com/photos/man-in-white-button-up-shirt-wearing-gray-knit-cap-6R00V1LgbpI
-- Fotoğrafçı: MD Duran, https://unsplash.com/@mdesign85
-- Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
-- İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Bütün şirketiniz tek panelde, son söz her zaman sizde“ sayfası, „Pilot dönemden sesler“ bölümü, K. Yıldız yanında. „Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı“ sayfası, „Kendi sözleriyle“ bölümü, K. Yıldız yanında.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfası, „Yönetim ve danışma kurulu“ bölümü, Emre Kaya yanında.
 - Kişi fotoğrafı: Bu fotoğraf bir ad, söz ya da görev yanında durur. Fotoğraftaki kişi bu metni söylemedi. Yayından önce gerçek ve izin veren bir kişinin fotoğrafıyla değiştirin.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
@@ -445,7 +385,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Maksym Kaharlytskyi, https://unsplash.com/@qwitka
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Dosya dolabından dijital özlük dosyasına beş adımda“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Kâğıt formdan onaya: hazırlık için beş adım“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/event-webinar.jpg
@@ -456,7 +396,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Web semineri: izin talebi sürecini on dakikada kurun“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Onaylı izin talebi: adım adım süreç“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/guide-ai-approval.jpg
@@ -467,7 +407,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „AI önerir, siz karar verirsiniz: Onay adım adım nasıl işler?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Yapay zekâ önerir, siz karar verirsiniz: Onay nasıl işler?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/guide-data.jpg
@@ -478,7 +418,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Zulfugar Karimov, https://unsplash.com/@zulfugarkarimov
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Verilerimiz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/guide-headless.jpg
@@ -500,7 +440,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Engin Yapici, https://unsplash.com/@yapici
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İstanbul'daki yeni ofisimiz açıldı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „İlk uygulama: onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/news-partners.jpg
@@ -511,7 +451,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Danışmanlık şirketleri için iş ortaklığı programı başladı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Bayiler için işlevler: müşteri listesi, durum ve istek“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/news-preview.jpg
@@ -522,7 +462,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „İlk ön gösterim: On iki pilot şirket paneli denedi“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Beş teslim aşamasının kodu ana dalda“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/news-security.jpg
@@ -533,7 +473,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Taylor Vick, https://unsplash.com/@tvick
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Bağımsız güvenlik denetimi tamamlandı (Demo)“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Koddaki güvenlik: net kurallar, denetim araçları ve değişmeyen kayıt“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## resources/report-mittelstand.jpg
@@ -544,7 +484,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Adam Patterson, https://unsplash.com/@adampatterson
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Orta ölçekli şirketler 2026: dağınık programlar, AI için net kurallar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Aralık 2026 durum raporu: rakamlarla {{PRODUCT_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## services/service-care.jpg
@@ -599,7 +539,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Onaylı AI“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Onaylı yapay zekâ“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## solutions/solution-leave.jpg
@@ -643,7 +583,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Hans Westbeek, https://unsplash.com/@hanswestbeek
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Atlas Ölçüm: darboğazı bir hafta önceden gören vardiya planı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Birden çok fabrikası olan üretici: her ekip için açık yetkiler“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## stories/story-brightwell.jpg
@@ -654,7 +594,7 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Vitaly Gariev, https://unsplash.com/@silverkblack
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Brightwell Analytics: açık kurallarla AI“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Yapay zekâ kullanan analiz şirketi: açık kurallar ve eksiksiz kayıt“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.
 
 ## stories/story-nordlicht.jpg
@@ -665,5 +605,5 @@ Toplam: 59 fotoğraf.
 - Fotoğrafçı: Desmond Charles Mushi, https://unsplash.com/@akili_karoli
 - Lisans: Unsplash Lisansı (Unsplash License), https://unsplash.com/license
 - İndirme tarihi: 1 Aralık 2026 Salı günü
-- Kullanıldığı yer: „Nordlicht Logistik: izinler artık günlerde değil, dakikalarda“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Vardiyalı lojistik işi: onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Örnek içerik. Yayından önce onaylayın ya da değiştirin.

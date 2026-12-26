@@ -3,7 +3,6 @@ type: "service"
 owner: "services-team"
 image: service-integration
 order: 4
-demo: true
 stage: "planned"
 product_ids:
   - "platform"
@@ -12,26 +11,37 @@ translations:
     status: "published"
     slug: "integrationen"
     title: "Integrationen"
-    summary: "Wir verbinden {{PRODUCT_NAME}} über die offene API mit den Systemen, die bei Ihnen schon laufen – damit Daten fließen, statt abgetippt zu werden."
+    summary: "Wir verbinden {{PRODUCT_NAME}} über offene, beschriebene Schnittstellen mit Ihren Systemen, damit Daten fließen statt abgetippt zu werden. Geplant."
     body: |
-      Kaum ein Unternehmen fängt bei null an. Buchhaltung, Zeiterfassung oder ein eigenes Portal laufen längst. Wir verbinden diese Systeme über die offene API mit dem Panel, damit niemand Zahlen von einem Bildschirm in den nächsten abschreibt.
+      Kaum ein Unternehmen fängt bei null an. Buchhaltung, Zeiterfassung oder ein eigenes Portal laufen längst. Wir wollen diese Systeme mit dem Panel verbinden, damit niemand Zahlen von einem Bildschirm in den nächsten abschreibt.
 
-      Jede Integration erhält Tests und eine kurze Dokumentation.
+      ## Worauf eine Integration aufbaut
+      - **Beschriebene Schnittstellen:** Die API ist in 27 OpenAPI-3.1-Verträgen beschrieben. Sie umfassen 241 Operationen, gezählt am 25. Dezember 2026. Die API ist die Schnittstelle, über die Programme miteinander sprechen.
+      - **Begrenzte Zugänge:** Ein Dienstkonto darf nur die Operationen nutzen, die ihm erlaubt sind. Ein widerrufener Schlüssel funktioniert nicht mehr.
+      - **Keine doppelten Buchungen:** Schreibende Aufrufe tragen einen Idempotenzschlüssel. Eine wiederholte Anfrage schreibt nicht zweimal.
+      - **Signierte Webhooks:** Ein Webhook meldet ein Ereignis an ein anderes System. Jede Nachricht trägt eine HMAC-Signatur. Die Zustellung wird bis zu dreimal versucht. Eine HTTP-Schnittstelle zur Verwaltung der Abonnements gibt es noch nicht.
+      - **Prüfprotokoll nach außen:** Ereignisse der Änderungshistorie lassen sich an einen externen HTTPS-Empfänger weitergeben.
+      - **Anmeldung über Ihr System:** Ihr Unternehmen kann die Anmeldung über den eigenen Identitätsanbieter verlangen. Die Anmeldung nutzt den offenen Standard OIDC.
+      - **KI-Agenten:** KI-Agenten sprechen über MCP (Model Context Protocol) mit der Plattform. Auch dabei gilt: Jede Änderung braucht eine Freigabe.
+
+      Heute sind alle Schnittstellen als experimentell markiert. Eine stabile, eingefrorene Schnittstelle gibt es noch nicht. Mehr dazu unter [Offene Schnittstellen für Ihre Systeme](feature:api-sdk) und auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+
+      ## Stand
+      Diese Leistung ist geplant. Sie kann erst beginnen, wenn die Umgebungen installiert sind. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: ablauf
         layout: steps
-        demo: true
-        heading: "So entsteht eine Integration"
-        intro: "Jede Verbindung folgt demselben Weg, damit am Ende nichts Unerwartetes durch die Leitung fließt."
+        heading: "So soll eine Integration entstehen"
+        intro: "Jede Verbindung soll denselben Weg nehmen, damit am Ende nichts Unerwartetes durch die Leitung fließt."
         items:
           - title: "Landkarte der Systeme"
-            text: "Wir erfassen, welche Programme bei Ihnen laufen und welche Daten zwischen ihnen wandern sollen."
+            text: "Wir halten fest, welche Programme bei Ihnen laufen und welche Daten zwischen ihnen wandern sollen."
           - title: "Entwurf der Verbindung"
-            text: "Wir legen fest, welche Felder fließen, in welche Richtung und wie oft. Sie geben den Entwurf frei."
+            text: "Wir legen fest, welche Felder in welche Richtung fließen. Das Dienstkonto erhält nur die nötigen Operationen. Sie geben den Entwurf frei."
           - title: "Bauen und testen"
-            text: "Die Verbindung entsteht über die offene API von {{PRODUCT_NAME}} und erhält automatische Tests."
+            text: "Die Verbindung entsteht auf den beschriebenen OpenAPI-Verträgen und erhält automatische Tests."
           - title: "Übergabe"
-            text: "Sie erhalten eine kurze Dokumentation und wissen, wen Sie fragen, wenn sich ein System ändert."
+            text: "Sie erhalten eine kurze Beschreibung der Verbindung. Ändert sich eine Schnittstelle, gilt eine Ankündigungsregel."
       - id: start
         layout: cta
         heading: "Schluss mit dem Abtippen"
@@ -47,26 +57,37 @@ translations:
     status: "published"
     slug: "integrations"
     title: "Integrations"
-    summary: "We connect {{PRODUCT_NAME}} through the open API to the systems you already run – so data flows instead of being retyped."
+    summary: "We connect {{PRODUCT_NAME}} to your systems through open, documented interfaces, so data flows instead of being retyped. Planned."
     body: |
-      Hardly any company starts from scratch. Accounting, time tracking or an in-house portal are already running. We connect them to the panel through the open API, so nobody copies figures from one screen to the next.
+      Hardly any company starts from scratch. Accounting, time tracking or an in-house portal are already running. We want to connect these systems to the panel, so nobody copies figures from one screen to the next.
 
-      Every integration comes with tests and short documentation.
+      ## What an integration builds on
+      - **Documented interfaces:** the API is described in 27 OpenAPI 3.1 contracts. They contain 241 operations, counted on 25 December 2026. The API is the interface through which programs talk to each other.
+      - **Limited access:** a service account may use only the operations granted to it. A revoked key stops working.
+      - **No double entries:** write calls carry an idempotency key. A repeated request does not write twice.
+      - **Signed webhooks:** a webhook reports an event to another system. Every message carries an HMAC signature. Delivery is tried up to three times. There is no HTTP endpoint for managing subscriptions yet.
+      - **Audit trail outwards:** events from the change history can be forwarded to an external HTTPS receiver.
+      - **Sign-in through your system:** your company can require sign-in through its own identity provider. Sign-in uses the open standard OIDC.
+      - **AI agents:** AI agents talk to the platform through MCP (Model Context Protocol). Here too, every change needs an approval.
+
+      Today every interface is marked experimental. There is no stable, frozen interface yet. More under [Open interfaces for your systems](feature:api-sdk) and on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+
+      ## Status
+      This service is planned. It can only start once the environments are installed. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: ablauf
         layout: steps
-        demo: true
-        heading: "How an integration comes together"
-        intro: "Every connection takes the same path, so nothing unexpected flows down the line at the end."
+        heading: "How an integration is meant to come together"
+        intro: "Every connection is meant to take the same path, so nothing unexpected flows down the line at the end."
         items:
           - title: "System map"
             text: "We record which programs you run and which data should travel between them."
           - title: "Connection design"
-            text: "We decide which fields flow, in which direction and how often. You approve the design."
+            text: "We decide which fields flow in which direction. The service account gets only the operations it needs. You approve the design."
           - title: "Build and test"
-            text: "The connection is built on the open {{PRODUCT_NAME}} API and gets automated tests."
+            text: "The connection is built on the documented OpenAPI contracts and gets automated tests."
           - title: "Handover"
-            text: "You receive short documentation and know whom to ask when a system changes."
+            text: "You receive a short description of the connection. If an interface changes, a notice rule applies."
       - id: start
         layout: cta
         heading: "No more retyping"
@@ -82,30 +103,41 @@ translations:
     status: "published"
     slug: "entegrasyonlar"
     title: "Entegrasyonlar"
-    summary: "{{PRODUCT_NAME}} platformunu açık API üzerinden zaten kullandığınız sistemlere bağlarız. Böylece veriler elle yeniden yazılmaz, kendi yolunda akar."
+    summary: "{{PRODUCT_NAME}} platformunu tarif edilmiş açık bağlantılarla sistemlerinize bağlarız. Böylece kimse veriyi elle yazmaz. Bu hizmet planlandı."
     body: |
-      Neredeyse hiçbir şirket sıfırdan başlamaz. Muhasebe, mesai takibi ya da şirket içi bir portal zaten çalışıyordur. Biz bunları açık API üzerinden panele bağlarız. Böylece kimse bir ekrandaki rakamları öbür ekrana kopyalamak zorunda kalmaz.
+      Neredeyse hiçbir şirket sıfırdan başlamaz. Muhasebe, mesai takibi ya da şirket içi bir portal zaten çalışıyordur. Biz bu sistemleri panele bağlamak istiyoruz. Böylece kimse rakamları bir ekrandan öbür ekrana kopyalamaz.
 
-      Her entegrasyon, testleri ve kısa bir belgesiyle birlikte teslim edilir.
+      ## Bir entegrasyon neye dayanır?
+      - API, programların birbiriyle konuştuğu kapıdır. API, 27 OpenAPI 3.1 sözleşmesinde tarif edilir. OpenAPI, bağlantıları tarif eden açık bir standarttır. Bu sözleşmelerde 241 işlem vardır. Bu sayım 25 Aralık 2026 Cuma günü yapıldı.
+      - Hizmet hesabı, bir programın kullandığı hesaptır. Hizmet hesabı yalnız kendisine izin verilen işlemleri kullanır. Geri alınan bir anahtar artık çalışmaz.
+      - Veri yazan her çağrı tekrar anahtarı taşır. Tekrar anahtarı, aynı isteğin iki kez yazılmasını önler.
+      - Web kancası, bir olayı başka bir sisteme bildiren mesajdır. Her mesaj bir HMAC imzası taşır. HMAC, mesajın yolda değişmediğini gösteren imzadır. Sistem bir mesajı en çok üç kez göndermeyi dener. Abonelikleri yönetecek bir HTTP bağlantısı henüz yoktur.
+      - Sistem, değişiklik geçmişindeki olayları dışarıdaki bir HTTPS alıcısına gönderebilir.
+      - Şirketiniz, çalışanlarının kendi kurumsal kimlik sistemiyle girmesini zorunlu yapabilir. Giriş, OIDC adlı açık standardı kullanır.
+      - Yapay zekâ ajanları platformla MCP (Model Context Protocol) üzerinden konuşur. Ajan, kendi başına iş yapan yapay zekâ programıdır. Burada da her değişiklik onay ister.
+
+      Bugün bütün bağlantılar deneme aşamasında işaretlidir. Henüz kararlı ve değişmeyecek bir bağlantı yoktur. Ayrıntılar [sistemleriniz için açık bağlantılar](feature:api-sdk) sayfasındadır. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+
+      ## Bugünkü durum
+      Bu hizmet planlandı. Hizmet ancak ortamlar kurulunca başlayabilir. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: ablauf
         layout: steps
-        demo: true
-        heading: "Bir entegrasyon nasıl ortaya çıkar?"
-        intro: "Her bağlantı aynı yolu izler. Böylece sonunda hattan beklenmedik hiçbir şey akmaz."
+        heading: "Bir entegrasyon nasıl ortaya çıkacak?"
+        intro: "Her bağlantı aynı yolu izleyecek. Böylece sonunda beklenmedik bir veri akmaz."
         items:
           - title: "Sistem haritası"
-            text: "Şirketinizde hangi programların çalıştığını ve aralarında hangi verilerin dolaşacağını kayda geçiririz."
+            text: "Şirketinizde çalışan programları yazarız. Bu programlar arasında hangi verinin dolaşacağını da yazarız."
           - title: "Bağlantı tasarımı"
-            text: "Hangi alanların, hangi yönde ve ne sıklıkla akacağını belirleriz. Tasarımı siz onaylarsınız."
+            text: "Hangi alanın hangi yöne akacağını belirleriz. Hizmet hesabı yalnız gereken işlemleri alır. Tasarımı siz onaylarsınız."
           - title: "Geliştirme ve test"
-            text: "Bağlantı {{PRODUCT_NAME}} platformunun açık API katmanı üzerinde kurulur ve otomatik testlerle güvenceye alınır."
+            text: "Bağlantıyı tarif edilmiş OpenAPI sözleşmeleri üzerine kurarız. Bağlantı otomatik testler de alır."
           - title: "Teslim"
-            text: "Kısa bir belge alırsınız. Bir sistem değiştiğinde kime soracağınızı da bilirsiniz."
+            text: "Bağlantının kısa bir tarifini alırsınız. Bir bağlantı değişecekse önceden duyuru kuralı geçerlidir."
       - id: start
         layout: cta
         heading: "Elle yeniden yazmaya son"
-        intro: "Şirketinizde çalışan sistemleri bize sayın. Hangi bağlantının zahmetine değeceğini ve işe nereden başlamanız gerektiğini söyleyelim."
+        intro: "Şirketinizde çalışan sistemleri bize sayın. Hangi bağlantının işinize yarayacağını söyleyelim. İşe nereden başlamanız gerektiğini de söyleyelim."
         links:
           - label: "Entegrasyonu konuşalım"
             to: page:contact

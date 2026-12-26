@@ -1,0 +1,155 @@
+id: scale
+type: feature
+owner: product-owner
+order: 11
+stage: ready
+product_ids: [platform]
+related: [multi-tenancy, model-gateway, enterprise]
+translations:
+  de-DE:
+    status: published
+    slug: fairer-anteil-fuer-jede-firma
+    title: Ein fairer Anteil für jede Firma
+    summary: Starke Last bei einer Firma soll die anderen nicht bremsen. Grenzen, Uploads und Updates wirken deshalb für jede Firma getrennt.
+    body: |
+      Wenn eine Firma {{PRODUCT_NAME}} stark nutzt, sollen andere Firmen nicht warten. Die Lieferstufe dafür heißt Skalierung. Deshalb wirken Grenzen, Warteschlangen und Updates je Firma. Die Trennung der Daten beschreibt [Jede Firma für sich](feature:multi-tenancy).
+
+      ## Was das für Sie bedeutet
+
+      - Ein großer Import bei einer anderen Firma soll Ihre Arbeit nicht bremsen.
+      - Ein abgebrochener Upload muss nicht von vorn beginnen.
+      - Neue Funktionen kommen schrittweise, zuerst für ausgewählte Firmen.
+
+      ## Grenzen je Firma
+
+      - Jede Firma hat eigene Grenzen für gleichzeitige Massenaufträge und für Anfragen.
+      - Eine Anfrage über der Grenze bekommt eine Antwort mit dem Zeitpunkt für einen neuen Versuch. Andere Firmen werden deshalb nicht abgewiesen.
+      - Das System misst die Antwortzeit jeder Firma getrennt.
+      - Das System reserviert den Speicherplatz vor dem Schreiben. Das Kontingent hält auch bei gleichzeitigen Uploads.
+
+      ## Arbeit, die weiterläuft
+
+      - Bricht ein großer Upload ab, sendet das System nur die fehlenden Teile neu.
+      - Stoppt ein Import auf halbem Weg, macht er dort weiter. Dieselbe Datei erzeugt keine doppelten Datensätze.
+
+      ## Vorsichtige Änderungen
+
+      - Updates laufen in kleinen Gruppen, eine Gruppe nach der anderen. Scheitert die erste Gruppe, ändert sich keine andere Umgebung.
+      - Eine neue Funktion kann zuerst nur für ausgewählte Firmen öffnen. Ist die Einstellung unklar, bleibt das alte Verhalten.
+
+      ## Der Lasttest
+
+      Ein Test prüft, ob eine zweite Firma flüssig arbeitet, während die erste Firma unter Last steht. Dieser Test ist ein lokales Werkzeug. Der Lauf auf echten Servern ist eine eigene Aufgabe unserer DevOps-Leitung.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Sechs weitere Aufgaben dieser Stufe sind geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zur fairen Verteilung der Last
+        items:
+          - title: Bremst eine stark genutzte Firma die anderen?
+            text: Das soll sie nicht. Grenzen, Warteschlangen und Updates wirken je Firma. Ein Lasttest prüft die zweite Firma, während die erste unter Last steht.
+          - title: Was passiert, wenn ein großer Upload abbricht?
+            text: Das System sendet nur die fehlenden Teile neu. Bereits empfangene Teile bleiben erhalten.
+          - title: Lief der Lasttest schon auf echten Servern?
+            text: Nein. Der Test ist ein lokales Werkzeug. Der Lauf auf echten Servern ist eine eigene Aufgabe unserer DevOps-Leitung.
+  en-GB:
+    status: published
+    slug: fair-share-for-every-company
+    title: A fair share for every company
+    summary: Heavy use by one company should not slow down the others. That is why limits, uploads and upgrades work separately for each company.
+    body: |
+      When one company uses {{PRODUCT_NAME}} heavily, other companies should not have to wait. The delivery stage for this is called Scale. That is why limits, queues and upgrades work per company. How the data is kept apart is described under [Every company on its own](feature:multi-tenancy).
+
+      ## What this means for you
+
+      - A large import at another company should not slow your work.
+      - A broken upload does not have to start again from the beginning.
+      - New features arrive step by step, first for selected companies.
+
+      ## Limits per company
+
+      - Each company has its own limits for bulk jobs running at the same time and for requests.
+      - A request over the limit gets an answer that says when to try again. Other companies are not refused because of it.
+      - The system measures each company's response time separately.
+      - The system reserves storage space before it writes. The quota holds even when uploads run at the same time.
+
+      ## Work that resumes
+
+      - If a large upload breaks off, the system resends only the missing parts.
+      - If an import stops half way, it resumes where it stopped. The same file does not create records twice.
+
+      ## Careful changes
+
+      - Upgrades run in small groups, one group at a time. If the first group fails, no other environment changes.
+      - A new feature can open for selected companies first. If the setting is unclear, the old behaviour stays.
+
+      ## The load test
+
+      A test checks whether a second company still works smoothly while the first company is under load. This test is a local tool. Running it on real servers is a separate task for our DevOps lead.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. Six further tasks of this stage are planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about a fair share of the load
+        items:
+          - title: Does a busy company slow down the others?
+            text: It should not. Limits, queues and upgrades work per company. A load test checks the second company while the first one is under load.
+          - title: What happens when a large upload breaks off?
+            text: The system resends only the missing parts. Parts already received stay.
+          - title: Has the load test run on real servers yet?
+            text: No. The test is a local tool. Running it on real servers is a separate task for our DevOps lead.
+  tr-TR:
+    status: published
+    slug: her-sirkete-adil-pay
+    title: Her şirkete adil pay
+    summary: Bir şirketteki yoğun kullanım diğer şirketleri yavaşlatmamalı. Bu yüzden sınırlar, dosya yüklemeleri ve güncellemeler her şirket için ayrı çalışır.
+    body: |
+      Bir şirket {{PRODUCT_NAME}} ürününü yoğun kullanabilir. Bu durumda diğer şirketler beklememeli. Bu teslim aşamasına "Artan kullanım" denir. Bu yüzden sınırlar, iş sıraları ve güncellemeler her şirket için ayrı çalışır. Verinin ayrılığı [her şirket kendi alanında](feature:multi-tenancy) sayfasında anlatılır.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Başka bir şirketteki büyük veri aktarımı işinizi yavaşlatmamalı.
+      - Yarıda kalan bir dosya yüklemesi baştan başlamaz.
+      - Yeni özellikler adım adım gelir. Yeni özellikler önce seçilen şirketlerde açılır.
+
+      ## Her şirketin kendi sınırları
+
+      - Her şirketin aynı anda çalışan toplu işler için kendi sınırı vardır. İstekler için de ayrı bir sınır vardır.
+      - Bir istek sınırı aşarsa cevap yeniden deneme zamanını gösterir. Bu yüzden başka bir şirketin isteği reddedilmez.
+      - Sistem her şirketin cevap süresini ayrı ölçer.
+      - Sistem dosyayı yazmadan önce yer ayırır. Aynı anda birden çok yükleme olsa da kota aşılmaz.
+
+      ## Kaldığı yerden devam eden işler
+
+      - Büyük bir yükleme yarıda kalırsa sistem yalnız eksik parçaları yeniden alır.
+      - Bir veri aktarımı yarıda durursa kaldığı yerden devam eder. Aynı dosya iki kez gelirse sistem kayıtları iki kez oluşturmaz.
+
+      ## Dikkatli değişiklikler
+
+      - Güncellemeler küçük gruplar hâlinde sırayla yapılır. İlk grup başarısız olursa başka bir ortam değişmez.
+      - Yeni bir özellik önce yalnız seçilen şirketlerde açılabilir. Ayar belirsizse eski davranış sürer.
+
+      ## Yük denemesi
+
+      Bu deneme iki şirketle yapılır. Birinci şirket yoğun çalışır. Deneme bu sırada ikinci şirketin hızını ölçer. Bu deneme yerel bir araçtır. Denemeyi gerçek sunucularda çalıştırmak DevOps sorumlumuzun ayrı bir işidir.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Bu aşamanın altı işi daha planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Yükün adil paylaşımı hakkında sorular
+        items:
+          - title: Yoğun çalışan bir şirket diğerlerini yavaşlatır mı?
+            text: Yavaşlatmamalı. Sınırlar, iş sıraları ve güncellemeler her şirket için ayrı çalışır. Bir yük denemesi de bunu ölçer.
+          - title: Büyük bir yükleme yarıda kalırsa ne olur?
+            text: Sistem yalnız eksik parçaları yeniden alır. Gelen parçalar kaybolmaz.
+          - title: Yük denemesi gerçek sunucularda yapıldı mı?
+            text: Hayır. Bu deneme yerel bir araçtır. Denemeyi gerçek sunucularda çalıştırmak DevOps sorumlumuzun ayrı bir işidir.

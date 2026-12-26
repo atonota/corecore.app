@@ -31,8 +31,10 @@ const year = new Date().getUTCFullYear();
     <div class="footer-grid">
       <div class="footer-about">
         <Wordmark size="footer" />
-        <p>{t(locale, 'footer.status', { product: PRODUCT_NAME })}</p>
-        <p>{t(locale, 'footer.no_cookies')}</p>
+        <div class="footer-notes" data-nosnippet>
+          <p>{t(locale, 'footer.status', { product: PRODUCT_NAME })}</p>
+          <p>{t(locale, 'footer.no_cookies')}</p>
+        </div>
       </div>
       {
         columns.map((c) => (
@@ -66,7 +68,7 @@ const year = new Date().getUTCFullYear();
         </ul>
       )
     }
-    <div class="footer-bottom">
+    <div class="footer-bottom" data-nosnippet>
       <nav aria-label={t(locale, 'footer.legal')}>
         <ul class="footer-legal" role="list">
           {

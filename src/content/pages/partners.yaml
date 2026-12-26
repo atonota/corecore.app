@@ -2,284 +2,283 @@ id: partners
 type: page
 owner: partner-team
 image: partners-hero
-demo: true
 translations:
   de-DE:
     status: published
     title: "Partner werden: Ihre Kunden, unser Fundament"
-    summary: Partnerstufen, Vorteile und der Weg zur Partnerschaft mit {{PRODUCT_NAME}} – für Häuser, die einführen, erweitern oder weiterempfehlen.
+    summary: "Was Partner mit {{PRODUCT_NAME}} tun können: Reseller-Rollen, Module und API sind im Code. Die Bedingungen für Partner sind noch nicht veröffentlicht."
     body: |
-      Partner führen {{PRODUCT_NAME}} bei ihren Kunden ein, bauen Erweiterungen oder empfehlen uns weiter. Wir stehen Ihnen dabei mit Schulung, Material und einer festen Ansprechperson zur Seite. Wenn Sie anrufen, erreichen Sie einen Menschen und keine Warteschleife.
+      Partner bringen {{PRODUCT_NAME}} zu ihren Kunden, bauen Fachanwendungen darauf oder binden ihr eigenes Produkt an. Die Funktionen für Reseller sind im Code vorhanden. Ein Partnerprogramm mit veröffentlichten Bedingungen gibt es noch nicht.
     sections:
       - id: gruende
         layout: iconlist
-        heading: Warum Partner mit uns wachsen
-        intro: Eine Partnerschaft lohnt sich nur, wenn beide Seiten stärker herausgehen, als sie hineingegangen sind.
+        heading: Was Partner mit {{PRODUCT_NAME}} tun können
+        intro: Jeder Punkt stützt sich auf Funktionen, die im Code vorhanden sind.
         items:
           - icon: open
-            title: Offenes Fundament
-            text: Der Code ist offen. Sie bauen auf etwas, das Ihnen niemand wegschließen kann.
-          - icon: learn
-            title: Schulung, die trägt
-            text: Ihr Team lernt das Produkt an echten Beispielen, nicht an Folien.
-          - icon: handshake
-            title: Feste Ansprechperson
-            text: Ein Mensch, der Ihre Kunden kennt und Ihren Anruf annimmt.
+            title: Auf offenem Code bauen
+            text: Der Quellcode ist öffentlich. Der Kern steht unter MIT, eine Erweiterung für das Hosting-Kontrollpanel unter AGPL-3.0.
+          - icon: people
+            title: Eigene Reseller-Rollen
+            text: Ihr Unternehmen erhält eine eigene Site mit den Rollen Reseller Admin und Reseller-Assistenz.
+          - icon: privacy
+            title: Status statt Geschäftsdaten
+            text: Sie sehen Name und Status Ihrer verknüpften Kunden. Deren Geschäftsdaten bleiben für Sie gesperrt.
+          - icon: layers
+            title: Module mit dem SDK
+            text: Sie bauen Fachanwendungen als Module. Die Plattform prüft Modulnamen und Versionen, und ein Modul lässt sich schließen, ohne Daten zu verlieren.
+          - icon: link
+            title: Anbindung über die API
+            text: 27 OpenAPI-Verträge beschreiben die Schnittstellen. KI-Agenten sprechen über MCP (Model Context Protocol) mit dem System. Mehr unter [API und SDK](feature:api-sdk).
           - icon: globe
-            title: Drei Sprachen
-            text: Material, Oberflächen und Schulungen auf Deutsch, Englisch und Türkisch.
-          - icon: growth
-            title: Gemeinsames Wachstum
-            text: Ihre Erfahrungen aus Projekten fließen direkt in die Roadmap ein.
+            title: Zwei Produktsprachen
+            text: Die Oberfläche des Produkts spricht Englisch und Türkisch. Der erste offene Markt ist die Türkei.
       - id: stufen
-        layout: pricing
-        heading: Partnerstufen
+        layout: cards
+        heading: Drei Wege der Zusammenarbeit
+        intro: Diese Wege beschreiben, was der Code heute erlaubt. Stufen, Rabatte oder Provisionen haben wir nicht festgelegt.
         items:
-          - title: Empfehlung
-            value: 10 % Provision
-            text: |
-              - Empfehlungen über einen persönlichen Link
-              - Vertriebsmaterial in drei Sprachen
-              - Provision auf die ersten zwölf Monate jedes Kunden
-          - title: Einführung
-            value: 20 % Rabatt
-            featured: true
-            text: |
-              - Schulung mit Abschlussnachweis für Ihr Team
-              - Eigene Testumgebung für Vorführungen
-              - Gemeinsame Kundentermine mit unserem Team
-          - title: Technologie
-            value: Nach Vereinbarung
-            text: |
-              - Zugang zu Vorabversionen
-              - Gemeinsame Roadmap-Termine
-              - Technischer Austausch direkt mit dem Entwicklungsteam
+          - title: Reseller
+            icon: handshake
+            text: Sie bringen {{PRODUCT_NAME}} zu Ihren Kunden. Sie fragen neue Kunden im Produkt an und sehen deren Status.
+          - title: Implementierungspartner
+            icon: layers
+            text: Sie bauen Fachanwendungen als Module mit dem SDK und führen sie bei Ihren Kunden ein.
+          - title: Technologiepartner
+            icon: link
+            text: Sie binden Ihr Produkt über die API an. Ereignisabos und signierte ausgehende Nachrichten sind im Code vorhanden.
       - id: vergleich
         layout: comparison
-        demo: true
-        heading: Die Stufen im Vergleich
-        intro: Jede Stufe baut auf der vorherigen auf. Wechseln können Sie jederzeit, wenn Ihr Geschäft es verlangt.
-        columns: [Leistung, Empfehlung, Einführung, Technologie]
+        heading: Was die Reseller-Rollen dürfen
+        intro: So verteilt der Code die Rechte. Anfragen genehmigt nur der Plattformbetrieb, also das Team, das die Plattform betreibt.
+        columns: [Aktion, Reseller Admin, Reseller-Assistenz]
         rows:
-          - [Vergütung, "10 % Provision", "20 % Rabatt", Nach Vereinbarung]
-          - [Vertriebsmaterial in drei Sprachen, "yes", "yes", "yes"]
-          - [Feste Ansprechperson, "yes", "yes", "yes"]
-          - [Schulung mit Abschlussnachweis, "no", "yes", "yes"]
-          - [Eigene Testumgebung für Vorführungen, "no", "yes", "yes"]
-          - [Gemeinsame Kundentermine, "partial", "yes", "yes"]
-          - [Zugang zu Vorabversionen, "no", "partial", "yes"]
-          - [Roadmap-Termine mit dem Entwicklungsteam, "no", "no", "yes"]
+          - ["Verknüpfte Kunden auflisten, bis zu 100 pro Seite", "yes", "yes"]
+          - ["Status der Site eines Kunden lesen", "yes", "yes"]
+          - ["Geschäftsdaten eines Kunden lesen", "no", "no"]
+          - ["Neuen Kunden anfragen", "yes", "no"]
+          - ["Anfrage genehmigen", "no", "no"]
       - id: erfahrung-angebot
         layout: band
         align: start
         image: news-partners
         heading: "Aus Ihrer Erfahrung wird ein Angebot"
-        intro: "Sie kennen Ihre Kunden, ihre Abläufe und ihre Sorgen. Wir liefern das offene Fundament darunter. Loten wir gemeinsam aus, welche Partnerstufe zu Ihrem Haus passt."
+        intro: "Sie kennen Ihre Kunden, ihre Abläufe und ihre Sorgen. {{PRODUCT_NAME}} liefert das offene Fundament darunter. Erzählen Sie uns, welche Kunden Sie betreuen."
         links:
           - label: "Partnerschaft anfragen"
             to: page:contact
             query: { intent: partnership }
           - label: "Plattform entdecken"
-            to: product:platform
+            to: page:platform
       - id: weg
         layout: steps
-        heading: Ihr Weg zur Partnerschaft
+        heading: So arbeiten Sie als Reseller mit {{PRODUCT_NAME}}
+        intro: Der Code für diese Schritte ist zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert.
         items:
           - title: Anfrage senden
-            text: Sie beschreiben Ihr Unternehmen und Ihre Kunden in wenigen Sätzen. Mehr braucht es für den Anfang nicht.
-          - title: Gespräch
-            text: In einem ersten Gespräch klären wir gemeinsam, welche Stufe zu Ihnen passt.
-          - title: Schulung
-            text: Ihr Team lernt das Produkt kennen und übt die Einführung an einem echten Beispiel.
-          - title: Start
-            text: Sie erhalten Testumgebung, Material und Ihre feste Ansprechperson. Dann geht es zu Ihrem ersten Kunden.
+            text: Sie schreiben uns über das Kontaktformular und wählen das Thema „Partnerschaft“.
+          - title: Eigene Site
+            text: Ihr Unternehmen erhält eine eigene Site. Ihre Leute bekommen die Rollen Reseller Admin oder Reseller-Assistenz.
+          - title: Kunden anfragen
+            text: Ihr Reseller Admin fragt im Produkt einen neuen Kunden an, mit Name und Kontaktadresse.
+          - title: Genehmigung
+            text: Der Plattformbetrieb prüft die Anfrage und genehmigt sie. Die Genehmigung setzt nur den Status und legt noch keine Site an.
+          - title: Site und Verknüpfung
+            text: Die Site des Kunden entsteht in einem eigenen Schritt. Danach ist sie mit Ihrem Unternehmen verknüpft.
         links:
           - label: Partnerschaft anfragen
             to: page:contact
             query: { intent: partnership }
+      - id: bedingungen
+        layout: prose
+        heading: Partnerprogramm und Bedingungen
+        intro: |
+          Ein Partnerprogramm mit Stufen, Rabatten oder Provisionen haben wir noch nicht gestartet. Die Bedingungen für Partner sind noch nicht veröffentlicht. Auch der Code enthält keine Preise, Rabatte oder Provisionen für Reseller.
+
+          Sie haben trotzdem Interesse? Dann schreiben Sie uns. Wir sprechen gern über Ihre Kunden und Ihre Fragen.
   en-GB:
     status: published
-    title: "Partner with us: your customers, our foundation"
-    summary: Partner levels, benefits and the road to a partnership with {{PRODUCT_NAME}}, for firms that implement, extend or recommend.
+    title: "Become a partner: your customers, our foundation"
+    summary: "What partners can do with {{PRODUCT_NAME}}: reseller roles, modules and the API are in the code. The terms for partners are not published yet."
     body: |
-      Partners introduce {{PRODUCT_NAME}} to their customers, build extensions or recommend us to others. We stand beside you with training, materials and a dedicated contact. When you call, you reach a person, not a queue.
+      Partners bring {{PRODUCT_NAME}} to their customers, build business applications on it or connect their own product. The reseller functions are in the code. A partner programme with published terms does not exist yet.
     sections:
       - id: gruende
         layout: iconlist
-        heading: Why partners grow with us
-        intro: A partnership is only worth it if both sides come out stronger than they went in.
+        heading: What partners can do with {{PRODUCT_NAME}}
+        intro: Each point rests on functions that exist in the code.
         items:
           - icon: open
-            title: Open foundation
-            text: The code is open. You build on something nobody can lock away from you.
-          - icon: learn
-            title: Training that sticks
-            text: Your team learns the product through real examples, not slides.
-          - icon: handshake
-            title: A named contact
-            text: A person who knows your customers and picks up when you call.
+            title: Build on open code
+            text: The source code is public. The core is under MIT, and one extension for the hosting control panel is under AGPL-3.0.
+          - icon: people
+            title: Your own reseller roles
+            text: Your company gets its own site with the roles Reseller Admin and Reseller Assistant.
+          - icon: privacy
+            title: Status, not business data
+            text: You see the name and status of your linked customers. Their business data stays closed to you.
+          - icon: layers
+            title: Modules with the SDK
+            text: You build business applications as modules. The platform checks module names and versions, and a module can be closed without losing data.
+          - icon: link
+            title: Connection through the API
+            text: 27 OpenAPI contracts describe the interfaces. AI agents talk to the system through MCP (Model Context Protocol). Read more under [API and SDK](feature:api-sdk).
           - icon: globe
-            title: Three languages
-            text: Materials, interfaces and training in German, English and Turkish.
-          - icon: growth
-            title: Growing together
-            text: What you learn in projects feeds straight into the roadmap.
+            title: Two product languages
+            text: The product interface speaks English and Turkish. The first open market is Türkiye.
       - id: stufen
-        layout: pricing
-        heading: Partner levels
+        layout: cards
+        heading: Three ways to work together
+        intro: These ways describe what the code allows today. We have not set any tiers, discounts or commissions.
         items:
-          - title: Referral
-            value: 10% commission
-            text: |
-              - Referrals through a personal link
-              - Sales materials in three languages
-              - Commission on each customer's first twelve months
-          - title: Implementation
-            value: 20% discount
-            featured: true
-            text: |
-              - Training with a certificate of completion for your team
-              - Your own test environment for demonstrations
-              - Joint customer meetings with our team
-          - title: Technology
-            value: By arrangement
-            text: |
-              - Access to preview releases
-              - Joint roadmap sessions
-              - Direct technical discussions with the development team
+          - title: Reseller
+            icon: handshake
+            text: You bring {{PRODUCT_NAME}} to your customers. You request new customers in the product and see their status.
+          - title: Implementation partner
+            icon: layers
+            text: You build business applications as modules with the SDK and roll them out to your customers.
+          - title: Technology partner
+            icon: link
+            text: You connect your product through the API. Event subscriptions and signed outgoing messages are in the code.
       - id: vergleich
         layout: comparison
-        demo: true
-        heading: The levels side by side
-        intro: Each level builds on the one before. You can move up whenever your business calls for it.
-        columns: [Benefit, Referral, Implementation, Technology]
+        heading: What the reseller roles may do
+        intro: This is how the code shares the rights. Only platform operations, the team that runs the platform, approves requests.
+        columns: [Action, Reseller Admin, Reseller Assistant]
         rows:
-          - [Reward, "10% commission", "20% discount", By arrangement]
-          - [Sales material in three languages, "yes", "yes", "yes"]
-          - [A named contact, "yes", "yes", "yes"]
-          - [Training with a certificate, "no", "yes", "yes"]
-          - [Your own test environment for demonstrations, "no", "yes", "yes"]
-          - [Joint customer meetings, "partial", "yes", "yes"]
-          - [Access to preview releases, "no", "partial", "yes"]
-          - [Roadmap sessions with the engineering team, "no", "no", "yes"]
+          - ["List linked customers, up to 100 per page", "yes", "yes"]
+          - ["Read the status of a customer's site", "yes", "yes"]
+          - ["Read a customer's business data", "no", "no"]
+          - ["Request a new customer", "yes", "no"]
+          - ["Approve a request", "no", "no"]
       - id: erfahrung-angebot
         layout: band
         align: start
         image: news-partners
-        heading: "Turn your expertise into a service"
-        intro: "You know your clients, their workflows and their worries. We provide the open foundation beneath them. Let us explore together which partner level suits your firm."
+        heading: "Turn your experience into an offer"
+        intro: "You know your customers, their processes and their worries. {{PRODUCT_NAME}} provides the open foundation underneath. Tell us which customers you look after."
         links:
-          - label: "Enquire about partnership"
+          - label: "Ask about a partnership"
             to: page:contact
             query: { intent: partnership }
           - label: "Explore the platform"
-            to: product:platform
+            to: page:platform
       - id: weg
         layout: steps
-        heading: Your path to partnership
+        heading: How you work with {{PRODUCT_NAME}} as a reseller
+        intro: The code for these steps is merged and tested. The environments are not installed yet.
         items:
-          - title: Send an enquiry
-            text: Describe your company and your customers in a few sentences. That is all it takes to begin.
-          - title: Conversation
-            text: In an initial conversation we agree which level suits you.
-          - title: Training
-            text: Your team gets to know the product and rehearses an implementation on a real example.
-          - title: Start
-            text: You receive a test environment, materials and your dedicated contact. Then it is on to your first customer.
+          - title: Send a request
+            text: You write to us through the contact form and choose the topic “Partnership”.
+          - title: Your own site
+            text: Your company gets its own site. Your people receive the roles Reseller Admin or Reseller Assistant.
+          - title: Request customers
+            text: Your Reseller Admin requests a new customer in the product, with a name and a contact address.
+          - title: Approval
+            text: Platform operations checks the request and approves it. Approval only sets the status and does not create a site yet.
+          - title: Site and link
+            text: The customer's site is created in a separate step. After that it is linked to your company.
         links:
           - label: Ask about a partnership
             to: page:contact
             query: { intent: partnership }
+      - id: bedingungen
+        layout: prose
+        heading: Partner programme and terms
+        intro: |
+          We have not launched a partner programme with tiers, discounts or commissions. The terms for partners are not published yet. The code does not contain any prices, discounts or commissions for resellers either.
+
+          Are you interested all the same? Then write to us. We are glad to talk about your customers and your questions.
   tr-TR:
     status: published
-    title: "İş ortağımız olun: sizin müşterileriniz, bizim temelimiz"
-    summary: Kurulum yapan, eklenti geliştiren ya da bizi başkalarına öneren şirketler için {{PRODUCT_NAME}} iş ortaklığının düzeyleri, avantajları ve başvuru yolu.
+    title: "İş ortağı olun: sizin müşterileriniz, bizim temelimiz"
+    summary: "İş ortakları {{PRODUCT_NAME}} ile ne yapabilir? Bayi rolleri, modüller ve API kodda var. İş ortaklığı koşulları henüz yayımlanmadı."
     body: |
-      İş ortaklarımız {{PRODUCT_NAME}} platformunu müşterilerine kurar, eklentiler geliştirir ya da bizi başkalarına önerir. Bu yolda eğitimle, tanıtım malzemesiyle ve size ayrılmış bir irtibat kişisiyle yanınızda oluruz. Bizi aradığınızda bekleme müziği değil, bir insan sesi duyarsınız.
+      İş ortakları {{PRODUCT_NAME}} ürününü kendi müşterilerine götürür. Ürünün üzerine iş uygulamaları da kurabilirler. Kendi ürünlerini de bağlayabilirler. Bayilik işlevleri kodda vardır. Bayi, ürünü kendi müşterilerine satan şirkettir. Koşulları yayımlanmış bir iş ortaklığı programı henüz yoktur.
     sections:
       - id: gruende
         layout: iconlist
-        heading: İş ortakları neden bizimle büyüyor?
-        intro: Bir ortaklık ancak iki taraf da girdiğinden daha güçlü çıkıyorsa değerlidir.
+        heading: İş ortakları {{PRODUCT_NAME}} ile ne yapabilir?
+        intro: Her madde kodda bulunan işlevlere dayanır.
         items:
           - icon: open
-            title: Açık temel
-            text: Kod açıktır. Kimsenin sizden saklayamayacağı ya da kilit altına alamayacağı bir temel üzerine kurarsınız.
-          - icon: learn
-            title: Akılda kalan eğitim
-            text: Ekibiniz ürünü slaytlarla değil, gerçek örneklerle öğrenir.
-          - icon: handshake
-            title: Size ayrılmış irtibat kişisi
-            text: Müşterilerinizi tanıyan ve aradığınızda telefonu açan bir insan.
+            title: Açık kod üzerine kurun
+            text: Kaynak kod herkese açıktır. Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. Lisans, kodu kullanma kurallarını belirler.
+          - icon: people
+            title: Kendi bayi rolleriniz
+            text: Şirketiniz kendi sitesini alır. Bu sitede iki rol vardır. Roller bayi yöneticisi ve bayi yardımcısıdır.
+          - icon: privacy
+            title: İş verisi değil, yalnız durum
+            text: Bağlı müşterilerinizin adını ve durumunu görürsünüz. Müşterilerinizin iş verilerini göremezsiniz.
+          - icon: layers
+            title: SDK ile modüller
+            text: İş uygulamalarını modül olarak kurarsınız. Platform modül adlarını ve sürümleri denetler. Bir modül veri kaybı olmadan kapatılabilir.
+          - icon: link
+            title: API ile bağlantı
+            text: API, programların birbiriyle konuştuğu kapıdır. 27 sözleşme bu kapıları tanımlar. Yapay zekâ ajanları sisteme MCP (Model Context Protocol) ile bağlanır. Ayrıntılar [API ve SDK](feature:api-sdk) sayfasındadır.
           - icon: globe
-            title: Üç dil
-            text: Almanca, İngilizce ve Türkçe materyal, arayüz ve eğitim.
-          - icon: growth
-            title: Birlikte büyümek
-            text: Projelerden edindiğiniz deneyim doğrudan yol haritasına yansır.
+            title: İki ürün dili
+            text: Ürünün ekranları İngilizce ve Türkçedir. İlk açık pazar Türkiye'dir.
       - id: stufen
-        layout: pricing
-        heading: Ortaklık düzeyleri
+        layout: cards
+        heading: Birlikte çalışmanın üç yolu
+        intro: Bu yollar kodun bugün neye izin verdiğini anlatır. Basamak, indirim ya da komisyon belirlemedik.
         items:
-          - title: Yönlendirme ortağı
-            value: "%10 komisyon"
-            text: |
-              - Size özel bir bağlantıyla müşteri yönlendirme
-              - Üç dilde satış malzemesi
-              - Her müşterinin ilk on iki ayı için komisyon
+          - title: Bayi
+            icon: handshake
+            text: Ürünü kendi müşterilerinize götürürsünüz. Ürün içinden yeni müşteri istersiniz. Müşterilerinizin durumunu görürsünüz.
           - title: Kurulum ortağı
-            value: "%20 indirim"
-            featured: true
-            text: |
-              - Ekibiniz için sertifikalı eğitim
-              - Tanıtımlar için size ait bir deneme ortamı
-              - Ekibimizle ortak müşteri görüşmeleri
+            icon: layers
+            text: SDK ile iş uygulamalarını modül olarak kurarsınız. Bu modülleri müşterilerinizde devreye alırsınız.
           - title: Teknoloji ortağı
-            value: Anlaşmaya göre
-            text: |
-              - Ön sürümlere erişim
-              - Ortak yol haritası toplantıları
-              - Geliştirme ekibiyle doğrudan teknik fikir alışverişi
+            icon: link
+            text: Ürününüzü API ile bağlarsınız. Olay abonelikleri ve imzalı giden mesajlar kodda vardır.
       - id: vergleich
         layout: comparison
-        demo: true
-        heading: Düzeylerin karşılaştırması
-        intro: Her düzey bir öncekinin üzerine kurulur. İşiniz gerektirdiği anda bir üst düzeye geçebilirsiniz.
-        columns: [Olanak, Yönlendirme ortağı, Kurulum ortağı, Teknoloji ortağı]
+        heading: Bayi rolleri neler yapabilir?
+        intro: Kod yetkileri bu tablodaki gibi dağıtır. İstekleri yalnız platform işletme ekibi onaylar. Bu ekip platformu işleten ekiptir.
+        columns: [İşlem, Bayi yöneticisi, Bayi yardımcısı]
         rows:
-          - [Kazanç, "%10 komisyon", "%20 indirim", Anlaşmaya göre]
-          - [Üç dilde satış materyali, "yes", "yes", "yes"]
-          - [Size ayrılmış irtibat kişisi, "yes", "yes", "yes"]
-          - [Sertifikalı eğitim, "no", "yes", "yes"]
-          - [Tanıtımlar için ayrı test ortamı, "no", "yes", "yes"]
-          - [Ortak müşteri görüşmeleri, "partial", "yes", "yes"]
-          - [Ön sürümlere erişim, "no", "partial", "yes"]
-          - [Geliştirme ekibiyle yol haritası görüşmeleri, "no", "no", "yes"]
+          - ["Bağlı müşterileri listelemek, sayfa başına en çok 100", "yes", "yes"]
+          - ["Bir müşteri sitesinin durumunu okumak", "yes", "yes"]
+          - ["Bir müşterinin iş verilerini okumak", "no", "no"]
+          - ["Yeni müşteri istemek", "yes", "no"]
+          - ["Bir isteği onaylamak", "no", "no"]
       - id: erfahrung-angebot
         layout: band
         align: start
         image: news-partners
-        heading: "Deneyiminizi bir teklife dönüştürün"
-        intro: "Müşterilerinizi, iş akışlarını ve kaygılarını siz tanıyorsunuz. Biz de bunların altındaki açık temeli sağlıyoruz. Hangi iş ortaklığı düzeyinin size uyduğunu birlikte keşfedelim."
+        heading: "Deneyiminiz bir teklife dönüşsün"
+        intro: "Müşterilerinizi, işlerini ve dertlerini siz tanırsınız. {{PRODUCT_NAME}} bunların altına açık bir temel koyar. Hangi müşterilerle çalıştığınızı bize anlatın."
         links:
-          - label: "Ortaklık için başvur"
+          - label: "İş ortaklığı isteyin"
             to: page:contact
             query: { intent: partnership }
-          - label: "Platformu incele"
-            to: product:platform
+          - label: "Platformu inceleyin"
+            to: page:platform
       - id: weg
         layout: steps
-        heading: İş ortaklığına giden yol
+        heading: Bayi olarak {{PRODUCT_NAME}} ile nasıl çalışırım?
+        intro: Bu adımların kodu birleştirildi ve test edildi. Ortamlar henüz kurulmadı.
         items:
-          - title: Başvuru
-            text: Şirketinizi ve müşterilerinizi birkaç cümleyle anlatın. Başlangıç için bu kadarı yeter.
-          - title: Görüşme
-            text: İlk görüşmede size en uygun düzeyi birlikte belirleriz.
-          - title: Eğitim
-            text: Ekibiniz ürünü tanır ve kurulumu gerçek bir örnek üzerinde prova eder.
-          - title: Başlangıç
-            text: Deneme ortamınızı, malzemelerinizi ve size özel muhatabınızı alırsınız. Sonra sıra ilk müşterinize gelir.
+          - title: İstek gönderin
+            text: Bize iletişim formundan yazın. Konu olarak “İş ortaklığı” seçeneğini seçin.
+          - title: Kendi siteniz
+            text: Şirketiniz kendi sitesini alır. Çalışanlarınız bayi yöneticisi ya da bayi yardımcısı rolünü alır.
+          - title: Müşteri isteyin
+            text: Bayi yöneticiniz ürün içinden yeni bir müşteri ister. İstekte müşterinin adı ve iletişim adresi yer alır.
+          - title: Onay
+            text: Platform işletme ekibi isteği inceler ve onaylar. Onay yalnız durumu değiştirir. Onay henüz bir site açmaz.
+          - title: Site ve bağlantı
+            text: Müşterinin sitesi ayrı bir adımda açılır. Bundan sonra site şirketinize bağlanır.
         links:
-          - label: Ortaklık için başvur
+          - label: İş ortaklığı isteyin
             to: page:contact
             query: { intent: partnership }
+      - id: bedingungen
+        layout: prose
+        heading: İş ortaklığı programı ve koşullar
+        intro: |
+          Basamakları, indirimleri ya da komisyonları olan bir iş ortaklığı programı başlatmadık. İş ortaklığı koşulları henüz yayımlanmadı. Kodda da bayiler için fiyat, indirim ya da komisyon yoktur.
+
+          Yine de ilgileniyorsanız bize yazın. Müşterilerinizi ve sorularınızı sizinle konuşmak isteriz.

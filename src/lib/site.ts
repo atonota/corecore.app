@@ -11,7 +11,7 @@ let cache: Promise<Model> | undefined;
 
 export function getModel(): Promise<Model> {
   cache ??= (async () => {
-    const names = ['pages', 'products', 'services', 'solutions', 'stories', 'resources', 'jobs'] as const;
+    const names = ['pages', 'products', 'features', 'services', 'solutions', 'stories', 'resources', 'jobs'] as const;
     const collections: Record<string, unknown[]> = {};
     for (const name of names) {
       const entries = await getCollection(name);

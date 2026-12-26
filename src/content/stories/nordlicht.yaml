@@ -3,8 +3,7 @@ type: "customer_story"
 owner: "marketing"
 image: "story-nordlicht"
 order: 1
-demo: true
-customer: "Nordlicht Logistik GmbH"
+customer: "Logistik"
 product_ids:
   - "hrms-tr"
   - "platform"
@@ -15,100 +14,178 @@ solution_ids:
 translations:
   de-DE:
     status: "published"
-    slug: "nordlicht-logistik"
-    title: "Nordlicht Logistik: Urlaub in Minuten statt Tagen"
-    summary: "Drei Lager, 480 Mitarbeitende und Urlaubszettel, die tagelang in Ablagekörben lagen: wie Nordlicht Logistik die Papieranträge durch Freigaben im Panel ersetzte."
+    slug: "urlaubsantraege-im-schichtbetrieb"
+    former_slugs:
+      - "nordlicht-logistik"
+    title: "Logistik im Schichtbetrieb: Urlaubsanträge mit Freigabe"
+    eyebrow: "Logistik"
+    summary: "Ein Beispiel für einen Logistikbetrieb mit Schichtarbeit: Urlaubsanträge laufen über drei Rollen, und niemand gibt den eigenen Antrag frei."
     metric:
-      value: "-70 %"
-      label: "Bearbeitungszeit je Urlaubsantrag"
+      value: "3"
+      label: "Rollen mit eigenen Rechten"
     body: |
-      ### Ausgangslage
-      Urlaubsanträge wanderten auf Papier durch drei Lager. Manche lagen tagelang im Ablagekorb, und die Führungskräfte verloren den Überblick.
+      ## Die Ausgangslage
+      Ein Logistikbetrieb in der Türkei arbeitet in Schichten. Urlaubsanträge kommen auf Papier oder als Nachricht. Die Teamleitung entscheidet oft nebenbei, zwischen zwei anderen Aufgaben. Dieses Beispiel beschreibt einen typischen Fall, keinen echten Kunden.
 
-      ### Vorgehen
-      In sechs Wochen führte das Team {{FIRST_APP_NAME}} ein und übernahm alle Urlaubskonten. Seitdem entscheiden die Schichtleitungen am Rolltor, zwischen zwei Lkw.
+      ## Was {{FIRST_APP_NAME}} dafür mitbringt
+      [{{FIRST_APP_NAME}}](product:hrms-tr) ist die erste Geschäftsanwendung auf {{PRODUCT_NAME}}. Sie beginnt mit Urlaubsanträgen und kennt drei Rollen:
+
+      - **Mitarbeitende** sehen ihren eigenen Datensatz und stellen Anträge.
+      - **Teamleitungen** sehen das Team, das an sie berichtet, und das Urlaubskonto. Sie geben die Anträge ihres Teams frei.
+      - **HR-Administration** sieht alle Mitarbeitenden der Firmenumgebung. Sie kann Anträge freigeben und stornieren.
+
+      Teamleitungen und HR können ihre eigenen Anträge nicht freigeben.
+
+      ## Die KI hilft, entscheidet aber nicht
+      Ein KI-Werkzeug kann eine Freigabe vorschlagen. Die Vorschau zeigt keinen Namen, keine Urlaubsdaten und keine Tageszahl. Ein Mensch gibt frei. Danach prüft das System die Berechtigung erneut und schreibt den Schritt ins Protokoll. Mehr dazu unter [KI mit Freigabe](feature:ai-approval).
+
+      ## Passend für die Türkei
+      Datum, Zahlen und Zeitzone erscheinen im türkischen Format. Die Oberfläche gibt es auf Englisch und Türkisch. Mehr dazu unter [Gemacht für die Türkei](feature:localisation).
+
+      ## Was nicht dazugehört
+      Schichtplanung und Lohnabrechnung gehören nicht zum Umfang von {{FIRST_APP_NAME}}.
+
+      ## Stand
+      {{FIRST_APP_NAME}} ist in Entwicklung. Die Anwendung liegt in einem eigenen Repository und steht unter GPL-3.0. Sie ist noch nirgends installiert. Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Die [Einführung](service:einfuehrung) als Dienstleistung ist geplant.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Was sich verändert hat"
+        heading: "Was im Code steht"
+        intro: "Gezählt am 25. Dezember 2026."
         items:
-          - value: "-70 %"
-            title: "Bearbeitungszeit je Antrag"
-          - value: "480"
-            title: "Mitarbeitende arbeiten im Panel"
-          - value: "6 Wochen"
-            title: "von der Entscheidung bis zum Start"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Aus erster Hand"
+          - value: "3"
+            title: "Rollen: Mitarbeitende, Teamleitung, HR-Administration"
+          - value: "2"
+            title: "Sprachen der Oberfläche: Englisch und Türkisch"
+          - value: "14"
+            title: "Tage Testphase für eine neue Firmenumgebung"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "So läuft ein Urlaubsantrag"
         items:
-          - text: "Früher lief ich mit einem Stapel Zettel durchs Lager. Heute entscheiden unsere Schichtleitungen auf dem Smartphone, meist noch bevor der Kaffee kalt ist."
-            title: "M. Hartmann"
-            image: portrait-hartmann
-            role: "Leiterin Personal, Nordlicht Logistik GmbH (Demo)"
+          - title: "Antrag stellen"
+            text: "Eine Mitarbeiterin stellt ihren Urlaubsantrag in {{FIRST_APP_NAME}}."
+          - title: "Vorschlag ansehen"
+            text: "Ein KI-Werkzeug kann die Freigabe vorschlagen. Die Vorschau zeigt nur die Version des Datensatzes und die Statusänderung."
+          - title: "Entscheiden"
+            text: "Die Teamleitung gibt den Antrag frei. Ihren eigenen Antrag kann sie nicht freigeben."
+          - title: "Nachvollziehen"
+            text: "Das System prüft die Berechtigung erneut und schreibt den Schritt ins Protokoll."
   en-GB:
     status: "published"
-    slug: "nordlicht-logistics"
-    title: "Nordlicht Logistik: leave in minutes, not days"
-    summary: "Three warehouses, 480 employees and leave forms that sat in in-trays for days: how Nordlicht Logistik replaced paper requests with approvals in the panel."
+    slug: "leave-requests-in-shift-work"
+    former_slugs:
+      - "nordlicht-logistics"
+    title: "Logistics with shift work: leave requests with approval"
+    eyebrow: "Logistics"
+    summary: "An example for a logistics business with shift work: leave requests pass through three roles, and nobody approves their own request."
     metric:
-      value: "-70%"
-      label: "Handling time per leave request"
+      value: "3"
+      label: "Roles with their own rights"
     body: |
-      ### Starting point
-      Leave requests travelled on paper between three warehouses. Some sat in in-trays for days, and managers lost track.
+      ## The starting point
+      A logistics business in Türkiye works in shifts. Leave requests arrive on paper or as a message. Team leads often decide on the side, between two other tasks. This example describes a typical case, not a real customer.
 
-      ### Approach
-      In six weeks the team introduced {{FIRST_APP_NAME}} and moved every leave balance across. Shift leads now decide at the loading bay, between two lorries.
+      ## What {{FIRST_APP_NAME}} brings
+      [{{FIRST_APP_NAME}}](product:hrms-tr) is the first business application on {{PRODUCT_NAME}}. It starts with leave requests and knows three roles:
+
+      - **Employees** see their own record and submit requests.
+      - **Managers** see the team that reports to them, and the leave balance. They approve their team's requests.
+      - **HR administrators** see all employees on the company site. They can approve and cancel requests.
+
+      Managers and HR cannot approve their own requests.
+
+      ## The AI helps but does not decide
+      An AI tool can propose an approval. The preview shows no name, no leave dates and no day count. A person approves. The system then checks the permission again and writes the step to the log. Read more under [AI with approval](feature:ai-approval).
+
+      ## Made to fit Türkiye
+      Dates, numbers and time zones appear in Turkish formats. The interface is available in English and Turkish. Read more under [Made for Türkiye](feature:localisation).
+
+      ## What is not included
+      Shift planning and payroll are outside the scope of {{FIRST_APP_NAME}}.
+
+      ## Status
+      {{FIRST_APP_NAME}} is in development. The application lives in its own repository and uses GPL-3.0. It is not installed anywhere yet. The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. [Implementation](service:einfuehrung) as a service is planned.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "What changed"
+        heading: "What is in the code"
+        intro: "Counted on 25 December 2026."
         items:
-          - value: "-70%"
-            title: "Handling time per request"
-          - value: "480"
-            title: "Employees working in the panel"
-          - value: "6 weeks"
-            title: "from decision to go-live"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "In their own words"
+          - value: "3"
+            title: "roles: employee, manager, HR administrator"
+          - value: "2"
+            title: "interface languages: English and Turkish"
+          - value: "14"
+            title: "days of trial for a new company site"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "How a leave request runs"
         items:
-          - text: "I used to walk the warehouse with a stack of forms. Now our shift leads decide on their phones, usually before their coffee has gone cold."
-            title: "M. Hartmann"
-            image: portrait-hartmann
-            role: "Head of HR, Nordlicht Logistik GmbH (Demo)"
+          - title: "Submit"
+            text: "An employee submits her leave request in {{FIRST_APP_NAME}}."
+          - title: "Review the proposal"
+            text: "An AI tool can propose the approval. The preview shows only the record version and the status change."
+          - title: "Decide"
+            text: "The manager approves the request. She cannot approve her own request."
+          - title: "Trace"
+            text: "The system checks the permission again and writes the step to the log."
   tr-TR:
     status: "published"
-    slug: "nordlicht-lojistik"
-    title: "Nordlicht Logistik: izinler artık günlerde değil, dakikalarda"
-    summary: "Üç depo, 480 çalışan ve evrak sepetlerinde günlerce bekleyen izin formları. Nordlicht Logistik kâğıdı nasıl bıraktı ve onayları nasıl panele taşıdı?"
+    slug: "vardiyali-iste-izin-talepleri"
+    former_slugs:
+      - "nordlicht-lojistik"
+    title: "Vardiyalı lojistik işi: onaylı izin talepleri"
+    eyebrow: "Lojistik"
+    summary: "Bu örnek vardiyalı çalışan bir lojistik şirketini anlatır. İzin talebi üç rolden geçer. Kimse kendi talebini onaylayamaz."
     metric:
-      value: "-%70"
-      label: "İzin talebi başına işlem süresi"
+      value: "3"
+      label: "Kendi yetkisi olan rol"
     body: |
-      ### Başlangıç
-      İzin talepleri üç depo arasında kâğıt üzerinde yol alıyordu. Kimi formlar evrak sepetlerinde günlerce bekliyordu ve yöneticiler çoktan ipin ucunu kaçırmıştı.
+      ## Başlangıç
+      Türkiye'de bir lojistik şirketi vardiyalı çalışıyor. İzin talepleri kâğıtla ya da mesajla geliyor. Yönetici çoğu zaman başka işlerin arasında karar veriyor. Bu örnek gerçek bir müşteri değildir. Örnek, sık görülen bir durumu anlatır.
 
-      ### Yaklaşım
-      Ekip altı hafta içinde {{FIRST_APP_NAME}} uygulamasını devreye aldı ve bütün izin bakiyelerini yeni sisteme taşıdı. Vardiya amirleri artık kararlarını yükleme rampasında, iki kamyon arasında veriyor.
+      ## {{FIRST_APP_NAME}} neler getirir?
+      [{{FIRST_APP_NAME}}](product:hrms-tr), {{PRODUCT_NAME}} üzerindeki ilk iş uygulamasıdır. Uygulama izin talepleriyle başlar. Uygulamada üç rol vardır:
+
+      - **Çalışan** kendi kaydını görür ve izin talebi gönderir.
+      - **Yönetici** kendisine bağlı ekibi görür. Yönetici izin bakiyesini de görür. Ekibinin taleplerini onaylar.
+      - **İnsan kaynakları yöneticisi** şirket sitesindeki bütün çalışanları görür. Talepleri onaylayabilir ve iptal edebilir.
+
+      Yönetici kendi talebini onaylayamaz. İnsan kaynakları yöneticisi de kendi talebini onaylayamaz.
+
+      ## Yapay zekâ yardım eder, karar vermez
+      Yapay zekâ aracı bir onay önerebilir. Önizlemede çalışanın adı yoktur. İzin tarihleri ve gün sayısı da yoktur. Kararı bir insan verir. Sonra sistem yetkiyi yeniden denetler. Sistem bu adımı kayda yazar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
+
+      ## Türkiye'ye uygun
+      Tarih, sayı ve saat dilimi Türkiye biçimiyle görünür. Ekranlar İngilizce ve Türkçedir. Ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+
+      ## Neler dahil değil?
+      Vardiya planı {{FIRST_APP_NAME}} uygulamasının işi değildir. Bordro hesabı da bu uygulamanın işi değildir.
+
+      ## Bugünkü durum
+      {{FIRST_APP_NAME}} geliştiriliyor. Uygulama kendi kod deposunda durur. Uygulama GPL-3.0 lisansını kullanır. Uygulama henüz hiçbir yere kurulmadı. Platform kodu ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. [Kurulum hizmeti](service:einfuehrung) planlandı.
     sections:
       - id: "ergebnisse"
         layout: "stats"
-        heading: "Neler değişti?"
+        heading: "Kodda neler var?"
+        intro: "Rakamları 25 Aralık 2026 Cuma günü saydık."
         items:
-          - value: "-%70"
-            title: "talep başına işlem süresi"
-          - value: "480"
-            title: "panelde çalışan kişi"
-          - value: "6 hafta"
-            title: "karardan canlıya geçişe kadar"
-      - id: "stimme"
-        layout: "quotes"
-        heading: "Kendi sözleriyle"
+          - value: "3"
+            title: "rol, çalışandan insan kaynakları yöneticisine kadar"
+          - value: "2"
+            title: "ekran dili, İngilizce ve Türkçe"
+          - value: "14"
+            title: "günlük deneme süresi, her yeni şirket sitesi için"
+      - id: "ablauf"
+        layout: "steps"
+        heading: "Bir izin talebi nasıl ilerler?"
         items:
-          - text: "Eskiden elimde bir deste formla depoyu baştan başa dolaşırdım. Şimdi vardiya amirlerimiz kararı telefonlarından veriyor, çoğu zaman da çayları soğumadan."
-            title: "M. Hartmann"
-            image: portrait-hartmann
-            role: "İnsan kaynakları müdürü, Nordlicht Logistik GmbH (Demo)"
+          - title: "Talep gönderin"
+            text: "Çalışan izin talebini {{FIRST_APP_NAME}} uygulamasında gönderir."
+          - title: "Öneriye bakın"
+            text: "Yapay zekâ aracı onayı önerebilir. Önizleme yalnız kaydın sürümünü ve durum değişikliğini gösterir."
+          - title: "Karar verin"
+            text: "Yönetici talebi onaylar. Yönetici kendi talebini onaylayamaz."
+          - title: "Kaydı izleyin"
+            text: "Sistem yetkiyi yeniden denetler. Sistem bu adımı kayda yazar."

@@ -6,80 +6,83 @@ translations:
   de-DE:
     status: published
     title: Ein offenes Fundament für Unternehmenssoftware
-    summary: Was {{PRODUCT_NAME}} ist, auf welchen Schultern es steht, nach welchen Regeln wir arbeiten und welche Etappen bereits hinter uns liegen.
+    summary: "Was {{PRODUCT_NAME}} ist, nach welchen Regeln wir arbeiten, wer welche Rolle hat und wie weit die fünf Lieferstufen sind. Mit Zahlen aus dem Code."
     sections:
       - id: ueberblick
         layout: facts
         heading: Was ist {{PRODUCT_NAME}}?
-        intro: "{{PRODUCT_NAME}} ist ein SaaS-SDK. Zwei Kürzel, die mehr verbergen als erklären – deshalb hier im Klartext."
+        intro: "{{PRODUCT_NAME}} ist ein SaaS-SDK. Hier erklären wir die beiden Kürzel in einfachen Worten."
         items:
           - title: SaaS
             text: Software, die Sie über das Internet im Abonnement nutzen. Sie installieren nichts selbst, und um Aktualisierungen kümmert sich der Anbieter.
           - title: SDK
-            text: Ein Werkzeugsatz, mit dem Entwicklerinnen und Entwickler eigene Anwendungen bauen. Man stellt ihn sich am besten als gut sortierte Werkstatt vor, nicht als fertiges Möbelstück.
+            text: Ein Werkzeugsatz, mit dem Entwicklerinnen und Entwickler eigene Anwendungen bauen. Stellen Sie sich eine gut sortierte Werkstatt vor, kein fertiges Möbelstück.
           - title: Wer nutzt es?
-            text: Unser Team und externe Entwicklerinnen und Entwickler arbeiten mit dem Werkzeugsatz. Ihr Betrieb nutzt die Anwendungen, die daraus entstehen.
+            text: Entwicklerinnen und Entwickler bauen mit dem Werkzeugsatz Fachanwendungen. Ihr Unternehmen nutzt diese Anwendungen auf einer eigenen Site mit eigener Datenbank.
           - title: Warum der Name?
             text: Das englische Wort „core“ bedeutet Kern. Der Name steht für ein solides Fundament, Schicht um Schicht gebaut.
       - id: zahlen
         layout: stats
-        demo: true
-        heading: Das Unternehmen in Zahlen
+        heading: Die Codebasis in Zahlen
+        intro: Gezählt am 25. Dezember 2026 im Hauptzweig des Produkt-Repositorys. Der Hauptzweig ist der freigegebene gemeinsame Stand des Codes.
         items:
-          - value: "24"
-            title: "Menschen in Berlin, Istanbul und London"
-          - value: "3"
-            title: "Sprachen ab dem ersten Tag"
-          - value: "12"
-            title: "Pilotunternehmen in der Vorschau"
-          - value: "100 %"
-            title: "Quellcode unter offener Lizenz"
+          - value: "31"
+            title: Architektur-Entscheidungsnotizen mit Begründung
+          - value: "241"
+            title: API-Operationen in 27 OpenAPI-Verträgen
+          - value: "831"
+            title: Python-Testdateien
+          - value: "148"
+            title: von 235 Planaufgaben mit zusammengeführter Änderung
       - id: arbeitsweise
         layout: cards
         heading: Wie wir arbeiten
-        intro: Diese Regeln gelten für jede Arbeit am Produkt, ob groß oder klein.
+        intro: Diese Regeln gelten für jede Arbeit am Produkt. Jede lässt sich in den Projektunterlagen nachprüfen.
         items:
           - title: Offener Quellcode
             icon: open
-            text: Unser eigener Code steht unter der MIT-Lizenz. Projektunterlagen, Entscheidungen und Roadmap sind öffentlich. Wer wissen will, warum etwas so gebaut ist, kann es nachlesen.
+            text: Der Quellcode liegt in öffentlichen Repositorys. Der Kern steht unter MIT, eine Erweiterung für das Hosting-Kontrollpanel unter AGPL-3.0. Architekturentscheidungen sind als nummerierte Notizen nachlesbar.
           - title: Zuerst die Tests
             icon: log
-            text: Jedes neue Verhalten beginnt mit einem Test, der zunächst scheitert. Erst danach entsteht der Code, der ihn bestehen lässt.
-          - title: Türkisch zuerst
+            text: Jeder Sicherheitsbefund wird zuerst zu einem Test, der scheitert. Erst danach entsteht der Code, der ihn bestehen lässt.
+          - title: Zwei Produktsprachen
             icon: local
-            text: Die erste Anwendung folgt türkischen Regeln. Oberflächen erscheinen zuerst auf Türkisch, weitere Sprachen kommen danach hinzu.
+            text: Die Oberfläche des Produkts spricht Englisch und Türkisch. Der erste offene Markt ist die Türkei. Diese Website gibt es zusätzlich auf Deutsch.
           - title: Zuerst das Smartphone
             icon: phone
-            text: Jede Oberfläche entsteht zuerst für 320 Pixel Breite – so schmal wie ein kleines Smartphone. Erst wenn sie dort funktioniert, wächst sie in die Breite.
+            text: Diese Website und die Anmeldeseiten werden ab 320 Pixeln Breite geprüft. Das ist so schmal wie ein kleines Smartphone.
           - title: Freigabe vor KI-Aktionen
             icon: assistant
-            text: Eine KI-Aktion läuft erst nach der Freigabe einer Person. Diese Freigabe prüft der Server selbst.
+            text: Jede schreibende KI-Aktion ist ein Vorschlag mit Vorschau. Ein Mensch gibt sie frei, und der Server prüft die Freigabe selbst. Mehr unter [KI mit Freigabe](feature:ai-approval).
+          - title: Unabhängig von der Marke
+            icon: sparkle
+            text: Der Produktcode enthält keine Markennamen. Sichtbare Markenwerte kommen aus einer einzigen Einstellungsdatei. So steht es in Entscheidungsnotiz 0024.
       - id: grundlage
         layout: cards
         heading: Worauf {{PRODUCT_NAME}} aufbaut
-        intro: "{{PRODUCT_NAME}} steht auf den Schultern bewährter Open-Source-Software."
+        intro: "{{PRODUCT_NAME}} baut auf bewährter Open-Source-Software auf."
         items:
           - title: Anwendungs-Framework und ERP
             icon: layers
-            text: Ein offenes Anwendungs-Framework und ein offenes ERP-System bilden die Grundlage. {{PRODUCT_NAME}} baut auf beiden auf.
-          - title: Mandanten- und Instanzverwaltung
+            text: Ein offenes Anwendungs-Framework in Python und ein offenes ERP-System bilden die Grundlage. {{PRODUCT_NAME}} ergänzt beide um getrennte Firmenumgebungen, Berechtigungen, Abrechnung und KI mit Freigabe.
+          - title: Hosting-Kontrollpanel
             icon: server
-            text: Ein eigener Baustein verwaltet Firmenumgebungen, Tarife und Rechnungen. Jedes Unternehmen erhält eine eigene Umgebung mit eigener Datenbank.
+            text: Ein offenes Hosting-Kontrollpanel verwaltet Firmenumgebungen, Tarife und Rechnungen. Jedes Unternehmen erhält eine eigene Site mit eigener Datenbank. Mehr unter [Mandantenfähigkeit](feature:multi-tenancy).
           - title: Ein eigenes Panel
             icon: panel
-            text: Das Panel ist eine eigenständige Webanwendung. Es spricht mit dem Server ausschließlich über die API, die Schnittstelle zwischen zwei Programmen. Listen und Formulare baut es aus der Beschreibung der Daten selbst auf.
+            text: Das Panel ist eine eigene Webanwendung mit eigenem Repository. Es spricht mit dem Server über die API, die Schnittstelle zwischen zwei Programmen.
           - title: Ein gemeinsamer Kern
             icon: database
-            text: Jede Firmenumgebung erhält dieselbe Kernanwendung. Sie trägt Identität, Berechtigungen und Menüs – das Rückgrat, an dem alles Weitere hängt.
+            text: Jede Firmenumgebung erhält dieselbe Kernanwendung. Sie prüft Mitgliedschaft und Berechtigungen. Alle weiteren Bausteine hängen an diesem Kern.
       - id: woran-wir-bauen
         layout: band
         align: end
         image: job-design
         heading: "Sehen Sie, woran wir gerade bauen"
-        intro: "Zwischen Skizze und fertiger Ansicht liegen viele Entwürfe. Wir zeigen Ihnen den heutigen Stand der Plattform, ehrlich gekennzeichnet, und hören genau hin, was Ihr Betrieb davon wirklich braucht."
+        intro: "Die Plattformseite zeigt jeden Bereich mit seinem Stand. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung."
         links:
           - label: "Plattform entdecken"
-            to: product:platform
+            to: page:platform
           - label: "Demo anfragen"
             to: page:contact
             query: { intent: demo }
@@ -88,26 +91,23 @@ translations:
         heading: Zwei Produkte, bewusst verbunden
         items:
           - title: "{{PRODUCT_NAME}}"
-            text: Das Fundament für Unternehmensanwendungen. Die Anmeldung bezieht es von {{IDENTITY_NAME}}.
+            text: Das Fundament für SaaS-Anwendungen. Die Anmeldung bezieht es standardmäßig von {{IDENTITY_NAME}}.
           - title: "{{IDENTITY_NAME}}"
-            text: Das Identitätsprodukt des Projekts. Es baut auf einer offenen Identitäts- und Zugriffsverwaltung auf.
+            text: Das Identitätsprodukt des Projekts. Es baut auf einem offenen Identitätsserver auf und meldet Menschen über den offenen Standard OIDC an.
           - title: Die Verbindung
-            text: Die Anwendungsschicht von {{IDENTITY_NAME}} wird mit {{PRODUCT_NAME}} gebaut. So stützen sich die beiden Produkte gegenseitig, wie zwei Hälften eines Bogens.
+            text: Am 30. November 2026 hat der Produktverantwortliche entschieden, dass beide Produkte bewusst verbunden sind. Eine Schicht von {{IDENTITY_NAME}} soll mit {{PRODUCT_NAME}} entstehen. Diese Arbeit folgt nach dem SDK.
           - title: Austauschbare Anmeldung
-            text: "{{PRODUCT_NAME}} nutzt standardmäßig {{IDENTITY_NAME}}. Weil die Anmeldung über den offenen Standard OIDC läuft, lässt sich der Anbieter austauschen."
+            text: "Weil die Anmeldung über OIDC läuft, lässt sich auch ein anderer Anbieter anbinden. Mehr unter [Identität und Zugriff](feature:identity-access)."
         links:
           - label: Zur Website von {{IDENTITY_NAME}}
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        demo: true
-        heading: Ein Investor, der beide Hälften trägt
+        heading: "{{INVESTOR_NAME}}, die Holding hinter beiden Produkten"
         intro: |
-          Ein Bogen hält nur, wenn beide Seiten tragen. Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) hat deshalb nicht in eine Hälfte investiert, sondern in beide: in {{PRODUCT_NAME}} und in {{IDENTITY_NAME}}.
+          Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Der Quellcode beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
 
-          {{INVESTOR_NAME}} baut und begleitet offene, europäisch gedachte Softwarefundamente. Die Holding bringt Kapital mit, das in Jahren denkt, und Menschen, die Software selbst gebaut und betrieben haben. Lizenz, Roadmap und technische Entscheidungen bleiben bei uns.
-
-          Wer {{INVESTOR_NAME}} ist, warum die Holding eingestiegen ist und wie die Zusammenarbeit geregelt ist, erzählt die Seite [Investor Relations](page:investors).
+          Mehr über {{INVESTOR_NAME}} und über den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
         links:
           - label: Zu Investor Relations
             to: page:investors
@@ -116,183 +116,195 @@ translations:
       - id: lizenzen
         layout: table
         heading: Open Source und Lizenzen
-        intro: Unser eigener Code steht unter der MIT-Lizenz. Er baut auf Open-Source-Bausteinen auf, die ihre eigenen Lizenzen behalten. Die vollständige Liste der Bausteine erhalten Sie auf Anfrage.
+        intro: Der Kern von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0, weil das Kontrollpanel selbst diese Lizenz trägt. Die Bausteine darunter behalten ihre eigenen Lizenzen.
         columns: [Software, Lizenz]
         rows:
-          - ["{{PRODUCT_NAME}} (eigener Code)", MIT]
-          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - ["Kern von {{PRODUCT_NAME}}", MIT]
+          - ["Erweiterung für das Hosting-Kontrollpanel", AGPL-3.0]
+          - ["Dokumentation des Kerns", CC BY 4.0]
+          - ["Dienste für die Anmeldung mit {{IDENTITY_NAME}}", MIT]
+          - ["{{FIRST_APP_NAME}} (eigenes Repository)", GPL-3.0]
         links:
           - label: Quellcode von {{PRODUCT_NAME}} ansehen
             href: "{{BACKEND_REPO_URL}}"
           - label: Quellcode von {{IDENTITY_NAME}} ansehen
             href: "{{IDENTITY_REPO_URL}}"
-      - id: team
-        layout: team
-        demo: true
-        heading: Führungsteam
-        intro: Ein kleines Team mit langer Erfahrung in Unternehmenssoftware, Sicherheit und Personalwesen – und mit der Geduld, Dinge gründlich zu erklären.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Geschäftsführerin
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Technischer Leiter
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Leiterin Produkt
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Leiter Kundenerfolg
-      - id: standorte
+          - label: Lizenzen im Detail
+            href: "{{DEV_SITE_URL}}de/ressourcen/lizenzen"
+      - id: rollen
         layout: cards
-        demo: true
-        heading: Standorte
-        intro: Wir arbeiten verteilt über drei Zeitzonen und treffen uns regelmäßig an drei Standorten.
+        heading: Rollen im Projekt
+        intro: Die Projektunterlagen nennen Rollen und ihre Aufgaben. So verteilt sich die Arbeit.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: Istanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: London
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Produktverantwortlicher
+            icon: target
+            text: Legt Ziele und Plan fest. Gibt jede Veröffentlichung schriftlich frei.
+          - title: DevOps-Leitung
+            icon: server
+            text: Installiert die Umgebungen und spielt neue Versionen ein. Verwaltet Geheimnisse, Sicherungen und DNS-Prüfungen.
+          - title: Entwicklungsteam
+            icon: laptop
+            text: Schreibt den Code in kleinen Änderungen, jede mit Tests. Bewertet, ob eine gemeldete Sicherheitslücke das Produkt betrifft.
+          - title: Rechtsverantwortliche Person
+            icon: privacy
+            text: Muss zustimmen, bevor echte personenbezogene Daten verarbeitet werden.
+          - title: Domainverwaltung
+            icon: globe
+            text: Setzt die DNS-Einträge um, die die DevOps-Leitung vorbereitet hat.
+      - id: ablauf
+        layout: steps
+        heading: Der Weg einer Änderung
+        intro: Jede Änderung am Produkt nimmt denselben Weg. Der Hauptzweig ist der freigegebene gemeinsame Stand des Codes.
+        items:
+          - title: Entscheidung schriftlich festhalten
+            text: Das Team schreibt jede Architekturentscheidung in eine nummerierte Notiz mit Begründung. Am 25. Dezember 2026 waren es 31 Notizen.
+          - title: Zuerst ein scheiternder Test
+            text: Ein Test zeigt das fehlende Verhalten und scheitert. Erst danach entsteht der Code, und der Test besteht.
+          - title: Prüfung vor dem Zusammenführen
+            text: Eine zweite Instanz prüft jede Änderung. Dazu laufen 13 automatische Prüfungen. Erst danach kommt die Änderung in den Hauptzweig.
+          - title: Freigabe der Veröffentlichung
+            text: Der Produktverantwortliche gibt jede Veröffentlichung schriftlich frei.
+          - title: Installation
+            text: Die DevOps-Leitung installiert die Umgebungen und spielt neue Versionen ein. Am 25. Dezember 2026 waren die Umgebungen noch nicht installiert.
       - id: meilensteine
         layout: timeline
         heading: Bisherige Meilensteine
-        intro: Hier stehen nur Ereignisse, die sich in den Projektunterlagen belegen lassen.
+        intro: Jede Wegmarke lässt sich in den Projektunterlagen oder im Produkt-Repository nachprüfen.
         items:
-          - date: "2026-10-08"
-            text: Die ersten Einträge der öffentlichen Projektunterlagen entstehen.
-          - date: "2026-11-23"
-            text: Wir prüfen den Stand aller Pflichtanforderungen der MVP-Phasen.
+          - date: "2026-11-22"
+            title: Die ersten Entscheidungsnotizen
+            text: Das Team schreibt die ersten Architekturentscheidungen auf, etwa zum Abgleich der Identitätsdaten.
           - date: "2026-11-27"
-            text: Wir aktualisieren die Statusangaben, sobald weitere Arbeiten abgeschlossen sind.
+            title: Die ersten zusammengeführten Änderungen
+            text: Die ersten Pull Requests kommen in den Hauptzweig des Produkt-Repositorys. Ein Pull Request ist der Antrag, Code in den Hauptzweig aufzunehmen.
           - date: "2026-11-30"
-            text: Wir legen Struktur und Sprachen der drei Websites fest. Deutsch ist die erste Sprache.
+            title: Unabhängig von der Marke
+            text: Entscheidungsnotiz 0024 legt fest, dass der Produktcode keine Markennamen enthält. Am selben Tag entscheidet der Produktverantwortliche, dass {{PRODUCT_NAME}} und {{IDENTITY_NAME}} bewusst verbunden sind.
+          - date: "2026-12-22"
+            title: Antworten verraten keine Infrastruktur
+            text: Entscheidungsnotiz 0030 legt fest, dass Antworten, Cookies und Fehlerseiten nicht verraten, welche Software darunter läuft.
+          - date: "2026-12-23"
+            title: Die ersten Planaufgaben der Lieferstufen
+            text: Die ersten Änderungen mit einer Aufgabennummer aus dem Produktplan kommen in den Hauptzweig. Die erste lehnt doppelte Modulnamen ab.
+          - date: "2026-12-25"
+            title: Der Code aller fünf Stufen im Hauptzweig
+            text: Der Hauptzweig steht beim Merge von Pull Request 718. 148 von 235 Planaufgaben haben eine zusammengeführte Änderung. Die Umgebungen sind noch nicht installiert.
       - id: mitbauen
         layout: band
-        demo: true
         align: split
         image: careers-hero
         heading: "Bauen Sie das Fundament mit uns"
-        intro: "Wir suchen Menschen, die gründlich denken und gern erklären. Wenn Sie lieber an einem offenen Fundament arbeiten als an der nächsten Blackbox, sollten wir uns kennenlernen."
+        intro: "Sie arbeiten lieber an offenem Code als an der nächsten Blackbox? Dann sehen Sie sich unsere Karriereseite an. Jede Änderung am Produkt ist öffentlich nachlesbar."
         items:
-          - text: "Bei uns liegt jede Entscheidung offen. Das macht die Arbeit nicht leichter, aber deutlich ehrlicher."
-            title: "Emre Kaya"
-            role: "Technischer Leiter"
+          - text: "Jede Architekturentscheidung erhält eine nummerierte Notiz mit Begründung."
+            title: "Entscheidungen schriftlich"
+            role: "Grundsatz aus den Projektunterlagen"
         links:
-          - label: "Offene Stellen ansehen"
+          - label: "Zur Karriereseite"
             to: page:careers
           - label: "Schreiben Sie uns"
             to: page:contact
             query: { intent: general }
       - id: phasen
         layout: facts
-        heading: Roadmap nach Abhängigkeiten
-        intro: Das Projekt gliedert sich in acht Phasen. Ihre Reihenfolge richtet sich nach den Abhängigkeiten, nicht nach dem Kalender. Eine Phase beginnt erst, wenn ihr Fundament steht.
+        heading: Fünf Lieferstufen
+        intro: Der Produktplan teilt die Arbeit in fünf Stufen. Die Zahlen nennen die Planaufgaben jeder Stufe und die Aufgaben mit zusammengeführter Änderung, gezählt am 25. Dezember 2026. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
         items:
-          - title: P0 Infrastruktur
-            text: Kommt zuerst. Auf ihr ruht alles Weitere.
-          - title: P1 Plattformkern
-            text: Beginnt nach P0.
-          - title: P2 Kaufmännische Ebene
-            text: Beginnt nach P0 und wartet zusätzlich auf den Anmeldeschritt aus P1.
-          - title: P3 KI
-            text: Beginnt nach P1.
-          - title: P4 Erste Anwendung {{FIRST_APP_NAME}}
-            text: Beginnt nach P1.
-          - title: P5 CRM und Webshop
-            text: Beginnt nach P2 und P4.
-          - title: P6 Betriebsebene
-            text: Beginnt nach P2.
-          - title: P7 Produkt {{IDENTITY_NAME}}
-            text: Beginnt nach P1 und P2.
+          - title: PoC
+            text: Die Daten zweier Unternehmen bleiben getrennt, die Anmeldung läuft über das Identitätsprodukt. 27 Aufgaben, 7 davon mit eigener Änderung. Viele Grundlagen dieser Stufe entstanden, bevor Änderungen Aufgabennummern trugen.
+          - title: MVP
+            text: Das erste Unternehmen arbeitet mit Modulen, erlaubten Feldern und freigegebenen Vorschlägen. 92 Aufgaben, 64 davon mit zusammengeführter Änderung.
+          - title: Post-MVP
+            text: Abonnement und Zahlung kommen hinzu, dazu Erweiterungen, Verknüpfungen und generierte Oberflächen. 62 Aufgaben, 35 davon mit zusammengeführter Änderung.
+          - title: Skalierung
+            text: Starke Nutzung durch ein Unternehmen darf andere nicht bremsen. 25 Aufgaben, 19 davon mit zusammengeführter Änderung.
+          - title: Unternehmenseinsatz
+            text: Die Organisation steuert den Supportzugang, kann ihre Daten mitnehmen und das Produkt verlassen. 29 Aufgaben, 23 davon mit zusammengeführter Änderung.
         links:
           - label: Zur vollständigen Roadmap
             href: "{{DEV_SITE_URL}}de/ressourcen/fahrplan"
+          - label: Plattformfunktionen ansehen
+            to: page:platform
   en-GB:
     status: published
     title: An open foundation for business software
-    summary: What {{PRODUCT_NAME}} is, whose shoulders it stands on, the rules we work by and the milestones already behind it.
+    summary: "What {{PRODUCT_NAME}} is, the rules we work by, who holds which role and how far the five delivery stages have come. With figures from the code."
     sections:
       - id: ueberblick
         layout: facts
         heading: What is {{PRODUCT_NAME}}?
-        intro: "{{PRODUCT_NAME}} is a SaaS SDK. Two abbreviations that hide more than they reveal, so here they are in plain words."
+        intro: "{{PRODUCT_NAME}} is a SaaS SDK. Here we explain the two abbreviations in plain words."
         items:
           - title: SaaS
             text: Software you use over the internet on a subscription. You install nothing yourself, and the provider looks after updates.
           - title: SDK
             text: A toolkit that developers use to build their own applications. Think of a well-stocked workshop rather than a finished piece of furniture.
           - title: Who uses it?
-            text: The project team and outside developers work with the toolkit. You use the applications that grow out of it.
+            text: Developers use the toolkit to build business applications. Your company uses those applications on its own site with its own database.
           - title: Why the name?
             text: “Core” means the heart of something. The name stands for a solid foundation, built layer by layer.
       - id: zahlen
         layout: stats
-        demo: true
-        heading: The company in numbers
+        heading: The code base in numbers
+        intro: Counted on 25 December 2026 in the main branch of the product repository. The main branch is the approved shared state of the code.
         items:
-          - value: "24"
-            title: "people in Berlin, Istanbul and London"
-          - value: "3"
-            title: "languages from day one"
-          - value: "12"
-            title: "pilot companies in the preview"
-          - value: "100%"
-            title: "of the source code under an open licence"
+          - value: "31"
+            title: architecture decision records with reasons
+          - value: "241"
+            title: API operations in 27 OpenAPI contracts
+          - value: "831"
+            title: Python test files
+          - value: "148"
+            title: of 235 plan tasks with a merged change
       - id: arbeitsweise
         layout: cards
         heading: How we work
-        intro: These rules apply to all work on the product, large or small.
+        intro: These rules apply to all work on the product. Each one can be checked in the project records.
         items:
-          - title: Open source
+          - title: Open source code
             icon: open
-            text: Our own code is released under the MIT licence. Project documents, decisions and the roadmap are public. Anyone who wants to know why something was built a certain way can look it up.
+            text: The source code is in public repositories. The core is under MIT, and one extension for the hosting control panel is under AGPL-3.0. Architecture decisions are written down as numbered records.
           - title: Tests first
             icon: log
-            text: Every new behaviour begins with a test that fails at first. Only then do we write the code that makes it pass.
-          - title: Turkish first
+            text: Every security finding first becomes a test that fails. Only then do we write the code that makes it pass.
+          - title: Two product languages
             icon: local
-            text: The first application follows Turkish rules. Screens appear in Turkish first, and other languages follow.
+            text: The product interface speaks English and Turkish. The first open market is Türkiye. This website is also available in German.
           - title: Phones first
             icon: phone
-            text: Every screen is designed at 320 pixels wide first, the width of a small phone. Only once it works there does it grow wider.
+            text: This website and the sign-in pages are checked from 320 pixels wide. That is as narrow as a small phone.
           - title: Approval before AI actions
             icon: assistant
-            text: An AI action runs only after a person approves it. The server itself checks that approval.
+            text: Every AI action that writes data is a proposal with a preview. A person approves it, and the server checks that approval itself. Read more under [AI with approval](feature:ai-approval).
+          - title: Independent of the brand
+            icon: sparkle
+            text: The product code holds no brand names. Visible brand values come from a single settings file. Decision record 0024 sets this rule.
       - id: grundlage
         layout: cards
-        heading: What it is built on
-        intro: "{{PRODUCT_NAME}} stands on the shoulders of proven open-source software."
+        heading: What {{PRODUCT_NAME}} is built on
+        intro: "{{PRODUCT_NAME}} builds on proven open-source software."
         items:
           - title: Application framework and ERP
             icon: layers
-            text: An open application framework and an open ERP system form the base. {{PRODUCT_NAME}} builds on both.
-          - title: Tenant and site management
+            text: An open application framework in Python and an open ERP system form the base. {{PRODUCT_NAME}} adds separate company sites, permissions, billing and AI with approval.
+          - title: Hosting control panel
             icon: server
-            text: A dedicated component manages company sites, plans and invoices. Each company gets its own site with its own database.
+            text: An open hosting control panel manages company sites, plans and invoices. Each company gets its own site with its own database. Read more under [multi-tenancy](feature:multi-tenancy).
           - title: A separate panel
             icon: panel
-            text: The panel is a web application in its own right. It talks to the server only through the API, the interface between two programs. It builds its lists and forms from the description of the data itself.
+            text: The panel is a web application with its own repository. It talks to the server through the API, the interface between two programs.
           - title: A shared core
             icon: database
-            text: Every company site gets the same core application. It carries identity, permissions and menus, the backbone everything else hangs on.
+            text: Every company site gets the same core application. It checks membership and permissions. All other building blocks hang on this core.
       - id: woran-wir-bauen
         layout: band
         align: end
         image: job-design
         heading: "See what we are building right now"
-        intro: "Many drafts lie between a sketch and a finished screen. We will show you where the platform stands today, honestly labelled, and listen to what your business truly needs from it."
+        intro: "The platform page shows every area with its status. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation."
         links:
           - label: "Explore the platform"
-            to: product:platform
+            to: page:platform
           - label: "Request a demo"
             to: page:contact
             query: { intent: demo }
@@ -301,26 +313,23 @@ translations:
         heading: Two products, linked by design
         items:
           - title: "{{PRODUCT_NAME}}"
-            text: The foundation for company applications. It takes its sign-in from {{IDENTITY_NAME}}.
+            text: The foundation for SaaS applications. By default it takes its sign-in from {{IDENTITY_NAME}}.
           - title: "{{IDENTITY_NAME}}"
-            text: The project's identity product. It is based on an open identity and access management (IAM) system.
+            text: The project's identity product. It is built on an open identity server and signs people in with the open standard OIDC.
           - title: The link
-            text: The application layer of {{IDENTITY_NAME}} is built with {{PRODUCT_NAME}}. The two products hold each other up, like the two halves of an arch.
+            text: On 30 November 2026 the product owner decided that the two products are linked on purpose. A layer of {{IDENTITY_NAME}} is to be built with {{PRODUCT_NAME}}. This work comes after the SDK.
           - title: Replaceable sign-in
-            text: "{{PRODUCT_NAME}} uses {{IDENTITY_NAME}} by default. Because sign-in follows the open OIDC standard, the provider can be replaced."
+            text: "Because sign-in uses OIDC, another provider can be connected as well. Read more under [identity and access](feature:identity-access)."
         links:
           - label: Visit the {{IDENTITY_NAME}} site
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        demo: true
-        heading: An investor who carries both halves
+        heading: "{{INVESTOR_NAME}}, the holding company behind both products"
         intro: |
-          An arch only stands if both sides bear weight. That is why the holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) did not invest in one half but in both: in {{PRODUCT_NAME}} and in {{IDENTITY_NAME}}.
+          The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. The source code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
 
-          {{INVESTOR_NAME}} builds and backs open, European-minded software foundations. It brings capital that thinks in years, and people who have built and run software themselves. Licence, roadmap and technical decisions stay with the team.
-
-          The [investor relations](page:investors) page explains who {{INVESTOR_NAME}} is, why the holding company came on board and how the partnership is governed.
+          The [investor relations](page:investors) page tells you more about {{INVESTOR_NAME}} and about the state of the product.
         links:
           - label: Go to investor relations
             to: page:investors
@@ -329,211 +338,220 @@ translations:
       - id: lizenzen
         layout: table
         heading: Open source and licences
-        intro: Our own code is released under the MIT licence. It builds on open-source components that keep their own licences. The full list of components is available on request.
+        intro: The core of {{PRODUCT_NAME}} is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0, because the control panel itself uses that licence. The components underneath keep their own licences.
         columns: [Software, Licence]
         rows:
-          - ["{{PRODUCT_NAME}} (own code)", MIT]
-          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - ["Core of {{PRODUCT_NAME}}", MIT]
+          - ["Extension for the hosting control panel", AGPL-3.0]
+          - ["Documentation of the core", CC BY 4.0]
+          - ["Services for sign-in with {{IDENTITY_NAME}}", MIT]
+          - ["{{FIRST_APP_NAME}} (own repository)", GPL-3.0]
         links:
           - label: "{{PRODUCT_NAME}} code"
             href: "{{BACKEND_REPO_URL}}"
           - label: "{{IDENTITY_NAME}} code"
             href: "{{IDENTITY_REPO_URL}}"
-      - id: team
-        layout: team
-        demo: true
-        heading: Leadership team
-        intro: A small team with long experience in business software, security and human resources, and the patience to explain things properly.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Managing Director
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Chief Technology Officer
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Head of Product
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Head of Customer Success
-      - id: standorte
+          - label: Licences in detail
+            href: "{{DEV_SITE_URL}}en-gb/resources/licences"
+      - id: rollen
         layout: cards
-        demo: true
-        heading: Offices
-        intro: We work as a distributed team across three time zones and meet regularly at three offices.
+        heading: Roles in the project
+        intro: The project records name roles and their duties. This is how the work is shared.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: İstanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: London
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Product owner
+            icon: target
+            text: Sets the goals and the plan. Approves every release in writing.
+          - title: DevOps lead
+            icon: server
+            text: Installs the environments and deploys new versions. Manages secrets, backups and DNS checks.
+          - title: Development team
+            icon: laptop
+            text: Writes the code in small changes, each with tests. Assesses whether a reported security flaw affects the product.
+          - title: Legal lead
+            icon: privacy
+            text: Must agree before real personal data is processed.
+          - title: Domain management
+            icon: globe
+            text: Puts in place the DNS records that the DevOps lead has prepared.
+      - id: ablauf
+        layout: steps
+        heading: The path of a change
+        intro: Every change to the product takes the same path. The main branch is the approved shared state of the code.
+        items:
+          - title: Decision in writing
+            text: The team writes every architecture decision into a numbered record with its reasons. On 25 December 2026 there were 31 records.
+          - title: A failing test first
+            text: A test shows the missing behaviour and fails. Only then does the team write the code, and the test passes.
+          - title: Review before merge
+            text: A second reviewer checks every change. 13 automatic checks run as well. Only then does the change go into the main branch.
+          - title: Release approval
+            text: The product owner approves every release in writing.
+          - title: Installation
+            text: The DevOps lead installs the environments and deploys new versions. On 25 December 2026 the environments were not installed yet.
       - id: meilensteine
         layout: timeline
         heading: Milestones so far
-        intro: This list holds only dates that the project documents can back up.
+        intro: You can check every milestone in the project records or in the product repository.
         items:
-          - date: "2026-10-08"
-            text: The first entries of the public project documents are written.
-          - date: "2026-11-23"
-            text: The team reviews the status of every requirement in the MVP phases.
+          - date: "2026-11-22"
+            title: The first decision records
+            text: The team writes down its first architecture decisions, for example on keeping identity data in step.
           - date: "2026-11-27"
-            text: The status is updated after more work is merged.
+            title: The first merged changes
+            text: The first pull requests reach the main branch of the product repository. A pull request is a request to take code into the main branch.
           - date: "2026-11-30"
-            text: The structure and the languages of the three websites are decided. German comes first.
+            title: Independent of the brand
+            text: Decision record 0024 sets the rule that the product code holds no brand names. On the same day the product owner decides that {{PRODUCT_NAME}} and {{IDENTITY_NAME}} are linked on purpose.
+          - date: "2026-12-22"
+            title: Responses reveal no infrastructure
+            text: Decision record 0030 sets the rule that responses, cookies and error pages do not reveal which software runs underneath.
+          - date: "2026-12-23"
+            title: The first plan tasks of the delivery stages
+            text: The first changes that carry a task number from the product plan reach the main branch. The first one refuses duplicate module names.
+          - date: "2026-12-25"
+            title: The code of all five stages in the main branch
+            text: The main branch stands at the merge of pull request 718. 148 of 235 plan tasks have a merged change. The environments are not installed yet.
       - id: mitbauen
         layout: band
-        demo: true
         align: split
         image: careers-hero
         heading: "Build the foundation with us"
-        intro: "We are looking for people who think things through and enjoy explaining. If you would rather work on an open foundation than on the next black box, we should meet."
+        intro: "Would you rather work on open code than on the next black box? Then take a look at our careers page. Every change to the product can be read in public."
         items:
-          - text: "Every decision here is out in the open. It does not make the work easier, but it makes it far more honest."
-            title: "Emre Kaya"
-            role: "Chief Technology Officer"
+          - text: "Every architecture decision gets a numbered record with its reasons."
+            title: "Decisions in writing"
+            role: "Principle from the project records"
         links:
-          - label: "See open positions"
+          - label: "Go to the careers page"
             to: page:careers
           - label: "Write to us"
             to: page:contact
             query: { intent: general }
       - id: phasen
         layout: facts
-        heading: Roadmap by dependency
-        intro: The project falls into eight phases. Their order follows dependencies, not the calendar. A phase begins only once its foundation is in place.
+        heading: Five delivery stages
+        intro: The product plan divides the work into five stages. The figures give the plan tasks of each stage and the tasks with a merged change, counted on 25 December 2026. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
         items:
-          - title: P0 Infrastructure
-            text: Comes first. Everything else rests on it.
-          - title: P1 Platform core
-            text: Starts after P0.
-          - title: P2 Commercial layer
-            text: Starts after P0. It also waits for the sign-in step in P1.
-          - title: P3 AI
-            text: Starts after P1.
-          - title: P4 First application, {{FIRST_APP_NAME}}
-            text: Starts after P1.
-          - title: P5 CRM and Webshop
-            text: Starts after P2 and P4.
-          - title: P6 Operations plane
-            text: Starts after P2.
-          - title: P7 {{IDENTITY_NAME}} product
-            text: Starts after P1 and P2.
+          - title: PoC
+            text: The data of two companies stays separate, and sign-in runs through the identity product. 27 tasks, 7 of them with their own change. Much of this stage was built before changes carried task numbers.
+          - title: MVP
+            text: The first company works with modules, permitted fields and approved suggestions. 92 tasks, 64 of them with a merged change.
+          - title: Post-MVP
+            text: Subscription and payment arrive, along with extensions, links and generated screens. 62 tasks, 35 of them with a merged change.
+          - title: Scale
+            text: Heavy use by one company must not slow down the others. 25 tasks, 19 of them with a merged change.
+          - title: Enterprise
+            text: The organisation controls support access, can take its data with it and can leave the product. 29 tasks, 23 of them with a merged change.
         links:
           - label: See the full roadmap
             href: "{{DEV_SITE_URL}}en-gb/resources/roadmap"
+          - label: See the platform features
+            to: page:platform
   tr-TR:
     status: published
     title: İşletme yazılımları için açık bir temel
-    summary: "{{PRODUCT_NAME}} nedir, hangi omuzlarda yükselir, ekip hangi kurallarla çalışır ve şimdiye dek hangi kilometre taşlarını geride bıraktı?"
+    summary: "{{PRODUCT_NAME}} nedir ve ekip nasıl çalışır? Bu sayfa rolleri, kuralları ve beş teslim aşamasının durumunu koddaki sayılarla anlatır."
     sections:
       - id: ueberblick
         layout: facts
         heading: "{{PRODUCT_NAME}} nedir?"
-        intro: "{{PRODUCT_NAME}} kısaca bir SaaS SDK olarak tanımlanır. Bu iki kısaltma anlattığından fazlasını saklıyor, o yüzden onları burada açık sözlerle çözüyoruz."
+        intro: "{{PRODUCT_NAME}} bir SaaS SDK ürünüdür. Bu iki kısaltmayı burada sade sözlerle açıklıyoruz."
         items:
           - title: SaaS
-            text: İnternet üzerinden abonelikle kullandığınız yazılımlara SaaS denir. Kendiniz hiçbir şey kurmazsınız, güncellemeleri sağlayıcı üstlenir.
+            text: SaaS, internet üzerinden abonelikle kullanılan yazılımdır. Siz bir şey kurmazsınız. Güncellemeleri sağlayıcı yapar.
           - title: SDK
-            text: Yazılımcıların kendi uygulamalarını kurarken kullandığı araç takımıdır. Onu hazır bir mobilyadan çok, rafları düzenli, donanımı eksiksiz bir atölye gibi düşünün.
+            text: SDK, yazılımcıların uygulama kurarken kullandığı araç takımıdır. Bu takımı hazır bir mobilya gibi düşünmeyin. Onu düzenli bir atölye gibi düşünün.
           - title: Kimler kullanır?
-            text: Araç takımıyla proje ekibi ve dış geliştiriciler çalışır. Siz ise bu atölyede doğan uygulamaları kullanırsınız.
+            text: Yazılımcılar bu araç takımıyla iş uygulamaları kurar. Şirketiniz bu uygulamaları kendi sitesinde kullanır. Her şirketin kendi veritabanı olur. Veritabanı, bilgilerin düzenli saklandığı yerdir.
           - title: Adı nereden geliyor?
-            text: İngilizcedeki “core” kelimesi çekirdek demektir. Ad, katman katman yükselen sağlam bir temeli anlatır.
+            text: İngilizcedeki “core” kelimesi çekirdek demektir. Ad, katman katman kurulan sağlam bir temeli anlatır.
       - id: zahlen
         layout: stats
-        demo: true
-        heading: Rakamlarla biz
+        heading: Rakamlarla kod tabanı
+        intro: Bu sayılar ürünün kod deposundan alındı. Kod deposu, kodun saklandığı ve izlendiği yerdir. Sayılar ana daldan alındı. Ana dal, kodun onaylı ortak hâlidir. API, programların birbiriyle konuştuğu kapıdır. Sayılar 25 Aralık 2026 Cuma günü sayıldı.
         items:
-          - value: "24"
-            title: "Berlin, İstanbul ve Londra'da çalışan kişi"
-          - value: "3"
-            title: "ilk günden desteklenen dil"
-          - value: "12"
-            title: "önizlemedeki pilot şirket"
-          - value: "%100"
-            title: "açık lisanslı kaynak kod"
+          - value: "31"
+            title: gerekçeli mimari karar notu
+          - value: "241"
+            title: 27 sözleşmede tanımlı API işlemi
+          - value: "831"
+            title: Python test dosyası
+          - value: "148"
+            title: plan görevi ana dala birleşti, toplam 235 görev var
       - id: arbeitsweise
         layout: cards
         heading: Nasıl çalışıyoruz?
-        intro: Büyük ya da küçük, ürün üzerindeki her iş bu kurallara uyar.
+        intro: Bu kurallar ürün üzerindeki her iş için geçerlidir. Her kuralı proje belgelerinde doğrulayabilirsiniz.
         items:
-          - title: Açık kaynak
+          - title: Açık kaynak kod
             icon: open
-            text: Kendi kodumuz MIT lisansıyla yayımlanır. Proje belgeleri, kararlar ve yol haritası herkese açıktır. Bir şeyin neden öyle yapıldığını merak eden, gerekçesini okuyabilir.
+            text: Açık kaynak kodu herkes okuyabilir. Kaynak kod herkese açık kod depolarında durur. Lisans, kodu kullanma kurallarını belirler. Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır.
           - title: Önce test
             icon: log
-            text: Her yeni davranış, önce başarısız olan bir testle başlar. O testi geçiren kod ancak bundan sonra yazılır.
-          - title: Önce Türkçe
+            text: Her güvenlik bulgusu önce bir teste dönüşür. Bu test ilk başta başarısız olur. Testi geçiren kod ancak bundan sonra yazılır.
+          - title: İki ürün dili
             icon: local
-            text: İlk uygulama Türkiye'deki kurallara göre yazılıyor. Ekranlar önce Türkçe hazırlanır, diğer diller ardından gelir.
+            text: Ürünün ekranları İngilizce ve Türkçedir. İlk açık pazar Türkiye'dir. Bu web sitesinin Almanca sürümü de vardır.
           - title: Önce telefon
             icon: phone
-            text: Her arayüz önce 320 piksel genişlikte, yani küçük bir telefon ekranı kadar dar bir alanda tasarlanır. Orada sorunsuz çalıştıktan sonra genişler.
-          - title: Önce onay, sonra AI
+            text: Bu web sitesi 320 piksel genişlikten başlayarak denetlenir. Giriş sayfaları da bu genişlikte denetlenir. Bu genişlik küçük bir telefon ekranı kadardır.
+          - title: Önce onay, sonra yapay zekâ
             icon: assistant
-            text: AI asistanının önerdiği bir işlem, ancak bir kişi onay verdikten sonra çalışır. Bu onayı sunucunun kendisi denetler.
+            text: Yapay zekâ bir değişikliği yalnız önerir. Öneriyi önizlemeyle birlikte görürsünüz. Değişikliği bir kişi onaylar. Sunucu bu onayı ayrıca denetler. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
+          - title: Markadan bağımsız kod
+            icon: sparkle
+            text: Ürün kodunda marka adı yoktur. Ekranda görünen marka bilgileri tek bir ayar dosyasından gelir. Bu kural 0024 numaralı karar notunda yazılıdır.
       - id: grundlage
         layout: cards
-        heading: Neyin üzerine kurulu?
-        intro: "{{PRODUCT_NAME}} platformu, kendini kanıtlamış açık kaynak yazılımların omuzlarında yükseliyor."
+        heading: "{{PRODUCT_NAME}} neyin üzerine kurulu?"
+        intro: "{{PRODUCT_NAME}}, kendini kanıtlamış açık kaynak yazılımlar üzerine kurulur."
         items:
           - title: Uygulama çatısı ve ERP
             icon: layers
-            text: Temeli açık kaynaklı bir uygulama çatısı ve açık kaynaklı bir ERP sistemi oluşturur. {{PRODUCT_NAME}} platformu ikisinin üzerine kurulur.
-          - title: Kiracı ve site yönetimi
+            text: Temeli Python ile yazılmış açık bir uygulama çatısı oluşturur. Bunun yanında açık bir ERP sistemi vardır. ERP, şirketin işlerini tek yerde yöneten yazılımdır. Ürün bu temele şirket ayrımı, yetkiler, ödeme ve onaylı yapay zekâ ekler.
+          - title: Barındırma yönetim paneli
             icon: server
-            text: Ayrı bir yapı taşı şirket sitelerini, planları ve faturaları yönetir. Her şirkete kendi veri tabanıyla birlikte ayrı bir site açar.
+            text: Açık bir barındırma yönetim paneli şirket sitelerini, planları ve faturaları yönetir. Her şirket kendi sitesini ve kendi veritabanını alır. Ayrıntılar [çok kiracılı yapı](feature:multi-tenancy) sayfasındadır.
           - title: Ayrı bir panel
             icon: panel
-            text: Panel, başlı başına bir web uygulamasıdır. Sunucuyla yalnız API üzerinden, yani iki yazılımın birbiriyle konuştuğu arayüzden haberleşir. Listeleri ve formları verinin kendi tanımından yola çıkarak kendisi kurar.
+            text: Panel ayrı bir web uygulamasıdır. Panelin kodu ayrı bir kod deposunda durur. Panel sunucuyla API üzerinden konuşur.
           - title: Ortak bir çekirdek
             icon: database
-            text: Her şirket sitesine aynı çekirdek uygulama kurulur. Kimlik, yetki ve menü bilgisini bu uygulama taşır. Geri kalan her şey bu omurgaya bağlanır.
+            text: Her şirket sitesine aynı çekirdek uygulama kurulur. Çekirdek, üyeliği ve yetkileri denetler. Diğer bütün parçalar bu çekirdeğe bağlanır.
       - id: woran-wir-bauen
         layout: band
         align: end
         image: job-design
         heading: "Şu anda neler geliştirdiğimizi görün"
-        intro: "Bir eskizle bitmiş bir ekran arasında sayısız taslak vardır. Platformun bugünkü durumunu dürüst etiketleriyle gösterelim, işletmenizin ondan gerçekten neye ihtiyaç duyduğunu da dinleyelim."
+        intro: "Platform sayfası her bölümü durumuyla gösterir. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir."
         links:
           - label: "Platformu incele"
-            to: product:platform
+            to: page:platform
           - label: "Tanıtım iste"
             to: page:contact
             query: { intent: demo }
       - id: zwei-produkte
         layout: facts
-        heading: Bilinçli olarak birbirine bağlanan iki ürün
+        heading: Bilerek birbirine bağlanan iki ürün
         items:
           - title: "{{PRODUCT_NAME}}"
-            text: Şirket uygulamalarının temelidir. Giriş hizmetini {{IDENTITY_NAME}} ürününden alır.
+            text: SaaS uygulamaları için ortak bir temeldir. Giriş için varsayılan olarak {{IDENTITY_NAME}} ürününü kullanır.
           - title: "{{IDENTITY_NAME}}"
-            text: Projenin kimlik ürünüdür. Açık kaynaklı bir kimlik ve erişim yönetimi sistemine dayanır.
+            text: Projenin kimlik ürünüdür. Açık kaynak bir kimlik sunucusuna dayanır. Kişilerin girişini OIDC ile yapar. OIDC, güvenli giriş için ortak bir kuraldır.
           - title: Bağlantı
-            text: "{{IDENTITY_NAME}} ürününün uygulama katmanı {{PRODUCT_NAME}} ile yazılır. Böylece iki ürün, bir kemerin iki yarısı gibi birbirine yaslanır."
+            text: Ürün sahibi 30 Kasım 2026 Pazartesi günü bir karar verdi. Bu karara göre iki ürün bilerek birbirine bağlıdır. {{IDENTITY_NAME}} ürününün bir katmanı {{PRODUCT_NAME}} ile yazılacak. Bu iş, SDK işinden sonra gelecek.
           - title: Değiştirilebilir giriş
-            text: "{{PRODUCT_NAME}} platformu varsayılan olarak {{IDENTITY_NAME}} ürününü kullanır. Giriş açık OIDC standardı üzerinden işlediği için sağlayıcı değiştirilebilir."
+            text: "Giriş açık OIDC kuralıyla çalışır. Bu yüzden başka bir giriş sağlayıcısı da bağlanabilir. Ayrıntılar [kimlik ve erişim](feature:identity-access) sayfasındadır."
         links:
           - label: "{{IDENTITY_NAME}} sitesine git"
             href: "{{IDENTITY_SITE_URL}}"
       - id: investor
         layout: prose
-        demo: true
-        heading: İki yarıyı birden taşıyan yatırımcı
+        heading: "{{INVESTOR_NAME}}: iki ürünün arkasındaki holding"
         intro: |
-          Bir kemer, ancak iki yanı da yük taşıdığında ayakta kalır. Bu yüzden [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) holdingi yalnız bir yarıya değil, ikisine birden yatırım yaptı: {{PRODUCT_NAME}} platformuna ve {{IDENTITY_NAME}} ürününe.
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Holding, başka şirketlere ortak olan şirkettir. İki ürünün kaynak kodu kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
 
-          {{INVESTOR_NAME}}, açık ve Avrupa odaklı yazılım temelleri kuran ve onlara eşlik eden bir holdingdir. Uzun vadeli düşünen sermayeyi ve yazılımı kendi elleriyle kurup işletmiş insanları masaya getiriyor. Lisans, yol haritası ve teknik kararlar ise ekipte kalıyor.
-
-          {{INVESTOR_NAME}} holdinginin kim olduğunu, neden yatırım yaptığını ve ortaklığın nasıl yönetildiğini [yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
+          {{INVESTOR_NAME}} hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır. Ürünün bugünkü durumu da o sayfadadır.
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors
@@ -542,103 +560,112 @@ translations:
       - id: lizenzen
         layout: table
         heading: Açık kaynak ve lisanslar
-        intro: Kendi kodumuz MIT lisansıyla yayımlanır. Kodumuz, kendi lisanslarını koruyan açık kaynaklı yapı taşları üzerine kurulur. Yapı taşlarının tam listesini istek üzerine paylaşırız.
+        intro: "{{PRODUCT_NAME}} ürününün ana kodu MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. Bunun nedeni panelin kendisinin de bu lisansı kullanmasıdır. Alttaki yapı taşları kendi lisanslarını korur."
         columns: [Yazılım, Lisans]
         rows:
-          - ["{{PRODUCT_NAME}} (kendi kodumuz)", MIT]
-          - ["{{FIRST_APP_NAME}}", GPL-3.0]
+          - ["{{PRODUCT_NAME}} ana kodu", MIT]
+          - ["Barındırma yönetim panelinin eki", AGPL-3.0]
+          - ["Ana kodun belgeleri", CC BY 4.0]
+          - ["{{IDENTITY_NAME}} ile giriş hizmetleri", MIT]
+          - ["{{FIRST_APP_NAME}} (ayrı kod deposu)", GPL-3.0]
         links:
-          - label: "{{PRODUCT_NAME}} kodu"
+          - label: "{{PRODUCT_NAME}} kodunu inceleyin"
             href: "{{BACKEND_REPO_URL}}"
-          - label: "{{IDENTITY_NAME}} kodu"
+          - label: "{{IDENTITY_NAME}} kodunu inceleyin"
             href: "{{IDENTITY_REPO_URL}}"
-      - id: team
-        layout: team
-        demo: true
-        heading: Yönetim ekibi
-        intro: İşletme yazılımında, güvenlikte ve insan kaynaklarında uzun yıllar deneyim biriktirmiş küçük bir ekibiz. Bir şeyi enine boyuna anlatmaya da her zaman sabrımız var.
-        items:
-          - title: Lena Brandt
-            image: portrait-brandt
-            role: Genel müdür
-          - title: Emre Kaya
-            image: portrait-kaya
-            role: Teknoloji direktörü
-          - title: Sophie Wren
-            image: portrait-wren
-            role: Ürün direktörü
-          - title: Deniz Aksoy
-            image: portrait-aksoy
-            role: Müşteri başarısı direktörü
-      - id: standorte
+          - label: Lisansların ayrıntılarını okuyun
+            href: "{{DEV_SITE_URL}}tr/kaynaklar/lisanslar"
+      - id: rollen
         layout: cards
-        demo: true
-        heading: Ofisler
-        intro: Üç saat dilimine yayılmış, dağıtık bir ekip olarak çalışıyoruz. Düzenli olarak üç ofiste bir araya geliyoruz.
+        heading: Projedeki roller
+        intro: Proje belgeleri kişileri değil, rolleri anlatır. İşler bu rollere şöyle dağılır.
         items:
-          - title: Berlin
-            image: office-berlin
-            icon: building
-            text: Musterstraße 1, 12345 Musterstadt
-          - title: İstanbul
-            image: office-istanbul
-            icon: building
-            text: Örnek Caddesi 1, 34000 Örnekşehir
-          - title: Londra
-            image: office-london
-            icon: building
-            text: 1 Example Street, London EX1 2MP
+          - title: Ürün sahibi
+            icon: target
+            text: Hedefleri ve planı belirler. Her yayını yazılı olarak onaylar.
+          - title: DevOps sorumlusu
+            icon: server
+            text: Ortamları kurar ve yeni sürümleri yükler. Gizli anahtarları, yedekleri ve DNS denetimlerini yönetir. DNS, alan adını doğru sunucuya yönlendiren sistemdir.
+          - title: Yazılım ekibi
+            icon: laptop
+            text: Kodu küçük değişikliklerle yazar. Her değişikliğin testi vardır. Ekip, bildirilen her güvenlik açığının ürünü etkileyip etkilemediğini değerlendirir.
+          - title: Hukuk sorumlusu
+            icon: privacy
+            text: Gerçek kişisel veriler işlenmeden önce hukuk sorumlusu onay vermelidir.
+          - title: Alan adı yönetimi
+            icon: globe
+            text: Alan adı yöneticisi, DevOps sorumlusunun hazırladığı DNS kayıtlarını uygular.
+      - id: ablauf
+        layout: steps
+        heading: Bir değişikliğin yolu
+        intro: Üründeki her değişiklik aynı yoldan geçer. Ana dal, kodun onaylanmış ortak hâlidir.
+        items:
+          - title: Karar yazılır
+            text: Mimari karar, yazılımın temel yapısıyla ilgili karardır. Ekip her mimari kararı numaralı bir nota yazar. Notta kararın nedeni de yazılıdır. 25 Aralık 2026 Cuma günü 31 karar notu vardı.
+          - title: Önce başarısız test
+            text: Ekip önce eksik davranışı gösteren testi yazar. Bu test ilk çalışmada başarısız olur. Sonra ekip kodu yazar. Test bu kez geçer.
+          - title: Ana dala girmeden önce inceleme
+            text: İkinci bir inceleyici her değişikliği okur. Her değişiklikte 13 otomatik denetim de çalışır. Değişiklik ancak bundan sonra ana dala girer.
+          - title: Yayın onayı
+            text: Ürün sahibi her yayını yazılı olarak onaylar.
+          - title: Kurulum
+            text: DevOps sorumlusu ortamları kurar ve yeni sürümleri yükler. 25 Aralık 2026 Cuma günü ortamlar henüz kurulu değildi.
       - id: meilensteine
         layout: timeline
         heading: Şimdiye kadarki kilometre taşları
-        intro: Bu listede yalnız proje belgeleriyle kanıtlanabilen tarihler yer alır.
+        intro: Her adımı proje belgelerinde ya da ürünün kod deposunda doğrulayabilirsiniz.
         items:
-          - date: "2026-10-08"
-            text: Açık proje belgelerinin ilk kayıtları yazıldı.
-          - date: "2026-11-23"
-            text: Ekip, ilk kullanılabilir sürümü (MVP) oluşturan aşamalardaki bütün zorunlu gereksinimlerin durumunu tek tek gözden geçirdi.
+          - date: "2026-11-22"
+            title: İlk karar notları
+            text: Ekip ilk mimari kararlarını yazdı. Kimlik bilgilerinin eşitlenmesi bu ilk kararlardan biridir.
           - date: "2026-11-27"
-            text: Tamamlanan yeni işler birleştirildikten sonra durumlar güncellendi.
+            title: İlk birleştirilen değişiklikler
+            text: İlk değişiklikler ürünün ana dalına birleştirildi. Her değişiklik bir pull request ile geldi. Pull request, kodu ana dala alma isteğidir.
           - date: "2026-11-30"
-            text: Üç web sitesinin yapısı ve dilleri belirlendi. İlk dil Almanca oldu.
+            title: Markadan bağımsız kod
+            text: Ekip 0024 numaralı karar notunu yazdı. Bu nota göre ürün kodunda marka adı yoktur. Ürün sahibi aynı gün iki ürünü bilerek birbirine bağladı.
+          - date: "2026-12-22"
+            title: Altyapıyı göstermeyen yanıtlar
+            text: Ekip 0030 numaralı karar notunu yazdı. Bu nota göre sunucu yanıtları ve hata sayfaları alttaki yazılımı göstermez.
+          - date: "2026-12-23"
+            title: Plan görevlerinin ilk değişiklikleri
+            text: Ürün planındaki görevlerin ilk değişiklikleri ana dala birleşti. İlk değişiklik, aynı adı taşıyan iki modülü reddeder.
+          - date: "2026-12-25"
+            title: Beş aşamanın kodu ana dalda
+            text: Ana dal 718 numaralı pull request ile güncellendi. 235 plan görevinin 148'i ana dala birleşti. Ortamlar henüz kurulmadı.
       - id: mitbauen
         layout: band
-        demo: true
         align: split
         image: careers-hero
         heading: "Bu temeli bizimle birlikte kurun"
-        intro: "Derinlemesine düşünen ve anlatmayı seven insanlar arıyoruz. Bir sonraki kara kutu yerine açık bir temel üzerinde çalışmayı tercih ediyorsanız, tanışmalıyız."
+        intro: "Açık kod üzerinde çalışmak istiyorsanız kariyer sayfamıza bakın. Üründeki her değişikliği herkes okuyabilir."
         items:
-          - text: "Burada her karar herkesin gözü önünde alınır. Bu, işi kolaylaştırmıyor ama çok daha dürüst kılıyor."
-            title: "Emre Kaya"
-            role: "Teknoloji direktörü"
+          - text: "Her mimari karar, gerekçesiyle birlikte numaralı bir nota yazılır."
+            title: "Yazılı kararlar"
+            role: "Proje belgelerindeki bir ilke"
         links:
-          - label: "Açık pozisyonları gör"
+          - label: "Kariyer sayfasına gidin"
             to: page:careers
           - label: "Bize yazın"
             to: page:contact
             query: { intent: general }
       - id: phasen
         layout: facts
-        heading: Bağımlılıklara göre yol haritası
-        intro: Proje sekiz aşamaya ayrılıyor. Sırayı takvim değil, bağımlılıklar belirliyor. Bir aşama ancak temeli hazır olduğunda başlar.
+        heading: Beş teslim aşaması
+        intro: Ürün planı işi beş aşamaya böler. Sayılar her aşamanın plan görevlerini gösterir. Sayılar ana dala birleşen görevleri de gösterir. Sayılar 25 Aralık 2026 Cuma günü sayıldı. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
         items:
-          - title: P0 Altyapı
-            text: İlk o gelir. Geri kalan her şey onun üzerinde durur.
-          - title: P1 Platform çekirdeği
-            text: P0'dan sonra başlar.
-          - title: P2 Ticari katman
-            text: P0'dan sonra başlar. Ayrıca P1'deki giriş adımını bekler.
-          - title: P3 AI
-            text: P1'den sonra başlar.
-          - title: "P4 İlk uygulama: {{FIRST_APP_NAME}}"
-            text: P1'den sonra başlar.
-          - title: P5 CRM ve Webshop
-            text: P2 ve P4'ten sonra başlar.
-          - title: P6 Operasyon düzlemi
-            text: P2'den sonra başlar.
-          - title: P7 {{IDENTITY_NAME}} ürünü
-            text: P1 ve P2'den sonra başlar.
+          - title: "PoC: İlk deneme"
+            text: Bu aşamada iki şirketin verisi birbirinden ayrılır. Giriş kimlik ürünüyle yapılır. Aşamada 27 görev var. 7 görev kendi değişikliğiyle ana dala birleşti. Bu aşamanın birçok temeli görev numaralarından önce yazıldı.
+          - title: "MVP: İlk kullanılabilir sürüm"
+            text: İlk şirket modüllerle, izinli alanlarla ve onaylı önerilerle çalışır. Aşamada 92 görev var. 64 görev ana dala birleşti.
+          - title: "Post-MVP: İlk sürümden sonra"
+            text: Abonelik ve ödeme eklenir. Eklentiler, bağlantılar ve üretilen ekranlar da gelir. Aşamada 62 görev var. 35 görev ana dala birleşti.
+          - title: Artan kullanım
+            text: Bir şirketin yoğun kullanımı diğer şirketleri yavaşlatmamalı. Aşamada 25 görev var. 19 görev ana dala birleşti.
+          - title: Kurumsal kullanım
+            text: Kurum, destek erişimini kendisi yönetir. Kurum verisini dışa alabilir ve üründen ayrılabilir. Aşamada 29 görev var. 23 görev ana dala birleşti.
         links:
-          - label: Yol haritasının tamamını gör
+          - label: Yol haritasının tamamını görün
             href: "{{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi"
+          - label: Platform özelliklerini görün
+            to: page:platform

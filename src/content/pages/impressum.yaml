@@ -28,10 +28,10 @@ translations:
   tr-TR:
     status: published
     title: Künye
-    summary: "Bu sitenin sağlayıcısına ilişkin yasal bilgiler: şirket adı, posta adresi ve bize en kolay ulaşabileceğiniz yollar."
+    summary: Bu sayfa sitenin sağlayıcısını yasal olarak tanıtır. Sayfada şirket adı, posta adresi ve bize ulaşabileceğiniz yollar yer alır.
     body: |
       ### Sağlayıcı
       Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
 
       ### İletişim
-      Telefon: +49 30 1234567, e-posta: info@example.com
+      Telefon numaramız +49 30 1234567. E-posta adresimiz info@example.com.

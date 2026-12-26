@@ -13,6 +13,7 @@ const published = new Set(PAGES.map((p) => `${SITE_BASE}${p.url}`));
 
 test('every internal link resolves to a published page; anchors exist; no trailing slashes', async ({ request }) => {
   const checked = new Map<string, number>();
+  const targets = new Map<string, string>();
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
     const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
@@ -30,8 +31,9 @@ test('every internal link resolves to a published page; anchors exist; no traili
       if (!checked.has(clean)) checked.set(clean, (await request.get(clean.slice(SITE_BASE.length))).status());
       expect(checked.get(clean), href).toBe(200);
       if (rest) {
-        const target = await (await request.get(clean.slice(SITE_BASE.length))).text();
-        expect(target, `${p.url} -> ${href}`).toContain(`id="${rest}"`);
+        // Each target page is read once; the platform section added many anchored links.
+        if (!targets.has(clean)) targets.set(clean, await (await request.get(clean.slice(SITE_BASE.length))).text());
+        expect(targets.get(clean), `${p.url} -> ${href}`).toContain(`id="${rest}"`);
       }
     }
   }
@@ -91,7 +93,9 @@ test('detail pages link back to their listing; relations show on both sides', as
   }
 });
 
-test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in euros', async ({ page }) => {
+test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in US dollars', async ({ page }) => {
+  // The real plan prices are US dollars (the product stores no other currency). A euro amount is
+  // invented and must sit in a demo-marked block. A bare "$" that does not say which dollar never appears.
   for (const p of PAGES) {
     await page.goto(p.url);
     const report = await page.evaluate(() => {
@@ -108,7 +112,12 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
     });
     expect(report.bad, p.url).toEqual([]);
     for (const email of report.text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) || []) expect(email, p.url).toMatch(/@example\.(com|org|net)$/);
-    expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bUSD\b|\bTRY\b/);
+    // Euro amounts appear only in invented, demo-marked blocks (investor figures); every other currency never.
+    expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bTRY\b/);
+    // Only the two published plan prices appear as amounts: 400 and 750 US dollars a month.
+    for (const m of report.text.matchAll(/(\d[\d.,]*)\s?(?:USD|US-Dollar|US dollars|ABD doları)|USD\s?(\d[\d.,]*)/g)) {
+      expect(['400', '750'], `${p.url}: ${m[0]}`).toContain((m[1] || m[2]).replace(/[.,]/g, ''));
+    }
   }
 });
 
@@ -130,7 +139,8 @@ test('collections are filled like a complete template', () => {
   expect(count('customer_story')).toBeGreaterThanOrEqual(3);
   expect(count('resource')).toBeGreaterThanOrEqual(6);
   expect(count('news_item')).toBeGreaterThanOrEqual(4);
-  expect(count('job')).toBeGreaterThanOrEqual(4);
+  // Jobs may be empty: no approved open position exists (owner's decision, 26 December 2026).
+  // The careers page then says so in words (see batch2.spec.ts).
   // Every registry page is built in the default locale.
   for (const key of PAGES.filter((p) => p.type === 'page' && p.locale === 'en-GB').map((p) => p.key)) {
     expect(model.get(key, 'de-DE'), key).toBeTruthy();
@@ -138,9 +148,10 @@ test('collections are filled like a complete template', () => {
 });
 
 test('the demo report lists the demo items; demo markers are a checklist, not a publish lock', () => {
-  const demoLeft = readContent().files.some(
-    ({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)),
-  );
+  // Every record that is still demo (or holds a demo section) is on the owner's list.
+  const demoFiles = readContent()
+    .files.filter(({ data }: any) => data.demo || Object.values(data.translations || {}).some((tr: any) => (tr.sections || []).some((s: any) => s.demo)))
+    .map(({ path }: any) => path);
   // Owner's decision (1 December 2026): the publish lock is removed; nothing blocks a deploy.
   const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
   expect(pkg.scripts['check:publish']).toBeUndefined();
@@ -149,7 +160,7 @@ test('the demo report lists the demo items; demo markers are a checklist, not a 
   execFileSync(process.execPath, ['scripts/demo-report.mjs'], { encoding: 'utf8' });
   const report = readFileSync('DEMO-ICERIK-LISTESI.md', 'utf8');
   for (const l of LOCALE_CODES) expect(report).toContain(`## Örnek bölümler: ${l}`);
-  if (demoLeft) expect(report).toContain('src/content/stories/nordlicht.yaml');
+  for (const path of demoFiles) expect(report, path).toContain(path);
 });
 
 test('brand values and addresses live only in src/site.config.mjs', () => {

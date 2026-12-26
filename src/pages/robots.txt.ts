@@ -7,8 +7,8 @@ export const GET: APIRoute = () => {
   const site = new URL(SITE_BASE, SITE_URL);
   const lines = [
     `# robots.txt for ${site.href}`,
-    '# Crawling is allowed so that search engines can read every page. For now each page also says',
-    '# "noindex, nofollow" in its HTML head (owner decision): the pages are read, not listed.',
+    '# Search engines and AI answer engines may read and list every page (owner decision, 25 December 2026).',
+    '# System pages (thank-you, forwarding and 404 pages) say "noindex, follow" in their HTML head.',
     '',
     '# Search engines and AI search or answer bots: allowed.',
     ...SEARCH_BOTS.map((bot) => `User-agent: ${bot}`),

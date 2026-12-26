@@ -40,6 +40,7 @@ const titleId = `${section.id}-title`;
 
 const COMPUTED: Record<string, string> = {
   products: 'product',
+  features: 'feature',
   services: 'service',
   solutions: 'solution',
   stories: 'customer_story',
@@ -50,7 +51,9 @@ const COMPUTED: Record<string, string> = {
 const computedType = COMPUTED[section.layout];
 let records: Route[] = computedType ? model.children(computedType, locale) : [];
 if (limit) records = records.slice(0, limit);
-const hidden = computedType && records.length === 0;
+const emptyList = Boolean(computedType) && records.length === 0;
+// An empty list disappears, unless the section says in words that it is empty (careers with no open role).
+const hidden = emptyList && !section.empty;
 // Blocks that carry their heading inside (call-to-action band) or only for screen readers (pull quote).
 const innerHeading = section.layout === 'cta' || section.layout === 'band';
 const quietHeading = afterHead || section.layout === 'pullquote';
@@ -77,7 +80,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
     <section
       class:list={['section', tint && 'section--tint', `section--${section.layout}`, afterHead && 'section--after-head']}
       id={section.id}
-      aria-labelledby={['table', 'comparison'].includes(section.layout) || (section.layout === 'jobs' && !limit) ? undefined : titleId}
+      aria-labelledby={['table', 'comparison'].includes(section.layout) || (section.layout === 'jobs' && !limit && !emptyList) ? undefined : titleId}
       data-demo={section.demo ? '' : undefined}
     >
       <div class="wrap">
@@ -429,7 +432,8 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         )}
 
         {computedType && count && <p class="count">{count}</p>}
-        {computedType &&
+        {emptyList && section.empty && <div class="prose list-empty" set:html={rich(section.empty)} />}
+        {computedType && !emptyList &&
           (limit || !['news', 'jobs', 'resources'].includes(section.layout) ? (
             <RecordCards routes={records} locale={locale} />
           ) : section.layout === 'news' ? (

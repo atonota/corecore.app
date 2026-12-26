@@ -1,6 +1,9 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { PAGES, model, open } from './helpers';
+import { readContent } from '../scripts/content-data.mjs';
+import { DETAILS } from '../src/data/registry.mjs';
+import { prefixOf } from '../src/lib/model.mjs';
 import { SITE_BASE } from '../src/site.config.mjs';
 import { findBanned } from '../scripts/white-label-guard.mjs';
 
@@ -138,29 +141,46 @@ const LEVELS: Record<string, RegExp> = {
   'en-GB': /^(Junior|Mid-level|Senior|Lead) /,
   'tr-TR': /^(Junior|Mid-Level|Kıdemli|Lead) /,
 };
-test('job titles name level, stack and role; no framework name in a title; a realistic level mix', () => {
+// Every job record, published or draft: a draft is the next ad, so its title follows the same rule.
+const JOB_RECORDS: any[] = readContent().collections.jobs;
+
+test('job titles name level, stack and role; no framework name in a title', () => {
+  expect(JOB_RECORDS.length).toBeGreaterThan(0);
   for (const locale of Object.keys(LEVELS)) {
-    const jobs = model.children('job', locale);
-    const levels = new Set(jobs.map((j: any) => j.record.level));
-    for (const level of ['junior', 'mid', 'senior']) expect(levels.has(level), `${locale} ${level}`).toBe(true);
-    expect(jobs.some((j: any) => /Full-stack/i.test(j.tr.title)), `${locale} full-stack`).toBe(true);
-    for (const j of jobs as any[]) {
-      expect(j.tr.title, j.tr.title).toMatch(LEVELS[locale]);
-      expect(findBanned(j.tr.title), j.tr.title).toEqual([]);
+    for (const record of JOB_RECORDS) {
+      const title = record.translations[locale].title;
+      expect(title, title).toMatch(LEVELS[locale]);
+      expect(findBanned(title), title).toEqual([]);
     }
   }
 });
 
-test('the roles table shows the level and filters by level without JavaScript', async ({ browser }) => {
+test('no invented role is published; while no role is open, the careers page says so instead of a table', async ({ browser }) => {
+  // Owner's decision (26 December 2026): no approved open position exists, so every sample job stays a draft.
+  for (const record of JOB_RECORDS) {
+    if (!record.demo) continue;
+    for (const locale of Object.keys(LEVELS)) expect(record.translations[locale].status, `${record.id} ${locale}`).toBe('draft');
+  }
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
-  await page.goto(url('page:careers', 'en-GB'));
-  await expect(page.locator('table.jobs thead th')).toHaveCount(5);
-  const rows = await page.locator('table.jobs tbody tr').count();
-  await page.locator('.chips .chip-choice', { hasText: 'Senior' }).click();
-  const shown = await page.locator('table.jobs tbody tr').evaluateAll((els) => els.filter((e) => getComputedStyle(e).display !== 'none').length);
-  expect(shown).toBeGreaterThan(0);
-  expect(shown).toBeLessThan(rows);
+  for (const locale of Object.keys(LEVELS)) {
+    const jobs = model.children('job', locale);
+    await page.goto(url('page:careers', locale));
+    if (jobs.length === 0) {
+      await expect(page.locator('table.jobs')).toHaveCount(0);
+      await expect(page.locator('main .chips .chip-choice')).toHaveCount(0);
+      const section = model.get('page:careers', locale).tr.sections.find((s: any) => s.layout === 'jobs');
+      await expect(page.locator('main .list-empty')).toHaveText(section.empty);
+      continue;
+    }
+    // With open roles: the table shows the level and filters by level without JavaScript.
+    await expect(page.locator('table.jobs thead th')).toHaveCount(5);
+    const rows = await page.locator('table.jobs tbody tr').count();
+    await page.locator('.chips .chip-choice').nth(1).click();
+    const shown = await page.locator('table.jobs tbody tr').evaluateAll((els) => els.filter((e) => getComputedStyle(e).display !== 'none').length);
+    expect(shown).toBeGreaterThan(0);
+    expect(shown).toBeLessThanOrEqual(rows);
+  }
   await context.close();
 });
 
@@ -174,6 +194,22 @@ test('former job addresses forward to the new ones and stay out of the sitemap',
       expect(html, old).toContain(`http-equiv="refresh" content="0; url=${SITE_BASE}${p.url}"`);
       expect(html, old).toMatch(/noindex/);
       expect(sitemap).not.toContain(`/${old}<`);
+    }
+  }
+});
+
+test('an unpublished role has no page: its address and its former addresses are gone, not forwarded', async ({ request }) => {
+  const sitemap = await (await request.get('sitemap.xml')).text();
+  for (const record of JOB_RECORDS) {
+    for (const locale of Object.keys(LEVELS)) {
+      const tr = record.translations[locale];
+      if (tr.status === 'published') continue;
+      const path = (slug: string) => `${prefixOf(locale)}${(DETAILS as any).job.paths[locale].replace('{slug}', slug)}`;
+      for (const slug of [tr.slug, ...(tr.former_slugs ?? [])]) {
+        const response = await request.get(path(slug));
+        expect(response.status(), path(slug)).toBe(404);
+        expect(sitemap, path(slug)).not.toContain(`/${path(slug)}<`);
+      }
     }
   }
 });

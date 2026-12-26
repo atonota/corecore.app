@@ -1,70 +1,125 @@
 id: data_processing
 type: page
 owner: legal
-demo: true
 legal: true
-written: "2026-11-30"
+written: "2026-12-26"
 translations:
   de-DE:
     status: published
     title: Auftragsverarbeitungsvertrag
-    summary: Die wichtigsten Regeln des Vertrags zur Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, von den Weisungen über die Schutzmaßnahmen bis zur Löschung nach Vertragsende.
+    summary: Die wichtigsten Regeln der Auftragsverarbeitung für Kunden von {{PRODUCT_NAME}}, mit den Schutzmaßnahmen im Code und den Speicherfristen.
     body: |
       ### Gegenstand
-      Die Musterfirma GmbH verarbeitet personenbezogene Daten im Auftrag ihrer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen.
+      Wir verarbeiten personenbezogene Daten im Auftrag unserer Kunden. Das geschieht ausschließlich, um {{PRODUCT_NAME}} bereitzustellen. Die Angaben zu unserem Unternehmen stehen im [Impressum](page:impressum).
+
+      Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Heute verarbeiten wir deshalb noch keine Kundendaten. Die Regeln auf dieser Seite gelten ab dem ersten Kunden.
 
       ### Weisungen
       Wir verarbeiten Daten nur nach Ihren dokumentierten Weisungen. Auch Ihre Einstellungen im Panel gelten als Weisung.
 
       ### Technische und organisatorische Maßnahmen
-      - Eine eigene Datenbank für jeden Kunden
-      - Verschlüsselte Sicherungen in einem getrennten Speicher
-      - Protokollierung von Zugriffen und Änderungen
+      Diese Maßnahmen sind im Code umgesetzt und getestet:
+
+      - Jede Firma erhält eine eigene Datenbank. Anfragen an die Site einer anderen Firma lehnt der Server ab.
+      - Zugriffsregeln begrenzen, welche Datensätze und welche Felder eine Rolle sieht.
+      - Ein Prüfprotokoll nimmt nur neue Einträge auf. Einträge lassen sich nicht ändern oder löschen.
+      - Vor einer heiklen Aktion muss sich die Person erneut anmelden.
+      - Der Server prüft hochgeladene Dateien nach ihrem Inhalt. Er lehnt aktive Dateitypen ab und entfernt Bilddaten wie den Aufnahmeort.
+      - Im Enterprise-Plan kann eine Firma den Zugriff auf freigegebene Netzwerke begrenzen.
+      - Eine Regel je Feld legt fest, was die KI sehen darf. Personenbezogene Daten werden maskiert, bevor sie den Server verlassen. Passwörter und geheime Felder erreichen das Modell nie.
+      - Vor jeder Installation entsteht eine Sicherung mit Prüfsummen. Die Verschlüsselung der Sicherungen ist im Code vorbereitet, aber noch nicht eingeschaltet.
+
+      ### Speicherfristen
+      - **Anmeldeprotokolle:** 25 Monate.
+      - **Sitzung in der Anwendung:** endet nach 1 Stunde ohne Aktivität und spätestens nach 24 Stunden.
+      - **Protokoll der KI-Aktionen:** mindestens 365 Tage.
+      - **Vorschläge der KI:** 30 Tage nach der Entscheidung oder nach dem Ablauf.
+      - **Verlauf eines KI-Gesprächs:** 90 Tage.
+      - **Sicherungen archivierter Sites:** mindestens 6 Monate.
+      - **Gelöschte Konten:** Das System anonymisiert die Angaben zur Person. Geschäftsdatensätze der Firma bleiben erhalten.
 
       ### Unterauftragsverarbeiter
-      Die aktuelle Liste finden Sie auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über Änderungen informieren wir Sie 30 Tage im Voraus.
+      Heute verarbeitet kein Unterauftragsverarbeiter Kundendaten. Die Liste steht auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über jede geplante Änderung informieren wir Sie vorab. Sie können der Änderung widersprechen.
 
       ### Ende des Vertrags
-      Nach Vertragsende archivieren wir Ihre Umgebung. Nach 30 Tagen löschen wir die Sicherungen und bestätigen Ihnen die Löschung schriftlich.
+      Nach Vertragsende archivieren wir Ihre Umgebung. Die Sicherungen einer archivierten Site bewahren wir mindestens 6 Monate auf.
   en-GB:
     status: published
     title: Data processing agreement
-    summary: The main rules of the data processing agreement for {{PRODUCT_NAME}} customers, from instructions and safeguards to deletion when the agreement ends.
+    summary: The main rules of data processing for {{PRODUCT_NAME}} customers, with the safeguards built into the code and the retention periods.
     body: |
       ### Subject
-      Musterfirma GmbH processes personal data on behalf of its customers. It does so solely to provide {{PRODUCT_NAME}}.
+      We process personal data on behalf of our customers. We do so solely to provide {{PRODUCT_NAME}}. Our company details are in the [legal notice](page:impressum).
+
+      The {{PRODUCT_NAME}} environments are not installed yet. So we do not process any customer data today. The rules on this page apply from the first customer.
 
       ### Instructions
       We process data only on your documented instructions. Your settings in the panel also count as instructions.
 
       ### Technical and organisational measures
-      - A separate database for each customer
-      - Encrypted backups in separate storage
-      - Logging of access and changes
+      These measures are built into the code and tested:
+
+      - Each company gets a database of its own. The server refuses requests to another company's site.
+      - Access rules limit which records and which fields a role can see.
+      - An audit history only takes new entries. Entries cannot be changed or deleted.
+      - Before a sensitive action, the person must sign in again.
+      - The server checks uploaded files by their content. It refuses active file types and removes image data such as the place a photo was taken.
+      - On the Enterprise plan, a company can limit access to approved networks.
+      - A rule per field sets what the AI may see. Personal data is masked before it leaves the server. Passwords and secret fields never reach the model.
+      - Before every installation a backup with checksums is made. Backup encryption is prepared in the code but not switched on yet.
+
+      ### Retention periods
+      - **Sign-in logs:** 25 months.
+      - **Session in the application:** ends after 1 hour without activity and after 24 hours at the latest.
+      - **Log of AI actions:** at least 365 days.
+      - **AI proposals:** 30 days after the decision or after they expire.
+      - **History of an AI conversation:** 90 days.
+      - **Backups of archived sites:** at least 6 months.
+      - **Deleted accounts:** the system anonymises the personal details. The company's business records are kept.
 
       ### Sub-processors
-      The current list is on the [sub-processors](page:subprocessors) page. We notify you of changes 30 days in advance.
+      No sub-processor processes customer data today. The list is on the [sub-processors](page:subprocessors) page. We shall tell you in advance about every planned change. You can object to the change.
 
       ### End of the agreement
-      When the agreement ends, we archive your site. After 30 days we delete the backups and confirm the deletion to you in writing.
+      When the agreement ends, we archive your site. We keep the backups of an archived site for at least 6 months.
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
-    summary: "{{PRODUCT_NAME}} müşterileri için veri işleme sözleşmesinin temel kuralları: talimatlar, güvenlik önlemleri ve sözleşme sona erdiğinde verilerin silinmesi."
+    summary: "Bu sayfa {{PRODUCT_NAME}} müşterileri için veri işleme kurallarını özetler. Sayfa koddaki güvenlik önlemlerini ve saklama sürelerini anlatır."
     body: |
       ### Konu
-      Musterfirma GmbH, müşterileri adına kişisel veri işler. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak amacıyla yapar.
+      Biz müşterilerimiz adına kişisel veri işleriz. Bunu yalnız {{PRODUCT_NAME}} hizmetini sunmak için yaparız. Şirketimizin bilgileri [künyede](page:impressum) yazar.
+
+      {{PRODUCT_NAME}} ortamları henüz kurulmadı. Bu yüzden bugün hiçbir müşteri verisi işlemeyiz. Bu sayfadaki kurallar ilk müşteriyle başlar.
 
       ### Talimatlar
-      Verileri yalnız sizin belgelenmiş talimatlarınıza göre işleriz. Paneldeki ayarlarınız da talimat sayılır.
+      Biz verileri yalnız sizin yazılı talimatlarınıza göre işleriz. Paneldeki ayarlarınız da talimat sayılır.
 
       ### Teknik ve idari önlemler
-      - Her müşteri için ayrı bir veri tabanı
-      - Ayrı bir depolama alanında şifrelenmiş yedekler
-      - Erişimlerin ve değişikliklerin kayda alınması
+      Bu önlemler kodda vardır ve test edilmiştir:
+
+      - Her şirketin kendi veritabanı vardır. Sunucu, başka bir şirketin sitesine giden isteği reddeder.
+      - Erişim kuralları bir rolün hangi kayıtları göreceğini belirler. Kurallar hangi alanları göreceğini de belirler.
+      - Bir denetim kaydı tutulur. Bu kayda yalnız yeni satır eklenir. Satırlar değiştirilemez ve silinemez.
+      - Kişi önemli bir işlemden önce yeniden giriş yapar.
+      - Sunucu yüklenen dosyayı içeriğine göre denetler. Sunucu çalışabilen dosya türlerini reddeder. Sunucu fotoğrafın çekildiği yer gibi bilgileri dosyadan siler.
+      - Kurumsal planda şirket erişimi izin verdiği ağlarla sınırlayabilir.
+      - Her alan için bir kural vardır. Kural, yapay zekânın o alanda neyi göreceğini belirler. Kişisel veriler sunucudan çıkmadan önce gizlenir. Parolalar ve gizli alanlar yapay zekâ modeline hiç ulaşmaz.
+      - Her kurulumdan önce bir yedek alınır. Sistem yedeğin bozulmadığını bir sağlama değeriyle denetler. Yedekleri şifreleyen kod hazırdır. Bu şifreleme henüz açılmadı.
+
+      ### Saklama süreleri
+      Sistem verileri şu sürelerle saklar:
+
+      - Sistem giriş kayıtlarını 25 ay saklar.
+      - Kişi uygulamada 1 saat işlem yapmazsa oturum kapanır. Oturum en geç 24 saat sonra kapanır.
+      - Sistem yapay zekânın işlem kaydını en az 365 gün saklar.
+      - Sistem yapay zekânın önerisini 30 gün saklar. Bu süre karardan ya da önerinin süresi bitince başlar.
+      - Sistem bir yapay zekâ konuşmasının geçmişini 90 gün saklar.
+      - Sistem arşivlenen sitelerin yedeklerini en az 6 ay saklar.
+      - Bir hesap silinirse sistem kişiyi tanıtan bilgileri anonim yapar. Anonim bilgi kimseyi tanıtmaz. Şirketin iş kayıtları kalır. İş kaydı, şirketin işine ait kayıttır.
 
       ### Alt veri işleyenler
-      Güncel liste [Alt veri işleyenler](page:subprocessors) sayfasındadır. Değişiklikleri size 30 gün önceden bildiririz.
+      Bugün hiçbir alt veri işleyen müşteri verisi işlemez. Liste [Alt veri işleyenler](page:subprocessors) sayfasındadır. Biz her planlı değişikliği size önceden bildiririz. Siz bu değişikliğe itiraz edebilirsiniz.
 
       ### Sözleşmenin sona ermesi
-      Sözleşme sona erdiğinde sitenizi arşivleriz. 30 gün sonra yedekleri siler ve silme işlemini size yazılı olarak doğrularız.
+      Sözleşme sona erince biz sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız.

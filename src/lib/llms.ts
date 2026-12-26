@@ -9,7 +9,7 @@ import { LOCALES } from '../data/registry.mjs';
 export async function publishedRoutes() {
   const model = await getModel();
   const order = LOCALES.map((l: { code: string }) => l.code);
-  return model.routes.filter((r: Route) => !r.system).sort((a: Route, b: Route) => order.indexOf(a.locale) - order.indexOf(b.locale));
+  return model.routes.filter((r: Route) => !r.noindex).sort((a: Route, b: Route) => order.indexOf(a.locale) - order.indexOf(b.locale));
 }
 
 export const pageLabel = (r: Route) => (r.type === 'page' ? t(r.locale, `page.${r.id}`) : plain(r.tr.title));

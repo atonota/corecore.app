@@ -13,7 +13,7 @@ async function scan(page: Page, label: string) {
 }
 
 // Every published page, light and dark, at the smallest and the desktop width.
-for (const p of PAGES.concat([{ key: '404', id: '404', type: 'page', locale: 'de-DE', url: 'de/gibt-es-nicht', system: false }])) {
+for (const p of PAGES.concat([{ key: '404', id: '404', type: 'page', locale: 'de-DE', url: 'de/gibt-es-nicht', system: false, noindex: true }])) {
   for (const scheme of ['light', 'dark'] as const) {
     test(`axe /${p.url} ${scheme} at 320 and 1366`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme });

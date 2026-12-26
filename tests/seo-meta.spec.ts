@@ -8,7 +8,7 @@ import { BRAND_COLORS } from '../src/data/brand-colors.mjs';
 
 // Search and social metadata (YAYIN.md phase B): basic meta, Open Graph and X, schema.org JSON-LD,
 // Dublin Core, link attributes, web app manifest, llms.txt and the sitemap's lastmod.
-const indexable = PAGES.filter((p) => !p.system);
+const indexable = PAGES.filter((p) => !p.noindex);
 const fileOf = (url: string) => `dist/${url}.html`;
 const html = (url: string) => readFileSync(fileOf(url), 'utf8');
 const meta = (source: string, key: 'name' | 'property', value: string) => tags(source, 'meta').filter((m) => m[key] === value).map((m) => m.content);
@@ -100,14 +100,14 @@ test('Open Graph and X cards on every page; every social image exists at 1200x63
   for (const p of PAGES) {
     const page = html(p.url);
     const record = model.get(p.key, p.locale).record;
-    expect(one(page, 'property', 'og:type'), p.url).toBe(['resource', 'news_item', 'customer_story'].includes(p.type) ? 'article' : 'website');
+    expect(one(page, 'property', 'og:type'), p.url).toBe(['resource', 'news_item', 'customer_story', 'feature'].includes(p.type) ? 'article' : 'website');
     expect(one(page, 'property', 'og:title'), p.url).toBe(decode(page.match(/<title>([^<]+)<\/title>/)![1]));
     expect(one(page, 'property', 'og:description'), p.url).toBe(one(page, 'name', 'description'));
     expect(one(page, 'property', 'og:site_name'), p.url).toBe(PRODUCT_NAME);
     expect(one(page, 'property', 'og:locale'), p.url).toBe(p.locale.replace('-', '_'));
     const others = model.alternates(p.key).filter((a: any) => a.route && a.locale !== p.locale).map((a: any) => a.locale.replace('-', '_'));
     expect(meta(page, 'property', 'og:locale:alternate'), p.url).toEqual(others);
-    if (!p.system) expect(one(page, 'property', 'og:url'), p.url).toBe(absoluteUrl(p.url));
+    if (!p.noindex) expect(one(page, 'property', 'og:url'), p.url).toBe(absoluteUrl(p.url));
     const image = one(page, 'property', 'og:image');
     expect(one(page, 'property', 'og:image:width')).toBe('1200');
     expect(one(page, 'property', 'og:image:height')).toBe('630');
@@ -135,7 +135,8 @@ test('Dublin Core on every page', () => {
       expect(one(page, 'name', `DC.${field}`).trim().length, `${p.url} DC.${field}`).toBeGreaterThan(0);
     }
     expect(one(page, 'name', 'DC.language')).toBe(p.locale);
-    expect(one(page, 'name', 'DC.creator')).toBe(COMPANY.legal_company_name || PRODUCT_NAME);
+    // Placeholder company data (COMPANY.demo) never reaches machine-readable data; the product name stands in.
+    expect(one(page, 'name', 'DC.creator')).toBe(COMPANY.demo ? PRODUCT_NAME : COMPANY.legal_company_name || PRODUCT_NAME);
     expect(one(page, 'name', 'DC.date')).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(one(page, 'name', 'DC.identifier')).toBe(absoluteUrl(p.url));
     const record = model.get(p.key, p.locale).record;
@@ -154,13 +155,14 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
     Service: ['name', 'description', 'url', 'provider'],
     Article: ['headline', 'description', 'url', 'image', 'author', 'publisher'],
     NewsArticle: ['headline', 'description', 'url', 'image', 'author', 'publisher', 'datePublished'],
+    TechArticle: ['headline', 'description', 'url', 'image', 'author', 'publisher', 'datePublished', 'dateModified'],
     JobPosting: ['title', 'description', 'datePosted', 'hiringOrganization', 'jobLocation'],
   };
   const pageTypes = ['WebPage', 'FAQPage', 'ContactPage', 'AboutPage'];
   for (const p of PAGES) {
     const page = html(p.url);
     const blocks = jsonLd(page);
-    if (p.system) {
+    if (p.noindex) {
       expect(blocks, p.url).toEqual([]);
       continue;
     }
@@ -189,7 +191,7 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
     const trail = model.trail(model.get(p.key, p.locale));
     expect(crumbs.map((c: any) => c.item), p.url).toEqual(trail.map((r: any) => absoluteUrl(r.url)));
     expect(crumbs.map((c: any) => c.position)).toEqual(trail.map((_: unknown, i: number) => i + 1));
-    const specific: Record<string, string> = { product: 'SoftwareApplication', service: 'Service', resource: 'Article', customer_story: 'Article', news_item: 'NewsArticle', job: 'JobPosting' };
+    const specific: Record<string, string> = { product: 'SoftwareApplication', service: 'Service', resource: 'Article', customer_story: 'Article', news_item: 'NewsArticle', feature: 'TechArticle', job: 'JobPosting' };
     // Demo roles carry no JobPosting markup (owner's rule, IS-ILANI-ADLARI.md); real roles carry exactly one.
     const demoJob = p.type === 'job' && model.get(p.key, p.locale).record.demo;
     if (specific[p.type]) expect(byType(specific[p.type]), p.url).toHaveLength(demoJob ? 0 : 1);
@@ -215,7 +217,7 @@ test('llms.txt lists every published page; llms-full.txt carries the text of eac
     expect(llms, p.url).toContain(`](${absoluteUrl(p.url)}):`);
     expect(full, p.url).toContain(`URL: ${absoluteUrl(p.url)}\n`);
   }
-  for (const p of PAGES.filter((x) => x.system)) expect(llms, p.url).not.toContain(absoluteUrl(p.url));
+  for (const p of PAGES.filter((x) => x.noindex)) expect(llms, p.url).not.toContain(absoluteUrl(p.url));
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
   const entries = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>((?:<xhtml:link [^>]+\/>)+)(?:<image:image><image:loc>([^<]+)<\/image:loc><\/image:image>)?<\/url>/g)];
   expect(entries).toHaveLength(indexable.length);
@@ -235,9 +237,10 @@ test('IndexNow: key file at the root; the deploy job announces addresses only wh
   expect(workflow).toMatch(/indexnow:\n\s+name: Notify IndexNow\n\s+needs: deploy/);
   expect(workflow).toContain('node scripts/indexnow.mjs');
   expect(workflow).toContain('fetch-depth: 0');
-  expect(SEARCH_INDEXING).toBe(false);
+  // Open since 25 December 2026; with the switch off the script sends nothing (checked without network).
+  expect(SEARCH_INDEXING).toBe(true);
   const { spawnSync } = await import('node:child_process');
-  const run = spawnSync(process.execPath, ['scripts/indexnow.mjs'], { encoding: 'utf8', env: { ...process.env, SEARCH_INDEXING: '' } });
+  const run = spawnSync(process.execPath, ['scripts/indexnow.mjs'], { encoding: 'utf8', env: { ...process.env, SEARCH_INDEXING: 'false' } });
   expect(run.status).toBe(0);
   expect(run.stdout).toContain('IndexNow skipped');
 });
@@ -252,12 +255,12 @@ test('answer-first content: every product page opens with a short "what is it" s
 });
 
 test('articles show publication date, change date and author, the same as in the structured data', () => {
-  for (const p of PAGES.filter((x) => ['resource', 'news_item', 'customer_story'].includes(x.type))) {
+  for (const p of PAGES.filter((x) => ['resource', 'news_item', 'customer_story', 'feature'].includes(x.type))) {
     const page = html(p.url);
     const byline = page.match(/<p class="notice-row byline">([\s\S]*?)<\/p>/);
     expect(byline, p.url).not.toBeNull();
     const times = [...byline![1].matchAll(/<time datetime="(\d{4}-\d{2}-\d{2})">/g)].map((m) => m[1]);
-    const article = jsonLd(page)[0]['@graph'].find((n: any) => ['Article', 'NewsArticle'].includes(n['@type']));
+    const article = jsonLd(page)[0]['@graph'].find((n: any) => ['Article', 'NewsArticle', 'TechArticle'].includes(n['@type']));
     expect(times[0], p.url).toBe(article.datePublished);
     expect(times.at(-1), p.url).toBe(article.dateModified);
     const record = model.get(p.key, p.locale).record;

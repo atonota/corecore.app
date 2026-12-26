@@ -6,9 +6,9 @@ translations:
   de-DE:
     status: published
     title: Sprechen wir miteinander
-    summary: "Vertrieb, Demo, Partnerschaft oder eine ganz andere Frage zu {{PRODUCT_NAME}}: Hier landet Ihr Anliegen bei den richtigen Menschen."
+    summary: "Vertrieb, Demo, Partnerschaft oder eine ganz andere Frage zu {{PRODUCT_NAME}}: Hier wählen Sie Ihr Anliegen und sehen, wie wir damit umgehen."
     body: |
-      Wählen Sie zuerst Ihr Anliegen. Das Formular zeigt daraufhin genau die Felder, die dazu passen. In der Regel antworten wir innerhalb eines Werktags.
+      Wählen Sie zuerst Ihr Anliegen. Das Formular zeigt daraufhin genau die Felder, die dazu passen. Das Formular ist noch nicht angeschlossen und sendet heute nichts. Feste Antwortzeiten gibt es noch nicht.
     sections:
       - id: formular
         layout: form
@@ -31,24 +31,23 @@ translations:
             text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
       - id: anliegen
         layout: cards
-        demo: true
         heading: Was mit Ihrer Anfrage geschieht
         items:
           - id: intent-sales
             title: Vertrieb
-            text: Eine Ansprechperson aus dem Vertrieb meldet sich bei Ihnen. Gemeinsam klären Sie Tarif, Umfang und Preis, in verständlichen Worten.
+            text: Wir klären mit Ihnen, welche Bereiche im Code fertig sind und welche Tarifgrenzen gelten. Die Preise stehen bei den Tarifen der Plattform.
           - id: intent-demo
             title: Demo
-            text: Wir zeigen Ihnen das Panel in 30 Minuten per Video, an einem Beispiel aus Ihrem Arbeitsalltag. Den Termin wählen Sie.
+            text: Die Umgebungen sind noch nicht installiert. Deshalb zeigen wir Ihnen, was gebaut ist, anhand von Code, Tests und Dokumentation.
           - id: intent-partnership
             title: Partnerschaft
-            text: Unser Partnerteam stellt Ihnen die Partnerstufen vor und skizziert die nächsten Schritte.
+            text: Wir erklären Ihnen, was ein Wiederverkäufer im Code tun kann. Er sieht zum Beispiel den Status seiner Kunden, aber nie deren Geschäftsdaten.
           - id: intent-supplier
             title: Lieferanten
-            text: Der Einkauf prüft Ihr Angebot und erklärt Ihnen, wie die Aufnahme als Lieferant abläuft.
+            text: Wir lesen Ihr Angebot und antworten Ihnen, ob es zu unserem Bedarf passt.
           - id: intent-media
             title: Presse und Medien
-            text: Die Pressestelle beantwortet Ihre Fragen und stellt Bildmaterial bereit.
+            text: Wir beantworten Ihre Fragen mit Angaben, die der Code belegt. Technische Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
           - id: intent-general
             title: Allgemeine Fragen
             text: Wir leiten Ihre Frage an die Stelle weiter, die sie am besten beantworten kann. Für Support-Anliegen nutzen Sie bitte die Support-Seite.
@@ -58,9 +57,9 @@ translations:
   en-GB:
     status: published
     title: Let's talk
-    summary: "Sales, a demo, a partnership or a different question about {{PRODUCT_NAME}} altogether: this is where your message finds the right people."
+    summary: "Sales, a demo, a partnership or a different question about {{PRODUCT_NAME}} altogether: choose your topic here and see how we handle it."
     body: |
-      Start by choosing your topic. The form then shows exactly the fields that belong to it. We usually reply within one working day.
+      Start by choosing your topic. The form then shows exactly the fields that belong to it. The form is not connected yet and sends nothing today. There are no fixed response times yet.
     sections:
       - id: formular
         layout: form
@@ -83,24 +82,23 @@ translations:
             text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
       - id: anliegen
         layout: cards
-        demo: true
         heading: What happens to your enquiry
         items:
           - id: intent-sales
             title: Sales
-            text: Someone from our sales team will get in touch. Together you agree the plan, scope and price, in plain language.
+            text: We go through which areas are finished in the code and which plan limits apply. The prices are listed with the platform plans.
           - id: intent-demo
             title: Demo
-            text: We show you the panel in a 30-minute video call, using an example from your own working day. You pick the time.
+            text: The environments are not installed yet. So we show you what is built through the code, the tests and the documentation.
           - id: intent-partnership
             title: Partnership
-            text: Our partner team introduces the partner levels and sketches out the next steps.
+            text: We explain what a reseller can do in the code. For example, a reseller sees the status of its customers but never their business data.
           - id: intent-supplier
             title: Suppliers
-            text: Procurement reviews your offer and explains how onboarding works.
+            text: We read your offer and tell you whether it fits what we need.
           - id: intent-media
             title: Press and media
-            text: The press office answers your questions and provides images.
+            text: We answer your questions with facts that the code supports. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
           - id: intent-general
             title: General questions
             text: We pass your question to whoever can answer it best. For support matters, please use the support page.
@@ -110,9 +108,9 @@ translations:
   tr-TR:
     status: published
     title: Gelin, konuşalım
-    summary: Konu satış, tanıtım, iş ortaklığı ya da {{PRODUCT_NAME}} hakkında bambaşka bir soru olabilir. Talebiniz her durumda burada doğru insanlara ulaşır.
+    summary: Konu satış, tanıtım, iş ortaklığı ya da {{PRODUCT_NAME}} hakkında başka bir soru olabilir. Burada konunuzu seçin ve sonraki adımı görün.
     body: |
-      Önce konunuzu seçin. Form, yalnız o konuya ait alanları önünüze getirir. Genellikle bir iş günü içinde yanıt veririz.
+      Önce konunuzu seçin. Form, yalnız o konuya ait alanları önünüze getirir. Form henüz bağlı değil ve bugün hiçbir şey göndermez. Belli bir yanıt süresi henüz yok.
     sections:
       - id: formular
         layout: form
@@ -135,27 +133,26 @@ translations:
             text: Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt
       - id: anliegen
         layout: cards
-        demo: true
         heading: Talebiniz bize ulaşınca ne olur?
         items:
           - id: intent-sales
             title: Satış
-            text: Satış ekibimizden bir kişi sizinle iletişime geçer. Planı, kapsamı ve fiyatı birlikte, anlaşılır bir dille netleştirirsiniz.
+            text: Hangi bölümlerin kodda hazır olduğunu sizinle birlikte konuşuruz. Plan sınırlarını da anlatırız. Fiyatlar platform planlarında yazar.
           - id: intent-demo
             title: Tanıtım
-            text: Paneli 30 dakikalık bir görüntülü görüşmede, kendi iş gününüzden alınmış bir örnek üzerinde gösteririz. Saati siz seçersiniz.
+            text: Ortamlar henüz kurulmadı. Bu yüzden hazır olan işi size kod, testler ve belgelerle gösteririz.
           - id: intent-partnership
             title: İş ortaklığı
-            text: İş ortaklığı ekibimiz size ortaklık düzeylerini tanıtır ve sonraki adımların taslağını birlikte çizer.
+            text: Bayinin kodda neler yapabildiğini anlatırız. Bayi, ürünü kendi müşterilerine satan şirkettir. Bayi müşterilerinin durumunu görür. Müşterilerin iş verisini ise hiçbir zaman görmez.
           - id: intent-supplier
             title: Tedarikçiler
-            text: Satın alma ekibi teklifinizi inceler ve kabul sürecinin nasıl işlediğini size anlatır.
+            text: Teklifinizi okuruz. Teklifin ihtiyacımıza uyup uymadığını size yazarız.
           - id: intent-media
             title: Basın ve medya
-            text: Basın ofisimiz sorularınızı yanıtlar ve ihtiyaç duyduğunuz görselleri sağlar.
+            text: Sorularınızı kodun kanıtladığı bilgilerle yanıtlarız. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
           - id: intent-general
             title: Genel sorular
-            text: Sorunuzu, en iyi yanıtı verebilecek kişiye iletiriz. Destek konuları için lütfen destek sayfasını kullanın.
+            text: Sorunuzu en iyi yanıtı verebilecek kişiye iletiriz. Destek konuları için lütfen destek sayfasını kullanın.
             link:
-              label: Destek sayfasına git
+              label: Destek sayfasına gidin
               to: page:support

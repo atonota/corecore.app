@@ -67,6 +67,7 @@ const related = isDetail ? model.related(route) : null;
 const relatedGroups = related
   ? [
       { key: 'products', label: 'detail.related_products', routes: related.products },
+      { key: 'features', label: 'detail.related_features', routes: related.features },
       { key: 'services', label: 'detail.related_services', routes: related.services },
       { key: 'solutions', label: 'detail.related_solutions', routes: related.solutions },
       { key: 'stories', label: 'detail.related_stories', routes: related.stories },
@@ -84,6 +85,7 @@ const productsPage = model.get('page:products', locale);
 // Listing pages show how many entries are published, with the locale's plural rules.
 const LISTING_TYPES: Record<string, string> = {
   products: 'product',
+  platform: 'feature',
   services: 'service',
   solutions: 'solution',
   customers: 'customer_story',
@@ -96,6 +98,7 @@ const listingCount = listingType ? tp(locale, `count.${listingType}`, model.chil
 // The first section that lists this type follows the page head directly and carries the count.
 const LAYOUT_OF: Record<string, string> = {
   product: 'products',
+  feature: 'features',
   service: 'services',
   solution: 'solutions',
   customer_story: 'stories',
@@ -118,6 +121,7 @@ const toc = reading
 // Detail pages end with a photo band; its photo is never the page's own photo.
 const BAND_PHOTO: Record<string, string> = {
   product: 'office-london',
+  feature: 'trust-hero',
   service: 'office-istanbul',
   solution: 'partners-hero',
   customer_story: 'contact-hero',
@@ -125,7 +129,7 @@ const BAND_PHOTO: Record<string, string> = {
   news_item: 'company-hero',
   job: 'careers-hero',
 };
-const BAND_ALIGN: Record<string, 'start' | 'end' | 'center'> = { product: 'start', service: 'end', solution: 'center', customer_story: 'end', resource: 'start', news_item: 'center', job: 'end' };
+const BAND_ALIGN: Record<string, 'start' | 'end' | 'center'> = { product: 'start', feature: 'center', service: 'end', solution: 'center', customer_story: 'end', resource: 'start', news_item: 'center', job: 'end' };
 
 // Articles (resources, news, customer stories) show when they were published and changed, and who wrote them.
 const byline = isArticle(route) ? routeDates(route) : null;
@@ -135,7 +139,7 @@ let tintIndex = 0;
 const nextTint = () => tintIndex++ % 2 === 1;
 ---
 
-<Base locale={locale} title={title} description={metaDescription(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.system} demo={!!record.demo}>
+<Base locale={locale} title={title} description={metaDescription(tr.summary)} route={route} alternates={model.alternates(key)} noindex={route.noindex} demo={!!record.demo}>
   {
     isHome ? (
       <section class="hero" aria-labelledby="hero-title" data-demo={record.demo ? '' : undefined}>
@@ -144,7 +148,6 @@ const nextTint = () => tintIndex++ % 2 === 1;
             <h1 id="hero-title">{fill(tr.title)}</h1>
             <p class="lead">{fill(tr.summary)}</p>
             <p class="notice-row">
-              <Status kind="progress" locale={locale} />
               <span>{t(locale, 'home.status_notice', { product: PRODUCT_NAME })}</span>
             </p>
             <ul class="actions" role="list">
@@ -157,7 +160,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
               )}
               {contact && (
                 <li>
-                  <a class="btn btn-secondary" href={href(contact, { intent: 'demo' })}>
+                  <a class="btn btn-secondary" href={href(contact, { intent: 'general' })}>
                     {t(locale, 'home.cta_demo')}
                   </a>
                 </li>

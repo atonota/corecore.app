@@ -9,47 +9,71 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Verkaufen Sie im Internet – mit Katalog, Warenkorb und Bestellungen im selben Panel wie alle anderen Anwendungen. Geplant für Phase P5.
+    summary: Der Webshop mit Katalog, Warenkorb und Bestellungen ist geplant. Es gibt noch keinen Code dafür. Er soll auf der fertigen Plattform aufbauen.
     body: |
-      Der Webshop ist eine Anwendung für den Verkauf im Internet, das Schaufenster Ihres Unternehmens zur Straße hin. Wie das CRM ist er für Phase P5 geplant und wird als eigene Anwendung aktiviert.
+      Ein Webshop ist eine Anwendung für den Verkauf im Internet. Der Webshop von {{PRODUCT_NAME}} ist geplant. Es gibt noch keinen Code dafür, und der Produktplan enthält noch keine Aufgaben für den Webshop.
+
+      Fertig sind die Bausteine der Plattform, auf denen der Webshop aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen, eigene Domains und KI mit Freigabe.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "Was ist der Webshop von {{PRODUCT_NAME}}?"
-        intro: "Der Webshop ist eine geplante Anwendung von {{PRODUCT_NAME}} für den Verkauf im Internet, mit Katalog, Warenkorb und Bestellungen. Er soll im selben Panel laufen wie alle anderen Anwendungen. Die Arbeit daran gehört zu Phase P5."
+        intro: "Der Webshop ist eine geplante Anwendung von {{PRODUCT_NAME}} für den Verkauf im Internet, mit Katalog, Warenkorb und Bestellungen. Er soll als eigene Anwendung eingeschaltet werden und im selben Panel laufen. Die Einzelheiten des Umfangs sind noch nicht festgelegt. Einen Termin nennen wir nicht."
+        links:
+          - label: Die fertige Plattform ansehen
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Geplante Funktionen
+        heading: Was geplant ist und was schon steht
         items:
-          - title: Produktkatalog
+          - title: Katalog, Warenkorb und Bestellungen
             icon: shop
             status: planned
-            text: Pflegen Sie Artikel, Bilder und Preise an einer einzigen Stelle. Eine Änderung erscheint sofort überall, wo der Artikel gezeigt wird.
-          - title: Bestellungen
-            icon: log
-            status: planned
-            text: Bestellungen landen direkt im Panel, samt Rechnung und Versandstatus. Niemand muss sie mehr von Hand übertragen.
-          - title: Zahlung in Euro
-            icon: transfer
-            status: planned
-            text: Kartenzahlung und Überweisung sind geplant. Alle Beträge werden in Euro abgerechnet.
+            text: Das ist der geplante Kern des Webshops. Es gibt dafür noch keinen Code.
+          - title: Eigene Domain
+            icon: link
+            status: ready
+            text: Die Plattform prüft über einen DNS-TXT-Eintrag, dass eine Domain Ihnen gehört. Eine Domain öffnet nur die Site, die sie registriert hat.
+            link:
+              label: Mehr zu getrennten Firmen
+              to: feature:multi-tenancy
+          - title: Anmeldung und Rechte
+            icon: key
+            status: ready
+            text: Der Webshop soll die fertige Anmeldung über {{IDENTITY_NAME}} nutzen. Rechte wirken dort bis zum einzelnen Feld.
+            link:
+              label: Mehr zu Anmeldung und Rechten
+              to: feature:identity-access
+          - title: KI mit Freigabe
+            icon: assistant
+            status: ready
+            text: Auf der Plattform ist jede schreibende Aktion der KI ein Vorschlag. Eine Person gibt ihn frei. Diese Regel gilt für jede Anwendung.
+            link:
+              label: Mehr zu KI mit Freigabe
+              to: feature:ai-approval
+          - title: Türkische Formate
+            icon: local
+            status: ready
+            text: Die Plattform zeigt Zahlen, Datum und Währung im türkischen Format. Telefonnummern bringt sie in das Format E.164.
+            link:
+              label: Mehr zu türkischen Formaten
+              to: feature:localisation
       - id: fragen
         layout: faq
         heading: "Häufige Fragen"
         items:
-          - title: "Wann ist der Webshop verfügbar?"
-            text: "Der Webshop gehört wie das CRM zu Phase P5. Diese Phase beginnt, sobald die erste Anwendung und die kaufmännische Ebene fertig sind. Einen Kalendertermin nennen wir bewusst nicht."
+          - title: "Wann kommt der Webshop?"
+            text: "Einen Termin nennen wir nicht. Der Webshop ist geplant, aber es gibt noch keinen Code dafür. Neuigkeiten melden wir auf der Seite [Neuigkeiten](page:news)."
           - title: "Läuft der Webshop getrennt von den anderen Anwendungen?"
-            text: "Er wird als eigene Anwendung eingeschaltet, öffnet sich aber im selben Panel. Anmeldung, Rollen und Berechtigungen teilt er mit allen anderen Anwendungen."
+            text: "So ist es geplant: Er soll als eigene Anwendung eingeschaltet werden, aber im selben Panel laufen. Anmeldung, Rollen und Rechte soll er mit den anderen Anwendungen teilen."
           - title: "Darf die KI Preise oder Bestellungen ändern?"
-            text: "Nicht ohne Sie. Der Assistent kann Änderungen vorschlagen, ausgeführt werden sie erst nach der Freigabe einer angemeldeten Person."
+            text: "Nicht ohne Sie. Auf der Plattform ist jede schreibende Aktion der KI ein Vorschlag. Sie wird erst nach der Freigabe einer angemeldeten Person ausgeführt."
           - title: "Kann ich heute schon mitreden?"
-            text: "Gern. Anforderungen und Roadmap sind öffentlich, und Ihre Wünsche an einen Webshop nehmen wir über das Kontaktformular entgegen."
+            text: "Gern. Schreiben Sie uns Ihre Wünsche an einen Webshop über das Kontaktformular. Den Fahrplan der Plattform finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}de/ressourcen/fahrplan)."
       - id: start
         layout: cta
-        heading: "Ihr Schaufenster, mit dem Lager verbunden"
-        intro: "Verkaufen Sie heute schon im Internet, oder möchten Sie damit beginnen? Erzählen Sie uns davon. Ihre Antworten fließen in die Planung von Phase P5 ein."
+        heading: "Erzählen Sie uns, wie Sie verkaufen"
+        intro: "Verkaufen Sie schon im Internet, oder möchten Sie damit beginnen? Erzählen Sie uns davon. Ihre Antworten helfen uns bei der Planung des Webshops."
         links:
           - label: "Wünsche einreichen"
             to: page:contact
@@ -61,47 +85,71 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Sell online, with a catalogue, a basket and orders in the same panel as every other application. Planned for phase P5.
+    summary: The webshop with catalogue, basket and orders is planned. There is no code for it yet. It is meant to build on the finished platform.
     body: |
-      The Webshop is an application for selling online: your company's shop window onto the street. Like the CRM, it is planned for phase P5 and will be switched on as a separate application.
+      A webshop is an application for selling online. The {{PRODUCT_NAME}} webshop is planned. There is no code for it yet, and the product plan has no tasks for the webshop yet.
+
+      The platform parts the webshop is meant to build on are finished. They include sign-in, rights, separate companies, custom domains and AI with approval.
     sections:
       - id: "was-ist"
         layout: "prose"
-        heading: "What is the {{PRODUCT_NAME}} Webshop?"
-        intro: "The Webshop is a planned {{PRODUCT_NAME}} application for selling online, with a catalogue, a basket and orders. It is to run in the same panel as every other application. Work on it belongs to phase P5."
+        heading: "What is the {{PRODUCT_NAME}} webshop?"
+        intro: "The webshop is a planned {{PRODUCT_NAME}} application for selling online, with a catalogue, a basket and orders. It is meant to be switched on as a separate application and to run in the same panel. The details of its scope are not fixed yet. We name no date."
+        links:
+          - label: See the finished platform
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Planned capabilities
+        heading: What is planned and what is already built
         items:
-          - title: Product catalogue
+          - title: Catalogue, basket and orders
             icon: shop
             status: planned
-            text: Manage items, images and prices in a single place. A change appears at once wherever the item is shown.
-          - title: Orders
-            icon: log
-            status: planned
-            text: Orders arrive straight in the panel, complete with invoice and shipping status. Nobody has to copy them across by hand.
-          - title: Payment in euros
-            icon: transfer
-            status: planned
-            text: Card payment and bank transfer are planned. Every amount is settled in euros.
+            text: This is the planned core of the webshop. There is no code for it yet.
+          - title: Your own domain
+            icon: link
+            status: ready
+            text: The platform checks through a DNS TXT record that a domain belongs to you. A domain opens only the site that registered it.
+            link:
+              label: More on separate companies
+              to: feature:multi-tenancy
+          - title: Sign-in and rights
+            icon: key
+            status: ready
+            text: The webshop is meant to use the finished sign-in through {{IDENTITY_NAME}}. Rights there reach down to a single field.
+            link:
+              label: More on sign-in and rights
+              to: feature:identity-access
+          - title: AI with approval
+            icon: assistant
+            status: ready
+            text: On the platform, every AI action that writes data is a proposal. A person approves it. This rule applies to every application.
+            link:
+              label: More on AI with approval
+              to: feature:ai-approval
+          - title: Turkish formats
+            icon: local
+            status: ready
+            text: The platform shows numbers, dates and currency in Turkish format. It brings phone numbers into the E.164 format.
+            link:
+              label: More on Turkish formats
+              to: feature:localisation
       - id: fragen
         layout: faq
         heading: "Frequently asked questions"
         items:
-          - title: "When will the Webshop be available?"
-            text: "Like the CRM, the Webshop belongs to phase P5. That phase begins once the first application and the commercial layer are finished. We deliberately name no calendar date."
-          - title: "Does the Webshop run separately from the other applications?"
-            text: "It is switched on as a separate application, yet it opens in the same panel. It shares sign-in, roles and permissions with every other application."
+          - title: "When will the webshop arrive?"
+            text: "We name no date. The webshop is planned, but there is no code for it yet. We announce news on the [news](page:news) page."
+          - title: "Does the webshop run separately from the other applications?"
+            text: "That is the plan: it is meant to be switched on as a separate application, yet run in the same panel. It is meant to share sign-in, roles and rights with the other applications."
           - title: "Can the AI change prices or orders?"
-            text: "Not without you. The assistant can propose changes, but they run only after approval from a signed-in person."
+            text: "Not without you. On the platform, every AI action that writes data is a proposal. It runs only after approval from a signed-in person."
           - title: "Can I have a say now?"
-            text: "Yes, please do. Requirements and the roadmap are public, and we welcome your ideas for a webshop through the contact form."
+            text: "Yes, please do. Send us your ideas for a webshop through the contact form. The platform roadmap is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}en-gb/resources/roadmap)."
       - id: start
         layout: cta
-        heading: "Your shop window, wired to the stockroom"
-        intro: "Do you already sell online, or would you like to start? Tell us about it. Your answers feed into the planning of phase P5."
+        heading: "Tell us how you sell"
+        intro: "Do you already sell online, or would you like to start? Tell us about it. Your answers help us plan the webshop."
         links:
           - label: "Share your ideas"
             to: page:contact
@@ -113,47 +161,71 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Katalog, sepet ve siparişlerle internetten satış, diğer bütün uygulamalarla aynı panelde. P5 aşaması için planlandı.
+    summary: Katalog, sepet ve siparişler için bir Webshop planlandı. Webshop için henüz kod yok. Webshop hazır platformun üzerine kurulacak.
     body: |
-      Webshop, internetten satış yapmanızı sağlayan bir uygulamadır. Onu şirketinizin sokağa bakan vitrini gibi düşünebilirsiniz. CRM gibi o da P5 aşaması için planlandı ve ayrı bir uygulama olarak açılacak.
+      Webshop internetten satış için bir uygulamadır. {{PRODUCT_NAME}} için bir Webshop planlandı. Webshop için henüz kod yok. Ürün planında da Webshop için henüz görev yok.
+
+      Webshop platformun hazır parçalarının üzerine kurulacak. Bu parçaların kodu hazırdır. Giriş, yetkiler, ayrı şirketler, kendi alan adınız ve onaylı yapay zekâ bu parçalardandır.
     sections:
       - id: "was-ist"
         layout: "prose"
         heading: "Webshop nedir?"
-        intro: "Webshop, katalog, sepet ve siparişlerle internetten satış için planlanan bir uygulamadır ve {{PRODUCT_NAME}} platformu üzerinde çalışacak. Diğer bütün uygulamalarla aynı panelde açılacak. Bu iş P5 aşamasında yer alıyor."
+        intro: "Webshop, {{PRODUCT_NAME}} için planlanan bir uygulamadır. Webshop internetten satış için olacak. Webshopta katalog, sepet ve siparişler olacak. Webshop ayrı bir uygulama olarak açılacak. Webshop diğer uygulamalarla aynı panelde çalışacak. Kapsamın ayrıntıları henüz belli değil. Bir tarih vermiyoruz."
+        links:
+          - label: Hazır platformu inceleyin
+            to: page:platform
       - id: funktionen
         layout: cards
-        demo: true
-        heading: Planlanan özellikler
+        heading: Planlananlar ve hazır olanlar
         items:
-          - title: Ürün kataloğu
+          - title: Katalog, sepet ve siparişler
             icon: shop
             status: planned
-            text: Ürünleri, görselleri ve fiyatları tek bir yerden yönetin. Yaptığınız bir değişiklik, ürünün göründüğü her yerde anında yerini bulur.
-          - title: Siparişler
-            icon: log
-            status: planned
-            text: Siparişler, fatura ve kargo durumlarıyla birlikte doğrudan panele düşer. Kimsenin onları elle bir yerden bir yere aktarması gerekmez.
-          - title: Avro ile ödeme
-            icon: transfer
-            status: planned
-            text: Kartla ödeme ve havale planlandı. Her tutar avro üzerinden hesaplanır.
+            text: Bu bölüm Webshop için planlanan çekirdektir. Bu bölüm için henüz kod yok.
+          - title: Kendi alan adınız
+            icon: link
+            status: ready
+            text: Alan adı, sitenizin internet adresidir. DNS, alan adlarının adres defteridir. Platform alan adının size ait olduğunu bir DNS kaydıyla denetler. Bir alan adı yalnız onu kaydeden siteyi açar.
+            link:
+              label: Ayrı şirketler hakkında
+              to: feature:multi-tenancy
+          - title: Giriş ve yetkiler
+            icon: key
+            status: ready
+            text: Webshop, {{IDENTITY_NAME}} ile hazır girişi kullanacak. Yetkiler orada tek tek alanlara kadar işler.
+            link:
+              label: Giriş ve yetkiler hakkında
+              to: feature:identity-access
+          - title: Onaylı yapay zekâ
+            icon: assistant
+            status: ready
+            text: Platformda yapay zekânın her değişikliği bir öneridir. Bir kişi öneriyi onaylar. Bu kural her uygulama için geçerlidir.
+            link:
+              label: Onaylı yapay zekâ hakkında
+              to: feature:ai-approval
+          - title: Türkiye biçimleri
+            icon: local
+            status: ready
+            text: Platform sayıları, tarihleri ve para tutarlarını Türkiye biçiminde gösterir. E.164, telefon numaraları için uluslararası bir yazım kuralıdır. Platform telefon numaralarını E.164 biçimine çevirir.
+            link:
+              label: Türkiye biçimleri hakkında
+              to: feature:localisation
       - id: fragen
         layout: faq
         heading: "Sık sorulan sorular"
         items:
-          - title: "Webshop ne zaman kullanıma açılacak?"
-            text: "Webshop da CRM gibi P5 aşamasına ait. Bu aşama, ilk uygulama ve ticari katman tamamlanınca başlar. Bilerek bir takvim tarihi vermiyoruz."
+          - title: "Webshop ne zaman gelecek?"
+            text: "Bir tarih vermiyoruz. Webshop planlandı. Ama Webshop için henüz kod yok. Yenilikleri [haberler](page:news) sayfasında duyururuz."
           - title: "Webshop diğer uygulamalardan ayrı mı çalışacak?"
-            text: "Ayrı bir uygulama olarak açılacak, ama aynı panelin içinde yer alacak. Girişi, rolleri ve yetkileri diğer bütün uygulamalarla paylaşacak."
-          - title: "AI fiyatları ya da siparişleri değiştirebilecek mi?"
-            text: "Sizin onayınız olmadan hayır. Asistan değişiklik önerebilir. Öneriler ancak giriş yapmış bir kişi onay verdikten sonra uygulanır."
+            text: "Plan şöyledir. Webshop ayrı bir uygulama olarak açılacak. Ama Webshop aynı panelde çalışacak. Webshop girişi, rolleri ve yetkileri diğer uygulamalarla paylaşacak."
+          - title: "Yapay zekâ fiyatları ya da siparişleri değiştirebilecek mi?"
+            text: "Sizin onayınız olmadan değiştiremez. Platformda yapay zekânın her değişikliği bir öneridir. Öneri, giriş yapmış bir kişi onay verince uygulanır."
           - title: "Şimdiden söz sahibi olabilir miyim?"
-            text: "Elbette. Gereksinimler ve yol haritası herkese açık. Webshop ile ilgili isteklerinizi iletişim formundan bize iletebilirsiniz."
+            text: "Elbette. Webshop ile ilgili isteklerinizi iletişim formuyla bize yazın. Platformun yol haritası [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) sitesindedir."
       - id: start
         layout: cta
-        heading: "Deponuza bağlı bir vitrin"
-        intro: "Bugün internetten satış yapıyor musunuz, yoksa başlamak mı istiyorsunuz? Bize anlatın. Yanıtlarınız P5 aşamasının planlamasına yön verir."
+        heading: "Bize nasıl satış yaptığınızı anlatın"
+        intro: "İnternetten satış yapıyor musunuz? Yoksa satışa başlamak mı istiyorsunuz? Bunu bize anlatın. Yanıtlarınız Webshop planına yardım eder."
         links:
           - label: "İsteklerimi ilet"
             to: page:contact

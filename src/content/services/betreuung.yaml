@@ -3,7 +3,6 @@ type: "service"
 owner: "services-team"
 image: service-care
 order: 3
-demo: true
 stage: "planned"
 product_ids:
   - "platform"
@@ -13,40 +12,51 @@ translations:
     status: "published"
     slug: "betreuung-und-wartung"
     title: "Betreuung und Wartung"
-    summary: "Wir halten Ihre Umgebung aktuell, behalten den Betrieb im Blick und sind da, wenn Fragen auftauchen – damit Sie sich um Ihr eigentliches Geschäft kümmern können."
+    summary: "Updates in kleinen Gruppen, ein Wartungsfenster je Unternehmen und Support nur mit Ihrer Freigabe. Was die Betreuung umfassen soll. Geplant."
     body: |
-      Mit der Betreuung übernehmen wir Updates, Sicherungen und Überwachung, auch dann, wenn in Ihrem Büro längst das Licht aus ist. Jeden Monat erhalten Sie einen kurzen Bericht.
+      Die Betreuung soll Ihre Umgebung nach dem Start aktuell halten. Sie stützt sich auf Funktionen, die im Code der [Plattform](page:platform) vorhanden sind. Was davon noch nicht eingerichtet ist, steht ausdrücklich dabei.
 
-      Die gesetzlichen Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr für Sie, bevor der erste Lohnlauf sie braucht.
+      ## Was die Betreuung umfassen soll
+      - **Updates in Etappen:** Updates laufen in kleinen Gruppen, eine Gruppe nach der anderen. Scheitert die erste Gruppe, ändert sich an keinem anderen Bereich etwas. Ist ein Bereich danach nicht in Ordnung, stellt das System seine Gruppe wieder her und hält die nächste Gruppe an.
+      - **Wartungsfenster:** Jedes Unternehmen hat ein eigenes Wartungsfenster. Während des Fensters sperrt nur dieser Bereich das Schreiben von Datensätzen.
+      - **Sicherung vor dem Update:** Der Code sieht vor jedem Update eine Sicherung mit Prüfsummen vor. Scheitert eine Sicherung, bleibt die letzte intakte Kopie erhalten. Zeitgesteuerte Sicherungen sind noch nicht eingerichtet.
+      - **Support nur mit Freigabe:** Unser Support sieht Ihre Daten nur mit Zustimmung Ihres Unternehmens. Die Freigabe gilt 3, 6, 12 oder 24 Stunden. Ziehen Sie sie zurück, endet die Sitzung sofort. Mehr dazu unter [Ihre Firma behält die Kontrolle](feature:enterprise).
+      - **Freigegebene Erweiterungen:** Ihr Unternehmen führt eine Liste freigegebener Erweiterungen und Versionen. Das System lehnt jede andere Erweiterung ab.
+      - **Neue Funktionen gezielt öffnen:** Eine neue Funktion lässt sich nur für ausgewählte Unternehmen einschalten.
+
+      ## Was noch nicht eingerichtet ist
+      Regeln für die Überwachung sind geschrieben. Sie werden noch nicht automatisch angewendet. Zusagen zu Reaktionszeiten geben wir nicht.
+
+      ## Stand
+      Diese Leistung ist geplant. Sie kann erst beginnen, wenn die Umgebungen installiert sind. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: "Was die Betreuung umfasst"
-        intro: "Sechs Aufgaben, die Ihnen niemand mehr ins Postfach legt."
+        heading: "Was die Betreuung umfassen soll"
+        intro: "Sechs Aufgaben, die auf Funktionen im Code aufbauen."
         items:
-          - title: "Updates"
+          - title: "Updates in Etappen"
             icon: layers
-            text: "Neue Versionen spielen wir geprüft ein, außerhalb Ihrer Arbeitszeiten."
-          - title: "Sicherungen"
+            text: "Updates laufen in kleinen Gruppen. Scheitert eine Gruppe, hält das System die nächste an."
+          - title: "Wartungsfenster"
+            icon: clock
+            text: "Jedes Unternehmen hat ein eigenes Fenster. Nur dort ruht das Schreiben während der Wartung."
+          - title: "Sicherung vor dem Update"
             icon: database
-            text: "Tägliche, verschlüsselte Sicherungen, regelmäßig zur Probe zurückgespielt."
+            text: "Vor jedem Update ist eine Sicherung mit Prüfsummen vorgesehen. Zeitgesteuerte Sicherungen sind noch nicht eingerichtet."
+          - title: "Support mit Freigabe"
+            icon: key
+            text: "Zugriff nur mit Ihrer Zustimmung, für 3, 6, 12 oder 24 Stunden."
+          - title: "Freigegebene Erweiterungen"
+            icon: check
+            text: "Nur Erweiterungen und Versionen auf Ihrer Liste kommen in Ihren Bereich."
           - title: "Überwachung"
             icon: server
-            text: "Wir sehen eine Störung meist, bevor Ihr Team sie bemerkt."
-          - title: "Monatsbericht"
-            icon: chart
-            text: "Eine Seite: was lief, was wir verbessert haben, was ansteht."
-          - title: "Gesetzliche Werte"
-            icon: clock
-            text: "Die Werte in {{FIRST_APP_NAME}} pflegen wir jedes Jahr vor dem ersten Lohnlauf."
-          - title: "Feste Ansprechperson"
-            icon: support
-            text: "Ein Name, eine Nummer, ein Mensch, der Ihre Umgebung kennt."
+            text: "Die Regeln für die Überwachung sind geschrieben. Die automatische Anwendung ist geplant."
       - id: start
         layout: cta
-        heading: "Ruhiger Betrieb, auch nach Feierabend"
-        intro: "Wir besprechen mit Ihnen, welche Aufgaben wir übernehmen und welche bei Ihrem Team bleiben. Das Angebot steht danach schwarz auf weiß."
+        heading: "Ruhiger Betrieb nach dem Start"
+        intro: "Wir besprechen mit Ihnen, welche Aufgaben wir übernehmen und welche bei Ihrem Team bleiben. Danach erhalten Sie ein schriftliches Angebot."
         links:
           - label: "Angebot anfragen"
             to: page:contact
@@ -58,39 +68,50 @@ translations:
     status: "published"
     slug: "managed-support"
     title: "Managed support"
-    summary: "We keep your environment up to date, watch over its operation and are there when questions arise – so you can get on with your actual business."
+    summary: "Upgrades in small groups, a maintenance window per company and support only with your approval. What managed support is meant to include. Planned."
     body: |
-      With managed support we take care of updates, backups and monitoring, even long after the lights in your office have gone out. Every month you receive a short report.
+      Managed support is meant to keep your environment up to date after the start. It rests on functions that exist in the code of the [platform](page:platform). Anything that is not set up yet is marked as such.
 
-      We update the statutory values in {{FIRST_APP_NAME}} for you each year, before the first payroll run needs them.
+      ## What managed support is meant to include
+      - **Upgrades in stages:** upgrades run in small groups, one group at a time. If the first group fails, no other area changes. If an area is not healthy afterwards, the system restores its group and holds the next group.
+      - **Maintenance window:** every company has its own maintenance window. During the window only this area blocks record writes.
+      - **Backup before an upgrade:** the code provides a backup with checksums before each upgrade. If a backup fails, the last intact copy stays. Scheduled backups are not set up yet.
+      - **Support only with approval:** our support sees your data only with your company's consent. The approval lasts 3, 6, 12 or 24 hours. If you withdraw it, the session ends at once. More under [Your company stays in control](feature:enterprise).
+      - **Approved extensions:** your company keeps a list of approved extensions and versions. The system refuses any other extension.
+      - **Open new features selectively:** a new feature can be switched on for selected companies only.
+
+      ## What is not set up yet
+      Monitoring rules are written. They are not yet applied automatically. We make no commitments on response times.
+
+      ## Status
+      This service is planned. It can only start once the environments are installed. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: "What managed support covers"
-        intro: "Six chores that will never land in your inbox again."
+        heading: "What managed support is meant to include"
+        intro: "Six tasks that build on functions in the code."
         items:
-          - title: "Updates"
+          - title: "Upgrades in stages"
             icon: layers
-            text: "We install new versions after testing them, outside your working hours."
-          - title: "Backups"
+            text: "Upgrades run in small groups. If a group fails, the system holds the next one."
+          - title: "Maintenance window"
+            icon: clock
+            text: "Every company has its own window. Writing pauses only there during maintenance."
+          - title: "Backup before an upgrade"
             icon: database
-            text: "Daily encrypted backups, with regular test restores."
+            text: "A backup with checksums is provided before each upgrade. Scheduled backups are not set up yet."
+          - title: "Support with approval"
+            icon: key
+            text: "Access only with your consent, for 3, 6, 12 or 24 hours."
+          - title: "Approved extensions"
+            icon: check
+            text: "Only extensions and versions on your list reach your area."
           - title: "Monitoring"
             icon: server
-            text: "We usually spot a fault before your team notices it."
-          - title: "Monthly report"
-            icon: chart
-            text: "One page: what ran, what we improved, what comes next."
-          - title: "Statutory values"
-            icon: clock
-            text: "We update the values in {{FIRST_APP_NAME}} every year before the first payroll run."
-          - title: "A named contact"
-            icon: support
-            text: "One name, one number, one person who knows your environment."
+            text: "The monitoring rules are written. Applying them automatically is planned."
       - id: start
         layout: cta
-        heading: "Calm operations, even after hours"
+        heading: "Calm operations after the start"
         intro: "We agree with you which tasks we take on and which stay with your team. We then send you a written quote."
         links:
           - label: "Request a quote"
@@ -103,40 +124,51 @@ translations:
     status: "published"
     slug: "bakim-ve-destek"
     title: "Bakım ve destek"
-    summary: "Ortamınızı güncel tutar, işleyişini gözetir, bir soru çıktığında yanınızda oluruz. Siz de asıl işinize dönersiniz."
+    summary: "Güncellemeler küçük gruplarla yapılacak. Her şirketin ayrı bir bakım aralığı olacak. Destek ekibi yalnız onayla erişecek. Bu hizmet planlandı."
     body: |
-      Bakım ve destek hizmetinde güncellemeler, yedekler ve izleme bizim işimizdir. Ofisinizin ışıkları çoktan söndüğünde bile bu işler sürer. Her ay kısa bir rapor alırsınız.
+      Bakım ve destek hizmeti, başlangıçtan sonra ortamınızı güncel tutacak. Bu hizmet, [platformun](page:platform) kodundaki özelliklere dayanır. Henüz kurulmamış parçaları ayrıca belirtiyoruz.
 
-      {{FIRST_APP_NAME}} uygulamasındaki yasal değerleri her yıl, ilk bordro hesabı onlara ihtiyaç duymadan önce sizin için güncelleriz.
+      ## Bakım ve destek neleri kapsayacak?
+      - Güncellemeler küçük gruplarla yapılır. Gruplar sırayla güncellenir. İlk grup başarısız olursa başka hiçbir alan değişmez. Bir alan güncellemeden sonra sağlıklı değilse sistem o grubu eski hâline döndürür. Sistem sonraki grubu da bekletir.
+      - Her şirketin kendi bakım aralığı vardır. Bakım aralığında yalnız o şirketin alanında kayıt yazma durur.
+      - Kod, her güncellemeden önce bir yedek almayı öngörür. Yedeğin doğruluğunu sağlama değerleri gösterir. Yedek alınamazsa son sağlam kopya korunur. Belli saatlerde kendiliğinden alınan yedekler henüz kurulmadı.
+      - Destek ekibimiz verinizi yalnız şirketinizin onayıyla görür. Onay 3, 6, 12 ya da 24 saat sürer. Onayı geri alırsanız oturum hemen kapanır. Ayrıntılar [kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.
+      - Eklenti, ürüne sonradan eklenen yazılım parçasıdır. Şirketiniz onaylı eklentilerin ve sürümlerin listesini tutar. Sistem listede olmayan eklentiyi reddeder.
+      - Yeni bir özellik yalnız seçilen şirketler için açılabilir.
+
+      ## Henüz kurulmamış parçalar
+      İzleme kuralları yazıldı. Sistem bu kuralları henüz kendiliğinden uygulamıyor. Yanıt süresi için söz vermiyoruz.
+
+      ## Bugünkü durum
+      Bu hizmet planlandı. Hizmet ancak ortamlar kurulunca başlayabilir. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: inklusive
         layout: iconlist
-        demo: true
-        heading: "Bakım ve destek neleri kapsar?"
-        intro: "Artık kimsenin gelen kutunuza bırakmayacağı altı iş."
+        heading: "Bakım ve destek neleri kapsayacak?"
+        intro: "Bu altı iş koddaki özelliklere dayanır."
         items:
-          - title: "Güncellemeler"
+          - title: "Adım adım güncelleme"
             icon: layers
-            text: "Yeni sürümleri test ettikten sonra, çalışma saatleriniz dışında kurarız."
-          - title: "Yedekler"
+            text: "Güncellemeler küçük gruplarla yapılır. Bir grup başarısız olursa sistem sonraki grubu bekletir."
+          - title: "Bakım aralığı"
+            icon: clock
+            text: "Her şirketin kendi bakım aralığı vardır. Bakım sırasında yalnız o şirkette kayıt yazma durur."
+          - title: "Güncellemeden önce yedek"
             icon: database
-            text: "Her gün şifreli yedek alırız. Yedekleri düzenli aralıklarla deneme amaçlı geri yükleriz."
+            text: "Her güncellemeden önce bir yedek öngörülür. Belli saatlerde kendiliğinden alınan yedekler henüz kurulmadı."
+          - title: "Onaylı destek"
+            icon: key
+            text: "Destek ekibi yalnız sizin onayınızla erişir. Onay 3, 6, 12 ya da 24 saat sürer."
+          - title: "Onaylı eklentiler"
+            icon: check
+            text: "Alanınıza yalnız listenizdeki eklentiler ve sürümler girer."
           - title: "İzleme"
             icon: server
-            text: "Bir arızayı çoğu zaman ekibiniz fark etmeden önce görürüz."
-          - title: "Aylık rapor"
-            icon: chart
-            text: "Tek sayfa: neler çalıştı, neyi iyileştirdik, sırada ne var."
-          - title: "Yasal oranlar ve tutarlar"
-            icon: clock
-            text: "{{FIRST_APP_NAME}} uygulamasındaki değerleri her yıl, ilk bordro hesabından önce güncelleriz."
-          - title: "Size ayrılmış irtibat kişisi"
-            icon: support
-            text: "Tek bir isim, tek bir numara ve ortamınızı tanıyan tek bir insan."
+            text: "İzleme kuralları yazıldı. Bu kuralların kendiliğinden uygulanması planlandı."
       - id: start
         layout: cta
-        heading: "Mesai bittikten sonra da sakin bir işleyiş"
-        intro: "Hangi işleri bizim üstleneceğimizi, hangilerinin ekibinizde kalacağını birlikte konuşalım. Ardından teklifimiz açık seçik önünüzde olur."
+        heading: "Başlangıçtan sonra sakin bir işleyiş"
+        intro: "Hangi işleri bizim üstleneceğimizi birlikte konuşalım. Hangi işlerin ekibinizde kalacağını da konuşalım. Ardından yazılı teklifimizi alırsınız."
         links:
           - label: "Teklif iste"
             to: page:contact

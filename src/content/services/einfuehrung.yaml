@@ -3,7 +3,6 @@ type: "service"
 owner: "services-team"
 image: service-rollout
 order: 1
-demo: true
 stage: "planned"
 product_ids:
   - "platform"
@@ -13,41 +12,49 @@ translations:
     status: "published"
     slug: "einfuehrung-und-migration"
     title: "Einführung und Migration"
-    summary: "Wir richten Ihre Umgebung ein und holen Ihre Daten aus dem bisherigen System herüber – sorgfältig, geprüft und ohne dass Ihr Betrieb stillsteht."
+    summary: "Wir richten Ihren eigenen Bereich ein und holen Ihre Daten herüber. Das System prüft jede Tabelle vor dem Import. Die Leistung ist geplant."
     body: |
-      Ein festes Team plant die Einführung mit Ihnen, von der ersten Bestandsaufnahme bis zum Starttag. Stammdaten, Urlaubskonten und Rollen übernehmen wir aus Ihrem bisherigen System.
+      Die Einführung soll Ihr Unternehmen vom ersten Gespräch bis zum ersten Arbeitstag im Panel begleiten. Sie stützt sich auf Funktionen, die im Code der [Plattform](page:platform) vorhanden sind.
 
-      Nach dem Start lassen wir Sie nicht allein: Zwei Wochen lang begleiten wir Ihr Team eng.
+      ## Was die Einführung umfassen soll
+      - **Eigener Bereich:** Ihr Unternehmen erhält einen eigenen Bereich mit eigener Datenbank. Die Einrichtung zeigt ihren Fortschritt in Schritten an. Mehr dazu unter [Jede Firma für sich](feature:multi-tenancy).
+      - **Eigene Adresse:** Eine eigene Domain lässt sich nutzen. Sie weisen den Besitz mit einem DNS-Eintrag vom Typ TXT nach.
+      - **Erste Administration:** Die erste Administratorin oder der erste Administrator lädt weitere Personen ein. Jede Einladung gilt nur einmal. Die letzte Administration ist geschützt.
+      - **Rollen und Rechte:** Wir richten Rollen, Zugriffsregeln und gesperrte Felder so ein, wie Ihr Unternehmen arbeitet. Mehr dazu unter [Sichere Anmeldung, klare Rechte](feature:identity-access).
+      - **Datenübernahme:** Das System prüft eine Tabellendatei vor dem Import. Die Prüfung schreibt nichts. Bricht ein Import ab, setzt er an der Abbruchstelle fort. Kommt dieselbe Datei erneut, legt das System keine Datensätze doppelt an.
+      - **Urlaubsanträge:** Für [{{FIRST_APP_NAME}}](product:hrms-tr) richten wir die Rollen für Mitarbeitende, Führungskräfte und Personalabteilung ein.
+
+      ## Stand
+      Diese Leistung ist geplant. Sie kann erst beginnen, wenn die Umgebungen installiert sind. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "ablauf"
         layout: "steps"
-        heading: "So läuft es ab"
+        heading: "So soll es ablaufen"
         items:
           - title: "Analyse"
-            text: "Wir setzen uns mit Ihren Leuten zusammen und erfassen Abläufe, Rollen und Datenquellen. Erst danach wird etwas eingerichtet."
+            text: "Gemeinsam mit Ihren Leuten halten wir Abläufe, Rollen und Datenquellen fest. Erst danach richten wir etwas ein."
           - title: "Einrichtung"
-            text: "Wir richten Umgebung, Rollen und Freigaben so ein, wie Ihr Unternehmen tatsächlich arbeitet."
+            text: "Wir richten Ihren Bereich, die Rollen und die Freigaben so ein, wie Ihr Unternehmen tatsächlich arbeitet."
           - title: "Datenübernahme"
-            text: "Wir übernehmen Ihre Daten und prüfen sie gemeinsam mit Ihnen, Stichprobe für Stichprobe."
+            text: "Das System prüft Ihre Tabellen vor dem Import. Danach übernehmen wir die Daten und prüfen sie gemeinsam mit Ihnen."
           - title: "Start"
-            text: "Ihr Team arbeitet im Panel. Wir bleiben in Rufweite, falls die erste Woche Fragen aufwirft."
+            text: "Ihr Team arbeitet im Panel. Fragen aus den ersten Tagen klären wir mit Ihnen."
       - id: fragen
         layout: faq
-        demo: true
         heading: "Häufige Fragen zur Einführung"
         items:
-          - title: "Steht unser Betrieb während der Einführung still?"
-            text: "Nein. Ihr bisheriges System läuft weiter, bis die übernommenen Daten geprüft sind und Ihr Team geschult ist. Erst dann wird umgestellt."
-          - title: "Welche Daten übernehmen Sie?"
-            text: "Stammdaten der Mitarbeitenden, Urlaubskonten, Rollen und Zuständigkeiten. Was darüber hinaus sinnvoll ist, klären wir in der Bestandsaufnahme."
+          - title: "Können wir heute schon beginnen?"
+            text: "Noch nicht. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Danach kann die Einführung beginnen."
+          - title: "Welche Daten können Sie übernehmen?"
+            text: "Daten aus Tabellendateien. Das System prüft jede Datei vor dem Import und schreibt dabei nichts. Welche Tabellen sinnvoll sind, klären wir in der Analyse."
           - title: "Wer arbeitet bei uns mit?"
-            text: "Meist genügen eine Person aus dem Personalwesen, eine aus der IT und eine Führungskraft, die den Alltag kennt."
-          - title: "Was passiert nach dem Start?"
-            text: "Zwei Wochen lang bleiben wir eng an Ihrer Seite. Danach können Sie ohne Unterbrechung in die Betreuung wechseln."
+            text: "Sie benennen eine Person für die erste Administration. Diese Person lädt weitere Personen ein und vergibt die Rollen."
+          - title: "Können wir unsere Daten wieder mitnehmen?"
+            text: "Ja. Listen lassen sich als CSV exportieren. Eine Administratorin oder ein Administrator kann alle Datensätze und Anhänge als ein Paket anfordern. Nur diese Person kann das Paket herunterladen."
       - id: start
         layout: cta
         heading: "Planen wir Ihren Start"
-        intro: "Ein erstes Gespräch zeigt, wie groß der Umzug wirklich ist. Danach erhalten Sie einen Plan mit klarem Umfang und festem Preis."
+        intro: "Ein erstes Gespräch zeigt, wie groß der Umzug wirklich ist. Danach erhalten Sie einen Plan mit klarem Umfang."
         links:
           - label: "Einführung anfragen"
             to: page:contact
@@ -59,41 +66,49 @@ translations:
     status: "published"
     slug: "implementation-and-migration"
     title: "Implementation and migration"
-    summary: "We set up your environment and bring your data across from your current system – carefully, with every step checked and without bringing your operations to a halt."
+    summary: "We set up your own area and bring your data across. The system checks every table before the import. This service is planned."
     body: |
-      A dedicated team plans the rollout with you, from the first inventory to go-live day. We bring master data, leave balances and roles across from your current system.
+      Implementation is meant to take your company from the first conversation to the first working day in the panel. It rests on functions that exist in the code of the [platform](page:platform).
 
-      After go-live you are not left alone: we stay close to your team for two weeks.
+      ## What implementation is meant to include
+      - **Your own area:** your company gets its own area with its own database. The set-up shows its progress in steps. More under [Every company on its own](feature:multi-tenancy).
+      - **Your own address:** you can use your own domain. You prove ownership with a DNS record of type TXT.
+      - **First administrator:** the first administrator invites further people. Each invitation works only once. The last administrator is protected.
+      - **Roles and rights:** we set up roles, access rules and closed fields to match how your company works. More under [Safe sign-in, clear rights](feature:identity-access).
+      - **Data migration:** the system checks a table file before the import. The check writes nothing. If an import stops, it resumes where it stopped. If the same file arrives again, the system does not create records twice.
+      - **Leave requests:** for [{{FIRST_APP_NAME}}](product:hrms-tr) we set up the roles for employees, managers and HR.
+
+      ## Status
+      This service is planned. It can only start once the environments are installed. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "ablauf"
         layout: "steps"
-        heading: "How it works"
+        heading: "How it is meant to work"
         items:
           - title: "Analysis"
-            text: "We sit down with your people and map processes, roles and data sources. Only then do we set anything up."
+            text: "Together with your people we record processes, roles and data sources. Only then do we set anything up."
           - title: "Set-up"
-            text: "We configure the environment, roles and approvals to match how your company actually works."
+            text: "We set up your area, the roles and the approvals to match how your company actually works."
           - title: "Data migration"
-            text: "We move your data across and check it with you, sample by sample."
-          - title: "Go-live"
-            text: "Your team works in the panel. We stay within earshot in case the first week raises questions."
+            text: "The system checks your tables before the import. Then we bring the data across and check it together with you."
+          - title: "Start"
+            text: "Your team works in the panel. We clarify questions from the first days with you."
       - id: fragen
         layout: faq
-        demo: true
         heading: "Questions about implementation"
         items:
-          - title: "Do our operations stop during implementation?"
-            text: "No. Your current system keeps running until the migrated data has been checked and your team has been trained. Only then do you switch over."
-          - title: "Which data do you bring across?"
-            text: "Employee master data, leave balances, roles and responsibilities. Whatever else makes sense, we settle during discovery."
+          - title: "Can we start today?"
+            text: "Not yet. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. After that, implementation can begin."
+          - title: "Which data can you bring across?"
+            text: "Data from table files. The system checks every file before the import and writes nothing while doing so. We settle which tables make sense during the analysis."
           - title: "Who needs to be involved on our side?"
-            text: "Usually one person from HR, one from IT and one manager who knows the daily routine."
-          - title: "What happens after go-live?"
-            text: "We stay close by for two weeks. After that you can move straight into managed support."
+            text: "You name one person as the first administrator. This person invites further people and assigns the roles."
+          - title: "Can we take our data with us again?"
+            text: "Yes. Lists can be exported as CSV. An administrator can request all records and attachments as one package. Only this person can download the package."
       - id: start
         layout: cta
         heading: "Let us plan your start"
-        intro: "A first conversation shows how big the move really is. After it you receive a plan with a clear scope and a fixed price."
+        intro: "A first conversation shows how big the move really is. After it you receive a plan with a clear scope."
         links:
           - label: "Request implementation"
             to: page:contact
@@ -105,41 +120,49 @@ translations:
     status: "published"
     slug: "kurulum-ve-veri-aktarimi"
     title: "Kurulum ve veri aktarımı"
-    summary: "Ortamınızı kurar, verilerinizi bugünkü sisteminizden taşırız. Bunu özenle, her adımı denetleyerek ve işlerinizi bir gün bile durdurmadan yaparız."
+    summary: "Size ait alanı kurar, verilerinizi bu alana taşırız. Sistem her tabloyu aktarımdan önce denetler. Bu hizmet planlandı."
     body: |
-      Size ayrılmış bir ekip, ilk envanterden canlıya geçiş gününe kadar bütün yolu sizinle birlikte planlar. Ana verileri, izin bakiyelerini ve rolleri bugünkü sisteminizden taşırız.
+      Kurulum hizmeti şirketinize ilk görüşmeden paneldeki ilk iş gününe kadar eşlik edecek. Bu hizmet, [platformun](page:platform) kodundaki özelliklere dayanır.
 
-      Canlıya geçtikten sonra sizi yalnız bırakmayız. İki hafta boyunca ekibinizin hemen yanında oluruz.
+      ## Kurulum neleri kapsayacak?
+      - Şirketiniz kendine ait bir alan alır. Bu alanın ayrı bir veritabanı vardır. Kurulum, ilerlemesini adım adım gösterir. Ayrıntılar [her şirket kendi alanında](feature:multi-tenancy) sayfasındadır.
+      - Kendi alan adınızı kullanabilirsiniz. Alan adı, sitenin internetteki adresidir. Alan adının size ait olduğunu bir DNS kaydıyla kanıtlarsınız. DNS, alan adlarını yöneten sistemdir.
+      - İlk yönetici diğer kişileri davet eder. Her davet yalnız bir kez kullanılır. Sistem son yöneticiyi silinmeye karşı korur.
+      - Rolleri, erişim kurallarını ve kapalı alanları şirketinizin çalışma biçimine göre kurarız. Ayrıntılar [güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır.
+      - Sistem tablo dosyasını aktarımdan önce denetler. Bu denetim hiçbir şey yazmaz. Aktarım yarıda kesilirse kaldığı yerden sürer. Aynı dosya yeniden gelirse sistem kayıtları ikinci kez oluşturmaz.
+      - [{{FIRST_APP_NAME}}](product:hrms-tr) için çalışan, yönetici ve insan kaynakları rollerini kurarız.
+
+      ## Bugünkü durum
+      Bu hizmet planlandı. Hizmet ancak ortamlar kurulunca başlayabilir. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "ablauf"
         layout: "steps"
-        heading: "Nasıl ilerliyoruz?"
+        heading: "Nasıl ilerleyeceğiz?"
         items:
           - title: "İnceleme"
-            text: "Ekibinizle aynı masaya oturur, süreçleri, rolleri ve veri kaynaklarını tek tek haritaya dökeriz. Bir ayara ancak bundan sonra dokunuruz."
+            text: "Ekibinizle birlikte iş akışlarını, rolleri ve veri kaynaklarını yazarız. Bir ayara ancak bundan sonra dokunuruz."
           - title: "Kurulum"
-            text: "Ortamı, rolleri ve onayları şirketinizin gerçekte nasıl çalıştığına göre kurarız. Kâğıt üzerindeki şemaya değil, koridordaki gerçeğe bakarız."
+            text: "Size ait alanı, rolleri ve onayları kurarız. Bu kurulum, şirketinizin gerçek çalışma biçimine uyar."
           - title: "Veri aktarımı"
-            text: "Verilerinizi taşır, sizinle birlikte örnek örnek kontrol ederiz. Tek bir izin bakiyesinin bile yolda kaybolmasını istemeyiz."
+            text: "Sistem tablolarınızı aktarımdan önce denetler. Sonra verileri aktarırız. Verileri sizinle birlikte kontrol ederiz."
           - title: "Kullanıma geçiş"
-            text: "Ekibiniz artık panelde çalışır. İlk hafta sorular doğarsa sesinizi duyacak kadar yakınınızda oluruz."
+            text: "Ekibiniz artık panelde çalışır. İlk günlerde çıkan soruları sizinle birlikte çözeriz."
       - id: fragen
         layout: faq
-        demo: true
         heading: "Kurulumla ilgili sorular"
         items:
-          - title: "Kurulum sırasında işlerimiz durur mu?"
-            text: "Hayır. Taşınan veriler kontrol edilip ekibiniz eğitim alana kadar bugünkü sisteminiz çalışmaya devam eder. Geçiş ancak o zaman yapılır."
-          - title: "Hangi verileri taşıyorsunuz?"
-            text: "Çalışanların ana verilerini, izin bakiyelerini, rolleri ve sorumlulukları. Başka neyin taşınması gerektiğini keşif aşamasında birlikte belirleriz."
+          - title: "Bugün başlayabilir miyiz?"
+            text: "Henüz başlayamayız. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ortamlar kurulunca bu hizmet başlayabilir."
+          - title: "Hangi verileri taşıyabilirsiniz?"
+            text: "Tablo dosyalarındaki verileri taşıyabiliriz. Sistem her dosyayı aktarımdan önce denetler. Bu denetim hiçbir şey yazmaz. Hangi tabloların taşınacağına incelemede birlikte karar veririz."
           - title: "Bizim tarafımızda kimler yer almalı?"
-            text: "Çoğu zaman insan kaynaklarından bir kişi, bilgi işlemden bir kişi ve günlük işleyişi bilen bir yönetici yeterlidir."
-          - title: "Canlıya geçtikten sonra ne olur?"
-            text: "İki hafta boyunca hemen yanınızda oluruz. Ardından kesintisiz biçimde bakım ve destek hizmetine geçebilirsiniz."
+            text: "İlk yönetici olacak bir kişiyi siz seçersiniz. Bu kişi diğer kişileri davet eder. Rolleri de bu kişi verir."
+          - title: "Verilerimizi yeniden alabilir miyiz?"
+            text: "Evet, alabilirsiniz. Listeleri CSV dosyası olarak dışa aktarabilirsiniz. CSV, tablo verisini taşıyan düz metin dosyasıdır. Yönetici bütün kayıtları ve ekleri tek bir paket olarak isteyebilir. Paketi yalnız bu yönetici indirebilir."
       - id: start
         layout: cta
         heading: "Başlangıcınızı birlikte planlayalım"
-        intro: "İlk görüşme, taşınmanın gerçekte ne kadar büyük olduğunu gösterir. Ardından kapsamı belli, fiyatı sabit bir plan alırsınız."
+        intro: "İlk görüşme, taşınacak işin gerçek büyüklüğünü gösterir. Ardından kapsamı belli bir plan alırsınız."
         links:
           - label: "Kurulum iste"
             to: page:contact

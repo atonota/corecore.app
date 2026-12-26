@@ -8,11 +8,11 @@ date: "2026-11-06"
 level: "mid"
 translations:
   de-DE:
-    status: "published"
+    status: "draft"
     slug: "mid-level-customer-success-manager"
     former_slugs: ["kundenerfolg-tuerkei"]
     title: "Mid-Level Customer Success Manager (Türkei) (m/w/d)"
-    summary: "Sie begleiten Kunden in der Türkei vom ersten Gespräch über die Einführung bis in den Alltag."
+    summary: "Sie begleiten Kunden in der Türkei vom ersten Gespräch über die Einführung bis in den Alltag, auf Türkisch und mit klaren Anleitungen."
     location: "Istanbul"
     team: "Kundenerfolg"
     body: |
@@ -31,11 +31,11 @@ translations:
         demo: true
         heading: "Jetzt bewerben"
   en-GB:
-    status: "published"
+    status: "draft"
     slug: "mid-level-customer-success-manager"
     former_slugs: ["customer-success-turkiye"]
     title: "Mid-level Customer Success Manager (Türkiye)"
-    summary: "You guide customers in Türkiye from the first conversation through implementation and into daily use."
+    summary: "You guide customers in Türkiye from the first conversation through implementation and into daily use, in Turkish and with clear guides."
     location: "İstanbul"
     team: "Customer Success"
     body: |
@@ -54,22 +54,22 @@ translations:
         demo: true
         heading: "Apply now"
   tr-TR:
-    status: "published"
+    status: "draft"
     slug: "mid-level-customer-success-yoneticisi"
     former_slugs: ["musteri-basarisi-turkiye", "mid-level-customer-success-uzmani"]
     title: "Mid-Level Customer Success Yöneticisi (Türkiye)"
-    summary: "Türkiye'deki müşterilere ilk görüşmeden kuruluma, oradan da günlük kullanıma kadar yol arkadaşlığı edersiniz."
+    summary: "Türkiye'deki müşterilere ilk görüşmeden günlük kullanıma kadar eşlik edersiniz. Kurulum da bu yolun bir parçasıdır."
     location: "İstanbul"
     team: "Müşteri başarısı"
     body: |
       ### Görevleriniz
-      - Yeni müşterilere, boş bir panelden ilk onaylanan talebe kadar bütün kurulum boyunca rehberlik edersiniz.
-      - Müşteri bir yerde takıldığında onu dinler, sorunu ürün ekibine anlaşılır biçimde aktarırsınız.
+      - Yeni müşterilere kurulum boyunca yol gösterirsiniz. Yol boş bir panelle başlar ve ilk onaylanan taleple biter.
+      - Müşteri bir yerde takılırsa onu dinlersiniz. Sonra sorunu ürün ekibine açıkça anlatırsınız.
       - Sabahın altısında bile kolayca anlaşılan kılavuzlar yazarsınız.
 
       ### Aradığımız nitelikler
       - Müşteri desteği, insan kaynakları ya da yazılım kurulumu alanında deneyim
-      - Çok iyi düzeyde Türkçe, ayrıca iyi düzeyde Almanca ya da İngilizce
+      - Çok iyi düzeyde Türkçe ve iyi düzeyde Almanca ya da İngilizce
     sections:
       - id: "bewerbung"
         layout: "form"

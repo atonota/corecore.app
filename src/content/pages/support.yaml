@@ -5,26 +5,28 @@ image: support-hero
 translations:
   de-DE:
     status: published
-    title: "Support: Antworten für heute, Wege für morgen"
-    summary: Wo Sie heute schon Antworten finden und welche Support-Wege wir für den Start von {{PRODUCT_NAME}} planen.
+    title: "Support: Wege von heute und Support-Zugang im Produkt"
+    summary: Welche Wege zu uns heute offen sind und wie der Support-Zugang in {{PRODUCT_NAME}} funktioniert, nämlich nur mit Ihrer Zustimmung und auf Zeit.
     body: |
-      Ob Fragen zum Produkt, zu den Tarifen oder zur Technik: Unser Support-Team hilft Ihnen weiter. Das Formular ist noch eine Vorschau. Bis es angeschlossen ist, erreichen Sie uns per E-Mail. Technische Fragen können Sie auch öffentlich auf GitHub stellen, wo die Antwort später anderen ebenfalls nützt.
+      Einen Support-Desk gibt es noch nicht, weil noch keine Umgebung installiert ist. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+
+      Das Formular auf dieser Seite ist eine Vorschau und sendet heute nichts. Technische Fragen stellen Sie öffentlich in unseren Code-Repositorys. Dort nützt die Antwort später auch anderen.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Support-Anfrage senden
-        intro: Wir antworten werktags von 9 bis 18 Uhr. Im Tarif Kurumsal ist nach dem Start eine Antwort innerhalb von vier Stunden vorgesehen.
+        intro: Das Formular ist noch nicht angeschlossen. Ihre Eingaben verlassen Ihr Gerät nicht. Feste Antwortzeiten gibt es noch nicht.
       - id: wege
         layout: cards
         heading: Wege, die heute offen sind
         items:
           - title: Technische Fragen
             icon: open
-            text: Technische Fragen stellen Sie öffentlich auf GitHub. Dort verfolgen Sie auch jede Änderung am Code, Zeile für Zeile.
+            text: Technische Fragen stellen Sie öffentlich in unseren Code-Repositorys. Dort verfolgen Sie auch jede Änderung am Code, Zeile für Zeile.
             link:
-              label: Zur GitHub-Organisation
+              label: Zu den Code-Repositorys
               href: "{{GITHUB_ORG_URL}}"
           - title: Fehler auf dieser Website
             icon: log
@@ -32,40 +34,41 @@ translations:
             link:
               label: Fehler melden
               href: "{{SITE_ISSUES_URL}}"
-          - title: Support im Panel
-            icon: support
-            status: planned
-            text: Nach dem Start stellen Sie Anfragen direkt im Panel, also dort, wo die Frage entsteht. Die Antwortzeiten richten sich nach Ihrem Tarif.
+          - title: Sicherheitslücken
+            icon: shield
+            text: Sicherheitslücken melden Sie bitte vertraulich und nicht öffentlich. Ihre Meldung sieht nur das Projektteam.
+            link:
+              label: Lücke vertraulich melden
+              href: "{{SECURITY_REPORT_URL}}"
       - id: kanaele
         layout: iconlist
-        demo: true
-        heading: Support-Kanäle nach dem Start
-        intro: Sobald {{PRODUCT_NAME}} live ist, erreichen Sie uns auf dem Weg, der zu Ihrer Frage passt. Diese Kanäle sind geplant.
+        heading: So funktioniert der Support-Zugang im Produkt
+        intro: Das Support-Team sieht Daten Ihres Unternehmens nur, wenn Sie zustimmen. Der Code dafür gehört zur Lieferstufe Unternehmenseinsatz und ist im Hauptzweig. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise).
         items:
-          - icon: support
-            title: Anfrage im Panel
-            text: Direkt dort, wo die Frage entsteht, mit dem Kontext, den wir für eine schnelle Antwort brauchen.
-          - icon: link
-            title: E-Mail
-            text: support@example.com für alles, was nicht in ein Formular passt.
-          - icon: phone
-            title: Telefon
-            text: +49 30 1234567, werktags von 9 bis 18 Uhr, für Kunden in den Tarifen Büyüme und Kurumsal.
-          - icon: learn
-            title: Wissensdatenbank
-            text: Anleitungen und Antworten zum Nachlesen, auch um sechs Uhr morgens.
-          - icon: open
-            title: Community auf GitHub
-            text: Technische Fragen öffentlich stellen, damit die Antwort auch anderen hilft.
+          - icon: key
+            title: Nur mit Ihrer Zustimmung
+            text: Das Support-Team fragt den Zugang für eine Umgebung und einen Zweck an. Erst Ihre Freigabe öffnet ihn.
+          - icon: people
+            title: Keine Freigabe in eigener Sache
+            text: Niemand kann die eigene Anfrage freigeben. Eine Freigabe aus einem anderen Unternehmen lehnt das System ab.
           - icon: clock
-            title: Statusseite
-            text: Störungen und Wartungsfenster auf einen Blick, bevor Sie danach fragen müssen.
+            title: Feste Zeitfenster
+            text: Sie geben den Zugang für 3, 6, 12 oder 24 Stunden frei. Danach endet die Sitzung von selbst.
+          - icon: lock
+            title: Ticket für einen einzigen Einsatz
+            text: Das Support-Team startet mit einem Ticket, das nur einmal und nur 60 Sekunden lang gilt.
+          - icon: shield
+            title: Prüfung bei jeder Anfrage
+            text: Der Server prüft Ihre Zustimmung bei jeder einzelnen Anfrage neu.
+          - icon: log
+            title: Jederzeit beenden
+            text: Ziehen Sie Ihre Zustimmung zurück, endet die Sitzung sofort. Das System hält den Grund fest.
       - id: passende-betreuung
         layout: band
         align: center
         image: service-care
         heading: "Die Betreuung, die zu Ihrem Betrieb passt"
-        intro: "Manche Teams brauchen nur eine kurze Antwort, andere eine feste Ansprechperson. Erzählen Sie uns, wie Ihr Alltag aussieht, und wir empfehlen den Tarif, der wirklich trägt."
+        intro: "Support-Stufen und Antwortzeiten gibt es noch nicht. Erzählen Sie uns trotzdem, wie Ihr Alltag aussieht. Dann wissen wir, was Ihr Team später braucht."
         links:
           - label: "Beratung anfragen"
             to: page:contact
@@ -74,125 +77,132 @@ translations:
             to: service:betreuung
       - id: stufen
         layout: comparison
-        demo: true
-        heading: Support je Tarif
-        intro: Wie schnell und auf welchem Weg Sie Hilfe erhalten, richtet sich nach Ihrem Tarif. Die Werte sind Vorschläge und noch nicht vertraglich festgelegt.
-        columns: [Leistung, Başlangıç, Büyüme, Kurumsal]
+        heading: Wer beim Support-Zugang was darf
+        intro: Die Tabelle zeigt die Regeln, die der Code festlegt. Sie gelten für jede Support-Sitzung.
+        columns: [Schritt, Support-Team, Ihr Unternehmen]
         rows:
-          - [Anfragen im Panel, "yes", "yes", "yes"]
-          - [Support per E-Mail, "yes", "yes", "yes"]
-          - [Erste Antwort, 2 Werktage, 1 Werktag, 4 Stunden]
-          - [Telefonischer Support, "no", "partial", "yes"]
-          - [Feste Ansprechperson, "no", "no", "yes"]
-          - [Begleitete Updates, "no", "partial", "yes"]
+          - [Zugang für einen Zweck anfragen, "yes", "no"]
+          - [Anfrage freigeben, "no", "yes"]
+          - ["Dauer wählen (3, 6, 12 oder 24 Stunden)", "no", "yes"]
+          - [Zustimmung jederzeit zurückziehen, "no", "yes"]
+          - [Eigene Anfrage freigeben, "no", "no"]
+          - [Nach Ablauf der Zeit weiterarbeiten, "no", "no"]
       - id: fragen
         layout: faq
         heading: Häufige Fragen
         items:
           - title: Kann ich {{PRODUCT_NAME}} schon nutzen?
             text: |
-              Noch nicht. Wir entwickeln das Produkt gerade.
+              Noch nicht. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
 
-              Ein Starttermin ist nicht angekündigt. Den Fortschritt verfolgen Sie in der [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan).
+              Den Fortschritt verfolgen Sie in der [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan).
           - title: Wo werden unsere Daten gespeichert?
             text: |
-              Die Plattformdaten sollen in Rechenzentren in Deutschland und Finnland (EU) liegen. Nach dem türkischen Datenschutzgesetz KVKK gilt das als Übermittlung ins Ausland.
+              Die Plattform soll bei einem europäischen Cloud-Anbieter laufen. Nach dem türkischen Datenschutzgesetz KVKK gilt das als Übermittlung ins Ausland. Echte personenbezogene Daten aus der Türkei verarbeiten wir erst, wenn eine Schutzmaßnahme dafür besteht.
 
               Die Daten jedes Unternehmens liegen in einer eigenen Datenbank.
           - title: Ist {{PRODUCT_NAME}} Open Source?
             text: |
-              Ja. Der eigene Code steht unter der MIT-Lizenz. Die Software, auf der er aufbaut, hat eigene Lizenzen. Die vollständige Liste steht auf der Seite [Über uns](page:company#lizenzen).
+              Ja. Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. Die Personalanwendung für die Türkei steht unter GPL-3.0. Die vollständige Liste steht auf der Seite [Über uns](page:company#lizenzen).
           - title: Welche Anwendungen wird es geben?
             text: |
-              Den Anfang macht [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen. CRM und Webshop sind für eine spätere Phase geplant.
-          - title: Wie wird der KI-Assistent kontrolliert?
+              Den Anfang macht [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen in der Türkei. Die Anwendung verwaltet Urlaubsanträge mit Freigabe und ist in Arbeit. CRM und Webshop sind geplant und noch nicht im Code.
+          - title: Wie wird die KI kontrolliert?
             text: |
-              Der Assistent schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei, und der Server prüft diese Freigabe.
+              Die KI schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei. Der Server baut die Vorschau bei der Freigabe neu auf und lehnt ab, wenn sich etwas geändert hat.
 
-              Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr, und protokolliert jede Aktion. Mehr dazu im [Leitfaden zur Freigabe](resource:ai-approval).
+              Die KI arbeitet mit Ihren Berechtigungen, nie mit mehr, und jede Aktion steht im Protokoll. Mehr dazu lesen Sie unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval) und im [Leitfaden zur Freigabe](resource:ai-approval).
           - title: Was kosten die Tarife?
             text: |
-              Die Preise sind vorläufig. Die endgültige Preisliste ist noch nicht veröffentlicht. Die Tarife heißen Başlangıç, Büyüme und Kurumsal, dazu kommt eine Testphase. Details stehen bei den [Tarifen der Plattform](product:platform#preise).
+              Starter kostet 400 US-Dollar pro Monat. Growth kostet 750 US-Dollar pro Monat. Den Preis für Enterprise nennen wir im Angebot. Die Testphase Trial dauert 14 Tage und ist kostenlos. Buchen können Sie erst, wenn die Umgebungen installiert sind. Die Grenzen der Tarife stehen bei den [Tarifen der Plattform](product:platform#preise).
           - title: Gibt es eine Testphase?
             text: |
-              Ja. Laut Projektunterlagen dauert die Testphase 14 Tage. Danach wählen Sie einen kostenpflichtigen Tarif.
+              Ja. Die Testphase dauert 14 Tage. Danach können Sie die Anwendung nur noch lesen, bis Sie einen Tarif wählen.
           - title: Was passiert mit meinen Daten, wenn ich kündige?
             text: |
-              Sie sollen Ihre Daten als verschlüsselte Sicherung herunterladen können. Diese Funktion ist geplant.
+              Ein Administrator fordert alle Datensätze und Anhänge des Unternehmens als ein Paket an. Nur diese Person kann das Paket herunterladen.
 
-              Nach der Kündigung wird Ihre Umgebung archiviert. Nach 30 Tagen werden die Sicherungen gelöscht.
+              Wird das Unternehmen geschlossen, enden alle Zugänge und Sitzungen. Freigabelinks zeigen dann nichts mehr. Die Daten bleiben dabei erhalten.
           - title: Was ist {{IDENTITY_NAME}}?
             text: |
-              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} soll außerdem als eigenständiges Produkt angeboten werden.
+              {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich über den offenen Standard OIDC bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} hat eine [eigene Website]({{IDENTITY_SITE_URL}}).
           - title: Kann ich meine eigene Domain nutzen?
             text: |
-              Das ist geplant. Zunächst erhält Ihre Umgebung eine Adresse unter der Domain der Plattform. Später verbinden Sie Ihre eigene Domain über einen DNS-Eintrag.
+              Ja, der Code dafür ist fertig. Sie belegen den Besitz Ihrer Domain mit einem DNS-TXT-Eintrag. Die Prüfaufgabe gilt einmal und 24 Stunden lang. Eine Domain, die schon zu einer anderen Umgebung gehört, lehnt das System ab.
+          - title: Kann das Support-Team unsere Daten sehen?
+            text: |
+              Nur mit Ihrer Zustimmung. Sie geben den Zugang für 3, 6, 12 oder 24 Stunden frei. Der Server prüft die Zustimmung bei jeder Anfrage neu.
+
+              Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise).
           - title: Wie verfolge ich die Entwicklung?
             text: |
-              Die [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan) zeigt die Reihenfolge der Phasen. Die [Website für Entwickler]({{DEV_SITE_URL}}) erklärt die Technik. Auf [GitHub]({{GITHUB_ORG_URL}}) sehen Sie den Code.
+              Die [Roadmap]({{DEV_SITE_URL}}de/ressourcen/fahrplan) zeigt die Reihenfolge der Lieferstufen. Die [Website für Entwickler]({{DEV_SITE_URL}}) erklärt die Technik. In den [öffentlichen Code-Repositorys]({{GITHUB_ORG_URL}}) sehen Sie den Code.
   en-GB:
     status: published
-    title: "Support: answers for today, channels for tomorrow"
-    summary: Where you can find answers today, and which support channels are planned for {{PRODUCT_NAME}} once the product launches.
+    title: "Support: channels today and support access in the product"
+    summary: Which channels to us are open today, and how support access works in {{PRODUCT_NAME}}, namely only with your consent and for a limited time.
     body: |
-      Account, billing or technology: once the product launches, our support team will help. The form is still a preview, so please write to us by email for now. You can also ask technical questions in public on GitHub, where the answer may help someone else later on.
+      There is no support desk yet, because no environment is installed yet. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
+
+      The form on this page is a preview and sends nothing today. You can ask technical questions in public in our code repositories, where the answer may help someone else later on.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Send a support request
-        intro: We answer on working days from 9am to 6pm. Once the product launches, customers on the Kurumsal plan will receive a reply within four hours.
+        intro: The form is not connected yet. What you enter does not leave your device. There are no fixed response times yet.
       - id: wege
         layout: cards
         heading: Channels open today
         items:
           - title: Technical questions
             icon: open
-            text: Ask technical questions in public on GitHub. There you can also follow every change to the code, line by line.
+            text: Ask technical questions in public in our code repositories. There you can also follow every change to the code, line by line.
             link:
-              label: Go to the GitHub organisation
+              label: Go to the code repositories
               href: "{{GITHUB_ORG_URL}}"
           - title: Problems with this website
             icon: log
-            text: If something on this website misbehaves, report it in the website's code repository. Every report makes it a little better.
+            text: If something on this website does not work, report it in the website's code repository. Every report makes it a little better.
             link:
               label: Report a problem
               href: "{{SITE_ISSUES_URL}}"
-          - title: Support in the panel
-            icon: support
-            status: planned
-            text: After launch you will open requests right in the panel, where the question arises. Response times will depend on your plan.
+          - title: Security flaws
+            icon: shield
+            text: Please report security flaws in confidence, not in public. Only the project team sees your report.
+            link:
+              label: Report a flaw in confidence
+              href: "{{SECURITY_REPORT_URL}}"
       - id: kanaele
         layout: iconlist
-        demo: true
-        heading: Support channels after launch
-        intro: Once {{PRODUCT_NAME}} is live, you will reach us by whichever route suits your question. These channels are planned.
+        heading: How support access works in the product
+        intro: The support team sees your company's data only if you consent. The code for this belongs to the Enterprise delivery stage and is in the main branch. Read more under [Your company stays in control](feature:enterprise).
         items:
-          - icon: support
-            title: Request in the panel
-            text: Right where the question arises, with the context we need to answer quickly.
-          - icon: link
-            title: Email
-            text: support@example.com for anything that will not fit into a form.
-          - icon: phone
-            title: Telephone
-            text: +49 30 1234567, on working days from 9am to 6pm, for customers on the Büyüme and Kurumsal plans.
-          - icon: learn
-            title: Knowledge base
-            text: Guides and answers to look up, even at six in the morning.
-          - icon: open
-            title: Community on GitHub
-            text: Ask technical questions in public, so the answer helps others too.
+          - icon: key
+            title: Only with your consent
+            text: The support team requests access to one environment for one purpose. Only your approval opens it.
+          - icon: people
+            title: No approving your own request
+            text: Nobody can approve their own request. The system refuses an approval from another company.
           - icon: clock
-            title: Status page
-            text: Incidents and maintenance windows at a glance, before you have to ask.
+            title: Fixed time windows
+            text: You approve access for 3, 6, 12 or 24 hours. After that, the session ends by itself.
+          - icon: lock
+            title: A single-use ticket
+            text: The support team starts with a ticket that works only once and only for 60 seconds.
+          - icon: shield
+            title: Checked on every request
+            text: The server checks your consent again on every single request.
+          - icon: log
+            title: End it at any time
+            text: If you withdraw your consent, the session ends at once. The system records the reason.
       - id: passende-betreuung
         layout: band
         align: center
         image: service-care
         heading: "Support that fits the way you work"
-        intro: "Some teams need only a quick answer, others a dedicated contact. Tell us what your working day looks like, and we will recommend the plan that genuinely fits."
+        intro: "There are no support levels or response times yet. Tell us anyway what your working day looks like. Then we know what your team will need later."
         links:
           - label: "Ask for advice"
             to: page:contact
@@ -201,186 +211,197 @@ translations:
             to: service:betreuung
       - id: stufen
         layout: comparison
-        demo: true
-        heading: Support by plan
-        intro: How quickly and by which route you receive help depends on your plan. These figures are proposals and not yet contractually agreed.
-        columns: [Service, Başlangıç, Büyüme, Kurumsal]
+        heading: Who may do what with support access
+        intro: The table shows the rules the code sets. They apply to every support session.
+        columns: [Step, Support team, Your company]
         rows:
-          - [Requests in the panel, "yes", "yes", "yes"]
-          - [Support by email, "yes", "yes", "yes"]
-          - [First response, 2 working days, 1 working day, 4 hours]
-          - [Telephone support, "no", "partial", "yes"]
-          - [Named contact, "no", "no", "yes"]
-          - [Guided updates, "no", "partial", "yes"]
+          - [Request access for a purpose, "yes", "no"]
+          - [Approve the request, "no", "yes"]
+          - ["Choose the duration (3, 6, 12 or 24 hours)", "no", "yes"]
+          - [Withdraw consent at any time, "no", "yes"]
+          - [Approve your own request, "no", "no"]
+          - [Keep working after the time is up, "no", "no"]
       - id: fragen
         layout: faq
         heading: Frequently asked questions
         items:
           - title: Can I use {{PRODUCT_NAME}} yet?
             text: |
-              Not yet. The product is still being developed and is not available.
+              Not yet. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
 
-              No launch date has been announced. You can follow progress on the [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap).
+              You can follow progress on the [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap).
           - title: Where will our data be stored?
             text: |
-              Platform data is planned to be stored in data centres in Germany and Finland (EU). Under the Turkish data protection law KVKK, this counts as a transfer abroad.
+              The platform is to run with a European cloud provider. Under the Turkish data protection law, the KVKK, that counts as a transfer abroad. We will process real personal data from Türkiye only once a safeguard for it is in place.
 
-              Each company's data sits in its own database.
+              Each company's data sits in a database of its own.
           - title: Is {{PRODUCT_NAME}} open source?
             text: |
-              Yes. Our own code is released under the MIT licence. The software it builds on keeps its own licences. The full list is on the [about us](page:company#lizenzen) page.
+              Yes. The core is released under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. The HR application for Türkiye is under GPL-3.0. The full list is on the [about us](page:company#lizenzen) page.
           - title: Which applications will there be?
             text: |
-              First comes [{{FIRST_APP_NAME}}](product:hrms-tr) for human resources. CRM and Webshop are planned for a later phase.
-          - title: How is the AI assistant controlled?
+              [{{FIRST_APP_NAME}}](product:hrms-tr) comes first, for HR in Türkiye. It handles leave requests with approval and is in development. CRM and webshop are planned and not in the code yet.
+          - title: How is the AI kept under control?
             text: |
-              The assistant only proposes. Before a record changes, a person approves, and the server checks that approval.
+              The AI only makes proposals. Before a record changes, a person approves the change. The server rebuilds the preview at approval and refuses if anything has changed.
 
-              The assistant works with your permissions, never more, and logs every action. Read more in the [guide to approvals](resource:ai-approval).
-          - title: What do the plans cost?
+              The AI works with your permissions, never more, and every action is logged. Read more under [AI proposes, people decide](feature:ai-approval) and in the [approval guide](resource:ai-approval).
+          - title: How much do the plans cost?
             text: |
-              The prices are provisional. The final price list has not been published yet. The plans are called Başlangıç (Starter), Büyüme (Growth) and Kurumsal (Enterprise), and there is also a trial. Details are on the [platform plans](product:platform#preise) page.
+              Starter costs 400 US dollars per month. Growth costs 750 US dollars per month. We give the Enterprise price in the offer. The Trial lasts 14 days and is free. You can book only once the environments are installed. The plan limits are listed under the [platform plans](product:platform#preise).
           - title: Is there a trial?
             text: |
-              Yes. According to the project documents, the trial lasts 14 days. After that you choose a paid plan.
-          - title: What happens to my data if I leave?
+              Yes. The trial lasts 14 days. After that, you can only read the application until you choose a plan.
+          - title: What happens to my data if I cancel?
             text: |
-              You will be able to download your data as an encrypted backup. This feature is planned.
+              An administrator requests all records and attachments of the company as one package. Only that person can download the package.
 
-              After you leave, your site is archived. After 30 days the backups are deleted.
+              When the company is closed, all access and sessions end. Share links then show nothing. The data is kept.
           - title: What is {{IDENTITY_NAME}}?
             text: |
-              {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application. {{IDENTITY_NAME}} will also be offered as a product in its own right.
+              {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application through the open standard OIDC. {{IDENTITY_NAME}} has [a website of its own]({{IDENTITY_SITE_URL}}).
           - title: Can I use my own domain?
             text: |
-              That is planned. At first your site gets an address under the platform's domain. Later you connect your own domain with a DNS record.
-          - title: How can I follow progress?
+              Yes, the code for this is done. You prove ownership of your domain with a DNS TXT record. The challenge works once and for 24 hours. The system refuses a domain that already belongs to another environment.
+          - title: Can the support team see our data?
             text: |
-              The [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap) shows the order of the phases. The [developer site]({{DEV_SITE_URL}}) explains the technology. On [GitHub]({{GITHUB_ORG_URL}}) you can read the code.
+              Only with your consent. You approve access for 3, 6, 12 or 24 hours. The server checks the consent again on every request.
+
+              Read more under [Your company stays in control](feature:enterprise).
+          - title: How can I follow development?
+            text: |
+              The [roadmap]({{DEV_SITE_URL}}en-gb/resources/roadmap) shows the order of the delivery stages. The [developer website]({{DEV_SITE_URL}}) explains the technology. The [public code repositories]({{GITHUB_ORG_URL}}) show the code.
   tr-TR:
     status: published
-    title: "Destek: bugünün yanıtları, yarının yolları"
-    summary: Bugün yanıtları nerede bulabileceğinizi ve ürün yayına girdiğinde {{PRODUCT_NAME}} için hangi destek yollarının planlandığını bu sayfada okuyabilirsiniz.
+    title: Destek yolları ve üründe destek erişimi
+    summary: Bize bugün hangi yollarla ulaşabileceğinizi okuyun. Üründe destek ekibi verinizi yalnız sizin onayınızla ve kısa bir süre için görür.
     body: |
-      Sorunuz ister teknik bir konuyla, ister bu siteyle ilgili olsun, ekibimiz size yardımcı olur. Bize e-postayla yazın. Teknik sorularınızı GitHub'da herkese açık olarak da sorabilirsiniz. Orada verilen yanıt, ileride başka birinin de işine yarar.
+      Henüz hiçbir ortam kurulmadı. Bu yüzden bir destek masası da yok. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+
+      Bu sayfadaki form bir önizlemedir. Form bugün hiçbir şey göndermez. Teknik sorularınızı kod depolarımızda herkese açık olarak sorabilirsiniz. Oradaki yanıt ileride başkalarının da işine yarar.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Destek talebi gönderin
-        intro: Hafta içi 09.00 ile 18.00 arasında yanıt veririz. Kurumsal plandaki müşterilerin dört saat içinde yanıt alması planlanıyor.
+        intro: Bu form henüz bağlı değil. Yazdıklarınız cihazınızdan çıkmaz. Belli bir yanıt süresi henüz yok.
       - id: wege
         layout: cards
         heading: Bugün açık olan yollar
         items:
           - title: Teknik sorular
             icon: open
-            text: Teknik sorularınızı GitHub'da herkese açık olarak sorabilirsiniz. Koddaki her değişikliği de orada satır satır izlersiniz.
+            text: Teknik sorularınızı kod depolarımızda herkese açık olarak sorabilirsiniz. Koddaki her değişikliği de orada satır satır izlersiniz.
             link:
-              label: GitHub sayfasına git
+              label: Kod depolarına gidin
               href: "{{GITHUB_ORG_URL}}"
           - title: Bu sitedeki hatalar
             icon: log
-            text: Bu sitede bir şey takılırsa, sorunu sitenin kod deposunda bildirin. Her bildirim siteyi biraz daha iyi yapar.
+            text: Bu sitede bir şey çalışmazsa sorunu sitenin kod deposunda bildirin. Her bildirim siteyi biraz daha iyi yapar.
             link:
-              label: Hata bildir
+              label: Hata bildirin
               href: "{{SITE_ISSUES_URL}}"
-          - title: Panelden destek
-            icon: support
-            status: planned
-            text: Ürün yayına girdikten sonra destek taleplerini doğrudan panelden, yani sorunun doğduğu yerden açacaksınız. Yanıt süreleri planınıza göre belirlenecek.
+          - title: Güvenlik açıkları
+            icon: shield
+            text: Güvenlik açıklarını herkese açık yazmayın. Açıkları bize gizlice bildirin. Bildiriminizi yalnız proje ekibi görür.
+            link:
+              label: Açığı gizlice bildirin
+              href: "{{SECURITY_REPORT_URL}}"
       - id: kanaele
         layout: iconlist
-        demo: true
-        heading: Açılıştan sonra destek kanalları
-        intro: "{{PRODUCT_NAME}} canlıya geçtiğinde, sorunuza en uygun yoldan bize ulaşacaksınız. Aşağıdaki kanallar planlanıyor."
+        heading: Üründe destek erişimi nasıl işler?
+        intro: Destek ekibi şirketinizin verisini yalnız sizin onayınızla görür. Bu özelliğin kodu kurumsal kullanım aşamasına aittir. Kod ana dalda. Ayrıntıları [Kontrol şirketinizde kalır](feature:enterprise) sayfasında okuyabilirsiniz.
         items:
-          - icon: support
-            title: Panelden talep
-            text: Sorunun doğduğu yerde, hızlı bir yanıt için ihtiyaç duyduğumuz bağlamla birlikte.
-          - icon: link
-            title: E-posta
-            text: Bir forma sığmayan her şey için support@example.com adresi.
-          - icon: phone
-            title: Telefon
-            text: +49 30 1234567, iş günlerinde 09.00 ile 18.00 arasında, Büyüme ve Kurumsal planlarındaki müşteriler için.
-          - icon: learn
-            title: Bilgi bankası
-            text: Sabahın altısında da okuyabileceğiniz kılavuzlar ve yanıtlar.
-          - icon: open
-            title: GitHub topluluğu
-            text: Teknik soruları herkese açık sorun ki yanıt başkalarının da işine yarasın.
+          - icon: key
+            title: Yalnız sizin onayınızla
+            text: Destek ekibi bir ortam ve bir amaç için erişim ister. Erişimi ancak sizin onayınız açar.
+          - icon: people
+            title: Kendi isteğine onay yok
+            text: Kimse kendi isteğini onaylayamaz. Sistem başka bir şirketten gelen onayı reddeder.
           - icon: clock
-            title: Durum sayfası
-            text: Arızalar ve bakım saatleri, siz sormak zorunda kalmadan tek bakışta.
+            title: Belli süreler
+            text: Erişimin süresini siz seçersiniz. Süre 3, 6, 12 ya da 24 saattir. Süre bitince oturum kendiliğinden kapanır.
+          - icon: lock
+            title: Tek kullanımlık giriş kodu
+            text: Destek ekibi tek kullanımlık bir giriş koduyla başlar. Bu kod yalnız 60 saniye geçerlidir.
+          - icon: shield
+            title: Her istekte denetim
+            text: Sunucu onayınızı her istekte yeniden denetler.
+          - icon: log
+            title: İstediğiniz an bitirin
+            text: Onayınızı geri alırsanız oturum hemen kapanır. Sistem kapanma nedenini kaydeder.
       - id: passende-betreuung
         layout: band
         align: center
         image: service-care
         heading: "İşletmenize uyan destek"
-        intro: "Bazı ekipler yalnızca kısa bir yanıta ihtiyaç duyar, bazılarıysa kendilerine ayrılmış bir irtibat kişisine. İş gününüzün nasıl geçtiğini anlatın, size gerçekten uyacak planı önerelim."
+        intro: Destek düzeyleri ve yanıt süreleri henüz yok. Yine de iş gününüzün nasıl geçtiğini bize anlatın. Böylece ekibinizin ileride neye ihtiyaç duyacağını öğreniriz.
         links:
-          - label: "Danışmanlık iste"
+          - label: "Danışmanlık isteyin"
             to: page:contact
             query: { intent: sales }
-          - label: "Bakım ve desteği incele"
+          - label: "Bakım ve desteği inceleyin"
             to: service:betreuung
       - id: stufen
         layout: comparison
-        demo: true
-        heading: Plana göre destek
-        intro: Yardımı ne kadar hızlı ve hangi yoldan alacağınız planınıza bağlıdır. Bu değerler birer öneridir, henüz sözleşmeye bağlanmadı.
-        columns: [Hizmet, Başlangıç, Büyüme, Kurumsal]
+        heading: Destek erişiminde kim ne yapabilir?
+        intro: Tablo, kodun koyduğu kuralları gösterir. Bu kurallar her destek oturumu için geçerlidir.
+        columns: [Adım, Destek ekibi, Şirketiniz]
         rows:
-          - [Panelden talep, "yes", "yes", "yes"]
-          - [E-postayla destek, "yes", "yes", "yes"]
-          - [İlk yanıt, 2 iş günü, 1 iş günü, 4 saat]
-          - [Telefonla destek, "no", "partial", "yes"]
-          - [Size ayrılmış irtibat kişisi, "no", "no", "yes"]
-          - [Rehberli güncellemeler, "no", "partial", "yes"]
+          - [Bir amaç için erişim ister, "yes", "no"]
+          - [İsteği onaylar, "no", "yes"]
+          - ["Süreyi seçer (3, 6, 12 ya da 24 saat)", "no", "yes"]
+          - [Onayı istediği an geri alır, "no", "yes"]
+          - [Kendi isteğini onaylar, "no", "no"]
+          - [Süre bitince çalışmayı sürdürür, "no", "no"]
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
           - title: "{{PRODUCT_NAME}} şu anda kullanılabilir mi?"
             text: |
-              Henüz değil. Ürün şu anda geliştiriliyor ve kullanıma açık değil.
+              Henüz kullanılamaz. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
 
-              Bir açılış tarihi duyurulmadı. Gelişmeyi [yol haritasından]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) izleyebilirsiniz.
+              Gelişmeyi [yol haritasından]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) izleyebilirsiniz.
           - title: Verilerimiz nerede tutulacak?
             text: |
-              Platform verilerinin Almanya ve Finlandiya'daki veri merkezlerinde (AB) tutulması planlanıyor. KVKK'ya göre bu, yurt dışına veri aktarımı sayılır.
+              Platform Avrupa'da bir bulut sağlayıcısında çalışacak. KVKK, Türkiye'nin kişisel verileri koruma kanunudur. KVKK'ya göre bu bir yurt dışı aktarımıdır. Aktarım için güvence kurulmadan Türkiye'deki gerçek kişisel verileri işlemeyiz.
 
               Her şirketin verisi kendi veri tabanında durur.
           - title: "{{PRODUCT_NAME}} açık kaynak mı?"
             text: |
-              Evet. Kendi kodumuz MIT lisansıyla yayımlanır. Ürünümüzün üzerine kurulduğu yazılımların kendi lisansları vardır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
+              Evet. Ürünün çekirdeği MIT lisansıyla yayımlanır. Barındırma panelinin bir eklentisi AGPL-3.0 lisansını taşır. Türkiye için insan kaynakları uygulaması GPL-3.0 lisansını taşır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
           - title: Hangi uygulamalar olacak?
             text: |
-              İlk adımı insan kaynakları için geliştirilen [{{FIRST_APP_NAME}}](product:hrms-tr) uygulaması atıyor. CRM ve Webshop sonraki bir aşama için planlandı.
-          - title: AI asistanı nasıl denetleniyor?
+              İlk uygulama [{{FIRST_APP_NAME}}](product:hrms-tr) olacak. Bu uygulama Türkiye'deki insan kaynakları işleri içindir. Uygulama onaylı izin taleplerini yönetir. Uygulamanın geliştirmesi sürüyor. CRM ve web mağazası planlandı. Bu ikisi henüz kodda yok.
+          - title: Yapay zekâ nasıl denetleniyor?
             text: |
-              Asistan yalnız öneride bulunur. Bir kayıt değişmeden önce bir kişi onay verir ve sunucu bu onayı denetler.
+              Yapay zekâ yalnız öneri verir. Bir kayıt değişmeden önce bir kişi değişikliği onaylar. Sunucu önizlemeyi onay anında yeniden kurar. Arada bir şey değiştiyse sunucu onayı reddeder.
 
-              Asistan hiçbir zaman sizin yetkilerinizin ötesine geçmez ve her işlemi kayda geçirir. Ayrıntıları [onay rehberinde](resource:ai-approval) bulabilirsiniz.
+              Yapay zekâ sizin yetkilerinizin dışına çıkmaz. Sistem her işlemi kayda geçirir. Ayrıntılar [Yapay zekâ önerir, insan karar verir](feature:ai-approval) sayfasındadır. [Onay rehberi](resource:ai-approval) onayı adım adım anlatır.
           - title: Planların fiyatı ne kadar?
             text: |
-              Fiyatlar geçicidir. Kesin fiyat listesi henüz yayımlanmadı. Planların adları Başlangıç, Büyüme ve Kurumsal. Bunlara bir deneme dönemi ekleniyor. Ayrıntılar [platform planlarında](product:platform#preise) yer alır.
-          - title: Deneme süresi olacak mı?
+              Başlangıç planı ayda 400 ABD doları tutar. Büyüme planı ayda 750 ABD doları tutar. Kurumsal planın fiyatını teklifte yazarız. Deneme planı 14 gün sürer ve ücretsizdir. Ortamlar kurulunca plan satın alabilirsiniz. Planların sınırları [platform planlarında](product:platform#preise) yazar.
+          - title: Deneme süresi var mı?
             text: |
-              Evet. Proje belgelerine göre deneme süresi 14 gündür. Deneme bitince ücretli bir plan seçersiniz.
+              Evet. Deneme süresi 14 gündür. Deneme bitince bir plan seçene kadar uygulamayı yalnız okuyabilirsiniz.
           - title: Ayrılırsam verilerime ne olur?
             text: |
-              Verilerinizi şifrelenmiş bir yedek olarak indirebilmeniz amaçlanıyor. Bu özellik planlandı.
+              Yönetici şirketin bütün kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
 
-              Ayrıldığınızda siteniz arşivlenir. Yedekler 30 gün sonra silinir.
+              Şirket kapanırsa bütün erişimler ve oturumlar biter. Paylaşım bağlantıları artık hiçbir kaydı göstermez. Veriler bu sırada silinmez.
           - title: "{{IDENTITY_NAME}} nedir?"
             text: |
-              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. {{PRODUCT_NAME}} platformundaki bütün uygulamalara {{IDENTITY_NAME}} ile giriş yaparsınız. {{IDENTITY_NAME}} bağımsız bir ürün olarak da sunulacak.
+              {{IDENTITY_NAME}}, projenin kimlik ürünüdür. Bütün uygulamalara bu ürünle giriş yaparsınız. OIDC, güvenli giriş için herkese açık bir standarttır. Kimlik ürünümüz bu standardı kullanır. Ürünün [kendi sitesi]({{IDENTITY_SITE_URL}}) de var.
           - title: Kendi alan adımı kullanabilir miyim?
             text: |
-              Bu özellik planlandı. Siteniz önce platformun alan adı altında bir adres alır. Daha sonra bir DNS kaydıyla kendi alan adınızı bağlayabilirsiniz.
+              Evet, bunun kodu hazır. Alan adının size ait olduğunu bir DNS TXT kaydıyla kanıtlarsınız. Sistemin verdiği kod bir kez ve 24 saat boyunca geçerlidir. Alan adı başka bir ortama aitse sistem onu reddeder.
+          - title: Destek ekibi verimizi görebilir mi?
+            text: |
+              Destek ekibi verinizi yalnız sizin onayınızla görür. Erişimin süresini siz seçersiniz. Süre 3, 6, 12 ya da 24 saattir. Sunucu onayı her istekte yeniden denetler.
+
+              Ayrıntıları [Kontrol şirketinizde kalır](feature:enterprise) sayfasında okuyabilirsiniz.
           - title: Gelişmeleri nasıl izleyebilirim?
             text: |
-              [Yol haritası]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) aşamaların sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [GitHub]({{GITHUB_ORG_URL}}) üzerinde görebilirsiniz.
+              [Yol haritası]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) teslim aşamalarının sırasını gösterir. [Geliştirici sitesi]({{DEV_SITE_URL}}) teknik ayrıntıları anlatır. Kodun kendisini [herkese açık kod depolarımızda]({{GITHUB_ORG_URL}}) görebilirsiniz.

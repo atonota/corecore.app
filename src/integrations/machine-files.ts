@@ -78,7 +78,7 @@ export default function machineFiles(): AstroIntegration {
         const model = buildModel(readContent().collections);
         const errors: string[] = [];
         const entries: SitemapEntry[] = [];
-        for (const route of model.routes.filter((r: any) => !r.system)) {
+        for (const route of model.routes.filter((r: any) => !r.noindex)) {
           const file = join(root, `${route.url}.html`);
           const expected = new URL(route.url, site).href;
           if (!existsSync(file)) {

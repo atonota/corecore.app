@@ -1,0 +1,186 @@
+id: identity-access
+type: feature
+owner: product-owner
+order: 2
+stage: ready
+product_ids: [platform]
+related: [multi-tenancy, security, enterprise]
+translations:
+  de-DE:
+    status: published
+    slug: anmeldung-und-zugriffsrechte
+    title: Sichere Anmeldung, klare Rechte
+    summary: Ihr Team meldet sich über {{IDENTITY_NAME}} an, auch mit Passkey oder zweitem Faktor. Rollen und Rechte legen fest, wer welche Daten sieht.
+    body: |
+      Ihr Team meldet sich über {{IDENTITY_NAME}} bei [der Plattform](product:platform) an. {{IDENTITY_NAME}} ist das Anmeldeprodukt von {{PRODUCT_NAME}}. Die Anmeldung nutzt den offenen Standard OIDC. In Ihrer Firma legen Rollen und Rechte fest, wer was sehen und ändern darf.
+
+      ## Was das für Sie bedeutet
+
+      - Ihre Mitarbeitenden melden sich an einer Stelle an.
+      - Jede Person sieht nur, was ihre Rolle erlaubt.
+      - Die Administratoren der Plattform schützen ihr Konto mit einem starken Schlüssel.
+      - Der Support kommt nur mit Ihrer Zustimmung in Ihre Umgebung.
+
+      ## Arten der Anmeldung
+
+      - Anmeldung mit Passwort. Ein Passwort hat mindestens 12 Zeichen. Die letzten 5 Passwörter sind gesperrt. Wiederholtes Raten blockiert das System.
+      - Anmeldung mit einem Link per E-Mail. Der Link gilt 5 Minuten, nur einmal und nur im selben Browser.
+      - Zweiter Faktor mit TOTP. Eine App auf dem Telefon erzeugt dafür einen 6-stelligen Code.
+      - Passkeys und Hardware-Schlüssel. Die Administratoren der Plattform nutzen sie bei jeder Anmeldung. Ein TOTP-Code reicht für sie nicht.
+      - Bei heiklen Aktionen fragt das System erneut nach der Anmeldung.
+
+      ## Anmeldung über Ihr Firmenkonto
+
+      Ein Identitätsanbieter ist der Dienst, der die Konten Ihrer Mitarbeitenden verwaltet. Ihre Firma kann die Anmeldung über den eigenen Identitätsanbieter vorschreiben. Dafür braucht die Person eine bestätigte E-Mail-Adresse. Alternativ gilt eine genehmigte Ausnahme mit Ablaufdatum. Mehr dazu lesen Sie unter [Kontrolle für Unternehmen](feature:enterprise).
+
+      ## Rechte bis zum einzelnen Feld
+
+      Rechte wirken in drei Stufen:
+
+      1. Die Rolle öffnet eine Aktion.
+      2. Eine Zugriffsregel begrenzt die Datensätze.
+      3. Die Feldstufe sperrt einzelne Felder.
+
+      - Administratoren sehen, warum eine Person ein Recht hat.
+      - Administratoren können nur Rechte vergeben, die sie selbst haben.
+      - Jede Änderung an Rollen und Rechten kommt in ein Protokoll. Die Einträge lassen sich nicht ändern.
+
+      ## Support nur mit Ihrer Zustimmung
+
+      - Der Support öffnet Ihre Umgebung nur, wenn Ihre Firma zustimmt.
+      - Sie wählen ein Zeitfenster von 3, 6, 12 oder 24 Stunden.
+      - Das System prüft die Zustimmung bei jeder Anfrage erneut.
+
+      ## Stand
+
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Fragen zu Anmeldung und Rechten
+        items:
+          - title: Wie melden sich die Administratoren der Plattform an?
+            text: Sie nutzen bei jeder Anmeldung einen Passkey oder einen Hardware-Schlüssel. Ein TOTP-Code reicht für sie nicht.
+          - title: Können wir die Anmeldung über unser Firmenkonto vorschreiben?
+            text: Ja. Ihre Firma kann die Anmeldung über den eigenen Identitätsanbieter vorschreiben.
+          - title: Kann der Support unsere Daten sehen?
+            text: Nur mit Ihrer Zustimmung. Sie wählen ein Zeitfenster von 3, 6, 12 oder 24 Stunden. Das System prüft die Zustimmung bei jeder Anfrage.
+  en-GB:
+    status: published
+    slug: sign-in-and-access-rights
+    title: Safe sign-in, clear rights
+    summary: Your team signs in through {{IDENTITY_NAME}}, also with a passkey or a second factor. Roles and rights decide who sees which data.
+    body: |
+      Your team signs in to [the platform](product:platform) through {{IDENTITY_NAME}}. {{IDENTITY_NAME}} is the sign-in product of {{PRODUCT_NAME}}. Sign-in uses the open standard OIDC. Inside your company, roles and rights decide who may see and change what.
+
+      ## What this means for you
+
+      - Your staff sign in at one place.
+      - Each person sees only what their role allows.
+      - The platform's administrators protect their account with a strong key.
+      - Support enters your environment only with your consent.
+
+      ## Ways to sign in
+
+      - Sign-in with a password. A password has at least 12 characters. The last 5 passwords are blocked. The system stops repeated guessing.
+      - Sign-in with a link by email. The link is valid for 5 minutes, works once and only in the same browser.
+      - A second factor with TOTP. An app on the phone creates a 6-digit code for this.
+      - Passkeys and hardware keys. The platform's administrators use one at every sign-in. A TOTP code is not enough for them.
+      - For sensitive actions the system asks the person to sign in again.
+
+      ## Sign-in through your company account
+
+      An identity provider is the service that holds your staff accounts. Your company can require sign-in through its own identity provider. For this, the person needs a verified email address. As an alternative, an approved exception with an expiry date applies. Read more under [Controls for enterprises](feature:enterprise).
+
+      ## Rights down to a single field
+
+      Rights work on three levels:
+
+      1. The role opens an action.
+      2. An access rule narrows the records.
+      3. The field level closes single fields.
+
+      - Administrators see why a person has a right.
+      - Administrators can grant only rights they hold themselves.
+      - Every change to roles and rights goes into a log. The entries cannot be changed.
+
+      ## Support only with your consent
+
+      - Support opens your environment only when your company agrees.
+      - You choose a window of 3, 6, 12 or 24 hours.
+      - The system checks the consent again on every request.
+
+      ## Status
+
+      The code for these features is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Questions about sign-in and rights
+        items:
+          - title: How do the platform's administrators sign in?
+            text: They use a passkey or a hardware key at every sign-in. A TOTP code is not enough for them.
+          - title: Can we require sign-in through our company account?
+            text: Yes. Your company can require sign-in through its own identity provider.
+          - title: Can support see our data?
+            text: Only with your consent. You choose a window of 3, 6, 12 or 24 hours. The system checks the consent on every request.
+  tr-TR:
+    status: published
+    slug: giris-ve-erisim-haklari
+    title: Güvenli giriş ve açık yetkiler
+    summary: Ekibiniz {{IDENTITY_NAME}} ile giriş yapar. Geçiş anahtarı ve ikinci adım da kullanılabilir. Roller kimin hangi veriyi göreceğini belirler.
+    body: |
+      Ekibiniz [platforma](product:platform) {{IDENTITY_NAME}} ile giriş yapar. {{IDENTITY_NAME}}, {{PRODUCT_NAME}} için giriş ürünüdür. Giriş OIDC ile çalışır. OIDC, giriş için kullanılan açık bir standarttır. Şirketinizde roller ve yetkiler kimin neyi göreceğini belirler.
+
+      ## Bu sizin için ne anlama gelir?
+
+      - Çalışanlarınız tek bir yerden giriş yapar.
+      - Her kişi yalnız rolünün izin verdiği veriyi görür.
+      - Platform yöneticileri hesaplarını güçlü bir anahtarla korur.
+      - Destek ekibi ortamınıza yalnız sizin onayınızla girer.
+
+      ## Giriş yolları
+
+      - Kişi parolayla giriş yapabilir. Parola en az 12 karakter olur. Kişi son 5 parolasını yeniden kullanamaz.
+      - Sistem art arda yapılan yanlış parola denemelerini engeller.
+      - Kişi e-postayla gelen bir bağlantıyla da giriş yapabilir. Bağlantı 5 dakika geçerlidir. Bağlantı yalnız bir kez ve aynı tarayıcıda çalışır.
+      - TOTP, telefondaki bir uygulamanın ürettiği 6 haneli koddur. Kişi bu kodu ikinci adım olarak kullanabilir.
+      - Geçiş anahtarı, parola yerine kullanılan dijital bir anahtardır. Donanım anahtarı, bilgisayara takılan küçük bir güvenlik aracıdır. Platform yöneticileri her girişte bu iki anahtardan birini kullanır. TOTP kodu yöneticiler için yetmez.
+      - Kişi hassas bir işlem yaparsa sistem yeniden giriş ister.
+
+      ## Şirket hesabıyla giriş
+
+      Kimlik sağlayıcı, çalışan hesaplarını tutan hizmettir. Şirketiniz kendi kimlik sağlayıcısıyla girişi zorunlu yapabilir. Bunun için kişinin e-posta adresi onaylı olmalıdır. Onaylı ve süreli bir istisna kaydı da yeterlidir. Ayrıntılar [kurumsal denetim](feature:enterprise) sayfasındadır.
+
+      ## Alana kadar inen yetkiler
+
+      Yetkiler üç katmanda çalışır:
+
+      1. Rol bir işlemi açar.
+      2. Erişim kuralı kayıtları daraltır.
+      3. Alan düzeyi tek tek alanları kapatır.
+
+      - Yönetici, bir kişinin bir yetkiye neden sahip olduğunu görür.
+      - Yönetici yalnız kendi sahip olduğu yetkileri başkasına verebilir.
+      - Sistem rol ve yetki değişikliklerini bir kayda yazar. Bu kayıt sonradan değiştirilemez.
+
+      ## Destek yalnız onayınızla girer
+
+      - Şirketiniz onay verirse destek ekibi ortamınıza girer.
+      - Siz 3, 6, 12 ya da 24 saatlik süre seçersiniz.
+      - Sistem onayı her istekte yeniden denetler.
+
+      ## Bugünkü durum
+
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: fragen
+        layout: faq
+        heading: Giriş ve yetkiler hakkında sorular
+        items:
+          - title: Platform yöneticileri nasıl giriş yapar?
+            text: Platform yöneticileri her girişte geçiş anahtarı ya da donanım anahtarı kullanır. TOTP kodu onlar için yetmez.
+          - title: Şirket hesabıyla girişi zorunlu yapabilir miyiz?
+            text: Evet. Şirketiniz kendi kimlik sağlayıcısıyla girişi zorunlu yapabilir.
+          - title: Destek ekibi verimizi görebilir mi?
+            text: Destek ekibi verinizi yalnız sizin onayınızla görür. Siz 3, 6, 12 ya da 24 saatlik süre seçersiniz.

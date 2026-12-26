@@ -3,7 +3,11 @@
 import { PAGES, DETAILS, LOCALES, LOCALE_CODES, DEFAULT_LOCALE } from '../data/registry.mjs';
 
 /** Listing pages that must not be published without at least one published child. */
-const LISTINGS = { products: 'product', services: 'service', solutions: 'solution', customers: 'customer_story', resources: 'resource', news: 'news_item', careers: 'job' };
+const LISTINGS = { products: 'product', platform: 'feature', services: 'service', solutions: 'solution', customers: 'customer_story', resources: 'resource', news: 'news_item', careers: 'job' };
+
+/** Listings that may have no entries; their list section must then carry an "empty" text. */
+const EMPTY_ALLOWED = new Set(['careers']);
+const LIST_LAYOUT = { job: 'jobs' };
 
 /** Detail type of a record (resources split into news items and other resources). */
 function detailType(collection, record) {
@@ -17,9 +21,12 @@ export function prefixOf(locale) {
   return found.prefix;
 }
 
+/** Content collections with detail pages, in the order their routes are built. */
+export const DETAIL_COLLECTIONS = ['products', 'features', 'services', 'solutions', 'stories', 'resources', 'jobs'];
+
 /**
  * Build the model.
- * @param {Record<string, any[]>} collections record data by collection name (pages, products, services, solutions, stories, resources, jobs)
+ * @param {Record<string, any[]>} collections record data by collection name (pages, products, features, services, solutions, stories, resources, jobs)
  */
 export function buildModel(collections) {
   const routes = [];
@@ -51,13 +58,16 @@ export function buildModel(collections) {
         record,
         tr,
         system: !!page.system,
+        // Sample content (demo: true) is published but never indexed (owner's order, 25 December
+        // 2026): search engines and AI answers see only real content.
+        noindex: !!page.system || !!record.demo,
       });
     }
   }
   for (const id of pageRecords.keys()) if (!PAGES[id]) throw new Error(`Page record "${id}" is not in the registry`);
 
   // Detail records.
-  for (const collection of ['products', 'services', 'solutions', 'stories', 'resources', 'jobs']) {
+  for (const collection of DETAIL_COLLECTIONS) {
     for (const record of collections[collection] || []) {
       const type = detailType(collection, record);
       const template = DETAILS[type];
@@ -77,6 +87,7 @@ export function buildModel(collections) {
           parentKey: `page:${template.parent}`,
           record,
           tr,
+          noindex: !!record.demo,
         });
       }
     }
@@ -95,10 +106,15 @@ export function buildModel(collections) {
     for (const locale of LOCALE_CODES) {
       if (!get(`page:${listing}`, locale)) continue;
       const count = routes.filter((r) => r.type === type && r.locale === locale).length;
-      if (count === 0) throw new Error(`Listing "${listing}" (${locale}) is published but has no published entries`);
+      if (count > 0) continue;
+      // A listing may be empty only when its list section says so in words (careers with no open role,
+      // owner's decision of 26 December 2026). Every other empty listing stops the build.
+      const sections = get(`page:${listing}`, locale).tr.sections || [];
+      const saysEmpty = EMPTY_ALLOWED.has(listing) && sections.some((s) => s.layout === LIST_LAYOUT[type] && s.empty);
+      if (!saysEmpty) throw new Error(`Listing "${listing}" (${locale}) is published but has no published entries`);
     }
   }
-  const relationFields = { product_ids: 'product', service_ids: 'service', solution_ids: 'solution' };
+  const relationFields = { product_ids: 'product', service_ids: 'service', solution_ids: 'solution', related: 'feature' };
   for (const [key, record] of records) {
     for (const [field, type] of Object.entries(relationFields)) {
       for (const id of record[field] || []) {
@@ -120,12 +136,16 @@ export function buildModel(collections) {
     const { locale, record, type } = route;
     const pick = (t, ids) => (ids || []).map((id) => get(`${t}:${id}`, locale)).filter(Boolean);
     const reverse = (t, field) => children(t, locale).filter((r) => (r.record[field] || []).includes(record.id));
-    const out = { products: [], services: [], solutions: [], stories: [], resources: [] };
+    const out = { products: [], features: [], services: [], solutions: [], stories: [], resources: [] };
     if (type === 'product') {
+      out.features = reverse('feature', 'product_ids');
       out.services = reverse('service', 'product_ids');
       out.solutions = reverse('solution', 'product_ids');
       out.stories = reverse('customer_story', 'product_ids');
       out.resources = reverse('resource', 'product_ids');
+    } else if (type === 'feature') {
+      out.products = pick('product', record.product_ids);
+      out.features = pick('feature', record.related);
     } else if (type === 'service') {
       out.products = pick('product', record.product_ids);
       out.solutions = reverse('solution', 'service_ids');

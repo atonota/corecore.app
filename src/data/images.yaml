@@ -790,38 +790,6 @@ portrait-kaya:
   portrait: true
   demo: true
 
-portrait-wren:
-  file: people/portrait-wren.jpg
-  focus: 50% 18%
-  alt:
-    de-DE: "Porträt einer lächelnden Frau vor einer warmtonigen Wand."
-    en-GB: "Portrait of a smiling woman against a warm-toned wall."
-    tr-TR: "Gülümseyen bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: a-smiling-woman-poses-in-front-of-a-wall-xSEFkIAopxA
-    author: "Brooke Balentine"
-    handle: brookebalentine
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-aksoy:
-  file: people/portrait-aksoy.jpg
-  focus: 50% 20%
-  alt:
-    de-DE: "Porträt eines lächelnden Mannes im blauen Hemd."
-    en-GB: "Portrait of a smiling man in a blue shirt."
-    tr-TR: "Mavi gömlekli, gülümseyen bir adamın portresi."
-  credit:
-    provider: unsplash
-    photo: a-man-in-a-blue-shirt-smiling-at-the-camera-zNxOw2JFNKs
-    author: "Danny Postma"
-    handle: dannypostma
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
 portrait-feld:
   file: people/portrait-feld.jpg
   focus: 50% 30%
@@ -850,54 +818,6 @@ portrait-demir:
     photo: a-smiling-woman-poses-for-a-portrait-cdZcNIca4w0
     author: "Brooke Balentine"
     handle: brookebalentine
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-hartmann:
-  file: people/portrait-hartmann.jpg
-  focus: 50% 22%
-  alt:
-    de-DE: "Porträt einer lächelnden Frau in einem Büro."
-    en-GB: "Portrait of a smiling woman in an office."
-    tr-TR: "Ofiste gülümseyen bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: woman-on-focus-photography-SJvDxw0azqw
-    author: "Christina @ wocintechchat.com M"
-    handle: wocintechchat
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-ashdown:
-  file: people/portrait-ashdown.jpg
-  focus: 50% 22%
-  alt:
-    de-DE: "Porträt einer Frau mit Brille im blauen Kleid."
-    en-GB: "Portrait of a woman in glasses and a blue dress."
-    tr-TR: "Gözlüklü, mavi elbiseli bir kadının portresi."
-  credit:
-    provider: unsplash
-    photo: smiling-woman-sitting-on-black-chair-kXmKqYOGA4Y
-    author: "Christina @ wocintechchat.com M"
-    handle: wocintechchat
-    downloaded: "2026-12-01"
-  portrait: true
-  demo: true
-
-portrait-yildiz:
-  file: people/portrait-yildiz.jpg
-  focus: 50% 30%
-  alt:
-    de-DE: "Porträt eines lachenden Mannes mit Schiebermütze und Brille."
-    en-GB: "Portrait of a laughing man in a flat cap and glasses."
-    tr-TR: "Kasketli ve gözlüklü, gülen bir adamın portresi."
-  credit:
-    provider: unsplash
-    photo: man-in-white-button-up-shirt-wearing-gray-knit-cap-6R00V1LgbpI
-    author: "MD Duran"
-    handle: mdesign85
     downloaded: "2026-12-01"
   portrait: true
   demo: true

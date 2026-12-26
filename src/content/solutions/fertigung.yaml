@@ -10,80 +10,121 @@ product_ids:
 service_ids:
   - "einfuehrung"
   - "schulung"
-demo: true
 translations:
   de-DE:
     status: "published"
     slug: "produktion"
     title: "Produktion"
-    summary: "Schichtbetrieb, Urlaubsplanung und Freigaben für Werke, in denen die meisten Menschen an der Maschine arbeiten und nicht am Schreibtisch."
+    summary: "Was die Plattform heute für Werke mit Schichtbetrieb bietet: Urlaub mit Freigabe und Rechte bis aufs Feld. Ein Fertigungsmodul gibt es nicht."
     metric:
-      value: "-45 %"
-      label: "Kurzfristige Schichtwechsel"
+      value: "3"
+      label: "Ebenen für Rechte: Rolle, Datensatzregel und Feld (im Code)"
     body: |
-      ### Für wen?
-      Für Werke mit Schichtbetrieb, in denen die meisten Mitarbeitenden keinen eigenen Computer haben.
+      ## Für wen?
+      Für Werke mit Schichtbetrieb, in denen viele Mitarbeitende keinen eigenen Schreibtisch haben.
 
-      ### Das Problem
-      Urlaub und Schichten werden auf Papier geplant, an der Pinnwand neben der Stempeluhr. Engpässe fallen erst auf, wenn um zwanzig vor sechs eine Linie ohne Besetzung dasteht.
+      ## Das Problem
+      Urlaub wird auf Papier beantragt. Anträge gehen verloren. Später weiß niemand, wer was freigegeben hat.
+
+      ## Was die Plattform heute im Code bietet
+      - Jedes Unternehmen hat eine eigene Datenbank. Kein anderes Unternehmen sieht Ihre Daten. Mehr dazu unter [Jede Firma für sich](feature:multi-tenancy).
+      - Urlaubsanträge mit Freigabe gibt es in [{{FIRST_APP_NAME}}](product:hrms-tr). Die zuständige Führungskraft entscheidet für ihr Team. Die Anwendung ist in Entwicklung.
+      - Rechte reichen bis auf das einzelne Feld. Eine Rolle öffnet eine Aktion. Eine Zugriffsregel grenzt die Datensätze ein. Einzelne Felder lassen sich schließen. Mehr dazu unter [Sichere Anmeldung, klare Rechte](feature:identity-access).
+      - Die Änderungshistorie nimmt nur neue Einträge auf. Niemand kann einen Eintrag später ändern.
+      - Zahlen, Datum und Währung erscheinen im türkischen Format. Telefonnummern werden im Standard E.164 gespeichert. Mehr dazu unter [Gemacht für die Türkei](feature:localisation).
+      - Für eine mobile App ist der Abgleich auf dem Server gebaut. Offline erfasste Daten werden später abgeglichen. Geräte lassen sich registrieren und wieder sperren. Der Test gegen einen laufenden Server steht noch aus.
+
+      ## Was es nicht gibt
+      Ein eigenes Modul für die Fertigung gibt es im Code nicht. Schichtpläne, Maschinendaten und Fertigungsaufträge gehören nicht zum heutigen Umfang. Eigene Module lassen sich mit dem Python-SDK auf dem Server bauen.
+
+      ## Stand
+      Der Code der Plattform ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Der Ansatz in drei Schritten"
         items:
-          - title: "Smartphone zuerst"
-            text: "Mitarbeitende stellen Anträge auf dem eigenen Smartphone, in der Pause oder auf dem Heimweg. Der Gang ins Personalbüro entfällt."
-          - title: "Freigabe nach Schicht"
-            text: "Schichtleitungen sehen Engpässe, bevor sie freigeben. Fehlt in der Frühschicht schon jemand, zeigt das Panel es sofort."
-          - title: "Übersicht"
-            text: "Die Werksleitung sieht alle Abwesenheiten auf einen Blick – Linie für Linie, Woche für Woche."
+          - title: "Antrag stellen"
+            text: "Mitarbeitende stellen den Urlaubsantrag im Panel. Sie sehen dort, wer ihn freigeben wird."
+          - title: "Freigabe im Team"
+            text: "Die Führungskraft entscheidet für ihr Team. Datum und Urlaubsart des Antrags kann sie nicht ändern."
+          - title: "Klare Rechte"
+            text: "Sie legen fest, wer welche Felder sieht. Eine Zugriffsregel kann Datensätze zum Beispiel auf ein Werk eingrenzen."
   en-GB:
     status: "published"
     slug: "manufacturing"
     title: "Manufacturing"
-    summary: "Shift work, leave planning and approvals for plants where most people work at a machine rather than a desk."
+    summary: "What the platform offers plants that run shifts today: leave with approval and rights down to the field. There is no manufacturing module."
     metric:
-      value: "-45%"
-      label: "Short-notice shift changes"
+      value: "3"
+      label: "layers of rights: role, record rule and field (in the code)"
     body: |
-      ### Who is it for?
-      For plants running shifts, where most employees have no computer of their own.
+      ## Who is it for?
+      For plants running shifts, where many employees have no desk of their own.
 
-      ### The problem
-      Leave and shifts are planned on paper, pinned up beside the time clock. Bottlenecks surface only when a line stands unstaffed at twenty to six in the morning.
+      ## The problem
+      Leave is requested on paper. Requests get lost. Later nobody knows who approved what.
+
+      ## What the platform offers in the code today
+      - Every company has its own database. No other company sees your data. More under [Every company on its own](feature:multi-tenancy).
+      - Leave requests with approval are part of [{{FIRST_APP_NAME}}](product:hrms-tr). The responsible manager decides for their team. The application is in development.
+      - Rights reach down to the single field. A role opens an action. An access rule narrows the records. Single fields can be closed. More under [Safe sign-in, clear rights](feature:identity-access).
+      - The change history only accepts new entries. Nobody can change an entry later.
+      - Numbers, dates and currency appear in Turkish format. Phone numbers are stored in the E.164 standard. More under [Made for Türkiye](feature:localisation).
+      - For a mobile app, synchronisation is built on the server. Data captured offline is synchronised later. Devices can be registered and blocked again. The test against a running server is still outstanding.
+
+      ## What does not exist
+      There is no module for manufacturing in the code. Shift plans, machine data and production orders are not part of today's scope. Your own modules can be built with the Python SDK on the server.
+
+      ## Status
+      The platform code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "The approach in three steps"
         items:
-          - title: "Phones first"
-            text: "Employees submit requests on their own phone, during a break or on the way home. No more trips to the HR office."
-          - title: "Approval by shift"
-            text: "Shift leads see bottlenecks before they approve. If the early shift is already a person short, the panel shows it at once."
-          - title: "Overview"
-            text: "Plant management sees every absence at a glance – line by line, week by week."
+          - title: "Submit the request"
+            text: "Employees submit the leave request in the panel. There they see who will approve it."
+          - title: "Approval in the team"
+            text: "The manager decides for their team. They cannot change the dates or the leave type of the request."
+          - title: "Clear rights"
+            text: "You decide who sees which fields. An access rule can narrow records, for example to one plant."
   tr-TR:
     status: "published"
     slug: "uretim"
     title: "Üretim"
-    summary: "Çalışanların çoğunun masa başında değil, makine başında olduğu fabrikalar için vardiya, izin planlama ve onaylar."
+    summary: "Platform vardiyalı fabrikalara bugün onaylı izin ve alan düzeyinde yetki sunar. Üretime özel bir modül yoktur."
     metric:
-      value: "-%45"
-      label: "Son dakika vardiya değişikliği"
+      value: "3"
+      label: "yetki katmanı vardır: rol, kayıt kuralı ve alan"
     body: |
-      ### Kimler için?
-      Vardiyalı çalışan ve çalışanlarının çoğunun kendine ait bir bilgisayarı olmayan fabrikalar için.
+      ## Kimler için?
+      Bu çözüm vardiyalı çalışan fabrikalar içindir. Bu fabrikalarda çalışanların çoğunun kendi masası yoktur.
 
-      ### Sorun
-      İzinler ve vardiyalar kâğıt üzerinde planlanır ve kart okutma cihazının yanındaki panoya asılır. Darboğazlar ancak sabahın altısına yirmi kala bir hat başında kimse yokken ortaya çıkar.
+      ## Sorun
+      İzin kâğıt üzerinde istenir. Talepler kaybolur. Sonra neyi kimin onayladığını kimse bilmez.
+
+      ## Platform bugün kodda neler sunuyor?
+      - Her şirketin ayrı bir veritabanı vardır. Başka hiçbir şirket sizin verinizi görmez. Ayrıntılar [her şirket kendi alanında](feature:multi-tenancy) sayfasındadır.
+      - Onaylı izin talepleri [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasındadır. İlgili yönetici kendi ekibi için karar verir. Uygulama geliştiriliyor.
+      - Yetkiler tek tek alanlara kadar iner. Rol bir işlemi açar. Erişim kuralı kayıtları daraltır. Yönetici tek tek alanları kapatabilir. Ayrıntılar [güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır.
+      - Değişiklik geçmişine yalnız yeni kayıt eklenir. Kimse eski bir kaydı sonradan değiştiremez.
+      - Sayılar, tarihler ve para tutarları Türkiye biçimiyle görünür. Sistem telefon numaralarını E.164 standardıyla saklar. E.164, uluslararası telefon numarası biçimidir. Ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+      - Sunucuda bir mobil uygulama için eşitleme bölümü hazırdır. Eşitleme, internetsiz girilen veriyi sonradan sunucuya taşır. Yönetici cihazları kaydedebilir. Yönetici cihazları yeniden kapatabilir. Çalışan bir sunucuda deneme henüz yapılmadı.
+
+      ## Neler yok?
+      Kodda üretime özel bir modül yoktur. Vardiya planı, makine verisi ve üretim emri bugünkü kapsamda değildir. Geliştiriciler kendi modüllerini sunucuda Python SDK ile yazabilir. SDK, geliştiricilerin kullandığı araç takımıdır.
+
+      ## Bugünkü durum
+      Platformun kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
     sections:
       - id: "ansatz"
         layout: "steps"
         heading: "Üç adımda çözüm"
         items:
-          - title: "Önce telefon"
-            text: "Çalışanlar taleplerini kendi telefonlarından, molada ya da eve dönerken açar. İnsan kaynakları ofisinin kapısını aşındırmak tarihe karışır."
-          - title: "Vardiyaya göre onay"
-            text: "Vardiya amirleri onay vermeden önce darboğazları görür. Sabah vardiyası zaten bir kişi eksikse panel bunu hemen gösterir."
-          - title: "Genel bakış"
-            text: "Fabrika yönetimi bütün izinleri hat hat, hafta hafta tek bakışta görür."
+          - title: "Talebi açma"
+            text: "Çalışan izin talebini panelde açar. Talebi kimin onaylayacağını da orada görür."
+          - title: "Ekipte onay"
+            text: "Yönetici kendi ekibi için karar verir. Yönetici talebin tarihini ve izin türünü değiştiremez."
+          - title: "Açık yetkiler"
+            text: "Kimin hangi alanları göreceğine siz karar verirsiniz. Erişim kuralı kayıtları daraltabilir. Örneğin kayıtları tek bir fabrikayla sınırlayabilir."

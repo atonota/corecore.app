@@ -23,7 +23,7 @@ translations:
       - Die Silbentrennung hängt vom Browser ab.
 
       ### Probleme melden
-      Bitte melden Sie Probleme [im Code-Archiv der Website auf GitHub]({{SITE_ISSUES_URL}}). Nennen Sie dabei die Seite und beschreiben Sie, was nicht funktioniert.
+      Bitte melden Sie Probleme [im öffentlichen Code-Archiv der Website]({{SITE_ISSUES_URL}}). Nennen Sie dabei die Seite und beschreiben Sie, was nicht funktioniert.
   en-GB:
     status: published
     title: Accessibility
@@ -43,11 +43,11 @@ translations:
       - Hyphenation depends on the browser.
 
       ### Report a problem
-      Please report problems [in the website’s code repository on GitHub]({{SITE_ISSUES_URL}}). Tell us which page it is and describe what does not work.
+      Please report problems [in the website’s public code repository]({{SITE_ISSUES_URL}}). Tell us which page it is and describe what does not work.
   tr-TR:
     status: published
     title: Erişilebilirlik
-    summary: Hedefimiz WCAG 2.2 yönergelerinin AA düzeyidir. Nasıl test ettiğimizi, hangi sınırların hâlâ sürdüğünü ve bir sorunu bize nasıl bildirebileceğinizi burada bulabilirsiniz.
+    summary: Hedefimiz WCAG 2.2 yönergelerinin AA düzeyidir. Bu sayfa testlerimizi ve bilinen sınırları anlatır. Bir sorunu nasıl bildireceğinizi de söyler.
     body: |
       ### Hedefimiz
       Bu site, [Web İçeriği Erişilebilirlik Yönergeleri 2.2]({{WCAG_URL}}) belgesinin AA düzeyini karşılamayı hedefler.
@@ -63,4 +63,4 @@ translations:
       - Kelimelerin satır sonunda hecelerinden bölünmesi tarayıcıya göre değişir.
 
       ### Sorun bildirin
-      Sorunları lütfen [sitenin GitHub'daki kod deposunda]({{SITE_ISSUES_URL}}) bildirin. Sorunun hangi sayfada olduğunu yazın ve neyin çalışmadığını anlatın.
+      Sorunları lütfen [sitenin herkese açık kod deposunda]({{SITE_ISSUES_URL}}) bildirin. Sorunun hangi sayfada olduğunu yazın ve neyin çalışmadığını anlatın.

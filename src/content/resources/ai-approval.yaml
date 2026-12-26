@@ -14,62 +14,74 @@ translations:
     status: "published"
     slug: "wie-ki-aktionen-freigegeben-werden"
     title: "Die KI schlägt vor, Sie entscheiden: So läuft eine Freigabe ab"
-    summary: "Der KI-Assistent von {{PRODUCT_NAME}} darf vorschlagen, aber nichts eigenmächtig ändern. Wie aus einer Bitte ein geprüfter Vorschlag wird, wer am Ende entscheidet und was im Protokoll bleibt."
+    summary: "Der KI-Assistent von {{PRODUCT_NAME}} darf vorschlagen, aber nichts eigenmächtig ändern. Wer am Ende entscheidet und was im Protokoll bleibt."
     body: |
-      Ein KI-Assistent, der Daten eigenmächtig ändern dürfte, wäre wie ein Praktikant mit Generalschlüssel. Bei {{PRODUCT_NAME}} bekommt der Assistent keinen Schlüssel. Er macht Vorschläge, und jede Aktion, die Daten schreibt, wartet auf die Freigabe einer angemeldeten Person.
+      Ein KI-Assistent, der Daten eigenmächtig ändern dürfte, wäre wie ein Praktikant mit Generalschlüssel. Bei {{PRODUCT_NAME}} bekommt der Assistent keinen Schlüssel. Er macht Vorschläge. Jede Aktion, die Daten schreibt, wartet auf die Freigabe einer angemeldeten Person.
 
-      ### Der Ablauf in vier Schritten
+      ## Der Ablauf in vier Schritten
       1. Sie geben dem Assistenten eine Aufgabe.
       2. Der Assistent zeigt vorab, welcher Datensatz sich ändern würde und wie.
       3. Sie geben frei oder lehnen ab.
-      4. Der Server prüft die Freigabe und führt die Aktion erst dann aus.
+      4. Der Server baut die Vorschau neu auf und vergleicht sie. Hat sich inzwischen etwas geändert, lehnt er ab. Sonst führt er die Aktion aus.
 
-      ### Was im Protokoll bleibt
-      Vorschlag, Entscheidung und Ergebnis werden protokolliert. Auch ein abgelehnter Vorschlag hinterlässt seine Spur. So bleibt nachvollziehbar, was vorgeschlagen und was verworfen wurde.
+      ## Vier Risikostufen
+      Der Server ordnet jedem Vorschlag eine Stufe von R0 bis R3 zu. Das Modell hat darauf keinen Einfluss. Bei Stufe R3 muss eine zweite Person zustimmen.
 
-      ### Ihre Berechtigungen gelten
-      Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr. Was Sie nicht sehen dürfen, bleibt auch ihm verborgen.
+      ## Was im Protokoll bleibt
+      Das Aktionsprotokoll hält jeden Aufruf, jede Ablehnung, jede Freigabe und jede Rücknahme fest. Auch ein abgelehnter Vorschlag hinterlässt seine Spur. Die Einträge bleiben mindestens 365 Tage erhalten. Eine Rücknahme ist ein neuer Vorschlag, der die alten Werte zurückschreibt.
 
-      {{PRODUCT_NAME}} ist noch nicht verfügbar. Dieser Leitfaden beschreibt, wie die Freigabe gebaut wird.
+      ## Ihre Berechtigungen gelten
+      Der Assistent arbeitet mit Ihren Berechtigungen, nie mit mehr. Was Sie nicht sehen dürfen, bleibt auch ihm verborgen. Geheime Felder und Passwörter erreichen das Modell nie. Personenbezogene Daten maskiert der Server, bevor sie ihn verlassen. Jede Firma kann die KI für ihre Umgebung abschalten.
+
+      ## Stand
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu unter [KI schlägt vor, Menschen entscheiden](feature:ai-approval) und [KI-Modelle wählen, Kosten begrenzen](feature:model-gateway).
   en-GB:
     status: "published"
     slug: "how-ai-actions-are-approved"
     title: "The AI proposes, you decide: how an approval works"
-    summary: "The {{PRODUCT_NAME}} AI assistant may suggest, but it may not change anything on its own. How a request becomes a checked proposal, who has the final word and what stays in the log."
+    summary: "The {{PRODUCT_NAME}} AI assistant may suggest, but it may not change anything on its own. Who has the final word and what stays in the log."
     body: |
-      An AI assistant that changed data on its own would be like a new intern with a master key. In {{PRODUCT_NAME}}, the assistant gets no key at all. It makes proposals, and every action that writes data waits for approval from a signed-in person.
+      An AI assistant that changed data on its own would be like a new intern with a master key. In {{PRODUCT_NAME}}, the assistant gets no key at all. It makes proposals. Every action that writes data waits for approval from a signed-in person.
 
-      ### Four steps
+      ## Four steps
       1. You ask the assistant to carry out a task.
       2. The assistant shows in advance which record would change, and how.
       3. You approve or reject.
-      4. The server checks the approval and only then runs the action.
+      4. The server rebuilds the preview and compares it. If anything has changed in the meantime, it refuses. Otherwise it runs the action.
 
-      ### What stays in the log
-      The proposal, the decision and the result are logged. A rejected proposal leaves its trace too, so it remains clear afterwards what was suggested and what was turned down.
+      ## Four risk levels
+      The server gives every proposal a level from R0 to R3. The model has no say in this. At level R3 a second person must agree.
 
-      ### Your permissions apply
-      The assistant works with your permissions, never more. Whatever you are not allowed to see stays hidden from the assistant as well.
+      ## What stays in the log
+      The action log records every call, every refusal, every approval and every revert. A rejected proposal leaves its trace too. Entries are kept for at least 365 days. A revert is a new proposal that writes the old values back.
 
-      {{PRODUCT_NAME}} is not available yet. This guide describes how the approval step is being built.
+      ## Your permissions apply
+      The assistant works with your permissions, never more. Whatever you are not allowed to see stays hidden from the assistant as well. Secret fields and passwords never reach the model. The server masks personal data before it leaves the server. Every company can switch the AI off for its site.
+
+      ## Status
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [AI proposes, people decide](feature:ai-approval) and [Choose AI models, cap the cost](feature:model-gateway).
   tr-TR:
     status: "published"
     slug: "ai-islemleri-nasil-onaylanir"
-    title: "AI önerir, siz karar verirsiniz: Onay adım adım nasıl işler?"
-    summary: "{{PRODUCT_NAME}} platformunun AI asistanı öneride bulunabilir, ama kendi başına tek bir kaydı bile değiştiremez. Bir isteğin nasıl denetlenmiş bir öneriye dönüştüğünü, son sözü kimin söylediğini ve kayıtta neyin kaldığını anlatıyoruz."
+    title: "Yapay zekâ önerir, siz karar verirsiniz: Onay nasıl işler?"
+    summary: "{{PRODUCT_NAME}} platformunda yapay zekâ asistanı öneri yapar. Asistan kendi başına hiçbir kaydı değiştiremez. Son sözü bir insan söyler."
     body: |
-      Veriyi kendi başına değiştirebilen bir AI asistanı, binanın ana anahtarı eline verilmiş, işe yeni başlamış bir stajyer gibi olurdu. {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan önerir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler.
+      Veriyi kendi başına değiştiren bir yapay zekâ asistanı tehlikeli olurdu. Bu asistan, binanın ana anahtarını taşıyan yeni bir stajyere benzerdi. Bu yüzden {{PRODUCT_NAME}} platformunda asistana hiç anahtar verilmez. Asistan yalnız önerir. Veri yazan her işlem, giriş yapmış bir kişinin onayını bekler.
 
-      ### Dört adımda onay
+      ## Dört adımda onay
       1. Asistandan bir iş istersiniz.
-      2. Asistan, hangi kaydın nasıl değişeceğini önceden önünüze serer.
+      2. Asistan, hangi kaydın nasıl değişeceğini önceden gösterir.
       3. Öneriyi onaylar ya da reddedersiniz.
-      4. Sunucu onayı denetler ve işlemi ancak bundan sonra çalıştırır.
+      4. Sunucu önizlemeyi yeniden kurar ve karşılaştırır. Arada bir şey değiştiyse sunucu işlemi reddeder. Hiçbir şey değişmediyse sunucu işlemi yapar.
 
-      ### Kayıtta ne kalır?
-      Öneri, karar ve sonuç kayda geçer. Reddedilen öneri de iz bırakır. Böylece neyin önerilip neyin geri çevrildiği sonradan da görülür.
+      ## Dört risk düzeyi
+      Sunucu her öneriye bir risk düzeyi verir. Düzeyler R0, R1, R2 ve R3'tür. Yapay zekâ modeli bu düzeyi seçemez. R3 düzeyinde ikinci bir kişinin de onayı gerekir.
 
-      ### Sizin yetkiniz geçerlidir
-      Asistan sizin yetkinizle çalışır, bu yetkinin ötesine geçemez. Sizin göremediğiniz kayıt asistandan da gizli kalır.
+      ## Kayıtta ne kalır?
+      İşlem kaydı her çağrıyı yazar. Kayıt her reddi, her onayı ve her geri almayı da yazar. Reddedilen öneri de iz bırakır. Kayıtlar en az 365 gün saklanır. Geri alma da yeni bir öneridir. Bu öneri eski değerleri geri yazar.
 
-      {{PRODUCT_NAME}} platformu henüz kullanıma açık değil. Bu rehber, onay adımının nasıl kurulduğunu anlatıyor.
+      ## Sizin yetkiniz geçerlidir
+      Asistan sizin yetkinizle çalışır. Asistan bu yetkinin ötesine geçemez. Sizin göremediğiniz kayıt asistandan da gizli kalır. Gizli alanlar ve parolalar modele hiç ulaşmaz. Sunucu kişisel verileri dışarı göndermeden önce gizler. Her şirket kendi sitesinde yapay zekâyı kapatabilir.
+
+      ## Bugünkü durum
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Ayrıntılar [yapay zekâ önerir, insan karar verir](feature:ai-approval) ve [modeli seçin, harcamayı sınırlayın](feature:model-gateway) sayfalarındadır.
