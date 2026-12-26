@@ -198,6 +198,7 @@
   "sitemap.desc.company": "Kim olduğumuz, nasıl çalıştığımız ve bize nasıl ulaşacağınız.",
   "sitemap.desc.trust": "Güvenlik, veri koruma, yönetim ve yatırımcılar.",
   "sitemap.desc.legal": "Yasal metinler, erişilebilirlik ve künye.",
+  "consent.skip": "Çerez ayarlarına geç",
   "consent.title": "Gizliliğiniz, sizin kararınız",
   "consent.text": "Google Tag Manager üç analiz aracını yükler: Google Analytics, Yandex Metrica ve Microsoft Clarity. Araçlar sitenin nasıl kullanıldığını gösterir. Araçlar yalnız onayınızdan sonra yüklenir.",
   "consent.policy": "Çerez politikasını oku",

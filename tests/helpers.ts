@@ -3,10 +3,10 @@ import { buildModel } from '../src/lib/model.mjs';
 import { readContent } from '../scripts/content-data.mjs';
 import { LOCALES } from '../src/data/registry.mjs';
 
-/** The same model the site is built from. */
+/** The same model the site is built from (production: sample content left out). */
 export const model = buildModel(readContent().collections);
 
-// system: a page that is never indexed (thank-you). noindex: system pages and sample records (demo: true).
+// system: a page that is never indexed (thank-you). noindex: system pages (sample records are not built at all).
 export type TestPage = { key: string; id: string; type: string; locale: string; url: string; system: boolean; noindex: boolean };
 
 /** Every published page in every locale (url is relative to the site base, without a trailing slash). */

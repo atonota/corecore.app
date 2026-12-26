@@ -198,6 +198,7 @@
   "sitemap.desc.company": "Who we are, how we work and how to reach us.",
   "sitemap.desc.trust": "Security, data protection, governance and investors.",
   "sitemap.desc.legal": "Legal texts, accessibility and legal notice.",
+  "consent.skip": "Skip to cookie settings",
   "consent.title": "Your privacy, your choice",
   "consent.text": "Google Tag Manager loads Google Analytics, Yandex Metrica and Microsoft Clarity. They show us how the website is used. They load only after your consent.",
   "consent.policy": "Read the cookie policy",

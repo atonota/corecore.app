@@ -113,13 +113,37 @@ test.describe('consent banner', () => {
     expect(await page.evaluate(() => document.activeElement?.hasAttribute('data-consent-open'))).toBe(true);
   });
 
-  test('keyboard: the banner is reachable right after the skip link; Tab reaches accept', async ({ page }) => {
+  // Findability (bulunabilirlik package): the banner comes after the main content in the HTML, so
+  // crawlers and screen readers meet the page first. A second skip link leads keyboard users to it.
+  test('keyboard: a second skip link right after the first leads to the banner; Tab then reaches accept', async ({ page, browserName }) => {
+    const tab = browserName === 'webkit' ? 'Alt+Tab' : 'Tab';
     await open(page, 'de');
     await expect(bannerOpen(page)).toBeVisible();
-    await page.keyboard.press('Tab');
-    await expect(page.locator('.skip-link')).toBeFocused();
-    await page.keyboard.press('Tab');
+    const skip = page.locator('[data-consent-skip]');
+    await expect(skip).toHaveText(messages['de-DE']['consent.skip']);
+    await page.keyboard.press(tab);
+    await expect(page.locator('.skip-link').first()).toBeFocused();
+    await page.keyboard.press(tab);
+    await expect(skip).toBeFocused();
+    await page.keyboard.press('Enter');
+    await expect(page.locator('#consent-title')).toBeFocused();
+    await page.keyboard.press(tab);
     expect(await page.evaluate(() => !!document.activeElement?.closest('[data-consent]'))).toBe(true);
+    await page.getByRole('button', { name: messages['de-DE']['consent.reject'] }).click();
+    await expect(skip).toBeHidden();
+  });
+
+  test('the banner comes after the main content; the raw HTML hides the skip link until a script shows it', async ({ page, request }) => {
+    await open(page, 'de');
+    const following = await page.evaluate(() => {
+      const main = document.querySelector('main')!;
+      const banner = document.querySelector('[data-consent]')!;
+      return !!(main.compareDocumentPosition(banner) & Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+    expect(following).toBe(true);
+    const html = await (await request.get('de')).text();
+    expect(html.indexOf('data-consent ')).toBeGreaterThan(html.indexOf('</main>'));
+    expect(html).toMatch(/<a class="consent-skip" href="#consent-title" data-consent-skip hidden>/);
   });
 
   test('after accepting, the only other host is Google Tag Manager, requested once', async ({ page }) => {

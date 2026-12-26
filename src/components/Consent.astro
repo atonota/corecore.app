@@ -28,7 +28,7 @@ const categories = [
   <div class="wrap consent-inner">
     <div class="consent-body">
     <div class="consent-head consent-text">
-      <h2 id="consent-title">{t(locale, 'consent.title')}</h2>
+      <h2 id="consent-title" tabindex="-1">{t(locale, 'consent.title')}</h2>
       <p>{t(locale, 'consent.text')}</p>
       {
         policy && (
@@ -78,6 +78,7 @@ const categories = [
   /** A stored choice is asked again after twelve months. */
   const MAX_AGE = 365 * 24 * 60 * 60 * 1000;
   const banner = document.querySelector<HTMLElement>('[data-consent]');
+  const skip = document.querySelector<HTMLElement>('[data-consent-skip]');
   if (banner) {
     const panel = banner.querySelector<HTMLElement>('#consent-categories')!;
     const settings = banner.querySelector<HTMLElement>('[data-consent-action="settings"]')!;
@@ -111,6 +112,7 @@ const categories = [
       returnTo = from;
       cancelHide();
       banner.hidden = false;
+      if (skip) skip.hidden = false;
       // Two frames: the closed position is painted first, so the slide-in runs.
       requestAnimationFrame(() =>
         requestAnimationFrame(() => {
@@ -121,6 +123,7 @@ const categories = [
     };
     const close = () => {
       const inside = banner.contains(document.activeElement);
+      if (skip) skip.hidden = true;
       banner.removeAttribute('data-open');
       // Out of the page once the slide has ended, so nothing in it keeps running or stays focusable.
       const done = () => {
