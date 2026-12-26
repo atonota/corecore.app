@@ -78,4 +78,18 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
 - **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 48 madde.
+## Örnek bölümler: ru-RU
+
+- **Давайте поговорим** sayfasındaki **Ваше обращение** bölümü örnektir. Dosya: `src/content/pages/contact.yaml`, bölüm: `formular`
+- **Сообщить о нарушении** sayfasındaki **Отправить сообщение** bölümü örnektir. Dosya: `src/content/pages/speak_up.yaml`, bölüm: `meldung`
+- **Поставщикам: надёжность с обеих сторон** sayfasındaki **Как начинается сотрудничество** bölümü örnektir. Dosya: `src/content/pages/suppliers.yaml`, bölüm: `aufnahme`
+- **Поддержка: каналы связи сегодня и доступ поддержки в продукте** sayfasındaki **Отправить запрос в поддержку** bölümü örnektir. Dosya: `src/content/pages/support.yaml`, bölüm: `anfrage`
+- **Senior Python Backend-разработчик** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/backend.yaml`, bölüm: `bewerbung`
+- **Middle менеджер по работе с клиентами (Турция)** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/customer-success.yaml`, bölüm: `bewerbung`
+- **Middle дизайнер продукта** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/design.yaml`, bölüm: `bewerbung`
+- **Junior Frontend-разработчик** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/frontend.yaml`, bölüm: `bewerbung`
+- **Middle Full-stack-разработчик (Python, TypeScript)** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/fullstack.yaml`, bölüm: `bewerbung`
+- **Senior DevOps-инженер** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
+- **Middle технический писатель** sayfasındaki **Откликнуться** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
+
+Toplam: 59 madde.
