@@ -21,13 +21,14 @@ export function contentDate(route) {
 }
 
 /**
- * Publication and last change of a page: the record's own date where it has one, otherwise the first
- * commit of its content file; the change date is the later of the last commit and the record's date.
+ * Publication and last change of a page. The change date is the last commit of the record file: the same
+ * date goes into DCTERMS.modified, JSON-LD dateModified, the visible byline and (through DCTERMS.modified)
+ * the sitemap lastmod. Publication is the record's own date where it has one (news, legal texts), otherwise
+ * the first commit of the file. Publication is never later than the last change.
  */
 export function routeDates(route) {
-  const git = fileDates(recordFile(COLLECTION[route.type], route.id));
-  const own = contentDate(route);
-  const published = own ?? git.created;
-  const modified = [git.modified, own ?? ''].sort().at(-1);
-  return { published, modified: modified < published ? published : modified };
+  const file = recordFile(COLLECTION[route.type], route.id);
+  const git = fileDates(file);
+  const own = contentDate(route) ?? git.created;
+  return { published: own > git.modified ? git.modified : own, modified: git.modified };
 }

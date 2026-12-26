@@ -6,7 +6,8 @@ import { PAGES } from './helpers';
 import { tags } from './html';
 import { SITE_URL, SITE_BASE, SEARCH_INDEXING } from '../src/site.config.mjs';
 import { robotsContent, ROBOTS_INDEX, ROBOTS_SYSTEM } from '../src/lib/robots.mjs';
-import { SEARCH_BOTS, TRAINING_BOTS } from '../src/data/crawlers.mjs';
+// The crawler lists live in the shared bulunabilirlik package.
+import { SEARCH_CRAWLERS as SEARCH_BOTS, AI_TRAINING_CRAWLERS as TRAINING_BOTS } from 'bulunabilirlik/crawlers';
 
 // Publishing at the domain root (owner's decision, 1 December 2026), open to search engines since
 // 25 December 2026 (findability framework, SEO-CERCEVESI.md): one switch, SEARCH_INDEXING in
@@ -38,6 +39,15 @@ test('production defaults: the site lives at the root of its own domain; search 
   expect(workflow).toMatch(/actions\/upload-pages-artifact@[0-9a-f]{40}/);
   expect(workflow).toMatch(/actions\/deploy-pages@[0-9a-f]{40}/);
   expect(workflow).not.toContain('check:publish');
+  // Build job order: build, the package's findability check, then the answer-engine check, and only then the
+  // artifact upload. A failing check therefore stops the deploy.
+  const job = workflow.slice(workflow.indexOf('build-and-test:'), workflow.indexOf('\n  test:'));
+  const at = (step: string) => job.indexOf(step);
+  expect(at('run: npm run build')).toBeGreaterThan(-1);
+  expect(at('run: npx bulunabilirlik check --dist dist')).toBeGreaterThan(at('run: npm run build'));
+  expect(at('run: node scripts/answer-engine-check.mjs dist')).toBeGreaterThan(at('run: npx bulunabilirlik check --dist dist'));
+  expect(at('uses: actions/upload-pages-artifact@')).toBeGreaterThan(at('run: node scripts/answer-engine-check.mjs dist'));
+  expect(job.match(/run: node scripts\/answer-engine-check\.mjs dist/g)).toHaveLength(1);
   // GitHub Pages takes the custom domain from the repository settings; a CNAME file is not needed.
   expect(htmlFiles('dist').length).toBeGreaterThan(100);
 });
@@ -72,12 +82,14 @@ test('robots.txt: every search, answer and training bot may crawl in both states
   for (const dir of ['dist', 'dist-pseudo']) {
     const robots = readFileSync(join(dir, 'robots.txt'), 'utf8');
     // Every line is a comment, empty, or a known record with a value.
-    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|Allow|Disallow|Sitemap|Clean-param): \S.*)$/);
+    for (const line of robots.split('\n')) expect(line, dir).toMatch(/^(|#.*|(User-agent|User-Agent|Allow|Disallow|Sitemap|Clean-param|Content-Signal|Content-Usage): \S.*)$/);
     // Groups: consecutive User-agent lines followed by their rules.
     const groups: { agents: string[]; rules: string[] }[] = [];
     let current: { agents: string[]; rules: string[] } | null = null;
     for (const line of robots.split('\n')) {
-      const [field, value] = line.split(/:\s*/, 2);
+      // RFC 9309: field names compare without case ("User-Agent" is the form Bing documents).
+      const [raw, value] = line.split(/:\s*/, 2);
+      const field = raw.toLowerCase() === 'user-agent' ? 'User-agent' : raw;
       if (field === 'User-agent') {
         if (!current || current.rules.length) groups.push((current = { agents: [], rules: [] }));
         current.agents.push(value);

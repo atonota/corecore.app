@@ -2,9 +2,16 @@
 import { getCollection } from 'astro:content';
 import { buildModel, hrefOf, absoluteOf } from './model.mjs';
 import { fill } from './text.mjs';
-import { SITE_URL, SITE_BASE } from '../site.config.mjs';
+import { SITE_URL, SITE_BASE, COMPANY } from '../site.config.mjs';
 
 type Model = ReturnType<typeof buildModel>;
+
+/**
+ * Company settings as the pages may show them. Placeholder values (COMPANY.demo) reach only the dev
+ * server; a build shows no company name or address until the owner enters the real ones.
+ */
+export const SHOWN_COMPANY: { demo?: boolean; legal_company_name?: string; registered_address?: string } =
+  COMPANY.demo && !import.meta.env.DEV ? {} : COMPANY;
 export type Route = Model['routes'][number];
 
 let cache: Promise<Model> | undefined;
@@ -20,7 +27,8 @@ export function getModel(): Promise<Model> {
       }
       collections[name] = entries.map((e) => e.data);
     }
-    return buildModel(collections);
+    // The dev server shows sample content; every build leaves it out (see withoutDemo in model.mjs).
+    return buildModel(collections, { demo: import.meta.env.DEV });
   })();
   return cache;
 }

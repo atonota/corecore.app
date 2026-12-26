@@ -84,7 +84,8 @@ Her sayfa arama motorları ve sosyal ağlar için bilgi taşır. Bu bilgiler Ope
 
 Derleme sitenin köküne şu dosyaları da yazar:
 
-- `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı derleme sonundaki bir denetim yazar. Denetim `src/integrations/machine-files.ts` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
+- `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı ortak `bulunabilirlik` paketi derlemeden sonra yazar. Ayarlar `bulunabilirlik.config.mjs` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
+- Her sayfanın düz Markdown kopyası vardır. Kopya, sayfanın adresine `.md` eklenerek açılır. Bu kopyaları da paket yazar.
 - `robots.txt` bütün botlara izin verir. Arama botları ve model eğitimi için veri toplayan botlar siteyi okuyabilir.
 - Her dilin bir haber akışı vardır. Örneğin Türkçe akış `tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır.
 - `ai.txt` ve `.well-known/tdmrep.json` dosyaları bir izin bildirir. Şirketin kendi içeriği model eğitiminde kullanılabilir. Başkalarına ait fotoğraflar kendi lisanslarıyla kalır.
@@ -94,6 +95,10 @@ Derleme sitenin köküne şu dosyaları da yazar:
 - IndexNow anahtar dosyası da köktedir. Yayın iş akışı adresleri IndexNow hizmetine bildirir. Arama ayarı kapalıysa bildirim yapılmaz.
 
 Sayfa tarihleri Git geçmişinden okunur. Bu yüzden iş akışı depoyu bütün geçmişiyle indirir.
+
+Sayfanın değişiklik tarihi, kayıt dosyasının son Git değişikliğidir. Yeni bir kaydı yayından önce commit edin. Yayın akışında Git geçmişi olmayan kayıt derlemeyi durdurur. Kendi bilgisayarınızda derleme yalnız bir uyarı yazar.
+
+Yayın akışı paketin denetiminden sonra sitenin kendi denetimini çalıştırır. Komut şudur: `node scripts/answer-engine-check.mjs dist`. Kurallar `SEO-CERCEVESI.md` dosyasındadır.
 
 ## Örnek içerik listesi
 

@@ -18,15 +18,27 @@ Yapay zekâ yanıt araçları da siteyi aynı kurallarla okur. Sohbet tabanlı a
 
 Her kuralın tek bir kaynağı vardır. Sayfalar bu kaynağı kullanır.
 
+Makine dosyalarını ortak bir paket yazar. Paketin adı `bulunabilirlik` olur. Paket [atonota/bulunabilirlik](https://github.com/atonota/bulunabilirlik) deposundadır. Üç site aynı paketi kullanır.
+
+- Paketin ayarları `bulunabilirlik.config.mjs` dosyasındadır.
 - Dizine açma ayarı `src/site.config.mjs` dosyasındadır. Ayarın adı `SEARCH_INDEXING` olur.
 - Robot bilgisini `src/lib/robots.mjs` dosyası yazar.
-- Sayfa başındaki bilgileri `src/layouts/Base.astro` dosyası yazar.
-- Yapısal veriyi `src/lib/seo.ts` dosyası üretir. Yapısal veri, sayfanın ne anlattığını makineye söyler.
-- Tarayıcı botlarının listesi `src/data/crawlers.mjs` dosyasındadır.
-- Site haritasını `src/integrations/machine-files.ts` dosyası yazar.
-- Yapay zekâ rehberini `src/pages/llms.txt.ts` dosyası yazar.
+- Sayfa başındaki bilgileri `src/layouts/Base.astro` dosyası yazar. Asıl adres ve dil bağlantıları paketten gelir.
+- Yapısal veriyi `src/lib/seo.ts` dosyası üretir. Dosya paketin JSON-LD yardımcılarını kullanır. Yapısal veri, sayfanın ne anlattığını makineye söyler.
+- Güvenlik dosyasını `src/integrations/machine-files.ts` dosyası yazar.
 - Haber akışını `src/pages/[lang]/feed.xml.ts` dosyası yazar.
 - Sayfa tarihlerini `src/lib/dates.mjs` dosyası Git geçmişinden okur.
+
+Paket derlemeden sonra şu dosyaları yazar:
+
+- `robots.txt` ve `ai.txt`,
+- `llms.txt` ve `llms-full.txt`,
+- her sayfanın Markdown kopyası, örneğin `/de.md`,
+- `sitemap.xml` ve `sitemap.txt`,
+- `.well-known/tdmrep.json`,
+- IndexNow anahtar dosyası.
+
+Site bu dosyalardan birini kendisi yazarsa derleme durur.
 
 ## Her sayfada ne olur?
 
@@ -39,11 +51,18 @@ Her sayfa şu bilgileri taşır:
 - Paylaşım kartı bilgileri vardır. Kartın adresi asıl adresle aynıdır.
 - Yapısal veri vardır. Yapısal veri kurumu, siteyi, sayfayı ve sayfa yolunu tanımlar.
 - Kurum her sayfada aynı kimlikle geçer. Kurumun kod sayfası da yapısal veride durur.
+- Kurum bilgisi şirketin gerçek adını, yasal adını ve kayıtlı adresini taşır.
 - Ürün sayfası bir yazılım ürününü tanımlar.
 - Platform sayfası teknik bir makaleyi tanımlar.
+- Ana sayfa üç açık kod deposunu lisanslarıyla tanımlar. Aynı depolar ana sayfadaki "Herkese açık kaynak kodu" bölümünde görünür.
+- Fiyat yalnız sayfada görünüyorsa yapısal veriye girer. Bugün üç sayfada fiyat vardır: ana sayfa, ürünler sayfası ve platform ürünü. Teklif bilgisi "stokta var" gibi bir söz taşımaz. Ortamlar henüz kurulmadı.
+- Bilgi bankası rehberindeki numaralı adımlar yapısal veride de durur. Bilgi bankası, destek sayfasının bağlandığı rehberlerdir.
+- Her dilde ürünü anlatan tek bir cümle vardır. Cümle ana sayfada görünür. Aynı cümle yapısal veride de durur. Cümle `src/i18n` dosyalarındaki `entity.description` anahtarındadır.
 - Sık sorulan soru sayfada görünüyorsa yapısal veri soruları da taşır. Görünmeyen soru yapısal veriye girmez.
 - Sayfada tek bir ana başlık vardır. Alt başlıklar sırayı atlamaz.
 - Değişiklik tarihi sayfada görünür. Aynı tarih yapısal veride ve site haritasında da durur.
+- Değişiklik tarihi, kayıt dosyasının son Git değişikliğidir. Derleme günü tarih olarak kullanılmaz. Yayın akışında Git geçmişi olmayan kayıt derlemeyi durdurur.
+- Ana içerikte bir ana başlık ve en az 60 kelime vardır. Bu metin JavaScript olmadan da görünür.
 - Sayfa başında yalnız sayfa başına ait öğeler durur. Başka bir öğe arama motorunun okumasını bozar.
 
 ## Dizine açma kuralı
@@ -76,6 +95,8 @@ Siteyi yeniden kapatmak isterseniz şu adımları izleyin:
 
 Bundan sonra her sayfa `noindex, nofollow` bilgisini taşır.
 
+Çerez bandı sayfanın sonundadır. Bant ana içerikten sonra gelir. Böylece arama motoru önce ürün metnini okur. Bant görünürken sayfanın başında ikinci bir atlama bağlantısı çıkar. Klavye kullanan kişi bu bağlantıyla banda geçer.
+
 Çerez bandı, tablo penceresi ve alt bilgi notları `data-nosnippet` işaretini taşır. Bu işaret metnin arama özetine girmesini engeller. Yapay zekâ yanıtları da bu metni kullanmaz.
 
 ## Botlar
@@ -95,9 +116,10 @@ Testler bu kuralları denetler. Testler `tests/indexing.spec.ts` ve `tests/seo-m
 
 Bir bot eklemek için şu adımları izleyin:
 
-1. `src/data/crawlers.mjs` dosyasını açın.
-2. Botun adını uygun listeye yazın. Her iki listedeki botlar da siteyi okuyabilir.
-3. Testleri çalıştırın.
+1. Bot listesi `bulunabilirlik` paketindedir. Paketin `src/crawlers.mjs` dosyasını açın.
+2. Botun adını uygun listeye yazın. Bütün listelerdeki botlar siteyi okuyabilir.
+3. Paketin testlerini çalıştırın. Sonra yeni bir sürüm etiketi verin.
+4. Sitenin `package.json` dosyasında etiketi güncelleyin.
 
 Barındırma tarafında bir güvenlik duvarı olabilir. Duvarın botları engellemediğini denetleyin. Duvar botları engellerse site yapay zekâ aramalarında görünmez.
 
@@ -122,7 +144,8 @@ Site şu dosyaları yayımlar:
 
 1. `llms.txt` dosyası bütün sayfaları listeler. Platform sayfaları şirket sayfalarından önce gelir. Dosya ürünün bugünkü durumunu da söyler.
 2. `llms-full.txt` dosyası bütün sayfaların metnini taşır.
-3. Her dilin bir haber akışı vardır. Örneğin Türkçe akış `/tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır. Her sayfanın başı kendi dilinin akışını gösterir.
+3. Her sayfanın düz Markdown kopyası vardır. Kopya, sayfanın adresine `.md` eklenerek açılır.
+4. Her dilin bir haber akışı vardır. Örneğin Türkçe akış `/tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır. Her sayfanın başı kendi dilinin akışını gösterir.
 
 Site haritası `sitemap.xml` adresindedir. Haritadaki her adres gerçek değişiklik tarihini taşır. Tarih, kaydın dosyasındaki son Git değişikliğinden gelir. Derleme tarihi kullanılmaz.
 
@@ -140,11 +163,36 @@ Yayından sonra yayın akışı adresleri IndexNow ile bildirir. IndexNow, deği
 
 ## Kurallar nasıl korunur?
 
-Testler her kuralı denetler. Bir kural bozulursa test düşer. Yayın akışı testler geçmeden siteyi yayımlamaz.
+Testler her kuralı denetler. Bir kural bozulursa test düşer.
+
+Yayın akışı derlemeden sonra paketin denetim aracını çalıştırır. Araç şu durumlarda derlemeyi durdurur:
+
+- bir arama ya da yapay zekâ botu engellidir,
+- bir yerde model eğitimi yasağı yazılıdır,
+- bir sayfa JavaScript olmadan gerçek içerik göstermez,
+- yapısal veri geçersizdir,
+- dil bağlantıları karşılıklı değildir,
+- asıl adres ya da site haritası kaydı eksiktir,
+- `llms.txt` dosyası eskidir,
+- çerez bandı ana içerikten önce gelir.
+
+Bundan sonra sitenin kendi denetimi çalışır. Denetim `scripts/answer-engine-check.mjs` dosyasındadır. Denetim şu durumlarda derlemeyi durdurur:
+
+- yapısal veri geçersizdir ya da zorunlu bir bilgi eksiktir,
+- bir teklifin fiyatı sayfada görünmez,
+- sayfa tarihi ile kayıt dosyasının son Git değişikliği farklıdır,
+- ana içerik çok kısadır ya da ana başlık yoktur,
+- örnek içerik dizine açıktır ya da site haritasındadır.
+
+Derleme durursa site yayımlanmaz.
+
+Kuralları elle denetlemek için şu adımları izleyin:
 
 1. Siteyi derleyin: `npm run build`
-2. Çerçeve testlerini çalıştırın: `npx playwright test tests/seo-framework.spec.ts tests/seo.spec.ts tests/indexing.spec.ts tests/table-sheet.spec.ts --project=chromium`
-3. İçerik denetimini çalıştırın: `node scripts/check-content.mjs`
+2. Paketin denetimini çalıştırın: `npx bulunabilirlik check --dist dist`
+3. Sitenin denetimini çalıştırın: `node scripts/answer-engine-check.mjs dist`
+4. Çerçeve testlerini çalıştırın: `npx playwright test tests/seo-framework.spec.ts tests/answer-engine.spec.ts tests/no-js.spec.ts tests/seo.spec.ts tests/indexing.spec.ts tests/table-sheet.spec.ts --project=chromium`
+5. İçerik denetimini çalıştırın: `node scripts/check-content.mjs`
 
 Çerçeve testleri `tests/seo-framework.spec.ts` dosyasındadır. Dosyadaki her test bir kuralı korur.
 

@@ -5,6 +5,7 @@ import { PAGES, model, LOCALE_CODES } from './helpers';
 import { tags, absoluteUrl, decode } from './html';
 import { SITE_URL, SITE_BASE, COMPANY, PRODUCT_NAME } from '../src/site.config.mjs';
 import { BRAND_COLORS } from '../src/data/brand-colors.mjs';
+import { LOCALES } from '../src/data/registry.mjs';
 
 // Search and social metadata (YAYIN.md phase B): basic meta, Open Graph and X, schema.org JSON-LD,
 // Dublin Core, link attributes, web app manifest, llms.txt and the sitemap's lastmod.
@@ -171,7 +172,8 @@ test('schema.org JSON-LD: parses, carries the required properties per type, no i
     const graph: any[] = blocks[0]['@graph'];
     const byType = (type: string) => graph.filter((n) => n['@type'] === type);
     for (const [type, props] of Object.entries(required)) for (const n of byType(type)) for (const prop of props) expect(n[prop], `${p.url} ${type}.${prop}`).toBeTruthy();
-    expect(JSON.stringify(blocks)).not.toMatch(/AggregateRating|"Review"|"Rating"|"offers"/);
+    // Offers appear only where a price is shown (tests/answer-engine.spec.ts); never ratings or reviews.
+    expect(JSON.stringify(blocks)).not.toMatch(/AggregateRating|"Review"|"Rating"/);
     expect(byType('Organization')).toHaveLength(1);
     expect(byType('WebSite')).toHaveLength(1);
     const webpage = graph.find((n) => pageTypes.includes(n['@type']));
@@ -219,7 +221,8 @@ test('llms.txt lists every published page; llms-full.txt carries the text of eac
   }
   for (const p of PAGES.filter((x) => x.noindex)) expect(llms, p.url).not.toContain(absoluteUrl(p.url));
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
-  const entries = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>((?:<xhtml:link [^>]+\/>)+)(?:<image:image><image:loc>([^<]+)<\/image:loc><\/image:image>)?<\/url>/g)];
+  // The bulunabilirlik package writes one element per line; the order inside each entry is fixed.
+  const entries = [...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>((?:\s*<xhtml:link [^>]+\/>)+)(?:\s*<image:image><image:loc>([^<]+)<\/image:loc><\/image:image>)?\s*<\/url>/g)];
   expect(entries).toHaveLength(indexable.length);
   for (const [, loc, , , image] of entries) {
     const p = indexable.find((x) => absoluteUrl(x.url) === loc)!;
@@ -232,15 +235,17 @@ test('llms.txt lists every published page; llms-full.txt carries the text of eac
 test('IndexNow: key file at the root; the deploy job announces addresses only while indexing is on', async () => {
   const { INDEXNOW_KEY, SEARCH_INDEXING } = await import('../src/site.config.mjs');
   expect(INDEXNOW_KEY).toMatch(/^[0-9a-f]{32}$/);
+  // The bulunabilirlik package writes the key file; the site keeps no copy of its own.
   expect(readFileSync(`dist/${INDEXNOW_KEY}.txt`, 'utf8')).toBe(INDEXNOW_KEY);
+  expect(existsSync(`public/${INDEXNOW_KEY}.txt`)).toBe(false);
   const workflow = readFileSync('.github/workflows/deploy.yml', 'utf8');
   expect(workflow).toMatch(/indexnow:\n\s+name: Notify IndexNow\n\s+needs: deploy/);
-  expect(workflow).toContain('node scripts/indexnow.mjs');
+  expect(workflow).toContain('npx bulunabilirlik indexnow');
   expect(workflow).toContain('fetch-depth: 0');
-  // Open since 25 December 2026; with the switch off the script sends nothing (checked without network).
+  // Open since 25 December 2026; with the switch off the package sends nothing (checked without network).
   expect(SEARCH_INDEXING).toBe(true);
   const { spawnSync } = await import('node:child_process');
-  const run = spawnSync(process.execPath, ['scripts/indexnow.mjs'], { encoding: 'utf8', env: { ...process.env, SEARCH_INDEXING: 'false' } });
+  const run = spawnSync(process.execPath, ['node_modules/.bin/bulunabilirlik', 'indexnow', '--config', 'bulunabilirlik.config.mjs'], { encoding: 'utf8', env: { ...process.env, SEARCH_INDEXING: 'false' } });
   expect(run.status).toBe(0);
   expect(run.stdout).toContain('IndexNow skipped');
 });
@@ -272,7 +277,7 @@ test('articles show publication date, change date and author, the same as in the
 test('sitemap: built from the real output, with hreflang alternates; sitemap.txt lists the same pages', () => {
   const xml = readFileSync('dist/sitemap.xml', 'utf8');
   const txt = readFileSync('dist/sitemap.txt', 'utf8').trim().split('\n');
-  const locs = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   expect(txt).toEqual(locs);
   expect(locs.sort()).toEqual(indexable.map((p) => absoluteUrl(p.url)).sort());
   for (const block of xml.match(/<url>[\s\S]*?<\/url>/g)!) {
@@ -284,14 +289,15 @@ test('sitemap: built from the real output, with hreflang alternates; sitemap.txt
   }
 });
 
-test('sitemap integration rejects pages that are incomplete, redirects or not self-canonical', async () => {
-  const { readPage } = await import('../src/integrations/machine-files.ts');
-  const good = html('de');
-  const url = absoluteUrl('de');
-  expect(readPage(good, url).error).toBeUndefined();
-  expect(readPage(good.replace('</html>', ''), url).error).toContain('complete HTML');
-  expect(readPage(good.replace('<head>', '<head><meta http-equiv="refresh" content="0; url=/de">'), url).error).toContain('redirect');
-  expect(readPage(good, absoluteUrl('en-gb')).error).toContain('canonical');
+test('the findability check finds no sitemap, canonical, hreflang, JSON-LD, content, consent, crawler or llms problem', async () => {
+  // The bulunabilirlik package lists only complete, self-canonical pages that are not redirects; its own
+  // tests cover that rule. Here its check runs on this build. The training-reservation check is left out
+  // (other pull requests remove the old training wording).
+  const { check, CHECKS } = await import('bulunabilirlik');
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  const result = check('dist', findability, { only: CHECKS.filter((c: string) => c !== 'training-reservation') });
+  expect(result.failures).toEqual([]);
+  expect(result.pages).toBe(indexable.length);
 });
 
 test('machine files: security.txt, no TDM reservation, ai.txt allows training, humans.txt; no page reserves TDM or says noai', () => {
@@ -339,7 +345,7 @@ test('llms.txt follows the llmstxt.org layout', () => {
   expect(lines[0]).toMatch(/^# \S/);
   expect(lines[2]).toMatch(/^> \S/);
   const sections = lines.filter((l) => l.startsWith('## ')).map((l) => l.slice(3));
-  expect(sections).toEqual(['Deutsch', 'English (UK)', 'Türkçe', 'Optional']);
+  expect(sections).toEqual([...LOCALE_CODES.map((code) => `${LOCALES.find((l) => l.code === code)!.name} (${code})`), 'Optional']);
   for (const l of lines.filter((x) => x.startsWith('- '))) expect(l).toMatch(/^- \[[^\]]+\]\(https:\/\/[^)]+\)(: .+)?$/);
   expect(llms).toContain(`(${SITE_URL}${SITE_BASE}llms-full.txt)`);
 });

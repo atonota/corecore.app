@@ -67,7 +67,19 @@ Bazı bilgiler yalnız sizde vardır. Örneğin şirketin yasal adı, ekip üyel
 
 Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededir. Bu liste bir kilit değildir. Örnek içerik kalsa da site yayımlanır.
 
-Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" ise olduğu gibi kalır.
+### Örnek içerik yayına çıkmaz
+
+Site yalnız gerçek bilgi taşır. Bu, site sahibinin 26 Aralık 2026 Cumartesi günkü kararıdır. Arama motorları ve yapay zekâ botları yayındaki her şeyi okur. Bu yüzden derleme örnek içeriği dışarıda bırakır. Derleme şu kurallara uyar:
+
+- `demo: true` taşıyan kaydın sayfası derlenmez. Bu kayıt site haritasında, `llms.txt` dosyasında, haber akışında, menüde ve kartlarda da görünmez.
+- `demo: true` taşıyan bölüm derlenmez. Form bölümü bu kuralın dışındadır. Formun sayfası formun bir şey göndermediğini yazar.
+- Bir cümle derlenmeyen bir sayfaya bağlantı veriyorsa derleme o cümleyi atar. O sayfaya giden düğme de çıkar.
+- Örnek şirket bilgisi alt bilgide görünmez.
+- Geliştirme sunucusu (`npm run dev`) örnek içeriği yine gösterir.
+
+Örnek kayıtları silmeyin. Bu kayıtlar gerçek içerik için kalıptır. Gerçek bilgiyi yazıp `demo: true` satırını silince kayıt yayına çıkar. Kural `src/lib/model.mjs` dosyasındaki `withoutDemo` işlevindedir. `tests/demo-publish.spec.ts` testi derlenen dosyaları denetler.
+
+Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" kaynak dosyada kalır. Bu ad derlenen siteye çıkmaz.
 
 Gerçek ürün bilgileri örnek değildir. Bu bilgiler `demo` işareti taşımaz. Örneğin ürünlerin durum etiketleri gerçektir.
 
@@ -134,7 +146,7 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 
 Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır. Künye sayfasında yalnız sağlayıcı ve iletişim bilgisi kalır.
 
-Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfayı yayından önce gerçek bilgilerle doldurun.
+Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfa bugün örnek bilgi taşır ve derlenmez. Sayfayı gerçek bilgilerle doldurun. Sonra `demo: true` satırını silin.
 
 ## İş ilanları
 
@@ -165,7 +177,7 @@ Yatırım hikâyesi şu dosyalardadır:
 - `src/content/pages/governance.yaml` dosyasında da `investor` bölümü vardır.
 - `src/content/resources/news-investor.yaml` dosyası yatırım haberidir.
 
-Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `investor` bölümü ve yatırım haberi bu yüzden örnek değildir. Yatırımcı sayfasındaki tutarlar, oranlar ve kurul üyeleri örnektir. Bu bölümler `demo: true` taşır. Gerçek bilgiyi yazınca işareti silin.
+Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `investor` bölümü ve yatırım haberi bu yüzden örnek değildir. Yatırımcı sayfasındaki tutarlar, oranlar ve kurul üyeleri örnektir. Bu bölümler `demo: true` taşır. Yatırımcı sayfasının ve kurumsal yönetim sayfasının tamamı da `demo: true` taşır. Bu iki sayfa bugün derlenmez. Gerçek bilgiyi yazınca işareti silin.
 
 ## Formların adresini girmek
 
@@ -199,13 +211,43 @@ Kabul ve ret düğmeleri aynı büyüklükte ve aynı renktedir. Avrupa veri kor
 
 Ziyaretçinin seçimi yalnız kendi tarayıcısında saklanır. Kaydın adı `site-consent` şeklindedir. Kutu 365 gün boyunca yeniden açılmaz. Süre `src/components/Consent.astro` dosyasındaki `MAX_AGE` değeridir. Tema seçiminin kaydı `corecore-theme` adını taşır. Ziyaretçi sayfanın altındaki "Çerez ayarları" bağlantısıyla seçimini değiştirebilir.
 
-Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Kabul düğmesi de bir hizmet yüklemez. Seçim yalnız ileride kullanılmak üzere saklanır.
+## Ölçüm araçları
 
-Bir hizmeti eklemek isterseniz bir geliştiriciye şunu söyleyin: Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Hizmet yalnız ilgili tür kabul edildiyse yüklenmelidir.
+Site sahibi 26 Aralık 2026 Cumartesi günü bir karar verdi. Site artık üç analiz aracıyla ölçülür:
 
-Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Metin sitenin bugünkü davranışını anlatır. Site çerez kullanmaz. Tarayıcı yalnız iki kayıt saklar. Bu kayıtlar çerez tercihi ve tema seçimidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+- Google Analytics 4,
+- Yandex Metrica,
+- Microsoft Clarity.
 
-Bir hizmet eklemeden önce politikayı genişletin. Hizmetin sağlayıcısını, çerezlerini ve saklama sürelerini yazın. Verinin gittiği ülkeyi de yazın.
+Üç aracı da Google Tag Manager yükler. Kısa adı GTM'dir. Eski kural "site hiçbir analiz aracı yüklemez" idi. Bu karar eski kuralın yerine geçer.
+
+GTM'nin kapsayıcı numarası `GTM-P7XJ6GKZ` şeklindedir. Numara yalnız `src/site.config.mjs` dosyasındaki `GTM_ID` değerindedir. Numara herkese açıktır.
+
+Ziyaretçi “Analiz” ya da “Pazarlama” türüne izin verebilir. Site GTM'yi yalnız bu izinle yükler. Ziyaretçi karar vermediyse site GTM'yi yüklemez. Ziyaretçi iki türü de reddettiyse site GTM'yi yüklemez. Bu durumlarda site çerez de kullanmaz.
+
+Yükleyici `src/lib/measurement.ts` dosyasındadır. Tarayıcı bu dosyayı yalnız izin gelince indirir. Yükleyici GTM'den önce Google'ın rıza modunu kurar. Rıza modu, Google araçlarına hangi izinlerin verildiğini bildirir.
+
+Ziyaretçi izni sonra geri alabilir. O zaman yükleyici araçlara "izin yok" bilgisini gönderir. Yükleyici araçların çerezlerini de siler. Sayfa yeniden yüklenmez. Ziyaretçi izni başka bir sekmede de geri alabilir. Açık sayfa bu kararı hemen uygular.
+
+Çerez tercihinin sürümü 2'dir. Sürüm 1 kayıtları araçlar gelmeden önce verildi. Bu yüzden site sürüm 1 kaydı olan ziyaretçiye yeniden sorar.
+
+404 sayfasında çerez kutusu yoktur. Bu yüzden 404 sayfası GTM'yi hiç yüklemez.
+
+Kapsayıcı 26 Aralık 2026 Cumartesi günü yayımlandı. Kapsayıcının ayarları şunlardır:
+
+- Üç etiketin her biri `analytics_storage` iznini zorunlu tutar.
+- Clarity sayfa açılınca izin bilgisini alır. Ret gelince Clarity `consent_update` olayıyla "izin yok" bilgisini alır.
+- Google Analytics olay verilerini 14 ay saklar.
+- Google Signals kapalıdır. Reklam hesabı bağlantıları da kapalıdır.
+- Yandex Metrica'da oturum kaydı (Webvisor) kapalıdır.
+
+Bu ayarlardan biri değişirse çerez politikasını da değiştirin. Kapsayıcıya yeni bir araç eklemeden önce çerez politikasını genişletin.
+
+Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Yükleyici bu olayı dinler.
+
+Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+
+Çerez politikası her çerezi adıyla yazar. Politika aracın şirketini, amacını ve saklama süresini de yazar. Gizlilik bildirimi üç aracı, amacı ve hukuki dayanağı yazar. Testler bu metinleri ve yükleyicinin davranışını denetler. Testlerin adresi `tests/measurement.spec.ts` dosyasıdır.
 
 ## Sosyal medya bağlantıları
 
