@@ -3,7 +3,8 @@
 //   self-referencing canonical and are not a redirect, 404 or thank-you page. Each entry has lastmod
 //   (record date or Git date), hreflang alternates (xhtml:link) and the page photo (image:image).
 //   A published registry page missing from dist fails the build.
-// - .well-known/security.txt and .well-known/tdmrep.json (no text and data mining for model training).
+// - .well-known/security.txt and .well-known/tdmrep.json (text and data mining, model training included, is allowed:
+//   owner's decision, 26 December 2026).
 import type { AstroIntegration } from 'astro';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -65,8 +66,8 @@ export function securityTxt(site: string) {
   ].join('\n');
 }
 
-/** W3C TDM Reservation Protocol: text and data mining rights are reserved for every path. */
-export const tdmRep = () => `${JSON.stringify([{ location: '/*', 'tdm-reservation': 1 }], null, 2)}\n`;
+/** W3C TDM Reservation Protocol: no text and data mining rights are reserved for any path (owner's decision, 26 December 2026). */
+export const tdmRep = () => `${JSON.stringify([{ location: '/*', 'tdm-reservation': 0 }], null, 2)}\n`;
 
 export default function machineFiles(): AstroIntegration {
   return {

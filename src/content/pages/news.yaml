@@ -34,7 +34,7 @@ translations:
           - title: Betrieb
             text: Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen.
           - title: Projektträger
-            text: "{{INVESTOR_NAME}} ist die Holding hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Beträge nennen wir nicht."
+            text: "{{INVESTOR_NAME}} ({{COMPANY_NAME}}) ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Beträge und Beteiligungen nennen wir nicht."
           - title: Lizenz
             text: "Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0."
           - title: Pressekontakt
@@ -80,7 +80,7 @@ translations:
           - title: Hosting
             text: The environments are to run with a European cloud provider.
           - title: Project owner
-            text: "{{INVESTOR_NAME}} is the holding company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. We do not name amounts."
+            text: "{{INVESTOR_NAME}} ({{COMPANY_NAME}}) is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. We do not name amounts or shareholdings."
           - title: Licence
             text: "The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0."
           - title: Press contact
@@ -126,7 +126,7 @@ translations:
           - title: Sunucular
             text: Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak.
           - title: Projenin sahibi
-            text: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Para tutarı paylaşmıyoruz."
+            text: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Para tutarı ve ortaklık payı paylaşmıyoruz."
           - title: Lisans
             text: "Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. {{FIRST_APP_NAME}} uygulaması GPL-3.0 lisansını kullanır."
           - title: Basın iletişimi

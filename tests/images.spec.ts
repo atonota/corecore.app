@@ -108,10 +108,13 @@ test.describe('credits and catalogue', () => {
     try {
       mkdirSync(join(root, 'src', 'data'), { recursive: true });
       symlinkSync(resolve('src/content'), join(root, 'src', 'content'));
-      const portrait = ids.find((id) => images[id].portrait)!;
+      // Since 26 December 2026 the catalogue holds no portrait (only panel screenshots), so the rule is
+      // checked on a stock portrait made up for this test only.
       const scene = ids.find((id) => !images[id].portrait)!;
+      const portrait = ids.find((id) => images[id].portrait) ?? 'portrait-gate-test';
+      const portraitEntry = images[portrait] ?? { ...images[scene], portrait: true, credit: { provider: 'unsplash', photo: 'gate-test', author: 'Test', handle: 'test', downloaded: '2026-12-01' } };
       const write = (patch: Record<string, any>) =>
-        writeFileSync(join(root, 'src', 'data', 'images.yaml'), stringify({ [portrait]: { ...images[portrait], ...patch.portrait }, [scene]: { ...images[scene], ...patch.scene } }));
+        writeFileSync(join(root, 'src', 'data', 'images.yaml'), stringify({ [portrait]: { ...portraitEntry, ...patch.portrait }, [scene]: { ...images[scene], ...patch.scene } }));
       const blockedIds = () => demoItems(COMPANY, CONTACT_CHANNELS, root).filter((i: any) => i.kind === 'image').map((i: any) => `${i.id}:${i.reason}`);
       write({ portrait: { demo: false }, scene: { demo: false } });
       expect(blockedIds()).toEqual([`${portrait}:portrait`]);

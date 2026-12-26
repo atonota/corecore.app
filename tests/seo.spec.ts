@@ -13,7 +13,8 @@ test('every page: canonical, hreflang and language selector follow the content m
     const html = await (await request.get(p.url)).text();
     const links = tags(html, 'link');
     const canonical = links.filter((l) => l.rel === 'canonical').map((l) => l.href);
-    const alternates = Object.fromEntries(links.filter((l) => l.rel === 'alternate' && l.hreflang).map((l) => [l.hreflang, l.href]));
+    // Regional codes and x-default; the language-only codes (en, de, tr) repeat them (tests/seo-framework.spec.ts).
+    const alternates = Object.fromEntries(links.filter((l) => l.rel === 'alternate' && l.hreflang && (l.hreflang.includes('-'))).map((l) => [l.hreflang, l.href]));
     const published = model.alternates(p.key).filter((a: any) => a.route);
     if (p.noindex) {
       expect(html, p.url).toMatch(/<meta name="robots" content="noindex, follow"/);

@@ -40,6 +40,41 @@ translations:
             link:
               label: Lücke vertraulich melden
               href: "{{SECURITY_REPORT_URL}}"
+      - id: wissen
+        layout: cards
+        heading: Wissensdatenbank
+        intro: Diese Leitfäden beschreiben die Abläufe, die heute im Code stehen. Jeder Leitfaden nennt auch, was noch nicht angeschlossen ist.
+        items:
+          - title: Konto eröffnen
+            icon: people
+            text: Testphase ohne Passwort anfragen, E-Mail-Adresse bestätigen und die eigene Firmenumgebung einrichten lassen.
+            link:
+              label: Zur Kontoeröffnung
+              to: resource:help-account
+          - title: Anmelden
+            icon: key
+            text: Passwort, Passkey, Einmalcode und Link per E-Mail. Dazu die erneute Prüfung vor heiklen Aktionen.
+            link:
+              label: Zur Anmeldung
+              to: resource:help-sign-in
+          - title: Abo und Rechnung
+            icon: coin
+            text: Tarife, Testphase, Schonfrist, Ende der Verlängerung und Rechnungen zum Herunterladen.
+            link:
+              label: Zu Abo und Rechnung
+              to: resource:help-billing
+          - title: Daten exportieren
+            icon: transfer
+            text: Das Paket der Organisation, die Kopie der eigenen Daten und der Export von Listen.
+            link:
+              label: Zum Datenexport
+              to: resource:help-export
+          - title: Konto löschen
+            icon: trash
+            text: Anonymisierung des Kontos, Schließen der Organisation und Löschen nach Ablauf der Frist.
+            link:
+              label: Zur Kontolöschung
+              to: resource:help-delete
       - id: kanaele
         layout: iconlist
         heading: So funktioniert der Support-Zugang im Produkt
@@ -174,6 +209,41 @@ translations:
             link:
               label: Report a flaw in confidence
               href: "{{SECURITY_REPORT_URL}}"
+      - id: wissen
+        layout: cards
+        heading: Knowledge base
+        intro: These guides describe the flows that are in the code today. Each guide also names what is not connected yet.
+        items:
+          - title: Opening an account
+            icon: people
+            text: Ask for a trial without a password, confirm your email address and let the system set up your company site.
+            link:
+              label: Read the account guide
+              to: resource:help-account
+          - title: Signing in
+            icon: key
+            text: Password, passkey, one-time code and email link, plus the second check before sensitive actions.
+            link:
+              label: Read the sign-in guide
+              to: resource:help-sign-in
+          - title: Subscription and invoices
+            icon: coin
+            text: Plans, trial, grace period, stopping renewal and invoices to download.
+            link:
+              label: Read the billing guide
+              to: resource:help-billing
+          - title: Exporting your data
+            icon: transfer
+            text: The organisation package, the copy of your own data and the export of lists.
+            link:
+              label: Read the export guide
+              to: resource:help-export
+          - title: Deleting your account
+            icon: trash
+            text: Anonymising the account, closing the organisation and deleting records after the retention period.
+            link:
+              label: Read the deletion guide
+              to: resource:help-delete
       - id: kanaele
         layout: iconlist
         heading: How support access works in the product
@@ -308,6 +378,41 @@ translations:
             link:
               label: Açığı gizlice bildirin
               href: "{{SECURITY_REPORT_URL}}"
+      - id: wissen
+        layout: cards
+        heading: Bilgi bankası
+        intro: Bu rehberler bugün kodda olan akışları anlatır. Her rehber henüz bağlanmayan adımları da söyler.
+        items:
+          - title: Hesap açmak
+            icon: people
+            text: Parolasız deneme isteyin. E-posta adresinizi onaylayın. Sistem şirket sitenizi kursun.
+            link:
+              label: Hesap rehberini okuyun
+              to: resource:help-account
+          - title: Giriş yapmak
+            icon: key
+            text: Bu rehber parolayı, geçiş anahtarını, tek kullanımlık kodu ve e-posta bağlantısını anlatır.
+            link:
+              label: Giriş rehberini okuyun
+              to: resource:help-sign-in
+          - title: Abonelik ve fatura
+            icon: coin
+            text: Bu rehber planları, denemeyi, ek süreyi, yenilemeyi durdurmayı ve fatura indirmeyi anlatır.
+            link:
+              label: Fatura rehberini okuyun
+              to: resource:help-billing
+          - title: Verileri dışa aktarmak
+            icon: transfer
+            text: Bu rehber kuruluş paketini, kendi veri kopyanızı ve liste aktarmayı anlatır.
+            link:
+              label: Aktarma rehberini okuyun
+              to: resource:help-export
+          - title: Hesabı silmek
+            icon: trash
+            text: Bu rehber hesabı anonim yapmayı, kuruluşu kapatmayı ve süre dolunca silmeyi anlatır.
+            link:
+              label: Silme rehberini okuyun
+              to: resource:help-delete
       - id: kanaele
         layout: iconlist
         heading: Üründe destek erişimi nasıl işler?

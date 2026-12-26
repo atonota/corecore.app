@@ -1,0 +1,286 @@
+id: security_questions
+type: page
+owner: security-lead
+translations:
+  de-DE:
+    status: published
+    title: "Sicherheitsfragen: Antworten für Ihre Prüfung"
+    summary: Kurze Antworten auf typische Fragen aus Sicherheitsfragebögen, von Verschlüsselung und Sicherungen bis zu Protokollen, Datenort, Tests und Zertifikaten.
+    body: |
+      Viele Unternehmen schicken einen Sicherheitsfragebogen, bevor sie einen Dienst wählen. Diese Seite beantwortet die üblichen Fragen. Jede Antwort sagt, was heute im Code steht und was noch fehlt.
+
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Die technischen Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: verschluesselung
+        layout: faq
+        heading: Verschlüsselung
+        items:
+          - title: Sind Daten auf dem Weg durch das Netz verschlüsselt?
+            text: Ja, so legt es die Konfiguration fest. Der Server am Rand des Netzes nimmt alle Anfragen an. Er holt für jede Adresse ein Zertifikat und nutzt HTTPS, die verschlüsselte Form des Webverkehrs. Er weist Browser an, ein Jahr lang nur HTTPS zu nutzen. Die Umgebungen sind noch nicht installiert. Deshalb ist das auf einem laufenden Server noch nicht geprüft.
+          - title: Sind gespeicherte Daten verschlüsselt?
+            text: Der Code, der die Sicherungen jedes Unternehmens mit einem eigenen Schlüssel verschlüsselt, ist geschrieben. Er ist noch nicht eingeschaltet. Weitere Aussagen zur Verschlüsselung gespeicherter Daten machen wir heute nicht.
+          - title: Wie sind Passwörter und Geheimnisse geschützt?
+            text: Ihr Passwort tippen Sie nur auf der Anmeldeseite von {{IDENTITY_NAME}} ein. Die Anwendungen bekommen es nie zu sehen. Geheime Felder und Passwörter erreichen nie ein KI-Modell. Ein kurzlebiger Schlüssel für KI-Agenten wird nur als Prüfwert gespeichert, aus dem sich der Schlüssel nicht zurückrechnen lässt.
+      - id: sicherung
+        layout: faq
+        heading: Sicherung und Wiederherstellung
+        items:
+          - title: Machen Sie Sicherungen?
+            text: Ja, im Code. Vor jeder Installation entsteht eine Sicherung mit Prüfsummen. Eine Prüfsumme zeigt, ob sich eine Datei verändert hat. Für die Umgebungen rc und prod ist eine Kopie außerhalb des Servers Pflicht. Zeitgesteuerte Sicherungen sind noch nicht eingerichtet.
+          - title: Testen Sie die Wiederherstellung?
+            text: Ein Werkzeug probt die Wiederherstellung, bisher in einer lokalen Testumgebung. Es vergleicht danach die Zahl der Datensätze und prüft die Rechte an Dateien. Schlägt eine Sicherung fehl, bleibt die letzte gute Sicherung erhalten.
+          - title: Welche Ziele gelten für die Wiederherstellung?
+            text: Die Ziele stehen auf der Seite [Service-Level](page:service_levels). Für {{PRODUCT_NAME}} gibt es noch kein Ziel für die Verfügbarkeit.
+      - id: zugriff
+        layout: faq
+        heading: Zugriff und Anmeldung
+        items:
+          - title: Wer kann die Daten unseres Unternehmens sehen?
+            text: Nur die Mitglieder Ihres Unternehmens. Jedes Unternehmen hat eine eigene Umgebung mit eigener Datenbank. Über jedes Recht entscheidet der Server, nicht die Oberfläche. Die Rechte wirken in drei Stufen, nämlich Rolle, Regel für Datensätze und Feld.
+          - title: Kann Ihr Team unsere Daten sehen?
+            text: Nur mit Ihrer Zustimmung. Sie geben den Zugang für 3, 6, 12 oder 24 Stunden frei. Der Server prüft die Zustimmung bei jeder Anfrage neu. Sie können den Zugang jederzeit beenden.
+          - title: Wie ist die Anmeldung geschützt?
+            text: Die Anmeldung läuft über {{IDENTITY_NAME}} und den offenen Standard OIDC. Passkeys und Einmalcodes aus einer App (TOTP) sind eingerichtet. Administratoren der Plattform melden sich immer mit Passkey oder Sicherheitsschlüssel an. Vor heiklen Aktionen fragt das System die Anmeldung erneut ab. Mehr dazu lesen Sie im Leitfaden [Anmelden](resource:help-sign-in).
+          - title: Können wir den Zugang auf unsere Netze beschränken?
+            text: Ja. Ihr Unternehmen kann den Zugang auf eigene Netze beschränken. Ist die Regel fehlerhaft, sperrt das System den Zugang.
+      - id: protokolle
+        layout: faq
+        heading: Protokolle und Aufbewahrung
+        items:
+          - title: Wie lange bewahren Sie Anmeldeprotokolle auf?
+            text: Anmeldeprotokolle bewahren wir 2 Jahre auf. Das türkische Gesetz Nr. 5651 verlangt solche Protokolle und erlaubt höchstens 2 Jahre.
+          - title: Gibt es ein Prüfprotokoll?
+            text: Ja. Das Prüfprotokoll nimmt nur neue Einträge auf. Niemand kann einen Eintrag ändern oder löschen. Auch Änderungen an Rechten und Rollen stehen dort. Die Einträge sind nicht kryptografisch verkettet.
+          - title: Wie lange bleiben die Protokolle der KI erhalten?
+            text: Das Protokoll der KI-Aktionen bleibt mindestens 365 Tage erhalten. Vorschläge der KI bleiben nach der Entscheidung 30 Tage erhalten.
+          - title: Können wir Ereignisse an unser eigenes Prüfsystem senden?
+            text: Ja. Ereignisse Ihrer Organisation lassen sich über HTTPS an ein externes Prüfsystem senden. Diese Funktion gehört zur Lieferstufe Unternehmenseinsatz. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise).
+      - id: datenort
+        layout: faq
+        heading: Unterauftragsverarbeiter und Datenort
+        items:
+          - title: Welche Unterauftragsverarbeiter setzen Sie ein?
+            text: Die Seite [Unterauftragsverarbeiter](page:subprocessors) nennt jedes Unternehmen mit Zweck und Ort.
+          - title: Wo liegen unsere Daten?
+            text: Die Server sollen bei einem Hosting-Anbieter mit Sitz in Deutschland laufen, also in der EU. Einige Server sollen bei einem zweiten Cloud-Anbieter laufen. Seine Region ist noch nicht entschieden. Die Daten jedes Unternehmens liegen in einer eigenen Datenbank.
+          - title: Übermitteln Sie personenbezogene Daten aus der Türkei ins Ausland?
+            text: Nach dem türkischen Datenschutzgesetz KVKK ist eine Speicherung in Deutschland eine Übermittlung ins Ausland. Echte personenbezogene Daten aus der Türkei verarbeiten wir erst, wenn eine Schutzmaßnahme dafür besteht.
+      - id: vorfaelle
+        layout: faq
+        heading: Vorfälle und Schwachstellen
+        items:
+          - title: Haben Sie einen Plan für Sicherheitsvorfälle?
+            text: Noch nicht schriftlich. Ein schriftlicher Ablauf für Datenschutzverletzungen ist in Vorbereitung. Regeln für Alarme und Überwachung sind geschrieben. Sie werden noch nicht automatisch angewendet.
+          - title: Wie melden wir eine Schwachstelle?
+            text: Melden Sie sie bitte vertraulich über die private Meldefunktion unserer öffentlichen Code-Repositorys. Ihre Meldung sieht nur das Projektteam. Sie können eine [Lücke in {{PRODUCT_NAME}}]({{SECURITY_REPORT_URL}}) oder eine [Lücke in {{IDENTITY_NAME}}]({{IDENTITY_SECURITY_REPORT_URL}}) melden.
+          - title: Suchen Sie selbst nach Schwachstellen?
+            text: Ja, von Hand. Das Team prüft den Code mit statischer Analyse, sucht nach Geheimnissen im Code und prüft die verwendeten Pakete. Ein Test gegen laufende Dienste läuft nur gegen lokale Testziele. Zeitgesteuerte Prüfungen gibt es nicht.
+      - id: pruefungen
+        layout: faq
+        heading: Tests, Zertifikate und Prüfberichte
+        items:
+          - title: Gab es einen Penetrationstest?
+            text: Nein. Ein Penetrationstest ist ein Angriffsversuch durch Fachleute mit Erlaubnis. Kein externes Unternehmen hat bisher einen solchen Test gemacht.
+          - title: Haben Sie ein Zertifikat wie ISO 27001 oder SOC 2?
+            text: Nein. {{PRODUCT_NAME}} hat kein Zertifikat. Es gibt keinen Prüfbericht von Dritten.
+          - title: Können wir den Code selbst prüfen?
+            text: Ja. Der Code ist Open Source und liegt öffentlich in unseren [Code-Repositorys]({{GITHUB_ORG_URL}}). Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0.
+      - id: weiter
+        layout: links
+        heading: Passende Seiten
+        intro: Mehr zu Schutz und Trennung Ihrer Daten lesen Sie unter [Sicherheit beginnt mit Trennung](feature:security).
+        links:
+          - label: Service-Level ansehen
+            to: page:service_levels
+          - label: Zum Trust Center
+            to: page:trust
+          - label: Unterauftragsverarbeiter ansehen
+            to: page:subprocessors
+  en-GB:
+    status: published
+    title: "Security questions: answers for your review"
+    summary: Short answers to typical security questionnaire questions, from encryption and backups to logs, data location, tests and certificates.
+    body: |
+      Many companies send a security questionnaire before they choose a service. This page answers the usual questions. Each answer says what is in the code today and what is still missing.
+
+      The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+    sections:
+      - id: verschluesselung
+        layout: faq
+        heading: Encryption
+        items:
+          - title: Is data encrypted on its way over the network?
+            text: Yes, the configuration sets this up. The server at the edge of the network receives all requests. It gets a certificate for every address and uses HTTPS, the encrypted form of web traffic. It tells browsers to use only HTTPS for one year. The environments are not installed yet. So this has not been checked on a running server.
+          - title: Is stored data encrypted?
+            text: The code that encrypts each company's backups with a key of its own is written. It is not switched on yet. We make no further claim about encrypting stored data today.
+          - title: How are passwords and secrets protected?
+            text: You type your password only on the {{IDENTITY_NAME}} sign-in page. The applications never see it. Secret fields and passwords never reach an AI model. A short-lived key for AI agents is stored only as a check value, from which the key cannot be worked out.
+      - id: sicherung
+        layout: faq
+        heading: Backup and recovery
+        items:
+          - title: Do you make backups?
+            text: Yes, in the code. A backup with checksums is made before every installation. A checksum shows whether a file has changed. For the rc and prod environments, a copy outside the server is mandatory. Scheduled backups are not set up yet.
+          - title: Do you test recovery?
+            text: A tool rehearses recovery, so far in a local test environment. Afterwards it compares the number of records and checks the rights to files. If a backup fails, the last good backup is kept.
+          - title: Which recovery targets apply?
+            text: The targets are on the [service levels](page:service_levels) page. {{PRODUCT_NAME}} has no availability target yet.
+      - id: zugriff
+        layout: faq
+        heading: Access and sign-in
+        items:
+          - title: Who can see our company's data?
+            text: Only the members of your company. Each company has its own site with its own database. The server decides every right, not the screen. Rights work in three layers, namely role, rule for records and field.
+          - title: Can your team see our data?
+            text: Only with your consent. You approve access for 3, 6, 12 or 24 hours. The server checks the consent again on every request. You can end the access at any time.
+          - title: How is sign-in protected?
+            text: Sign-in runs through {{IDENTITY_NAME}} and the open standard OIDC. Passkeys and one-time codes from an app (TOTP) are set up. Platform administrators always sign in with a passkey or security key. Before sensitive actions, the system asks you to sign in again. Read more in the guide [Signing in](resource:help-sign-in).
+          - title: Can we limit access to our own networks?
+            text: Yes. Your company can limit access to its own networks. If the rule is faulty, the system blocks access.
+      - id: protokolle
+        layout: faq
+        heading: Logs and retention
+        items:
+          - title: How long do you keep sign-in logs?
+            text: We keep sign-in logs for 2 years. Turkish Law No. 5651 requires such logs and allows at most 2 years.
+          - title: Is there an audit log?
+            text: Yes. The audit log only takes new entries. No one can change or delete an entry. Changes to rights and roles are recorded there too. The entries are not chained cryptographically.
+          - title: How long are the AI logs kept?
+            text: The log of AI actions is kept for at least 365 days. AI proposals are kept for 30 days after the decision.
+          - title: Can we send events to our own audit system?
+            text: Yes. Your organisation's events can be sent over HTTPS to an external audit system. This feature belongs to the Enterprise delivery stage. Read more under [Your company stays in control](feature:enterprise).
+      - id: datenort
+        layout: faq
+        heading: Sub-processors and data location
+        items:
+          - title: Which sub-processors do you use?
+            text: The [sub-processors](page:subprocessors) page names every company with its purpose and location.
+          - title: Where is our data stored?
+            text: The servers are to run with a hosting provider based in Germany, in the EU. Some servers are to run with a second cloud provider. Its region is not decided yet. Each company's data lies in a database of its own.
+          - title: Do you transfer personal data from Türkiye abroad?
+            text: Under the Turkish data protection law KVKK, storage in Germany is a transfer abroad. We shall process real personal data from Türkiye only once a safeguard for this transfer is in place.
+      - id: vorfaelle
+        layout: faq
+        heading: Incidents and vulnerabilities
+        items:
+          - title: Do you have an incident response plan?
+            text: Not in writing yet. A written process for data breaches is being prepared. Rules for alerts and monitoring are written. They are not applied automatically yet.
+          - title: How do we report a vulnerability?
+            text: Please report it in confidence through the private reporting function of our public code repositories. Only the project team sees your report. You can report a [flaw in {{PRODUCT_NAME}}]({{SECURITY_REPORT_URL}}) or a [flaw in {{IDENTITY_NAME}}]({{IDENTITY_SECURITY_REPORT_URL}}).
+          - title: Do you look for vulnerabilities yourselves?
+            text: Yes, by hand. The team checks the code with static analysis, looks for secrets in the code and checks the packages it uses. A test against running services runs only against local test targets. There are no scheduled checks.
+      - id: pruefungen
+        layout: faq
+        heading: Tests, certificates and audit reports
+        items:
+          - title: Has there been a penetration test?
+            text: No. A penetration test is an attack by experts who have permission. No outside company has carried out such a test so far.
+          - title: Do you hold a certificate such as ISO 27001 or SOC 2?
+            text: No. {{PRODUCT_NAME}} holds no certificate. There is no audit report by a third party.
+          - title: Can we check the code ourselves?
+            text: Yes. The code is open source and public in our [code repositories]({{GITHUB_ORG_URL}}). The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0.
+      - id: weiter
+        layout: links
+        heading: Related pages
+        intro: Read more about protecting and separating your data under [Security starts with separation](feature:security).
+        links:
+          - label: See the service levels
+            to: page:service_levels
+          - label: Go to the trust centre
+            to: page:trust
+          - label: See the sub-processors
+            to: page:subprocessors
+  tr-TR:
+    status: published
+    title: "Güvenlik soruları: inceleme için yanıtlar"
+    summary: Güvenlik soru listelerindeki sık sorulara kısa yanıtlar. Şifreleme, yedek, erişim, kayıtlar, veri yeri, testler ve sertifikalar bu sayfadadır.
+    body: |
+      Birçok şirket bir hizmeti seçmeden önce bir güvenlik soru listesi gönderir. Bu sayfa bu listelerdeki sık soruları yanıtlar. Her yanıt, bugün kodda ne olduğunu ve neyin eksik olduğunu söyler.
+
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+    sections:
+      - id: verschluesselung
+        layout: faq
+        heading: Şifreleme
+        items:
+          - title: Veriler ağda giderken şifreli mi?
+            text: Evet, ayarlar bunu sağlar. Ağın girişindeki sunucu bütün istekleri karşılar. Bu sunucu her adres için bir sertifika alır. Sunucu HTTPS kullanır. HTTPS, web trafiğinin şifreli biçimidir. Sunucu tarayıcılara bir yıl boyunca yalnız HTTPS kullanmalarını söyler. Ortamlar henüz kurulmadı. Bu yüzden bu ayar çalışan bir sunucuda henüz denetlenmedi.
+          - title: Saklanan veriler şifreli mi?
+            text: Her şirketin yedeğini kendi anahtarıyla şifreleyen kod yazıldı. Bu kod henüz açılmadı. Saklanan verinin şifrelenmesi hakkında bugün başka bir şey söylemiyoruz.
+          - title: Parolalar ve gizli bilgiler nasıl korunuyor?
+            text: Parolanızı yalnız {{IDENTITY_NAME}} giriş sayfasına yazarsınız. Uygulamalar parolanızı hiç görmez. Gizli alanlar ve parolalar hiçbir yapay zekâ modeline gitmez. Yapay zekâ ajanının kısa ömürlü anahtarı yalnız bir denetim değeri olarak saklanır. Bu değerden anahtar geri bulunamaz.
+      - id: sicherung
+        layout: faq
+        heading: Yedek ve geri yükleme
+        items:
+          - title: Yedek alıyor musunuz?
+            text: Evet, kodda bu iş vardır. Sistem her kurulumdan önce sağlama değerli bir yedek alır. Sağlama değeri, bir dosyanın değişip değişmediğini gösterir. İki ortamda sunucunun dışında ikinci bir kopya zorunludur. Bu ortamların adları rc ve prod. Belli saatlerde kendiliğinden alınan yedekler henüz kurulmadı.
+          - title: Geri yüklemeyi deniyor musunuz?
+            text: Bir araç geri yüklemeyi şimdilik yerel bir test ortamında dener. Araç sonra kayıt sayılarını karşılaştırır. Araç dosyaların izinlerini de denetler. Bir yedekleme başarısız olursa sistem son sağlam yedeği korur.
+          - title: Geri yükleme için hangi hedefler var?
+            text: Hedefler [Hizmet düzeyi](page:service_levels) sayfasındadır. {{PRODUCT_NAME}} için henüz bir çalışma oranı hedefi yoktur.
+      - id: zugriff
+        layout: faq
+        heading: Erişim ve giriş
+        items:
+          - title: Şirketimizin verisini kim görebilir?
+            text: Yalnız şirketinizin üyeleri görebilir. Her şirketin kendi sitesi ve kendi veritabanı vardır. Her yetkiye ekran değil, sunucu karar verir. Yetkiler üç katmanda çalışır. Bu katmanlar rol, kayıt kuralı ve alandır.
+          - title: Ekibiniz verimizi görebilir mi?
+            text: Yalnız sizin onayınızla görebilir. Erişimin süresini siz seçersiniz. Süre 3, 6, 12 ya da 24 saattir. Sunucu onayı her istekte yeniden denetler. Erişimi istediğiniz an bitirebilirsiniz.
+          - title: Giriş nasıl korunuyor?
+            text: Giriş {{IDENTITY_NAME}} ve OIDC adlı açık standartla yapılır. Geçiş anahtarı ve uygulamadan gelen tek kullanımlık kod (TOTP) hazırdır. Platform yöneticileri her girişte geçiş anahtarı ya da güvenlik anahtarı kullanır. Sistem önemli işlerden önce girişinizi yeniden ister. Ayrıntılar [Giriş yapmak](resource:help-sign-in) rehberindedir.
+          - title: Erişimi kendi ağlarımızla sınırlayabilir miyiz?
+            text: Evet. Şirketiniz erişimi kendi ağlarıyla sınırlayabilir. Kural hatalıysa sistem erişimi kapatır.
+      - id: protokolle
+        layout: faq
+        heading: Kayıtlar ve saklama süreleri
+        items:
+          - title: Giriş kayıtlarını ne kadar saklıyorsunuz?
+            text: Giriş kayıtlarını 2 yıl saklıyoruz. 5651 sayılı Kanun bu kayıtları ister. Kanun en çok 2 yıl saklamaya izin verir.
+          - title: Bir denetim kaydı var mı?
+            text: Evet. Denetim kaydına yalnız yeni satır eklenir. Kimse bir satırı değiştiremez ya da silemez. Yetki ve rol değişiklikleri de bu kayda yazılır. Satırlar şifreli bir zincirle birbirine bağlı değildir.
+          - title: Yapay zekâ kayıtları ne kadar saklanıyor?
+            text: Sistem yapay zekâ işlemlerinin kaydını en az 365 gün saklar. Sistem yapay zekâ önerilerini karardan sonra 30 gün saklar.
+          - title: Olayları kendi denetim sistemimize gönderebilir miyiz?
+            text: Evet. Kuruluşunuzun olayları HTTPS ile dışarıdaki bir denetim sistemine gönderilebilir. Bu özellik kurumsal kullanım aşamasındadır. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.
+      - id: datenort
+        layout: faq
+        heading: Alt veri işleyenler ve verinin yeri
+        items:
+          - title: Hangi alt veri işleyenlerle çalışıyorsunuz?
+            text: "[Alt veri işleyenler](page:subprocessors) sayfası her şirketi amacıyla ve yeriyle birlikte gösterir. Alt veri işleyen, bizim adımıza veri işleyen başka bir şirkettir."
+          - title: Verimiz nerede duruyor?
+            text: Sunucular merkezi Almanya'da olan bir barındırma şirketinde çalışacak. Almanya Avrupa Birliği'ndedir. Bazı sunucular ikinci bir bulut şirketinde çalışacak. Bu şirketteki bölge henüz seçilmedi. Her şirketin verisi kendi veritabanında durur.
+          - title: Türkiye'deki kişisel verileri yurt dışına aktarıyor musunuz?
+            text: KVKK, Kişisel Verilerin Korunması Kanunu'dur. KVKK'ya göre Almanya'da saklanan veri yurt dışına aktarılmış sayılır. Türkiye'den gerçek kişisel veriyi ancak bu aktarım için bir güvence olunca işleyeceğiz.
+      - id: vorfaelle
+        layout: faq
+        heading: Olaylar ve güvenlik açıkları
+        items:
+          - title: Güvenlik olayları için bir planınız var mı?
+            text: Henüz yazılı bir plan yoktur. Veri ihlalleri için yazılı bir süreç hazırlanıyor. Uyarı ve izleme kuralları yazıldı. Sistem bu kuralları henüz kendiliğinden uygulamıyor.
+          - title: Bir güvenlik açığını nasıl bildiririz?
+            text: Açığı lütfen gizli olarak bildirin. Bunun için herkese açık kod depolarımızdaki gizli bildirim yolunu kullanın. Bildiriminizi yalnız proje ekibi görür. Açığı [{{PRODUCT_NAME}} bildirim sayfasında]({{SECURITY_REPORT_URL}}) ya da [{{IDENTITY_NAME}} bildirim sayfasında]({{IDENTITY_SECURITY_REPORT_URL}}) bildirebilirsiniz.
+          - title: Açıkları kendiniz arıyor musunuz?
+            text: Evet, elle arıyoruz. Ekip kodu otomatik okuma araçlarıyla denetler. Ekip kodda unutulmuş gizli bilgileri arar. Ekip kullanılan paketleri de denetler. Çalışan hizmete karşı test yalnız yerel test hedeflerinde yapılır. Belli saatlerde kendiliğinden çalışan denetim yoktur.
+      - id: pruefungen
+        layout: faq
+        heading: Testler, sertifikalar ve denetim raporları
+        items:
+          - title: Sızma testi yapıldı mı?
+            text: Hayır. Sızma testi, izinli uzmanların sisteme saldırı denemesidir. Bugüne kadar dışarıdan hiçbir şirket böyle bir test yapmadı.
+          - title: ISO 27001 ya da SOC 2 gibi bir sertifikanız var mı?
+            text: Hayır. {{PRODUCT_NAME}} ürününün hiçbir sertifikası yoktur. Bağımsız bir kuruluşun denetim raporu da yoktur.
+          - title: Kodu kendimiz inceleyebilir miyiz?
+            text: Evet. Kod açık kaynaktır ve [kod depolarımızda]({{GITHUB_ORG_URL}}) herkese açıktır. Çekirdek MIT lisansıyla dağıtılır. Barındırma paneli için yazılan bir eklenti AGPL-3.0 lisansıyla dağıtılır.
+      - id: weiter
+        layout: links
+        heading: İlgili sayfalar
+        intro: Verinizin nasıl ayrıldığı ve korunduğu [Güvenlik ayrı veriyle başlar](feature:security) sayfasında yazılıdır.
+        links:
+          - label: Hizmet düzeyini inceleyin
+            to: page:service_levels
+          - label: Güven merkezine gidin
+            to: page:trust
+          - label: Alt veri işleyenleri görün
+            to: page:subprocessors

@@ -2,17 +2,16 @@ id: investors
 type: page
 owner: management
 image: investors-hero
-demo: true
 translations:
   de-DE:
     status: published
     eyebrow: Investor Relations
     title: "Investor Relations: {{INVESTOR_NAME}} und der Stand von {{PRODUCT_NAME}}"
-    summary: "{{INVESTOR_NAME}} ist die Holding hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier finden Sie den Stand des Codes, die Regeln und die Beteiligung."
+    summary: "{{INVESTOR_NAME}} ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier finden Sie den Stand des Codes, die Regeln und die Entscheidungsrechte."
     body: |
-      Die Holding [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}}, dem Fundament für SaaS-Anwendungen, und hinter {{IDENTITY_NAME}}, dem Identitätsprodukt. Über {{IDENTITY_NAME}} melden sich Menschen bei {{PRODUCT_NAME}} an.
+      Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) steht hinter {{PRODUCT_NAME}}, dem Fundament für SaaS-Anwendungen, und hinter {{IDENTITY_NAME}}, dem Identitätsprodukt. Über {{IDENTITY_NAME}} melden sich Menschen bei {{PRODUCT_NAME}} an.
 
-      Auf dieser Seite lesen Sie zuerst, was sich im Code und in den Projektunterlagen nachprüfen lässt: den Stand der fünf Lieferstufen, die Lizenzen und die Regeln für Entscheidungen. Danach folgen die Angaben zur Beteiligung.
+      Auf dieser Seite steht nur, was sich im Code, in den Projektunterlagen oder in den Angaben des Unternehmens nachprüfen lässt: der Stand der fünf Lieferstufen, die Lizenzen, die Bedingungen für eine Veröffentlichung und die Regeln für Entscheidungen. Beträge, Beteiligungen, Finanzierungsrunden und Prognosen veröffentlichen wir nicht, weil wir sie hier nicht belegen können.
     sections:
       - id: stand
         layout: stats
@@ -30,11 +29,17 @@ translations:
       - id: investor
         layout: bento
         heading: Wer {{INVESTOR_NAME}} ist
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ist die Holding hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier stehen nur Angaben, die sich im Code oder in den Projektunterlagen belegen lassen."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier stehen nur Angaben, die sich im Code, in den Projektunterlagen oder in den Angaben des Unternehmens belegen lassen."
         items:
-          - title: Eine Holding, zwei Produkte
+          - title: Ein Unternehmen, zwei Produkte
             icon: building
             text: "{{INVESTOR_NAME}} steht hinter beiden Produkten. {{PRODUCT_NAME}} ist das Fundament für SaaS-Anwendungen, {{IDENTITY_NAME}} ist das Identitätsprodukt."
+          - title: Sitz in Istanbul
+            icon: local
+            text: "Das Unternehmen heißt rechtlich {{COMPANY_NAME}} und hat seinen Sitz in Başakşehir, Istanbul. Zuständige Steuerbehörde ist {{COMPANY_TAX_OFFICE}}."
+            link:
+              label: Zum Impressum
+              to: page:impressum
           - title: Offener Code
             icon: open
             text: Der Code beider Produkte liegt in den öffentlichen Repositorys der Organisation. Der Kern steht unter MIT, eine Erweiterung für das Hosting-Kontrollpanel unter AGPL-3.0.
@@ -75,35 +80,37 @@ translations:
             text: Der erste offene Markt ist die Türkei. Die erste Fachanwendung bearbeitet Urlaubsanträge mit Freigabe. Mehr unter [{{FIRST_APP_NAME}}](product:hrms-tr).
       - id: kennzahlen
         layout: stats
-        demo: true
-        heading: Die Runde auf einen Blick
+        heading: Weitere Zahlen aus dem Code
+        intro: Gezählt im Hauptzweig des Produkt-Repositorys am 25. Dezember 2026.
         items:
-          - value: "8,5 Mio. €"
-            title: Volumen der Finanzierungsrunde
+          - value: "31"
+            title: Architektur-Entscheidungsnotizen
+          - value: "831"
+            title: Python-Testdateien
+          - value: "241"
+            title: beschriebene API-Operationen
           - value: "2"
-            title: "Beteiligungen in einer Runde: {{PRODUCT_NAME}} und {{IDENTITY_NAME}}"
-          - value: "1"
-            title: "offener Markt im Produkt: die Türkei"
-          - value: "1"
-            title: Sitz im Beirat, neben zwei unabhängigen Mitgliedern
+            title: "Sprachen der Oberfläche: Englisch und Türkisch"
       - id: mittelverwendung
         layout: bento
-        demo: true
-        heading: Wohin das Kapital fließt
-        intro: Jeder Euro hat eine Aufgabe. Die Aufteilung haben Geschäftsführung und {{INVESTOR_NAME}} gemeinsam festgelegt, und der Beirat überprüft sie jedes Quartal.
+        heading: Was vor der ersten Veröffentlichung erfüllt sein muss
+        intro: Die Notiz zu Freigabe und Einspielen im Produkt-Repository nennt diese Bedingungen. Erst wenn alle erfüllt sind, gibt der Produktverantwortliche eine Veröffentlichung frei.
         items:
-          - title: Produkt
-            icon: layers
-            text: "**45 %** fließen in das Produkt: in den Plattformkern, das Panel, die Freigabe von KI-Vorschlägen und die erste Anwendung {{FIRST_APP_NAME}}."
-          - title: Team
-            icon: people
-            text: "**30 %** fließen in das Team: Entwicklung, Sicherheit, Produktdesign und Kundenerfolg."
-          - title: Märkte
-            icon: globe
-            text: "**15 %** bauen Vertrieb und Partnerschaften auf, zuerst in der Türkei, dem ersten offenen Markt."
-          - title: Sicherheit und Nachweise
-            icon: shield
-            text: "**10 %** finanzieren unabhängige Prüfungen und Penetrationstests."
+          - title: Datensicherheit geklärt
+            icon: privacy
+            text: Echte personenbezogene Daten aus der Türkei bleiben gesperrt, bis eine Schutzmaßnahme für die Übermittlung besteht. Die rechtsverantwortliche Person muss zustimmen.
+          - title: Ende-zu-Ende-Test bestanden
+            icon: check
+            text: Der vollständige Ablauf muss in der rc-Umgebung bestanden sein. Die rc-Umgebung ist die letzte Umgebung vor dem Betrieb.
+          - title: Betrieb vorbereitet
+            icon: server
+            text: Kapazität und Überwachung sind eingerichtet. Entscheidungen zu Sicherheitslücken sind dokumentiert. Die automatische Sicherheitsprüfung läuft.
+          - title: Eigene E-Rechnungen in der Türkei
+            icon: log
+            text: Vor dem ersten Verkauf in der Türkei muss das Unternehmen seine eigenen Rechnungen als e-Fatura oder e-Arşiv ausstellen können. Für Kunden stellt {{PRODUCT_NAME}} keine E-Rechnungen aus.
+          - title: Schriftliche Freigabe
+            icon: target
+            text: Der Produktverantwortliche gibt die Veröffentlichung schriftlich frei. Die Freigabe steht im Projektprotokoll. Danach spielt die DevOps-Leitung die Version ein.
       - id: zeile-fuer-zeile
         layout: band
         align: split
@@ -126,7 +133,7 @@ translations:
         items:
           - title: "{{INVESTOR_NAME}}"
             icon: building
-            text: Die Holding steht hinter beiden Produkten.
+            text: Das Unternehmen {{COMPANY_NAME}} steht hinter beiden Produkten.
             link:
               label: Website von {{INVESTOR_NAME}}
               href: "{{INVESTOR_URL}}"
@@ -138,7 +145,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: Das Identitätsprodukt des Projekts. Eine Schicht von {{IDENTITY_NAME}} soll nach dem SDK mit {{PRODUCT_NAME}} entstehen.
+            text: Das Identitätsprodukt des Unternehmens. Eine Schicht von {{IDENTITY_NAME}} soll nach dem SDK mit {{PRODUCT_NAME}} entstehen.
             link:
               label: Website von {{IDENTITY_NAME}}
               href: "{{IDENTITY_SITE_URL}}"
@@ -164,27 +171,31 @@ translations:
             text: Der Hauptzweig steht beim Merge von Pull Request 718. Der Code aller fünf Lieferstufen ist zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert.
       - id: governance
         layout: prose
-        demo: true
-        heading: Mitsprache mit klaren Regeln
+        heading: Wie Entscheidungen fallen
         intro: |
-          Kapital bringt Mitsprache mit sich, und Mitsprache braucht Regeln. {{INVESTOR_NAME}} entsendet eine Vertreterin in den Beirat: Selin Arıkan, Managing Partner der Holding. Neben ihr sitzen zwei unabhängige Mitglieder, den Vorsitz führt Dr. Jonas Feld.
+          Die Projektunterlagen im Produkt-Repository nennen Rollen und Regeln, keine Gremien.
 
-          - **Berichtsrhythmus:** Monatlich ein kurzer Kennzahlenbericht, vierteljährlich eine Beiratssitzung mit ausführlichem Bericht zu Produkt, Finanzen und Risiken.
-          - **Informationsrechte:** Die Holding erhält Einsicht in Jahresabschluss, Budget und Planung sowie in alle Prüfberichte zur Sicherheit.
-          - **Zustimmungsvorbehalte:** Nur wenige, vertraglich benannte Entscheidungen brauchen die Zustimmung des Beirats, etwa neue Finanzierungsrunden oder der Verkauf wesentlicher Rechte am Code.
-          - **Unabhängigkeit des Produkts:** Lizenz, Plan und technische Entscheidungen bleiben beim Projekt.
+          - **Schriftliche Entscheidungen:** Jede Architekturentscheidung hat eine nummerierte Notiz mit Begründung. Am 25. Dezember 2026 waren es 31. Die Entscheidungen des Produktverantwortlichen stehen im Projektprotokoll.
+          - **Freigabe:** Nur der Produktverantwortliche gibt eine Veröffentlichung frei, und zwar schriftlich.
+          - **Einspielen:** Die DevOps-Leitung installiert die Umgebungen, spielt Versionen ein und nimmt sie bei Bedarf zurück.
+          - **Offener Code:** Der Kern steht unter MIT. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0.
 
-          Wie Rollen und Regeln insgesamt zusammenspielen, lesen Sie auf der Seite [Unternehmensführung](page:governance).
+          Beteiligungen, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie nicht belegen können. Wie Rollen und Regeln insgesamt zusammenspielen, lesen Sie auf der Seite [Unternehmensführung](page:governance).
       - id: struktur
         layout: table
-        demo: true
-        heading: Gesellschafter von {{PRODUCT_NAME}}
-        intro: Stand nach Abschluss der Runde. Das Gründungsteam hält weiterhin die Mehrheit. An {{IDENTITY_NAME}} hält {{INVESTOR_NAME}} eine eigene Beteiligung.
-        columns: [Gesellschafter, Anteil, Art der Beteiligung]
+        heading: Was wir belegen können
+        intro: Jede Zeile stützt sich auf das Produkt-Repository oder auf die Angaben des Unternehmens.
+        columns: [Thema, Fakt]
         rows:
-          - [Gründungsteam, "58 %", Geschäftsanteile]
-          - [Mitarbeitende, "10 %", Virtuelles Beteiligungsprogramm]
-          - ["{{INVESTOR_NAME}}", "32 %", Geschäftsanteile mit Informationsrechten]
+          - [Unternehmen, "{{COMPANY_NAME}} steht hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}."]
+          - [Sitz, "Başakşehir, Istanbul, Türkei."]
+          - [Steuerangaben, "Steuerbehörde {{COMPANY_TAX_OFFICE}}, Steuernummer (VKN) {{COMPANY_TAX_NUMBER}}."]
+          - [Lizenz, "Der Kern steht unter MIT. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0."]
+          - [Stand des Codes, "Zusammengeführt und getestet. Keine Umgebung ist installiert."]
+          - [Markt und Sprachen, "Offener Markt ist die Türkei. Die Oberfläche spricht Englisch und Türkisch."]
+          - [Freigabe, "Der Produktverantwortliche gibt jede Veröffentlichung schriftlich frei."]
+          - [Betrieb, "Die DevOps-Leitung spielt Versionen ein und nimmt sie bei Bedarf zurück."]
+          - [Finanzzahlen, "Wir veröffentlichen keine Umsätze, Finanzierungsrunden oder Anteile."]
       - id: zitat
         layout: pullquote
         heading: Die Grundidee
@@ -202,12 +213,12 @@ translations:
             text: Weil sie zusammengehören. {{PRODUCT_NAME}} bezieht die Anmeldung standardmäßig von {{IDENTITY_NAME}}. Weil die Anmeldung über OIDC läuft, bleibt der Anbieter austauschbar.
           - title: Ist {{PRODUCT_NAME}} schon auf dem Markt?
             text: Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Den Stand jedes Bereichs zeigt die [Plattformseite](page:platform).
-          - title: Gibt es Umsatz- oder Kundenzahlen?
-            text: Nein. Solange keine Umgebung installiert ist, gibt es keine Umsätze und keine Kundenzahlen, die wir nennen könnten.
+          - title: Gibt es Umsatz-, Kunden- oder Beteiligungszahlen?
+            text: Nein. Solange keine Umgebung installiert ist, gibt es keine Umsätze und keine Kundenzahlen. Beträge, Beteiligungen und Finanzierungsrunden veröffentlichen wir nicht, weil wir sie hier nicht belegen können.
           - title: Wer entscheidet über Plan und Veröffentlichungen?
             text: Der Produktverantwortliche legt Ziele und Plan fest und gibt jede Veröffentlichung schriftlich frei. Die DevOps-Leitung spielt Versionen ein. Mehr unter [Unternehmensführung](page:governance).
-          - title: Können sich weitere Investoren beteiligen?
-            text: Schreiben Sie uns über die [Kontaktseite](page:contact). Fragen zum Stand des Produkts beantworten wir gern persönlich.
+          - title: Welches Unternehmen steht dahinter?
+            text: "{{COMPANY_NAME}} mit Sitz in Başakşehir, Istanbul. Die Pflichtangaben stehen im [Impressum](page:impressum)."
       - id: kontakt
         layout: cta
         heading: Sprechen Sie mit uns
@@ -223,11 +234,11 @@ translations:
     status: published
     eyebrow: Investor relations
     title: "Investor relations: {{INVESTOR_NAME}} and the state of {{PRODUCT_NAME}}"
-    summary: "{{INVESTOR_NAME}} is the holding company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. Here you find the state of the code, the rules and the investment."
+    summary: "{{INVESTOR_NAME}} is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. Here you find the state of the code, the rules and the decision rights."
     body: |
-      The holding company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}}, the foundation for SaaS applications, and behind {{IDENTITY_NAME}}, the identity product. People sign in to {{PRODUCT_NAME}} through {{IDENTITY_NAME}}.
+      The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) is behind {{PRODUCT_NAME}}, the foundation for SaaS applications, and behind {{IDENTITY_NAME}}, the identity product. People sign in to {{PRODUCT_NAME}} through {{IDENTITY_NAME}}.
 
-      This page first sets out what you can check in the code and in the project records: the state of the five delivery stages, the licences and the rules for decisions. The details of the investment follow after that.
+      This page only sets out what you can check in the code, in the project records or in the company's own details: the state of the five delivery stages, the licences, the conditions for a release and the rules for decisions. We publish no amounts, shareholdings, funding rounds or forecasts, because we cannot prove them here.
     sections:
       - id: stand
         layout: stats
@@ -245,11 +256,17 @@ translations:
       - id: investor
         layout: bento
         heading: Who {{INVESTOR_NAME}} is
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is the holding company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. This section only contains statements that the code or the project records support."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. This section only contains statements that the code, the project records or the company's own details support."
         items:
-          - title: One holding company, two products
+          - title: One company, two products
             icon: building
             text: "{{INVESTOR_NAME}} is behind both products. {{PRODUCT_NAME}} is the foundation for SaaS applications, and {{IDENTITY_NAME}} is the identity product."
+          - title: Based in Istanbul
+            icon: local
+            text: "The legal name is {{COMPANY_NAME}}, and the company is based in Başakşehir, Istanbul. Its tax office is {{COMPANY_TAX_OFFICE}}."
+            link:
+              label: Go to the legal notice
+              to: page:impressum
           - title: Open code
             icon: open
             text: The code of both products is in the public repositories of the organisation. The core is under MIT, and one extension for the hosting control panel is under AGPL-3.0.
@@ -290,35 +307,37 @@ translations:
             text: The first open market is Türkiye. The first business application handles leave requests with approval. Read more under [{{FIRST_APP_NAME}}](product:hrms-tr).
       - id: kennzahlen
         layout: stats
-        demo: true
-        heading: The round at a glance
+        heading: More numbers from the code
+        intro: Counted in the main branch of the product repository on 25 December 2026.
         items:
-          - value: €8.5m
-            title: Size of the funding round
+          - value: "31"
+            title: architecture decision records
+          - value: "831"
+            title: Python test files
+          - value: "241"
+            title: described API operations
           - value: "2"
-            title: "Stakes taken in a single round: {{PRODUCT_NAME}} and {{IDENTITY_NAME}}"
-          - value: "1"
-            title: "open market in the product: Türkiye"
-          - value: "1"
-            title: Seat on the advisory board, alongside two independent members
+            title: "interface languages: English and Turkish"
       - id: mittelverwendung
         layout: bento
-        demo: true
-        heading: Where the capital goes
-        intro: Every euro has a job. Management and {{INVESTOR_NAME}} agreed the split together, and the advisory board reviews it every quarter.
+        heading: What must be in place before the first release
+        intro: The release and deployment note in the product repository lists these conditions. Only when all of them are met does the product owner approve a release.
         items:
-          - title: Product
-            icon: layers
-            text: "**45%** goes into the product: the platform core, the panel, the approval of AI proposals and the first application, {{FIRST_APP_NAME}}."
-          - title: Team
-            icon: people
-            text: "**30%** goes into the team: engineering, security, product design and customer success."
-          - title: Markets
-            icon: globe
-            text: "**15%** builds sales and partnerships, starting in Türkiye, the first open market."
-          - title: Security and evidence
-            icon: shield
-            text: "**10%** pays for independent audits and penetration tests."
+          - title: Data safeguards settled
+            icon: privacy
+            text: Real personal data from Türkiye stays blocked until a safeguard for the transfer exists. The legal lead must agree.
+          - title: End-to-end test passed
+            icon: check
+            text: The complete flow must pass in the rc environment. The rc environment is the last environment before operation.
+          - title: Operation prepared
+            icon: server
+            text: Capacity and monitoring are set up. Decisions on security flaws are recorded. The automated security check runs.
+          - title: Own e-invoices in Türkiye
+            icon: log
+            text: Before the first sale in Türkiye, the company must be able to issue its own invoices as e-Fatura or e-Arşiv. {{PRODUCT_NAME}} does not issue e-invoices for customers.
+          - title: Written approval
+            icon: target
+            text: The product owner approves the release in writing. The approval is entered in the project record. The DevOps lead then deploys the version.
       - id: zeile-fuer-zeile
         layout: band
         align: split
@@ -341,7 +360,7 @@ translations:
         items:
           - title: "{{INVESTOR_NAME}}"
             icon: building
-            text: The holding company is behind both products.
+            text: The company {{COMPANY_NAME}} is behind both products.
             link:
               label: Visit {{INVESTOR_NAME}}
               href: "{{INVESTOR_URL}}"
@@ -353,7 +372,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: The project's identity product. A layer of {{IDENTITY_NAME}} is to be built with {{PRODUCT_NAME}} after the SDK.
+            text: The company's identity product. A layer of {{IDENTITY_NAME}} is to be built with {{PRODUCT_NAME}} after the SDK.
             link:
               label: Visit {{IDENTITY_NAME}}
               href: "{{IDENTITY_SITE_URL}}"
@@ -379,27 +398,31 @@ translations:
             text: The main branch stands at the merge of pull request 718. The code of all five delivery stages is merged and tested. The environments are not installed yet.
       - id: governance
         layout: prose
-        demo: true
-        heading: A voice, with clear rules
+        heading: How decisions are made
         intro: |
-          Capital brings a voice, and a voice needs rules. {{INVESTOR_NAME}} appoints one representative to the advisory board: Selin Arıkan, Managing Partner of the holding company. Two independent members sit alongside her, and Dr Jonas Feld is chair.
+          The project records in the product repository name roles and rules, not boards.
 
-          - **Reporting rhythm:** a short set of key figures every month, and a board meeting every quarter with a full report on product, finances and risks.
-          - **Information rights:** the holding company sees the annual accounts, budget and plans, as well as every security audit report.
-          - **Reserved matters:** only a few decisions, named in the contract, need the board's consent, such as new funding rounds or the sale of material rights in the code.
-          - **Product independence:** licence, plan and technical decisions stay with the project.
+          - **Decisions in writing:** every architecture decision has a numbered record with its reasons. On 25 December 2026 there were 31. The product owner's decisions are entered in the project record.
+          - **Approval:** only the product owner approves a release, and does so in writing.
+          - **Deployment:** the DevOps lead installs the environments, deploys versions and rolls them back when needed.
+          - **Open code:** the core is under MIT. One extension for the hosting control panel is under AGPL-3.0.
 
-          How roles and rules fit together is set out on the [corporate governance](page:governance) page.
+          We name no shareholdings, board seats or reporting duties here, because we cannot prove them. How roles and rules fit together is set out on the [corporate governance](page:governance) page.
       - id: struktur
         layout: table
-        demo: true
-        heading: Shareholders in {{PRODUCT_NAME}}
-        intro: As at the close of the round. The founding team still holds the majority. {{INVESTOR_NAME}} also holds a separate stake in {{IDENTITY_NAME}}.
-        columns: [Shareholder, Share, Type of holding]
+        heading: What we can prove
+        intro: Every row rests on the product repository or on the company's own details.
+        columns: [Topic, Fact]
         rows:
-          - [Founding team, "58%", Ordinary shares]
-          - [Employees, "10%", Virtual share scheme]
-          - ["{{INVESTOR_NAME}}", "32%", Ordinary shares with information rights]
+          - [Company, "{{COMPANY_NAME}} is behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}."]
+          - [Registered office, "Başakşehir, Istanbul, Türkiye."]
+          - [Tax details, "Tax office {{COMPANY_TAX_OFFICE}}, tax number (VKN) {{COMPANY_TAX_NUMBER}}."]
+          - [Licence, "The core is under MIT. One extension for the hosting control panel is under AGPL-3.0."]
+          - [State of the code, "Merged and tested. No environment is installed."]
+          - [Market and languages, "The open market is Türkiye. The interface speaks English and Turkish."]
+          - [Approval, "The product owner approves every release in writing."]
+          - [Operation, "The DevOps lead deploys versions and rolls them back when needed."]
+          - [Financial figures, "We publish no revenue, funding rounds or shares."]
       - id: zitat
         layout: pullquote
         heading: The core idea
@@ -417,12 +440,12 @@ translations:
             text: Because they belong together. {{PRODUCT_NAME}} takes its sign-in from {{IDENTITY_NAME}} by default. Because sign-in uses OIDC, the provider can be replaced.
           - title: Is {{PRODUCT_NAME}} on the market yet?
             text: The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. The [platform page](page:platform) shows the state of every area.
-          - title: Are there revenue or customer figures?
-            text: No. As long as no environment is installed, there is no revenue and there are no customer figures we could give.
+          - title: Are there revenue, customer or shareholding figures?
+            text: No. As long as no environment is installed, there is no revenue and there are no customer figures. We publish no amounts, shareholdings or funding rounds, because we cannot prove them here.
           - title: Who decides on the plan and on releases?
             text: The product owner sets the goals and the plan and approves every release in writing. The DevOps lead deploys the versions. Read more under [corporate governance](page:governance).
-          - title: Can other investors take part?
-            text: Write to us through the [contact page](page:contact). We are glad to answer questions about the state of the product in person.
+          - title: Which company is behind the products?
+            text: "{{COMPANY_NAME}}, based in Başakşehir, Istanbul. The required company details are in the [legal notice](page:impressum)."
       - id: kontakt
         layout: cta
         heading: Talk to us
@@ -438,11 +461,11 @@ translations:
     status: published
     eyebrow: Yatırımcı ilişkileri
     title: "{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu"
-    summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Bu sayfa kodun durumunu, kuralları ve ortaklığı anlatır."
+    summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu sayfa kodun durumunu, kuralları ve karar yetkilerini anlatır."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) bir holdingdir. Holding, başka şirketlere ortak olan şirkettir. Bu holding iki ürünün arkasında durur. Birinci ürün {{PRODUCT_NAME}} adını taşır. Bu ürün SaaS uygulamaları için bir temeldir. SaaS, internetten abonelikle kullanılan yazılımdır. İkinci ürün {{IDENTITY_NAME}} adını taşır. Bu ürün bir kimlik ürünüdür. Kişiler {{PRODUCT_NAME}} ürününe {{IDENTITY_NAME}} ile giriş yapar.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) bir şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Bu şirket iki ürünün arkasında durur. Birinci ürün {{PRODUCT_NAME}} adını taşır. Bu ürün SaaS uygulamaları için bir temeldir. SaaS, internetten abonelikle kullanılan yazılımdır. İkinci ürün {{IDENTITY_NAME}} adını taşır. Bu ürün bir kimlik ürünüdür. Kişiler {{PRODUCT_NAME}} ürününe {{IDENTITY_NAME}} ile giriş yapar.
 
-      Bu sayfa önce doğrulanabilen bilgileri verir. Bu bilgileri kodda ve proje belgelerinde bulabilirsiniz. Örneğin beş teslim aşamasının durumu bu bilgilerdendir. Lisanslar ve karar kuralları da bu bilgilerdendir. Ortaklıkla ilgili bilgiler sayfanın ilerisinde gelir.
+      Bu sayfa yalnız doğrulanabilen bilgileri verir. Bu bilgiler kodda, proje belgelerinde ya da şirket bilgilerinde yazılıdır. Örneğin beş teslim aşamasının durumu bu bilgilerdendir. Lisanslar, yayın koşulları ve karar kuralları da bu bilgilerdendir. Bu sayfada para tutarı yayımlamıyoruz. Ortaklık payı, yatırım turu ve tahmin de yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız.
     sections:
       - id: stand
         layout: stats
@@ -460,11 +483,17 @@ translations:
       - id: investor
         layout: bento
         heading: "{{INVESTOR_NAME}} kimdir?"
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki holdingdir. Bu bölüm yalnız belgelenebilen bilgileri verir."
+        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu bölüm yalnız belgelenebilen bilgileri verir."
         items:
-          - title: Bir holding, iki ürün
+          - title: Bir şirket, iki ürün
             icon: building
-            text: Holding iki ürünün de arkasında durur. Bu ürünlerden {{PRODUCT_NAME}}, SaaS uygulamaları için bir temeldir. Diğer ürün {{IDENTITY_NAME}} ise kimlik ürünüdür.
+            text: Şirket iki ürünün de arkasında durur. Bu ürünlerden {{PRODUCT_NAME}}, SaaS uygulamaları için bir temeldir. Diğer ürün {{IDENTITY_NAME}} ise kimlik ürünüdür.
+          - title: Merkez İstanbul'da
+            icon: local
+            text: "Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. Şirketin vergi dairesi {{COMPANY_TAX_OFFICE}} olarak kayıtlıdır."
+            link:
+              label: Künye sayfasına gidin
+              to: page:impressum
           - title: Açık kod
             icon: open
             text: İki ürünün kodu da kuruluşun herkese açık kod depolarında durur. Açık kaynak kodu herkes okuyabilir. Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır.
@@ -505,35 +534,37 @@ translations:
             text: İlk açık pazar Türkiye'dir. İlk iş uygulaması onaylı izin taleplerini yönetir. Ayrıntılar [{{FIRST_APP_NAME}}](product:hrms-tr) sayfasındadır.
       - id: kennzahlen
         layout: stats
-        demo: true
-        heading: Tek bakışta yatırım turu
+        heading: Koddan başka sayılar
+        intro: Bu sayılar ürünün kod deposunda sayıldı. Sayım ana dalda yapıldı. Ana dal, kodun onaylı ortak hâlidir. Sayılar 25 Aralık 2026 Cuma günü sayıldı.
         items:
-          - value: 8,5 milyon avro
-            title: finansman turunun toplam büyüklüğü
+          - value: "31"
+            title: mimari karar notu
+          - value: "831"
+            title: Python test dosyası
+          - value: "241"
+            title: tanımlı API işlemi
           - value: "2"
-            title: "tek turda yapılan yatırım: {{PRODUCT_NAME}} ve {{IDENTITY_NAME}}"
-          - value: "1"
-            title: "üründeki açık pazar: Türkiye"
-          - value: "1"
-            title: danışma kurulundaki koltuk, yanında iki bağımsız üye var
+            title: "arayüz dili: İngilizce ve Türkçe"
       - id: mittelverwendung
         layout: bento
-        demo: true
-        heading: Sermaye nereye gidiyor?
-        intro: Her avronun bir görevi var. Dağılımı yönetim ve {{INVESTOR_NAME}} birlikte belirledi. Danışma kurulu dağılımı her çeyrekte yeniden inceler.
+        heading: İlk yayından önce neler tamamlanmalı?
+        intro: Kod deposundaki yayın notu bu koşulları sayar. Bütün koşullar tamamlanmalıdır. Ürün sahibi yayına ancak bundan sonra onay verir.
         items:
-          - title: Ürün
-            icon: layers
-            text: Sermayenin **%45** kadarı ürüne gider. Bu pay platform çekirdeğini, paneli ve ilk uygulamayı büyütür. Yapay zekâ önerilerinin onayı da bu paydadır.
-          - title: Ekip
-            icon: people
-            text: Sermayenin **%30** kadarı ekibe gider. Yazılım, güvenlik, ürün tasarımı ve müşteri başarısı bu paydadır.
-          - title: Pazarlar
-            icon: globe
-            text: Sermayenin **%15** kadarı satış ve iş ortaklıklarına gider. İlk adım Türkiye'de atılır. Türkiye ürünün ilk açık pazarıdır.
-          - title: Güvenlik ve kanıt
-            icon: shield
-            text: Sermayenin **%10** kadarı bağımsız denetimlere ve sızma testlerine gider. Sızma testi, saldırganın yolunu deneyen güvenlik testidir.
+          - title: Veri güvencesi
+            icon: privacy
+            text: Türkiye'deki gerçek kişi verisi şimdilik kapalıdır. Yurt dışına aktarım için bir güvence gerekir. Bu güvence kurulunca veri açılabilir. Hukuk sorumlusu da onay vermelidir.
+          - title: Uçtan uca deneme
+            icon: check
+            text: Uçtan uca deneme, bütün akışın baştan sona denenmesidir. Bu deneme rc ortamında geçmelidir. rc, yayından önceki son ortamdır.
+          - title: İşletim hazırlığı
+            icon: server
+            text: Kapasite ve izleme kurulmuş olmalıdır. Güvenlik açıklarıyla ilgili kararlar kayda geçmiş olmalıdır. Otomatik güvenlik denetimi de çalışmalıdır.
+          - title: Kendi e-Faturamız
+            icon: log
+            text: e-Fatura, elektronik faturadır. Şirket Türkiye'deki ilk satıştan önce kendi faturalarını kesebilmelidir. Bu faturalar e-Fatura ya da e-Arşiv olur. {{PRODUCT_NAME}} müşteriler için e-Fatura kesmez.
+          - title: Yazılı onay
+            icon: target
+            text: Ürün sahibi yayına yazılı onay verir. Bu onay proje kaydına yazılır. DevOps sorumlusu sürümü bundan sonra yükler. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
       - id: zeile-fuer-zeile
         layout: band
         align: split
@@ -556,7 +587,7 @@ translations:
         items:
           - title: "{{INVESTOR_NAME}}"
             icon: building
-            text: Holding iki ürünün de arkasında durur.
+            text: Şirket iki ürünün de arkasında durur. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır.
             link:
               label: "{{INVESTOR_NAME}} sitesine git"
               href: "{{INVESTOR_URL}}"
@@ -568,7 +599,7 @@ translations:
               to: page:company#zwei-produkte
           - title: "{{IDENTITY_NAME}}"
             icon: key
-            text: Ürün, projenin kimlik ürünüdür. Bu ürünün bir katmanı SDK işinden sonra {{PRODUCT_NAME}} ile yazılacak.
+            text: Ürün, şirketin kimlik ürünüdür. Bu ürünün bir katmanı SDK işinden sonra {{PRODUCT_NAME}} ile yazılacak.
             link:
               label: "{{IDENTITY_NAME}} sitesine git"
               href: "{{IDENTITY_SITE_URL}}"
@@ -582,7 +613,7 @@ translations:
             text: Proje güvenlik gereksinimlerini yazdı. Örneğin hiçbir şirket başka bir şirketin verisini göremez. Bunun nedeni her şirketin kendi veritabanıdır.
           - date: "2026-11-23"
             title: Yayın ve işletme kuralları
-            text: Bir not yayın kuralını belirledi. Her yayını ürün sahibi onaylar. DevOps sorumlusu yayını yükler. Gerekirse yayını geri alır. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
+            text: Bir not yayın kuralını belirledi. Her yayını ürün sahibi onaylar. DevOps sorumlusu yayını yükler. Gerekirse yayını geri alır.
           - date: "2026-11-30"
             title: Bilerek bağlanan iki ürün
             text: Ürün sahibi bir karar verdi. Bu karara göre kişiler varsayılan olarak {{IDENTITY_NAME}} ile giriş yapar.
@@ -591,30 +622,35 @@ translations:
             text: İki ürünün kod depolarında gizli güvenlik bildirimi açıldı. Herkes bir güvenlik açığını gizlice bildirebilir.
           - date: "2026-12-25"
             title: Sayımın tarihi
-            text: Ana dal 718 numaralı pull request ile güncellendi. Ana dal, kodun onaylı ortak hâlidir. Beş teslim aşamasının kodu birleştirildi ve test edildi. Ortamlar henüz kurulmadı.
+            text: Ana dal 718 numaralı pull request ile güncellendi. Beş teslim aşamasının kodu birleştirildi ve test edildi. Ortamlar henüz kurulmadı.
       - id: governance
         layout: prose
-        demo: true
-        heading: Açık kurallarla söz hakkı
+        heading: Kararlar nasıl verilir?
         intro: |
-          Sermaye söz hakkı getirir. Söz hakkının da kuralları olmalıdır. Holding danışma kuruluna bir temsilci atar. Bu temsilci holdingin yönetici ortağı Selin Arıkan'dır. Kurulda iki bağımsız üye daha vardır. Kurulun başkanı Dr. Jonas Feld'dir.
+          Kod deposundaki proje belgeleri rolleri ve kuralları anlatır. Bu belgelerde bir kurul yoktur.
 
-          - Her ay kısa bir rapor sunulur. Her çeyrekte kurul toplanır. Kurul ürünü, parayı ve riskleri ayrıntılı konuşur.
-          - Holding yıllık mali tabloları, bütçeyi ve planı görür. Holding güvenlik denetim raporlarını da görür.
-          - Sözleşme birkaç kararı sayar. Bu kararlar için kurulun onayı gerekir. Yeni bir yatırım turu bu kararlardan biridir.
-          - Lisans, plan ve teknik kararlar projede kalır. Ürün bu yüzden bağımsızdır.
+          - Her mimari kararın numaralı bir notu vardır. Notta kararın gerekçesi yazılıdır. 25 Aralık 2026 Cuma günü 31 not vardı.
+          - Ürün sahibinin kararları proje kaydına yazılır.
+          - Bir yayını yalnız ürün sahibi onaylar. Ürün sahibi bu onayı yazılı verir.
+          - DevOps sorumlusu ortamları kurar ve sürümleri yükler. Gerekirse sürümü geri alır.
+          - Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır.
 
-          Rollerin ve kuralların bütününü [kurumsal yönetim](page:governance) sayfasında okuyabilirsiniz.
+          Bu sayfada ortaklık payı yazmıyoruz. Kurul üyeliği ve rapor yükümlülüğü de yazmıyoruz. Bu bilgileri burada kanıtlayamayız. Rollerin ve kuralların bütününü [kurumsal yönetim](page:governance) sayfasında okuyabilirsiniz.
       - id: struktur
         layout: table
-        demo: true
-        heading: "{{PRODUCT_NAME}} ortaklık yapısı"
-        intro: Tablo, yatırım turu kapandıktan sonraki durumu gösterir. Kurucu ekip çoğunluğu elinde tutar. Holdingin {{IDENTITY_NAME}} ürününde de ayrı bir payı vardır.
-        columns: [Ortak, Pay, Ortaklık türü]
+        heading: Kanıtlayabildiğimiz bilgiler
+        intro: Her satır ürünün kod deposuna ya da şirketin kendi bilgilerine dayanır.
+        columns: [Konu, Bilgi]
         rows:
-          - [Kurucu ekip, "%58", Şirket payı]
-          - [Çalışanlar, "%10", Sanal hisse programı]
-          - ["{{INVESTOR_NAME}}", "%32", Bilgi alma hakkı olan şirket payı]
+          - [Şirket, "{{COMPANY_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındadır."]
+          - [Merkez, "Şirketin merkezi İstanbul'un Başakşehir ilçesindedir."]
+          - [Vergi bilgileri, "Vergi dairesi {{COMPANY_TAX_OFFICE}} olarak kayıtlıdır. Vergi numarası {{COMPANY_TAX_NUMBER}} olarak kayıtlıdır."]
+          - [Lisans, "Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır."]
+          - [Kodun durumu, "Kod ana dala birleştirildi ve test edildi. Hiçbir ortam kurulmadı."]
+          - [Pazar ve diller, "Satış yapılabilen pazar Türkiye'dir. Arayüz İngilizce ve Türkçedir."]
+          - [Yayın onayı, "Ürün sahibi her yayına yazılı onay verir."]
+          - [İşletim, "DevOps sorumlusu sürümü yükler. Gerekirse sürümü geri alır."]
+          - [Mali rakamlar, "Ciro, yatırım turu ve ortaklık payı yayımlamıyoruz."]
       - id: zitat
         layout: pullquote
         heading: Temel fikir
@@ -632,16 +668,16 @@ translations:
             text: İki ürün birbirine aittir. Kişiler {{PRODUCT_NAME}} ürününe varsayılan olarak {{IDENTITY_NAME}} ile girer. Giriş OIDC ile çalışır. Bu yüzden giriş sağlayıcısı değiştirilebilir.
           - title: Ürün piyasada mı?
             text: Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Her bölümün durumunu [platform sayfası](page:platform) gösterir.
-          - title: Ciro ya da müşteri sayısı var mı?
-            text: Hayır. Ortamlar kurulmadan ciro ve müşteri sayısı oluşmaz.
+          - title: Ciro, müşteri ya da ortaklık rakamı var mı?
+            text: Hayır. Ortamlar kurulmadan ciro ve müşteri sayısı oluşmaz. Para tutarı, ortaklık payı ve yatırım turu da yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız.
           - title: Plana ve yayınlara kim karar verir?
             text: Hedefleri ve planı ürün sahibi belirler. Her yayını da yazılı olarak onaylar. DevOps sorumlusu sürümleri yükler. Ayrıntılar [kurumsal yönetim](page:governance) sayfasındadır.
-          - title: Başka yatırımcılar da katılabilir mi?
-            text: Bize [iletişim sayfasından](page:contact) yazın. Ürünün durumuyla ilgili sorularınızı yüz yüze yanıtlarız.
+          - title: Ürünlerin arkasında hangi şirket var?
+            text: "Ürünlerin arkasında {{COMPANY_NAME}} vardır. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. Şirketin yasal bilgileri [künye](page:impressum) sayfasındadır."
       - id: kontakt
         layout: cta
         heading: Bizimle konuşun
-        intro: "{{INVESTOR_NAME}} ya da ürünün durumu hakkında sorunuz mu var? Bize iletişim formundan yazın."
+        intro: "{{INVESTOR_NAME}} ya da ürünün durumu hakkında sorunuz olabilir. Bu durumda bize iletişim formundan yazın."
         links:
           - label: İletişime geçin
             to: page:contact

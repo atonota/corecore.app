@@ -66,6 +66,9 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     {robots && <meta name="googlebot" content={robots} />}
     {canonical && !noindex && <link rel="canonical" href={canonical} />}
     {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale} href={absolute(a.route!)} />)}
+    {/* Language-only codes for target markets outside the locale's region (USA, Canada and Australia read
+        en-GB; Switzerland and Austria read de-DE): each language has exactly one version. */}
+    {!noindex && published.map((a) => <link rel="alternate" hreflang={a.locale.slice(0, 2)} href={absolute(a.route!)} />)}
     {!noindex && xDefault && <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />}
     {feedUrl && <link rel="alternate" type="application/atom+xml" href={feedUrl} title={t(locale, 'feed.title', { product: PRODUCT_NAME })} />}
     <meta name="color-scheme" content="light dark" />
@@ -107,7 +110,6 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
     <link rel="author" href={`${base}humans.txt`} />
-    <meta name="tdm-reservation" content="1" />
     {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForHtml(jsonLd)} />}
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
     <script is:inline>

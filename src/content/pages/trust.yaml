@@ -202,6 +202,15 @@ translations:
             icon: globe
             value: Eigene Domain
             text: Wer eine eigene Domain verbinden will, belegt den Besitz mit einem DNS-TXT-Eintrag. Die Prüfaufgabe gilt einmal und 24 Stunden lang.
+      - id: pruefung
+        layout: links
+        heading: Unterlagen für Ihre Prüfung
+        intro: Viele Unternehmen prüfen einen Dienst mit einem Sicherheitsfragebogen. Die Seite zu Sicherheitsfragen beantwortet die üblichen Fragen. Die Seite zum Service-Level erklärt Verfügbarkeit, Wiederherstellungszeit und Datenverlust.
+        links:
+          - label: Sicherheitsfragen lesen
+            to: page:security_questions
+          - label: Service-Level ansehen
+            to: page:service_levels
       - id: vertraege
         layout: links
         heading: Verträge zur Datenverarbeitung
@@ -417,6 +426,15 @@ translations:
             icon: globe
             value: Own domain
             text: To connect your own domain, you prove ownership with a DNS TXT record. The challenge works once and for 24 hours.
+      - id: pruefung
+        layout: links
+        heading: Material for your review
+        intro: Many companies check a service with a security questionnaire. The security questions page answers the usual questions. The service levels page explains availability, recovery time and data loss.
+        links:
+          - label: Read the security questions
+            to: page:security_questions
+          - label: See the service levels
+            to: page:service_levels
       - id: vertraege
         layout: links
         heading: Data processing documents
@@ -632,6 +650,15 @@ translations:
             icon: globe
             value: Kendi alan adınız
             text: Kendi alan adınızı bağlamak için bir DNS TXT kaydı eklersiniz. Bu kayıt alan adının size ait olduğunu kanıtlar. Sistemin verdiği kod bir kez ve 24 saat boyunca geçerlidir.
+      - id: pruefung
+        layout: links
+        heading: İncelemeniz için belgeler
+        intro: Birçok şirket bir hizmeti bir güvenlik soru listesiyle inceler. Güvenlik soruları sayfası bu listelerdeki sık soruları yanıtlar. Hizmet düzeyi sayfası çalışma oranını, kurtarma süresini ve veri kaybını anlatır.
+        links:
+          - label: Güvenlik sorularını okuyun
+            to: page:security_questions
+          - label: Hizmet düzeyini inceleyin
+            to: page:service_levels
       - id: vertraege
         layout: links
         heading: Veri işleme belgeleri

@@ -49,11 +49,12 @@ translations:
 
       - Ihre Firma lädt ihre eigenen Rechnungen herunter.
       - Das Land der Rechnungsadresse entscheidet über die Steuer. Ist die Steuer unbekannt, stoppt das System den Kauf.
-      - Die türkische E-Rechnung (e-Fatura, e-Arşiv) ist geplant. Mehr zu türkischen Formaten lesen Sie unter [Gemacht für die Türkei](feature:localisation).
+      - Bei Käufen in der Türkei stellen wir unsere eigenen Rechnungen an Sie als e-Fatura oder e-Arşiv aus. Das sind die türkischen Formen der elektronischen Rechnung.
+      - {{PRODUCT_NAME}} erstellt keine türkischen E-Rechnungen für Ihre Firma. Wir bieten diesen Dienst anderen Firmen nicht an. Mehr zu türkischen Formaten lesen Sie unter [Gemacht für die Türkei](feature:localisation).
 
       ## Stand
 
-      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Der Start einer Kartenzahlung über die Schnittstelle und die E-Rechnung sind geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Der Start einer Kartenzahlung über die Schnittstelle ist geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: fragen
         layout: faq
@@ -63,8 +64,8 @@ translations:
             text: Die Testphase dauert 14 Tage. Danach können Sie Ihre Daten nur noch lesen.
           - title: Was passiert, wenn eine Zahlung fehlschlägt?
             text: Sie starten selbst einen neuen Versuch. Automatische Zahlungserinnerungen gibt es nicht. Bei verspäteter Zahlung gilt eine Schonfrist je Plan.
-          - title: Gibt es die türkische E-Rechnung?
-            text: Die E-Rechnung mit e-Fatura und e-Arşiv ist geplant.
+          - title: Kann unsere Firma mit {{PRODUCT_NAME}} türkische E-Rechnungen ausstellen?
+            text: Nein. {{PRODUCT_NAME}} bietet keinen E-Rechnungsdienst an. Bei Käufen in der Türkei stellen wir nur unsere eigenen Rechnungen an Sie als e-Fatura oder e-Arşiv aus.
   en-GB:
     status: published
     slug: subscription-and-payment
@@ -108,11 +109,12 @@ translations:
 
       - Your company downloads its own invoices.
       - The country of the billing address decides the tax. If the tax is unknown, the system stops the purchase.
-      - Turkish e-invoicing (e-Fatura, e-Arşiv) is planned. Read more about Turkish formats under [Made for Türkiye](feature:localisation).
+      - For purchases in Türkiye, we issue our own invoices to you as e-Fatura or e-Arşiv. These are the Turkish forms of the electronic invoice.
+      - {{PRODUCT_NAME}} does not issue Turkish e-invoices for your company. We do not offer this service to other companies. Read more about Turkish formats under [Made for Türkiye](feature:localisation).
 
       ## Status
 
-      The code for these features is merged into the main branch and tested. Starting a card payment through the API and e-invoicing are planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+      The code for these features is merged into the main branch and tested. Starting a card payment through the API is planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: fragen
         layout: faq
@@ -122,8 +124,8 @@ translations:
             text: The trial lasts 14 days. After that you can only read your data.
           - title: What happens when a payment fails?
             text: You start a new attempt yourself. There are no automatic payment reminders. A grace period per plan applies to late payments.
-          - title: Is Turkish e-invoicing included?
-            text: E-invoicing with e-Fatura and e-Arşiv is planned.
+          - title: Can our company issue Turkish e-invoices with {{PRODUCT_NAME}}?
+            text: No. {{PRODUCT_NAME}} offers no e-invoicing service. For purchases in Türkiye, we only issue our own invoices to you as e-Fatura or e-Arşiv.
   tr-TR:
     status: published
     slug: abonelik-ve-odeme
@@ -167,11 +169,12 @@ translations:
 
       - Şirketiniz kendi faturalarını indirir.
       - Vergiyi fatura adresindeki ülke belirler. Vergi bilinmiyorsa sistem satın almayı durdurur.
-      - E-Fatura ve e-Arşiv desteği planlandı. Türkiye biçimleri hakkında ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
+      - E-Fatura ve e-Arşiv, Türkiye'deki elektronik fatura türleridir. Türkiye'deki satışlarda biz size kestiğimiz faturaları e-Fatura ya da e-Arşiv olarak düzenleriz.
+      - {{PRODUCT_NAME}} sizin şirketiniz için e-Fatura düzenlemez. Biz bu hizmeti başka şirketlere sunmayız. Türkiye biçimleri hakkında ayrıntılar [Türkiye için hazır](feature:localisation) sayfasındadır.
 
       ## Bugünkü durum
 
-      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Kart ödemesini API ile başlatmak planlandı. E-Fatura desteği de planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Kart ödemesini API ile başlatmak planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
     sections:
       - id: fragen
         layout: faq
@@ -181,5 +184,5 @@ translations:
             text: Deneme süresi 14 gün sürer. Sonra siz verinizi yalnız okuyabilirsiniz.
           - title: Ödeme başarısız olursa ne olur?
             text: Siz yeni bir denemeyi kendiniz başlatırsınız. Sistem otomatik hatırlatma göndermez. Ödeme gecikirse plana göre bir ek süre başlar.
-          - title: E-Fatura desteği var mı?
-            text: E-Fatura ve e-Arşiv desteği planlandı.
+          - title: Şirketimiz {{PRODUCT_NAME}} ile e-Fatura kesebilir mi?
+            text: Hayır. {{PRODUCT_NAME}} e-Fatura hizmeti sunmaz. Türkiye'deki satışlarda biz yalnız size kestiğimiz faturaları e-Fatura ya da e-Arşiv olarak düzenleriz.

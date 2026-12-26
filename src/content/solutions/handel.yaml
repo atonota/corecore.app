@@ -37,7 +37,7 @@ translations:
       ## Was geplant ist
       - [CRM](product:crm) für Kundenkontakte ist geplant. Es ist noch nicht im Code.
       - [Webshop](product:webshop) für den Onlineverkauf ist geplant. Er ist noch nicht im Code.
-      - Die elektronische Rechnung für die Türkei ist geplant.
+      - {{PRODUCT_NAME}} erstellt keine türkischen E-Rechnungen für Ihre Firma.
       - Ein Modul speziell für Filialen oder Kassen gibt es nicht.
 
       ## Stand
@@ -79,7 +79,7 @@ translations:
       ## What is planned
       - [CRM](product:crm) for customer contacts is planned. It is not in the code yet.
       - [Webshop](product:webshop) for online sales is planned. It is not in the code yet.
-      - Electronic invoicing for Türkiye is planned.
+      - {{PRODUCT_NAME}} does not issue Turkish e-invoices for your company.
       - There is no module specifically for branches or tills.
 
       ## Status
@@ -121,7 +121,7 @@ translations:
       ## Neler planlandı?
       - Müşteri ilişkileri için [CRM](product:crm) planlandı. CRM henüz kodda yok.
       - İnternetten satış için [Webshop](product:webshop) planlandı. Webshop henüz kodda yok.
-      - Türkiye için elektronik fatura planlandı.
+      - {{PRODUCT_NAME}} sizin şirketiniz için elektronik fatura düzenlemez.
       - Şubeye ya da kasaya özel bir modül yoktur.
 
       ## Bugünkü durum

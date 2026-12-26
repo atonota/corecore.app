@@ -1,0 +1,247 @@
+id: service_levels
+type: page
+owner: security-lead
+translations:
+  de-DE:
+    status: published
+    title: "Service-Level: Ziele für Verfügbarkeit und Wiederherstellung"
+    summary: Was Verfügbarkeit, Wiederherstellungszeit und Datenverlust bedeuten, welche Ziele {{IDENTITY_NAME}} hat und was für {{PRODUCT_NAME}} noch fehlt.
+    body: |
+      Ein Service-Level sagt, wie zuverlässig ein Dienst läuft. Diese Seite erklärt drei Begriffe. Danach zeigt sie die Ziele, die heute schriftlich festgelegt sind.
+
+      Die Dienste sind noch nicht live. Live heißt, dass Kunden den Dienst wirklich nutzen. Die Umgebungen von {{PRODUCT_NAME}} sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Die Werte unten sind Ziele. Sie sind keine Messergebnisse und noch kein vertragliches Versprechen.
+    sections:
+      - id: begriffe
+        layout: cards
+        heading: Drei Begriffe, einfach erklärt
+        items:
+          - title: Verfügbarkeit
+            icon: clock
+            text: Die Verfügbarkeit ist der Anteil der Minuten eines Monats, in denen der Dienst funktioniert. 99,5 % erlauben etwa 3,6 Stunden Ausfall im Monat.
+          - title: Wiederherstellungszeit
+            icon: layers
+            text: Die Wiederherstellungszeit beginnt, wenn jemand einen Ausfall bemerkt. Sie endet, wenn der Dienst wieder funktioniert. Bei einem Ziel von 4 Stunden ist der Dienst spätestens nach 4 Stunden zurück.
+          - title: Grenze für Datenverlust
+            icon: database
+            text: Diese Grenze ist die längste Zeit zwischen der letzten Sicherung und einem Ausfall. Änderungen aus dieser Zeit können verloren gehen. Eine tägliche Sicherung erfüllt eine Grenze von 24 Stunden.
+      - id: ziele
+        layout: table
+        heading: Die Ziele, die heute schriftlich festgelegt sind
+        intro: "{{IDENTITY_NAME}} ist der Anmeldedienst, den {{PRODUCT_NAME}} nutzt. Seine Ziele stammen aus der Entscheidung IP-S01 vom 25. Dezember 2026. Mehr zur Anmeldung lesen Sie unter [Sichere Anmeldung, klare Rechte](feature:identity-access)."
+        columns: [Wert, "{{IDENTITY_NAME}}", "{{PRODUCT_NAME}}"]
+        rows:
+          - [Verfügbarkeit pro Monat, "mindestens 99,5 %", Noch nicht festgelegt]
+          - [Wiederherstellungszeit, höchstens 4 Stunden, Noch nicht festgelegt]
+          - [Grenze für Datenverlust, höchstens 24 Stunden, "höchstens 24 Stunden (Sicherungsregel G-37)"]
+      - id: anmeldedienst
+        layout: prose
+        heading: So hat {{IDENTITY_NAME}} seine Ziele gewählt
+        intro: |
+          Das Team von {{IDENTITY_NAME}} hat die Werte am 25. Dezember 2026 auf einem Testsystem gemessen. Das Testsystem nutzt dieselbe Version wie der Anmeldeserver.
+
+          - Die Datenbank aus einer Sicherung wiederherzustellen, dauerte im Test 3,1 Sekunden.
+          - Der Start des Anmeldedienstes dauerte 5,7 Sekunden.
+          - Wie lange es dauert, die Sicherung zu finden und auf den Server zu bringen, wurde nicht gemessen.
+          - Verfügbarkeit und Datenverlust sind noch nicht gemessen. Das Team beobachtet beide Werte jeden Kalendermonat, sobald Kunden den Dienst nutzen.
+          - Der Anmeldedienst läuft als eine einzige Kopie. Für Wartung muss er kurz anhalten. Deshalb hat das Team kein höheres Ziel als 99,5 % gewählt.
+
+          Die Entscheidung ist öffentlich. Sie lesen sie unter [Entscheidung IP-S01]({{IDENTITY_REPO_URL}}/blob/main/docs/kararlar/ip-s01-yuk-ve-kurtarma-hedefi.md).
+      - id: plattform
+        layout: prose
+        heading: Was für {{PRODUCT_NAME}} festgelegt ist
+        intro: |
+          Für {{PRODUCT_NAME}} gibt es noch kein schriftliches Ziel für die Verfügbarkeit. Auch für die Wiederherstellungszeit gibt es noch kein Ziel. Sobald der Produktverantwortliche diese Ziele festlegt, veröffentlichen wir sie hier.
+
+          Im Code steht die Sicherungsregel G-37. Sie legt Folgendes fest:
+
+          - Höchstens 24 Stunden an Daten dürfen verloren gehen.
+          - Die DevOps-Leitung erstellt jeden Monat einen Bericht über eine Probe-Wiederherstellung.
+          - Alle 3 Monate stellt die DevOps-Leitung die Sicherung eines Unternehmens vollständig in einer neuen Umgebung wieder her.
+          - Das System bewahrt die Sicherung einer archivierten Umgebung mindestens 6 Monate auf.
+
+          Diese Arbeiten laufen auf den Servern. Die Server sind noch nicht installiert. Einen Nachweis von einem Server gibt es deshalb noch nicht. Wie die Plattform die Last fair auf die Unternehmen verteilt, lesen Sie unter [Ein fairer Anteil für jede Firma](feature:scale).
+      - id: fragen
+        layout: faq
+        heading: Fragen zum Service-Level
+        items:
+          - title: Sind diese Werte ein vertragliches Versprechen?
+            text: Noch nicht. Die Werte sind Ziele. Bevor wir eine Verfügbarkeit versprechen, brauchen wir Messungen aus dem laufenden Dienst.
+          - title: Gibt es eine Statusseite?
+            text: Noch nicht. Eine Statusseite zeigt, ob ein Dienst gerade funktioniert.
+          - title: Wie schnell antwortet der Support?
+            text: Feste Antwortzeiten gibt es noch nicht. Die Wege, die heute zu uns offen sind, stehen auf der Seite [Support](page:support).
+          - title: Was passiert, wenn ein Ziel verfehlt wird?
+            text: Dafür gibt es noch keine Regelung. Es gibt zum Beispiel keine Gutschrift und keine Erstattung.
+      - id: weiter
+        layout: links
+        heading: Passende Seiten
+        intro: Die Antworten auf häufige Fragen aus Sicherheitsfragebögen stehen auf einer eigenen Seite.
+        links:
+          - label: Sicherheitsfragen lesen
+            to: page:security_questions
+          - label: Zum Trust Center
+            to: page:trust
+          - label: Kontrolle für Ihre Firma ansehen
+            to: feature:enterprise
+  en-GB:
+    status: published
+    title: "Service levels: targets for availability and recovery"
+    summary: What availability, recovery time and data loss mean, which targets {{IDENTITY_NAME}} has set and which targets {{PRODUCT_NAME}} still lacks.
+    body: |
+      A service level says how reliably a service runs. This page explains three terms. Then it shows the targets that are written down today.
+
+      The services are not live yet. Live means that customers really use the service. The {{PRODUCT_NAME}} environments are not installed yet. Our DevOps lead carries out the installation. The values below are targets. They are not measured results, and they are not yet a contractual promise.
+    sections:
+      - id: begriffe
+        layout: cards
+        heading: Three terms in plain words
+        items:
+          - title: Availability
+            icon: clock
+            text: Availability is the share of minutes in a month in which the service works. 99.5 % allows about 3.6 hours of downtime a month.
+          - title: Recovery time
+            icon: layers
+            text: Recovery time starts when someone notices a failure. It ends when the service works again. With a target of 4 hours, the service is back within 4 hours at the latest.
+          - title: Data loss limit
+            icon: database
+            text: This limit is the longest time between the last backup and a failure. Changes made in this time can be lost. A daily backup meets a limit of 24 hours.
+      - id: ziele
+        layout: table
+        heading: The targets written down today
+        intro: "{{IDENTITY_NAME}} is the sign-in service that {{PRODUCT_NAME}} uses. Its targets come from decision IP-S01 of 25 December 2026. Read more about sign-in under [Safe sign-in, clear rights](feature:identity-access)."
+        columns: [Value, "{{IDENTITY_NAME}}", "{{PRODUCT_NAME}}"]
+        rows:
+          - [Availability per month, at least 99.5 %, Not set yet]
+          - [Recovery time, at most 4 hours, Not set yet]
+          - [Data loss limit, at most 24 hours, "at most 24 hours (backup rule G-37)"]
+      - id: anmeldedienst
+        layout: prose
+        heading: How {{IDENTITY_NAME}} chose its targets
+        intro: |
+          The {{IDENTITY_NAME}} team measured the values on a test system on 25 December 2026. The test system runs the same version as the sign-in server.
+
+          - Restoring the database from a backup took 3.1 seconds in the test.
+          - Starting the sign-in service took 5.7 seconds.
+          - The time to find the backup and move it to the server was not measured.
+          - Availability and data loss are not measured yet. The team will watch both values every calendar month once customers use the service.
+          - The sign-in service runs as a single copy. It has to stop briefly for maintenance. That is why the team did not choose a target above 99.5 %.
+
+          The decision is public. You can read it under [decision IP-S01]({{IDENTITY_REPO_URL}}/blob/main/docs/kararlar/ip-s01-yuk-ve-kurtarma-hedefi.md).
+      - id: plattform
+        layout: prose
+        heading: What is set for {{PRODUCT_NAME}}
+        intro: |
+          {{PRODUCT_NAME}} has no written availability target yet. It has no recovery time target yet either. Once the product owner sets these targets, we shall publish them here.
+
+          The code base contains backup rule G-37. It sets the following:
+
+          - At most 24 hours of data may be lost.
+          - The DevOps lead writes a report on a test restore every month.
+          - Every 3 months, the DevOps lead restores one company's backup in full in a new environment.
+          - The system keeps the backup of an archived site for at least 6 months.
+
+          This work runs on the servers. The servers are not installed yet. So there is no proof from a server yet. Read how the platform shares the load fairly between companies under [A fair share for every company](feature:scale).
+      - id: fragen
+        layout: faq
+        heading: Questions about service levels
+        items:
+          - title: Are these values a contractual promise?
+            text: Not yet. The values are targets. Before we promise availability, we need measurements from the running service.
+          - title: Is there a status page?
+            text: Not yet. A status page shows whether a service is working right now.
+          - title: How fast does support respond?
+            text: There are no fixed response times yet. The ways to reach us today are on the [support](page:support) page.
+          - title: What happens if a target is missed?
+            text: There is no arrangement for this yet. For example, there is no service credit and no refund.
+      - id: weiter
+        layout: links
+        heading: Related pages
+        intro: Answers to common questions from security questionnaires are on a page of their own.
+        links:
+          - label: Read the security questions
+            to: page:security_questions
+          - label: Go to the trust centre
+            to: page:trust
+          - label: See how your company stays in control
+            to: feature:enterprise
+  tr-TR:
+    status: published
+    title: "Hizmet düzeyi: çalışma ve kurtarma hedefleri"
+    summary: Bu sayfa çalışma oranını, kurtarma süresini ve veri kaybını anlatır. Sayfa {{IDENTITY_NAME}} hedeflerini ve {{PRODUCT_NAME}} için eksik hedefleri gösterir.
+    body: |
+      Hizmet düzeyi, bir hizmetin ne kadar güvenilir çalıştığını söyler. Bu sayfa önce üç terimi açıklar. Sonra bugün yazılı olan hedefleri gösterir.
+
+      Hizmetler henüz canlı değildir. Canlı, müşterilerin hizmeti gerçekten kullanması demektir. {{PRODUCT_NAME}} ortamları henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Aşağıdaki değerler hedeftir. Bu değerler ölçüm sonucu değildir. Bu değerler henüz sözleşmeyle verilen bir söz de değildir.
+    sections:
+      - id: begriffe
+        layout: cards
+        heading: Üç terim, yalın anlatımla
+        items:
+          - title: Çalışma oranı
+            icon: clock
+            text: Çalışma oranı, bir ayda hizmetin çalıştığı dakikaların payıdır. Örneğin %99,5 oranı ayda yaklaşık 3,6 saat kesintiye izin verir.
+          - title: Kurtarma süresi
+            icon: layers
+            text: Kurtarma süresi, biri arızayı fark edince başlar. Hizmet yeniden çalışınca biter. Hedef 4 saatse hizmet en geç 4 saatte geri gelir.
+          - title: Veri kaybı sınırı
+            icon: database
+            text: Bu sınır, son yedek ile arıza arasındaki en uzun süredir. Bu sürede yapılan değişiklikler kaybolabilir. Örneğin günlük yedek 24 saatlik sınırı karşılar.
+      - id: ziele
+        layout: table
+        heading: Bugün yazılı olan hedefler
+        intro: "{{IDENTITY_NAME}}, {{PRODUCT_NAME}} ürününün kullandığı giriş hizmetidir. Bu hizmetin hedefleri 25 Aralık 2026 Cuma günkü IP-S01 kararından gelir. Giriş hakkındaki ayrıntılar [Güvenli giriş ve açık yetkiler](feature:identity-access) sayfasındadır."
+        columns: [Değer, "{{IDENTITY_NAME}}", "{{PRODUCT_NAME}}"]
+        rows:
+          - [Aylık çalışma oranı, "en az %99,5", Henüz belirlenmedi]
+          - [Kurtarma süresi, en çok 4 saat, Henüz belirlenmedi]
+          - [Veri kaybı sınırı, en çok 24 saat, "en çok 24 saat (G-37 yedek kuralı)"]
+      - id: anmeldedienst
+        layout: prose
+        heading: Giriş hizmetinin ekibi hedefleri nasıl seçti?
+        intro: |
+          {{IDENTITY_NAME}} ekibi değerleri 25 Aralık 2026 Cuma günü bir deneme sisteminde ölçtü. Deneme sistemi, giriş sunucusuyla aynı sürümü kullanır.
+
+          - Veritabanını yedekten geri yüklemek denemede 3,1 saniye sürdü.
+          - Giriş hizmetinin açılması 5,7 saniye sürdü.
+          - Ekip, yedeği bulma ve sunucuya taşıma süresini ölçmedi.
+          - Ekip çalışma oranını ve veri kaybını henüz ölçmedi. Müşteriler hizmeti kullanınca ekip bu iki değeri her takvim ayında izleyecek.
+          - Giriş hizmeti tek bir kopyayla çalışır. Bakım sırasında hizmet kısa bir süre durur. Bu yüzden ekip %99,5'ten yüksek bir hedef seçmedi.
+
+          Kararın metni herkese açıktır. Metni [IP-S01 kararı]({{IDENTITY_REPO_URL}}/blob/main/docs/kararlar/ip-s01-yuk-ve-kurtarma-hedefi.md) bağlantısında okuyabilirsiniz.
+      - id: plattform
+        layout: prose
+        heading: "{{PRODUCT_NAME}} için ne yazılı?"
+        intro: |
+          {{PRODUCT_NAME}} için çalışma oranı hedefi henüz yazılı değildir. Kurtarma süresi hedefi de henüz yazılı değildir. Ürün sahibi bu hedefleri belirleyince biz hedefleri bu sayfada yayımlayacağız.
+
+          Kod tabanında G-37 yedek kuralı yazılıdır. Kod tabanı, ürünün bütün kodunun durduğu yerdir. Bu kural şunları söyler:
+
+          - En çok 24 saatlik veri kaybolabilir.
+          - DevOps sorumlusu her ay bir geri yükleme denemesi raporu yazar.
+          - DevOps sorumlusu her 3 ayda bir, bir şirketin yedeğini yeni bir ortama tam olarak yükler.
+          - Sistem, arşivlenen bir sitenin yedeğini en az 6 ay saklar.
+
+          Bu işler sunucularda yapılır. Sunucular henüz kurulmadı. Bu yüzden sunucudan gelen bir kanıt henüz yoktur. Platform yükü şirketler arasında adil paylaştırır. Ayrıntılar [Her şirkete adil pay](feature:scale) sayfasındadır.
+      - id: fragen
+        layout: faq
+        heading: Hizmet düzeyi hakkında sorular
+        items:
+          - title: Bu değerler sözleşmeyle verilen bir söz mü?
+            text: Henüz değil. Bu değerler hedeftir. Çalışma oranı için söz vermeden önce çalışan hizmetten ölçüm almamız gerekir.
+          - title: Durum sayfası var mı?
+            text: Henüz yok. Durum sayfası, bir hizmetin o anda çalışıp çalışmadığını gösterir.
+          - title: Destek ne kadar hızlı yanıt verir?
+            text: Sabit yanıt süreleri henüz yoktur. Bize bugün ulaşma yolları [destek sayfasında](page:support) yazılıdır.
+          - title: Bir hedef tutmazsa ne olur?
+            text: Bu durum için henüz bir düzenleme yoktur. Örneğin hedef tutmazsa ücret indirimi ya da para iadesi yoktur.
+      - id: weiter
+        layout: links
+        heading: İlgili sayfalar
+        intro: Güvenlik soru listelerindeki sık soruların yanıtları ayrı bir sayfadadır.
+        links:
+          - label: Güvenlik sorularını okuyun
+            to: page:security_questions
+          - label: Güven merkezine gidin
+            to: page:trust
+          - label: Şirketinizin kontrolünü inceleyin
+            to: feature:enterprise
