@@ -85,9 +85,9 @@ Her sayfa arama motorları ve sosyal ağlar için bilgi taşır. Bu bilgiler Ope
 Derleme sitenin köküne şu dosyaları da yazar:
 
 - `sitemap.xml` ve `sitemap.txt` dosyaları yayımlanan bütün sayfaları listeler. Bu iki dosyayı derleme sonundaki bir denetim yazar. Denetim `src/integrations/machine-files.ts` dosyasındadır. Eksik ya da bozuk bir sayfa derlemeyi durdurur.
-- `robots.txt` arama botlarına izin verir. Model eğitimi için veri toplayan botlara izin vermez.
+- `robots.txt` bütün botlara izin verir. Arama botları ve model eğitimi için veri toplayan botlar siteyi okuyabilir.
 - Her dilin bir haber akışı vardır. Örneğin Türkçe akış `tr/feed.xml` adresindedir. Akış rehberleri, haberleri ve platform sayfalarını taşır.
-- `ai.txt` ve `.well-known/tdmrep.json` site metinlerinin model eğitiminde kullanılamayacağını söyler.
+- `ai.txt` ve `.well-known/tdmrep.json` dosyaları bir izin bildirir. Site metinleri model eğitiminde kullanılabilir.
 - `llms.txt` ve `llms-full.txt` yapay zekâ araçları içindir.
 - `humans.txt` ekibi, kullanılan araçları ve fotoğraf kaynaklarını anlatır.
 - `.well-known/security.txt` güvenlik açığı bildirme yolunu gösterir.
@@ -113,4 +113,4 @@ Sitenin kodu MIT lisansıyla açıktır. Ayrıntılar `LICENSE` dosyasındadır.
 
 Yazı tipleri SIL Open Font License 1.1 lisanslıdır. Outfit ve JetBrains Mono kullanılır.
 
-MIT lisansı yalnız sitenin kodunu kapsar. Site metinleri yapay zekâ modellerinin eğitiminde kullanılamaz.
+MIT lisansı sitenin kodunu kapsar. Yapay zekâ modelleri site metinlerini okuyabilir, alıntılayabilir ve bu metinlerle eğitilebilir.

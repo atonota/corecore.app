@@ -163,7 +163,7 @@
   "count.job.other": "{count} open roles",
   "meta.og_default_alt": "The {product} mark: two nested rounded squares",
   "meta.subject": "Business software, multi-tenancy, human resources, leave requests, AI with approval, data protection, open source",
-  "meta.rights": "© {year} {company}. Website source code under the MIT licence. The site text must not be used to train AI models.",
+  "meta.rights": "© {year} {company}. Website source code under the MIT licence. AI models may read, quote and learn from the site text.",
   "meta.manifest_description": "All your company apps in one panel.",
   "detail.published": "Published {date}",
   "detail.modified": "Updated {date}",

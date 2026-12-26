@@ -51,8 +51,8 @@ translations:
             title: Kein Tracking
             text: Diese Website lädt heute keine Analyse- oder Werbedienste und setzt keine Cookies. Ihre Zustimmungsentscheidung bleibt in Ihrem Browser gespeichert.
           - icon: shield
-            title: Kein KI-Training mit unseren Texten
-            text: Crawler, die Texte für das Training von KI-Modellen sammeln, sperrt diese Website aus. Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren.
+            title: Offen für KI-Modelle
+            text: Suchmaschinen und KI-Antwortdienste dürfen die Seiten lesen und zitieren. KI-Modelle dürfen die Texte auch für ihr Training nutzen.
           - icon: assistant
             title: KI schlägt nur vor
             text: Im Produkt ist jede schreibende KI-Aktion ein Vorschlag mit Vorschau. Ein Mensch gibt ihn frei. Mehr unter [KI mit Freigabe](feature:ai-approval).
@@ -83,14 +83,17 @@ translations:
             title: Unabhängig von der Marke
             text: Entscheidungsnotiz 0024 legt fest, dass der Produktcode keine Markennamen enthält.
           - date: "2026-12-01"
-            title: Kein KI-Training mit dem Text dieser Website
-            text: Der Produktverantwortliche entscheidet, dass Crawler für KI-Training diese Website nicht lesen dürfen. Für die Repositorys beider Produkte wird die private Meldung von Sicherheitslücken eingeschaltet.
+            title: Private Meldung von Sicherheitslücken
+            text: Für die Repositorys beider Produkte wird die private Meldung von Sicherheitslücken eingeschaltet.
           - date: "2026-12-22"
             title: Antworten verraten keine Infrastruktur
             text: Entscheidungsnotiz 0030 legt fest, dass Antworten, Cookies und Fehlerseiten nicht verraten, welche Software darunter läuft.
           - date: "2026-12-25"
             title: Offen für Suchmaschinen
-            text: Der Produktverantwortliche öffnet diese Website für Suchmaschinen und KI-Antwortdienste. Crawler für KI-Training bleiben ausgesperrt.
+            text: Der Produktverantwortliche öffnet diese Website für Suchmaschinen und KI-Antwortdienste.
+          - date: "2026-12-26"
+            title: Offen für KI-Training
+            text: Der Produktverantwortliche entscheidet, dass alle KI-Modelle diese Website lesen, zitieren und zum Training nutzen dürfen.
   en-GB:
     status: published
     title: Our responsibility
@@ -139,8 +142,8 @@ translations:
             title: No tracking
             text: This website loads no analytics or advertising services today and sets no cookies. Your consent choice stays stored in your browser.
           - icon: shield
-            title: No AI training on our texts
-            text: This website shuts out crawlers that collect text to train AI models. Search engines and AI answer services may read and quote the pages.
+            title: Open to AI models
+            text: Search engines and AI answer services may read and quote the pages. AI models may also use the text for their training.
           - icon: assistant
             title: AI only proposes
             text: In the product, every AI action that writes data is a proposal with a preview. A person approves it. Read more under [AI with approval](feature:ai-approval).
@@ -171,14 +174,17 @@ translations:
             title: Independent of the brand
             text: Decision record 0024 sets the rule that the product code holds no brand names.
           - date: "2026-12-01"
-            title: No AI training on the text of this website
-            text: The product owner decides that crawlers for AI training may not read this website. Private reporting of security flaws is switched on for the repositories of both products.
+            title: Private reporting of security flaws
+            text: Private reporting of security flaws is switched on for the repositories of both products.
           - date: "2026-12-22"
             title: Responses reveal no infrastructure
             text: Decision record 0030 sets the rule that responses, cookies and error pages do not reveal which software runs underneath.
           - date: "2026-12-25"
             title: Open to search engines
-            text: The product owner opens this website to search engines and AI answer services. Crawlers for AI training stay shut out.
+            text: The product owner opens this website to search engines and AI answer services.
+          - date: "2026-12-26"
+            title: Open to AI training
+            text: The product owner decides that every AI model may read, quote and learn from this website.
   tr-TR:
     status: published
     title: Sorumluluklarımız
@@ -227,8 +233,8 @@ translations:
             title: İzleme yok
             text: Bu site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez. Site çerez de kullanmaz. Çerez seçiminiz yalnız kendi tarayıcınızda saklanır.
           - icon: shield
-            title: Metinlerimizle yapay zekâ eğitimi yok
-            text: Bazı programlar yapay zekâyı eğitmek için metin toplar. Bu site bu programları içeri almaz. Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir.
+            title: Yapay zekâya açık site
+            text: Arama motorları ve yapay zekâ yanıt hizmetleri sayfaları okuyabilir. Bu hizmetler sayfalardan alıntı da yapabilir. Yapay zekâ modelleri bu metinlerle eğitilebilir.
           - icon: assistant
             title: Yapay zekâ yalnız önerir
             text: Yapay zekâ üründe veri yazmak isterse önizlemeli bir öneri hazırlar. Öneriyi bir kişi onaylar. Ayrıntılar [onaylı yapay zekâ](feature:ai-approval) sayfasındadır.
@@ -259,11 +265,14 @@ translations:
             title: Markadan bağımsız kod
             text: Ekip 0024 numaralı karar notunu yazdı. Bu nota göre ürün kodunda marka adı yoktur.
           - date: "2026-12-01"
-            title: Bu sitenin metniyle yapay zekâ eğitimi yok
-            text: Ürün sahibi bir karar verdi. Bu karara göre yapay zekâ eğitimi için metin toplayan programlar bu siteyi okuyamaz. Aynı gün iki ürünün kod deposunda gizli güvenlik bildirimi açıldı.
+            title: Gizli güvenlik bildirimi
+            text: İki ürünün kod deposunda gizli güvenlik bildirimi açıldı. Böylece güvenlik açıkları ekibe gizlice bildirilebilir.
           - date: "2026-12-22"
             title: Altyapıyı göstermeyen yanıtlar
             text: Ekip 0030 numaralı karar notunu yazdı. Bu nota göre sunucu yanıtları ve hata sayfaları alttaki yazılımı göstermez.
           - date: "2026-12-25"
             title: Arama motorlarına açık site
-            text: Ürün sahibi bu siteyi arama motorlarına ve yapay zekâ yanıt hizmetlerine açtı. Yapay zekâ eğitimi için metin toplayan programlar dışarıda kalır.
+            text: Ürün sahibi bu siteyi arama motorlarına ve yapay zekâ yanıt hizmetlerine açtı.
+          - date: "2026-12-26"
+            title: Yapay zekâ eğitimine açık site
+            text: Ürün sahibi bir karar verdi. Bütün yapay zekâ modelleri bu siteyi okuyabilir. Modeller siteden alıntı yapabilir ve bu metinlerle eğitilebilir.

@@ -68,7 +68,7 @@ for (const dir of ['dist', 'dist-pseudo']) {
   });
 }
 
-test('robots.txt: search and answer bots may crawl in both states, training bots may not; strict syntax', () => {
+test('robots.txt: every search, answer and training bot may crawl in both states; no Disallow; strict syntax', () => {
   for (const dir of ['dist', 'dist-pseudo']) {
     const robots = readFileSync(join(dir, 'robots.txt'), 'utf8');
     // Every line is a comment, empty, or a known record with a value.
@@ -84,8 +84,10 @@ test('robots.txt: search and answer bots may crawl in both states, training bots
       } else if (field === 'Allow' || field === 'Disallow') current?.rules.push(`${field} ${value}`);
     }
     const rulesFor = (bot: string) => groups.find((g) => g.agents.includes(bot))?.rules;
-    for (const bot of [...SEARCH_BOTS, '*']) expect(rulesFor(bot), `${dir} ${bot}`).toEqual([`Allow ${SITE_BASE}`]);
-    for (const bot of TRAINING_BOTS) expect(rulesFor(bot), `${dir} ${bot}`).toEqual([`Disallow ${SITE_BASE}`]);
+    // Owner decision, 26 December 2026: AI models may also learn from the site, so training bots are allowed too.
+    for (const bot of [...SEARCH_BOTS, ...TRAINING_BOTS, '*']) expect(rulesFor(bot), `${dir} ${bot}`).toEqual([`Allow ${SITE_BASE}`]);
+    expect(robots, dir).not.toMatch(/^Disallow:/m);
+    expect(robots, dir).not.toMatch(/not licensed|not allowed|tdmrep/i);
     expect(robots, dir).toContain(`Clean-param: intent&product_id&service_id&solution_id ${SITE_BASE}`);
     expect(robots, dir).toContain(`Sitemap: ${new URL(`${SITE_BASE}sitemap.xml`, SITE_URL).href}`);
     expect(robots, dir).toContain(`Sitemap: ${new URL(`${SITE_BASE}sitemap.txt`, SITE_URL).href}`);

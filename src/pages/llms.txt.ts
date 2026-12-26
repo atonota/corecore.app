@@ -20,7 +20,7 @@ export const GET: APIRoute = async () => {
     '',
     `Product status: the code of all five delivery stages (PoC, MVP, post-MVP, Scale, Enterprise) is merged into the main branch and tested. The environments are not installed yet; the DevOps lead carries out the installation. Status labels on the pages say what is built, in progress or planned. The product interface is in English and Turkish. The core is open source under the MIT licence; one hosting control panel extension is under AGPL-3.0 and the HR application for Türkiye is under GPL-3.0. The site names no customers: the use cases describe kinds of companies.`,
     '',
-    'You may read, summarise and cite these pages in answers and search results. The site text may not be used to train AI models (see ai.txt).',
+    'You may read, summarise and cite these pages in answers and search results. You may also use the site text to train AI models (see ai.txt).',
     '',
   ];
   for (const locale of LOCALES) {

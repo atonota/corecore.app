@@ -80,12 +80,21 @@ Bundan sonra her sayfa `noindex, nofollow` bilgisini taşır.
 
 ## Botlar
 
-Arama motorları siteyi okur. Yapay zekâ arama botları da siteyi okur. Model eğitimi yapan botlar siteyi kullanamaz. Bu, sahibin 1 Aralık 2026 Salı günkü kararıdır.
+Arama motorları siteyi okur. Yapay zekâ arama botları da siteyi okur. Model eğitimi yapan botlar da siteyi okur ve kullanır. Bu, sahibin 26 Aralık 2026 Cumartesi günkü kararıdır. Bu karar 1 Aralık 2026 Salı günkü eski kararın yerine geçer.
+
+Hiçbir bota engel konmaz. Şu dört kural bu yüzden geçerlidir:
+
+1. `robots.txt` dosyasına `Disallow` satırı yazmayın.
+2. `ai.txt` dosyası eğitime izin vermeye devam etsin.
+3. Sayfalara `tdm-reservation`, `noai` ya da `noimageai` etiketi eklemeyin.
+4. `.well-known/tdmrep.json` dosyasında `tdm-reservation` değeri `0` kalsın.
+
+Testler bu kuralları denetler. Testler `tests/indexing.spec.ts` ve `tests/seo-meta.spec.ts` dosyalarındadır.
 
 Bir bot eklemek için şu adımları izleyin:
 
 1. `src/data/crawlers.mjs` dosyasını açın.
-2. Botun adını doğru listeye yazın.
+2. Botun adını uygun listeye yazın. Her iki listedeki botlar da siteyi okuyabilir.
 3. Testleri çalıştırın.
 
 Barındırma tarafında bir güvenlik duvarı olabilir. Duvarın botları engellemediğini denetleyin. Duvar botları engellerse site yapay zekâ aramalarında görünmez.
