@@ -530,7 +530,9 @@ test.describe('motion', () => {
     await page.goto('./');
     await offers(page, 'de-DE');
     await expect.poll(async () => (await runs(page)).filter((r) => r.open).length).toBeGreaterThan(0);
-    await page.waitForTimeout(400);
+    // A fixed wait is too short on a busy machine: wait until the scrim has faded in.
+    await expect.poll(() => page.evaluate(() => getComputedStyle(document.querySelector('.scrim')!).opacity)).toBe('1');
+    await page.waitForTimeout(100);
     // The scrim behind the window fades as well, in every engine (WebKit drops a dialog's own backdrop at once).
     const scrim = await page.evaluate(() => {
       const el = document.querySelector('.scrim')!;

@@ -155,7 +155,7 @@ test('keyboard: every control that takes the focus is in view, also where the wh
     const seen = new Set<string>();
     for (const key of [...Array(7).fill(`Shift+${tab}`), ...Array(8).fill(tab)]) {
       await page.keyboard.press(key);
-      const at = await page.evaluate((banner) => {
+      const place = () => page.evaluate((banner) => {
         const el = document.activeElement as HTMLElement;
         if (!el.closest(banner)) return null;
         const r = el.getBoundingClientRect();
@@ -168,9 +168,11 @@ test('keyboard: every control that takes the focus is in view, also where the wh
         }
         return { name: el.outerHTML.slice(0, 90), ok: r.top >= top - 1 && r.bottom <= bottom + 1 };
       }, BANNER);
+      const at = await place();
       if (!at) continue;
       seen.add(at.name);
-      expect(at.ok, `${screen.join(' ')} ${at.name}`).toBe(true);
+      // WebKit scrolls to the focused element after the key press has returned.
+      await expect.poll(async () => (await place())?.ok, `${screen.join(' ')} ${at.name}`).toBe(true);
     }
     expect(seen.size, screen.join(' ')).toBeGreaterThanOrEqual(6);
   }
@@ -240,17 +242,20 @@ test('a page link reached by Tab is not hidden behind the banner', async ({ page
     let links = 0;
     for (let i = 0; i < 30; i++) {
       await page.keyboard.press(tabOf(browserName));
-      const at = await page.evaluate((banner) => {
+      const place = () => page.evaluate((banner) => {
         const el = document.activeElement as HTMLElement;
         const box = document.querySelector(banner)!;
         if (el === document.body || box.contains(el) || el.matches('.skip-link, .consent-skip')) return null;
         const r = el.getBoundingClientRect();
         return { name: el.outerHTML.slice(0, 120), clear: box.getBoundingClientRect().top - r.top, bottom: r.bottom };
       }, BANNER);
+      const at = await place();
       if (!at) continue;
       links++;
-      expect(at.clear, `${screen.join(' ')} ${JSON.stringify(at)}`).toBeGreaterThan(1);
-      expect(at.bottom, `${screen.join(' ')} ${JSON.stringify(at)}`).toBeGreaterThan(1);
+      // WebKit scrolls to the focused element after the key press has returned.
+      await expect
+        .poll(async () => { const now = await place(); return !!now && now.clear > 1 && now.bottom > 1; }, `${screen.join(' ')} ${at.name}`)
+        .toBe(true);
     }
     expect(links).toBeGreaterThan(10);
   }
