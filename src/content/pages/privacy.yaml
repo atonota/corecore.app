@@ -44,6 +44,9 @@ translations:
       ### Design-Auswahl
       Wenn Sie ein helles oder dunkles Design wählen, speichert Ihr Browser diese Wahl auf Ihrem Gerät, unter dem Namen „corecore-theme“. Kehren Sie zum automatischen Design zurück, entfernt die Website den Eintrag. Die Information wird nicht an uns übertragen. Sie entfernen sie, indem Sie die Website-Daten in Ihrem Browser löschen.
 
+      ### Sprachwahl
+      Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag „site-language“). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen.
+
       ### Hosting
       Die Website wird über GitHub Pages ausgeliefert. GitHub kann dabei Ihre IP-Adresse zu Sicherheitszwecken protokollieren. Einzelheiten stehen im [Datenschutzhinweis von GitHub]({{GITHUB_PRIVACY_URL}}).
 
@@ -116,6 +119,9 @@ translations:
 
       ### Theme choice
       If you choose a light or dark theme, your browser stores that choice on your device, under the name “corecore-theme”. If you return to the automatic theme, the website removes the entry. It is not sent to us. You can remove it by clearing the site data in your browser.
+
+      ### Language choice
+      Your browser also stores your language choice, or that you closed the language window (entry “site-language”). This entry stays on your device until you delete it.
 
       ### Hosting
       The website is served by GitHub Pages. GitHub may log your IP address for security purposes. Details are in [GitHub’s privacy statement]({{GITHUB_PRIVACY_URL}}).
@@ -195,6 +201,9 @@ translations:
 
       ### Tema seçimi
       Açık ya da koyu temayı seçerseniz tarayıcınız bu seçimi cihazınızda saklar. Kaydın adı “corecore-theme” şeklindedir. Otomatik temaya dönerseniz site bu kaydı siler. Bu bilgi bize gönderilmez. Bilgiyi silmek için tarayıcınızdaki site verilerini temizleyebilirsiniz.
+
+      ### Dil seçimi
+      Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı “site-language” olur. Siz silene kadar bu kayıt cihazınızda kalır.
 
       ### Barındırma
       Site GitHub Pages üzerinden yayımlanır. GitHub bu sırada IP adresinizi güvenlik amacıyla kayda alabilir. Ayrıntılar [GitHub gizlilik bildiriminde]({{GITHUB_PRIVACY_URL}}) yer alır.

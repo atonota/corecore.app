@@ -209,7 +209,7 @@
   "consent.save": "Save my choice",
   "consent.categories": "Categories",
   "consent.necessary": "Necessary",
-  "consent.necessary_text": "Stores only your choice and your theme on this device. Always on.",
+  "consent.necessary_text": "Stores only your choice, your theme and your language on this device. Always on.",
   "consent.analytics": "Analytics",
   "consent.analytics_text": "Google Analytics, Yandex Metrica and Microsoft Clarity show how the website is used.",
   "consent.marketing": "Marketing",

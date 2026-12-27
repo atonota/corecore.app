@@ -11,7 +11,7 @@ translations:
     body: |
       Diese Website misst ihre Nutzung mit drei Analysewerkzeugen: Google Analytics, Yandex Metrica und Microsoft Clarity. Alle drei lädt der Google Tag Manager. Er lädt erst, wenn Sie „Analyse“ oder „Marketing“ erlauben. Vorher setzt die Website keine Cookies und lädt kein Skript eines anderen Unternehmens.
 
-      Ohne Einwilligung speichert Ihr Browser für diese Website nur zwei Einträge im lokalen Speicher Ihres Geräts: Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl. Beide Einträge verlassen Ihr Gerät nicht.
+      Ohne Einwilligung speichert Ihr Browser für diese Website nur drei Einträge im lokalen Speicher Ihres Geräts. Zwei davon sind Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl. Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag „site-language“). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen. Keiner der drei Einträge verlässt Ihr Gerät.
 
       Ein Werbewerkzeug setzt die Website heute nicht ein. Die Kategorie „Marketing“ ist trotzdem schon im Hinweisfenster.
 
@@ -34,7 +34,7 @@ translations:
         intro: |
           Ein Cookie ist eine kleine Textdatei, die eine Website über Ihren Browser auf Ihrem Gerät ablegt und bei späteren Aufrufen wieder ausliest. Ganz ähnlich arbeitet der lokale Speicher des Browsers (Local Storage). Wenn diese Richtlinie von „Cookies“ spricht, meint sie beide Techniken.
 
-          Für Ihre Cookie-Entscheidung und Ihre Design-Auswahl nutzt diese Website nur den lokalen Speicher. Diese Einträge sendet Ihr Browser nicht mit, wenn er eine Seite abruft.
+          Für Ihre Cookie-Entscheidung, Ihre Design-Auswahl und Ihre Sprachwahl nutzt diese Website nur den lokalen Speicher. Diese Einträge sendet Ihr Browser nicht mit, wenn er eine Seite abruft.
 
           Die drei Analysewerkzeuge setzen echte Cookies, aber erst nach Ihrer Einwilligung. Es sind Cookies dieser Website (First-Party-Cookies). Die Werkzeuge senden ihre Messdaten an ihre Anbieter.
       - id: legal-basis
@@ -43,9 +43,9 @@ translations:
         intro: |
           Nach § 25 Abs. 1 Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG) dürfen Informationen auf Ihrem Gerät nur mit Ihrer Einwilligung gespeichert oder von dort ausgelesen werden. Ausgenommen sind nach § 25 Abs. 2 Nr. 2 TDDDG Einträge, die unbedingt erforderlich sind, damit wir einen von Ihnen ausdrücklich gewünschten Dienst bereitstellen können.
 
-          - **Die zwei Einträge dieser Website:** § 25 Abs. 2 Nr. 2 TDDDG. Soweit Ihre gespeicherte Einwilligungsentscheidung personenbezogen ist, dient sie dem Nachweis nach Art. 7 Abs. 1 DSGVO (Art. 6 Abs. 1 lit. c DSGVO).
+          - **Die drei Einträge dieser Website:** § 25 Abs. 2 Nr. 2 TDDDG. Soweit Ihre gespeicherte Einwilligungsentscheidung personenbezogen ist, dient sie dem Nachweis nach Art. 7 Abs. 1 DSGVO (Art. 6 Abs. 1 lit. c DSGVO).
           - **Google Tag Manager, Google Analytics, Yandex Metrica und Microsoft Clarity:** Ihre Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO.
-          - **Besucher in der Türkei:** Die Analysewerkzeuge brauchen Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 des Gesetzes Nr. 6698 (KVKK). Die zwei Einträge dieser Website stützen sich auf Art. 5 Abs. 2 lit. f KVKK (berechtigtes Interesse).
+          - **Besucher in der Türkei:** Die Analysewerkzeuge brauchen Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 des Gesetzes Nr. 6698 (KVKK). Die drei Einträge dieser Website stützen sich auf Art. 5 Abs. 2 lit. f KVKK (berechtigtes Interesse).
 
           Ihre Einwilligung ist freiwillig. Lehnen Sie ab, steht Ihnen die Website ohne jede Einschränkung zur Verfügung.
       - id: categories
@@ -59,12 +59,13 @@ translations:
           - ["Marketing", "Für ein Werkzeug, das den Erfolg von Werbung messen würde.", "Heute keines", "Nötig, anfangs ausgeschaltet"]
       - id: necessary
         layout: table
-        heading: Die zwei Einträge im lokalen Speicher
+        heading: Die drei Einträge im lokalen Speicher
         intro: Ihr Browser legt diese Einträge im lokalen Speicher Ihres Geräts ab. Es sind keine Cookies. Sie werden weder an uns noch an Dritte übertragen. Sie enthalten keine Kennung, an der man Sie als Person erkennen könnte.
         columns: ["Eintrag", "Name im Speicher", "Inhalt und Zweck", "Speicherdauer"]
         rows:
           - ["Cookie-Entscheidung", "site-consent", "Ob Sie „Analyse“ und „Marketing“ erlaubt haben, dazu Datum und Uhrzeit Ihrer Entscheidung. So erscheint das Hinweisfenster nicht bei jedem Aufruf.", "365 Tage. Danach fragt die Website erneut."]
           - ["Design-Auswahl", "corecore-theme", "Ob Sie das helle oder das dunkle Design gewählt haben. Der Eintrag entsteht nur, wenn Sie die Schaltfläche für das Design nutzen.", "Bis Sie zum automatischen Design zurückkehren oder die Website-Daten löschen"]
+          - ["Sprachwahl", "site-language", "Welche Sprache Sie gewählt haben oder dass Sie das Sprachfenster geschlossen haben. So erscheint das Sprachfenster nicht bei jedem Aufruf.", "Bis Sie den Eintrag löschen"]
       - id: analytics-cookies
         layout: table
         heading: Die Cookies der Analysewerkzeuge
@@ -155,7 +156,7 @@ translations:
         layout: prose
         heading: Stand und Änderungen
         intro: |
-          Stand: 26. Dezember 2026. Diese Richtlinie ist ein Entwurf, dessen rechtliche Prüfung noch aussteht. Kommt ein neues Werkzeug hinzu, ergänzen wir diesen Text zuerst. Danach bitten wir Sie erneut um Ihre Einwilligung.
+          Stand: 27. Dezember 2026. Diese Richtlinie ist ein Entwurf, dessen rechtliche Prüfung noch aussteht. Kommt ein neues Werkzeug hinzu, ergänzen wir diesen Text zuerst. Danach bitten wir Sie erneut um Ihre Einwilligung.
   en-GB:
     status: published
     title: Cookie policy
@@ -163,7 +164,7 @@ translations:
     body: |
       This website measures how it is used with three analytics tools: Google Analytics, Yandex Metrica and Microsoft Clarity. Google Tag Manager loads all three. It loads only when you allow “Analytics” or “Marketing”. Before that, the website sets no cookies and loads no script from another company.
 
-      Without consent, your browser stores only two entries for this website in the local storage of your device: your cookie choice and, if you made one, your theme choice. Neither entry leaves your device.
+      Without consent, your browser stores only three entries for this website in the local storage of your device. Two of them are your cookie choice and, if you made one, your theme choice. Your browser also stores your language choice, or that you closed the language window (entry “site-language”). This entry stays on your device until you delete it. None of the three entries leaves your device.
 
       The website uses no advertising tool today. The “Marketing” category is already in the banner all the same.
 
@@ -186,7 +187,7 @@ translations:
         intro: |
           A cookie is a small text file that a website places on your device through your browser and reads back on later visits. Your browser's local storage works in much the same way. Whenever this policy speaks of “cookies”, it means both techniques.
 
-          For your cookie choice and your theme choice this website uses local storage only. Your browser does not send these entries when it requests a page.
+          For your cookie choice, your theme choice and your language choice this website uses local storage only. Your browser does not send these entries when it requests a page.
 
           The three analytics tools set real cookies, but only after your consent. They are cookies of this website (first-party cookies). The tools send their measurements to their providers.
       - id: legal-basis
@@ -195,9 +196,9 @@ translations:
         intro: |
           Under Section 25(1) of the German Telecommunications Digital Services Data Protection Act (TDDDG), information may be stored on your device, or read from it, only with your consent. Section 25(2) no. 2 TDDDG exempts entries that are strictly necessary for us to provide a service you have expressly requested.
 
-          - **The two entries of this website:** Section 25(2) no. 2 TDDDG. Insofar as your stored consent choice counts as personal data, it serves to demonstrate consent under Article 7(1) GDPR (Article 6(1)(c) GDPR).
+          - **The three entries of this website:** Section 25(2) no. 2 TDDDG. Insofar as your stored consent choice counts as personal data, it serves to demonstrate consent under Article 7(1) GDPR (Article 6(1)(c) GDPR).
           - **Google Tag Manager, Google Analytics, Yandex Metrica and Microsoft Clarity:** your consent under Section 25(1) TDDDG and Article 6(1)(a) GDPR.
-          - **Visitors in Türkiye:** the analytics tools need your explicit consent under Article 5(1) of Law No. 6698 (KVKK). The two entries of this website rely on Article 5(2)(f) KVKK (legitimate interest).
+          - **Visitors in Türkiye:** the analytics tools need your explicit consent under Article 5(1) of Law No. 6698 (KVKK). The three entries of this website rely on Article 5(2)(f) KVKK (legitimate interest).
 
           Consent is voluntary. If you decline, the website remains fully available to you.
       - id: categories
@@ -211,12 +212,13 @@ translations:
           - ["Marketing", "For a tool that would measure how well advertising works.", "None today", "Required, off by default"]
       - id: necessary
         layout: table
-        heading: The two entries in local storage
+        heading: The three entries in local storage
         intro: Your browser keeps these entries in the local storage of your device. They are not cookies. They are never sent to us or to anyone else. They contain no identifier that could single you out as a person.
         columns: ["Entry", "Name in storage", "Content and purpose", "Lifetime"]
         rows:
           - ["Cookie choice", "site-consent", "Whether you allowed “Analytics” and “Marketing”, with the date and time of your decision. This keeps the banner from reappearing on every visit.", "365 days. After that, the website asks again."]
           - ["Theme choice", "corecore-theme", "Whether you chose the light or the dark theme. The entry exists only if you use the theme button.", "Until you return to the automatic theme or clear the site data"]
+          - ["Language choice", "site-language", "Which language you chose, or that you closed the language window. This keeps the window from reappearing on every visit.", "Until you delete the entry"]
       - id: analytics-cookies
         layout: table
         heading: The cookies of the analytics tools
@@ -307,7 +309,7 @@ translations:
         layout: prose
         heading: Current version and changes
         intro: |
-          Last updated: 26 December 2026. This policy is a draft awaiting legal review. If we add a new tool, we shall extend this text first. After that, we shall ask for your consent again.
+          Last updated: 27 December 2026. This policy is a draft awaiting legal review. If we add a new tool, we shall extend this text first. After that, we shall ask for your consent again.
   tr-TR:
     status: published
     title: Çerez politikası
@@ -317,7 +319,7 @@ translations:
 
       Google Tag Manager yalnız siz “Analiz” ya da “Pazarlama” kategorisine izin verirseniz yüklenir. İzin vermezseniz site çerez kullanmaz. İzin vermezseniz tarayıcınızda başka bir şirketin betiği de çalışmaz. Betik, tarayıcıda çalışan küçük bir programdır.
 
-      İzin vermezseniz tarayıcınız bu site için yalnız iki kayıt saklar. Birinci kayıt çerez tercihinizdir. İkinci kayıt tema seçiminizdir. Tema kaydı yalnız siz bir tema seçerseniz oluşur. Kayıtlar cihazınızdan çıkmaz.
+      İzin vermezseniz tarayıcınız bu site için yalnız üç kayıt saklar. Birinci kayıt çerez tercihinizdir. İkinci kayıt tema seçiminizdir. Tema kaydı yalnız siz bir tema seçerseniz oluşur. Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı “site-language” olur. Siz silene kadar bu kayıt cihazınızda kalır. Kayıtlar cihazınızdan çıkmaz.
 
       Site bugün reklam aracı kullanmaz. Bildirimde “Pazarlama” kategorisi yine de vardır.
 
@@ -340,7 +342,7 @@ translations:
         intro: |
           Çerez küçük bir metin dosyasıdır. Bir site bu dosyayı tarayıcınız aracılığıyla cihazınıza bırakır. Site dosyayı sonraki ziyaretlerde yeniden okur. Tarayıcının yerel depolama alanı da benzer biçimde çalışır. Bu politika “çerez” dediğinde iki tekniği de kasteder.
 
-          Site, çerez tercihinizi ve tema seçiminizi yerel depolama alanında tutar. Tarayıcınız bir sayfayı açarken bu kayıtları sunucuya göndermez.
+          Site, çerez tercihinizi, tema seçiminizi ve dil seçiminizi yerel depolama alanında tutar. Tarayıcınız bir sayfayı açarken bu kayıtları sunucuya göndermez.
 
           Üç analiz aracı gerçek çerez kullanır. Araçlar çerezleri yalnız onayınızdan sonra kullanır. Bu çerezler bu siteye aittir. Araçlar ölçtükleri bilgileri kendi şirketlerine gönderir.
       - id: legal-basis
@@ -349,9 +351,9 @@ translations:
         intro: |
           Almanya'da bir kanun cihazınızdaki bilgiyi korur. Kanunun kısa adı TDDDG'dir. TDDDG'nin 25. maddesinin 1. fıkrası bir kural koyar. Bir site cihazınıza bilgi kaydetmek için rızanızı almalıdır. Site cihazınızdaki bilgiyi okumak için de rızanızı almalıdır. Aynı maddenin 2. fıkrasının 2. bendi bir istisna koyar. Kesinlikle gerekli kayıtlar için rıza gerekmez. Kesinlikle gerekli kayıt, istediğiniz hizmet için şart olan kayıttır.
 
-          - Bu sitenin iki kaydı için TDDDG madde 25 fıkra 2 bent 2 uygulanır. Rıza tercihiniz kişisel veri sayılabilir. Bu durumda tercih, rızanın ispatı için saklanır. Bunun dayanağı GDPR madde 7 fıkra 1 ve GDPR madde 6 fıkra 1 bent (c) hükümleridir.
+          - Bu sitenin üç kaydı için TDDDG madde 25 fıkra 2 bent 2 uygulanır. Rıza tercihiniz kişisel veri sayılabilir. Bu durumda tercih, rızanın ispatı için saklanır. Bunun dayanağı GDPR madde 7 fıkra 1 ve GDPR madde 6 fıkra 1 bent (c) hükümleridir.
           - Google Tag Manager ve üç analiz aracı rızanıza dayanır. Bunun iki dayanağı vardır. Birincisi TDDDG madde 25 fıkra 1 hükmüdür. İkincisi GDPR madde 6 fıkra 1 bent (a) hükmüdür.
-          - Türkiye'deki ziyaretçiler için KVKK uygulanır. Analiz araçları sizden açık rıza ister. Bunun dayanağı KVKK madde 5 fıkra 1 hükmüdür. Bu sitenin iki kaydı meşru menfaate dayanır. Bunun dayanağı KVKK madde 5 fıkra 2 bent (f) hükmüdür.
+          - Türkiye'deki ziyaretçiler için KVKK uygulanır. Analiz araçları sizden açık rıza ister. Bunun dayanağı KVKK madde 5 fıkra 1 hükmüdür. Bu sitenin üç kaydı meşru menfaate dayanır. Bunun dayanağı KVKK madde 5 fıkra 2 bent (f) hükmüdür.
 
           Rıza vermek tamamen isteğinize bağlıdır. Reddederseniz siteyi hiçbir kısıtlama olmadan kullanabilirsiniz.
       - id: categories
@@ -365,12 +367,13 @@ translations:
           - ["Pazarlama", "Reklamın başarısını ölçecek bir araç içindir.", "Bugün yok", "Gerekir, başlangıçta kapalı"]
       - id: necessary
         layout: table
-        heading: Yerel depolama alanındaki iki kayıt
+        heading: Yerel depolama alanındaki üç kayıt
         intro: Tarayıcınız bu kayıtları cihazınızın yerel depolama alanında tutar. Bu kayıtlar çerez değildir. Kayıtlar bize ya da başka birine gönderilmez. Kayıtlarda sizi tanıtan bir bilgi yoktur.
         columns: ["Kayıt", "Depodaki adı", "İçeriği ve amacı", "Saklama süresi"]
         rows:
           - ["Çerez tercihi", "site-consent", "Kayıt, “Analiz” ve “Pazarlama” için verdiğiniz kararı tutar. Kayıt, kararın tarihini ve saatini de tutar. Böylece bildirim her ziyarette yeniden açılmaz.", "365 gün. Sonra site size yeniden sorar."]
           - ["Tema seçimi", "corecore-theme", "Kayıt, açık temayı mı koyu temayı mı seçtiğinizi tutar. Kayıt yalnız siz tema düğmesini kullanırsanız oluşur.", "Siz otomatik temaya dönene ya da site verilerini silene kadar"]
+          - ["Dil seçimi", "site-language", "Kayıt, seçtiğiniz dili ya da dil penceresini kapattığınızı tutar. Böylece pencere her ziyarette yeniden açılmaz.", "Siz kaydı silene kadar"]
       - id: analytics-cookies
         layout: table
         heading: Analiz araçlarının çerezleri
@@ -472,4 +475,4 @@ translations:
         layout: prose
         heading: Güncellik ve değişiklikler
         intro: |
-          Bu politika 26 Aralık 2026 Cumartesi günü güncellendi. Politika bir taslaktır. Bir hukukçu politikayı henüz incelemedi. Yeni bir araç gelirse biz önce bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.
+          Bu politika 27 Aralık 2026 Pazar günü güncellendi. Politika bir taslaktır. Bir hukukçu politikayı henüz incelemedi. Yeni bir araç gelirse biz önce bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.
