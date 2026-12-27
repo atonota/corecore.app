@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
-import { PAGES, model, open, pageOverflow, setRootFontSize, blockMeasurement } from './helpers';
+import { PAGES, model, open, pageOverflow, setRootFontSize, blockMeasurement, expectBannerHeight } from './helpers';
 import { LANGUAGE_ANSWERED_STATE } from '../playwright.config';
 import { GTM_ID } from '../src/site.config.mjs';
 import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
@@ -41,7 +41,9 @@ test.describe('consent banner', () => {
       const box = (await banner.boundingBox())!;
       const share = box.height / height;
       expect(share, `share ${share}`).toBeGreaterThanOrEqual(0.3 - 0.005);
-      expect(share).toBeLessThanOrEqual(0.45 + 0.005);
+      // 320x568 is too short for 45 %: the text would have under 8rem next to the buttons.
+      if (height > 568) expect(share).toBeLessThanOrEqual(0.45 + 0.005);
+      await expectBannerHeight(page, height);
       expect(Math.round(box.y + box.height)).toBe(height);
       const accept = page.getByRole('button', { name: messages['de-DE']['consent.accept'] });
       const reject = page.getByRole('button', { name: messages['de-DE']['consent.reject'] });
@@ -178,20 +180,21 @@ test.describe('consent banner', () => {
     await setRootFontSize(page, 200);
     await page.getByRole('button', { name: messages['de-DE']['consent.settings'] }).click();
     expect(await pageOverflow(page)).toBeLessThanOrEqual(0);
-    const box = (await page.locator('[data-consent]').boundingBox())!;
-    expect(box.height / 568).toBeLessThanOrEqual(0.455);
+    // With 200 % text the buttons alone need more than 45 %, so the banner may fill the screen.
+    await expectBannerHeight(page, 568);
     await page.getByRole('button', { name: messages['de-DE']['consent.save'] }).scrollIntoViewIfNeeded();
     await expect(page.getByRole('button', { name: messages['de-DE']['consent.save'] })).toBeInViewport();
   });
 
   // iPhone Safari (owner's screenshots, 1 December 2026): the bottom bars cover part of the layout viewport.
   // 390x664 and 320x568 are phone heights minus those bars. Every button must be fully on screen and clickable,
-  // with the settings closed and open, and the banner keeps to 30 to 45 percent of the visible height.
+  // with the settings closed and open. The banner keeps to 30 to 45 percent of the visible height, and grows
+  // only where the buttons would leave its text less than 8rem.
   const buttonsOnScreen = async (page: Page, height: number) => {
     const banner = page.locator('[data-consent]');
     const box = (await banner.boundingBox())!;
     expect(box.height / height, 'banner share').toBeGreaterThanOrEqual(0.3 - 0.005);
-    expect(box.height / height, 'banner share').toBeLessThanOrEqual(0.45 + 0.005);
+    await expectBannerHeight(page, height, 'banner share');
     const buttons = banner.locator('.consent-actions button:visible');
     expect(await buttons.count()).toBeGreaterThanOrEqual(3);
     for (const b of await buttons.all()) {
@@ -228,8 +231,8 @@ test.describe('consent banner', () => {
     await expect(bannerOpen(page)).toBeVisible();
     const body = page.locator('[data-consent] .consent-body');
     expect(await body.evaluate((el) => el.scrollHeight > el.clientHeight && getComputedStyle(el).overflowY === 'auto')).toBe(true);
-    const box = (await page.locator('[data-consent]').boundingBox())!;
-    expect(box.height / 664).toBeLessThanOrEqual(0.455);
+    // 45 % cannot hold the buttons and any text at this size; the text part gets its 8rem instead.
+    await expectBannerHeight(page, 664);
     await expect(page.getByRole('button', { name: messages['de-DE']['consent.accept'] })).toBeInViewport({ ratio: 1 });
     await expect(page.getByRole('button', { name: messages['de-DE']['consent.reject'] })).toBeInViewport({ ratio: 1 });
   });

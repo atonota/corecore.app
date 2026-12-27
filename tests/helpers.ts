@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 import { buildModel } from '../src/lib/model.mjs';
 import { readContent } from '../scripts/content-data.mjs';
 import { LOCALES } from '../src/data/registry.mjs';
@@ -174,4 +174,20 @@ export function dataLayer(page: Page) {
       Object.prototype.toString.call(entry) === '[object Arguments]' ? Array.from(entry as ArrayLike<unknown>) : entry,
     ) as any[];
   });
+}
+
+/**
+ * The banner keeps to 45 % of the screen while its text part has at least 8rem. Where the buttons would leave
+ * less (short screens, large text) it may grow, but only until the text has those 8rem and never past the
+ * screen (tests/consent-room.spec.ts covers every small screen).
+ */
+export async function expectBannerHeight(page: Page, height: number, where = '') {
+  const now = await page.locator('[data-consent]').evaluate((banner) => ({
+    height: banner.getBoundingClientRect().height,
+    text: banner.querySelector('.consent-body')!.clientHeight,
+    least: 8 * parseFloat(getComputedStyle(document.documentElement).fontSize),
+  }));
+  if (now.height <= height * 0.45 + 1) return;
+  expect(now.height, `${where}: banner inside the screen`).toBeLessThanOrEqual(height + 0.5);
+  if (now.height < height - 1) expect(Math.abs(now.text - now.least), `${where}: no higher than the text needs`).toBeLessThanOrEqual(1);
 }

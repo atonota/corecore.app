@@ -1,11 +1,12 @@
 ---
-// Cookie consent banner. It slides in from the bottom, covers 30 to 45 percent of the viewport and uses
-// the inverse theme. "Accept all" and "Reject all" carry the same weight; "Settings" opens the category
-// switches. The choice is stored on this device (localStorage) and exposed as window.consent plus a
-// "consentchange" event. Google Tag Manager (src/lib/measurement.ts) follows that event and loads only after
-// "Analytics" or "Marketing" is allowed; the container ID comes from src/site.config.mjs. It is a labelled region,
-// not a modal: nothing is trapped and the page stays usable. Without JavaScript it stays hidden, because
-// without JavaScript nothing could be loaded anyway.
+// Cookie consent banner. It slides in from the bottom, covers 30 to 45 percent of the viewport (more where
+// the text would get too little room, consent-fit.js) and uses the inverse theme. "Accept all" and "Reject
+// all" carry the same weight; "Settings" opens the category switches. The choice is stored on this device
+// (localStorage) and exposed as window.consent plus a "consentchange" event. Google Tag Manager
+// (src/lib/measurement.ts) follows that event and loads only after "Analytics" or "Marketing" is allowed;
+// the container ID comes from src/site.config.mjs. It is a labelled region, not a modal: nothing is trapped
+// and the page stays usable. Without JavaScript it stays hidden, because without JavaScript nothing could
+// be loaded anyway.
 import { t } from '../i18n/index.mjs';
 import { getModel, href } from '../lib/site';
 import Checkbox from './Checkbox.astro';
@@ -88,6 +89,13 @@ const categories = [
     let returnTo: HTMLElement | null = null;
     // A pending "take the closed banner out of the page" step; reopening cancels it.
     let cancelHide = () => {};
+    // Every opening and closing takes a new number: only the latest opening may show the banner and move
+    // the focus.
+    let turn = 0;
+    let sized: Promise<unknown> | undefined;
+    // The skip link works while the banner still waits to open: the title then takes the focus.
+    let titleWaits = false;
+    skip?.addEventListener('click', () => (titleWaits = !banner.hasAttribute('data-open')));
 
     const read = (): Choice | null => {
       try {
@@ -112,17 +120,32 @@ const categories = [
       showSettings(withSettings);
       returnTo = from;
       cancelHide();
+      titleWaits = false;
+      const current = ++turn;
       banner.hidden = false;
+      // Sizes the banner and the room it needs on the page. It runs once and then follows the banner itself.
+      // The first opening waits for it for at most a second, so it opens in its final size. Without it the banner
+      // scrolls as one piece.
+      sized ??= Promise.race([import('../lib/consent-fit.js').catch(() => {}), new Promise((r) => setTimeout(r, 1000))]);
       if (skip) skip.hidden = false;
       // Two frames: the closed position is painted first, so the slide-in runs.
-      requestAnimationFrame(() =>
+      sized.then(() => requestAnimationFrame(() =>
         requestAnimationFrame(() => {
+          if (current !== turn) return;
           banner.setAttribute('data-open', '');
-          if (from) banner.querySelector<HTMLElement>(withSettings ? '[data-consent-category]' : '[data-consent-action]')?.focus({ preventScroll: true });
+          if (titleWaits) banner.querySelector<HTMLElement>('#consent-title')?.focus();
+          else if (from) {
+            const target = banner.querySelector<HTMLElement>(withSettings ? '[data-consent-category]' : '[data-consent-action]');
+            target?.focus({ preventScroll: true });
+            // Without the measuring file the banner itself brings the choice into view; the page stays.
+            const group = target?.closest('.consent-category');
+            if (group && !banner.hasAttribute('data-pinned')) banner.scrollTop += Math.floor(group.getBoundingClientRect().top - banner.getBoundingClientRect().top);
+          }
         }),
-      );
+      ));
     };
     const close = () => {
+      turn++;
       const inside = banner.contains(document.activeElement);
       if (skip) skip.hidden = true;
       banner.removeAttribute('data-open');
@@ -142,7 +165,8 @@ const categories = [
         cancelHide = () => {};
       };
       showSettings(false);
-      if (inside) (returnTo ?? document.querySelector<HTMLElement>('main'))?.focus({ preventScroll: true });
+      // Safari does not focus a clicked button, so a banner opened from the footer link always returns there.
+      if (inside || returnTo) (returnTo ?? document.querySelector<HTMLElement>('main'))?.focus({ preventScroll: true });
       returnTo = null;
     };
     const decide = (analytics: boolean, marketing: boolean) => {

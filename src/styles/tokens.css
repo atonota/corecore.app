@@ -109,6 +109,19 @@
 
   /* Interaction */
   --hit: 44px;
+
+  /* The consent banner covers this share of the screen (owner's brief: 30 to 45 percent). */
+  --consent-min: 30vh;
+  --consent-max: 45vh;
+  /* The part of the screen that is always visible, and the least height of the banner's text part. When the
+     buttons leave less than that within 45 %, the banner grows (consent-fit.js). */
+  --consent-screen: 100vh;
+  --consent-text-min: 8rem;
+  /* The banner's largest height before it is measured; the page keeps this much room at its end. */
+  --consent-room: min(var(--consent-screen), max(var(--consent-max), var(--consent-text-min)));
+  /* Layers: a focused skip link shows above the banner. */
+  --z-consent: 20;
+  --z-above-consent: calc(var(--z-consent) + 1);
   /* Bottom sheet for table rows on phones: 80 % of the screen height (owner's rule, 25 December 2026). */
   --sheet-h: 80vh;
   --sheet-h-dynamic: 80dvh;
