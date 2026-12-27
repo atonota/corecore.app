@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { open, blockMeasurement, dataLayer } from './helpers';
 import { GTM_ID, GTM_SCRIPT_URL } from '../src/site.config.mjs';
-import { BASE_URL } from '../playwright.config';
+import { BASE_URL, LANGUAGE_ANSWERED_STATE } from '../playwright.config';
 
 // Owner's decision, 26 December 2026: the site is measured with Google Analytics 4, Yandex Metrica and
 // Microsoft Clarity, all loaded through Google Tag Manager, and only after consent. Every request to a
@@ -17,7 +17,7 @@ const MEASUREMENT_COOKIES = ['_ga', '_ga_TEST123', '_gid', '_ym_uid', '_ym_d', '
 // Version 2 of the stored choice: a choice made before the tools existed (version 1) is asked again.
 const stored = (analytics: boolean, marketing: boolean, v = 2) => ({
   cookies: [],
-  origins: [{ origin, localStorage: [{ name: 'site-consent', value: JSON.stringify({ v, analytics, marketing, date: new Date().toISOString() }) }] }],
+  origins: [{ origin, localStorage: [{ name: 'site-consent', value: JSON.stringify({ v, analytics, marketing, date: new Date().toISOString() }) }, { name: 'site-language', value: 'closed' }] }],
 });
 
 /** The lazily loaded tag manager loader of this site (dist/_astro/measurement.<hash>.js). */
@@ -48,7 +48,7 @@ async function nothingLoaded(page: Page, requests: string[]) {
 }
 
 test.describe('measurement: nothing before consent', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: LANGUAGE_ANSWERED_STATE });
 
   test('undecided: no request to another host, no cookie, no tag manager', async ({ page }) => {
     await blockMeasurement(page);
@@ -70,7 +70,7 @@ test.describe('measurement: nothing before consent', () => {
 });
 
 test.describe('measurement: after consent', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: LANGUAGE_ANSWERED_STATE });
 
   test('analytics only: one tag manager request, consent default before update, analytics granted, marketing denied', async ({ page }) => {
     const answered = await blockMeasurement(page);
@@ -138,7 +138,7 @@ test.describe('measurement: after consent', () => {
 });
 
 test.describe('measurement: more choices', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: LANGUAGE_ANSWERED_STATE });
 
   test('analytics only, then accept all: a second update and event, no second load', async ({ page }) => {
     const answered = await blockMeasurement(page);

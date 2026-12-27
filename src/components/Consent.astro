@@ -66,6 +66,7 @@ const categories = [
 </section>
 
 <script>
+  import { SETTLED_EVENT, WAIT_ATTRIBUTE } from 'bulunabilirlik/language';
   import { removeMeasurementCookies } from '../lib/measurement-cookies';
 
   type Choice = { v: 2; analytics: boolean; marketing: boolean; date: string };
@@ -192,6 +193,15 @@ const categories = [
     addEventListener('pageshow', (event) => {
       if (event.persisted) expose(read());
     });
-    if (!stored) open(false, null);
+    // The first automatic opening comes after the language window, never together with it. A choice made
+    // elsewhere in the meantime applies here too.
+    const ask = () => {
+      if ((window as any).consent.decided) return;
+      const choice = read();
+      if (choice) expose(choice);
+      else open(false, null);
+    };
+    if (document.documentElement.hasAttribute(WAIT_ATTRIBUTE)) document.addEventListener(SETTLED_EVENT, ask, { once: true });
+    else if (!stored) open(false, null);
   }
 </script>

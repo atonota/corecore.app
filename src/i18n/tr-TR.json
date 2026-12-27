@@ -209,7 +209,7 @@
   "consent.save": "Seçimimi kaydet",
   "consent.categories": "Kategoriler",
   "consent.necessary": "Zorunlu",
-  "consent.necessary_text": "Yalnız seçiminizi ve tema tercihinizi bu cihazda saklar. Her zaman açık.",
+  "consent.necessary_text": "Yalnız seçiminizi, tema tercihinizi ve dil tercihinizi bu cihazda saklar. Her zaman açık.",
   "consent.analytics": "Analiz",
   "consent.analytics_text": "Google Analytics, Yandex Metrica ve Microsoft Clarity sitenin nasıl kullanıldığını gösterir.",
   "consent.marketing": "Pazarlama",
@@ -235,5 +235,11 @@
   "feed.title": "{product} haberleri, rehberleri ve platformu",
   "sheet.open": "Ayrıntılar",
   "sheet.close": "Kapat",
-  "sheet.hint": "Bütün bilgileri görmek için bir satıra dokunun."
+  "sheet.hint": "Bütün bilgileri görmek için bir satıra dokunun.",
+  "language.name": "Türkçe",
+  "language.title": "Dil seçin",
+  "language.text": "Bu siteyi hangi dilde okumak istersiniz?",
+  "language.confirm": "Devam et",
+  "language.close": "Kapat",
+  "language.note": "Dili daha sonra menüden değiştirebilirsiniz."
 }

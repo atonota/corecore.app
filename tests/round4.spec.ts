@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 import { PAGES, model, open, pageOverflow, setRootFontSize, blockMeasurement } from './helpers';
+import { LANGUAGE_ANSWERED_STATE } from '../playwright.config';
 import { GTM_ID } from '../src/site.config.mjs';
 import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
 
@@ -18,7 +19,7 @@ const AXE_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-
 
 // ---------- Consent banner ----------
 test.describe('consent banner', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: LANGUAGE_ANSWERED_STATE });
   // Accepting loads Google Tag Manager; the test answers that request itself, so nothing reaches the network.
   test.beforeEach(async ({ page }) => {
     await blockMeasurement(page);
@@ -515,7 +516,8 @@ test('investor relations tells the investor story with a link to the holding; ne
   for (const locale of ['de-DE', 'en-GB', 'tr-TR']) {
     const html = await (await request.get(url('page:investors', locale))).text();
     expect(html, locale).toContain(INVESTOR_NAME);
-    expect(html, locale).toContain(`href="${INVESTOR_URL}"`);
+    // Links to the sister sites open in the language of the page.
+    expect(html, locale).toContain(`href="${INVESTOR_URL}/${url('page:home', locale)}"`);
     const company = await (await request.get(url('page:company', locale))).text();
     expect(company, locale).toContain(INVESTOR_NAME);
     expect(company, locale).toContain(`href="${SITE_BASE}${url('page:investors', locale)}"`);

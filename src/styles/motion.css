@@ -359,6 +359,7 @@
   --scrim-blur: 2px;
   --scrim-color: rgb(0 0 0 / 0.2);
   --z-scrim: 4;
+  --z-scrim-window: 19;
 }
 
 .scrim {
@@ -562,4 +563,67 @@ html {
 @keyframes sheet-backdrop-out {
   from { opacity: 1; }
   to { opacity: 0; }
+}
+
+/* ---------- 10. Language window ----------
+   The dialog opens and closes at once; its picture follows with the contract curve and the same duration both
+   ways. overlay keeps the closing window in the top layer until the motion ends. WebKit drops a closed dialog
+   at once even with a display transition, so the window keeps its box and hides through visibility; the script
+   takes it out of the page when the motion has ended. On phones it slides from the bottom edge, on wide
+   screens a short way. Reduced motion: no travel. */
+.language-dialog {
+  --language-shift: 0;
+  display: block;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(var(--language-shift));
+  transition:
+    opacity var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    visibility var(--dur) var(--ease),
+    overlay var(--dur) var(--ease) allow-discrete;
+}
+
+/* WebKit drops the dialog's own backdrop at once, so the shared scrim (8) dims the page. It then also covers
+   the header and the skip link. */
+.language-dialog::backdrop {
+  background: none;
+}
+
+html:has(.language-dialog) .scrim {
+  z-index: var(--z-scrim-window);
+}
+
+html:has(.language-dialog[open]) .scrim {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity var(--dur) var(--ease),
+    visibility 0s var(--ease);
+}
+
+.language-dialog[open] {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@starting-style {
+  .language-dialog[open] {
+    opacity: 0;
+    transform: translateY(var(--language-shift));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .language-dialog {
+    --language-shift: 100%;
+  }
+
+  @media (min-width: 48rem) {
+    .language-dialog {
+      --language-shift: var(--sp-5);
+    }
+  }
 }

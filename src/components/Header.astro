@@ -105,7 +105,7 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
             </svg>
           </button>
           <span class="sub-label no-js">{t(locale, 'header.language')}</span>
-          <ul class="sub-list" id="sub-language" role="list">
+          <ul class="sub-list" id="sub-language" role="list" data-language-links>
             {
               languages.map((l) =>
                 l.code === locale ? (

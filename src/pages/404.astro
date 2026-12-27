@@ -25,7 +25,7 @@ const script = `(function(){var c=${config};var p=location.pathname;if(p.indexOf
   noindex
   minimal
 >
-  <section class="wrap not-found">
+  <section class="wrap not-found" data-language-links>
     {
       homes.map((h, i) => (
         <div
@@ -41,7 +41,7 @@ const script = `(function(){var c=${config};var p=location.pathname;if(p.indexOf
           <p class="lead">{t(h.locale, 'notfound.text')}</p>
           {h.route && (
             <p>
-              <a class="btn btn-primary" href={href(h.route)}>
+              <a class="btn btn-primary" href={href(h.route)} hreflang={h.locale}>
                 {t(h.locale, 'notfound.home')}
               </a>
             </p>

@@ -209,7 +209,7 @@
   "consent.save": "Save my choice",
   "consent.categories": "Categories",
   "consent.necessary": "Necessary",
-  "consent.necessary_text": "Stores only your choice and your theme on this device. Always on.",
+  "consent.necessary_text": "Stores only your choice, your theme and your language on this device. Always on.",
   "consent.analytics": "Analytics",
   "consent.analytics_text": "Google Analytics, Yandex Metrica and Microsoft Clarity show how the website is used.",
   "consent.marketing": "Marketing",
@@ -235,5 +235,11 @@
   "feed.title": "{product} news, guides and platform",
   "sheet.open": "Details",
   "sheet.close": "Close",
-  "sheet.hint": "Tap a row to see all its details."
+  "sheet.hint": "Tap a row to see all its details.",
+  "language.name": "English",
+  "language.title": "Choose your language",
+  "language.text": "Which language would you like to read this website in?",
+  "language.confirm": "Continue",
+  "language.close": "Close",
+  "language.note": "You can change the language later in the menu."
 }

@@ -7,6 +7,7 @@ import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-nor
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MinimalChrome from '../components/MinimalChrome.astro';
+import LanguageDialog from '../components/LanguageDialog.astro';
 import Consent from '../components/Consent.astro';
 import TableSheet from '../components/TableSheet.astro';
 import { t } from '../i18n/index.mjs';
@@ -63,10 +64,11 @@ const languageLinks = {
   xDefault: xDefault ? absolute(xDefault) : undefined,
 };
 const alternateLocales = published.filter((a) => a.locale !== locale).map((a) => a.locale.replace('-', '_'));
+// data-language-wait on <html>: the consent banner waits until the language question is out of the way.
 ---
 
 <!doctype html>
-<html lang={locale} dir="ltr">
+<html lang={locale} dir="ltr" data-language-wait={minimal ? undefined : ''}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -118,9 +120,14 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     <link rel="author" href={`${base}humans.txt`} />
     {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForHtml(jsonLd)} />}
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
+    {/* Runs before first paint: marks JS support, restores the saved theme and keeps the
+        visible focus mode in one place (Tab and Shift+Tab turn it on, a pointer or touch press turns it off).
+        checkHyphenation: some browsers have no hyphenation dictionary for the page language (Linux WebKit, for
+        example). WebKit then ignores overflow-wrap while hyphens is auto, so a long word would push the page
+        sideways. A long word in a narrow test box shows whether hyphenation works; if not,
+        html.no-hyphenation switches the text to the last-resort word break (never break-all).
+        These notes stay out of the script, because an inline script is sent with every page. */}
     <script is:inline>
-      // Runs before first paint: marks JS support, restores the saved theme and keeps the
-      // visible focus mode in one place (Tab and Shift+Tab turn it on, a pointer or touch press turns it off).
       (function () {
         var d = document.documentElement;
         d.setAttribute('data-js', '');
@@ -134,10 +141,6 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
         function off() { d.removeAttribute('data-kbd'); }
         addEventListener('pointerdown', off, true);
         addEventListener('touchstart', off, { capture: true, passive: true });
-        // Some browsers have no hyphenation dictionary for the page language (Linux WebKit, for example).
-        // WebKit then ignores overflow-wrap while hyphens is auto, so a long word would push the page
-        // sideways. A long word in a narrow test box shows whether hyphenation works; if not,
-        // html.no-hyphenation switches the text to the last-resort word break (never break-all).
         var check = (window.checkHyphenation = function () {
           var s = document.createElement('span');
           s.lang = d.lang;
@@ -165,6 +168,7 @@ const alternateLocales = published.filter((a) => a.locale !== locale).map((a) =>
     </main>
     {minimal ? <MinimalChrome part="footer" /> : <Footer locale={locale} />}
     {!minimal && <TableSheet locale={locale} />}
+    {!minimal && <LanguageDialog locale={locale} alternates={alternates} />}
     {!minimal && <Consent locale={locale} />}
     <script>
       // The shared scrim (motion.css) shows whenever an overlay is open. A press on it closes the overlay:
