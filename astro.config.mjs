@@ -5,6 +5,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_URL, SITE_BASE } from './src/site.config.mjs';
 import machineFiles from './src/integrations/machine-files.ts';
+import bulunabilirlik from 'bulunabilirlik';
+import findability from './bulunabilirlik.config.mjs';
 
 /**
  * GitHub Pages may answer /de with de.html or redirect to /de/ when a de/ folder also exists.
@@ -43,7 +45,9 @@ function folderIndexCopies() {
 // GitHub Pages project site. SITE_URL and SITE_BASE can be set at build time
 // (for example SITE_BASE=/ when the site moves to its own domain).
 // Addresses have no trailing slash: /de/produkte is served from de/produkte.html.
-// The machine sitemap is generated from the content model (src/pages/sitemap.xml.ts).
+// Machine files: bulunabilirlik writes robots.txt, ai.txt, llms.txt, llms-full.txt, the Markdown twins,
+// the sitemap, tdmrep.json and the IndexNow key file from the built pages (bulunabilirlik.config.mjs).
+// It runs last, after the folder index copies; machine-files adds .well-known/security.txt.
 export default defineConfig({
   site: SITE_URL,
   base: SITE_BASE,
@@ -51,7 +55,7 @@ export default defineConfig({
   build: { format: 'file' },
   outDir: process.env.PSEUDO_LOCALE === '1' ? './dist-pseudo' : './dist',
   devToolbar: { enabled: false },
-  integrations: [folderIndexCopies(), machineFiles()],
+  integrations: [folderIndexCopies(), machineFiles(), bulunabilirlik(findability)],
   // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).
   vite: {
     build: {

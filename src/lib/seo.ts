@@ -8,8 +8,9 @@ import { getModel, absolute } from './site';
 import { photo } from './photos';
 import { plain } from './text.mjs';
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, SCHEMA_ORG_CONTEXT, GITHUB_ORG_URL } from '../site.config.mjs';
+import { PRODUCT_NAME, SITE_URL, SITE_BASE, COMPANY, SOCIAL_LINKS, GITHUB_ORG_URL } from '../site.config.mjs';
 import { LOCALE_CODES } from '../data/registry.mjs';
+import { breadcrumbList, faqPage, graph, jsonLdJson, organization, softwareApplication, techArticle, webPage, website } from 'bulunabilirlik/jsonld';
 
 type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export const siteAddress = (path = '') => new URL(`${SITE_BASE}${path}`, SITE_URL).href;
@@ -64,81 +65,86 @@ export async function structuredData(route: Route, title: string, description: s
   const { published, modified } = routeDates(route);
   const ownImage = !!record.image;
 
-  const organization: Record<string, unknown> = {
-    '@type': 'Organization',
-    '@id': orgId,
+  // The shared JSON-LD helpers (bulunabilirlik package) write the organisation, website, page,
+  // breadcrumbs, software and technical article nodes; Service, Article, NewsArticle and JobPosting
+  // have no helper and are written here. One organisation entity on every page, tied to its public
+  // profiles: the code host organisation first, then any social profiles the owner adds in site.config.mjs.
+  const org = organization({
+    id: orgId,
     name: companyName(),
     url: home ? absolute(home) : siteAddress(),
-    logo: { '@type': 'ImageObject', url: siteAddress('icons/icon-512.png'), width: 512, height: 512 },
+    logo: { url: siteAddress('icons/icon-512.png'), width: 512, height: 512 },
     brand: { '@type': 'Brand', name: PRODUCT_NAME },
-  };
-  if (COMPANY.registered_address && !COMPANY.demo) organization.address = COMPANY.registered_address;
-  // One organisation entity on every page, tied to its public profiles: the code host organisation first,
-  // then any social profiles the owner adds in site.config.mjs.
-  organization.sameAs = [GITHUB_ORG_URL, ...SOCIAL_LINKS.map((l: { url: string }) => l.url)];
+    address: COMPANY.registered_address && !COMPANY.demo ? COMPANY.registered_address : undefined,
+    github: GITHUB_ORG_URL,
+    sameAs: SOCIAL_LINKS.map((l: { url: string }) => l.url),
+  });
 
-  const website = {
-    '@type': 'WebSite',
-    '@id': siteId,
-    url: siteAddress(),
-    name: PRODUCT_NAME,
-    inLanguage: LOCALE_CODES,
-    publisher: { '@id': orgId },
-  };
+  const site = website({ id: siteId, url: siteAddress(), name: PRODUCT_NAME, inLanguage: LOCALE_CODES, publisher: orgId });
 
   let pageType = 'WebPage';
   if (faq.length) pageType = 'FAQPage';
   else if (route.id === 'contact') pageType = 'ContactPage';
   else if (route.id === 'company') pageType = 'AboutPage';
-  const webpage: Record<string, unknown> = {
-    '@type': pageType,
-    '@id': pageId,
+  const webpage = webPage({
+    type: pageType,
+    id: pageId,
     url,
     name: title,
     description,
     inLanguage: locale,
-    isPartOf: { '@id': siteId },
-    breadcrumb: { '@id': `${url}#breadcrumb` },
+    isPartOf: siteId,
+    breadcrumb: `${url}#breadcrumb`,
     primaryImageOfPage: { '@type': 'ImageObject', url: image.url, width: image.width, height: image.height },
-  };
-  if (faq.length) {
-    webpage.mainEntity = faq.map((item) => ({
-      '@type': 'Question',
-      name: plain(item.title),
-      acceptedAnswer: { '@type': 'Answer', text: plain(item.text) },
-    }));
-  }
-  webpage.datePublished = published;
-  webpage.dateModified = modified;
+    mainEntity: faq.length ? faqPage(faq.map((item) => ({ question: plain(item.title), answer: plain(item.text) }))).mainEntity : undefined,
+    datePublished: published,
+    dateModified: modified,
+  });
 
-  const breadcrumb = {
-    '@type': 'BreadcrumbList',
-    '@id': `${url}#breadcrumb`,
-    itemListElement: model.trail(route).map((r: Route, i: number) => ({ '@type': 'ListItem', position: i + 1, name: label(r), item: absolute(r) })),
-  };
+  const breadcrumb = breadcrumbList(
+    model.trail(route).map((r: Route) => ({ name: label(r), url: absolute(r) })),
+    { id: `${url}#breadcrumb` },
+  );
 
-  const graph: Record<string, unknown>[] = [organization, website, webpage, breadcrumb];
+  const nodes: Record<string, unknown>[] = [org, site, webpage, breadcrumb];
   const name = plain(tr.title);
   const summary = plain(tr.summary);
   const pictured = ownImage ? { image: image.url } : {};
   if (route.type === 'product') {
-    graph.push({
-      '@type': 'SoftwareApplication',
-      '@id': `${url}#product`,
-      name,
-      description: summary,
-      url,
-      applicationCategory: 'BusinessApplication',
-      operatingSystem: 'Web',
-      publisher: { '@id': orgId },
-      mainEntityOfPage: { '@id': pageId },
-      ...pictured,
-    });
+    nodes.push(
+      softwareApplication({
+        id: `${url}#product`,
+        name,
+        description: summary,
+        url,
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web',
+        publisher: orgId,
+        mainEntityOfPage: { '@id': pageId },
+        ...pictured,
+      }),
+    );
   } else if (route.type === 'service') {
-    graph.push({ '@type': 'Service', '@id': `${url}#service`, name, description: summary, url, provider: { '@id': orgId }, mainEntityOfPage: { '@id': pageId }, ...pictured });
-  } else if (['resource', 'news_item', 'customer_story', 'feature'].includes(route.type)) {
-    const article: Record<string, unknown> = {
-      '@type': route.type === 'news_item' ? 'NewsArticle' : route.type === 'feature' ? 'TechArticle' : 'Article',
+    nodes.push({ '@type': 'Service', '@id': `${url}#service`, name, description: summary, url, provider: { '@id': orgId }, mainEntityOfPage: { '@id': pageId }, ...pictured });
+  } else if (route.type === 'feature') {
+    nodes.push(
+      techArticle({
+        id: `${url}#article`,
+        headline: name.slice(0, 110),
+        description: summary,
+        url,
+        inLanguage: locale,
+        image: image.url,
+        author: orgId,
+        publisher: orgId,
+        mainEntityOfPage: { '@id': pageId },
+        datePublished: published,
+        dateModified: modified,
+      }),
+    );
+  } else if (['resource', 'news_item', 'customer_story'].includes(route.type)) {
+    nodes.push({
+      '@type': route.type === 'news_item' ? 'NewsArticle' : 'Article',
       '@id': `${url}#article`,
       headline: name.slice(0, 110),
       description: summary,
@@ -148,13 +154,12 @@ export async function structuredData(route: Route, title: string, description: s
       author: { '@id': orgId },
       publisher: { '@id': orgId },
       mainEntityOfPage: { '@id': pageId },
-    };
-    article.datePublished = published;
-    article.dateModified = modified;
-    graph.push(article);
+      datePublished: published,
+      dateModified: modified,
+    });
   } else if (route.type === 'job' && !record.demo) {
     // Only real roles get JobPosting markup; invented demo roles must not reach job search (IS-ILANI-ADLARI.md).
-    graph.push({
+    nodes.push({
       '@type': 'JobPosting',
       '@id': `${url}#job`,
       title: name,
@@ -166,8 +171,8 @@ export async function structuredData(route: Route, title: string, description: s
       inLanguage: locale,
     });
   }
-  return { '@context': SCHEMA_ORG_CONTEXT, '@graph': graph };
+  return graph(nodes);
 }
 
 /** JSON for a <script type="application/ld+json"> element, safe inside HTML. */
-export const jsonForHtml = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c');
+export const jsonForHtml = jsonLdJson;
