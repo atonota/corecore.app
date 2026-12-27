@@ -294,7 +294,10 @@ test.describe('theme button', () => {
     await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
   });
 
-  test('works when browser storage is blocked', async ({ page }) => {
+  // Blocked storage cannot remember a language answer. A Turkish visitor on the Turkish page is not asked.
+  test('works when browser storage is blocked', async ({ browser }) => {
+    const context = await browser.newContext({ locale: 'tr-TR' });
+    const page = await context.newPage();
     const errors: string[] = [];
     page.on('pageerror', (e) => errors.push(e.message));
     await page.addInitScript(() => {
@@ -310,6 +313,7 @@ test.describe('theme button', () => {
     await page.locator('#theme-button').click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
     expect(errors).toEqual([]);
+    await context.close();
   });
 
   test('dark theme changes the page background', async ({ page }) => {

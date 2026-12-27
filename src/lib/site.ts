@@ -1,5 +1,7 @@
 // Site data for Astro pages: loads the content collections once and builds the shared model.
 import { getCollection } from 'astro:content';
+import { familyLink } from 'bulunabilirlik/language';
+import { LOCALES } from '../data/registry.mjs';
 import { buildModel, hrefOf, absoluteOf } from './model.mjs';
 import { fill } from './text.mjs';
 import { SITE_URL, SITE_BASE, COMPANY } from '../site.config.mjs';
@@ -36,10 +38,13 @@ export function getModel(): Promise<Model> {
 export const href = (route: Route, query?: Record<string, string>) => hrefOf(SITE_BASE, route.url, query);
 export const absolute = (route: Route) => absoluteOf(SITE_URL, SITE_BASE, route.url);
 
+/** Language prefixes for links to the sister sites: they open in the language of this page. */
+const PREFIXES = Object.fromEntries(LOCALES.map((l) => [l.code, l.prefix]));
+
 /** Resolve a content link target ("page:trust#kvkk", "product:platform", absolute URL) to an href. */
 export function resolver(model: Model, locale: string) {
   return (target: string, query?: Record<string, string>) => {
-    if (/^https?:\/\//.test(target)) return target;
+    if (/^https?:\/\//.test(target)) return familyLink(target, locale, PREFIXES);
     const [ref, anchor] = target.split('#');
     const route = model.get(ref, locale);
     if (!route) throw new Error(`Link target "${target}" is not published in ${locale}`);
@@ -55,7 +60,7 @@ export interface Link {
 }
 
 export function linkHref(model: Model, locale: string, link: Link) {
-  if (link.href) return fill(link.href);
+  if (link.href) return familyLink(fill(link.href), locale, PREFIXES);
   if (link.to) return resolver(model, locale)(link.to, link.query);
   throw new Error(`Link "${link.label}" has no target`);
 }

@@ -24,7 +24,7 @@ const year = new Date().getUTCFullYear();
           <Wordmark />
         </a>
         <nav class="minimal-lang" aria-label={label}>
-          <ul class="minimal-lang-list" role="list">
+          <ul class="minimal-lang-list" role="list" data-language-links>
             {homes.map((h) => (
               <li>
                 <a class="nav-link" href={href(h.route)} hreflang={h.code} lang={h.code}>
@@ -49,3 +49,9 @@ const year = new Date().getUTCFullYear();
     </footer>
   )
 }
+
+<script>
+  // No language window here; a click on a language link still counts as the visitor's choice.
+  import { startLanguageChoice } from 'bulunabilirlik/language';
+  startLanguageChoice();
+</script>

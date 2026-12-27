@@ -14,10 +14,15 @@ export const PSEUDO_URL = `http://127.0.0.1:${PORT + 1}${BASE_PATH}`;
 // with a stored choice (all rejected) so the banner stays closed; tests/consent.spec.ts starts without it.
 // Version 2 since Google Tag Manager arrived (26 December 2026); version 1 choices are asked again.
 const decided = JSON.stringify({ v: 2, analytics: false, marketing: false, date: new Date().toISOString() });
-export const CONSENT_STATE = {
+// The language window works the same way: 'closed' means the visitor already answered it. Tests that start
+// without a consent choice use LANGUAGE_ANSWERED_STATE; tests/language.spec.ts starts with empty storage.
+const LANGUAGE_ANSWERED = { name: 'site-language', value: 'closed' };
+const stateWith = (localStorage: { name: string; value: string }[]) => ({
   cookies: [],
-  origins: [PORT, PORT + 1].map((p) => ({ origin: `http://127.0.0.1:${p}`, localStorage: [{ name: 'site-consent', value: decided }] })),
-};
+  origins: [PORT, PORT + 1].map((p) => ({ origin: `http://127.0.0.1:${p}`, localStorage })),
+});
+export const CONSENT_STATE = stateWith([{ name: 'site-consent', value: decided }, LANGUAGE_ANSWERED]);
+export const LANGUAGE_ANSWERED_STATE = stateWith([LANGUAGE_ANSWERED]);
 
 // Firefox is not part of the matrix (owner decision); Chromium and WebKit only.
 export default defineConfig({

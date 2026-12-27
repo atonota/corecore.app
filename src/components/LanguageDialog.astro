@@ -1,0 +1,60 @@
+---
+// Language window. The browser script of the bulunabilirlik package guesses a language and, when it has to ask,
+// copies the dialog of that language out of this template; only the visitor's confirmation changes the page.
+// The template keeps the window out of the HTML that crawlers fetch and away from visitors without JavaScript.
+// A crawler that runs scripts may open it; the content, canonical and hreflang stay the same. data-nosnippet sits
+// on a div, because search engines read it on div, span and section only.
+// The consent banner waits until the window is gone (see Consent.astro).
+import { DEFAULT_LOCALE, LOCALES } from '../data/registry.mjs';
+import { t } from '../i18n/index.mjs';
+import { getModel, href, type Route } from '../lib/site';
+import { SITE_BASE } from '../site.config.mjs';
+
+interface Props {
+  locale: string;
+  /** Language versions of the current page; route null when not published. */
+  alternates: { locale: string; route: Route | null }[];
+}
+const { locale, alternates } = Astro.props;
+const model = await getModel();
+// This page in every language, or that language's home page when there is no version.
+const choices = LOCALES.map(({ code }) => ({
+  code,
+  name: t(code, 'language.name'),
+  href: href(alternates.find((a) => a.locale === code)?.route ?? model.get('page:home', code)!),
+}));
+---
+
+<template data-language-choice data-page-locale={locale} data-default-locale={DEFAULT_LOCALE} data-base={SITE_BASE}>
+  {
+    LOCALES.map(({ code, prefix }) => (
+      <dialog class="language-dialog" lang={code} aria-labelledby={`language-title-${prefix}`} aria-describedby={`language-text-${prefix}`}>
+        <div data-nosnippet>
+          <h2 id={`language-title-${prefix}`}>{t(code, 'language.title')}</h2>
+          <p id={`language-text-${prefix}`}>{t(code, 'language.text')}</p>
+          <form method="dialog">
+            <fieldset class="language-choices">
+              <legend class="visually-hidden">{t(code, 'language.title')}</legend>
+              {choices.map((choice) => (
+                <label class="choice">
+                  <input type="radio" name="language" value={choice.code} data-href={choice.href} />
+                  <span lang={choice.code}>{choice.name}</span>
+                </label>
+              ))}
+            </fieldset>
+            <div class="language-actions">
+              <button class="btn btn-primary" type="submit">{t(code, 'language.confirm')}</button>
+              <button class="btn btn-secondary" type="button" data-language-close>{t(code, 'language.close')}</button>
+            </div>
+          </form>
+          <p class="language-note">{t(code, 'language.note')}</p>
+        </div>
+      </dialog>
+    ))
+  }
+</template>
+
+<script>
+  import { startLanguageChoice } from 'bulunabilirlik/language';
+  startLanguageChoice();
+</script>

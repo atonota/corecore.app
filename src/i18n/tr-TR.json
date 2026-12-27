@@ -235,5 +235,11 @@
   "feed.title": "{product} haberleri, rehberleri ve platformu",
   "sheet.open": "Ayrıntılar",
   "sheet.close": "Kapat",
-  "sheet.hint": "Bütün bilgileri görmek için bir satıra dokunun."
+  "sheet.hint": "Bütün bilgileri görmek için bir satıra dokunun.",
+  "language.name": "Türkçe",
+  "language.title": "Dil seçin",
+  "language.text": "Bu siteyi hangi dilde okumak istersiniz?",
+  "language.confirm": "Devam et",
+  "language.close": "Kapat",
+  "language.note": "Dili daha sonra menüden değiştirebilirsiniz."
 }

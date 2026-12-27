@@ -235,5 +235,11 @@
   "feed.title": "{product} news, guides and platform",
   "sheet.open": "Details",
   "sheet.close": "Close",
-  "sheet.hint": "Tap a row to see all its details."
+  "sheet.hint": "Tap a row to see all its details.",
+  "language.name": "English",
+  "language.title": "Choose your language",
+  "language.text": "Which language would you like to read this website in?",
+  "language.confirm": "Continue",
+  "language.close": "Close",
+  "language.note": "You can change the language later in the menu."
 }

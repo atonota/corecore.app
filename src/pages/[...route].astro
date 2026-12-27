@@ -302,7 +302,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
             <p class="sitemap-total">{t(locale, 'sitemap.total', { count: sitemapTotal, groups: siteGroups.length })}</p>
             {otherSitemaps.length > 0 && (
               <nav class="sitemap-langs" aria-label={t(locale, 'sitemap.other_languages')}>
-                <ul role="list">
+                <ul role="list" data-language-links>
                   {otherSitemaps.map((a) => (
                     <li>
                       <a class="chip-link" href={href(a.route!)} hreflang={a.locale} lang={a.locale}>

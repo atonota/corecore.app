@@ -30,6 +30,21 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       transform="rotate(-45 13.5 13.6)"></rect></svg
   ></template
 >
+{/* Notes on the script below, in its order. They stay out of it, because an inline script is sent with every page.
+    - The list breakpoint: narrower than 48rem, or a phone turned sideways (a short screen below 64rem). A
+      turned phone keeps the list, so its flow does not change with the width alone.
+    - A head cell with a link keeps the link; the button sits next to it. Otherwise the whole head cell
+      becomes the button, so the full row is one large target.
+    - The pending closing motion: its animationend listener and its safety timer. Both are removed whenever
+      the dialog closes, however it closes, so a later open never starts in the closing state.
+    - A safety net in case the animation never runs (a hidden tab, for example).
+    - Icons with a hidden text alternative (the comparison table) show their text here.
+    - A cell without a column name (the head cell of a comparison row) is already the sheet title.
+    - An open sheet survives a turn of the phone: the table goes back to its wide form only after the sheet
+      closes, so the reader keeps the sheet and focus returns to the row it came from.
+    - Escape: the same two-way motion as the close button.
+    - A press on the backdrop (outside the sheet's box) closes it.
+    - The list buttons are gone (wide layout again): focus the row's own link or its head cell. */}
 <script is:inline define:vars={{ labels }}>
   (function () {
     var sheet = document.querySelector('[data-sheet]');
@@ -37,8 +52,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
     var title = sheet.querySelector('.sheet-title');
     var body = sheet.querySelector('.sheet-body');
     var icon = document.querySelector('[data-row-icon]');
-    // The list breakpoint: narrower than 48rem, or a phone turned sideways (a short screen below 64rem).
-    // A turned phone keeps the list, so its flow does not change with the width alone.
     var narrow = matchMedia('(max-width: 47.99rem), (max-height: 30rem) and (max-width: 63.99rem)');
     var calm = matchMedia('(prefers-reduced-motion: reduce)');
     var opener = null;
@@ -65,8 +78,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
         button.type = 'button';
         button.className = 'row-open';
         button.setAttribute('aria-haspopup', 'dialog');
-        // A head cell with a link keeps the link; the button sits next to it. Otherwise the whole
-        // head cell becomes the button, so the full row is one large target.
         if (head.querySelector('a, button, input')) {
           button.classList.add('row-open-compact');
           button.textContent = labels.open;
@@ -96,8 +107,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       });
     };
 
-    // The pending closing motion: its animationend listener and its safety timer. Both are removed
-    // whenever the dialog closes, however it closes, so a later open never starts in the closing state.
     var pending = null;
     var settle = function () {
       if (pending) {
@@ -117,7 +126,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       };
       if (calm.matches) return done();
       sheet.setAttribute('data-closing', '');
-      // A safety net in case the animation never runs (a hidden tab, for example).
       pending = { done: done, timer: setTimeout(done, 600) };
       sheet.addEventListener('animationend', done);
     };
@@ -140,11 +148,9 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
           while (label && label.firstChild) b.parentNode.insertBefore(label.firstChild, b);
           b.remove();
         });
-        // Icons with a hidden text alternative (the comparison table) show their text here.
         Array.prototype.forEach.call(copy.querySelectorAll('.visually-hidden'), function (s) { s.classList.remove('visually-hidden'); });
         Array.prototype.forEach.call(copy.querySelectorAll('[id]'), function (s) { s.removeAttribute('id'); });
         while (copy.firstChild) dd.appendChild(copy.firstChild);
-        // A cell without a column name (the head cell of a comparison row) is already the sheet title.
         if (!dt.textContent || !text(dd)) return;
         if (cell.classList.contains('compare-cell')) dd.className = 'sheet-value-icon';
         body.appendChild(dt);
@@ -157,8 +163,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       body.scrollTop = 0;
     };
 
-    // An open sheet survives a turn of the phone: the table goes back to its wide form only after the
-    // sheet closes, so the reader keeps the sheet and focus returns to the row it came from.
     var apply = function () {
       if (sheet.open && !narrow.matches) return;
       wraps.forEach(narrow.matches ? enter : leave);
@@ -169,9 +173,7 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       if (button) open(button);
     });
     sheet.querySelector('.sheet-close').addEventListener('click', close);
-    // Escape: the same two-way motion as the close button.
     sheet.addEventListener('cancel', function (e) { e.preventDefault(); close(); });
-    // A press on the backdrop (outside the sheet's box) closes it.
     sheet.addEventListener('click', function (e) {
       if (e.target !== sheet) return;
       var r = sheet.getBoundingClientRect();
@@ -184,7 +186,6 @@ const labels = { open: t(locale, 'sheet.open'), hint: t(locale, 'sheet.hint') };
       apply();
       if (back && back.isConnected) back.focus();
       else if (back) {
-        // The list buttons are gone (wide layout again): focus the row's own link or its head cell.
         var cell = back.__cell;
         var target = cell && (cell.querySelector('a') || cell);
         if (target) {
