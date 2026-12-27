@@ -513,11 +513,13 @@ test.describe('motion', () => {
       document.addEventListener('transitionrun', (event) => {
         const el = event.target as HTMLDialogElement;
         if (!el.matches?.('dialog.language-dialog')) return;
+        // Read from the styles: on a slow machine the transition itself can be over before this event arrives.
         const s = getComputedStyle(el);
-        for (const a of el.getAnimations()) {
-          const timing = a.effect!.getTiming();
-          (window as any).__runs.push({ open: el.open, property: (a as CSSTransition).transitionProperty, easing: timing.easing, duration: Number(timing.duration), token: s.getPropertyValue('--ease') });
-        }
+        const list = (value: string) => value.split(/,\s*(?![^(]*\))/);
+        const i = list(s.transitionProperty).indexOf(event.propertyName);
+        const at = (values: string[]) => values[i % values.length];
+        const duration = at(list(s.transitionDuration));
+        (window as any).__runs.push({ open: el.open, property: event.propertyName, easing: at(list(s.transitionTimingFunction)), duration: parseFloat(duration) * (duration.endsWith('ms') ? 1 : 1000) });
       });
     });
   const runs = (page: Page): Promise<{ open: boolean; property: string; easing: string; duration: number }[]> => page.evaluate(() => (window as any).__runs);
@@ -533,9 +535,12 @@ test.describe('motion', () => {
     const scrim = await page.evaluate(() => {
       const el = document.querySelector('.scrim')!;
       const shown = getComputedStyle(el).opacity;
-      document.querySelector<HTMLElement>('.language-dialog [data-language-close]')!.click();
+      const win = document.querySelector<HTMLDialogElement>('dialog.language-dialog')!;
+      win.querySelector<HTMLElement>('[data-language-close]')!.click();
       return {
         shown,
+        // Read in the same step as the click: the window leaves the page when its motion ends.
+        window: win.getAnimations().map((a) => ({ open: win.open, property: (a as CSSTransition).transitionProperty, duration: Number(a.effect!.getTiming().duration), easing: a.effect!.getTiming().easing })),
         below: getComputedStyle(el).opacity,
         moves: el.getAnimations().map((a) => [(a as CSSTransition).transitionProperty, Number(a.effect!.getTiming().duration), a.effect!.getTiming().easing]),
       };
@@ -544,7 +549,7 @@ test.describe('motion', () => {
     expect(scrim.below).toBe('1');
     expect(scrim.moves).toContainEqual(['opacity', 240, 'cubic-bezier(0.65, 0, 0.35, 1)']);
     await noWindow(page);
-    const all = await runs(page);
+    const all = [...(await runs(page)).filter((r) => r.open), ...scrim.window];
     for (const isOpen of [true, false]) {
       const part = all.filter((r) => r.open === isOpen);
       expect(part.map((r) => r.property), `open ${isOpen}`).toEqual(expect.arrayContaining(['transform', 'opacity']));
