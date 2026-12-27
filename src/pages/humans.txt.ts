@@ -20,7 +20,7 @@ export const GET: APIRoute = () => {
     '  Components: Astro, sharp',
     '  Fonts: Outfit and JetBrains Mono (SIL Open Font License 1.1), self-hosted',
     '  Software: open source, MIT licence for the site code',
-    '  Privacy: no cookies, no analytics, no third-party requests',
+    '  Privacy: no cookies and no third-party requests before consent; analytics (Google Analytics, Yandex Metrica, Microsoft Clarity) through Google Tag Manager only after consent',
     '',
   ];
   return new Response(lines.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

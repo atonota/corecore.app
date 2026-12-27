@@ -223,7 +223,7 @@ translations:
       - id: website
         layout: prose
         heading: Diese Website
-        intro: Diese Website setzt keine Cookies. Sie verfolgt niemanden und lädt keine Skripte anderer Unternehmen. Die Formulare sind noch nicht angeschlossen und senden nichts. Wo die Website gehostet wird, steht im Datenschutzhinweis.
+        intro: Ohne Ihre Einwilligung setzt diese Website keine Cookies und lädt keine Skripte anderer Unternehmen. Mit Ihrer Einwilligung lädt sie Google Analytics, Yandex Metrica und Microsoft Clarity über den Google Tag Manager. Die Formulare sind noch nicht angeschlossen und senden nichts. Wo die Website gehostet wird, steht im Datenschutzhinweis.
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
@@ -447,7 +447,7 @@ translations:
       - id: website
         layout: prose
         heading: This website
-        intro: This website sets no cookies. It tracks no one and loads no scripts from other companies. The forms are not connected yet and send nothing. The privacy notice says where the website is hosted.
+        intro: Without your consent, this website sets no cookies and loads no scripts from other companies. With your consent, it loads Google Analytics, Yandex Metrica and Microsoft Clarity through Google Tag Manager. The forms are not connected yet and send nothing. The privacy notice says where the website is hosted.
         links:
           - label: Read the privacy notice
             to: page:privacy
@@ -671,7 +671,7 @@ translations:
       - id: website
         layout: prose
         heading: Bu web sitesi
-        intro: Bu site çerez kullanmaz. Site ziyaretçileri izlemez. Site başka şirketlerin betiklerini yüklemez. Formlar henüz bağlı değil ve hiçbir şey göndermez. Sitenin nerede barındırıldığı gizlilik bildiriminde yazılıdır.
+        intro: Rıza vermezseniz bu site çerez kullanmaz. Site başka şirketlerin betiklerini de yüklemez. Rıza verirseniz site Google Tag Manager ile üç analiz aracı yükler. Araçlar Google Analytics, Yandex Metrica ve Microsoft Clarity'dir. Formlar henüz bağlı değil ve hiçbir şey göndermez. Sitenin nerede barındırıldığı gizlilik bildiriminde yazılıdır.
         links:
           - label: Gizlilik bildirimini okuyun
             to: page:privacy
