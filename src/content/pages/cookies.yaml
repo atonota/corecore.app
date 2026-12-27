@@ -54,7 +54,7 @@ translations:
         intro: Das Hinweisfenster zeigt drei Kategorien. Sie entscheiden je Kategorie, nicht pauschal für alles.
         columns: ["Kategorie", "Zweck", "Werkzeuge", "Einwilligung"]
         rows:
-          - ["Unbedingt erforderlich", "Merkt sich Ihre Cookie-Entscheidung und Ihre Design-Auswahl.", "Nur diese Website, kein Dienst Dritter", "Nicht nötig, immer aktiv"]
+          - ["Unbedingt erforderlich", "Merkt sich Ihre Cookie-Entscheidung, Ihre Design-Auswahl und Ihre Sprachwahl.", "Nur diese Website, kein Dienst Dritter", "Nicht nötig, immer aktiv"]
           - ["Analyse", "Zeigt, wie Besucher die Website nutzen.", "Google Analytics, Yandex Metrica und Microsoft Clarity, geladen über den Google Tag Manager", "Nötig, anfangs ausgeschaltet"]
           - ["Marketing", "Für ein Werkzeug, das den Erfolg von Werbung messen würde.", "Heute keines", "Nötig, anfangs ausgeschaltet"]
       - id: necessary
@@ -104,6 +104,7 @@ translations:
         intro: |
           - **Ihre Cookie-Entscheidung:** 365 Tage. Danach fragt die Website erneut.
           - **Ihre Design-Auswahl:** bis Sie zum automatischen Design zurückkehren oder die Website-Daten löschen.
+          - **Ihre Sprachwahl:** bis Sie den Eintrag löschen.
           - **Die Cookies der Analysewerkzeuge:** so lange, wie die Tabelle oben angibt, oder bis Sie Ihre Einwilligung widerrufen.
           - **Bei den Anbietern:** Die Messdaten liegen bei Google, Yandex und Microsoft. Google Analytics speichert Ereignisdaten 14 Monate. Für Yandex Metrica und Microsoft Clarity gelten die Speicherfristen der Anbieter.
       - id: consent
@@ -145,9 +146,9 @@ translations:
         heading: Häufige Fragen
         items:
           - title: Setzt diese Website Cookies?
-            text: Nur mit Ihrer Einwilligung. Erlauben Sie „Analyse“, setzen Google Analytics, Yandex Metrica und Microsoft Clarity die Cookies aus der Tabelle oben. Ohne Einwilligung speichert Ihr Browser nur Ihre Cookie-Entscheidung und Ihre Design-Auswahl im lokalen Speicher.
+            text: Nur mit Ihrer Einwilligung. Erlauben Sie „Analyse“, setzen Google Analytics, Yandex Metrica und Microsoft Clarity die Cookies aus der Tabelle oben. Ohne Einwilligung speichert Ihr Browser nur Ihre Cookie-Entscheidung, Ihre Design-Auswahl und Ihre Sprachwahl im lokalen Speicher.
           - title: Was geschieht, wenn ich alles ablehne?
-            text: Nichts zu Ihrem Nachteil. Sie können jede Seite vollständig nutzen. Die Website lädt dann kein Analysewerkzeug. Ihr Browser speichert lediglich, dass Sie abgelehnt haben, damit Sie nicht bei jedem Aufruf erneut gefragt werden.
+            text: Nichts zu Ihrem Nachteil. Sie können jede Seite vollständig nutzen. Die Website lädt dann kein Analysewerkzeug. Ihr Browser speichert, dass Sie abgelehnt haben, damit Sie nicht bei jedem Aufruf erneut gefragt werden.
           - title: Was geschieht, wenn ich meine Einwilligung später widerrufe?
             text: Die Website teilt den Werkzeugen sofort mit, dass Sie nicht mehr zustimmen. Sie löscht die Analyse-Cookies. Ab dem nächsten Seitenaufruf lädt der Google Tag Manager nicht mehr.
           - title: Gilt diese Richtlinie auch für das Produkt?
@@ -207,7 +208,7 @@ translations:
         intro: The banner shows three categories. You decide category by category, not once for everything.
         columns: ["Category", "Purpose", "Tools", "Consent"]
         rows:
-          - ["Strictly necessary", "Remembers your cookie choice and your theme choice.", "This website only, no third-party service", "Not required, always active"]
+          - ["Strictly necessary", "Remembers your cookie choice, your theme choice and your language choice.", "This website only, no third-party service", "Not required, always active"]
           - ["Analytics", "Shows how visitors use the website.", "Google Analytics, Yandex Metrica and Microsoft Clarity, loaded through Google Tag Manager", "Required, off by default"]
           - ["Marketing", "For a tool that would measure how well advertising works.", "None today", "Required, off by default"]
       - id: necessary
@@ -257,6 +258,7 @@ translations:
         intro: |
           - **Your cookie choice:** 365 days. After that, the website asks again.
           - **Your theme choice:** until you return to the automatic theme or clear the site data.
+          - **Your language choice:** until you delete the entry.
           - **The cookies of the analytics tools:** as long as the table above states, or until you withdraw your consent.
           - **With the providers:** the measurements are held by Google, Yandex and Microsoft. Google Analytics keeps event data for 14 months. For Yandex Metrica and Microsoft Clarity, the providers' own retention periods apply.
       - id: consent
@@ -298,9 +300,9 @@ translations:
         heading: Frequently asked questions
         items:
           - title: Does this website set cookies?
-            text: Only with your consent. If you allow “Analytics”, Google Analytics, Yandex Metrica and Microsoft Clarity set the cookies in the table above. Without consent, your browser stores only your cookie choice and your theme choice in local storage.
+            text: Only with your consent. If you allow “Analytics”, Google Analytics, Yandex Metrica and Microsoft Clarity set the cookies in the table above. Without consent, your browser stores only your cookie choice, your theme choice and your language choice in local storage.
           - title: What happens if I reject everything?
-            text: Nothing bad. You can use every page in full. The website then loads no analytics tool. Your browser simply stores that you declined, so that you are not asked again on every visit.
+            text: Nothing bad. You can use every page in full. The website then loads no analytics tool. Your browser stores that you declined, so that you are not asked again on every visit.
           - title: What happens if I withdraw my consent later?
             text: The website tells the tools at once that you no longer agree. It deletes the analytics cookies. From the next page view on, Google Tag Manager no longer loads.
           - title: Does this policy also cover the product?
@@ -362,7 +364,7 @@ translations:
         intro: Bildirim üç kategori gösterir. Siz her kategori için ayrı karar verirsiniz.
         columns: ["Kategori", "Amaç", "Araçlar", "Rıza"]
         rows:
-          - ["Kesinlikle gerekli", "Çerez tercihinizi ve tema seçiminizi hatırlar.", "Yalnız bu site, başka şirketin hizmeti yok", "Gerekmez, her zaman açık"]
+          - ["Kesinlikle gerekli", "Çerez tercihinizi, tema seçiminizi ve dil seçiminizi hatırlar.", "Yalnız bu site, başka şirketin hizmeti yok", "Gerekmez, her zaman açık"]
           - ["Analiz", "Ziyaretçilerin siteyi nasıl kullandığını gösterir.", "Google Analytics, Yandex Metrica ve Microsoft Clarity. Üç aracı Google Tag Manager yükler.", "Gerekir, başlangıçta kapalı"]
           - ["Pazarlama", "Reklamın başarısını ölçecek bir araç içindir.", "Bugün yok", "Gerekir, başlangıçta kapalı"]
       - id: necessary
@@ -412,6 +414,7 @@ translations:
         intro: |
           - Tarayıcınız çerez tercihinizi 365 gün kullanır. Sonra site size yeniden sorar.
           - Tarayıcınız tema seçiminizi siz otomatik temaya dönene kadar saklar. Site verilerini silerseniz kayıt da silinir.
+          - Tarayıcınız dil seçiminizi siz kaydı silene kadar saklar.
           - Analiz araçlarının çerezleri yukarıdaki tabloda yazan süre kadar kalır. Rızanızı geri alırsanız çerezler daha önce silinir.
           - Ölçülen bilgiler Google, Yandex ve Microsoft şirketlerinde durur. Google Analytics olay verilerini 14 ay saklar. Yandex Metrica ve Microsoft Clarity için şirketlerin kendi saklama süreleri geçerlidir.
       - id: consent
@@ -464,9 +467,9 @@ translations:
         heading: Sık sorulan sorular
         items:
           - title: Bu site çerez kullanıyor mu?
-            text: Site çerezleri yalnız sizin rızanızla kullanır. “Analiz” kategorisine izin verirseniz üç analiz aracı tablodaki çerezleri kullanır. İzin vermezseniz tarayıcınız yalnız çerez tercihinizi ve tema seçiminizi saklar.
+            text: Site çerezleri yalnız sizin rızanızla kullanır. “Analiz” kategorisine izin verirseniz üç analiz aracı tablodaki çerezleri kullanır. İzin vermezseniz tarayıcınız yalnız çerez tercihinizi, tema seçiminizi ve dil seçiminizi saklar.
           - title: Her şeyi reddedersem ne olur?
-            text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Site o zaman hiçbir analiz aracı yüklemez. Tarayıcınız yalnız reddettiğinizi kaydeder. Böylece site size her ziyarette yeniden sormaz.
+            text: Aleyhinize hiçbir şey olmaz. Bütün sayfaları eksiksiz kullanabilirsiniz. Site o zaman hiçbir analiz aracı yüklemez. Tarayıcınız reddettiğinizi kaydeder. Böylece site size her ziyarette yeniden sormaz.
           - title: Rızamı sonra geri alırsam ne olur?
             text: Site, artık izin vermediğinizi araçlara hemen bildirir. Site analiz çerezlerini siler. Bir sonraki sayfada Google Tag Manager artık yüklenmez.
           - title: Bu politika ürünü de kapsıyor mu?
