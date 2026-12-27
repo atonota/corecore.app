@@ -251,7 +251,7 @@ Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı
 
 ## Sosyal medya bağlantıları
 
-Bağlantılar `src/site.config.mjs` dosyasındaki `SOCIAL_LINKS` listesindedir. Liste bugün boştur. Boş liste hata değildir. Bu durumda site bağlantıları göstermez.
+Bağlantılar `src/site.config.mjs` dosyasındaki `SOCIAL_LINKS` listesindedir. Listede bugün şirketin LinkedIn ve YouTube sayfaları vardır. Site bu bağlantıları sayfanın altında gösterir. Liste boş kalırsa site bağlantıları göstermez.
 
 Her bağlantı için platformun adını ve profil adresini yazın. Örneğin `{ platform: 'LinkedIn', url: 'https://…' }` yazın.
 

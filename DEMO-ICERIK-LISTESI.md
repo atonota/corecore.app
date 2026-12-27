@@ -16,8 +16,6 @@ Taslak çevirilerdeki örnek bölümler de listededir.
 - E-posta adresi boş. Site hiçbir sayfada e-posta adresi göstermez. Dosya: `src/site.config.mjs`
 - Telefon numarası boş. Site hiçbir sayfada telefon numarası göstermez. Dosya: `src/site.config.mjs`
 
-Sosyal medya bağlantısı yok. Bu bir hata değildir. Site bağlantıları gizler.
-
 ## Bütünüyle örnek kayıtlar
 
 - **Lieferanten: Verlässlichkeit auf beiden Seiten** kaydının tamamı örnektir. Dosya: `src/content/pages/suppliers.yaml`
