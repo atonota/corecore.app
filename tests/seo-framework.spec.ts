@@ -70,13 +70,13 @@ test('canonical, og:url and the JSON-LD page address are one and the same', () =
   expect(problems).toEqual([]);
 });
 
-test('one organisation entity everywhere, linked to its public profile', () => {
+test('one organisation entity everywhere, linked to its public profiles', () => {
   const ids = new Set<string>();
   for (const p of INDEXABLE) {
     const org = graphOf(html(p.url)).find((n: any) => n['@type'] === 'Organization');
     ids.add(`${org?.['@id']} ${(org?.sameAs ?? []).join(',')}`);
   }
-  expect([...ids]).toEqual([`${absoluteUrl('')}#organization ${GITHUB_ORG_URL}`]);
+  expect([...ids]).toEqual([`${absoluteUrl('')}#organization ${GITHUB_ORG_URL},https://www.linkedin.com/company/atonota/,https://www.youtube.com/@atonota`]);
 });
 
 test('titles and meta descriptions are unique within each language; descriptions are 70 to 160 characters', () => {

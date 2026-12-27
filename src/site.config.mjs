@@ -114,8 +114,11 @@ export const COMPANY = {
   content_responsible: '',
 };
 
-/** Real social profiles, for example { platform: 'LinkedIn', url: 'https://…' }. Empty today. */
-export const SOCIAL_LINKS = [];
+/** Real social profiles of the company, shown in the footer and named as sameAs in the page data. */
+export const SOCIAL_LINKS = [
+  { platform: 'LinkedIn', url: 'https://www.linkedin.com/company/atonota/' },
+  { platform: 'YouTube', url: 'https://www.youtube.com/@atonota' },
+];
 
 /**
  * Contact channels. While `form_endpoint` is empty the forms run in demo mode:
