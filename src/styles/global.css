@@ -2001,6 +2001,11 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   gap: 0 var(--sp-5);
 }
 
+/* The profile links stand apart from the link group above them, also in one column. */
+.footer-social {
+  margin-block-start: var(--sp-5);
+}
+
 .footer-company {
   display: grid;
   gap: var(--sp-1);
