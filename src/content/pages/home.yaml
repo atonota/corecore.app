@@ -167,6 +167,29 @@ translations:
         links:
           - label: Zum Trust Center
             to: page:trust
+      - id: quellcode
+        layout: cards
+        heading: Öffentlicher Quellcode
+        intro: Der Code von {{PRODUCT_NAME}} liegt in drei öffentlichen Repositorys. Ein Repository ist der Ort, an dem der Code einer Software liegt. Sie können jede Zeile lesen.
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: "Der Kern der Plattform: getrennte Firmen, Anmeldung, Rechte, Abonnement und KI mit Freigabe. Der größte Teil des Codes steht unter der MIT-Lizenz. Die Erweiterung für das Hosting-Panel steht unter AGPL-3.0."
+            link:
+              label: Repository {{BACKEND_REPO_NAME}} öffnen
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: Die eigene Oberfläche des Verwaltungspanels von {{PRODUCT_NAME}}. Der Code steht unter der MIT-Lizenz.
+            link:
+              label: Repository {{PANEL_REPO_NAME}} öffnen
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "Das Anmeldeprodukt {{IDENTITY_NAME}}: Anmeldung, Registrierung und Wiederherstellung des Kontos. Der Code steht unter der MIT-Lizenz."
+            link:
+              label: Repository {{IDENTITY_REPO_NAME}} öffnen
+              href: "{{IDENTITY_REPO_URL}}"
       - id: stimmen
         layout: quotes
         heading: Grundsätze, nach denen wir bauen
@@ -455,6 +478,29 @@ translations:
         links:
           - label: Visit the trust centre
             to: page:trust
+      - id: quellcode
+        layout: cards
+        heading: Public source code
+        intro: The code of {{PRODUCT_NAME}} is in three public repositories. A repository is the place that holds the code of a piece of software. You can read every line.
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: "The core of the platform: separate companies, sign-in, permissions, subscriptions and AI with approval. Most of the code is under the MIT licence. The extension for the hosting control panel is under AGPL-3.0."
+            link:
+              label: Open the {{BACKEND_REPO_NAME}} repository
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: The separate interface of the {{PRODUCT_NAME}} admin panel. The code is under the MIT licence.
+            link:
+              label: Open the {{PANEL_REPO_NAME}} repository
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "The sign-in product {{IDENTITY_NAME}}: sign-in, registration and account recovery. The code is under the MIT licence."
+            link:
+              label: Open the {{IDENTITY_REPO_NAME}} repository
+              href: "{{IDENTITY_REPO_URL}}"
       - id: stimmen
         layout: quotes
         heading: Principles we build by
@@ -743,6 +789,29 @@ translations:
         links:
           - label: Güven merkezine git
             to: page:trust
+      - id: quellcode
+        layout: cards
+        heading: Herkese açık kaynak kodu
+        intro: "{{PRODUCT_NAME}} kodu üç açık depoda durur. Depo, bir yazılımın kodunun saklandığı yerdir. Her satırı kendiniz okuyabilirsiniz."
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: Platformun çekirdeği bu depodadır. Şirketlerin ayrılması, giriş, izinler, abonelik ve onaylı yapay zekâ bu koddadır. Kodun çoğu MIT lisanslıdır. Barındırma panelinin eklentisi AGPL-3.0 lisanslıdır.
+            link:
+              label: "{{BACKEND_REPO_NAME}} deposunu açın"
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: "{{PRODUCT_NAME}} yönetim panelinin arayüzü bu depodadır. Kod MIT lisanslıdır."
+            link:
+              label: "{{PANEL_REPO_NAME}} deposunu açın"
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "{{IDENTITY_NAME}} giriş ürünü bu depodadır. Giriş, kayıt ve hesap kurtarma bu koddadır. Kod MIT lisanslıdır."
+            link:
+              label: "{{IDENTITY_REPO_NAME}} deposunu açın"
+              href: "{{IDENTITY_REPO_URL}}"
       - id: stimmen
         layout: quotes
         heading: Ürünü bu ilkelerle kuruyoruz

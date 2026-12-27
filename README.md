@@ -96,6 +96,10 @@ Derleme sitenin köküne şu dosyaları da yazar:
 
 Sayfa tarihleri Git geçmişinden okunur. Bu yüzden iş akışı depoyu bütün geçmişiyle indirir.
 
+Sayfanın değişiklik tarihi, kayıt dosyasının son Git değişikliğidir. Yeni bir kaydı yayından önce commit edin. Yayın akışında Git geçmişi olmayan kayıt derlemeyi durdurur. Kendi bilgisayarınızda derleme yalnız bir uyarı yazar.
+
+Yayın akışı paketin denetiminden sonra sitenin kendi denetimini çalıştırır. Komut şudur: `node scripts/answer-engine-check.mjs dist`. Kurallar `SEO-CERCEVESI.md` dosyasındadır.
+
 ## Örnek içerik listesi
 
 `npm run demo:report` komutu örnek içeriğin listesini `DEMO-ICERIK-LISTESI.md` dosyasına yazar. Liste sahibin düzenleme listesidir. Liste yayını durdurmaz.

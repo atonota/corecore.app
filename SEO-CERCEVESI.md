@@ -51,11 +51,18 @@ Her sayfa şu bilgileri taşır:
 - Paylaşım kartı bilgileri vardır. Kartın adresi asıl adresle aynıdır.
 - Yapısal veri vardır. Yapısal veri kurumu, siteyi, sayfayı ve sayfa yolunu tanımlar.
 - Kurum her sayfada aynı kimlikle geçer. Kurumun kod sayfası da yapısal veride durur.
+- Kurum bilgisi şirketin gerçek adını, yasal adını ve kayıtlı adresini taşır.
 - Ürün sayfası bir yazılım ürününü tanımlar.
 - Platform sayfası teknik bir makaleyi tanımlar.
+- Ana sayfa üç açık kod deposunu lisanslarıyla tanımlar. Aynı depolar ana sayfadaki "Herkese açık kaynak kodu" bölümünde görünür.
+- Fiyat yalnız sayfada görünüyorsa yapısal veriye girer. Bugün üç sayfada fiyat vardır: ana sayfa, ürünler sayfası ve platform ürünü. Teklif bilgisi "stokta var" gibi bir söz taşımaz. Ortamlar henüz kurulmadı.
+- Bilgi bankası rehberindeki numaralı adımlar yapısal veride de durur. Bilgi bankası, destek sayfasının bağlandığı rehberlerdir.
+- Her dilde ürünü anlatan tek bir cümle vardır. Cümle ana sayfada görünür. Aynı cümle yapısal veride de durur. Cümle `src/i18n` dosyalarındaki `entity.description` anahtarındadır.
 - Sık sorulan soru sayfada görünüyorsa yapısal veri soruları da taşır. Görünmeyen soru yapısal veriye girmez.
 - Sayfada tek bir ana başlık vardır. Alt başlıklar sırayı atlamaz.
 - Değişiklik tarihi sayfada görünür. Aynı tarih yapısal veride ve site haritasında da durur.
+- Değişiklik tarihi, kayıt dosyasının son Git değişikliğidir. Derleme günü tarih olarak kullanılmaz. Yayın akışında Git geçmişi olmayan kayıt derlemeyi durdurur.
+- Ana içerikte bir ana başlık ve en az 60 kelime vardır. Bu metin JavaScript olmadan da görünür.
 - Sayfa başında yalnız sayfa başına ait öğeler durur. Başka bir öğe arama motorunun okumasını bozar.
 
 ## Dizine açma kuralı
@@ -169,14 +176,23 @@ Yayın akışı derlemeden sonra paketin denetim aracını çalıştırır. Ara�
 - `llms.txt` dosyası eskidir,
 - çerez bandı ana içerikten önce gelir.
 
+Bundan sonra sitenin kendi denetimi çalışır. Denetim `scripts/answer-engine-check.mjs` dosyasındadır. Denetim şu durumlarda derlemeyi durdurur:
+
+- yapısal veri geçersizdir ya da zorunlu bir bilgi eksiktir,
+- bir teklifin fiyatı sayfada görünmez,
+- sayfa tarihi ile kayıt dosyasının son Git değişikliği farklıdır,
+- ana içerik çok kısadır ya da ana başlık yoktur,
+- örnek içerik dizine açıktır ya da site haritasındadır.
+
 Derleme durursa site yayımlanmaz.
 
 Kuralları elle denetlemek için şu adımları izleyin:
 
 1. Siteyi derleyin: `npm run build`
 2. Paketin denetimini çalıştırın: `npx bulunabilirlik check --dist dist`
-3. Çerçeve testlerini çalıştırın: `npx playwright test tests/seo-framework.spec.ts tests/seo.spec.ts tests/indexing.spec.ts tests/table-sheet.spec.ts --project=chromium`
-4. İçerik denetimini çalıştırın: `node scripts/check-content.mjs`
+3. Sitenin denetimini çalıştırın: `node scripts/answer-engine-check.mjs dist`
+4. Çerçeve testlerini çalıştırın: `npx playwright test tests/seo-framework.spec.ts tests/answer-engine.spec.ts tests/no-js.spec.ts tests/seo.spec.ts tests/indexing.spec.ts tests/table-sheet.spec.ts --project=chromium`
+5. İçerik denetimini çalıştırın: `node scripts/check-content.mjs`
 
 Çerçeve testleri `tests/seo-framework.spec.ts` dosyasındadır. Dosyadaki her test bir kuralı korur.
 
