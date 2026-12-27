@@ -231,7 +231,7 @@ test('the end of the page can be scrolled clear of the open banner; the room goe
       // 0: the footer ends exactly where the banner starts, or at the screen's edge once it is closed.
       await expect.poll(async () => Math.abs(await end()), `${screen.join(' ')} ${state}`).toBeLessThanOrEqual(1);
     }
-    expect(await page.evaluate(() => [document.body.style.paddingBlockEnd, document.documentElement.style.scrollPaddingBlockEnd])).toEqual(['', '']);
+    await expect.poll(() => page.evaluate(() => [document.body.style.paddingBlockEnd, document.documentElement.style.scrollPaddingBlockEnd])).toEqual(['', '']);
     await page.evaluate(() => localStorage.removeItem('site-consent'));
   }
 });
@@ -308,7 +308,7 @@ for (const screen of [[320, 640, 200], [640, 320, 200], [320, 568, 100]]) {
     expect(gap).toBeGreaterThanOrEqual(-1);
     await page.locator('[data-consent-action="reject"]').evaluate((el: HTMLElement) => el.click());
     await expect(page.locator(BANNER)).toBeHidden();
-    expect(await page.evaluate(() => parseFloat(getComputedStyle(document.body).paddingBlockEnd))).toBe(0);
+    await expect.poll(() => page.evaluate(() => parseFloat(getComputedStyle(document.body).paddingBlockEnd))).toBe(0);
   });
 }
 
