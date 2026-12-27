@@ -311,6 +311,9 @@ html[data-kbd] .choice:has(input[type='radio']:focus) {
 
 .skip-link:focus,
 .consent-skip:focus {
+  /* Above the consent banner, which can fill a small screen; fixed, so it shows wherever the page is scrolled. */
+  position: fixed;
+  z-index: var(--z-above-consent);
   transform: translateY(0);
   color: var(--c-bg);
 }
@@ -3399,12 +3402,13 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   position: fixed;
   inset-inline: 0;
   inset-block-end: 0;
-  z-index: 20;
+  z-index: var(--z-consent);
   display: flex;
   flex-direction: column;
-  /* svh is the part of the screen a phone browser always shows; vh and dvh also count the space under its bars. */
-  min-block-size: 30vh;
-  max-block-size: 45vh;
+  min-block-size: var(--consent-min);
+  /* 45 % of the screen, or more where the buttons (--consent-chrome) would leave the text too little room. */
+  --consent-cap: min(var(--consent-screen), max(var(--consent-max), var(--consent-chrome, 0px) + var(--consent-text-min)));
+  max-block-size: var(--consent-cap);
   overflow: hidden;
   background: var(--c-inverse-bg);
   color: var(--c-inverse-ink);
@@ -3417,10 +3421,12 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     visibility var(--dur) var(--ease);
 }
 
+/* svh is the part of the screen a phone browser always shows; vh and dvh also count the space under its bars. */
 @supports (min-block-size: 30svh) {
-  .consent {
-    min-block-size: 30svh;
-    max-block-size: 45svh;
+  :root {
+    --consent-min: 30svh;
+    --consent-max: 45svh;
+    --consent-screen: 100svh;
   }
 }
 
@@ -3433,16 +3439,14 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
     visibility 0s var(--ease);
 }
 
-/* The banner is a column: the text part scrolls inside the banner, the action row stays at its bottom edge.
-   If even the buttons do not fit (very large text), the whole banner content scrolls. */
+/* The banner is a column: the text part scrolls inside the banner, the action row stays at its bottom edge. */
 .consent-inner {
   display: flex;
+  container: consent / inline-size;
   flex-direction: column;
   gap: var(--sp-4);
   flex: 1 1 auto;
   min-block-size: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
   padding-block: var(--sp-4) max(var(--sp-4), env(safe-area-inset-bottom));
 }
 
@@ -3454,6 +3458,28 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   min-block-size: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+}
+
+/* Room for the open banner at the end of the page. consent-fit.js replaces it with the measured height. */
+html:has(.consent:not([hidden])) {
+  scroll-padding-block-end: var(--consent-room);
+}
+
+body:has(.consent:not([hidden])) {
+  padding-block-end: var(--consent-room);
+}
+
+/* The banner scrolls as one piece until consent-fit.js has measured that this screen holds the buttons and
+   enough text at once ([data-pinned]). So every button can be reached without that file too, and with very
+   large text on a small screen. Nothing inside the banner scrolls on its own then. */
+.consent:not([data-pinned]) {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.consent:not([data-pinned]) :is(.consent-inner, .consent-body) {
+  flex: none;
+  overflow: visible;
 }
 
 .consent-actions {
@@ -3479,6 +3505,14 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   gap: var(--sp-3);
   max-inline-size: 44rem;
+}
+
+/* Too narrow for two 8rem columns (very large text): the buttons stack. Each one takes
+   the height of the tallest one, so accept and reject stay alike when only one label wraps. */
+@container consent (max-width: 16.74rem) {
+  .consent-actions {
+    grid-auto-rows: 1fr;
+  }
 }
 
 /* Narrower side padding on phones leaves room for the button label. */
@@ -3554,21 +3588,46 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 
 @media (min-width: 60rem) {
   .consent-inner {
+    padding-block: var(--sp-5) max(var(--sp-5), env(safe-area-inset-bottom));
+  }
+
+  /* Settings closed: text on the left, buttons on the right, one shared grid. */
+  .consent-inner:has(.consent-categories[hidden]) {
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     align-items: center;
     align-content: center;
+    /* "safe" keeps the top reachable when the content is taller than the banner. */
+    align-content: safe center;
     column-gap: var(--sp-7);
-    padding-block: var(--sp-5) max(var(--sp-5), env(safe-area-inset-bottom));
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 
-  /* On wide screens the text, the categories and the buttons share one grid again. */
-  .consent-body {
+  .consent-inner:has(.consent-categories[hidden]) .consent-body {
     display: contents;
   }
 
-  .consent-head {
+  .consent-inner:has(.consent-categories[hidden]) .consent-head {
     grid-row: span 2;
+  }
+
+  /* Settings open: text and choices scroll side by side, every button stays in view below them. */
+  .consent-body {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: start;
+    column-gap: var(--sp-7);
+  }
+
+  /* The text stays while the longer list of choices scrolls. */
+  .consent-head {
+    position: sticky;
+    inset-block-start: 0;
+  }
+
+  .consent-actions {
+    align-self: flex-end;
+    inline-size: 100%;
   }
 }
 /* ---------- Language window (LanguageDialog.astro) ----------
