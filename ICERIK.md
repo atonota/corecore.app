@@ -245,7 +245,7 @@ Bu ayarlardan biri değişirse çerez politikasını da değiştirin. Kapsayıc�
 
 Seçim `window.consent` değerindedir. Seçim değişince `consentchange` olayı gelir. Yükleyici bu olayı dinler.
 
-Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Bu metin bir taslaktır. Yayından önce bir hukukçu metni denetlemelidir. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
+Çerez politikası `src/content/pages/cookies.yaml` dosyasındadır. Sahip, avukatın bu metni onayladığını 27 Aralık 2026 Pazar günü bildirdi. Metnin anlamı değişirse yeniden avukata gösterin. Bir test, kayıtların adını ve süresini koddan okur. Politika koddan farklı olursa test düşer.
 
 Çerez politikası her çerezi adıyla yazar. Politika aracın şirketini, amacını ve saklama süresini de yazar. Gizlilik bildirimi üç aracı, amacı ve hukuki dayanağı yazar. Testler bu metinleri ve yükleyicinin davranışını denetler. Testlerin adresi `tests/measurement.spec.ts` dosyasıdır.
 

@@ -121,11 +121,21 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
   }
 });
 
-test('legal texts carry the draft notice; status badges use the three labels of the locale', async ({ request }) => {
+// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026. The other legal texts are still drafts.
+const REVIEWED = ['privacy', 'cookies'];
+const DRAFT_WORDS = /Entwurf|rechtliche Prüfung|juristische Prüfung|\bdraft\b|legal review|lawyers?\b|taslak|hukukçu|hukuki inceleme/i;
+
+test('legal texts carry the draft notice, reviewed ones only their date; status badges use the three labels of the locale', async ({ request }) => {
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
     const record = model.get(p.key, p.locale).record;
-    if (record.legal) expect(html, p.url).toContain(messages[p.locale]['legal.draft_title']);
+    if (record.legal) {
+      const reviewed = REVIEWED.includes(record.id);
+      expect(record.legal_draft === false, `${p.url} is marked as reviewed`).toBe(reviewed);
+      expect(html, p.url).toContain(messages[p.locale][reviewed ? 'legal.date_title' : 'legal.draft_title']);
+      const main = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<[^>]+>/g, ' ').replace(/&shy;|[\u00ad\u2060\u200b]/g, '');
+      if (reviewed) expect(main, p.url).not.toMatch(DRAFT_WORDS);
+    }
     const allowed = ['ready', 'progress', 'planned'].map((k) => messages[p.locale][`status.${k}`]);
     for (const m of html.matchAll(/<span class="status status--\w+">([^<]+)<\/span>/g)) expect(allowed, p.url).toContain(m[1]);
   }

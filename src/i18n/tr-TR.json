@@ -64,6 +64,8 @@
   "legal.draft_title": "Taslak: hukukçu onayı bekliyor",
   "legal.draft_text": "Bu metin bir taslaktır. Bir hukukçu metni henüz incelemedi. Metin, onaydan sonra değişebilir.",
   "legal.written": "Bu taslak {date} günü yazıldı.",
+  "legal.date_title": "Metnin tarihi",
+  "legal.date_text": "Bu metin {date} günkü durumu anlatır.",
   "detail.back": "Genel bakışa dönün: {page}",
   "detail.related_products": "İlgili ürünler",
   "detail.related_services": "İlgili hizmetler",

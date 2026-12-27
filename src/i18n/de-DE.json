@@ -64,6 +64,8 @@
   "legal.draft_title": "Entwurf: rechtliche Prüfung ausstehend",
   "legal.draft_text": "Dieser Text ist ein Entwurf. Eine juristische Prüfung steht noch aus. Der Text kann sich danach ändern.",
   "legal.written": "Entwurf vom {date}.",
+  "legal.date_title": "Stand dieses Textes",
+  "legal.date_text": "Dieser Text gibt den Stand vom {date} wieder.",
   "detail.back": "Zurück zur Übersicht: {page}",
   "detail.related_products": "Zugehörige Produkte",
   "detail.related_services": "Zugehörige Dienstleistungen",

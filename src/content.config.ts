@@ -111,6 +111,8 @@ const pages = defineCollection({
     type: z.literal('page'),
     /** Legal texts show the draft notice and the date they were written. */
     legal: z.boolean().optional(),
+    /** false: the legal review is done, so the page shows only the date of its text. */
+    legal_draft: z.boolean().optional(),
     written: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
 });
