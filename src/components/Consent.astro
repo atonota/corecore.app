@@ -146,6 +146,7 @@ const categories = [
     };
     const close = () => {
       turn++;
+      cancelHide();
       const inside = banner.contains(document.activeElement);
       if (skip) skip.hidden = true;
       banner.removeAttribute('data-open');
@@ -178,6 +179,14 @@ const categories = [
       close();
     };
 
+    // A closing banner takes no more presses: the first decision stands and the focus stays where it went.
+    for (const type of ['mousedown', 'click']) {
+      banner.addEventListener(type, (event) => {
+        if (banner.hasAttribute('data-open')) return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+      }, true);
+    }
     banner.addEventListener('click', (event) => {
       const action = (event.target as HTMLElement).closest<HTMLElement>('[data-consent-action]')?.dataset.consentAction;
       if (action === 'accept') decide(true, true);
@@ -189,6 +198,10 @@ const categories = [
       link.addEventListener('click', (event) => {
         event.preventDefault();
         open(true, link);
+      });
+      // Enter still held from a decision must not reopen the banner: the focus has just come back here.
+      link.addEventListener('keydown', (event) => {
+        if (event.repeat && event.key === 'Enter') event.preventDefault();
       });
     }
 

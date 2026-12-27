@@ -57,9 +57,10 @@ const reveal = () => {
   scroller.scrollTop = least > 0 ? Math.floor(starts.find((top) => top >= least) ?? starts.at(-1)) : 0;
 };
 
-// The banner's own script has already shown or hidden the settings when this runs.
-banner.addEventListener('click', (e) => {
-  if (!toggle.contains(e.target)) return;
+// The settings button, or the footer link while the banner is open or closing. The banner's own script has
+// already shown or hidden the settings when this runs.
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('[data-consent-action="settings"], [data-consent-open]')) return;
   late = false;
   fit();
   reveal();
