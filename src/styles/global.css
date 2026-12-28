@@ -2716,8 +2716,8 @@ html[data-js] .site-header[data-menu-open] .site-menu {
 .logos {
   display: grid;
   gap: var(--sp-3);
-  /* Two to four columns, one at large text. Twelve names always fill their rows. */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(7.5rem, (100% - 3 * var(--sp-3)) / 4)), 1fr));
+  /* Two columns, one at large text. The lists hold ten or twelve names, so every row is full. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.5rem, (100% - var(--sp-3)) / 2)), 1fr));
 }
 
 .logo-word {
@@ -2737,6 +2737,17 @@ html[data-js] .site-header[data-menu-open] .site-menu {
 
 .section--tint .logo-word {
   background: var(--c-bg);
+}
+
+/* On a phone the longest name needs almost the whole box when a wide fallback font is in use. */
+@media (max-width: 47.99rem) {
+  .logos {
+    gap: var(--sp-2);
+  }
+
+  .logo-word {
+    padding-inline: var(--sp-1);
+  }
 }
 
 @media (min-width: 48rem) {
@@ -4095,11 +4106,46 @@ details:not([open]) > :not(summary) * {
     padding-block: var(--sp-6);
   }
 
+  .hero ~ .section .section-head {
+    margin-block-end: var(--sp-5);
+  }
+
+  .hero ~ .section .section-actions {
+    margin-block-start: var(--sp-5);
+  }
+
+  .hero ~ .section .cards {
+    row-gap: var(--sp-4);
+  }
+
+  .hero ~ .section .bento {
+    row-gap: var(--sp-3);
+  }
+
+  .hero ~ .section .bento-item {
+    row-gap: var(--sp-2);
+  }
+
   .hero ~ .section .card-media {
     display: none;
   }
 
   .hero ~ .section .card--media {
     grid-template: auto / minmax(0, 1fr);
+  }
+}
+
+/* ---------- Footer on phones: less empty space, links keep their full height ---------- */
+@media (max-width: 47.99rem) {
+  .site-footer:not(.site-footer--minimal) {
+    padding-block-start: var(--sp-6);
+  }
+
+  .footer-grid {
+    row-gap: var(--sp-5);
+  }
+
+  .footer-bottom {
+    margin-block-start: var(--sp-5);
   }
 }
