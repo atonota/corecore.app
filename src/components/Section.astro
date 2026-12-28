@@ -35,6 +35,7 @@ interface Props {
   count?: string;
 }
 const { section, locale, route, tint = false, limit, afterHead = false, count } = Astro.props;
+const [beforeDate, afterDate] = t(locale, 'productStatus.checked', { date: '{date}' }).split('{date}');
 const model = await getModel();
 const resolve = resolver(model, locale);
 const rich = (text?: string) => (text ? renderRich(text, resolve, { headingLevel: 3 }) : '');
@@ -106,7 +107,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         {section.layout === 'prose' && <div class="prose" set:html={rich(section.intro)} />}
         {section.id === 'investor' && section.layout === 'prose' && (
           <div class="prose" data-product-status>
-            <p><time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time></p>
+            <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
             <ul>
               <li><strong>{PRODUCT_NAME}</strong> · {status.products.corecore.labels[locale as keyof typeof status.products.corecore.labels]}</li>
               <li><strong>{IDENTITY_NAME}</strong> · {status.products['idp-pass'].labels[locale as keyof typeof status.products.corecore.labels]}</li>
