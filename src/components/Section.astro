@@ -109,8 +109,8 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
           <div class="prose" data-product-status>
             <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
             <ul>
-              <li><strong>{PRODUCT_NAME}</strong> · {status.products.corecore.labels[locale as keyof typeof status.products.corecore.labels]}</li>
-              <li><strong>{IDENTITY_NAME}</strong> · {status.products['idp-pass'].labels[locale as keyof typeof status.products.corecore.labels]}</li>
+              <li><strong>{PRODUCT_NAME}</strong> ({status.products.corecore.labels[locale as keyof typeof status.products.corecore.labels]})</li>
+              <li><strong>{IDENTITY_NAME}</strong> ({status.products['idp-pass'].labels[locale as keyof typeof status.products.corecore.labels]})</li>
             </ul>
           </div>
         )}

@@ -15,7 +15,7 @@ translations:
     status: "published"
     slug: "handel"
     title: "Handel"
-    summary: "Was die Plattform heute für Händler mit Filialen bietet und was geplant ist. CRM und Webshop sind geplant und noch nicht verfügbar."
+    summary: "Was die Plattform heute für Händler mit Filialen bietet und was geplant ist. Wir planen auch ein CRM und einen Webshop, die beide noch nicht verfügbar sind."
     metric:
       value: "14"
       label: "Tage Testphase, danach nur noch Lesen (im Code)"
