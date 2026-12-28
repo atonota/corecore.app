@@ -167,7 +167,14 @@ const categories = [
       };
       showSettings(false);
       // Safari does not focus a clicked button, so a banner opened from the footer link always returns there.
-      if (inside || returnTo) (returnTo ?? document.querySelector<HTMLElement>('main'))?.focus({ preventScroll: true });
+      if (inside || returnTo) {
+        const main = document.querySelector<HTMLElement>('main');
+        // By keyboard at the end of the page the main content and its focus bar (3 px with a line of 3 px) are out of
+        // view: the footer link gets the focus and is brought into view if it has to be.
+        const end = !returnTo && document.documentElement.hasAttribute('data-kbd') && !!main && main.getBoundingClientRect().bottom < 8;
+        const link = end ? document.querySelector<HTMLElement>('footer [data-consent-open]') : null;
+        (returnTo ?? link ?? main)?.focus({ preventScroll: !link });
+      }
       returnTo = null;
     };
     const decide = (analytics: boolean, marketing: boolean) => {
