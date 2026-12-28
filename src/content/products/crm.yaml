@@ -9,9 +9,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Das CRM für Kunden, Kontakte und Verkaufschancen ist geplant. Die Anwendung ist noch nicht verfügbar.
+    summary: Das CRM für Kunden, Kontakte und Verkaufschancen ist geplant. Sie können das CRM noch nicht nutzen.
     body: |
-      CRM steht für Kundenbeziehungsmanagement. Ein CRM hält Kunden, Kontakte und Verkaufschancen an einem Ort fest. Wir haben die Entwicklungsaufgaben für das CRM auf {{PRODUCT_NAME}} geplant. Die Anwendung ist noch nicht verfügbar.
+      CRM steht für Kundenbeziehungsmanagement. Ein CRM hält Kunden, Kontakte und Verkaufschancen an einem Ort fest. Wir haben die Entwicklungsaufgaben für das CRM auf {{PRODUCT_NAME}} geplant. Da das CRM noch nicht verfügbar ist, können Sie dort noch keine Kontakte speichern.
 
       Fertig sind die Bausteine der Plattform, auf denen das CRM aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen und KI mit Freigabe.
     sections:

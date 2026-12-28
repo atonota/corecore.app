@@ -9,9 +9,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Der Webshop mit Katalog, Warenkorb und Bestellungen ist geplant. Die Anwendung ist noch nicht verfügbar.
+    summary: Der Webshop mit Katalog, Warenkorb und Bestellungen ist geplant. Sie können den Webshop noch nicht nutzen.
     body: |
-      Ein Webshop ist eine Anwendung für den Verkauf im Internet. Wir haben die Entwicklungsaufgaben für den Webshop auf {{PRODUCT_NAME}} geplant. Die Anwendung ist noch nicht verfügbar.
+      Ein Webshop ist eine Anwendung für den Verkauf im Internet. Wir haben die Entwicklungsaufgaben für den Webshop auf {{PRODUCT_NAME}} geplant. Da der Webshop noch nicht verfügbar ist, können Sie dort noch keine Bestellungen annehmen.
 
       Fertig sind die Bausteine der Plattform, auf denen der Webshop aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen, eigene Domains und KI mit Freigabe.
     sections:
