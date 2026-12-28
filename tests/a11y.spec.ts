@@ -53,7 +53,7 @@ test('axe with the menu and every sub-list open, explicit dark theme', async ({ 
   // The theme button sits in the menu at narrow widths.
   await page.locator('#menu-button').click();
   await page.locator('#theme-button').click();
-  await page.locator('#theme-button').click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   for (const toggle of await page.locator('#site-menu .sub-toggle').all()) await toggle.click();
   expect(await scan(page, 'menu')).toEqual([]);
 });
