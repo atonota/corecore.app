@@ -3,7 +3,7 @@ type: page
 owner: legal
 legal: true
 legal_draft: false
-written: "2026-12-27"
+written: "2026-12-28"
 translations:
   de-DE:
     status: published
@@ -13,7 +13,7 @@ translations:
       Dieser Hinweis gilt für diese Website. Er nennt außerdem die Unternehmen, die Daten verarbeiten werden, sobald das Produkt {{PRODUCT_NAME}} startet. Für das Produkt erscheint zusätzlich ein eigener Datenschutzhinweis.
 
       ### Verantwortlicher
-      Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Weitere Angaben stehen im [Impressum](page:impressum).
+      Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Sie erreichen uns per E-Mail unter [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}). Weitere Angaben stehen im [Impressum](page:impressum).
 
       ### Welche Daten erhebt diese Website?
       - Ohne Ihre Einwilligung setzt die Website keine Cookies und lädt keine Skripte anderer Unternehmen.
@@ -76,7 +76,7 @@ translations:
       - **Kanada (PIPEDA):** Auskunft, Berichtigung und Beschwerde beim Datenschutzbeauftragten Kanadas (OPC).
       - **Australien (Privacy Act 1988):** Auskunft, Berichtigung und Beschwerde bei der australischen Datenschutzbehörde (OAIC).
 
-      Senden Sie Ihre Anfrage bitte schriftlich per Post an die Anschrift im Abschnitt „Verantwortlicher“. Wir antworten innerhalb der Frist, die Ihr Gesetz vorsieht. Nach dem KVKK sind das 30 Tage.
+      Senden Sie Ihre Anfrage bitte schriftlich per E-Mail oder per Post. Beide Adressen stehen im Abschnitt „Verantwortlicher“. Wir antworten innerhalb der Frist, die Ihr Gesetz vorsieht. Nach dem KVKK sind das 30 Tage.
 
       ### Was wir noch vorbereiten
       - Die Schutzmaßnahmen für Übermittlungen in andere Länder bereiten wir vor. Dazu gehören die Standardvertragsklauseln der EU, der Zusatz für das Vereinigte Königreich und der Standardvertrag nach dem KVKK.
@@ -89,7 +89,7 @@ translations:
       This notice covers this website. It also names the companies that will process data once the {{PRODUCT_NAME}} product starts. The product will also have a privacy notice of its own.
 
       ### Controller
-      The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. More details are in the [legal notice](page:impressum).
+      The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. You can reach us by email at [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}). More details are in the [legal notice](page:impressum).
 
       ### What data does this website collect?
       - Without your consent, the website sets no cookies and loads no scripts from other companies.
@@ -152,7 +152,7 @@ translations:
       - **Canada (PIPEDA):** access, correction and a complaint to the Office of the Privacy Commissioner of Canada (OPC).
       - **Australia (Privacy Act 1988):** access, correction and a complaint to the Office of the Australian Information Commissioner (OAIC).
 
-      Please send your request in writing by post to the address in the “Controller” section. We reply within the time your law sets. Under the KVKK this is 30 days.
+      Please send your request in writing by email or by post. Both addresses are in the “Controller” section. We reply within the time your law sets. Under the KVKK this is 30 days.
 
       ### What we are still preparing
       - We are preparing the safeguards for transfers to other countries. They include the EU standard contractual clauses, the UK addendum and the standard contract under the KVKK.
@@ -171,7 +171,7 @@ translations:
 
       {{COMPANY_ADDRESS}}
 
-      Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
+      Bize [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) adresinden e-posta ile ulaşabilirsiniz. Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
 
       ### Bu site hangi verileri toplar?
       - Rıza vermezseniz site çerez kullanmaz. Site başka şirketlerin betiklerini de yüklemez.
@@ -234,7 +234,7 @@ translations:
       - **Kanada (PIPEDA):** Verinizi öğrenebilir ve düzeltebilirsiniz. Kanada gizlilik kurumuna da şikâyet edebilirsiniz. Kurumun kısa adı OPC'dir.
       - **Avustralya (Privacy Act 1988):** Verinizi öğrenebilir ve düzeltebilirsiniz. Avustralya gizlilik kurumuna da şikâyet edebilirsiniz. Kurumun kısa adı OAIC'dir.
 
-      Başvurunuzu “Veri sorumlusu” bölümündeki adrese posta ile gönderin. Biz yasanızın verdiği süre içinde yanıt veririz. KVKK'ya göre bu süre 30 gündür.
+      Başvurunuzu e-posta ya da mektupla gönderin. İki adresimiz de “Veri sorumlusu” bölümündedir. Biz yasanızın verdiği süre içinde yanıt veririz. KVKK'ya göre bu süre 30 gündür.
 
       ### Hazırladığımız konular
       - Biz yurt dışına aktarım için güvenceleri hazırlıyoruz. AB'nin standart sözleşmesi bu güvencelerden biridir. Birleşik Krallık eki ve KVKK'nın standart sözleşmesi de bu güvencelerdendir.

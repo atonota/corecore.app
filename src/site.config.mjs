@@ -151,6 +151,7 @@ export const NAMES = {
   COMPANY_ADDRESS: COMPANY.registered_address,
   COMPANY_TAX_OFFICE: COMPANY.tax_office,
   COMPANY_TAX_NUMBER: COMPANY.tax_number,
+  CONTACT_EMAIL: CONTACT_CHANNELS.email,
 };
 
 /** Addresses that content records may use as {{PLACEHOLDER}} in links. */

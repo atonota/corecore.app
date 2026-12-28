@@ -123,8 +123,8 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
   }
 });
 
-// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026. The other legal texts are still drafts.
-const REVIEWED = ['privacy', 'cookies'];
+// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026 and of the legal notice on 28 December 2026. The other legal texts are still drafts.
+const REVIEWED = ['privacy', 'cookies', 'impressum'];
 const DRAFT_WORDS = /Entwurf|rechtliche Prüfung|juristische Prüfung|\bdraft\b|legal review|lawyers?\b|taslak|hukukçu|hukuki inceleme/i;
 
 test('legal texts carry the draft notice, reviewed ones only their date; status badges use the three labels of the locale', async ({ request }) => {

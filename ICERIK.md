@@ -146,7 +146,7 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 
 Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır. Künye sayfasında yalnız sağlayıcı ve iletişim bilgisi kalır.
 
-Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfa bugün örnek bilgi taşır ve derlenmez. Sayfayı gerçek bilgilerle doldurun. Sonra `demo: true` satırını silin.
+Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Sayfa gerçek şirket bilgisini ve e-posta adresini gösterir. Avukat metni onayladı.
 
 ## İş ilanları
 

@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { familyLink } from 'bulunabilirlik/language';
 import { LOCALES } from '../data/registry.mjs';
+import { mailHref } from './mail.mjs';
 import { buildModel, hrefOf, absoluteOf } from './model.mjs';
 import { fill } from './text.mjs';
 import { SITE_URL, SITE_BASE, COMPANY } from '../site.config.mjs';
@@ -41,10 +42,11 @@ export const absolute = (route: Route) => absoluteOf(SITE_URL, SITE_BASE, route.
 /** Language prefixes for links to the sister sites: they open in the language of this page. */
 const PREFIXES = Object.fromEntries(LOCALES.map((l) => [l.code, l.prefix]));
 
-/** Resolve a content link target ("page:trust#kvkk", "product:platform", absolute URL) to an href. */
+/** Resolve a content link target ("page:trust#kvkk", "product:platform", absolute URL, the site's own e-mail link) to an href. */
 export function resolver(model: Model, locale: string) {
   return (target: string, query?: Record<string, string>) => {
     if (/^https?:\/\//.test(target)) return familyLink(target, locale, PREFIXES);
+    if (target === mailHref()) return target;
     const [ref, anchor] = target.split('#');
     const route = model.get(ref, locale);
     if (!route) throw new Error(`Link target "${target}" is not published in ${locale}`);

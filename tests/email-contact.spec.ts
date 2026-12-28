@@ -136,7 +136,7 @@ test('the privacy notice describes contact by e-mail (approved wording) and keep
     await expect(page.locator('main').getByRole('heading', { name: notice[locale][0], exact: true })).toHaveCount(1);
     await expect(page.locator('main')).toContainText(notice[locale][1]);
     await expect(page.getByRole('heading', { name: /^(Formulare|Forms|Formlar)$/ })).toHaveCount(0);
-    await expect(page.locator('.legal-notice time')).toHaveAttribute('datetime', '2026-12-27');
+    await expect(page.locator('.legal-notice time')).toHaveAttribute('datetime', '2026-12-28');
   }
 });
 
@@ -176,4 +176,16 @@ test('no page has a form, tells the visitor to use one or links to the thank-you
 test('the text copy of the contact page keeps neighbouring links apart', () => {
   for (const file of ['de/kontakt.md', 'en-gb/contact.md', 'tr/iletisim.md'])
     expect(readFileSync(`dist/${file}`, 'utf8'), file).not.toMatch(/\)\[/);
+});
+
+test('the privacy and legal notice pages show the address as an e-mail link', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  for (const locale of LOCALES) {
+    for (const id of ['privacy', 'impressum']) {
+      await open(page, pagePath(id, locale));
+      const link = page.locator(`main a[href="mailto:${MAIL}"]`).first();
+      await expect(link, `${id} ${locale}`).toHaveText(MAIL);
+      expect(await pageOverflow(page), `${id} ${locale}`).toBeLessThanOrEqual(0);
+    }
+  }
 });
