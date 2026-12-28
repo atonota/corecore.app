@@ -1,6 +1,6 @@
 ---
 import status from '../product-status.json';
-import { PRODUCT_NAME, IDENTITY_NAME } from '../site.config.mjs';
+import { PRODUCT_NAME, IDENTITY_NAME, STATUS_IDS } from '../site.config.mjs';
 // Renders one content section from a record. The layout decides the markup; text comes from the record.
 import Feature from './Feature.astro';
 import StatusLegend from './StatusLegend.astro';
@@ -36,6 +36,7 @@ interface Props {
 }
 const { section, locale, route, tint = false, limit, afterHead = false, count } = Astro.props;
 const [beforeDate, afterDate] = t(locale, 'productStatus.checked', { date: '{date}' }).split('{date}');
+const statusOf = (id: string) => (status.products as Record<string, { labels: Record<string, string> }>)[id].labels[locale];
 const model = await getModel();
 const resolve = resolver(model, locale);
 const rich = (text?: string) => (text ? renderRich(text, resolve, { headingLevel: 3 }) : '');
@@ -109,8 +110,8 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
           <div class="prose" data-product-status>
             <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
             <ul>
-              <li><strong>{PRODUCT_NAME}</strong> · {status.products.corecore.labels[locale as keyof typeof status.products.corecore.labels]}</li>
-              <li><strong>{IDENTITY_NAME}</strong> · {status.products['idp-pass'].labels[locale as keyof typeof status.products.corecore.labels]}</li>
+              <li><strong>{PRODUCT_NAME}:</strong> {statusOf(STATUS_IDS.product)}</li>
+              <li><strong>{IDENTITY_NAME}:</strong> {statusOf(STATUS_IDS.identity)}</li>
             </ul>
           </div>
         )}

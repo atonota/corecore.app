@@ -192,6 +192,8 @@ test('brand values and addresses live only in src/site.config.mjs', () => {
       .replace(/^\s*\/\/.*$/gm, '')
       .replace(/http:\/\/www\.w3\.org\/2000\/svg|http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9/g, '')
       .replace(/corecore-theme/g, '')
+      // The shared status file names its products by id; its texts hold no name.
+      .replace(file.endsWith('product-status.json') ? /"(corecore|idp-pass)": \{/g : /$^/, '')
       .replace(/https?:\/\/[\w.-]*example\.(com|org|net)/g, '');
     for (const pattern of [/https?:\/\//, /corecore/i, /idp pass/i, /HRMS TR/, /atonota/i, /github\.com/i]) {
       if (pattern.test(source)) bad.push(`${file}: ${pattern}`);
