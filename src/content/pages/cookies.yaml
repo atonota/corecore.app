@@ -2,20 +2,19 @@ id: cookies
 type: page
 owner: legal
 legal: true
+legal_draft: false
 written: "2026-12-27"
 translations:
   de-DE:
     status: published
     title: Cookie-Richtlinie
-    summary: "Entwurf: welche Einträge diese Website speichert und welche Cookies drei Analysewerkzeuge erst nach Ihrer Einwilligung setzen."
+    summary: "Welche Einträge diese Website speichert und welche Cookies drei Analysewerkzeuge erst nach Ihrer Einwilligung setzen."
     body: |
       Diese Website misst ihre Nutzung mit drei Analysewerkzeugen: Google Analytics, Yandex Metrica und Microsoft Clarity. Alle drei lädt der Google Tag Manager. Er lädt erst, wenn Sie „Analyse“ oder „Marketing“ erlauben. Vorher setzt die Website keine Cookies und lädt kein Skript eines anderen Unternehmens.
 
       Ohne Einwilligung speichert Ihr Browser für diese Website nur drei Einträge im lokalen Speicher Ihres Geräts. Zwei davon sind Ihre Cookie-Entscheidung und, falls Sie eine getroffen haben, Ihre Design-Auswahl. Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag „site-language“). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen. Keiner der drei Einträge verlässt Ihr Gerät.
 
       Ein Werbewerkzeug setzt die Website heute nicht ein. Die Kategorie „Marketing“ ist trotzdem schon im Hinweisfenster.
-
-      Dieser Text ist ein Entwurf und wartet auf die rechtliche Prüfung.
     sections:
       - id: controller
         layout: prose
@@ -157,19 +156,17 @@ translations:
         layout: prose
         heading: Stand und Änderungen
         intro: |
-          Stand: 27. Dezember 2026. Diese Richtlinie ist ein Entwurf, dessen rechtliche Prüfung noch aussteht. Kommt ein neues Werkzeug hinzu, ergänzen wir diesen Text zuerst. Danach bitten wir Sie erneut um Ihre Einwilligung.
+          Stand: 27. Dezember 2026. Kommt ein neues Werkzeug hinzu, ergänzen wir diesen Text zuerst. Danach bitten wir Sie erneut um Ihre Einwilligung.
   en-GB:
     status: published
     title: Cookie policy
-    summary: "Draft cookie policy: which entries this website stores, and which cookies three analytics tools set only after your consent."
+    summary: "Which entries this website stores, and which cookies three analytics tools set only after your consent."
     body: |
       This website measures how it is used with three analytics tools: Google Analytics, Yandex Metrica and Microsoft Clarity. Google Tag Manager loads all three. It loads only when you allow “Analytics” or “Marketing”. Before that, the website sets no cookies and loads no script from another company.
 
       Without consent, your browser stores only three entries for this website in the local storage of your device. Two of them are your cookie choice and, if you made one, your theme choice. Your browser also stores your language choice, or that you closed the language window (entry “site-language”). This entry stays on your device until you delete it. None of the three entries leaves your device.
 
       The website uses no advertising tool today. The “Marketing” category is already in the banner all the same.
-
-      This text is a draft awaiting legal review.
     sections:
       - id: controller
         layout: prose
@@ -311,11 +308,11 @@ translations:
         layout: prose
         heading: Current version and changes
         intro: |
-          Last updated: 27 December 2026. This policy is a draft awaiting legal review. If we add a new tool, we shall extend this text first. After that, we shall ask for your consent again.
+          Last updated: 27 December 2026. If we add a new tool, we shall extend this text first. After that, we shall ask for your consent again.
   tr-TR:
     status: published
     title: Çerez politikası
-    summary: "Bu bir taslaktır. Site hangi kayıtları saklar? Üç analiz aracı hangi çerezleri kullanır? Araçlar çerezleri yalnız onayınızdan sonra kullanır."
+    summary: "Site hangi kayıtları saklar? Üç analiz aracı hangi çerezleri kullanır? Araçlar çerezleri yalnız onayınızdan sonra kullanır."
     body: |
       Bu site, ziyaretçilerin siteyi nasıl kullandığını üç analiz aracıyla ölçer. Araçların adları Google Analytics, Yandex Metrica ve Microsoft Clarity'dir. Üç aracı da Google Tag Manager yükler. Google Tag Manager, araçları siteye yükleyen bir hizmettir.
 
@@ -324,8 +321,6 @@ translations:
       İzin vermezseniz tarayıcınız bu site için yalnız üç kayıt saklar. Birinci kayıt çerez tercihinizdir. İkinci kayıt tema seçiminizdir. Tema kaydı yalnız siz bir tema seçerseniz oluşur. Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı “site-language” olur. Siz silene kadar bu kayıt cihazınızda kalır. Kayıtlar cihazınızdan çıkmaz.
 
       Site bugün reklam aracı kullanmaz. Bildirimde “Pazarlama” kategorisi yine de vardır.
-
-      Bu metin bir taslaktır. Bir hukukçu metni henüz incelemedi.
     sections:
       - id: controller
         layout: prose
@@ -478,4 +473,4 @@ translations:
         layout: prose
         heading: Güncellik ve değişiklikler
         intro: |
-          Bu politika 27 Aralık 2026 Pazar günü güncellendi. Politika bir taslaktır. Bir hukukçu politikayı henüz incelemedi. Yeni bir araç gelirse biz önce bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.
+          Bu politika 27 Aralık 2026 Pazar günü güncellendi. Yeni bir araç gelirse biz önce bu metni genişletiriz. Sonra sizden yeniden rıza isteriz.

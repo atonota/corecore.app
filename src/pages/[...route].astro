@@ -225,10 +225,10 @@ const nextTint = () => tintIndex++ % 2 === 1;
     record.legal && (
       <div class="wrap legal-notice">
         <div class="notice notice--draft" role="note">
-          <p class="notice-title">{t(locale, 'legal.draft_title')}</p>
-          <p>{t(locale, 'legal.draft_text')}</p>
+          <p class="notice-title">{t(locale, record.legal_draft === false ? 'legal.date_title' : 'legal.draft_title')}</p>
+          {record.legal_draft !== false && <p>{t(locale, 'legal.draft_text')}</p>}
           {record.written && (
-            <p set:html={t(locale, 'legal.written', { date: `<time datetime="${record.written}">${formatDate(locale, record.written)}</time>` })} />
+            <p set:html={t(locale, record.legal_draft === false ? 'legal.date_text' : 'legal.written', { date: `<time datetime="${record.written}">${formatDate(locale, record.written)}</time>` })} />
           )}
         </div>
       </div>

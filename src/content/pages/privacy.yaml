@@ -2,6 +2,7 @@ id: privacy
 type: page
 owner: legal
 legal: true
+legal_draft: false
 written: "2026-12-27"
 translations:
   de-DE:

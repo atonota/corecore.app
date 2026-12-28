@@ -64,6 +64,8 @@
   "legal.draft_title": "Draft, awaiting legal review",
   "legal.draft_text": "This text is a draft. A lawyer has not reviewed it yet. It may change after the review.",
   "legal.written": "Draft dated {date}.",
+  "legal.date_title": "Date of this text",
+  "legal.date_text": "This text describes the position on {date}.",
   "detail.back": "Back to {page}",
   "detail.related_products": "Related products",
   "detail.related_services": "Related services",

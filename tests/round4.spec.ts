@@ -473,7 +473,7 @@ test('real company and tax data on the legal notice; no register or representati
 const MEASUREMENT_WORDS = ['Google Tag Manager', 'Google Analytics', 'Yandex Metrica', 'Microsoft Clarity', '_ga', '_ga_', '_ym_uid', '_ym_d', '_ym_isad', '_ym_visorc', '_clck', '_clsk'];
 const UNUSED_VENDORS = ['Meta Pixel', 'Meta-Pixel', 'Criteo', 'AdRoll', 'Taboola', '_fbp'];
 
-test('cookie policy follows the code: the real storage names and lifetime, the three measurement tools and their cookies, legal bases, settings anchor, draft', async ({ request }) => {
+test('cookie policy follows the code: the real storage names and lifetime, the three measurement tools and their cookies, legal bases, settings anchor, date', async ({ request }) => {
   // The names and the lifetime come from the code that stores them, so the policy cannot drift from it.
   const consent = readFileSync('src/components/Consent.astro', 'utf8');
   const consentKey = consent.match(/const KEY = '([^']+)'/)![1];
@@ -492,7 +492,9 @@ test('cookie policy follows the code: the real storage names and lifetime, the t
     expect(html, locale).not.toMatch(/Nothing loads today|Heute wird nichts geladen|Bugün hiçbir şey yüklenmez/);
     expect(html).toMatch(/DSGVO|GDPR/);
     expect(html).toContain('id="settings"');
-    expect(html).toContain(messages[locale]['legal.draft_title']);
+    // Reviewed text (owner, 27 December 2026): the page shows the date of its text, not the draft notice.
+    expect(html).toContain(messages[locale]['legal.date_title']);
+    expect(html).not.toContain(messages[locale]['legal.draft_title']);
     // The controller is the real company (owner's data, 26 December 2026): no block of the policy is demo-marked.
     expect(html).not.toMatch(/<main[^>]*data-demo|<section[^>]*data-demo/);
     expect(html).toContain(COMPANY.legal_company_name);
