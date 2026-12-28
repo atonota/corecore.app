@@ -178,10 +178,10 @@ test('the text copy of the contact page keeps neighbouring links apart', () => {
     expect(readFileSync(`dist/${file}`, 'utf8'), file).not.toMatch(/\)\[/);
 });
 
-test('the privacy and legal notice pages show the address as an e-mail link', async ({ page }) => {
+test('the privacy, cookie and legal notice pages show the address as an e-mail link', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   for (const locale of LOCALES) {
-    for (const id of ['privacy', 'impressum']) {
+    for (const id of ['privacy', 'cookies', 'impressum']) {
       await open(page, pagePath(id, locale));
       const link = page.locator(`main a[href="mailto:${MAIL}"]`).first();
       await expect(link, `${id} ${locale}`).toHaveText(MAIL);
