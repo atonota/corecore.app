@@ -2,7 +2,7 @@
 // conversation button sits in the menu and in the first section of the home page.
 import { expect, test } from '@playwright/test';
 import { LOCALES, pagePath } from './form-state';
-import { blockMeasurement, open, pageOverflow, setRootFontSize } from './helpers';
+import { blockMeasurement, open, pageOverflow, resizeAndSettle, setRootFontSize } from './helpers';
 import { LANGUAGE_ANSWERED_STATE } from '../playwright.config';
 
 const SIZES = [{ width: 320, height: 640 }, { width: 360, height: 740 }, { width: 390, height: 844 }, { width: 640, height: 320 }, { width: 768, height: 1024 }];
@@ -115,8 +115,7 @@ test('a wider window ends the open phone menu and shows the whole wide header', 
     await page.setViewportSize({ width: 768, height: 1024 });
     await open(page, pagePath('home', locale));
     await page.locator('#menu-button').click();
-    await page.setViewportSize({ width, height });
-    await page.waitForTimeout(100);
+    await resizeAndSettle(page, { width, height });
     if (await page.locator('#menu-button').isVisible()) {
       // Still the compact header (long labels): the menu stays open and inside the screen.
       await expect(page.locator('#site-menu')).toBeVisible();
@@ -140,8 +139,7 @@ test('a resize that keeps the phone header, such as a moving address bar, keeps 
   await page.locator('#theme-button').focus();
   const place = await page.locator('#site-menu').evaluate((el) => (el.scrollTop = 60, el.scrollTop));
   expect(place).toBeGreaterThan(0);
-  await page.setViewportSize({ width: 320, height: 390 });
-  await page.waitForTimeout(100);
+  await resizeAndSettle(page, { width: 320, height: 390 });
   expect(await page.locator('#site-menu').evaluate((el) => el.scrollTop)).toBe(place);
   await expect(page.locator('#theme-button')).toBeFocused();
 });

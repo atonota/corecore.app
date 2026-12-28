@@ -63,6 +63,16 @@ export async function open(page: Page, url: string) {
 
 export const frame = (page: Page) => page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(true)))));
 
+/**
+ * Resizes the window and waits until the header script has answered. The script measures the labels in the
+ * animation frame after the resize event. A fixed wait can end before that frame on a busy machine.
+ */
+export async function resizeAndSettle(page: Page, size: { width: number; height: number }) {
+  await page.setViewportSize(size);
+  await page.waitForFunction(({ width, height }) => innerWidth === width && innerHeight === height, size);
+  await frame(page);
+}
+
 /** Horizontal overflow of the whole page in CSS px (0 when none). */
 export async function pageOverflow(page: Page) {
   return page.evaluate(() => {
