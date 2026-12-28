@@ -141,7 +141,7 @@ translations:
               Ja. Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. Die Personalanwendung für die Türkei steht unter GPL-3.0. Die vollständige Liste steht auf der Seite [Über uns](page:company#lizenzen).
           - title: Welche Anwendungen wird es geben?
             text: |
-              Wir entwickeln zunächst [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen in der Türkei. Wir beginnen mit Urlaubsanträgen und deren Freigabe. CRM und Webshop sind geplant und noch nicht verfügbar.
+              Wir entwickeln zunächst [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen in der Türkei. Wir beginnen mit Urlaubsanträgen und deren Freigabe. Wir planen auch ein CRM und einen Webshop, die beide noch nicht verfügbar sind.
           - title: Wie wird die KI kontrolliert?
             text: |
               Die KI schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei. Der Server baut die Vorschau bei der Freigabe neu auf und lehnt ab, wenn sich etwas geändert hat.
