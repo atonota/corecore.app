@@ -120,6 +120,9 @@
   /* The banner's largest height before it is measured; the page keeps this much room at its end. */
   --consent-room: min(var(--consent-screen), max(var(--consent-max), var(--consent-text-min)));
   /* Layers: a focused skip link shows above the banner. */
+  --z-progress: 15;
+  /* The focus bar of the main content lies above the reading progress line, at the same place. */
+  --z-focus-main: calc(var(--z-progress) + 1);
   --z-consent: 20;
   --z-above-consent: calc(var(--z-consent) + 1);
   /* Bottom sheet for table rows on phones: 80 % of the screen height (owner's rule, 25 December 2026). */

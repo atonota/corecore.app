@@ -210,13 +210,39 @@ html[data-kbd] .choice:has(input[type='radio']:focus) {
   box-shadow: inset 0 calc(var(--focus-bar) * -1) 0 0 var(--c-focus);
 }
 
-/* The skip target is not a control; focus moves on to its first link. */
+/* The main content gets the focus from the skip link and after a cookie decision. It is taller than the screen and
+   often starts with a picture, so its bar is drawn above the content and stays at the top of the visible part. It
+   takes no room; the line in the ground colour keeps it visible on any picture. */
 :is(html[data-kbd], html:not([data-js])) main:focus-visible {
   box-shadow: none;
 }
 
+:is(html[data-kbd], html:not([data-js])) main:focus-visible::before {
+  content: "";
+  display: block;
+  position: sticky;
+  inset-block-start: 0;
+  z-index: var(--z-focus-main);
+  block-size: var(--focus-bar);
+  margin-block-end: calc(var(--focus-bar) * -1);
+  background: var(--c-focus);
+  box-shadow: 0 var(--focus-bar) 0 0 var(--c-bg);
+}
+
 @media (forced-colors: active) {
   :is(html[data-kbd], html:not([data-js])) :focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
+
+@media (forced-colors: active) {
+  /* System colours replace the bar's colour and shadow, and the outline of the whole main content lies off the screen:
+     the bar carries the outline instead. */
+  :is(html[data-kbd], html:not([data-js])) main:focus-visible {
+    outline: none;
+  }
+
+  :is(html[data-kbd], html:not([data-js])) main:focus-visible::before {
     outline: 2px solid CanvasText;
   }
 }
