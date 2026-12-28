@@ -18,7 +18,7 @@ translations:
       - id: matrix
         layout: comparison
         heading: Welches Produkt kann was?
-        intro: Ein Häkchen bedeutet, dass der Code zusammengeführt und getestet ist. „Über die Plattform“ bedeutet, dass die Anwendung den fertigen Baustein der Plattform nutzt. „Geplant“ bedeutet, dass es dafür noch keinen Code gibt.
+        intro: Ein Häkchen bedeutet, dass der Code zusammengeführt und getestet ist. „Über die Plattform“ bedeutet, dass die Anwendung den fertigen Baustein der Plattform nutzt. „Geplant“ bedeutet, dass die Funktion noch nicht verfügbar ist.
         columns:
           - Funktion
           - Plattform
@@ -80,7 +80,7 @@ translations:
         layout: prose
         heading: Was später folgt
         intro: |
-          CRM und Webshop sind geplant. Für beide gibt es noch keinen Code. Der Produktplan enthält noch keine Aufgaben für sie. CRM steht für Kundenbeziehungsmanagement: Kunden, Kontakte und Verkaufschancen an einem Ort. Ein Webshop ist eine Anwendung für den Verkauf im Internet.
+          Wir haben die Entwicklungsaufgaben für CRM und Webshop geplant. Beide Anwendungen sind noch nicht verfügbar. CRM steht für Kundenbeziehungsmanagement und bündelt Kunden, Kontakte und Verkaufschancen. Der Webshop ist für den Onlineverkauf vorgesehen.
 
           Der Produktplan der Plattform hat fünf Ausbaustufen: PoC, MVP, Post-MVP, Scale und Unternehmenseinsatz. Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Einen Termin für CRM und Webshop nennen wir nicht.
         links:
@@ -149,7 +149,7 @@ translations:
           - title: Worin unterscheiden sich Plattform und Anwendung?
             text: Die Plattform kümmert sich um Anmeldung, Rechte, Protokolle, KI-Freigaben, Abo und Datenschutz. Eine Anwendung wie {{FIRST_APP_NAME}} bringt das Fachwissen mit, etwa den Weg eines Urlaubsantrags.
           - title: Wann kommen CRM und Webshop?
-            text: Einen Termin nennen wir nicht. Beide sind geplant, aber es gibt noch keinen Code dafür. Neuigkeiten melden wir auf der Seite [Neuigkeiten](page:news).
+            text: Einen Veröffentlichungstermin gibt es noch nicht. Aktuelles finden Sie unter [Neuigkeiten](page:news).
           - title: Unter welchen Lizenzen stehen die Produkte?
             text: Der Kern von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0, weil die HR-Anwendung, auf der sie aufbaut, diese Lizenz nutzt. Die Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}de/ressourcen/lizenzen).
           - title: Kann ich eigene Anwendungen bauen?
@@ -179,7 +179,7 @@ translations:
       - id: matrix
         layout: comparison
         heading: Which product does what?
-        intro: A tick means the code is merged and tested. “Through the platform” means the application uses the finished platform part. “Planned” means there is no code for it yet.
+        intro: A tick means the code is merged and tested. “Through the platform” means the application uses the finished platform part. “Planned” means the feature is not yet available.
         columns:
           - Capability
           - Platform
@@ -241,7 +241,7 @@ translations:
         layout: prose
         heading: What follows later
         intro: |
-          CRM and webshop are planned. There is no code for either yet. The product plan has no tasks for them yet. CRM stands for customer relationship management: customers, contacts and sales opportunities in one place. A webshop is an application for selling online.
+          We have planned development tasks for CRM and Webshop. Neither application is available yet. CRM stands for customer relationship management. It brings customers, contacts and sales opportunities together. Webshop is for online sales.
 
           The platform's product plan has five delivery stages: PoC, MVP, post-MVP, Scale and Enterprise. The code of all five stages is merged into the main branch and tested. We name no date for CRM and webshop.
         links:
@@ -310,7 +310,7 @@ translations:
           - title: How does the platform differ from an application?
             text: The platform handles sign-in, rights, logs, AI approvals, subscription and data protection. An application such as {{FIRST_APP_NAME}} brings the domain knowledge, for example the path of a leave request.
           - title: When will CRM and webshop arrive?
-            text: We name no date. Both are planned, but there is no code for them yet. We announce news on the [news](page:news) page.
+            text: We have not set a release date. We will post updates on the [news page](page:news).
           - title: Which licences apply?
             text: The core of {{PRODUCT_NAME}} is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0, because the HR application it builds on uses that licence. The details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}en-gb/resources/licences).
           - title: Can I build applications of my own?
@@ -340,7 +340,7 @@ translations:
       - id: matrix
         layout: comparison
         heading: Hangi ürün neyi yapıyor?
-        intro: Onay işareti, kodun birleştirildiğini ve test edildiğini gösterir. “Platform üzerinden” yazısı, uygulamanın platformun hazır parçasını kullandığını gösterir. “Planlandı” yazısı, bu iş için henüz kod olmadığını gösterir.
+        intro: Onay işareti, kodun birleştirildiğini ve test edildiğini gösterir. “Platform üzerinden” yazısı, uygulamanın platformun hazır parçasını kullandığını gösterir. “Planlandı” etiketi özelliğin henüz kullanıma açılmadığını gösterir.
         columns:
           - Özellik
           - Platform
@@ -402,7 +402,7 @@ translations:
         layout: prose
         heading: Sırada neler var?
         intro: |
-          CRM ve Webshop planlandı. İkisi için de henüz kod yok. Ürün planında da onlar için henüz görev yok. CRM, müşteri ilişkileri yönetimi demektir. CRM müşterileri, kişileri ve satış fırsatlarını tek yerde toplar. Webshop internetten satış için bir uygulamadır.
+          CRM ve Webshop için geliştirme görevlerini planladık. İki uygulama da henüz kullanıma açılmadı. CRM, müşteri ilişkileri yönetimi demektir. CRM ile müşterileri, ilgili kişileri ve satış fırsatlarını tek yerde takip edebileceksiniz. Webshop ile internetten satış yapabileceksiniz.
 
           Platformun ürün planında beş aşama vardır. Bu aşamalar PoC, MVP, MVP sonrası, Scale ve Kurumsal kullanımdır. PoC ilk deneme demektir. MVP ilk kullanılabilir sürüm demektir. Scale artan kullanım demektir. Beş aşamanın kodu da ana dala birleştirildi ve test edildi. CRM ve Webshop için bir tarih vermiyoruz.
         links:
@@ -471,7 +471,7 @@ translations:
           - title: Platform ile uygulama arasındaki fark nedir?
             text: Platform girişi ve yetkileri yönetir. Platform kayıtları, yapay zekâ onaylarını, aboneliği ve veri korumayı da yönetir. Uygulama ise iş bilgisini getirir. Örneğin {{FIRST_APP_NAME}} izin talebinin yolunu bilir.
           - title: CRM ve Webshop ne zaman gelecek?
-            text: Bir tarih vermiyoruz. İkisi de planlandı. Ama ikisi için de henüz kod yok. Yenilikleri [haberler](page:news) sayfasında duyururuz.
+            text: Yayın tarihi henüz belli değil. Gelişmeleri [haberler](page:news) sayfasında paylaşacağız.
           - title: Ürünler hangi lisanslarla sunuluyor?
             text: "{{PRODUCT_NAME}} çekirdeği MIT lisansını kullanır. Barındırma yönetim panelinin bir eklentisi AGPL-3.0 lisansını kullanır. {{FIRST_APP_NAME}} GPL-3.0 lisansını kullanır. Bunun nedeni, dayandığı insan kaynakları uygulamasının bu lisansı kullanmasıdır. Ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}tr/kaynaklar/lisanslar) sitesindedir."
           - title: Kendi uygulamalarımı geliştirebilir miyim?

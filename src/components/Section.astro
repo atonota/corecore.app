@@ -1,4 +1,6 @@
 ---
+import status from '../product-status.json';
+import { PRODUCT_NAME, IDENTITY_NAME } from '../site.config.mjs';
 // Renders one content section from a record. The layout decides the markup; text comes from the record.
 import Feature from './Feature.astro';
 import StatusLegend from './StatusLegend.astro';
@@ -102,6 +104,15 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         )}
 
         {section.layout === 'prose' && <div class="prose" set:html={rich(section.intro)} />}
+        {section.id === 'investor' && section.layout === 'prose' && (
+          <div class="prose" data-product-status>
+            <p><time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time></p>
+            <ul>
+              <li><strong>{PRODUCT_NAME}</strong> · {status.products.corecore.labels[locale as keyof typeof status.products.corecore.labels]}</li>
+              <li><strong>{IDENTITY_NAME}</strong> · {status.products['idp-pass'].labels[locale as keyof typeof status.products.corecore.labels]}</li>
+            </ul>
+          </div>
+        )}
 
         {section.layout === 'legend' && <StatusLegend locale={locale} />}
 
