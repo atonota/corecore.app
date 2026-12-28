@@ -1,4 +1,5 @@
 {
+  "productStatus.checked": "Ürün durumlarını {date} günü kontrol ettik.",
   "meta.home_title": "{product}: şirket uygulamalarınız tek panelde",
   "meta.page_title": "{page} | {product}",
   "skip.link": "İçeriğe geç",

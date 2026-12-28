@@ -141,7 +141,7 @@ translations:
               Ja. Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. Die Personalanwendung für die Türkei steht unter GPL-3.0. Die vollständige Liste steht auf der Seite [Über uns](page:company#lizenzen).
           - title: Welche Anwendungen wird es geben?
             text: |
-              Den Anfang macht [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen in der Türkei. Die Anwendung verwaltet Urlaubsanträge mit Freigabe und ist in Arbeit. CRM und Webshop sind geplant und noch nicht im Code.
+              Wir entwickeln zunächst [{{FIRST_APP_NAME}}](product:hrms-tr) für das Personalwesen in der Türkei. Wir beginnen mit Urlaubsanträgen und deren Freigabe. CRM und Webshop sind geplant und noch nicht verfügbar.
           - title: Wie wird die KI kontrolliert?
             text: |
               Die KI schlägt nur vor. Bevor sich ein Datensatz ändert, gibt eine Person die Änderung frei. Der Server baut die Vorschau bei der Freigabe neu auf und lehnt ab, wenn sich etwas geändert hat.
@@ -310,7 +310,7 @@ translations:
               Yes. The core is released under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. The HR application for Türkiye is under GPL-3.0. The full list is on the [about us](page:company#lizenzen) page.
           - title: Which applications will there be?
             text: |
-              [{{FIRST_APP_NAME}}](product:hrms-tr) comes first, for HR in Türkiye. It handles leave requests with approval and is in development. CRM and webshop are planned and not in the code yet.
+              We are developing [{{FIRST_APP_NAME}}](product:hrms-tr) first, for HR teams in Türkiye. We are starting with leave requests and approvals. CRM and Webshop are planned and not yet available.
           - title: How is the AI kept under control?
             text: |
               The AI only makes proposals. Before a record changes, a person approves the change. The server rebuilds the preview at approval and refuses if anything has changed.
@@ -479,7 +479,7 @@ translations:
               Evet. Ürünün çekirdeği MIT lisansıyla yayımlanır. Barındırma panelinin bir eklentisi AGPL-3.0 lisansını taşır. Türkiye için insan kaynakları uygulaması GPL-3.0 lisansını taşır. Listenin tamamı [Hakkımızda sayfasında](page:company#lizenzen) yer alır.
           - title: Hangi uygulamalar olacak?
             text: |
-              İlk uygulama [{{FIRST_APP_NAME}}](product:hrms-tr) olacak. Bu uygulama Türkiye'deki insan kaynakları işleri içindir. Uygulama onaylı izin taleplerini yönetir. Uygulamanın geliştirmesi sürüyor. CRM ve web mağazası planlandı. Bu ikisi henüz kodda yok.
+              Önce Türkiye'deki insan kaynakları ekipleri için [{{FIRST_APP_NAME}}](product:hrms-tr) uygulamasını geliştiriyoruz. İlk adımda izin talepleri ve onayları üzerinde çalışıyoruz. CRM ve Webshop planlandı. İkisi de henüz kullanıma açılmadı.
           - title: Yapay zekâ nasıl denetleniyor?
             text: |
               Yapay zekâ yalnız öneri verir. Bir kayıt değişmeden önce bir kişi değişikliği onaylar. Sunucu önizlemeyi onay anında yeniden kurar. Arada bir şey değiştiyse sunucu onayı reddeder.
