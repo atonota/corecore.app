@@ -139,20 +139,42 @@ for (const font of ['Outfit', 'the fallback font', 'a wide fallback font']) {
   });
 }
 
-test('the ten names on the examples page fill their rows on every phone', async ({ page }) => {
-  for (const width of [320, 390, 414, 540, 767]) {
+test('the ten names on the examples page fill their rows at every width and text size', async ({ page }) => {
+  for (const width of [320, 414, 540, 767, 768, 1024, 1280, 1920]) {
     await page.setViewportSize({ width, height: 800 });
-    await open(page, pagePath('customers', 'tr-TR'));
-    const tops = await page.locator('main .logo-word').evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().top)));
-    expect(tops).toHaveLength(10);
-    const rows = [...new Set(tops)].map((top) => tops.filter((t) => t === top).length);
-    expect(new Set(rows).size, `${width}: rows ${rows}`).toBe(1);
+    for (const size of [100, 200]) {
+      await open(page, pagePath('customers', 'tr-TR'));
+      if (size !== 100) await setRootFontSize(page, size);
+      const tops = await page.locator('main .logo-word').evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().top)));
+      expect(tops).toHaveLength(10);
+      const rows = [...new Set(tops)].map((top) => tops.filter((t) => t === top).length);
+      expect(new Set(rows).size, `${width} ${size}%: rows ${rows}`).toBe(1);
+      const wide = await page.locator('main .logo-word').evaluateAll((els) => els.filter((el) => el.scrollWidth > el.clientWidth).map((el) => el.textContent));
+      expect(wide, `${width} ${size}%`).toEqual([]);
+    }
   }
 });
 
-test('the short footer of the 404 page keeps its own spacing on a phone', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 640 });
-  await page.goto('tr/olmayan-sayfa');
-  const space = await page.locator('.site-footer').evaluate((el) => [getComputedStyle(el).paddingTop, getComputedStyle(el).paddingBottom]);
-  expect(space[0]).toBe(space[1]);
+test('the twelve names on the home page need at most four rows on a large phone', async ({ page }) => {
+  for (const width of [540, 640, 767]) {
+    await page.setViewportSize({ width, height: 320 });
+    await open(page, pagePath('home', 'de-DE'));
+    const tops = await page.locator('main .logo-word').evaluateAll((els) => els.map((el) => Math.round(el.getBoundingClientRect().top)));
+    expect(tops).toHaveLength(12);
+    expect(new Set(tops).size, String(width)).toBeLessThanOrEqual(4);
+  }
+});
+
+test('the short footer of the 404 page has the same spacing on a phone and on a tablet', async ({ page }) => {
+  const space = async (width: number) => {
+    await page.setViewportSize({ width, height: 640 });
+    await page.goto('tr/olmayan-sayfa');
+    return page.locator('.site-footer').evaluate((el) => {
+      const line = el.querySelector('.footer-bottom')!;
+      return [getComputedStyle(el).paddingTop, getComputedStyle(el).paddingBottom, getComputedStyle(line).marginTop];
+    });
+  };
+  const tablet = await space(768);
+  expect(tablet[2]).toBe('32px');
+  expect(await space(320)).toEqual(tablet);
 });

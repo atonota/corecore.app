@@ -2713,10 +2713,15 @@ html[data-js] .site-header[data-menu-open] .site-menu {
 }
 
 /* ---------- Logo wall (text wordmarks) ---------- */
+/* The room is measured in the reader's own text size, so larger text gets fewer columns. */
+.logos-box {
+  container: logos / inline-size;
+}
+
 .logos {
   display: grid;
   gap: var(--sp-3);
-  /* Two columns, one at large text. The lists hold ten or twelve names, so every row is full. */
+  /* Two columns, one at large text. Wider: three or four for twelve names, five for ten. Every row stays full. */
   grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.5rem, (100% - var(--sp-3)) / 2)), 1fr));
 }
 
@@ -2748,6 +2753,12 @@ html[data-js] .site-header[data-menu-open] .site-menu {
   .logo-word {
     padding-inline: var(--sp-1);
   }
+
+  @container logos (min-width: 28rem) {
+    .logos[data-count='12'] {
+      grid-template-columns: repeat(auto-fit, minmax(max(9rem, (100% - 3 * var(--sp-2)) / 4), 1fr));
+    }
+  }
 }
 
 @media (min-width: 48rem) {
@@ -2755,9 +2766,19 @@ html[data-js] .site-header[data-menu-open] .site-menu {
     grid-template-columns: repeat(auto-fit, minmax(max(10rem, (100% - 2 * var(--sp-3)) / 3), 1fr));
   }
 
+  .logos[data-count='10'] {
+    grid-template-columns: repeat(auto-fit, minmax(max(10rem, (100% - var(--sp-3)) / 2), 1fr));
+  }
+
   .logo-word {
     min-block-size: 5rem;
     font-size: var(--fs-lead);
+  }
+
+  @container logos (min-width: 58rem) {
+    .logos[data-count='10'] {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
   }
 }
 
@@ -4145,7 +4166,7 @@ details:not([open]) > :not(summary) * {
     row-gap: var(--sp-5);
   }
 
-  .footer-bottom {
+  .site-footer:not(.site-footer--minimal) .footer-bottom {
     margin-block-start: var(--sp-5);
   }
 }

@@ -360,11 +360,13 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         )}
 
         {section.layout === 'logos' && (
-          <ul class="logos" role="list" data-count={items.length}>
-            {items.map((item) => (
-              <li class="logo-word">{fill(item.title)}</li>
-            ))}
-          </ul>
+          <div class="logos-box">
+            <ul class="logos" role="list" data-count={items.length}>
+              {items.map((item) => (
+                <li class="logo-word">{fill(item.title)}</li>
+              ))}
+            </ul>
+          </div>
         )}
 
         {section.layout === 'quotes' && (
