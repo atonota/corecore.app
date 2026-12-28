@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { PAGES, TEMPLATE_PAGES, VIEWPORTS, open, frame } from './helpers';
+import { FORM_ON, NEEDS_FORM } from './form-state';
 
 // Automated rules only; this is not a full WCAG 2.2 AA conformance claim.
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
@@ -57,15 +58,22 @@ test('axe with the menu and every sub-list open, explicit dark theme', async ({ 
   expect(await scan(page, 'menu')).toEqual([]);
 });
 
-test('axe with a desktop dropdown open and with form errors shown', async ({ page }) => {
+test('axe with a desktop dropdown open', async ({ page }) => {
   for (const scheme of ['light', 'dark'] as const) {
     await page.emulateMedia({ colorScheme: scheme });
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'en-gb/contact');
     await page.locator('.lang-item .sub-toggle').click();
     expect(await scan(page, `${scheme} dropdown`)).toEqual([]);
-    // Round 4: an open dropdown lays a scrim over the page; close it before using the form.
-    await page.keyboard.press('Escape');
+  }
+});
+
+test('axe with form errors shown', { tag: '@form' }, async ({ page }) => {
+  test.skip(!FORM_ON, NEEDS_FORM);
+  for (const scheme of ['light', 'dark'] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.setViewportSize({ width: 1366, height: 900 });
+    await open(page, 'en-gb/contact');
     await page.locator('main form[data-form] button[type="submit"]').click();
     await expect(page.locator('.form-summary')).toBeVisible();
     expect(await scan(page, `${scheme} errors`)).toEqual([]);

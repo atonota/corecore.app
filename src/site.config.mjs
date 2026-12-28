@@ -121,15 +121,15 @@ export const SOCIAL_LINKS = [
 ];
 
 /**
- * Contact channels. While `form_endpoint` is empty the forms run in demo mode:
- * their controls have no names, nothing is sent, and submitting opens the thank-you page.
- * The owner has not given an e-mail address or a telephone number yet (26 December 2026), so both stay empty and no
- * page shows a contact line for them. `npm run demo:report` lists them.
+ * Contact channels. While `form_endpoint` is empty no page shows a form: the e-mail address stands in its place
+ * (owner's decision, 27 December 2026). With an endpoint the real forms come back (src/components/Form.astro).
+ * `npm run test:form` sets FORM_ENDPOINT to test the forms. The owner has not given a telephone number yet, so it
+ * stays empty and no page shows a line for it. `npm run demo:report` lists the empty fields.
  */
 export const CONTACT_CHANNELS = {
   demo: false,
-  form_endpoint: '',
-  email: '',
+  form_endpoint: process.env.FORM_ENDPOINT || '',
+  email: 'support@corecore.app',
   phone: '',
 };
 

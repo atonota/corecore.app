@@ -38,6 +38,13 @@
       animation-timeline: view();
       animation-range: cover 0% cover 100%;
     }
+
+    /* The enlarged part of a screenshot stands still, so its text stays in the frame. */
+    @media (max-width: 59.99rem) {
+      :is(.hero-media, .page-head-media) .photo--detail {
+        animation-name: none;
+      }
+    }
   }
 }
 

@@ -7,6 +7,7 @@ import { tags, textOf, mainOf, section } from './html';
 import { HEADER, FOOTER } from '../src/data/registry.mjs';
 import { SITE_BASE, CONTACT_CHANNELS } from '../src/site.config.mjs';
 import { readContent } from '../scripts/content-data.mjs';
+import { MAIL } from './form-state';
 
 const messages = Object.fromEntries(LOCALE_CODES.map((l) => [l, JSON.parse(readFileSync(`src/i18n/${l}.json`, 'utf8'))]));
 const published = new Set(PAGES.map((p) => `${SITE_BASE}${p.url}`));
@@ -93,12 +94,12 @@ test('detail pages link back to their listing; relations show on both sides', as
   }
 });
 
-test('invented content sits inside demo-marked areas; e-mails only on example domains; prices only in US dollars', async ({ page }) => {
+test('invented content sits inside demo-marked areas; e-mails only on example domains, apart from the contact address; prices only in US dollars', async ({ page }) => {
   // The real plan prices are US dollars (the product stores no other currency). A euro amount is
   // invented and must sit in a demo-marked block. A bare "$" that does not say which dollar never appears.
   for (const p of PAGES) {
     await page.goto(p.url);
-    const report = await page.evaluate(() => {
+    const report = await page.evaluate((mail) => {
       const bad: string[] = [];
       const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       let node: Node | null;
@@ -106,12 +107,13 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
         const text = node.textContent || '';
         if (!/€|@|Muster|\+49/.test(text)) continue;
         const el = node.parentElement!;
+        if (el.closest(`a[href^="mailto:${mail}"]`)) continue;
         if (!el.closest('[data-demo]')) bad.push(text.trim().slice(0, 60));
       }
       return { bad, text: document.body.innerText };
-    });
+    }, MAIL);
     expect(report.bad, p.url).toEqual([]);
-    for (const email of report.text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) || []) expect(email, p.url).toMatch(/@example\.(com|org|net)$/);
+    for (const email of report.text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) || []) if (email !== MAIL) expect(email, p.url).toMatch(/@example\.(com|org|net)$/);
     // Euro amounts appear only in invented, demo-marked blocks (investor figures); every other currency never.
     expect(report.text, p.url).not.toMatch(/\$\s?\d|£|₺|\bTL\b|\bTRY\b/);
     // Only the two published plan prices appear as amounts: 400 and 750 US dollars a month.

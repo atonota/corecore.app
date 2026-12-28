@@ -194,7 +194,8 @@ test.describe('delivery markup in the built site', () => {
       if (record.image) {
         if (priority.length !== 1) bad.push(`${p.url}: ${priority.length} priority photos`);
         else if (imgs[0] !== priority[0]) bad.push(`${p.url}: the priority photo is not the first photo`);
-        else if (priority[0].loading === 'lazy') bad.push(`${p.url}: the priority photo is lazy`);
+        else if (record.image_wide_only && priority[0].loading !== 'lazy') bad.push(`${p.url}: a phone would download the photo that only wide screens show`);
+        else if (!record.image_wide_only && priority[0].loading === 'lazy') bad.push(`${p.url}: the priority photo is lazy`);
       } else if (priority.length) bad.push(`${p.url}: priority photo on a page without a head photo`);
       for (const i of imgs) if (i.fetchpriority !== 'high' && i.loading !== 'lazy') bad.push(`${p.url}: ${i.src} not lazy`);
       // No photo outside main (header and footer stay light).
@@ -228,9 +229,10 @@ test.describe('delivery markup in the built site', () => {
 
 // The headline is part of the first view on every phone shape and on desktops. On portrait phones and desktops the
 // priority photo is in the first view too; on landscape and short phones (height 30rem or less) the headline leads.
+// Below 960 px the headline and the lead come before the photo (owner's approved finding, 27 December 2026).
 const FIRST_VIEWS = [
-  [320, 568, true],
-  [390, 844, true],
+  [320, 568, false],
+  [390, 844, false],
   [568, 320, false],
   [812, 375, false],
   [1366, 900, true],
@@ -242,6 +244,12 @@ for (const p of TEMPLATE_PAGES) {
     for (const [width, height, photoFirst] of FIRST_VIEWS) {
       await page.setViewportSize({ width, height });
       await open(page, p.url);
+      const h1Top = (await page.locator('main h1').boundingBox())!.y;
+      if (record.image_wide_only && width < 960) {
+        // This photo belongs to wide screens (tests/home-length.spec.ts checks that it is not downloaded).
+        expect(h1Top, `headline top at ${width}x${height}`).toBeLessThan(height - 24);
+        continue;
+      }
       const box = await page.locator('main img[fetchpriority="high"]').boundingBox();
       expect(box, `priority photo at ${width}x${height}`).not.toBeNull();
       expect(box!.width, `priority photo width at ${width}x${height}`).toBeGreaterThan(100);

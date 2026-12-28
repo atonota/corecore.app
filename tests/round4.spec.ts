@@ -5,6 +5,7 @@ import { PAGES, model, open, pageOverflow, setRootFontSize, blockMeasurement, ex
 import { LANGUAGE_ANSWERED_STATE } from '../playwright.config';
 import { GTM_ID } from '../src/site.config.mjs';
 import { SITE_BASE, INVESTOR_NAME, INVESTOR_URL, COMPANY } from '../src/site.config.mjs';
+import { FORM_ON, NEEDS_FORM } from './form-state';
 
 // Round 4 (owner's feedback, 1 December 2026): consent banner, combobox, listing grids,
 // sitemap, legal clean-up, investor story and the richer components.
@@ -260,7 +261,8 @@ test.describe('consent banner', () => {
 });
 
 // ---------- Select-only combobox ----------
-test.describe('topic dropdowns', () => {
+test.describe('topic dropdowns', { tag: '@form' }, () => {
+  test.skip(!FORM_ON, NEEDS_FORM);
   test('contact intent: APG select-only combobox replaces the radios, same name and value', async ({ page }) => {
     await open(page, 'de/kontakt');
     const m = messages['de-DE'];
@@ -410,10 +412,16 @@ test('resource type chips work without JavaScript', async ({ browser }) => {
 });
 
 // ---------- Components ----------
-test('home page uses the richer components', async ({ page }) => {
-  await open(page, 'de');
-  for (const sel of ['.logos', '.bento', '.stats', '.compare', '.plans', '.plan--featured', '.faq', '.cta-box', '.steps', '.quotes'])
-    expect(await page.locator(`main ${sel}`).count(), sel).toBeGreaterThan(0);
+test('home, products and platform page use the richer components', async ({ page }) => {
+  // The home page became short on 27 December 2026; the details moved to the products and the platform page.
+  for (const [key, selectors] of [
+    ['page:home', ['.logos', '.bento', '.faq', '.cta-box']],
+    ['page:products', ['.plans', '.plan--featured']],
+    ['page:platform', ['.stats', '.compare', '.steps', '.quotes']],
+  ] as const) {
+    await open(page, url(key, 'de-DE'));
+    for (const sel of selectors) expect(await page.locator(`main ${sel}`).count(), `${key} ${sel}`).toBeGreaterThan(0);
+  }
   // Comparison marks name their value for screen readers.
   const hidden = await page.locator('.compare .mark .visually-hidden').allTextContents();
   expect(hidden.length).toBeGreaterThan(0);

@@ -60,6 +60,8 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
       <span>{t(locale, 'header.menu')}</span>
     </button>
     <div id="site-menu" class="site-menu">
+      {/* Narrow header: the conversation button leads the menu. The wide header shows its own below. */}
+      {ctaHref && <a class="btn btn-primary menu-cta" href={ctaHref}>{t(locale, 'header.primary_action')}</a>}
       <nav class="site-nav" aria-label={t(locale, 'header.nav_label')}>
         <ul class="nav-list" role="list">
           {
@@ -206,7 +208,8 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
       return;
     }
     if (menuButton.getAttribute('aria-expanded') === 'true') {
-      setMenu(false, menu.contains(active) || active === menuButton);
+      // Safari does not focus a button that was clicked, so the page itself may be active.
+      setMenu(false, menu.contains(active) || active === menuButton || active === document.body);
     }
   });
 
@@ -218,16 +221,34 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
   // Focus entering anything outside an open dropdown closes it (Safari does not focus clicked buttons,
   // so this listens for focus arriving elsewhere rather than for focus leaving).
   document.addEventListener('focusin', (event) => {
-    if (!isPanelMode()) return;
+    if (!isPanelMode()) {
+      // The open menu covers the page and the cookie banner, so it closes when the focus goes on to them.
+      if (menuButton.getAttribute('aria-expanded') === 'true' && !header.contains(event.target as Node)) setMenu(false);
+      return;
+    }
     for (const t of toggles) if (!t.parentElement!.contains(event.target as Node)) setSub(t, false);
   });
 
   // Content-driven switch: when the labels do not fit in one row, use the menu disclosure.
   function fit() {
+    const open = header.hasAttribute('data-menu-open');
+    const active = document.activeElement as HTMLElement | null;
+    const scrolled = menu.scrollTop;
+    // Measure the wide row without the styles of the open menu.
+    header.removeAttribute('data-menu-open');
     header.removeAttribute('data-compact');
     if (isPanelMode() && (inner.scrollWidth > inner.clientWidth + 1 || menu.scrollWidth > menu.clientWidth + 1)) {
       header.setAttribute('data-compact', '');
     }
+    if (!open) return;
+    if (!isPanelMode()) {
+      header.setAttribute('data-menu-open', '');
+      menu.scrollTop = scrolled;
+      return;
+    }
+    // The wide row shows everything, so there is no open menu any more. A control that is gone passes the focus on.
+    setMenu(false);
+    if (active && header.contains(active) && !active.getClientRects().length) header.querySelector<HTMLElement>('.header-cta')?.focus();
   }
   // Re-check on viewport changes and when text size changes (the wordmark grows with the root font size).
   let queued = false;

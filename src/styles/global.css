@@ -80,6 +80,11 @@ html.no-hyphenation :is(.footer-link, .map-link, .chip-link, .breadcrumbs a, .fo
   align-items: center;
 }
 
+/* The arrow of a card link stays beside its label. */
+html.no-hyphenation .card .card-body .card-cta.card-cta {
+  grid-template-columns: minmax(0, max-content) auto;
+}
+
 html.no-hyphenation .status {
   display: inline-grid;
   grid-auto-flow: column;
@@ -566,9 +571,13 @@ html[data-js] .sub-toggle {
   justify-self: start;
 }
 
+/* The conversation button: first in the open menu, in the row of the wide header. */
 .header-cta {
-  order: 5;
-  flex: 1 1 100%;
+  display: none;
+}
+
+.menu-cta {
+  justify-self: stretch;
 }
 
 /* Phone and compact layout: the menu is a vertical list under the top row. */
@@ -656,8 +665,53 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   display: none;
 }
 
+/* The open menu stays on the screen, also when the page was scrolled a little; long menus scroll inside. */
+html[data-js] .site-header[data-menu-open] {
+  position: sticky;
+  inset-block-start: 0;
+  /* The visitor opened the menu, so it lies above the cookie banner until it closes. */
+  z-index: var(--z-above-consent);
+}
+
+html[data-js] .site-header[data-menu-open] .header-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
+  max-block-size: calc(100vh - 1px);
+  max-block-size: calc(100dvh - 1px);
+}
+
+html[data-js] .site-header[data-menu-open] .site-menu {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+  align-self: stretch;
+  align-content: start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
 /* Wide header: one row with dropdown panels. */
 @container header (min-width: 64rem) {
+  /* Without JavaScript the menu stands open under the logo; the button keeps its own width there. */
+  .menu-cta {
+    justify-self: start;
+  }
+
+  /* Long labels bring the menu button back here; the conversation button stays in the row beside it. */
+  html[data-js] .site-header .menu-cta {
+    display: none;
+  }
+
+  html[data-js] .site-header .header-cta {
+    display: inline-grid;
+    flex: none;
+    white-space: nowrap;
+  }
+
+  html[data-js] .site-header[data-compact][data-menu-open] .header-inner {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+
   html[data-js] .site-header:not([data-compact]) .menu-button {
     display: none;
   }
@@ -708,7 +762,6 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 
   html[data-js] .site-header:not([data-compact]) .header-cta {
     order: 3;
-    flex: none;
   }
 
   html[data-js] .site-header:not([data-compact]) .nav-list {
@@ -853,9 +906,8 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   background: var(--photo-fill);
 }
 
-/* Phones: the photo leads, the headline follows. Wide screens: text on the start side, photo on the end side. */
+/* The headline comes first on every screen. Wide screens: text on the start side, photo on the end side. */
 .hero-media {
-  order: -1;
   aspect-ratio: var(--ratio-photo);
   border-radius: var(--photo-radius);
 }
@@ -871,32 +923,51 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 }
 
 .page-head-media {
-  order: -1;
   aspect-ratio: var(--ratio-banner);
   border-radius: var(--photo-radius);
 }
 
-/* Short or landscape phones: the photo never takes more than part of the screen height,
-   so the headline stays in the first view. */
+/* Phones and upright tablets: a whole screenshot would be too small to read, so the frame shows one part of it
+   enlarged. The catalogue names the start of that part in pixels of the file (images.yaml, `detail`). */
 @media (max-width: 59.99rem) {
-  .hero-media,
-  .page-head-media {
-    max-block-size: 40vh;
-    max-block-size: 40svh;
+  :is(.hero-media, .page-head-media):has(.photo--detail) {
+    --detail-ratio: 1.35;
+    aspect-ratio: var(--detail-ratio);
+  }
+
+  .page-head-media--wide-only {
+    display: none;
+  }
+
+  .hero-media:has(.photo--detail) {
+    --detail-ratio: 1.06;
+  }
+
+  :is(.hero-media, .page-head-media) .photo--detail {
+    --detail-w: var(--detail-phone);
+    /* The part never reaches over the edge of the file (1600 x 900). */
+    --from-x: min(var(--detail-x), 1600 - var(--detail-w));
+    --from-y: min(var(--detail-y), 900 - var(--detail-w) / var(--detail-ratio));
+    max-inline-size: none;
+    inline-size: calc(1600 / var(--detail-w) * 100%);
+    block-size: auto;
+    aspect-ratio: var(--ratio-banner);
+    translate: calc(var(--from-x) / 1600 * -100%) calc(var(--from-y) / 900 * -100%);
   }
 }
 
-/* Landscape and short phones: the headline comes first, the photo follows it. */
-@media (max-width: 59.99rem) and (max-height: 30rem) {
-  .hero-media,
-  .page-head-media {
-    order: 0;
+@media (min-width: 30rem) and (max-width: 59.99rem) {
+  :is(.hero-media, .page-head-media):has(.photo--detail) {
+    --detail-ratio: 2;
+  }
+
+  :is(.hero-media, .page-head-media) .photo--detail {
+    --detail-w: 740;
   }
 }
 
 @media (min-width: 60rem) {
   .hero-media {
-    order: 0;
     aspect-ratio: var(--ratio-hero);
   }
 
@@ -908,7 +979,6 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   }
 
   .page-head-media {
-    order: 0;
     aspect-ratio: var(--ratio-photo);
   }
 }
@@ -1993,6 +2063,89 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   justify-self: start;
 }
 
+.form-submit[aria-disabled='true'] {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.form-failed {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-3);
+}
+
+.form-failed[hidden],
+.form-summary ul[hidden] {
+  display: none;
+}
+
+/* ---------- E-mail address in place of a form ---------- */
+.mail-panel {
+  display: grid;
+  /* The column may be narrower than the longest word, so large text never widens the page. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-3);
+  justify-items: start;
+  max-width: var(--text-max);
+  color: var(--c-ink-2);
+}
+
+.mail-panel [data-mail-context] {
+  color: var(--c-ink);
+  font-weight: var(--fw-medium);
+}
+
+.mail-link,
+.form-summary .mail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  /* The vw limits keep the longest part of the address on one line at 200 % text. */
+  gap: min(var(--sp-3), 3.75vw);
+  min-height: var(--hit);
+  max-width: 100%;
+  padding-block: var(--sp-2);
+  padding-inline: min(var(--sp-4), 5vw);
+  border-radius: var(--control-radius);
+  background: var(--c-accent-soft);
+  color: var(--c-ink);
+  font-size: var(--fs-lead);
+  font-weight: var(--fw-strong);
+  text-decoration: none;
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.mail-link:hover {
+  background: var(--c-surface-3);
+  color: var(--c-ink);
+}
+
+.mail-link > span {
+  min-width: 0;
+}
+
+.mail-icon {
+  flex: none;
+  width: min(1.5rem, 7.5vw);
+  height: min(1.5rem, 7.5vw);
+  fill: none;
+  stroke: var(--c-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Contact page: the address belongs to the first view, also on a phone held sideways. */
+@media (max-width: 59.99rem) {
+  .page-head--contact {
+    padding-block-start: var(--sp-3);
+  }
+
+  .page-head--contact .page-head-text {
+    gap: var(--sp-3);
+  }
+}
+
 /* ---------- Footer additions ---------- */
 .footer-legal,
 .footer-social {
@@ -2560,22 +2713,27 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 }
 
 /* ---------- Logo wall (text wordmarks) ---------- */
+/* The room is measured in the reader's own text size, so larger text gets fewer columns. */
+.logos-box {
+  container: logos / inline-size;
+}
+
 .logos {
   display: grid;
   gap: var(--sp-3);
-  /* One column on the narrowest phones and at large text, two from about 360 px. */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  /* Two columns, one at large text. Wider: three or four for twelve names, five for ten. Every row stays full. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.5rem, (100% - var(--sp-3)) / 2)), 1fr));
 }
 
 .logo-word {
   display: grid;
   place-items: center;
-  min-block-size: 5rem;
-  padding: var(--sp-4);
+  min-block-size: 3.5rem;
+  padding: min(var(--sp-2), 2.5vw);
   border-radius: var(--r-md);
   background: var(--c-surface);
   color: var(--c-ink-2);
-  font-size: var(--fs-lead);
+  font-size: var(--fs-body);
   font-weight: var(--fw-heavy);
   letter-spacing: -0.01em;
   line-height: var(--lh-head);
@@ -2586,9 +2744,41 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   background: var(--c-bg);
 }
 
+/* On a phone the longest name needs almost the whole box when a wide fallback font is in use. */
+@media (max-width: 47.99rem) {
+  .logos {
+    gap: var(--sp-2);
+  }
+
+  .logo-word {
+    padding-inline: var(--sp-1);
+  }
+
+  @container logos (min-width: 28rem) {
+    .logos[data-count='12'] {
+      grid-template-columns: repeat(auto-fit, minmax(max(9rem, (100% - 3 * var(--sp-2)) / 4), 1fr));
+    }
+  }
+}
+
 @media (min-width: 48rem) {
   .logos {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(max(10rem, (100% - 2 * var(--sp-3)) / 3), 1fr));
+  }
+
+  .logos[data-count='10'] {
+    grid-template-columns: repeat(auto-fit, minmax(max(10rem, (100% - var(--sp-3)) / 2), 1fr));
+  }
+
+  .logo-word {
+    min-block-size: 5rem;
+    font-size: var(--fs-lead);
+  }
+
+  @container logos (min-width: 58rem) {
+    .logos[data-count='10'] {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
   }
 }
 
@@ -2718,10 +2908,11 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
 }
 
+/* The text stands beside the icon while it has room for long words; with large text it moves under the icon. */
 .iconlist-item {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
   gap: var(--sp-4);
 }
 
@@ -2740,6 +2931,8 @@ html[data-js] .site-header:not([data-menu-open]) .site-menu {
 }
 
 .iconlist-text {
+  flex: 1 1 11rem;
+  min-inline-size: 0;
   display: grid;
   gap: var(--sp-2);
 }
@@ -3920,4 +4113,60 @@ details:not([open]) > :not(summary) * {
 .token {
   -webkit-hyphens: manual;
   hyphens: manual;
+}
+
+/* ---------- Home page on phones ---------- */
+/* The cards of the home page stay short: a screenshot at that size cannot be read, and what is not shown is not
+   downloaded (lazy images). The listing pages keep the photos. */
+@media (max-width: 47.99rem) {
+  .hero {
+    padding-block-end: var(--sp-6);
+  }
+
+  .hero ~ .section:not(.section--band) {
+    padding-block: var(--sp-6);
+  }
+
+  .hero ~ .section .section-head {
+    margin-block-end: var(--sp-5);
+  }
+
+  .hero ~ .section .section-actions {
+    margin-block-start: var(--sp-5);
+  }
+
+  .hero ~ .section .cards {
+    row-gap: var(--sp-4);
+  }
+
+  .hero ~ .section .bento {
+    row-gap: var(--sp-3);
+  }
+
+  .hero ~ .section .bento-item {
+    row-gap: var(--sp-2);
+  }
+
+  .hero ~ .section .card-media {
+    display: none;
+  }
+
+  .hero ~ .section .card--media {
+    grid-template: auto / minmax(0, 1fr);
+  }
+}
+
+/* ---------- Footer on phones: less empty space, links keep their full height ---------- */
+@media (max-width: 47.99rem) {
+  .site-footer:not(.site-footer--minimal) {
+    padding-block-start: var(--sp-6);
+  }
+
+  .footer-grid {
+    row-gap: var(--sp-5);
+  }
+
+  .site-footer:not(.site-footer--minimal) .footer-bottom {
+    margin-block-start: var(--sp-5);
+  }
 }

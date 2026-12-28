@@ -1,0 +1,44 @@
+---
+// The e-mail address in the head of the contact page. The page the visitor came from (?intent=…&product_id=…)
+// becomes the subject and is shown below the address. Without JavaScript the address still works, and the topics
+// further down carry their own subjects.
+import MailLink from './MailLink.astro';
+import { contactContext } from '../lib/contact-context';
+import { SUBJECT_START } from '../lib/mail.mjs';
+import { t } from '../i18n/index.mjs';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+const context = JSON.stringify(await contactContext(locale));
+---
+
+<div class="mail-panel" data-mail-head data-context={context} data-start={SUBJECT_START}>
+  <MailLink />
+  <p data-mail-context hidden></p>
+  <p>{t(locale, 'mail.fallback')}</p>
+</div>
+
+<script>
+  const head = document.querySelector<HTMLElement>('[data-mail-head]');
+  if (head) {
+    const context = JSON.parse(head.dataset.context!) as Record<string, any>;
+    const params = new URLSearchParams(location.search);
+    // Only names the page itself knows are used; anything else in the address is ignored.
+    const name = (key: string, names: Record<string, string>) => {
+      const value = params.get(key);
+      return value && Object.hasOwn(names, value) ? names[value] : null;
+    };
+    const intent = name('intent', context.intents);
+    const items = ['product_id', 'service_id', 'solution_id'].map((key) => name(key, context[key])).filter((v): v is string => !!v);
+    const lines = [...(intent ? [context.intent.replace('{intent}', () => intent)] : []), ...items.map((v) => context.item.replace('{title}', () => v))];
+    if (lines.length) {
+      const subject = [intent, ...items].filter(Boolean).join(', ');
+      head.querySelector('a')!.search = `?subject=${encodeURIComponent(head.dataset.start + subject)}`;
+      const box = head.querySelector<HTMLElement>('[data-mail-context]')!;
+      box.textContent = lines.join(' ');
+      box.hidden = false;
+    }
+  }
+</script>

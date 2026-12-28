@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { model, open, pageOverflow } from './helpers';
+import { FORM_ON } from './form-state';
 
 // Batch 3 (HAREKET.md): scroll-driven parallax, reveal, micro-interactions, photo bands, sticky reading layout.
 // The global test setup runs with reduced motion; these tests switch motion on where they need it.
@@ -189,7 +190,7 @@ test('animated logo: plays once within 5 seconds, replays on hover, still with r
   expect(still).toBe(0);
 });
 
-test('scrim: header dropdown, form dropdown and phone menu dim and blur the page; a press on the scrim closes them', async ({ page }) => {
+test('scrim: header dropdown, form dropdown and phone menu dim and blur the page; a press on the scrim closes them', { tag: '@form' }, async ({ page }) => {
   const scrim = page.locator('[data-scrim]');
   const state = () => scrim.evaluate((el) => ({ opacity: getComputedStyle(el).opacity, filter: getComputedStyle(el).backdropFilter || (getComputedStyle(el) as any).webkitBackdropFilter, bg: getComputedStyle(el).backgroundColor }));
   await page.setViewportSize({ width: 1366, height: 900 });
@@ -211,12 +212,14 @@ test('scrim: header dropdown, form dropdown and phone menu dim and blur the page
   await page.mouse.click(683, 700);
   await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   await expect.poll(async () => (await state()).opacity).toBe('0');
-  // Form dropdown.
-  await open(page, 'de/kontakt');
-  await page.getByRole('combobox').first().click();
-  await expect.poll(async () => (await state()).opacity).toBe('1');
-  await page.mouse.click(1300, 880);
-  await expect(page.getByRole('combobox').first()).toHaveAttribute('aria-expanded', 'false');
+  // Form dropdown (only in the build with a form endpoint).
+  if (FORM_ON) {
+    await open(page, 'de/kontakt');
+    await page.getByRole('combobox').first().click();
+    await expect.poll(async () => (await state()).opacity).toBe('1');
+    await page.mouse.click(1300, 880);
+    await expect(page.getByRole('combobox').first()).toHaveAttribute('aria-expanded', 'false');
+  }
   // Phone menu.
   await page.setViewportSize({ width: 390, height: 844 });
   await open(page, 'de');

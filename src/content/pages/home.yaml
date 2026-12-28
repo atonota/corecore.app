@@ -11,7 +11,7 @@ translations:
       - id: kunden
         layout: logos
         heading: Gebaut auf offenen Standards
-        intro: "Anmeldung, Schnittstellen und Datenaustausch folgen offenen Standards. Ihre eigenen Systeme können sich über dieselben Standards anbinden. Die technischen Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}})."
+        intro: "Anmeldung und Datenaustausch folgen offenen Standards. Ihre eigenen Systeme können sich darüber anbinden. Technische Einzelheiten stehen auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}})."
         items:
           - title: OIDC
           - title: OAuth 2.0
@@ -28,245 +28,60 @@ translations:
       - id: nutzen
         layout: bento
         heading: Was {{PRODUCT_NAME}} Ihrer Firma bringt
-        intro: "{{PRODUCT_NAME}} ist eine quelloffene Plattform für Geschäftsanwendungen. Anwendungen wie {{FIRST_APP_NAME}} laufen darauf. Diese fünf Bausteine sind im Code. [Alle Bereiche der Plattform ansehen](page:platform)"
+        intro: "{{PRODUCT_NAME}} ist eine quelloffene Plattform für Geschäftsanwendungen. Diese fünf Bausteine sind im Code. [So arbeitet die Plattform](page:platform)"
         items:
           - title: Jede Firma für sich
             icon: database
             status: ready
-            text: Jede Firma erhält eine eigene Website und eine eigene Datenbank. Eine Domain öffnet nur die Website, die sie registriert hat. Der Server lehnt jede Anfrage ab, die auf eine andere Firma zielt.
+            text: "Jede Firma erhält eine eigene Website und eine eigene Datenbank. Der Server lehnt jede Anfrage ab, die auf eine andere Firma zielt."
             link:
               label: Mehr zur Trennung der Firmen
               to: feature:multi-tenancy
           - title: KI, die zuerst fragt
             icon: assistant
             status: ready
-            text: Der KI-Assistent bereitet Änderungen vor und zeigt eine Vorschau. Geschrieben wird erst, wenn eine Person zustimmt. Bei hohem Risiko muss zusätzlich eine zweite Person zustimmen.
+            text: "Der KI-Assistent bereitet Änderungen vor und zeigt eine Vorschau. Geschrieben wird erst, wenn eine Person zustimmt."
             link:
               label: Mehr zu KI mit Freigabe
               to: feature:ai-approval
           - title: Sichere Anmeldung
             icon: key
             status: ready
-            text: Ihr Team meldet sich mit {{IDENTITY_NAME}} über den offenen Standard OIDC an. Passkeys, Einmalcodes und Anmeldelinks per E-Mail sind eingebaut. Administratoren der Plattform melden sich immer mit Passkey oder Hardwareschlüssel an.
+            text: "Ihr Team meldet sich mit {{IDENTITY_NAME}} an. Passkeys, Einmalcodes und Anmeldelinks per E-Mail sind eingebaut."
             link:
               label: Mehr zu Anmeldung und Rechten
               to: feature:identity-access
           - title: Gemacht für die Türkei
             icon: local
             status: ready
-            text: Türkische Zahlen-, Datums- und Währungsformate sind eingebaut. Die Suche findet Wörter mit İ und ı. Telefonnummern werden im internationalen Format E.164 gespeichert. Die Oberfläche des Produkts spricht Englisch und Türkisch.
+            text: "Türkische Zahlen-, Datums- und Währungsformate sind eingebaut. Die Suche findet Wörter mit İ und ı."
             link:
               label: Mehr zur Lokalisierung
               to: feature:localisation
           - title: Offener Quellcode
             icon: open
-            text: Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Panel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0. Sie können jede Zeile selbst lesen.
+            text: "Der Kern steht unter der MIT-Lizenz. Sie können jede Zeile selbst lesen. [Alle Lizenzen ansehen](page:company#lizenzen)"
             link:
               label: Zum Quellcode
               href: "{{GITHUB_ORG_URL}}"
-      - id: zahlen
-        layout: stats
-        heading: "{{PRODUCT_NAME}} in Zahlen"
-        intro: Gezählt am 25. Dezember 2026 im Hauptzweig des Produkt-Repositorys. Der Code enthält außerdem 27 OpenAPI-Verträge und 19 eingebaute Werkzeuge für KI-Agenten. Die Oberfläche des Produkts spricht 2 Sprachen.
-        items:
-          - value: "241"
-            title: API-Operationen, beschrieben in OpenAPI-Verträgen
-          - value: "9.970"
-            title: automatische Testfälle in Python (ungefähr)
-          - value: "148"
-            title: von 235 geplanten Aufgaben haben einen zusammengeführten Pull Request
-          - value: "400"
-            title: zusammengeführte Pull Requests im Hauptzweig
       - id: stand
         layout: legend
         heading: Wo wir heute stehen
         intro: |
-          {{PRODUCT_NAME}} entsteht in fünf Lieferstufen:
+          Der Code aller fünf Lieferstufen ist zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. [Die fünf Lieferstufen ansehen](page:company#phasen)
 
-          1. PoC
-          2. MVP
-          3. Post-MVP
-          4. Scale
-          5. Unternehmenseinsatz
-
-          Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
-
-          Jede Funktion auf dieser Website trägt ein Etikett. Es zeigt, ob ihr Code zusammengeführt, teilweise gebaut oder erst geplant ist.
+          Auf ihrer eigenen Seite trägt jede Funktion ein Etikett. Es zeigt den Stand ihres Codes.
       - id: produkte
         layout: products
         heading: Produkte
-        intro: Die Plattform ist die Grundlage für jede Anwendung. {{FIRST_APP_NAME}}, die Personalanwendung für die Türkei, beginnt mit Urlaubsanträgen und ihrer Freigabe. Kundenpflege (CRM) und ein Webshop sind auf derselben Grundlage geplant.
-      - id: panel-alltag
-        layout: band
-        align: start
-        image: solutions-hero
-        heading: "Eine Grundlage für jede Anwendung"
-        intro: "Jede Anwendung auf {{PRODUCT_NAME}} nutzt dieselbe Anmeldung, dieselben Rechte und denselben Prüfverlauf. Ihr Team lernt die Regeln nur einmal. Ihre Firma schaltet Anwendungen als Module ein und aus."
-        links:
-          - label: "Plattform entdecken"
-            to: page:platform
-          - label: "Mit unserem Team sprechen"
-            to: page:contact
-            query: { intent: general }
-      - id: ablauf
-        layout: steps
-        heading: So funktioniert es
-        intro: Diese vier Schritte sind im Code gebaut. Sie laufen für Ihre Firma, sobald die Umgebungen installiert sind.
-        items:
-          - title: Ihre Firma erhält eine eigene Website
-            text: Sie beantragen eine Firmen-Website. Die Einrichtung verfolgen Sie in drei sichtbaren Schritten. Zuerst wird der Antrag gespeichert, dann die Website bestellt, dann die Einrichtung abgeschlossen. Ihre Website hat eine eigene Datenbank.
-          - title: Die erste Administratorin lädt das Team ein
-            text: Die erste Administratorin oder der erste Administrator lädt die Kolleginnen und Kollegen ein. Jede Einladung gilt nur einmal und lässt sich zurückziehen. Alle melden sich mit {{IDENTITY_NAME}} an.
-          - title: Sie legen fest, wer was sieht
-            text: Eine Rolle öffnet eine Aktion. Eine Zugriffsregel grenzt die Datensätze ein. Eine Feldberechtigung verbirgt einzelne Felder. Wer Rechte vergibt, kann nur Rechte vergeben, die er selbst hat.
-          - title: Sie arbeiten, die KI bereitet vor
-            text: Der KI-Assistent schlägt Feldwerte, Zusammenfassungen und Übersetzungen vor. Sie prüfen die Vorschau und geben frei oder lehnen ab. Jeder Schritt landet im Protokoll.
-      - id: vergleich
-        layout: comparison
-        heading: "{{PRODUCT_NAME}} oder der übliche Flickenteppich"
-        intro: Viele Betriebe arbeiten mit Tabellen, E-Mail-Ketten und einer großen Geschäftssoftware zugleich. Die Spalte {{PRODUCT_NAME}} zeigt nur, was heute im Code steht. Geplantes ist als geplant markiert.
-        columns:
-          - Funktion
-          - "{{PRODUCT_NAME}}"
-          - Tabellen und E-Mail
-          - Klassische ERP-Suite
-        rows:
-          - [Eigene Datenbank je Firma, "yes", "no", partial]
-          - [Anmeldung mit Passkeys über OIDC, "yes", "no", partial]
-          - [Rechte bis zum einzelnen Feld, "yes", "no", "yes"]
-          - [KI-Änderungen erst nach menschlicher Freigabe, "yes", "no", partial]
-          - ["Prüfverlauf, den niemand ändern kann", "yes", "no", partial]
-          - [Alle Daten in einem Exportpaket, "yes", partial, partial]
-          - [Offener Quellcode, "yes", "no", partial]
-          - [Kundenpflege und Webshop, Geplant, partial, "yes"]
-      - id: sicherheit
-        layout: iconlist
-        heading: Sicherheit und Datenschutz
-        intro: Sicherheit steckt im Fundament, nicht obenauf. Hier sind fünf Grundregeln aus dem Code. Die Einzelheiten stehen auf der Seite [Sicherheit und Datenschutz](feature:security).
-        items:
-          - title: Eigene Datenbank je Firma
-            icon: database
-            status: ready
-            text: Keine Tabelle wird mit einer anderen Firma geteilt. Eine Sitzung öffnet sich nur für Mitglieder Ihrer Firma.
-          - title: Anmeldung mit {{IDENTITY_NAME}}
-            icon: key
-            status: ready
-            text: Passwörter brauchen mindestens 12 Zeichen. Wiederholte Fehlversuche werden gebremst. Bei sensiblen Aktionen fragt das System erneut nach Ihrer Anmeldung.
-          - title: Hosting bei einem Cloud-Anbieter aus Europa
-            icon: server
-            status: planned
-            text: Der Betrieb ist bei einem europäischen Cloud-Anbieter geplant. Die Umgebungen sind noch nicht installiert.
-          - title: Ein Verlauf, den niemand ändern kann
-            icon: log
-            status: ready
-            text: Kein Eintrag lässt sich bearbeiten, umbenennen, stornieren oder löschen. Auch jeder KI-Aufruf, jede Freigabe und jede Ablehnung wird protokolliert.
-          - title: Personenbezogene Daten nach KVKK
-            icon: privacy
-            status: ready
-            text: KVKK ist das türkische Datenschutzgesetz. Jede angemeldete Person kann eine Kopie ihrer personenbezogenen Daten anfordern. Identitätsnummern zeigen in Ansichten nur die letzten Ziffern.
-        links:
-          - label: Zum Trust Center
-            to: page:trust
-      - id: quellcode
-        layout: cards
-        heading: Öffentlicher Quellcode
-        intro: Der Code von {{PRODUCT_NAME}} liegt in drei öffentlichen Repositorys. Ein Repository ist der Ort, an dem der Code einer Software liegt. Sie können jede Zeile lesen.
-        items:
-          - title: "{{BACKEND_REPO_NAME}}"
-            icon: open
-            text: "Der Kern der Plattform: getrennte Firmen, Anmeldung, Rechte, Abonnement und KI mit Freigabe. Der größte Teil des Codes steht unter der MIT-Lizenz. Die Erweiterung für das Hosting-Panel steht unter AGPL-3.0."
-            link:
-              label: Repository {{BACKEND_REPO_NAME}} öffnen
-              href: "{{BACKEND_REPO_URL}}"
-          - title: "{{PANEL_REPO_NAME}}"
-            icon: open
-            text: Die eigene Oberfläche des Verwaltungspanels von {{PRODUCT_NAME}}. Der Code steht unter der MIT-Lizenz.
-            link:
-              label: Repository {{PANEL_REPO_NAME}} öffnen
-              href: "{{PANEL_REPO_URL}}"
-          - title: "{{IDENTITY_REPO_NAME}}"
-            icon: key
-            text: "Das Anmeldeprodukt {{IDENTITY_NAME}}: Anmeldung, Registrierung und Wiederherstellung des Kontos. Der Code steht unter der MIT-Lizenz."
-            link:
-              label: Repository {{IDENTITY_REPO_NAME}} öffnen
-              href: "{{IDENTITY_REPO_URL}}"
-      - id: stimmen
-        layout: quotes
-        heading: Grundsätze, nach denen wir bauen
-        items:
-          - text: Die KI schlägt vor. Ein Mensch entscheidet. Jede Aktion steht im Protokoll.
-            title: Freigabe vor Wirkung
-            role: Grundsatz der KI-Schicht
-          - text: Jede Schnittstelle wird zuerst in einem OpenAPI-Vertrag beschrieben. Eine inkompatible Änderung braucht eine neue Hauptversion.
-            title: Erst der Vertrag
-            role: Grundsatz der Schnittstellen
-          - text: Jede API-Operation hat zwei Pflichttests. Ein anonymer Aufruf wird abgelehnt. Die Daten eines anderen Kontos bleiben unsichtbar.
-            title: Keine Operation ohne Test
-            role: Grundsatz der Sicherheit
-      - id: geschichten
-        layout: stories
-        heading: Beispiele nach Art des Unternehmens
-      - id: plaene
-        layout: pricing
-        heading: Tarife
-        intro: Der Code ist offen. Für den Betrieb von {{PRODUCT_NAME}} als Dienst sind vier Tarife eingerichtet. Die Preise gelten pro Monat und stehen in US-Dollar (USD). Buchen können Sie erst, wenn die Umgebungen installiert sind. Fragen Sie uns schon heute nach einem Tarif.
-        items:
-          - title: Trial
-            value: 14 Tage kostenlos
-            text: Testen Sie {{PRODUCT_NAME}} 14 Tage lang. Danach können Sie Ihre Daten nur noch lesen.
-            features:
-              - 1 GB Dateispeicher
-              - 1 GB Datenbank
-            link:
-              label: Nach diesem Tarif fragen
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Starter
-            price: 400
-            value: pro Monat, in US-Dollar
-            text: Für kleine Teams mit einer ersten Anwendung.
-            features:
-              - 5 GB Dateispeicher
-              - 5 GB Datenbank
-              - 500 E-Mails pro Tag
-            link:
-              label: Nach diesem Tarif fragen
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Growth
-            price: 750
-            value: pro Monat, in US-Dollar
-            featured: true
-            text: Für Teams mit mehr Daten und mehr Nutzung.
-            features:
-              - 10 GB Dateispeicher
-              - 10 GB Datenbank
-              - 2.000 E-Mails pro Tag
-            link:
-              label: Nach diesem Tarif fragen
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Enterprise
-            value: Preis nach Angebot
-            text: Für Organisationen mit eigenen Regeln und eigenen Anwendungen.
-            features:
-              - 20 GB Dateispeicher
-              - 20 GB Datenbank
-              - Eigene Anwendungen nur in diesem Tarif
-              - E-Mail-Menge laut Angebot
-            link:
-              label: Angebot anfragen
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-        links:
-          - label: So funktionieren Abo und Zahlung
-            to: feature:billing
-          - label: Alle Tarife im Detail
-            to: product:platform#preise
+        intro: |
+          Die Plattform ist die Grundlage für jede Anwendung. {{FIRST_APP_NAME}} beginnt mit Urlaubsanträgen und ihrer Freigabe. CRM und Webshop sind geplant.
+
+          Der Tarif Starter kostet 400 US-Dollar pro Monat. Die Testphase dauert 14 Tage und ist kostenlos. Buchen können Sie erst, wenn die Umgebungen installiert sind. [Tarife und Preise ansehen](page:products#preise)
       - id: loesungen
         layout: solutions
         heading: Lösungen
-        intro: Jede Lösung zeigt, welche Aufgabe ein Produkt löst. Die Beispiele reichen vom Urlaubsantrag bis zur KI-Änderung, die auf eine Freigabe wartet.
+        intro: "Jede Lösung zeigt, welche Aufgabe ein Produkt löst. Sehen Sie [alle Lösungen](page:solutions) oder [Beispiele nach Unternehmen](page:customers)."
       - id: eigene-daten
         layout: band
         align: split
@@ -282,6 +97,29 @@ translations:
           - label: "Mit unserem Team sprechen"
             to: page:contact
             query: { intent: general }
+      - id: quellcode
+        layout: cards
+        heading: Öffentlicher Quellcode
+        intro: Der Code von {{PRODUCT_NAME}} liegt in drei öffentlichen Repositorys. Ein Repository ist der Ort, an dem der Code einer Software liegt.
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: Der Kern der Plattform. Der größte Teil des Codes steht unter der MIT-Lizenz. Die Erweiterung für das Hosting-Panel steht unter AGPL-3.0.
+            link:
+              label: Repository {{BACKEND_REPO_NAME}} öffnen
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: Die eigene Oberfläche des Verwaltungspanels von {{PRODUCT_NAME}}. Der Code steht unter der MIT-Lizenz.
+            link:
+              label: Repository {{PANEL_REPO_NAME}} öffnen
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "Das Anmeldeprodukt {{IDENTITY_NAME}}: Anmeldung, Registrierung und Wiederherstellung des Kontos. Der Code steht unter der MIT-Lizenz."
+            link:
+              label: Repository {{IDENTITY_REPO_NAME}} öffnen
+              href: "{{IDENTITY_REPO_URL}}"
       - id: fragen
         layout: faq
         heading: Häufige Fragen
@@ -303,7 +141,7 @@ translations:
       - id: ressourcen
         layout: resources
         heading: Leitfäden
-        intro: Kurze Leitfäden erklären die wichtigsten Ideen in klarer Sprache. Die technische Tiefe finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+        intro: Kurze Leitfäden erklären die wichtigsten Ideen. [Alle Leitfäden ansehen](page:resources). Die technische Tiefe finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
       - id: start
         layout: cta
         heading: Sprechen Sie mit uns über Ihre Pläne
@@ -322,7 +160,7 @@ translations:
       - id: kunden
         layout: logos
         heading: Built on open standards
-        intro: "Sign-in, interfaces and data exchange follow open standards. Your own systems can connect through the same standards. The technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}})."
+        intro: "Sign-in and data exchange follow open standards. Your own systems can connect through them. The technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}})."
         items:
           - title: OIDC
           - title: OAuth 2.0
@@ -339,245 +177,60 @@ translations:
       - id: nutzen
         layout: bento
         heading: What {{PRODUCT_NAME}} gives your company
-        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. Applications such as {{FIRST_APP_NAME}} run on it. These five building blocks are in the code. [See every area of the platform](page:platform)"
+        intro: "{{PRODUCT_NAME}} is an open-source platform for business applications. These five building blocks are in the code. [See how the platform works](page:platform)"
         items:
           - title: Every company on its own
             icon: database
             status: ready
-            text: Each company gets its own site and its own database. A domain opens only the site that registered it. The server refuses every request aimed at another company.
+            text: "Each company gets its own site and its own database. The server refuses every request aimed at another company."
             link:
               label: More on separate companies
               to: feature:multi-tenancy
           - title: AI that asks first
             icon: assistant
             status: ready
-            text: The AI assistant prepares changes and shows a preview. Nothing is written until a person approves. For high-risk changes, a second person must agree as well.
+            text: "The AI assistant prepares changes and shows a preview. Nothing is written until a person approves."
             link:
               label: More on AI with approval
               to: feature:ai-approval
           - title: Secure sign-in
             icon: key
             status: ready
-            text: Your team signs in with {{IDENTITY_NAME}} over the open standard OIDC. Passkeys, one-time codes and sign-in links by email are built in. Platform administrators always sign in with a passkey or a hardware key.
+            text: "Your team signs in with {{IDENTITY_NAME}}. Passkeys, one-time codes and sign-in links by email are built in."
             link:
               label: More on sign-in and permissions
               to: feature:identity-access
           - title: Made for Türkiye
             icon: local
             status: ready
-            text: Turkish number, date and currency formats are built in. Search finds words with İ and ı. Phone numbers are stored in the international E.164 format. The product interface speaks English and Turkish.
+            text: "Turkish number, date and currency formats are built in. Search finds words with İ and ı."
             link:
               label: More on Turkish localisation
               to: feature:localisation
           - title: Open source code
             icon: open
-            text: The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0. You can read every line yourself.
+            text: "The core is under the MIT licence. You can read every line yourself. [See all licences](page:company#lizenzen)"
             link:
               label: View the source code
               href: "{{GITHUB_ORG_URL}}"
-      - id: zahlen
-        layout: stats
-        heading: "{{PRODUCT_NAME}} in numbers"
-        intro: Counted on 25 December 2026 in the main branch of the product repository. The code also holds 27 OpenAPI contracts and 19 built-in tools for AI agents. The product interface speaks 2 languages.
-        items:
-          - value: "241"
-            title: API operations, described in OpenAPI contracts
-          - value: "9,970"
-            title: automated test cases in Python (approximately)
-          - value: "148"
-            title: of 235 planned tasks have a merged pull request
-          - value: "400"
-            title: merged pull requests in the main branch
       - id: stand
         layout: legend
         heading: Where things stand today
         intro: |
-          {{PRODUCT_NAME}} is built in five delivery stages:
+          The code of all five delivery stages is merged and tested. The environments are not installed yet. [See the five delivery stages](page:company#phasen)
 
-          1. PoC
-          2. MVP
-          3. Post-MVP
-          4. Scale
-          5. Enterprise
-
-          The code of all five stages is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
-
-          Every capability on this site carries a label. It shows whether its code is merged, partly built or only planned.
+          On its own page, every capability carries a label. It shows the state of its code.
       - id: produkte
         layout: products
         heading: Products
-        intro: The platform is the base for every application. {{FIRST_APP_NAME}}, the HR application for Türkiye, starts with leave requests and their approval. Customer management (CRM) and a web shop are planned on the same base.
-      - id: panel-alltag
-        layout: band
-        align: start
-        image: solutions-hero
-        heading: "One base for every application"
-        intro: "Every application on {{PRODUCT_NAME}} shares the same sign-in, the same permissions and the same audit history. Your team learns the rules once. Your company switches applications on and off as modules."
-        links:
-          - label: "Explore the platform"
-            to: page:platform
-          - label: "Talk to our team"
-            to: page:contact
-            query: { intent: general }
-      - id: ablauf
-        layout: steps
-        heading: How it works
-        intro: These four steps are built in the code. They run for your company as soon as the environments are installed.
-        items:
-          - title: Your company gets its own site
-            text: You request a company site. You follow its set-up in three visible steps. First the request is saved, then the site is ordered, then the set-up is finished. Your site has its own database.
-          - title: Your first administrator invites the team
-            text: The first administrator invites colleagues. Each invitation works only once and can be cancelled. Everyone signs in with {{IDENTITY_NAME}}.
-          - title: You decide who sees what
-            text: A role opens an action. An access rule narrows the records. A field permission hides single fields. Whoever grants rights can only grant rights they hold.
-          - title: You work, the AI prepares
-            text: The AI assistant suggests field values, summaries and translations. You check the preview and approve or reject. Every step goes into the log.
-      - id: vergleich
-        layout: comparison
-        heading: "{{PRODUCT_NAME}} or the usual patchwork"
-        intro: Many firms juggle spreadsheets, email chains and a large business suite at once. The {{PRODUCT_NAME}} column shows only what is in the code today. Planned items are marked as planned.
-        columns:
-          - Capability
-          - "{{PRODUCT_NAME}}"
-          - Spreadsheets and email
-          - Traditional ERP suite
-        rows:
-          - [A separate database per company, "yes", "no", partial]
-          - [Sign-in with passkeys over OIDC, "yes", "no", partial]
-          - [Permissions down to a single field, "yes", "no", "yes"]
-          - [AI changes only after human approval, "yes", "no", partial]
-          - [Audit history nobody can change, "yes", "no", partial]
-          - [All your data in one export package, "yes", partial, partial]
-          - [Open-source code, "yes", "no", partial]
-          - [Customer management and web shop, Planned, partial, "yes"]
-      - id: sicherheit
-        layout: iconlist
-        heading: Security and data protection
-        intro: Security sits in the foundation, not on top. Here are five ground rules from the code. The details are on the [security and privacy](feature:security) page.
-        items:
-          - title: A separate database per company
-            icon: database
-            status: ready
-            text: No table is shared with another company. A session opens only for members of your company.
-          - title: Sign-in with {{IDENTITY_NAME}}
-            icon: key
-            status: ready
-            text: Passwords need at least 12 characters. Repeated failed attempts are slowed down. For sensitive actions the system asks you to sign in again.
-          - title: Hosting at a European cloud provider
-            icon: server
-            status: planned
-            text: Operation is planned at a European cloud provider. The environments are not installed yet.
-          - title: Audit history nobody can change
-            icon: log
-            status: ready
-            text: No entry can be edited, renamed, cancelled or deleted. Every AI call, approval and rejection is logged as well.
-          - title: Personal data under KVKK
-            icon: privacy
-            status: ready
-            text: KVKK is the Turkish data protection law. Every signed-in person can request a copy of their personal data. Identity numbers show only their last digits in views.
-        links:
-          - label: Visit the trust centre
-            to: page:trust
-      - id: quellcode
-        layout: cards
-        heading: Public source code
-        intro: The code of {{PRODUCT_NAME}} is in three public repositories. A repository is the place that holds the code of a piece of software. You can read every line.
-        items:
-          - title: "{{BACKEND_REPO_NAME}}"
-            icon: open
-            text: "The core of the platform: separate companies, sign-in, permissions, subscriptions and AI with approval. Most of the code is under the MIT licence. The extension for the hosting control panel is under AGPL-3.0."
-            link:
-              label: Open the {{BACKEND_REPO_NAME}} repository
-              href: "{{BACKEND_REPO_URL}}"
-          - title: "{{PANEL_REPO_NAME}}"
-            icon: open
-            text: The separate interface of the {{PRODUCT_NAME}} admin panel. The code is under the MIT licence.
-            link:
-              label: Open the {{PANEL_REPO_NAME}} repository
-              href: "{{PANEL_REPO_URL}}"
-          - title: "{{IDENTITY_REPO_NAME}}"
-            icon: key
-            text: "The sign-in product {{IDENTITY_NAME}}: sign-in, registration and account recovery. The code is under the MIT licence."
-            link:
-              label: Open the {{IDENTITY_REPO_NAME}} repository
-              href: "{{IDENTITY_REPO_URL}}"
-      - id: stimmen
-        layout: quotes
-        heading: Principles we build by
-        items:
-          - text: The AI suggests. A person decides. Every action is in the log.
-            title: Approval before effect
-            role: Principle of the AI layer
-          - text: Every interface is first described in an OpenAPI contract. A breaking change needs a new major version.
-            title: Contract first
-            role: Principle of the interfaces
-          - text: Every API operation has two mandatory tests. An anonymous call is refused. Another account's data stays invisible.
-            title: No operation without tests
-            role: Principle of security
-      - id: geschichten
-        layout: stories
-        heading: Examples by kind of company
-      - id: plaene
-        layout: pricing
-        heading: Plans
-        intro: The code is open. Four plans are set up for running {{PRODUCT_NAME}} as a service. Prices are per month, in US dollars (USD). You can book only once the environments are installed. You can ask us about a plan today.
-        items:
-          - title: Trial
-            value: 14 days free
-            text: Try {{PRODUCT_NAME}} for 14 days. After that you can still read your data, but not change it.
-            features:
-              - 1 GB file storage
-              - 1 GB database
-            link:
-              label: Ask about this plan
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Starter
-            price: 400
-            value: per month, in US dollars
-            text: For small teams with a first application.
-            features:
-              - 5 GB file storage
-              - 5 GB database
-              - 500 emails per day
-            link:
-              label: Ask about this plan
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Growth
-            price: 750
-            value: per month, in US dollars
-            featured: true
-            text: For teams with more data and more use.
-            features:
-              - 10 GB file storage
-              - 10 GB database
-              - 2,000 emails per day
-            link:
-              label: Ask about this plan
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Enterprise
-            value: Price set in the offer
-            text: For organisations with their own rules and their own applications.
-            features:
-              - 20 GB file storage
-              - 20 GB database
-              - Custom applications only on this plan
-              - Email volume set in the offer
-            link:
-              label: Request a quote
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-        links:
-          - label: How subscriptions and billing work
-            to: feature:billing
-          - label: See every plan in detail
-            to: product:platform#preise
+        intro: |
+          The platform is the base for every application. {{FIRST_APP_NAME}} starts with leave requests and their approval. CRM and a web shop are planned.
+
+          The Starter plan costs 400 US dollars per month. The trial lasts 14 days and is free. You can book only once the environments are installed. [See plans and prices](page:products#preise)
       - id: loesungen
         layout: solutions
         heading: Solutions
-        intro: Each solution shows which task a product solves. The examples run from the leave request to the AI change that waits for approval.
+        intro: "Each solution shows which task a product solves. See [all solutions](page:solutions) or [examples by type of company](page:customers)."
       - id: eigene-daten
         layout: band
         align: split
@@ -593,6 +246,29 @@ translations:
           - label: "Talk to our team"
             to: page:contact
             query: { intent: general }
+      - id: quellcode
+        layout: cards
+        heading: Public source code
+        intro: The code of {{PRODUCT_NAME}} is in three public repositories. A repository is the place that holds the code of a piece of software.
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: The core of the platform. Most of the code is under the MIT licence. The extension for the hosting control panel is under AGPL-3.0.
+            link:
+              label: Open the {{BACKEND_REPO_NAME}} repository
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: The separate interface of the {{PRODUCT_NAME}} admin panel. The code is under the MIT licence.
+            link:
+              label: Open the {{PANEL_REPO_NAME}} repository
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "The sign-in product {{IDENTITY_NAME}}: sign-in, registration and account recovery. The code is under the MIT licence."
+            link:
+              label: Open the {{IDENTITY_REPO_NAME}} repository
+              href: "{{IDENTITY_REPO_URL}}"
       - id: fragen
         layout: faq
         heading: Frequently asked questions
@@ -614,7 +290,7 @@ translations:
       - id: ressourcen
         layout: resources
         heading: Guides
-        intro: Short guides explain the key ideas in plain language. The technical depth is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+        intro: Short guides explain the key ideas in plain language. [See all guides](page:resources). The technical depth is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
       - id: start
         layout: cta
         heading: Talk to us about your plans
@@ -633,7 +309,7 @@ translations:
       - id: kunden
         layout: logos
         heading: Açık standartlar üzerine kurulu
-        intro: "Açık standart, herkesin kullanabildiği ortak bir kuraldır. Giriş, API ve veri alışverişi bu standartlara uyar. API, programların birbiriyle konuştuğu kapıdır. Kendi sistemleriniz de aynı standartlarla bağlanabilir. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir."
+        intro: "Giriş ve veri alışverişi açık standartlara uyar. Açık standart, herkesin kullanabildiği ortak bir kuraldır. Kendi sistemleriniz de bu standartlarla bağlanabilir. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir."
         items:
           - title: OIDC
           - title: OAuth 2.0
@@ -650,245 +326,60 @@ translations:
       - id: nutzen
         layout: bento
         heading: "{{PRODUCT_NAME}} şirketinize ne sağlar?"
-        intro: "{{PRODUCT_NAME}}, iş uygulamaları için açık kaynaklı bir platformdur. Açık kaynaklı yazılımın kodunu herkes okuyabilir. Örneğin {{FIRST_APP_NAME}} uygulaması bu platformda çalışır. Aşağıdaki beş parça kodda hazırdır. Bütün bölümler [platform sayfasındadır](page:platform)."
+        intro: "{{PRODUCT_NAME}}, iş uygulamaları için açık kaynaklı bir platformdur. Aşağıdaki beş parça kodda hazırdır. [Platformun nasıl çalıştığını görün](page:platform)"
         items:
           - title: Her şirket kendi alanında
             icon: database
             status: ready
-            text: Her şirketin kendi sitesi ve kendi veri tabanı olur. Veri tabanı, kayıtların saklandığı yerdir. Alan adı, sitenin internet adresidir. Bir alan adı yalnız kendi sitesini açar. Sunucu, başka şirkete giden her isteği reddeder.
+            text: "Her şirketin kendi sitesi ve kendi veri tabanı olur. Sunucu, başka şirkete giden her isteği reddeder."
             link:
               label: Ayrı şirket alanları hakkında bilgi
               to: feature:multi-tenancy
           - title: Önce size soran yapay zekâ
             icon: assistant
             status: ready
-            text: Yapay zekâ asistanı değişikliği hazırlar. Asistan değişikliğin önizlemesini gösterir. Bir kişi onay vermeden hiçbir veri yazılmaz. Değişikliğin riski yüksekse ikinci bir kişi de onay verir.
+            text: "Yapay zekâ asistanı değişikliği hazırlar ve önizlemesini gösterir. Bir kişi onay vermeden hiçbir veri yazılmaz."
             link:
               label: Onaylı yapay zekâ hakkında bilgi
               to: feature:ai-approval
           - title: Güvenli giriş
             icon: key
             status: ready
-            text: Ekibiniz {{IDENTITY_NAME}} ile giriş yapar. Giriş, OIDC adlı açık standartla çalışır. Geçiş anahtarı, parola yerine cihazınızla giriş yapmanızı sağlar. Geçiş anahtarı, tek kullanımlık kod ve e-posta bağlantısı hazırdır. Platform yöneticileri her girişte geçiş anahtarı ya da donanım anahtarı kullanır.
+            text: "Ekibiniz {{IDENTITY_NAME}} ile giriş yapar. Geçiş anahtarı, parola yerine cihazınızla giriş yapmanızı sağlar. Tek kullanımlık kod ve e-posta bağlantısı da hazırdır."
             link:
               label: Giriş ve yetkiler hakkında bilgi
               to: feature:identity-access
           - title: Türkiye'ye uygun
             icon: local
             status: ready
-            text: Türkçe sayı, tarih ve para biçimleri hazırdır. Arama, İ ve ı harfleriyle yazılan kelimeleri doğru bulur. Sistem telefon numaralarını uluslararası E.164 biçiminde saklar. Ürünün ekranları İngilizce ve Türkçedir.
+            text: "Türkçe sayı, tarih ve para biçimleri hazırdır. Arama, İ ve ı harfleriyle yazılan kelimeleri bulur."
             link:
               label: Türkiye özellikleri hakkında bilgi
               to: feature:localisation
           - title: Kodu herkese açık
             icon: open
-            text: Lisans, kodu kullanma kurallarını belirler. Platformun çekirdeği MIT lisansıyla yayımlanır. Barındırma paneli, şirket sitelerini yöneten programdır. Bu panelin bir eklentisi AGPL-3.0 lisansıyla yayımlanır. İnsan kaynakları uygulaması {{FIRST_APP_NAME}} GPL-3.0 lisansıyla yayımlanır. Her satırı kendiniz okuyabilirsiniz.
+            text: "Lisans, kodu kullanma kurallarını belirler. Platformun çekirdeği MIT lisansıyla yayımlanır. Her satırı kendiniz okuyabilirsiniz. [Bütün lisansları görün](page:company#lizenzen)"
             link:
               label: Kaynak koda bakın
               href: "{{GITHUB_ORG_URL}}"
-      - id: zahlen
-        layout: stats
-        heading: "Rakamlarla {{PRODUCT_NAME}}"
-        intro: Bu rakamlar 25 Aralık 2026 Cuma günü sayıldı. Sayım, ürün kodunun ana dalında yapıldı. Ana dal, kodun onaylanmış ana sürümüdür. Kodda ayrıca 27 OpenAPI sözleşmesi var. OpenAPI, bir API'yi anlatan açık bir belge biçimidir. Kodda yapay zekâ için 19 hazır araç da var. Ürünün ekranları 2 dilde çalışır.
-        items:
-          - value: "241"
-            title: OpenAPI sözleşmelerinde anlatılan API işlemi
-          - value: "9.970"
-            title: Python ile yazılmış otomatik test (yaklaşık)
-          - value: "148"
-            title: 235 planlı görevden kodu birleştirilen görev
-          - value: "400"
-            title: ana dala birleştirilen değişiklik isteği
       - id: stand
         layout: legend
         heading: Bugün nerede duruyoruz?
         intro: |
-          {{PRODUCT_NAME}} beş aşamada geliştirildi. Aşamaların adları şunlardır:
+          Beş teslim aşamasının kodu birleştirildi ve test edildi. Ortamlar henüz kurulmadı. [Beş teslim aşamasını görün](page:company#phasen)
 
-          1. İlk deneme (PoC)
-          2. İlk kullanılabilir sürüm (MVP)
-          3. İlk sürümden sonraki aşama (post-MVP)
-          4. Artan kullanım (Scale)
-          5. Kurumsal kullanım
-
-          Beş aşamanın kodu yazıldı. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
-
-          Bu sitedeki her özelliğin bir etiketi var. Etiket, özelliğin kodunun ne durumda olduğunu gösterir.
+          Her özelliğin kendi sayfasında bir etiket vardır. Etiket, özelliğin kodunun durumunu gösterir.
       - id: produkte
         layout: products
         heading: Ürünler
-        intro: Platform, bütün uygulamaların temelidir. {{FIRST_APP_NAME}}, Türkiye için insan kaynakları uygulamasıdır. Bu uygulama izin talebi ve onayıyla başlar. Müşteri yönetimi (CRM) ve web mağazası aynı temel üzerinde planlandı.
-      - id: panel-alltag
-        layout: band
-        align: start
-        image: solutions-hero
-        heading: "Bütün uygulamalar için tek temel"
-        intro: "{{PRODUCT_NAME}} üzerindeki her uygulama aynı girişi kullanır. Aynı yetkiler ve aynı işlem kaydı da her uygulamada geçerlidir. Ekibiniz kuralları bir kez öğrenir. Modül, platforma eklenen bir uygulama parçasıdır. Şirketiniz uygulamaları modül olarak açar ve kapatır."
-        links:
-          - label: "Platformu incele"
-            to: page:platform
-          - label: "Ekibimizle görüşün"
-            to: page:contact
-            query: { intent: general }
-      - id: ablauf
-        layout: steps
-        heading: Nasıl işler?
-        intro: Aşağıdaki dört adım kodda hazırdır. Ortamlar kurulunca bu adımlar şirketiniz için çalışır.
-        items:
-          - title: Şirketinize ayrı bir site açılır
-            text: Siz bir şirket sitesi istersiniz. Kurulumu üç adımda izlersiniz. Önce istek kaydedilir. Sonra site sipariş edilir. En son kurulum biter. Sitenizin kendi veri tabanı olur.
-          - title: İlk yönetici ekibi davet eder
-            text: Şirketin ilk yöneticisi çalışma arkadaşlarını davet eder. Her davet yalnız bir kez çalışır. Yönetici daveti iptal edebilir. Herkes {{IDENTITY_NAME}} ile giriş yapar.
-          - title: Kimin neyi göreceğini siz belirlersiniz
-            text: Rol, bir işlemin kapısını açar. Erişim kuralı, görülen kayıtları daraltır. Alan yetkisi, tek bir alanı gizleyebilir. Yönetici yalnız kendi sahip olduğu yetkiyi başkasına verebilir.
-          - title: Siz çalışırsınız, yapay zekâ hazırlar
-            text: Yapay zekâ asistanı alan değerleri, özetler ve çeviriler önerir. Siz önizlemeye bakarsınız. Sonra öneriyi onaylarsınız ya da reddedersiniz. Her adım işlem kaydına geçer.
-      - id: vergleich
-        layout: comparison
-        heading: "{{PRODUCT_NAME}} ile dağınık araçların karşılaştırması"
-        intro: Pek çok işletme tablolarla, e-postalarla ve büyük bir iş yazılımıyla aynı anda çalışır. Klasik ERP paketi, şirketin işlerini yöneten büyük bir yazılımdır. Bu tablodaki {{PRODUCT_NAME}} sütunu yalnız bugün kodda olanı gösterir. Planlanan özelliklerin yanında “Planlandı” yazar.
-        columns:
-          - Özellik
-          - "{{PRODUCT_NAME}}"
-          - Tablolar ve e-posta
-          - Klasik ERP paketi
-        rows:
-          - [Her şirkete ayrı veri tabanı, "yes", "no", partial]
-          - [OIDC ve geçiş anahtarıyla giriş, "yes", "no", partial]
-          - [Tek bir alana kadar yetki, "yes", "no", "yes"]
-          - [Yapay zekâ değişikliği ancak insan onayından sonra, "yes", "no", partial]
-          - [Kimsenin değiştiremediği işlem kaydı, "yes", "no", partial]
-          - [Bütün verileriniz tek bir pakette, "yes", partial, partial]
-          - [Açık kaynak kod, "yes", "no", partial]
-          - [Müşteri yönetimi ve web mağazası, Planlandı, partial, "yes"]
-      - id: sicherheit
-        layout: iconlist
-        heading: Güvenlik ve veri koruma
-        intro: Güvenlik, ürünün temelinde yer alır. Aşağıda koddaki beş temel kural var. Ayrıntılar [güvenlik ve gizlilik](feature:security) sayfasındadır.
-        items:
-          - title: Her şirkete ayrı veri tabanı
-            icon: database
-            status: ready
-            text: Hiçbir tablo başka bir şirketle paylaşılmaz. Sistem oturumu yalnız şirketinizin üyelerine açar.
-          - title: "{{IDENTITY_NAME}} ile giriş"
-            icon: key
-            status: ready
-            text: Parola en az 12 karakter olur. Sistem art arda yapılan yanlış denemeleri yavaşlatır. Önemli işlemlerde sistem sizden yeniden giriş ister.
-          - title: Avrupa'da bir bulut sağlayıcısı
-            icon: server
-            status: planned
-            text: Bulut sağlayıcısı, sunucu kiralayan bir şirkettir. Ürünün Avrupa'da bir bulut sağlayıcısında çalışması planlandı. Ortamlar henüz kurulmadı.
-          - title: Kimsenin değiştiremediği işlem kaydı
-            icon: log
-            status: ready
-            text: Kimse işlem kaydındaki bir satırı değiştiremez, iptal edemez ya da silemez. Yapay zekânın her çağrısı da kayda geçer. Her onay ve her ret de kayda geçer.
-          - title: KVKK'ya göre kişisel veri
-            icon: privacy
-            status: ready
-            text: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Giriş yapan her kişi kişisel verilerinin bir kopyasını isteyebilir. Ekranlar kimlik numarasının yalnız son hanelerini gösterir.
-        links:
-          - label: Güven merkezine git
-            to: page:trust
-      - id: quellcode
-        layout: cards
-        heading: Herkese açık kaynak kodu
-        intro: "{{PRODUCT_NAME}} kodu üç açık depoda durur. Depo, bir yazılımın kodunun saklandığı yerdir. Her satırı kendiniz okuyabilirsiniz."
-        items:
-          - title: "{{BACKEND_REPO_NAME}}"
-            icon: open
-            text: Platformun çekirdeği bu depodadır. Şirketlerin ayrılması, giriş, izinler, abonelik ve onaylı yapay zekâ bu koddadır. Kodun çoğu MIT lisanslıdır. Barındırma panelinin eklentisi AGPL-3.0 lisanslıdır.
-            link:
-              label: "{{BACKEND_REPO_NAME}} deposunu açın"
-              href: "{{BACKEND_REPO_URL}}"
-          - title: "{{PANEL_REPO_NAME}}"
-            icon: open
-            text: "{{PRODUCT_NAME}} yönetim panelinin arayüzü bu depodadır. Kod MIT lisanslıdır."
-            link:
-              label: "{{PANEL_REPO_NAME}} deposunu açın"
-              href: "{{PANEL_REPO_URL}}"
-          - title: "{{IDENTITY_REPO_NAME}}"
-            icon: key
-            text: "{{IDENTITY_NAME}} giriş ürünü bu depodadır. Giriş, kayıt ve hesap kurtarma bu koddadır. Kod MIT lisanslıdır."
-            link:
-              label: "{{IDENTITY_REPO_NAME}} deposunu açın"
-              href: "{{IDENTITY_REPO_URL}}"
-      - id: stimmen
-        layout: quotes
-        heading: Ürünü bu ilkelerle kuruyoruz
-        items:
-          - text: Yapay zekâ önerir. Bir kişi karar verir. Her işlem kayda geçer.
-            title: Önce onay, sonra değişiklik
-            role: Yapay zekâ ilkesi
-          - text: Her API önce bir OpenAPI sözleşmesinde anlatılır. Eski kullanımı bozan bir değişiklik yeni bir ana sürüm ister.
-            title: Önce sözleşme
-            role: API ilkesi
-          - text: Her API işleminin iki zorunlu testi vardır. Sistem kimliği belli olmayan bir çağrıyı reddeder. Başka bir hesabın verisi görünmez kalır.
-            title: Testsiz API işlemi yok
-            role: Güvenlik ilkesi
-      - id: geschichten
-        layout: stories
-        heading: Şirket türüne göre örnekler
-      - id: plaene
-        layout: pricing
-        heading: Planlar
-        intro: Ürünün kodu herkese açıktır. Ürünü hizmet olarak kullanmak için dört plan hazırlandı. Fiyatlar aylıktır. Fiyatlar ABD doları (USD) ile yazılır. Ortamlar kurulunca plan satın alabilirsiniz. Bir plan hakkında bize bugün de sorabilirsiniz.
-        items:
-          - title: Deneme
-            value: 14 gün ücretsiz
-            text: Ürünü 14 gün deneyebilirsiniz. Deneme bitince verilerinizi okuyabilirsiniz. Deneme bitince verilerinizi değiştiremezsiniz.
-            features:
-              - 1 GB dosya alanı
-              - 1 GB veri tabanı
-            link:
-              label: Bu planı sorun
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Başlangıç
-            price: 400
-            value: Aylık ücret, ABD doları
-            text: İlk uygulamasıyla başlayan küçük ekipler için.
-            features:
-              - 5 GB dosya alanı
-              - 5 GB veri tabanı
-              - Günde 500 e-posta
-            link:
-              label: Bu planı sorun
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Büyüme
-            price: 750
-            value: Aylık ücret, ABD doları
-            featured: true
-            text: Verisi ve kullanımı artan ekipler için.
-            features:
-              - 10 GB dosya alanı
-              - 10 GB veri tabanı
-              - Günde 2.000 e-posta
-            link:
-              label: Bu planı sorun
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-          - title: Kurumsal
-            value: Fiyat teklifte yazar
-            text: Kendi kuralları ve kendi uygulamaları olan kurumlar için.
-            features:
-              - 20 GB dosya alanı
-              - 20 GB veri tabanı
-              - Özel uygulamalar yalnız bu planda
-              - E-posta sayısı teklifte yazar
-            link:
-              label: Teklif isteyin
-              to: page:contact
-              query: { intent: sales, product_id: platform }
-        links:
-          - label: Abonelik ve ödeme nasıl işler?
-            to: feature:billing
-          - label: Planların bütün ayrıntıları
-            to: product:platform#preise
+        intro: |
+          Platform, bütün uygulamaların temelidir. {{FIRST_APP_NAME}} izin talebi ve onayıyla başlar. CRM (müşteri yönetimi) ve web mağazası planlandı.
+
+          Başlangıç planı ayda 400 ABD doları tutar. Deneme planı 14 gün sürer ve ücretsizdir. Ortamlar kurulunca plan satın alabilirsiniz. [Planları ve fiyatları görün](page:products#preise)
       - id: loesungen
         layout: solutions
         heading: Çözümler
-        intro: Her çözüm, bir ürünün hangi işi çözdüğünü gösterir. Örnekler izin talebiyle başlar. Örnekler onay bekleyen yapay zekâ değişikliğine kadar uzanır.
+        intro: "Her çözüm, bir ürünün hangi işi çözdüğünü gösterir. [Bütün çözümleri](page:solutions) ya da [şirket türüne göre örnekleri](page:customers) okuyabilirsiniz."
       - id: eigene-daten
         layout: band
         align: split
@@ -904,18 +395,41 @@ translations:
           - label: "Ekibimizle görüşün"
             to: page:contact
             query: { intent: general }
+      - id: quellcode
+        layout: cards
+        heading: Herkese açık kaynak kodu
+        intro: "{{PRODUCT_NAME}} kodu üç açık depoda durur. Depo, bir yazılımın kodunun saklandığı yerdir."
+        items:
+          - title: "{{BACKEND_REPO_NAME}}"
+            icon: open
+            text: Platformun çekirdeği bu depodadır. Kodun çoğu MIT lisanslıdır. Şirket sitelerini yöneten programın eklentisi AGPL-3.0 lisanslıdır.
+            link:
+              label: "{{BACKEND_REPO_NAME}} deposunu açın"
+              href: "{{BACKEND_REPO_URL}}"
+          - title: "{{PANEL_REPO_NAME}}"
+            icon: open
+            text: "{{PRODUCT_NAME}} yönetim panelinin arayüzü bu depodadır. Kod MIT lisanslıdır."
+            link:
+              label: "{{PANEL_REPO_NAME}} deposunu açın"
+              href: "{{PANEL_REPO_URL}}"
+          - title: "{{IDENTITY_REPO_NAME}}"
+            icon: key
+            text: "{{IDENTITY_NAME}} giriş ürünü bu depodadır. Giriş, kayıt ve hesap kurtarma bu koddadır. Kod MIT lisanslıdır."
+            link:
+              label: "{{IDENTITY_REPO_NAME}} deposunu açın"
+              href: "{{IDENTITY_REPO_URL}}"
       - id: fragen
         layout: faq
         heading: Sık sorulan sorular
         items:
           - title: "{{PRODUCT_NAME}} ürününü bugün kullanabilir miyim?"
-            text: Henüz kullanamazsınız. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ortamlar çalışınca bunu [haberler](page:news) sayfasında duyuracağız.
+            text: Henüz kullanamazsınız. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Ortamlar çalışınca bunu [haberler](page:news) sayfasında duyuracağız.
           - title: Verilerimiz nerede durur?
             text: Her şirketin kendi veri tabanı olur. Bu veri tabanı kimseyle paylaşılmaz. Ürünün Avrupa'da bir bulut sağlayıcısında çalışması planlandı. Kod herkese açık olduğu için ürünü kendiniz de çalıştırabilirsiniz. Bu durumda verilerin yerini siz seçersiniz.
           - title: Verilerimizi kim görebilir?
             text: Verilerinizi yalnız şirketinizin üyeleri görür. Sistem oturumu yalnız şirketinizin üyelerine açar. Destek ekibimiz verilerinize yalnız sizin onayınızla bakar. Bu onay 3, 6, 12 ya da 24 saat sürer. Bayi, ürünü sizin adınıza satan iş ortağıdır. Bayi yalnız sitenizin durumunu görür. Bayi iş verilerinizi göremez. [Kurumsal özellikler hakkında bilgi](feature:enterprise)
           - title: "{{PRODUCT_NAME}} açık kaynaklı mı?"
-            text: Evet. Platformun çekirdeği MIT lisansıyla yayımlanır. Barındırma panelinin bir eklentisi AGPL-3.0 lisansıyla yayımlanır. İnsan kaynakları uygulaması {{FIRST_APP_NAME}} GPL-3.0 lisansıyla yayımlanır. Kaynak kodu [buradan okuyabilirsiniz]({{GITHUB_ORG_URL}}).
+            text: Evet. Platformun çekirdeği MIT lisansıyla yayımlanır. Barındırma paneli, şirket sitelerini yöneten programdır. Bu panelin bir eklentisi AGPL-3.0 lisansıyla yayımlanır. İnsan kaynakları uygulaması {{FIRST_APP_NAME}} GPL-3.0 lisansıyla yayımlanır. Kaynak kodu [buradan okuyabilirsiniz]({{GITHUB_ORG_URL}}).
           - title: Ürün hangi dilleri kullanır?
             text: Ürünün ekranları İngilizce ve Türkçedir. Bu web sitesinin Almanca sürümü de var. Sistem bildirimi her kişiye o kişinin seçtiği dilde gönderir. [Türkiye özellikleri hakkında bilgi](feature:localisation)
           - title: Yapay zekâ benim onayım olmadan ne yapar?
@@ -925,7 +439,7 @@ translations:
       - id: ressourcen
         layout: resources
         heading: Rehberler
-        intro: Kısa rehberler temel fikirleri sade bir dille anlatır. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+        intro: Kısa rehberler temel fikirleri sade bir dille anlatır. [Bütün rehberleri görün](page:resources). Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
       - id: start
         layout: cta
         heading: Planlarınızı bizimle konuşun

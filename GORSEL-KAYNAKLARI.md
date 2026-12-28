@@ -29,7 +29,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfasının üst fotoğrafı. „İşletme yazılımları için açık bir temel“ sayfası, „Bu temeli bizimle birlikte kurun“ bölümü.
 - Durum: Sahip onayladı.
 
 ## screens/company-hero.jpg
@@ -40,7 +40,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Kariyer: imzanızı taşıyan işler“ sayfası, „Size uygun pozisyon henüz yayımlanmadı mı?“ bölümü. „İşletme yazılımları için açık bir temel“ sayfasının üst fotoğrafı.
 - Durum: Sahip onayladı.
 
 ## screens/contact-hero.jpg
@@ -51,7 +51,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Gelin, konuşalım“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Kaynaklar“ sayfası, „Sorunuzun yanıtı hiçbir rehberde yok mu?“ bölümü.
 - Durum: Sahip onayladı.
 
 ## screens/customers-hero.jpg
@@ -84,7 +84,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Kurumsal yönetim“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfasının üst fotoğrafı. „Haberler“ sayfası, „Her haberin ardında bir karar var“ bölümü.
 - Durum: Sahip onayladı.
 
 ## screens/guide-ai-approval.jpg
@@ -106,7 +106,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Hesabı silmek ve kuruluşu kapatmak“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Güven merkezi“ sayfası, „Veri koruma sorularınız net yanıtları hak ediyor“ bölümü. „Verileriniz nerede duruyor ve KVKK bu konuda ne diyor?“ sayfasının üst fotoğrafı ve bu kaydın kartı. „Hesabı silmek ve kuruluşu kapatmak“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/guide-headless.jpg
@@ -128,7 +128,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Şirket uygulamalarınız tek platformda ve son karar sizde“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Şirket uygulamalarınız tek platformda ve son karar sizde“ sayfasının üst fotoğrafı. „Ürünler“ sayfası, „Bütün uygulamalar için tek temel“ bölümü.
 - Durum: Sahip onayladı.
 
 ## screens/investors-hero.jpg
@@ -139,7 +139,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu“ sayfasının üst fotoğrafı. „Projenin sahibi: {{INVESTOR_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Kurumsal yönetim“ sayfası, „Yönetim ve denetimle ilgili sorularınız mı var?“ bölümü. „{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu“ sayfasının üst fotoğrafı. „Projenin sahibi: {{INVESTOR_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/job-backend.jpg
@@ -172,7 +172,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Mid-Level Ürün Tasarımcısı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „İşletme yazılımları için açık bir temel“ sayfası, „Şu anda neler geliştirdiğimizi görün“ bölümü. „Mid-Level Ürün Tasarımcısı“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/job-frontend.jpg
@@ -216,7 +216,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Bayiler için işlevler: müşteri listesi, durum ve istek“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „İş ortağı olun: sizin müşterileriniz, bizim temelimiz“ sayfası, „Deneyiminiz bir teklife dönüşsün“ bölümü. „Bayiler için işlevler: müşteri listesi, durum ve istek“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/news-preview.jpg
@@ -271,7 +271,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu“ sayfası, „Bizi satır satır inceleyin“ bölümü. „Mid-Level Teknik Yazar“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/partners-hero.jpg
@@ -293,7 +293,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „CRM“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Gelin, konuşalım“ sayfasının üst fotoğrafı. „CRM“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/product-hrms.jpg
@@ -348,7 +348,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Aralık 2026 durum raporu: rakamlarla {{PRODUCT_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Sorumluluklarımız“ sayfası, „Doğrulanabilen sorumluluk“ bölümü. „Tedarikçiler: iki yönlü güven“ sayfası, „Hizmetinizi bize anlatın“ bölümü. „Aralık 2026 durum raporu: rakamlarla {{PRODUCT_NAME}}“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/resources-hero.jpg
@@ -381,7 +381,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Bakım ve destek“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Destek yolları ve üründe destek erişimi“ sayfası, „İşletmenize uyan destek“ bölümü. „Bakım ve destek“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/service-integration.jpg
@@ -458,7 +458,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Üretim“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Kullanım örnekleri“ sayfası, „Atölyeden ofise kadar“ bölümü. „Üretim“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/solution-retail.jpg
@@ -480,7 +480,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Çözümler“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Platforma genel bakış“ sayfası, „Bütün uygulamalar için tek temel“ bölümü. „Çözümler“ sayfasının üst fotoğrafı.
 - Durum: Sahip onayladı.
 
 ## screens/speak-up-hero.jpg
@@ -524,7 +524,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Vardiyalı lojistik işi: onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
+- Kullanıldığı yer: „Çözümler“ sayfası, „Yapay zekâ önerir, insan karar verir“ bölümü. „Vardiyalı lojistik işi: onaylı izin talepleri“ sayfasının üst fotoğrafı ve bu kaydın kartı.
 - Durum: Sahip onayladı.
 
 ## screens/suppliers-hero.jpg
@@ -546,7 +546,7 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Destek yolları ve üründe destek erişimi“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Hizmetler“ sayfası, „Başlangıçtan sonra erişim yalnız sizin onayınızla olur“ bölümü. „Destek yolları ve üründe destek erişimi“ sayfasının üst fotoğrafı.
 - Durum: Sahip onayladı.
 
 ## screens/trust-hero.jpg
@@ -557,5 +557,5 @@ Toplam: 50 fotoğraf.
 - Fotoğrafçı: Product team
 - Lisans: Sahibin kendi fotoğrafı, kullanım izni sahipte
 - İndirme tarihi: 26 Aralık 2026 Cumartesi günü
-- Kullanıldığı yer: „Güven merkezi“ sayfasının üst fotoğrafı.
+- Kullanıldığı yer: „Şirket uygulamalarınız tek platformda ve son karar sizde“ sayfası, „Verileriniz kendi çatınızın altında kalır“ bölümü. „Güven merkezi“ sayfasının üst fotoğrafı.
 - Durum: Sahip onayladı.

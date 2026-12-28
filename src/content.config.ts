@@ -43,6 +43,8 @@ const item = z.object({
 });
 
 const section = z.object({
+  /** Heading and intro while no form endpoint is set (src/lib/mail.mjs). */
+  mail: z.object({ heading: z.string(), intro: z.string() }).partial().optional(),
   /** Anchor id; the same in every locale. */
   id: z.string().regex(/^[a-z0-9-]+$/),
   layout: z.enum([
@@ -86,6 +88,8 @@ const translation = z.object({
   team: z.string().optional(),
   /** Solutions and customer stories: the outcome shown large on the card and the page head. */
   metric: z.object({ value: z.string(), label: z.string() }).optional(),
+  /** Texts shown while no form endpoint is set (src/lib/mail.mjs). */
+  mail: z.object({ title: z.string(), summary: z.string(), /* Shorter first sentence on the page; the summary stays the search description. */ lead: z.string(), body: z.string() }).partial().optional(),
   sections: z.array(section).optional(),
 });
 
@@ -99,6 +103,8 @@ const base = {
   demo: z.boolean().default(false),
   /** Photo id from src/data/images.yaml: page hero, detail hero and card picture. */
   image: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  /** The head photo shows only beside the text (60rem and wider); narrow screens neither show nor download it. */
+  image_wide_only: z.boolean().default(false),
   translations,
 };
 
@@ -185,6 +191,9 @@ const images = defineCollection({
     file: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+\.(jpe?g|png|webp)$/),
     /** object-position that keeps the subject in frame when the photo is cropped. */
     focus: z.string().regex(/^\d{1,3}% \d{1,3}%$/),
+    /** Head photos on phones and upright tablets: the part of the screenshot that is shown enlarged, so its text can be
+        read. Left and top edge in pixels of the file, and the width a phone shows when it is not 350. */
+    detail: z.tuple([z.number().int(), z.number().int()]).or(z.tuple([z.number().int(), z.number().int(), z.number().int()])).optional(),
     alt: z.object({ 'de-DE': z.string().min(1), 'en-GB': z.string().min(1), 'tr-TR': z.string().min(1) }),
     credit: z.object({
       provider: z.enum(['unsplash', 'pexels', 'pixabay', 'openverse', 'own']),

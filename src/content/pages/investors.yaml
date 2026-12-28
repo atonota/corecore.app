@@ -222,7 +222,7 @@ translations:
       - id: kontakt
         layout: cta
         heading: Sprechen Sie mit uns
-        intro: Haben Sie Fragen zu {{INVESTOR_NAME}} oder zum Stand des Produkts? Schreiben Sie uns über das Kontaktformular.
+        intro: Haben Sie Fragen zu {{INVESTOR_NAME}} oder zum Stand des Produkts? Schreiben Sie uns über die Kontaktseite.
         links:
           - label: Kontakt aufnehmen
             to: page:contact
@@ -449,7 +449,7 @@ translations:
       - id: kontakt
         layout: cta
         heading: Talk to us
-        intro: Do you have questions about {{INVESTOR_NAME}} or about the state of the product? Write to us through the contact form.
+        intro: Do you have questions about {{INVESTOR_NAME}} or about the state of the product? Write to us through the contact page.
         links:
           - label: Get in touch
             to: page:contact
@@ -677,7 +677,7 @@ translations:
       - id: kontakt
         layout: cta
         heading: Bizimle konuşun
-        intro: "{{INVESTOR_NAME}} ya da ürünün durumu hakkında sorunuz olabilir. Bu durumda bize iletişim formundan yazın."
+        intro: "{{INVESTOR_NAME}} ya da ürünün durumu hakkında sorunuz olabilir. Bu durumda bize iletişim sayfasından yazın."
         links:
           - label: İletişime geçin
             to: page:contact

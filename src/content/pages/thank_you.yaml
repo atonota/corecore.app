@@ -4,25 +4,40 @@ owner: product-owner
 translations:
   de-DE:
     status: published
-    title: Danke für Ihr Interesse
-    summary: "Dieses Formular ist noch eine Vorschau: Es hat nichts gesendet und nichts gespeichert. Bis es angeschlossen ist, schreiben Sie uns bitte per Post."
+    title: "Danke für Ihre Nachricht"
+    summary: "Ihre Nachricht ist bei uns angekommen. Wir lesen sie und antworten Ihnen an die E-Mail-Adresse, die Sie angegeben haben."
     body: |
-      Die Formulare dieser Website sind noch nicht angeschlossen. Ihre Eingaben haben Ihr Gerät nicht verlassen, und bei uns ist keine Nachricht angekommen.
+      Feste Antwortzeiten gibt es noch nicht. Möchten Sie etwas ergänzen? Dann schreiben Sie uns bitte über die [Kontaktseite](page:contact).
+    mail:
+      title: "Schreiben Sie uns eine E-Mail"
+      summary: "Diese Seite nimmt keine Nachrichten entgegen. Schreiben Sie uns bitte an die Adresse, die auf dieser Seite steht."
+      body: |
+        Auf der [Kontaktseite](page:contact) finden Sie zu jedem Anliegen einen Link mit passendem Betreff.
 
-      Wenn Sie uns schon heute erreichen möchten, schreiben Sie uns bitte per Post an die Anschrift im [Impressum](page:impressum). Fragen zur Website können Sie auch [als Issue auf GitHub melden]({{SITE_ISSUES_URL}}). Sobald die Formulare angeschlossen sind, landet Ihre Anfrage direkt bei unserem Team.
+        Fragen zur Website können Sie auch [als Issue auf GitHub melden]({{SITE_ISSUES_URL}}). Ein Issue ist öffentlich.
   en-GB:
     status: published
-    title: Thank you for your interest
-    summary: "This form is still a preview: it sent nothing and stored nothing. Until it is connected, please write to us by post instead."
+    title: "Thank you for your message"
+    summary: "Your message has reached us. We will read it and reply to the email address that you gave us in the form."
     body: |
-      The forms on this website are not connected yet. What you entered never left your device, and no message has reached us.
+      There are no fixed response times yet. Would you like to add something? Then please write to us through the [contact page](page:contact).
+    mail:
+      title: "Write us an email"
+      summary: "This page does not take messages. Please write to us at the email address that you see on this page."
+      body: |
+        On the [contact page](page:contact), each topic has a link with a matching subject line.
 
-      If you would like to reach us today, please write to us by post at the address in the [legal notice](page:impressum). You can also [report questions about the website as an issue on GitHub]({{SITE_ISSUES_URL}}). Once the forms are connected, your request will go straight to our team.
+        You can also [report questions about the website as an issue on GitHub]({{SITE_ISSUES_URL}}). An issue is public.
   tr-TR:
     status: published
-    title: İlginiz için teşekkür ederiz
-    summary: Bu form henüz bir önizlemedir. Form hiçbir şey göndermedi ve hiçbir şey kaydetmedi. Bize şimdilik lütfen posta ile yazın.
+    title: "Mesajınız için teşekkür ederiz"
+    summary: "Mesajınız bize ulaştı. Mesajınızı okuyacağız. Yanıtı formda yazdığınız e-posta adresine göndereceğiz."
     body: |
-      Bu sitedeki formlar henüz bağlı değil. Girdiğiniz bilgiler cihazınızdan çıkmadı ve bize hiçbir mesaj ulaşmadı.
+      Belli bir yanıt süresi henüz yok. Eklemek istediğiniz bir şey olursa bize [iletişim sayfasından](page:contact) yazın.
+    mail:
+      title: "Bize e-posta yazın"
+      summary: "Bu sayfa mesaj almaz. Bize ulaşmak için lütfen bu sayfadaki e-posta adresine yazın."
+      body: |
+        [İletişim sayfasında](page:contact) her konu için hazır bir e-posta bağlantısı var.
 
-      Bize bugün ulaşmak isterseniz [künyedeki](page:impressum) adrese posta ile yazın. Site hakkındaki soruları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Formlar bağlandığında talebiniz doğrudan ekibimize gidecek.
+        Site hakkındaki soruları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Bu bildirimi herkes görebilir.

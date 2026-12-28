@@ -103,8 +103,8 @@ test('offers only where the page shows the price; no stock claim while the envir
     if (priced.length && ofType(doc, 'Product').length !== 1) problems.push(`${p.url}: no Product for the plans`);
   }
   expect(problems).toEqual([]);
-  // The pages that do show prices: home, products and the platform product, in every language.
-  expect(INDEXABLE.filter((p) => ofType(html(p.url), 'Offer').length).length).toBe(3 * LOCALE_CODES.length);
+  // The pages that do show prices: products and the platform product, in every language (the home page links to them).
+  expect(INDEXABLE.filter((p) => ofType(html(p.url), 'Offer').length).length).toBe(2 * LOCALE_CODES.length);
 });
 
 test('HowTo on knowledge base guides with numbered steps; every step is visible', () => {

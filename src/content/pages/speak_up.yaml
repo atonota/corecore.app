@@ -6,11 +6,11 @@ translations:
   de-DE:
     status: published
     title: Hinweisgebersystem
-    summary: Hier lesen Sie, wie Sie Verstöße vertraulich und auf Wunsch anonym melden. Die Meldestelle ist noch nicht eingerichtet, das Formular sendet noch nichts.
+    summary: Hier lesen Sie, wie Sie Verstöße vertraulich und auf Wunsch anonym melden. Die Meldestelle ist noch nicht eingerichtet.
     body: |
       Sie haben einen Verstoß gegen Gesetze oder Regeln bemerkt? Hier lesen Sie, wie Sie ihn melden können. Wer in gutem Glauben einen Hinweis gibt, soll keine Nachteile erleiden.
 
-      Die Meldestelle ist noch nicht eingerichtet. Bis dahin verschickt das Formular auf dieser Seite nichts. Wenden Sie sich in dieser Zeit an eine externe Meldestelle der Behörden.
+      Die Meldestelle ist noch nicht eingerichtet. Wenden Sie sich in dieser Zeit an eine externe Meldestelle der Behörden.
     sections:
       - id: ablauf
         layout: steps
@@ -58,15 +58,18 @@ translations:
         form: speak_up
         demo: true
         heading: Hinweis abgeben
-        intro: Die Meldestelle ist noch nicht eingerichtet. Solange kein Empfänger eingerichtet ist, verschickt das Formular nichts. Ob Sie später Ihren Namen nennen, entscheiden allein Sie.
+        intro: Ob Sie Ihren Namen nennen, entscheiden allein Sie.
+        mail:
+          heading: "Fragen zu dieser Seite"
+          intro: "Diese E-Mail-Adresse ist nicht vertraulich und keine Meldestelle. Schreiben Sie uns hier nur Fragen zu dieser Seite. Einen Hinweis geben Sie bitte bei einer externen Meldestelle der Behörden ab."
   en-GB:
     status: published
     title: Speak up
-    summary: Here you read how to report misconduct in confidence and, if you wish, anonymously. The reporting office is not set up yet, so the form sends nothing yet.
+    summary: Here you read how to report misconduct in confidence and, if you wish, anonymously. The reporting office is not set up yet.
     body: |
       Have you noticed a breach of the law or of rules? Here you read how you can report it. Nobody who raises a concern in good faith should suffer a disadvantage.
 
-      The reporting office is not set up yet. Until it is, the form on this page sends nothing. In the meantime, please turn to an external reporting office run by the authorities.
+      The reporting office is not set up yet. In the meantime, please turn to an external reporting office run by the authorities.
     sections:
       - id: ablauf
         layout: steps
@@ -114,15 +117,18 @@ translations:
         form: speak_up
         demo: true
         heading: Make a report
-        intro: The reporting office is not set up yet. As long as no recipient is set up, the form sends nothing. Whether you give your name later is entirely up to you.
+        intro: Whether you give your name is entirely up to you.
+        mail:
+          heading: "Questions about this page"
+          intro: "This email address is not confidential and is no reporting office. Please use it only for questions about this page. To make a report, turn to an external reporting office run by the authorities."
   tr-TR:
     status: published
     title: Etik bildirim
-    summary: Kurallara aykırı bir durumu gizlice bildirebilirsiniz. Bildirim birimi henüz kurulmadı. Bu yüzden bu sayfadaki form henüz hiçbir şey göndermez.
+    summary: Bu sayfa, kurallara aykırı bir durumun nasıl bildirileceğini anlatır. Bildirim birimi henüz kurulmadı.
     body: |
       Yasalara ya da kurallara aykırı bir durum mu gördünüz? Bu sayfa durumu nasıl bildireceğinizi anlatır. İyi niyetle bildirimde bulunan kişi zarar görmemelidir.
 
-      Bildirim birimi henüz kurulmadı. Birim kurulana kadar bu sayfadaki form hiçbir şey göndermez. Bu süre içinde resmî bir bildirim birimine başvurun.
+      Bildirim birimi henüz kurulmadı. Birim kurulana kadar resmî bir bildirim birimine başvurun.
     sections:
       - id: ablauf
         layout: steps
@@ -170,4 +176,7 @@ translations:
         form: speak_up
         demo: true
         heading: Bildirimde bulunun
-        intro: Bildirim birimi henüz kurulmadı. Bir alıcı belirlenene kadar form hiçbir şey göndermez. Adınızı verip vermemeye ileride yalnız siz karar verirsiniz.
+        intro: Adınızı verip vermemeye yalnız siz karar verirsiniz.
+        mail:
+          heading: "Bu sayfa hakkında sorular"
+          intro: "Bu e-posta adresi gizli değildir. Adres bir bildirim birimi de değildir. Buraya yalnız bu sayfa hakkındaki sorularınızı yazın. Bildiriminizi resmî bir bildirim birimine yapın."

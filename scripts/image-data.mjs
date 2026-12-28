@@ -85,6 +85,7 @@ export function imageUsage(root = process.cwd()) {
     if (data.image) add(data.image, { kind: 'record', collection, path, id: data.id, title: tr.title || data.id });
     const sections = tr.sections || [];
     sections.forEach((section) => {
+      if (section.image) add(section.image, { kind: 'section', collection, path, id: data.id, title: tr.title || data.id, section: section.heading, layout: section.layout });
       (section.items || []).forEach((item) => {
         if (item.image) add(item.image, { kind: 'item', collection, path, id: data.id, title: tr.title || data.id, section: section.heading, layout: section.layout, name: item.title });
       });
@@ -108,7 +109,8 @@ function describeUse(use) {
   if (use.kind === 'record') {
     return use.collection === 'pages' ? `${page} sayfasının üst fotoğrafı` : `${page} sayfasının üst fotoğrafı ve bu kaydın kartı`;
   }
-  return `${page} sayfası, „${placeholder(use.section)}“ bölümü, ${use.name} yanında`;
+  const section = `${page} sayfası, „${placeholder(use.section)}“ bölümü`;
+  return use.kind === 'section' ? section : `${section}, ${use.name} yanında`;
 }
 
 /** The Turkish credits file, generated from the catalogue and the content records. */

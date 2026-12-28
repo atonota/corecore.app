@@ -2,6 +2,7 @@
 // the social image (Open Graph, X), schema.org JSON-LD and Dublin Core.
 // No ratings or reviews are emitted: the site publishes no customer reviews. Offers repeat only the plan prices the
 // page shows, and never claim availability, because nothing can be booked before the environments are installed.
+import { labelKey } from './mail.mjs';
 import { getImage } from 'astro:assets';
 import type { Route } from './site';
 import { getModel, absolute } from './site';
@@ -61,7 +62,7 @@ import { routeDates } from './dates.mjs';
 /** Pages that read as articles: they show a byline with dates and author. */
 export const isArticle = (route: Route | null) => !!route && ['resource', 'news_item', 'customer_story', 'feature'].includes(route.type);
 
-const label = (r: Route) => (r.type === 'page' ? t(r.locale, `page.${r.id}`) : plain(r.tr.title));
+const label = (r: Route) => (r.type === 'page' ? t(r.locale, labelKey(r.id)) : plain(r.tr.title));
 
 /** schema.org graph for one page. */
 export async function structuredData(route: Route, title: string, description: string, image: SocialImage) {

@@ -13,6 +13,8 @@ interface Props {
   /** Decorative photos (cards, portraits next to a name) get alt="" because the text beside them says it all. */
   decorative?: boolean;
   priority?: boolean;
+  /** The photo is hidden on narrow screens. It loads lazily, so a hidden photo is never downloaded. */
+  wideOnly?: boolean;
   class?: string;
 }
 
@@ -33,13 +35,17 @@ const VARIANTS: Record<Variant, { widths: number[]; sizes: string }> = {
   portrait: { widths: [120, 240, 360, 540], sizes: '(min-width: 72rem) 16.5rem, (min-width: 60rem) calc(33.3vw - 2rem), (min-width: 40rem) calc(50vw - 2.5rem), 6rem' },
 };
 
-const { id, locale, variant, decorative = false, priority = false, class: className } = Astro.props;
+const { id, locale, variant, decorative = false, priority = false, wideOnly = false, class: className } = Astro.props;
 const { data, source } = await photo(id);
 const entry = { data };
 const alt = decorative ? '' : entry.data.alt[locale as 'de-DE' | 'en-GB' | 'tr-TR'];
 if (alt === undefined) throw new Error(`Photo "${id}" has no alt text for ${locale}`);
-const { sizes } = VARIANTS[variant];
-const offered = VARIANTS[variant].widths.filter((w) => w <= source.width);
+// Head photos with a detail: narrow screens show that part of the screenshot enlarged (--detail-* in global.css),
+// so the browser needs a wider file there.
+const detail = ['hero', 'head'].includes(variant) ? data.detail : undefined;
+const [x, y, phone = 350] = detail ?? [];
+const sizes = detail ? `(min-width: 60rem) min(31rem, 42vw), (min-width: 30rem) 216vw, ${Math.round((source.width / phone) * 100)}vw` : VARIANTS[variant].sizes;
+const offered = [...VARIANTS[variant].widths, ...(detail ? [source.width] : [])].filter((w) => w <= source.width);
 // A replacement smaller than the smallest offered width is delivered at its own width.
 const widths = offered.length ? offered : [source.width];
 // The largest offered width is also the fallback `src`, so no full-size original is ever referenced.
@@ -54,9 +60,9 @@ const width = Math.max(...widths);
   sizes={sizes}
   formats={['avif', 'webp']}
   fallbackFormat="jpg"
-  loading={priority ? 'eager' : 'lazy'}
+  loading={priority && !wideOnly ? 'eager' : 'lazy'}
   decoding="async"
   fetchpriority={priority ? 'high' : undefined}
-  class:list={['photo', className]}
-  style={`object-position: ${entry.data.focus}`}
+  class:list={['photo', detail && 'photo--detail', className]}
+  style={`object-position: ${entry.data.focus}${detail ? `; --detail-x: ${x}; --detail-y: ${y}; --detail-phone: ${phone}` : ''}`}
 />

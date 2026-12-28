@@ -9,6 +9,8 @@ import ResourceList from './ResourceList.astro';
 import Initials from './Initials.astro';
 import Photo from './Photo.astro';
 import Form from './Form.astro';
+import MailPanel from './MailPanel.astro';
+import { HAS_FORM, mailHref } from '../lib/mail.mjs';
 import Icon from './Icon.astro';
 import Status from './Status.astro';
 import Mark from './blocks/Mark.astro';
@@ -53,7 +55,11 @@ let records: Route[] = computedType ? model.children(computedType, locale) : [];
 if (limit) records = records.slice(0, limit);
 const emptyList = Boolean(computedType) && records.length === 0;
 // An empty list disappears, unless the section says in words that it is empty (careers with no open role).
-const hidden = emptyList && !section.empty;
+// The contact page shows the address in its head, so its form section stands only with a real form.
+const hidden = (emptyList && !section.empty) || (section.layout === 'form' && section.form === 'contact' && !HAS_FORM);
+// Topic cards on the contact page (id "intent-…"): each one is an e-mail link with its own subject.
+const topicOf = (item: any) => (!HAS_FORM && item.id?.startsWith('intent-') ? t(locale, `contact.intent.${item.id.slice(7)}`) : null);
+const subject = section.layout === 'form' ? [t(locale, `mail.subject.${section.form}`), ...(route.type === 'job' ? [fill(route.tr.title)] : [])] : [];
 // Blocks that carry their heading inside (call-to-action band) or only for screen readers (pull quote).
 const innerHeading = section.layout === 'cta' || section.layout === 'band';
 const quietHeading = afterHead || section.layout === 'pullquote';
@@ -104,6 +110,12 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
             {items.map((item) => (
               <Feature title={fill(item.title)} locale={locale} status={item.status} icon={item.icon} id={item.id} image={item.image}>
                 <Fragment set:html={rich(item.text)} />
+                {topicOf(item) && (
+                  <a class="more-link" href={mailHref(topicOf(item)!)}>
+                    {t(locale, 'mail.topic', { topic: topicOf(item)! })}
+                  </a>
+                )}
+                {topicOf(item) && item.link && ' '}
                 {item.link && (
                   <a class="more-link" href={linkHref(model, locale, item.link)}>
                     {fill(item.link.label)}
@@ -348,11 +360,13 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         )}
 
         {section.layout === 'logos' && (
-          <ul class="logos" role="list" data-count={items.length}>
-            {items.map((item) => (
-              <li class="logo-word">{fill(item.title)}</li>
-            ))}
-          </ul>
+          <div class="logos-box">
+            <ul class="logos" role="list" data-count={items.length}>
+              {items.map((item) => (
+                <li class="logo-word">{fill(item.title)}</li>
+              ))}
+            </ul>
+          </div>
         )}
 
         {section.layout === 'quotes' && (
@@ -444,7 +458,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
             <ResourceList routes={records} locale={locale} id={section.id} />
           ))}
 
-        {section.layout === 'form' && <Form form={section.form} locale={locale} route={route} />}
+        {section.layout === 'form' && (HAS_FORM ? <Form form={section.form} locale={locale} route={route} /> : <MailPanel locale={locale} subject={subject} />)}
 
         {section.links && section.links.length > 0 && section.layout !== 'cta' && (
           <ul class="actions section-actions" role="list">
