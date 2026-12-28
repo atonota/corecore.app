@@ -100,7 +100,7 @@ test('home: the approval proposal in the screenshot is inside its frame', async 
 
 // Verdana is as wide as the fallback font of the Linux machines in CI, so a name that breaks there breaks here too.
 for (const font of ['Outfit', 'the fallback font', 'a wide fallback font']) {
-  test(`the names of the standards stand in full rows and never break inside a word, with ${font}`, async ({ page }) => {
+  test(`the names of the standards stand in full rows and never break inside a word, with ${font}`, async ({ page, browserName }) => {
     if (font !== 'Outfit') await page.route(/\.woff2/, (route) => route.abort());
     for (const width of [320, 360, 390, 414, 430, 540, 640, 767, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });
@@ -108,7 +108,7 @@ for (const font of ['Outfit', 'the fallback font', 'a wide fallback font']) {
         await open(page, pagePath('home', 'de-DE'));
         if (size !== 100) await setRootFontSize(page, size);
         if (font === 'a wide fallback font') await page.addStyleTag({ content: ':root { --font-sans: Verdana, "DejaVu Sans", sans-serif }' });
-        // Text twice as large in a fallback font: a name may use two lines, but only after its hyphen.
+        // At twice the text size in a fallback font, a name may use two lines, but only after its hyphen.
         const hyphen = size === 200 && font !== 'Outfit';
         const words = await page.locator('main .logo-word').evaluateAll((els, hyphen) =>
           els.map((el) => {
@@ -129,9 +129,10 @@ for (const font of ['Outfit', 'the fallback font', 'a wide fallback font']) {
         const lengths = [...rows.values()].map((r) => r.length);
         expect(new Set(lengths).size, `${width} ${size}%: rows ${lengths}`).toBe(1);
         for (const row of rows.values()) expect(new Set(row).size).toBe(1);
-        // At twice the text size in a fallback font the German headline can be wider than the page in WebKit. That is
-        // older than this list, so the list itself is measured there; every other case measures the whole page.
-        const overflow = hyphen ? await page.locator('main .logos').evaluate((el) => el.scrollWidth - el.clientWidth) : await pageOverflow(page);
+        // Known and older than this list: in WebKit, at 320 px and twice the text size, the German headline is wider than
+        // the page in a wide fallback font. Only there the list is measured alone; every other case measures the page.
+        const knownHeadline = hyphen && width === 320 && browserName === 'webkit';
+        const overflow = knownHeadline ? await page.locator('main .logos').evaluate((el) => el.scrollWidth - el.clientWidth) : await pageOverflow(page);
         expect(overflow, `${width} ${size}%`).toBeLessThanOrEqual(0);
       }
     }
