@@ -9,9 +9,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Das CRM für Kunden, Kontakte und Verkaufschancen ist geplant. Es gibt noch keinen Code dafür. Es soll auf der fertigen Plattform aufbauen.
+    summary: Das CRM für Kunden, Kontakte und Verkaufschancen ist geplant. Die Anwendung ist noch nicht verfügbar.
     body: |
-      CRM steht für Kundenbeziehungsmanagement. Ein CRM hält Kunden, Kontakte und Verkaufschancen an einem Ort fest. Das CRM von {{PRODUCT_NAME}} ist geplant. Es gibt noch keinen Code dafür, und der Produktplan enthält noch keine Aufgaben für das CRM.
+      CRM steht für Kundenbeziehungsmanagement. Ein CRM hält Kunden, Kontakte und Verkaufschancen an einem Ort fest. Wir haben die Entwicklungsaufgaben für das CRM auf {{PRODUCT_NAME}} geplant. Die Anwendung ist noch nicht verfügbar.
 
       Fertig sind die Bausteine der Plattform, auf denen das CRM aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen und KI mit Freigabe.
     sections:
@@ -29,7 +29,7 @@ translations:
           - title: Kunden, Kontakte und Verkaufschancen
             icon: funnel
             status: planned
-            text: Das ist der geplante Kern des CRM. Es gibt dafür noch keinen Code.
+            text: Das ist der geplante Kern des CRM.
           - title: Anmeldung und Rechte
             icon: key
             status: ready
@@ -63,7 +63,7 @@ translations:
         heading: "Häufige Fragen"
         items:
           - title: "Wann kommt das CRM?"
-            text: "Einen Termin nennen wir nicht. Das CRM ist geplant, aber es gibt noch keinen Code dafür. Neuigkeiten melden wir auf der Seite [Neuigkeiten](page:news)."
+            text: "Einen Veröffentlichungstermin gibt es noch nicht. Aktuelles finden Sie unter [Neuigkeiten](page:news)."
           - title: "Arbeitet das CRM mit den anderen Anwendungen zusammen?"
             text: "So ist es geplant. Es soll im selben Panel laufen, mit derselben Anmeldung über {{IDENTITY_NAME}} und denselben Rollen und Rechten wie {{FIRST_APP_NAME}}."
           - title: "Darf die KI im CRM selbstständig handeln?"
@@ -85,9 +85,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: The CRM for customers, contacts and sales opportunities is planned. There is no code for it yet. It is meant to build on the finished platform.
+    summary: The CRM for customers, contacts and sales opportunities is planned. The application is not yet available.
     body: |
-      CRM stands for customer relationship management. A CRM keeps customers, contacts and sales opportunities in one place. The {{PRODUCT_NAME}} CRM is planned. There is no code for it yet, and the product plan has no tasks for the CRM yet.
+      CRM stands for customer relationship management. A CRM keeps customers, contacts and sales opportunities in one place. We have planned the development tasks for CRM on {{PRODUCT_NAME}}. The application is not yet available.
 
       The platform parts the CRM is meant to build on are finished. They include sign-in, rights, separate companies and AI with approval.
     sections:
@@ -105,7 +105,7 @@ translations:
           - title: Customers, contacts and sales opportunities
             icon: funnel
             status: planned
-            text: This is the planned core of the CRM. There is no code for it yet.
+            text: This is the planned core of the CRM.
           - title: Sign-in and rights
             icon: key
             status: ready
@@ -139,7 +139,7 @@ translations:
         heading: "Frequently asked questions"
         items:
           - title: "When will the CRM arrive?"
-            text: "We name no date. The CRM is planned, but there is no code for it yet. We announce news on the [news](page:news) page."
+            text: "We have not set a release date. We will post updates on the [news page](page:news)."
           - title: "Will the CRM work alongside the other applications?"
             text: "That is the plan. It is meant to run in the same panel, with the same {{IDENTITY_NAME}} sign-in and the same roles and rights as {{FIRST_APP_NAME}}."
           - title: "Can the AI act on its own in the CRM?"
@@ -161,9 +161,9 @@ translations:
     status: published
     slug: crm
     title: CRM
-    summary: Müşteriler, kişiler ve satış fırsatları için CRM planlandı. CRM için henüz kod yok. CRM hazır platformun üzerine kurulacak.
+    summary: Müşteriler, kişiler ve satış fırsatları için CRM planlandı. Uygulama henüz kullanıma açılmadı.
     body: |
-      CRM, müşteri ilişkileri yönetimi demektir. CRM müşterileri, kişileri ve satış fırsatlarını tek yerde tutar. {{PRODUCT_NAME}} için bir CRM planlandı. CRM için henüz kod yok. Ürün planında da CRM için henüz görev yok.
+      CRM, müşteri ilişkileri yönetimi demektir. CRM müşterileri, kişileri ve satış fırsatlarını tek yerde tutar. {{PRODUCT_NAME}} üzerinde çalışacak CRM için geliştirme görevlerini planladık. Uygulama henüz kullanıma açılmadı.
 
       CRM platformun hazır parçalarının üzerine kurulacak. Bu parçaların kodu hazırdır. Giriş, yetkiler, ayrı şirketler ve onaylı yapay zekâ bu parçalardandır.
     sections:
@@ -181,7 +181,7 @@ translations:
           - title: Müşteriler, kişiler ve satış fırsatları
             icon: funnel
             status: planned
-            text: Bu bölüm CRM için planlanan çekirdektir. Bu bölüm için henüz kod yok.
+            text: Bu bölüm CRM için planlanan çekirdektir.
           - title: Giriş ve yetkiler
             icon: key
             status: ready
@@ -215,7 +215,7 @@ translations:
         heading: "Sık sorulan sorular"
         items:
           - title: "CRM ne zaman gelecek?"
-            text: "Bir tarih vermiyoruz. CRM planlandı. Ama CRM için henüz kod yok. Yenilikleri [haberler](page:news) sayfasında duyururuz."
+            text: "Yayın tarihi henüz belli değil. Gelişmeleri [haberler](page:news) sayfasında paylaşacağız."
           - title: "CRM diğer uygulamalarla birlikte çalışacak mı?"
             text: "Plan bu yöndedir. CRM aynı panelde açılacak. CRM, {{IDENTITY_NAME}} ile aynı girişi kullanacak. CRM, {{FIRST_APP_NAME}} ile aynı rolleri ve yetkileri kullanacak."
           - title: "Yapay zekâ CRM içinde kendi başına iş yapabilecek mi?"

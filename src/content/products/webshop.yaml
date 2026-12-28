@@ -9,9 +9,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Der Webshop mit Katalog, Warenkorb und Bestellungen ist geplant. Es gibt noch keinen Code dafür. Er soll auf der fertigen Plattform aufbauen.
+    summary: Der Webshop mit Katalog, Warenkorb und Bestellungen ist geplant. Die Anwendung ist noch nicht verfügbar.
     body: |
-      Ein Webshop ist eine Anwendung für den Verkauf im Internet. Der Webshop von {{PRODUCT_NAME}} ist geplant. Es gibt noch keinen Code dafür, und der Produktplan enthält noch keine Aufgaben für den Webshop.
+      Ein Webshop ist eine Anwendung für den Verkauf im Internet. Wir haben die Entwicklungsaufgaben für den Webshop auf {{PRODUCT_NAME}} geplant. Die Anwendung ist noch nicht verfügbar.
 
       Fertig sind die Bausteine der Plattform, auf denen der Webshop aufbauen soll. Dazu gehören Anmeldung, Rechte, getrennte Firmen, eigene Domains und KI mit Freigabe.
     sections:
@@ -29,7 +29,7 @@ translations:
           - title: Katalog, Warenkorb und Bestellungen
             icon: shop
             status: planned
-            text: Das ist der geplante Kern des Webshops. Es gibt dafür noch keinen Code.
+            text: Das ist der geplante Kern des Webshops.
           - title: Eigene Domain
             icon: link
             status: ready
@@ -63,7 +63,7 @@ translations:
         heading: "Häufige Fragen"
         items:
           - title: "Wann kommt der Webshop?"
-            text: "Einen Termin nennen wir nicht. Der Webshop ist geplant, aber es gibt noch keinen Code dafür. Neuigkeiten melden wir auf der Seite [Neuigkeiten](page:news)."
+            text: "Einen Veröffentlichungstermin gibt es noch nicht. Aktuelles finden Sie unter [Neuigkeiten](page:news)."
           - title: "Läuft der Webshop getrennt von den anderen Anwendungen?"
             text: "So ist es geplant: Er soll als eigene Anwendung eingeschaltet werden, aber im selben Panel laufen. Anmeldung, Rollen und Rechte soll er mit den anderen Anwendungen teilen."
           - title: "Darf die KI Preise oder Bestellungen ändern?"
@@ -85,9 +85,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: The webshop with catalogue, basket and orders is planned. There is no code for it yet. It is meant to build on the finished platform.
+    summary: The webshop with catalogue, basket and orders is planned. The application is not yet available.
     body: |
-      A webshop is an application for selling online. The {{PRODUCT_NAME}} webshop is planned. There is no code for it yet, and the product plan has no tasks for the webshop yet.
+      A webshop is an application for selling online. We have planned the development tasks for Webshop on {{PRODUCT_NAME}}. The application is not yet available.
 
       The platform parts the webshop is meant to build on are finished. They include sign-in, rights, separate companies, custom domains and AI with approval.
     sections:
@@ -105,7 +105,7 @@ translations:
           - title: Catalogue, basket and orders
             icon: shop
             status: planned
-            text: This is the planned core of the webshop. There is no code for it yet.
+            text: This is the planned core of the webshop.
           - title: Your own domain
             icon: link
             status: ready
@@ -139,7 +139,7 @@ translations:
         heading: "Frequently asked questions"
         items:
           - title: "When will the webshop arrive?"
-            text: "We name no date. The webshop is planned, but there is no code for it yet. We announce news on the [news](page:news) page."
+            text: "We have not set a release date. We will post updates on the [news page](page:news)."
           - title: "Does the webshop run separately from the other applications?"
             text: "That is the plan: it is meant to be switched on as a separate application, yet run in the same panel. It is meant to share sign-in, roles and rights with the other applications."
           - title: "Can the AI change prices or orders?"
@@ -161,9 +161,9 @@ translations:
     status: published
     slug: webshop
     title: Webshop
-    summary: Katalog, sepet ve siparişler için bir Webshop planlandı. Webshop için henüz kod yok. Webshop hazır platformun üzerine kurulacak.
+    summary: Katalog, sepet ve siparişler için bir Webshop planlandı. Uygulama henüz kullanıma açılmadı.
     body: |
-      Webshop internetten satış için bir uygulamadır. {{PRODUCT_NAME}} için bir Webshop planlandı. Webshop için henüz kod yok. Ürün planında da Webshop için henüz görev yok.
+      Webshop internetten satış için bir uygulamadır. {{PRODUCT_NAME}} üzerinde çalışacak Webshop için geliştirme görevlerini planladık. Uygulama henüz kullanıma açılmadı.
 
       Webshop platformun hazır parçalarının üzerine kurulacak. Bu parçaların kodu hazırdır. Giriş, yetkiler, ayrı şirketler, kendi alan adınız ve onaylı yapay zekâ bu parçalardandır.
     sections:
@@ -181,7 +181,7 @@ translations:
           - title: Katalog, sepet ve siparişler
             icon: shop
             status: planned
-            text: Bu bölüm Webshop için planlanan çekirdektir. Bu bölüm için henüz kod yok.
+            text: Bu bölüm Webshop için planlanan çekirdektir.
           - title: Kendi alan adınız
             icon: link
             status: ready
@@ -215,7 +215,7 @@ translations:
         heading: "Sık sorulan sorular"
         items:
           - title: "Webshop ne zaman gelecek?"
-            text: "Bir tarih vermiyoruz. Webshop planlandı. Ama Webshop için henüz kod yok. Yenilikleri [haberler](page:news) sayfasında duyururuz."
+            text: "Yayın tarihi henüz belli değil. Gelişmeleri [haberler](page:news) sayfasında paylaşacağız."
           - title: "Webshop diğer uygulamalardan ayrı mı çalışacak?"
             text: "Plan şöyledir. Webshop ayrı bir uygulama olarak açılacak. Ama Webshop aynı panelde çalışacak. Webshop girişi, rolleri ve yetkileri diğer uygulamalarla paylaşacak."
           - title: "Yapay zekâ fiyatları ya da siparişleri değiştirebilecek mi?"

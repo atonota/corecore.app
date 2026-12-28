@@ -105,9 +105,9 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}}, das Unternehmen hinter beiden Produkten"
         intro: |
-          Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Es heißt rechtlich {{COMPANY_NAME}} und hat seinen Sitz in Başakşehir, Istanbul. Der Quellcode beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) entwickelt die eigenen Produkte {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Das Unternehmen hat seinen Sitz in Başakşehir, Istanbul. Der Quellcode beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
 
-          Beträge, Beteiligungen und Prognosen veröffentlichen wir nicht, weil wir sie hier nicht belegen können. Mehr über {{INVESTOR_NAME}} und über den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
+          {{INVESTOR_NAME}} betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz]({{INVESTOR_URL}}/de/investmentansatz)
         links:
           - label: Zu Investor Relations
             to: page:investors
@@ -327,9 +327,9 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}}, the company behind both products"
         intro: |
-          The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. Its legal name is {{COMPANY_NAME}}, and it is based in Başakşehir, Istanbul. The source code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) develops its own products, {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. The company is based in Başakşehir, Istanbul. Both products have public [source code repositories]({{GITHUB_ORG_URL}}).
 
-          We publish no amounts, shareholdings or forecasts, because we cannot prove them here. The [investor relations](page:investors) page tells you more about {{INVESTOR_NAME}} and about the state of the product.
+          {{INVESTOR_NAME}} conducts research and development and also invests in independent technology startups. [Explore the investment approach]({{INVESTOR_URL}}/en-gb/investment-approach)
         links:
           - label: Go to investor relations
             to: page:investors
@@ -549,9 +549,9 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}} iki ürünün arkasındadır"
         intro: |
-          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. İki ürünün kaynak kodu kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerini geliştirir. Şirketin merkezi İstanbul'un Başakşehir ilçesindedir. İki ürünün kaynak kodunu [herkese açık depolarda]({{GITHUB_ORG_URL}}) inceleyebilirsiniz.
 
-          Para tutarı, ortaklık payı ve tahmin yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız. {{INVESTOR_NAME}} hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır. Ürünün bugünkü durumu da o sayfadadır.
+          {{INVESTOR_NAME}} araştırma ve geliştirme yapar. Ayrıca şirket dışındaki teknoloji girişimlerine yatırım yapar. [Yatırım yaklaşımını inceleyin]({{INVESTOR_URL}}/tr/yatirim-yaklasimi)
         links:
           - label: Yatırımcı ilişkileri sayfasına git
             to: page:investors

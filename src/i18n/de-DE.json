@@ -1,4 +1,5 @@
 {
+  "productStatus.checked": "Wir haben den Produktstatus am {date} geprüft.",
   "meta.home_title": "{product}: Ihre Unternehmensanwendungen in einem Panel",
   "meta.page_title": "{page} | {product}",
   "skip.link": "Zum Inhalt springen",

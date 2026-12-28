@@ -1,4 +1,5 @@
 {
+  "productStatus.checked": "We checked the status of both products on {date}.",
   "meta.home_title": "{product}: your company apps in one panel",
   "meta.page_title": "{page} | {product}",
   "skip.link": "Skip to content",

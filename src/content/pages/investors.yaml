@@ -9,7 +9,7 @@ translations:
     title: "Investor Relations: {{INVESTOR_NAME}} und der Stand von {{PRODUCT_NAME}}"
     summary: "{{INVESTOR_NAME}} ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier finden Sie den Stand des Codes, die Regeln und die Entscheidungsrechte."
     body: |
-      Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) steht hinter {{PRODUCT_NAME}}, dem Fundament für SaaS-Anwendungen, und hinter {{IDENTITY_NAME}}, dem Identitätsprodukt. Über {{IDENTITY_NAME}} melden sich Menschen bei {{PRODUCT_NAME}} an.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) entwickelt die eigenen Produkte {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Über {{IDENTITY_NAME}} melden Sie sich bei {{PRODUCT_NAME}} an.
 
       Auf dieser Seite steht nur, was sich im Code, in den Projektunterlagen oder in den Angaben des Unternehmens nachprüfen lässt: der Stand der fünf Lieferstufen, die Lizenzen, die Bedingungen für eine Veröffentlichung und die Regeln für Entscheidungen. Beträge, Beteiligungen, Finanzierungsrunden und Prognosen veröffentlichen wir nicht, weil wir sie hier nicht belegen können.
     sections:
@@ -29,7 +29,7 @@ translations:
       - id: investor
         layout: bento
         heading: Wer {{INVESTOR_NAME}} ist
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier stehen nur Angaben, die sich im Code, in den Projektunterlagen oder in den Angaben des Unternehmens belegen lassen."
+        intro: "{{INVESTOR_NAME}} betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz]({{INVESTOR_URL}}/de/investmentansatz)"
         items:
           - title: Ein Unternehmen, zwei Produkte
             icon: building
@@ -236,7 +236,7 @@ translations:
     title: "Investor relations: {{INVESTOR_NAME}} and the state of {{PRODUCT_NAME}}"
     summary: "{{INVESTOR_NAME}} is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. Here you find the state of the code, the rules and the decision rights."
     body: |
-      The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) is behind {{PRODUCT_NAME}}, the foundation for SaaS applications, and behind {{IDENTITY_NAME}}, the identity product. People sign in to {{PRODUCT_NAME}} through {{IDENTITY_NAME}}.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) develops its own products, {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. You can use {{IDENTITY_NAME}} to sign in to {{PRODUCT_NAME}}.
 
       This page only sets out what you can check in the code, in the project records or in the company's own details: the state of the five delivery stages, the licences, the conditions for a release and the rules for decisions. We publish no amounts, shareholdings, funding rounds or forecasts, because we cannot prove them here.
     sections:
@@ -256,7 +256,7 @@ translations:
       - id: investor
         layout: bento
         heading: Who {{INVESTOR_NAME}} is
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. This section only contains statements that the code, the project records or the company's own details support."
+        intro: "{{INVESTOR_NAME}} conducts research and development and also invests in independent technology startups. [Explore the investment approach]({{INVESTOR_URL}}/en-gb/investment-approach)"
         items:
           - title: One company, two products
             icon: building
@@ -463,7 +463,7 @@ translations:
     title: "{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu"
     summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu sayfa kodun durumunu, kuralları ve karar yetkilerini anlatır."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) bir şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Bu şirket iki ürünün arkasında durur. Birinci ürün {{PRODUCT_NAME}} adını taşır. Bu ürün SaaS uygulamaları için bir temeldir. SaaS, internetten abonelikle kullanılan yazılımdır. İkinci ürün {{IDENTITY_NAME}} adını taşır. Bu ürün bir kimlik ürünüdür. Kişiler {{PRODUCT_NAME}} ürününe {{IDENTITY_NAME}} ile giriş yapar.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerini geliştirir. {{IDENTITY_NAME}}, {{PRODUCT_NAME}} için varsayılan giriş yöntemidir.
 
       Bu sayfa yalnız doğrulanabilen bilgileri verir. Bu bilgiler kodda, proje belgelerinde ya da şirket bilgilerinde yazılıdır. Örneğin beş teslim aşamasının durumu bu bilgilerdendir. Lisanslar, yayın koşulları ve karar kuralları da bu bilgilerdendir. Bu sayfada para tutarı yayımlamıyoruz. Ortaklık payı, yatırım turu ve tahmin de yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız.
     sections:
@@ -483,7 +483,7 @@ translations:
       - id: investor
         layout: bento
         heading: "{{INVESTOR_NAME}} kimdir?"
-        intro: "[{{INVESTOR_NAME}}]({{INVESTOR_URL}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu bölüm yalnız belgelenebilen bilgileri verir."
+        intro: "{{INVESTOR_NAME}} araştırma ve geliştirme yapar. Ayrıca şirket dışındaki teknoloji girişimlerine yatırım yapar. [Yatırım yaklaşımını inceleyin]({{INVESTOR_URL}}/tr/yatirim-yaklasimi)"
         items:
           - title: Bir şirket, iki ürün
             icon: building
