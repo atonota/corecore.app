@@ -1,0 +1,16 @@
+---
+// Stands where a form would be while no form endpoint is set: the address with a fitting subject.
+import MailLink from './MailLink.astro';
+import { t } from '../i18n/index.mjs';
+
+interface Props {
+  locale: string;
+  subject: string[];
+}
+const { locale, subject } = Astro.props;
+---
+
+<div class="mail-panel">
+  <MailLink subject={subject} />
+  <p>{t(locale, 'mail.fallback')}</p>
+</div>

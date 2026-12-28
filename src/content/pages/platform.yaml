@@ -16,6 +16,101 @@ translations:
         layout: legend
         heading: Was die Etiketten bedeuten
         intro: Jeder Bereich trägt ein Etikett. Der Code aller fünf Ausbaustufen ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "Eine Grundlage für jede Anwendung"
+        intro: "Jede Anwendung auf {{PRODUCT_NAME}} nutzt dieselbe Anmeldung, dieselben Rechte und denselben Prüfverlauf. Ihr Team lernt die Regeln nur einmal. Ihre Firma schaltet Anwendungen als Module ein und aus."
+        links:
+          - label: "Mit unserem Team sprechen"
+            to: page:contact
+            query: { intent: general }
+      - id: ablauf
+        layout: steps
+        heading: So funktioniert es
+        intro: Diese vier Schritte sind im Code gebaut. Sie laufen für Ihre Firma, sobald die Umgebungen installiert sind.
+        items:
+          - title: Ihre Firma erhält eine eigene Website
+            text: Sie beantragen eine Firmen-Website. Die Einrichtung verfolgen Sie in drei sichtbaren Schritten. Zuerst wird der Antrag gespeichert, dann die Website bestellt, dann die Einrichtung abgeschlossen. Ihre Website hat eine eigene Datenbank.
+          - title: Die erste Administratorin lädt das Team ein
+            text: Die erste Administratorin oder der erste Administrator lädt die Kolleginnen und Kollegen ein. Jede Einladung gilt nur einmal und lässt sich zurückziehen. Alle melden sich mit {{IDENTITY_NAME}} an.
+          - title: Sie legen fest, wer was sieht
+            text: Eine Rolle öffnet eine Aktion. Eine Zugriffsregel grenzt die Datensätze ein. Eine Feldberechtigung verbirgt einzelne Felder. Wer Rechte vergibt, kann nur Rechte vergeben, die er selbst hat.
+          - title: Sie arbeiten, die KI bereitet vor
+            text: Der KI-Assistent schlägt Feldwerte, Zusammenfassungen und Übersetzungen vor. Sie prüfen die Vorschau und geben frei oder lehnen ab. Jeder Schritt landet im Protokoll.
+      - id: sicherheit
+        layout: iconlist
+        heading: Sicherheit und Datenschutz
+        intro: Sicherheit steckt im Fundament, nicht obenauf. Hier sind fünf Grundregeln aus dem Code. Die Einzelheiten stehen auf der Seite [Sicherheit und Datenschutz](feature:security).
+        items:
+          - title: Eigene Datenbank je Firma
+            icon: database
+            status: ready
+            text: Keine Tabelle wird mit einer anderen Firma geteilt. Eine Sitzung öffnet sich nur für Mitglieder Ihrer Firma.
+          - title: Anmeldung mit {{IDENTITY_NAME}}
+            icon: key
+            status: ready
+            text: Passwörter brauchen mindestens 12 Zeichen. Wiederholte Fehlversuche werden gebremst. Bei sensiblen Aktionen fragt das System erneut nach Ihrer Anmeldung.
+          - title: Hosting bei einem Cloud-Anbieter aus Europa
+            icon: server
+            status: planned
+            text: Der Betrieb ist bei einem europäischen Cloud-Anbieter geplant. Die Umgebungen sind noch nicht installiert.
+          - title: Ein Verlauf, den niemand ändern kann
+            icon: log
+            status: ready
+            text: Kein Eintrag lässt sich bearbeiten, umbenennen, stornieren oder löschen. Auch jeder KI-Aufruf, jede Freigabe und jede Ablehnung wird protokolliert.
+          - title: Personenbezogene Daten nach KVKK
+            icon: privacy
+            status: ready
+            text: KVKK ist das türkische Datenschutzgesetz. Jede angemeldete Person kann eine Kopie ihrer personenbezogenen Daten anfordern. Identitätsnummern zeigen in Ansichten nur die letzten Ziffern.
+        links:
+          - label: Zum Trust Center
+            to: page:trust
+      - id: vergleich
+        layout: comparison
+        heading: "{{PRODUCT_NAME}} oder der übliche Flickenteppich"
+        intro: Viele Betriebe arbeiten mit Tabellen, E-Mail-Ketten und einer großen Geschäftssoftware zugleich. Die Spalte {{PRODUCT_NAME}} zeigt nur, was heute im Code steht. Geplantes ist als geplant markiert.
+        columns:
+          - Funktion
+          - "{{PRODUCT_NAME}}"
+          - Tabellen und E-Mail
+          - Klassische ERP-Suite
+        rows:
+          - [Eigene Datenbank je Firma, "yes", "no", partial]
+          - [Anmeldung mit Passkeys über OIDC, "yes", "no", partial]
+          - [Rechte bis zum einzelnen Feld, "yes", "no", "yes"]
+          - [KI-Änderungen erst nach menschlicher Freigabe, "yes", "no", partial]
+          - ["Prüfverlauf, den niemand ändern kann", "yes", "no", partial]
+          - [Alle Daten in einem Exportpaket, "yes", partial, partial]
+          - [Offener Quellcode, "yes", "no", partial]
+          - [Kundenpflege und Webshop, Geplant, partial, "yes"]
+      - id: zahlen
+        layout: stats
+        heading: "{{PRODUCT_NAME}} in Zahlen"
+        intro: Gezählt am 25. Dezember 2026 im Hauptzweig des Produkt-Repositorys. Der Code enthält außerdem 27 OpenAPI-Verträge und 19 eingebaute Werkzeuge für KI-Agenten. Die Oberfläche des Produkts spricht 2 Sprachen.
+        items:
+          - value: "241"
+            title: API-Operationen, beschrieben in OpenAPI-Verträgen
+          - value: "9.970"
+            title: automatische Testfälle in Python (ungefähr)
+          - value: "148"
+            title: von 235 geplanten Aufgaben haben einen zusammengeführten Pull Request
+          - value: "400"
+            title: zusammengeführte Pull Requests im Hauptzweig
+      - id: stimmen
+        layout: quotes
+        heading: Grundsätze, nach denen wir bauen
+        items:
+          - text: Die KI schlägt vor. Ein Mensch entscheidet. Jede Aktion steht im Protokoll.
+            title: Freigabe vor Wirkung
+            role: Grundsatz der KI-Schicht
+          - text: Jede Schnittstelle wird zuerst in einem OpenAPI-Vertrag beschrieben. Eine inkompatible Änderung braucht eine neue Hauptversion.
+            title: Erst der Vertrag
+            role: Grundsatz der Schnittstellen
+          - text: Jede API-Operation hat zwei Pflichttests. Ein anonymer Aufruf wird abgelehnt. Die Daten eines anderen Kontos bleiben unsichtbar.
+            title: Keine Operation ohne Test
+            role: Grundsatz der Sicherheit
       - id: fragen
         layout: faq
         heading: Häufige Fragen zur Plattform
@@ -40,6 +135,101 @@ translations:
         layout: legend
         heading: What the labels mean
         intro: Each area carries a label. The code of all five delivery stages is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "One base for every application"
+        intro: "Every application on {{PRODUCT_NAME}} shares the same sign-in, the same permissions and the same audit history. Your team learns the rules once. Your company switches applications on and off as modules."
+        links:
+          - label: "Talk to our team"
+            to: page:contact
+            query: { intent: general }
+      - id: ablauf
+        layout: steps
+        heading: How it works
+        intro: These four steps are built in the code. They run for your company as soon as the environments are installed.
+        items:
+          - title: Your company gets its own site
+            text: You request a company site. You follow its set-up in three visible steps. First the request is saved, then the site is ordered, then the set-up is finished. Your site has its own database.
+          - title: Your first administrator invites the team
+            text: The first administrator invites colleagues. Each invitation works only once and can be cancelled. Everyone signs in with {{IDENTITY_NAME}}.
+          - title: You decide who sees what
+            text: A role opens an action. An access rule narrows the records. A field permission hides single fields. Whoever grants rights can only grant rights they hold.
+          - title: You work, the AI prepares
+            text: The AI assistant suggests field values, summaries and translations. You check the preview and approve or reject. Every step goes into the log.
+      - id: sicherheit
+        layout: iconlist
+        heading: Security and data protection
+        intro: Security sits in the foundation, not on top. Here are five ground rules from the code. The details are on the [security and privacy](feature:security) page.
+        items:
+          - title: A separate database per company
+            icon: database
+            status: ready
+            text: No table is shared with another company. A session opens only for members of your company.
+          - title: Sign-in with {{IDENTITY_NAME}}
+            icon: key
+            status: ready
+            text: Passwords need at least 12 characters. Repeated failed attempts are slowed down. For sensitive actions the system asks you to sign in again.
+          - title: Hosting at a European cloud provider
+            icon: server
+            status: planned
+            text: Operation is planned at a European cloud provider. The environments are not installed yet.
+          - title: Audit history nobody can change
+            icon: log
+            status: ready
+            text: No entry can be edited, renamed, cancelled or deleted. Every AI call, approval and rejection is logged as well.
+          - title: Personal data under KVKK
+            icon: privacy
+            status: ready
+            text: KVKK is the Turkish data protection law. Every signed-in person can request a copy of their personal data. Identity numbers show only their last digits in views.
+        links:
+          - label: Visit the trust centre
+            to: page:trust
+      - id: vergleich
+        layout: comparison
+        heading: "{{PRODUCT_NAME}} or the usual patchwork"
+        intro: Many firms juggle spreadsheets, email chains and a large business suite at once. The {{PRODUCT_NAME}} column shows only what is in the code today. Planned items are marked as planned.
+        columns:
+          - Capability
+          - "{{PRODUCT_NAME}}"
+          - Spreadsheets and email
+          - Traditional ERP suite
+        rows:
+          - [A separate database per company, "yes", "no", partial]
+          - [Sign-in with passkeys over OIDC, "yes", "no", partial]
+          - [Permissions down to a single field, "yes", "no", "yes"]
+          - [AI changes only after human approval, "yes", "no", partial]
+          - [Audit history nobody can change, "yes", "no", partial]
+          - [All your data in one export package, "yes", partial, partial]
+          - [Open-source code, "yes", "no", partial]
+          - [Customer management and web shop, Planned, partial, "yes"]
+      - id: zahlen
+        layout: stats
+        heading: "{{PRODUCT_NAME}} in numbers"
+        intro: Counted on 25 December 2026 in the main branch of the product repository. The code also holds 27 OpenAPI contracts and 19 built-in tools for AI agents. The product interface speaks 2 languages.
+        items:
+          - value: "241"
+            title: API operations, described in OpenAPI contracts
+          - value: "9,970"
+            title: automated test cases in Python (approximately)
+          - value: "148"
+            title: of 235 planned tasks have a merged pull request
+          - value: "400"
+            title: merged pull requests in the main branch
+      - id: stimmen
+        layout: quotes
+        heading: Principles we build by
+        items:
+          - text: The AI suggests. A person decides. Every action is in the log.
+            title: Approval before effect
+            role: Principle of the AI layer
+          - text: Every interface is first described in an OpenAPI contract. A breaking change needs a new major version.
+            title: Contract first
+            role: Principle of the interfaces
+          - text: Every API operation has two mandatory tests. An anonymous call is refused. Another account's data stays invisible.
+            title: No operation without tests
+            role: Principle of security
       - id: fragen
         layout: faq
         heading: Common questions about the platform
@@ -64,6 +254,101 @@ translations:
         layout: legend
         heading: Etiketler ne anlatır?
         intro: Her bölümün bir etiketi vardır. Beş aşamanın kodu ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
+      - id: panel-alltag
+        layout: band
+        align: start
+        image: solutions-hero
+        heading: "Bütün uygulamalar için tek temel"
+        intro: "{{PRODUCT_NAME}} üzerindeki her uygulama aynı girişi kullanır. Aynı yetkiler ve aynı işlem kaydı da her uygulamada geçerlidir. Ekibiniz kuralları bir kez öğrenir. Modül, platforma eklenen bir uygulama parçasıdır. Şirketiniz uygulamaları modül olarak açar ve kapatır."
+        links:
+          - label: "Ekibimizle görüşün"
+            to: page:contact
+            query: { intent: general }
+      - id: ablauf
+        layout: steps
+        heading: Nasıl işler?
+        intro: Aşağıdaki dört adım kodda hazırdır. Ortamlar kurulunca bu adımlar şirketiniz için çalışır.
+        items:
+          - title: Şirketinize ayrı bir site açılır
+            text: Siz bir şirket sitesi istersiniz. Kurulumu üç adımda izlersiniz. Önce istek kaydedilir. Sonra site sipariş edilir. En son kurulum biter. Sitenizin kendi veri tabanı olur.
+          - title: İlk yönetici ekibi davet eder
+            text: Şirketin ilk yöneticisi çalışma arkadaşlarını davet eder. Her davet yalnız bir kez çalışır. Yönetici daveti iptal edebilir. Herkes {{IDENTITY_NAME}} ile giriş yapar.
+          - title: Kimin neyi göreceğini siz belirlersiniz
+            text: Rol, bir işlemin kapısını açar. Erişim kuralı, görülen kayıtları daraltır. Alan yetkisi, tek bir alanı gizleyebilir. Yönetici yalnız kendi sahip olduğu yetkiyi başkasına verebilir.
+          - title: Siz çalışırsınız, yapay zekâ hazırlar
+            text: Yapay zekâ asistanı alan değerleri, özetler ve çeviriler önerir. Siz önizlemeye bakarsınız. Sonra öneriyi onaylarsınız ya da reddedersiniz. Her adım işlem kaydına geçer.
+      - id: sicherheit
+        layout: iconlist
+        heading: Güvenlik ve veri koruma
+        intro: Güvenlik, ürünün temelinde yer alır. Aşağıda koddaki beş temel kural var. Ayrıntılar [güvenlik ve gizlilik](feature:security) sayfasındadır.
+        items:
+          - title: Her şirkete ayrı veri tabanı
+            icon: database
+            status: ready
+            text: Hiçbir tablo başka bir şirketle paylaşılmaz. Sistem oturumu yalnız şirketinizin üyelerine açar.
+          - title: "{{IDENTITY_NAME}} ile giriş"
+            icon: key
+            status: ready
+            text: Parola en az 12 karakter olur. Sistem art arda yapılan yanlış denemeleri yavaşlatır. Önemli işlemlerde sistem sizden yeniden giriş ister.
+          - title: Avrupa'da bir bulut sağlayıcısı
+            icon: server
+            status: planned
+            text: Bulut sağlayıcısı, sunucu kiralayan bir şirkettir. Ürünün Avrupa'da bir bulut sağlayıcısında çalışması planlandı. Ortamlar henüz kurulmadı.
+          - title: Kimsenin değiştiremediği işlem kaydı
+            icon: log
+            status: ready
+            text: Kimse işlem kaydındaki bir satırı değiştiremez, iptal edemez ya da silemez. Yapay zekânın her çağrısı da kayda geçer. Her onay ve her ret de kayda geçer.
+          - title: KVKK'ya göre kişisel veri
+            icon: privacy
+            status: ready
+            text: KVKK, Türkiye'nin kişisel verileri koruma kanunudur. Giriş yapan her kişi kişisel verilerinin bir kopyasını isteyebilir. Ekranlar kimlik numarasının yalnız son hanelerini gösterir.
+        links:
+          - label: Güven merkezine git
+            to: page:trust
+      - id: vergleich
+        layout: comparison
+        heading: "{{PRODUCT_NAME}} ile dağınık araçların karşılaştırması"
+        intro: Pek çok işletme tablolarla, e-postalarla ve büyük bir iş yazılımıyla aynı anda çalışır. Klasik ERP paketi, şirketin işlerini yöneten büyük bir yazılımdır. Bu tablodaki {{PRODUCT_NAME}} sütunu yalnız bugün kodda olanı gösterir. Planlanan özelliklerin yanında “Planlandı” yazar.
+        columns:
+          - Özellik
+          - "{{PRODUCT_NAME}}"
+          - Tablolar ve e-posta
+          - Klasik ERP paketi
+        rows:
+          - [Her şirkete ayrı veri tabanı, "yes", "no", partial]
+          - [OIDC ve geçiş anahtarıyla giriş, "yes", "no", partial]
+          - [Tek bir alana kadar yetki, "yes", "no", "yes"]
+          - [Yapay zekâ değişikliği ancak insan onayından sonra, "yes", "no", partial]
+          - [Kimsenin değiştiremediği işlem kaydı, "yes", "no", partial]
+          - [Bütün verileriniz tek bir pakette, "yes", partial, partial]
+          - [Açık kaynak kod, "yes", "no", partial]
+          - [Müşteri yönetimi ve web mağazası, Planlandı, partial, "yes"]
+      - id: zahlen
+        layout: stats
+        heading: "Rakamlarla {{PRODUCT_NAME}}"
+        intro: Bu rakamlar 25 Aralık 2026 Cuma günü sayıldı. Sayım, ürün kodunun ana dalında yapıldı. Ana dal, kodun onaylanmış ana sürümüdür. Kodda ayrıca 27 OpenAPI sözleşmesi var. OpenAPI, bir API'yi anlatan açık bir belge biçimidir. Kodda yapay zekâ için 19 hazır araç da var. Ürünün ekranları 2 dilde çalışır.
+        items:
+          - value: "241"
+            title: OpenAPI sözleşmelerinde anlatılan API işlemi
+          - value: "9.970"
+            title: Python ile yazılmış otomatik test (yaklaşık)
+          - value: "148"
+            title: 235 planlı görevden kodu birleştirilen görev
+          - value: "400"
+            title: ana dala birleştirilen değişiklik isteği
+      - id: stimmen
+        layout: quotes
+        heading: Ürünü bu ilkelerle kuruyoruz
+        items:
+          - text: Yapay zekâ önerir. Bir kişi karar verir. Her işlem kayda geçer.
+            title: Önce onay, sonra değişiklik
+            role: Yapay zekâ ilkesi
+          - text: Her API önce bir OpenAPI sözleşmesinde anlatılır. Eski kullanımı bozan bir değişiklik yeni bir ana sürüm ister.
+            title: Önce sözleşme
+            role: API ilkesi
+          - text: Her API işleminin iki zorunlu testi vardır. Sistem kimliği belli olmayan bir çağrıyı reddeder. Başka bir hesabın verisi görünmez kalır.
+            title: Testsiz API işlemi yok
+            role: Güvenlik ilkesi
       - id: fragen
         layout: faq
         heading: Platform hakkında sık sorulan sorular

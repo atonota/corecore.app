@@ -8,12 +8,11 @@ Taslak çevirilerdeki örnek bölümler de listededir.
 
 ## Site ayarları
 
-- Form adresi (`form_endpoint`) boş. Formlar hiçbir şey göndermez. Dosya: `src/site.config.mjs`
+- Form adresi (`form_endpoint`) boş. Site formların yerinde e-posta adresini gösterir. Dosya: `src/site.config.mjs`
 - Şirketin MERSİS numarası boş. Künye bu satırı göstermez. Dosya: `src/site.config.mjs`
 - Şirketin ticaret sicil numarası boş. Künye bu satırı göstermez. Dosya: `src/site.config.mjs`
 - Şirketi temsil eden kişilerin adları boş. Künye bu satırı göstermez. Dosya: `src/site.config.mjs`
 - İçerikten sorumlu kişinin adı boş. Künye bu satırı göstermez. Dosya: `src/site.config.mjs`
-- E-posta adresi boş. Site hiçbir sayfada e-posta adresi göstermez. Dosya: `src/site.config.mjs`
 - Telefon numarası boş. Site hiçbir sayfada telefon numarası göstermez. Dosya: `src/site.config.mjs`
 
 ## Bütünüyle örnek kayıtlar
@@ -76,4 +75,4 @@ Kişi fotoğrafları ayrıca önemlidir. Bu fotoğraflar bir ad, söz ya da gör
 - **Kıdemli DevOps Mühendisi** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/platform-operations.yaml`, bölüm: `bewerbung`
 - **Mid-Level Teknik Yazar** sayfasındaki **Hemen başvurun** bölümü örnektir. Bu çeviri taslaktır. Dosya: `src/content/jobs/technical-writing.yaml`, bölüm: `bewerbung`
 
-Toplam: 48 madde.
+Toplam: 47 madde.

@@ -99,6 +99,8 @@ export async function spilled(page: Page) {
     Array.from(document.querySelectorAll<HTMLElement>('body *'))
       .filter((el) => {
         if (el.closest('.table-wrap, svg, [hidden], .visually-hidden')) return false;
+        // A head photo is cropped on purpose and holds no text.
+        if (el.matches(':is(.hero-media, .page-head-media):has(.photo--detail), :is(.hero-media, .page-head-media) picture')) return false;
         const s = getComputedStyle(el);
         if (s.display === 'inline' || s.display === 'none' || el.clientWidth === 0) return false;
         return el.scrollWidth > el.clientWidth + 1;
@@ -110,12 +112,22 @@ export async function spilled(page: Page) {
 /** Pairs of standalone controls and headings whose boxes overlap. Nested elements are ignored. */
 export async function overlaps(page: Page) {
   return page.evaluate(() => {
+    // The part of an element that can be seen: what a scrolling ancestor (the open menu) clips away does not count.
+    const visible = (el: Element) => {
+      let { left, top, right, bottom } = el.getBoundingClientRect();
+      for (let p = el.parentElement; p; p = p.parentElement) {
+        if (p === document.body || !/auto|scroll/.test(getComputedStyle(p).overflowY)) continue;
+        const c = p.getBoundingClientRect();
+        [left, top, right, bottom] = [Math.max(left, c.left), Math.max(top, c.top), Math.min(right, c.right), Math.min(bottom, c.bottom)];
+      }
+      return { left, top, right, bottom, width: right - left, height: bottom - top };
+    };
     const items = Array.from(
       document.querySelectorAll<HTMLElement>(
         'header a, header button, main h1, main h2, main h3, main .btn, main summary, main input, main textarea, footer a',
       ),
     ).filter((el) => {
-      const r = el.getBoundingClientRect();
+      const r = visible(el);
       const s = getComputedStyle(el);
       return r.width > 1 && r.height > 1 && s.visibility !== 'hidden' && !el.closest('[hidden]');
     });
@@ -127,8 +139,8 @@ export async function overlaps(page: Page) {
         if (a.contains(b) || b.contains(a)) continue;
         // A label wraps its own input.
         if (a.closest('label') && a.closest('label') === b.closest('label')) continue;
-        const ra = a.getBoundingClientRect();
-        const rb = b.getBoundingClientRect();
+        const ra = visible(a);
+        const rb = visible(b);
         const x = Math.min(ra.right, rb.right) - Math.max(ra.left, rb.left);
         const y = Math.min(ra.bottom, rb.bottom) - Math.max(ra.top, rb.top);
         if (x > 1 && y > 1) {

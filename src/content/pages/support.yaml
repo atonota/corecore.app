@@ -10,14 +10,14 @@ translations:
     body: |
       Einen Support-Desk gibt es noch nicht, weil noch keine Umgebung installiert ist. Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
 
-      Das Formular auf dieser Seite ist eine Vorschau und sendet heute nichts. Technische Fragen stellen Sie öffentlich in unseren Code-Repositorys. Dort nützt die Antwort später auch anderen.
+      Technische Fragen stellen Sie öffentlich in unseren Code-Repositorys. Dort nützt die Antwort später auch anderen.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Support-Anfrage senden
-        intro: Das Formular ist noch nicht angeschlossen. Ihre Eingaben verlassen Ihr Gerät nicht. Feste Antwortzeiten gibt es noch nicht.
+        intro: Beschreiben Sie uns bitte, was Sie tun wollten und was passiert ist. Feste Antwortzeiten gibt es noch nicht.
       - id: wege
         layout: cards
         heading: Wege, die heute offen sind
@@ -179,14 +179,14 @@ translations:
     body: |
       There is no support desk yet, because no environment is installed yet. The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
 
-      The form on this page is a preview and sends nothing today. You can ask technical questions in public in our code repositories, where the answer may help someone else later on.
+      You can ask technical questions in public in our code repositories, where the answer may help someone else later on.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Send a support request
-        intro: The form is not connected yet. What you enter does not leave your device. There are no fixed response times yet.
+        intro: Please tell us what you wanted to do and what happened. There are no fixed response times yet.
       - id: wege
         layout: cards
         heading: Channels open today
@@ -348,14 +348,14 @@ translations:
     body: |
       Henüz hiçbir ortam kurulmadı. Bu yüzden bir destek masası da yok. Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak.
 
-      Bu sayfadaki form bir önizlemedir. Form bugün hiçbir şey göndermez. Teknik sorularınızı kod depolarımızda herkese açık olarak sorabilirsiniz. Oradaki yanıt ileride başkalarının da işine yarar.
+      Teknik sorularınızı kod depolarımızda herkese açık olarak sorabilirsiniz. Oradaki yanıt ileride başkalarının da işine yarar.
     sections:
       - id: anfrage
         layout: form
         form: support
         demo: true
         heading: Destek talebi gönderin
-        intro: Bu form henüz bağlı değil. Yazdıklarınız cihazınızdan çıkmaz. Belli bir yanıt süresi henüz yok.
+        intro: Ne yapmak istediğinizi ve ne olduğunu bize yazın. Belli bir yanıt süresi henüz yok.
       - id: wege
         layout: cards
         heading: Bugün açık olan yollar

@@ -1,33 +1,26 @@
 id: contact
 type: page
 owner: sales-lead
-image: contact-hero
+# On a phone the table and buttons in the screenshot looked like a part of the page.
+image: product-crm
+image_wide_only: true
 translations:
   de-DE:
     status: published
     title: Sprechen wir miteinander
     summary: "Vertrieb, Demo, Partnerschaft oder eine ganz andere Frage zu {{PRODUCT_NAME}}: Hier wählen Sie Ihr Anliegen und sehen, wie wir damit umgehen."
     body: |
-      Wählen Sie zuerst Ihr Anliegen. Das Formular zeigt daraufhin genau die Felder, die dazu passen. Das Formular ist noch nicht angeschlossen und sendet heute nichts. Feste Antwortzeiten gibt es noch nicht.
+      Wählen Sie zuerst Ihr Anliegen. Das Formular zeigt daraufhin genau die Felder, die dazu passen. Feste Antwortzeiten gibt es noch nicht.
+    mail:
+      summary: "Schreiben Sie uns eine E-Mail. Wir beantworten Fragen zu Vertrieb, Demo, Partnerschaft und {{PRODUCT_NAME}}."
+      lead: "Schreiben Sie uns Ihre Fragen zu {{PRODUCT_NAME}} per E-Mail."
+      body: "Nennen Sie uns bitte Ihr Anliegen. Unten steht zu jedem Anliegen ein Link, der die Betreffzeile schon ausfüllt. Feste Antwortzeiten gibt es noch nicht."
     sections:
       - id: formular
         layout: form
         form: contact
         demo: true
         heading: Ihre Anfrage
-      - id: wege
-        layout: cards
-        heading: Weitere Wege zu uns
-        items:
-          - title: Anschrift
-            icon: building
-            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Schreiben Sie uns per Post."
-          - title: Fragen zur Website
-            icon: link
-            text: Fragen und Fehler zu dieser Website können Sie als Issue auf GitHub melden. Ein Issue ist öffentlich.
-            link:
-              label: Issue auf GitHub melden
-              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: Was mit Ihrer Anfrage geschieht
@@ -53,31 +46,34 @@ translations:
             link:
               label: Zum Support
               to: page:support
+      - id: wege
+        layout: cards
+        heading: Weitere Wege zu uns
+        items:
+          - title: Anschrift
+            icon: building
+            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Schreiben Sie uns per Post."
+          - title: Fragen zur Website
+            icon: link
+            text: Fragen und Fehler zu dieser Website können Sie als Issue auf GitHub melden. Ein Issue ist öffentlich.
+            link:
+              label: Issue auf GitHub melden
+              href: "{{SITE_ISSUES_URL}}"
   en-GB:
     status: published
     title: Let's talk
     summary: "Sales, a demo, a partnership or a different question about {{PRODUCT_NAME}} altogether: choose your topic here and see how we handle it."
     body: |
-      Start by choosing your topic. The form then shows exactly the fields that belong to it. The form is not connected yet and sends nothing today. There are no fixed response times yet.
+      Start by choosing your topic. The form then shows exactly the fields that belong to it. There are no fixed response times yet.
+    mail:
+      summary: "Write us an email. We answer questions about sales, demos, partnerships and {{PRODUCT_NAME}}."
+      body: "Please tell us your topic. Below, each topic has a link that already fills in the subject line. There are no fixed response times yet."
     sections:
       - id: formular
         layout: form
         form: contact
         demo: true
         heading: Your enquiry
-      - id: wege
-        layout: cards
-        heading: Other ways to reach us
-        items:
-          - title: Address
-            icon: building
-            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Please write to us by post."
-          - title: Questions about the website
-            icon: link
-            text: You can report questions and errors about this website as an issue on GitHub. An issue is public.
-            link:
-              label: Report an issue on GitHub
-              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: What happens to your enquiry
@@ -103,31 +99,34 @@ translations:
             link:
               label: Go to support
               to: page:support
+      - id: wege
+        layout: cards
+        heading: Other ways to reach us
+        items:
+          - title: Address
+            icon: building
+            text: "{{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Please write to us by post."
+          - title: Questions about the website
+            icon: link
+            text: You can report questions and errors about this website as an issue on GitHub. An issue is public.
+            link:
+              label: Report an issue on GitHub
+              href: "{{SITE_ISSUES_URL}}"
   tr-TR:
     status: published
     title: Gelin, konuşalım
     summary: Konu satış, tanıtım, iş ortaklığı ya da {{PRODUCT_NAME}} hakkında başka bir soru olabilir. Burada konunuzu seçin ve sonraki adımı görün.
     body: |
-      Önce konunuzu seçin. Form, yalnız o konuya ait alanları önünüze getirir. Form henüz bağlı değil ve bugün hiçbir şey göndermez. Belli bir yanıt süresi henüz yok.
+      Önce konunuzu seçin. Form, yalnız o konuya ait alanları önünüze getirir. Belli bir yanıt süresi henüz yok.
+    mail:
+      summary: "Bize e-posta yazın. Satış, tanıtım, iş ortaklığı ve {{PRODUCT_NAME}} hakkındaki sorularınızı yanıtlarız."
+      body: "Aşağıdaki konulardan birini seçin. Konunun bağlantısı e-postanızın konu satırını doldurur. Belli bir yanıt süresi henüz yok."
     sections:
       - id: formular
         layout: form
         form: contact
         demo: true
         heading: Talebiniz
-      - id: wege
-        layout: cards
-        heading: Bize ulaşmanın diğer yolları
-        items:
-          - title: Adres
-            icon: building
-            text: "Adresimiz şudur: {{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Bize bu adrese posta ile yazabilirsiniz."
-          - title: Site hakkında sorular
-            icon: link
-            text: Bu siteyle ilgili soruları ve hataları GitHub'da bildirebilirsiniz. Bu bildirimin adı “issue” olur. Issue herkese açıktır.
-            link:
-              label: GitHub'da issue açın
-              href: "{{SITE_ISSUES_URL}}"
       - id: anliegen
         layout: cards
         heading: Talebiniz bize ulaşınca ne olur?
@@ -153,3 +152,16 @@ translations:
             link:
               label: Destek sayfasına gidin
               to: page:support
+      - id: wege
+        layout: cards
+        heading: Bize ulaşmanın diğer yolları
+        items:
+          - title: Adres
+            icon: building
+            text: "Adresimiz şudur: {{COMPANY_NAME}}, {{COMPANY_ADDRESS}}. Bize bu adrese posta ile yazabilirsiniz."
+          - title: Site hakkında sorular
+            icon: link
+            text: Bu siteyle ilgili soruları ve hataları GitHub'da bildirebilirsiniz. Bu bildirimin adı “issue” olur. Issue herkese açıktır.
+            link:
+              label: GitHub'da issue açın
+              href: "{{SITE_ISSUES_URL}}"

@@ -76,7 +76,7 @@ translations:
         intro: Der Code für diese Schritte ist zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert.
         items:
           - title: Anfrage senden
-            text: Sie schreiben uns über das Kontaktformular und wählen das Thema „Partnerschaft“.
+            text: Sie schreiben uns über die Kontaktseite und wählen das Thema „Partnerschaft“.
           - title: Eigene Site
             text: Ihr Unternehmen erhält eine eigene Site. Ihre Leute bekommen die Rollen Reseller Admin oder Reseller-Assistenz.
           - title: Kunden anfragen
@@ -169,7 +169,7 @@ translations:
         intro: The code for these steps is merged and tested. The environments are not installed yet.
         items:
           - title: Send a request
-            text: You write to us through the contact form and choose the topic “Partnership”.
+            text: You write to us through the contact page and choose the topic “Partnership”.
           - title: Your own site
             text: Your company gets its own site. Your people receive the roles Reseller Admin or Reseller Assistant.
           - title: Request customers
@@ -262,7 +262,7 @@ translations:
         intro: Bu adımların kodu birleştirildi ve test edildi. Ortamlar henüz kurulmadı.
         items:
           - title: İstek gönderin
-            text: Bize iletişim formundan yazın. Konu olarak “İş ortaklığı” seçeneğini seçin.
+            text: Bize iletişim sayfasından yazın. Konu olarak “İş ortaklığı” seçeneğini seçin.
           - title: Kendi siteniz
             text: Şirketiniz kendi sitesini alır. Çalışanlarınız bayi yöneticisi ya da bayi yardımcısı rolünü alır.
           - title: Müşteri isteyin

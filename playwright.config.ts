@@ -46,7 +46,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
   },
   webServer: [
-    { command: `node scripts/serve.mjs --dir dist --port ${PORT}`, url: BASE_URL, reuseExistingServer: false, timeout: 30_000 },
+    { command: `node scripts/serve.mjs --dir ${process.env.OUT_DIR || 'dist'} --port ${PORT}`, url: BASE_URL, reuseExistingServer: false, timeout: 30_000 },
     { command: `node scripts/serve.mjs --dir dist-pseudo --port ${PORT + 1}`, url: PSEUDO_URL, reuseExistingServer: false, timeout: 30_000 },
   ],
   projects: [

@@ -4,6 +4,8 @@ import Base from '../layouts/Base.astro';
 import Section from '../components/Section.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Photo from '../components/Photo.astro';
+import MailHead from '../components/MailHead.astro';
+import MailLink from '../components/MailLink.astro';
 import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
 import PhotoBand from '../components/blocks/PhotoBand.astro';
@@ -15,6 +17,7 @@ import { getModel, href, resolver, type Route } from '../lib/site';
 import { fill, plain, renderRich, metaDescription } from '../lib/text.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
 import { routeDates, isArticle } from '../lib/seo';
+import { HAS_FORM, labelKey } from '../lib/mail.mjs';
 
 export async function getStaticPaths() {
   const model = await getModel();
@@ -33,7 +36,9 @@ const title = isHome
   ? t(locale, 'meta.home_title', { product: PRODUCT_NAME })
   : t(locale, 'meta.page_title', { page: plain(tr.title), product: PRODUCT_NAME });
 const sections: any[] = tr.sections ?? [];
-const pageLabel = (r: Route) => (r.type === 'page' ? t(locale, `page.${r.id}`) : plain(r.tr.title));
+// The thank-you page: thanks belong to a message that arrived, so without a form it names the address instead.
+const mailOnly = !HAS_FORM && ['contact', 'thank_you'].includes(route.id) && !isDetail;
+const pageLabel = (r: Route) => (r.type === 'page' ? t(locale, labelKey(r.id)) : plain(r.tr.title));
 
 // Eyebrow above the title of detail pages: customer, kind or type.
 let eyebrow = '';
@@ -146,7 +151,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
         <div class="wrap hero-grid">
           <div class="hero-text">
             <h1 id="hero-title">{fill(tr.title)}</h1>
-            <p class="lead">{fill(tr.summary)}</p>
+            <p class="lead">{fill(tr.lead ?? tr.summary)}</p>
             <p class="notice-row">
               <span>{t(locale, 'home.status_notice', { product: PRODUCT_NAME })}</span>
             </p>
@@ -176,7 +181,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
       </section>
     ) : (
       <section
-        class:list={['page-head', (firstListIndex === 0 || isDetail || route.id === 'site_map') && 'page-head--joined', record.image && 'page-head--media']}
+        class:list={['page-head', (firstListIndex === 0 || isDetail || route.id === 'site_map') && 'page-head--joined', record.image && 'page-head--media', route.key === 'page:contact' && 'page-head--contact']}
         data-demo={record.demo ? '' : undefined}
       >
         <div class="wrap">
@@ -186,7 +191,7 @@ const nextTint = () => tintIndex++ % 2 === 1;
               {eyebrow && <p class="eyebrow">{eyebrow}</p>}
               <h1>{fill(tr.title)}</h1>
               <div class="lead-block">
-                <p class="lead">{fill(tr.summary)}</p>
+                <p class="lead">{fill(tr.lead ?? tr.summary)}</p>
                 {listingType && tr.body && <div class="lead-rich" set:html={renderRich(tr.body, resolve, { headingLevel: 2 })} />}
                 {byline && (
                   <p class="notice-row byline">
@@ -209,10 +214,12 @@ const nextTint = () => tintIndex++ % 2 === 1;
                   </p>
                 )}
               </div>
+              {route.key === 'page:contact' && <MailHead locale={locale} />}
+              {mailOnly && route.id === 'thank_you' && <MailLink />}
             </div>
             {record.image && (
-              <div class="page-head-media">
-                <Photo id={record.image} locale={locale} variant="head" priority />
+              <div class:list={['page-head-media', record.image_wide_only && 'page-head-media--wide-only']}>
+                <Photo id={record.image} locale={locale} variant="head" priority wideOnly={record.image_wide_only} />
               </div>
             )}
           </div>

@@ -8,7 +8,7 @@ const LOCALES = ['de-DE', 'en-GB', 'tr-TR'];
 const SETTINGS = {
   'COMPANY.demo': 'Şirket bilgileri (`COMPANY`) örnek değerler taşıyor.',
   'CONTACT_CHANNELS.demo': 'İletişim kanalları (`CONTACT_CHANNELS`) örnek değerler taşıyor.',
-  'CONTACT_CHANNELS.form_endpoint': 'Form adresi (`form_endpoint`) boş. Formlar hiçbir şey göndermez.',
+  'CONTACT_CHANNELS.form_endpoint': 'Form adresi (`form_endpoint`) boş. Site formların yerinde e-posta adresini gösterir.',
   'COMPANY.legal_company_name': 'Şirketin yasal adı boş.',
   'COMPANY.registered_address': 'Şirketin kayıtlı adresi boş.',
   'COMPANY.tax_office': 'Şirketin vergi dairesi boş.',

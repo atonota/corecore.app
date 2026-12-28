@@ -48,7 +48,9 @@ for (const p of listingPages) {
       const count = page.locator('main p.count').first();
       await expect(count).toHaveText(expected);
       const gap = await page.evaluate(() => {
-        const head = document.querySelector('.page-head .lead-block')!.getBoundingClientRect().bottom;
+        // Below 60rem the photo follows the text, so the head ends with the photo there.
+        const narrow = !matchMedia('(min-width: 60rem)').matches;
+        const head = ((narrow && document.querySelector('.page-head-media')) || document.querySelector('.page-head .lead-block')!).getBoundingClientRect().bottom;
         const card = document.querySelector('main :is(.chips, .card, table.jobs, .list-empty)')!.getBoundingClientRect().top;
         const probe = document.createElement('div');
         probe.style.paddingTop = matchMedia('(min-width: 60rem)').matches ? 'var(--sp-9)' : 'var(--sp-7)';
@@ -206,9 +208,9 @@ test('12. theme button lives in the menu at narrow widths and in the header on w
   await expect(theme).toBeVisible();
   expect(await theme.evaluate((el) => !!el.closest('#site-menu'))).toBe(true);
   await expect(theme).toContainText(messages['de-DE']['theme.to_light']);
-  // Logo, primary action and menu button keep their room in the top rows.
+  // Logo, menu button and the conversation button in the open menu keep their room.
   const boxes = await page.evaluate(() =>
-    ['.brand', '.header-cta', '#menu-button'].map((s) => document.querySelector(s)!.getBoundingClientRect().width),
+    ['.brand', '.menu-cta', '#menu-button'].map((s) => document.querySelector(s)!.getBoundingClientRect().width),
   );
   for (const w of boxes) expect(w).toBeGreaterThan(40);
   await page.setViewportSize({ width: 1366, height: 900 });
@@ -273,7 +275,10 @@ for (const p of PAGES.filter((x) => x.type !== 'page')) {
       await open(page, p.url);
       const gap = await page.evaluate(() => {
         const head = document.querySelector('.page-head')!;
-        const lead = head.querySelector('.lead-block')!.getBoundingClientRect().bottom;
+        // Below 60rem the photo follows the text, so the head ends with the photo there, if the photo is shown.
+        const narrow = !matchMedia('(min-width: 60rem)').matches;
+        const media = head.querySelector<HTMLElement>('.page-head-media');
+        const lead = ((narrow && media?.offsetHeight && media) || head.querySelector('.lead-block')!).getBoundingClientRect().bottom;
         let next = head.nextElementSibling as HTMLElement | null;
         while (next && !next.matches('section')) next = next.nextElementSibling as HTMLElement | null;
         const first = (next!.querySelector('.prose > *, .wrap > :not(.visually-hidden)') as HTMLElement).getBoundingClientRect().top;

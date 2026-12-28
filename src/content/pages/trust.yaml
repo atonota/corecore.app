@@ -120,7 +120,7 @@ translations:
         align: center
         image: guide-data
         heading: "Ihre Datenschutzfragen verdienen genaue Antworten"
-        intro: "Ihre Datenschutzbeauftragten wollen es schwarz auf weiß? Gut so. Die Seite zu Sicherheit und Datenschutz nennt jede Schutzmaßnahme mit ihrem Stand. Das Kontaktformular ist noch nicht angeschlossen und sendet heute nichts."
+        intro: "Ihre Datenschutzbeauftragten wollen es schwarz auf weiß? Gut so. Die Seite zu Sicherheit und Datenschutz nennt jede Schutzmaßnahme mit ihrem Stand."
         links:
           - label: "Sicherheit und Datenschutz ansehen"
             to: feature:security
@@ -223,7 +223,7 @@ translations:
       - id: website
         layout: prose
         heading: Diese Website
-        intro: Ohne Ihre Einwilligung setzt diese Website keine Cookies und lädt keine Skripte anderer Unternehmen. Mit Ihrer Einwilligung lädt sie Google Analytics, Yandex Metrica und Microsoft Clarity über den Google Tag Manager. Die Formulare sind noch nicht angeschlossen und senden nichts. Wo die Website gehostet wird, steht im Datenschutzhinweis.
+        intro: Ohne Ihre Einwilligung setzt diese Website keine Cookies und lädt keine Skripte anderer Unternehmen. Mit Ihrer Einwilligung lädt sie Google Analytics, Yandex Metrica und Microsoft Clarity über den Google Tag Manager. Wo die Website gehostet wird, steht im Datenschutzhinweis.
         links:
           - label: Datenschutzhinweis lesen
             to: page:privacy
@@ -344,7 +344,7 @@ translations:
         align: center
         image: guide-data
         heading: "Your data protection questions deserve precise answers"
-        intro: "Does your data protection officer want everything in writing? Good. The security and privacy page lists every safeguard with its status. The contact form is not connected yet and sends nothing today."
+        intro: "Does your data protection officer want everything in writing? Good. The security and privacy page lists every safeguard with its status."
         links:
           - label: "See security and privacy"
             to: feature:security
@@ -447,7 +447,7 @@ translations:
       - id: website
         layout: prose
         heading: This website
-        intro: Without your consent, this website sets no cookies and loads no scripts from other companies. With your consent, it loads Google Analytics, Yandex Metrica and Microsoft Clarity through Google Tag Manager. The forms are not connected yet and send nothing. The privacy notice says where the website is hosted.
+        intro: Without your consent, this website sets no cookies and loads no scripts from other companies. With your consent, it loads Google Analytics, Yandex Metrica and Microsoft Clarity through Google Tag Manager. The privacy notice says where the website is hosted.
         links:
           - label: Read the privacy notice
             to: page:privacy
@@ -568,7 +568,7 @@ translations:
         align: center
         image: guide-data
         heading: "Veri koruma sorularınız net yanıtları hak ediyor"
-        intro: Veri koruma sorumlunuz her şeyi yazılı görmek isteyebilir. Güvenlik ve gizlilik sayfası her önlemi durumuyla birlikte gösterir. İletişim formu henüz bağlı değil. Form bugün hiçbir şey göndermez.
+        intro: Veri koruma sorumlunuz her şeyi yazılı görmek isteyebilir. Güvenlik ve gizlilik sayfası her önlemi durumuyla birlikte gösterir.
         links:
           - label: "Güvenlik ve gizliliği inceleyin"
             to: feature:security
@@ -671,7 +671,7 @@ translations:
       - id: website
         layout: prose
         heading: Bu web sitesi
-        intro: Rıza vermezseniz bu site çerez kullanmaz. Site başka şirketlerin betiklerini de yüklemez. Rıza verirseniz site Google Tag Manager ile üç analiz aracı yükler. Araçlar Google Analytics, Yandex Metrica ve Microsoft Clarity'dir. Formlar henüz bağlı değil ve hiçbir şey göndermez. Sitenin nerede barındırıldığı gizlilik bildiriminde yazılıdır.
+        intro: Rıza vermezseniz bu site çerez kullanmaz. Site başka şirketlerin betiklerini de yüklemez. Rıza verirseniz site Google Tag Manager ile üç analiz aracı yükler. Araçlar Google Analytics, Yandex Metrica ve Microsoft Clarity'dir. Sitenin nerede barındırıldığı gizlilik bildiriminde yazılıdır.
         links:
           - label: Gizlilik bildirimini okuyun
             to: page:privacy

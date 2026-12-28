@@ -72,7 +72,7 @@ Taslak çevirilerdeki örnek bölümler de listededir. Fotoğraflar da listededi
 Site yalnız gerçek bilgi taşır. Bu, site sahibinin 26 Aralık 2026 Cumartesi günkü kararıdır. Arama motorları ve yapay zekâ botları yayındaki her şeyi okur. Bu yüzden derleme örnek içeriği dışarıda bırakır. Derleme şu kurallara uyar:
 
 - `demo: true` taşıyan kaydın sayfası derlenmez. Bu kayıt site haritasında, `llms.txt` dosyasında, haber akışında, menüde ve kartlarda da görünmez.
-- `demo: true` taşıyan bölüm derlenmez. Form bölümü bu kuralın dışındadır. Formun sayfası formun bir şey göndermediğini yazar.
+- `demo: true` taşıyan bölüm derlenmez. Form bölümü bu kuralın dışındadır. Form adresi boşken site formun yerinde e-posta adresini gösterir.
 - Bir cümle derlenmeyen bir sayfaya bağlantı veriyorsa derleme o cümleyi atar. O sayfaya giden düğme de çıkar.
 - Örnek şirket bilgisi alt bilgide görünmez.
 - Geliştirme sunucusu (`npm run dev`) örnek içeriği yine gösterir.
@@ -181,9 +181,15 @@ Yatırımcının adı ve projedeki rolü gerçektir. Şirket sayfasındaki `inve
 
 ## Formların adresini girmek
 
-Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür sayfasını açar.
+Bugün form adresi boştur. Bu yüzden site hiçbir sayfada form göstermez. Site formun yerinde e-posta adresini gösterir. Adres `src/site.config.mjs` dosyasındadır. Adresi `CONTACT_CHANNELS` bölümündeki `email` alanında değiştirirsiniz.
 
-Gerçek bir form adresiniz olunca adresi `src/site.config.mjs` dosyasına yazın. Adresi `CONTACT_CHANNELS` bölümündeki `form_endpoint` alanına yazın. Sonra aynı bölümdeki `demo: true` satırını silin. Bundan sonra formlar bu adrese gönderilir.
+Bazı kayıtlarda `mail` bölümü vardır. Site bu bölümdeki metni yalnız form adresi boşken gösterir. Form adresi dolunca site asıl metni gösterir.
+
+Gerçek bir form adresiniz olunca adresi `src/site.config.mjs` dosyasına yazın. Adresi `CONTACT_CHANNELS` bölümündeki `form_endpoint` alanına yazın. Bundan sonra formlar geri gelir ve bu adrese gönderilir. Teşekkür sayfası yalnız mesaj ulaşınca açılır. Mesaj ulaşmazsa ziyaretçinin yazdıkları sayfada kalır.
+
+Önce gizlilik bildirimindeki “E-posta ile iletişim” bölümünü değiştirin. O bölüm bugün sitede form olmadığını söyler. Bölüm değişmeden site derlenmez.
+
+Formları `npm run test:form` komutu dener. Komut `dist-form` klasörüne ayrı bir derleme yapar. Deneme sırasında hiçbir mesaj dışarı gitmez.
 
 ### Onay kutuları
 
@@ -312,7 +318,7 @@ Bazı bölümler ekranın tamamını kaplayan bir fotoğrafla gelir. Fotoğrafı
 
 Bu bantlar şu sayfalarda vardır:
 
-- Ana sayfada iki bant vardır.
+- Ana sayfada bir bant vardır. Platform sayfasında da bir bant vardır.
 - Şirket sayfasında iki bant vardır.
 - Ürünler, hizmetler, çözümler, müşteri hikâyeleri, kaynaklar, haberler, kariyer, yatırımcı ilişkileri, güven merkezi, iş ortaklığı, sorumluluk, kurumsal yönetim, tedarikçiler ve destek sayfalarında birer bant vardır.
 - İletişim, etik bildirim, erişilebilirlik, yasal sayfalar, site haritası ve teşekkür sayfasında bant yoktur. Bu sayfalar bir işi bitirmek için açılır. Bant okuru bu işten uzaklaştırır.

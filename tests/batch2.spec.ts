@@ -6,6 +6,7 @@ import { DETAILS } from '../src/data/registry.mjs';
 import { prefixOf } from '../src/lib/model.mjs';
 import { SITE_BASE } from '../src/site.config.mjs';
 import { findBanned } from '../scripts/white-label-guard.mjs';
+import { FORM_ON, NEEDS_FORM } from './form-state';
 
 // Batch 2 (owner's feedback, 1 December 2026): branded checkbox, one radius and spacing scale for
 // cards and controls, levelled job titles with redirects, question headings in the reader's voice.
@@ -13,7 +14,8 @@ import { findBanned } from '../scripts/white-label-guard.mjs';
 const url = (key: string, locale: string) => model.get(key, locale).url as string;
 
 // ---------- Branded checkbox ----------
-test.describe('checkbox', () => {
+test.describe('checkbox', { tag: '@form' }, () => {
+  test.skip(!FORM_ON, NEEDS_FORM);
   for (const scheme of ['light', 'dark'] as const) {
     test(`consent checkbox: token box, drawn check, clear gap, aligned to the first line, space before the link (${scheme})`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
@@ -109,7 +111,7 @@ test.describe('checkbox', () => {
 });
 
 // ---------- One radius and spacing scale ----------
-test('cards share one radius and padding; form controls share one control radius', async ({ page }) => {
+test('cards share one radius and padding', async ({ page }) => {
   const tokens = readFileSync('src/styles/tokens.css', 'utf8');
   expect(tokens).toMatch(/--card-radius:/);
   expect(tokens).toMatch(/--control-radius:/);
@@ -128,9 +130,13 @@ test('cards share one radius and padding; form controls share one control radius
   }
   expect([...radii]).toEqual([[...radii][0]]);
   expect([...pads]).toEqual([[...pads][0]]);
+});
+
+test('form controls share one control radius', { tag: '@form' }, async ({ page }) => {
+  test.skip(!FORM_ON, NEEDS_FORM);
   await open(page, 'de/kontakt');
   const controls = await page.evaluate(() =>
-    Array.from(document.querySelectorAll('form :is(input:not([type="radio"], [type="checkbox"]), textarea, [role="combobox"])')).map((el) => getComputedStyle(el).borderTopLeftRadius),
+    Array.from(document.querySelectorAll('form :is(input:not([type="radio"], [type="checkbox"], [type="hidden"]), textarea, [role="combobox"])')).map((el) => getComputedStyle(el).borderTopLeftRadius),
   );
   expect(new Set(controls).size).toBe(1);
 });
@@ -228,7 +234,8 @@ test('Turkish question headings about what the reader does use the first person;
 
 // ---------- Form field surface (TUR4.md section 9) ----------
 for (const scheme of ['light', 'dark'] as const) {
-  test(`form fields have their own surface, never the page or card colour, with a 3:1 border (${scheme})`, async ({ page }) => {
+  test(`form fields have their own surface, never the page or card colour, with a 3:1 border (${scheme})`, { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, NEEDS_FORM);
     await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
     await open(page, 'de/kontakt');
     const read = await page.evaluate(() => {

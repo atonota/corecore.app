@@ -69,7 +69,7 @@ translations:
           - title: "Darf die KI Preise oder Bestellungen ändern?"
             text: "Nicht ohne Sie. Auf der Plattform ist jede schreibende Aktion der KI ein Vorschlag. Sie wird erst nach der Freigabe einer angemeldeten Person ausgeführt."
           - title: "Kann ich heute schon mitreden?"
-            text: "Gern. Schreiben Sie uns Ihre Wünsche an einen Webshop über das Kontaktformular. Den Fahrplan der Plattform finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}de/ressourcen/fahrplan)."
+            text: "Gern. Schreiben Sie uns Ihre Wünsche an einen Webshop über die [Kontaktseite](page:contact). Den Fahrplan der Plattform finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}de/ressourcen/fahrplan)."
       - id: start
         layout: cta
         heading: "Erzählen Sie uns, wie Sie verkaufen"
@@ -145,7 +145,7 @@ translations:
           - title: "Can the AI change prices or orders?"
             text: "Not without you. On the platform, every AI action that writes data is a proposal. It runs only after approval from a signed-in person."
           - title: "Can I have a say now?"
-            text: "Yes, please do. Send us your ideas for a webshop through the contact form. The platform roadmap is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}en-gb/resources/roadmap)."
+            text: "Yes, please do. Send us your ideas for a webshop through the [contact page](page:contact). The platform roadmap is on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}en-gb/resources/roadmap)."
       - id: start
         layout: cta
         heading: "Tell us how you sell"
@@ -221,7 +221,7 @@ translations:
           - title: "Yapay zekâ fiyatları ya da siparişleri değiştirebilecek mi?"
             text: "Sizin onayınız olmadan değiştiremez. Platformda yapay zekânın her değişikliği bir öneridir. Öneri, giriş yapmış bir kişi onay verince uygulanır."
           - title: "Şimdiden söz sahibi olabilir miyim?"
-            text: "Elbette. Webshop ile ilgili isteklerinizi iletişim formuyla bize yazın. Platformun yol haritası [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) sitesindedir."
+            text: "Elbette. Webshop ile ilgili isteklerinizi [iletişim sayfasından](page:contact) bize yazın. Platformun yol haritası [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}tr/kaynaklar/yol-haritasi) sitesindedir."
       - id: start
         layout: cta
         heading: "Bize nasıl satış yaptığınızı anlatın"

@@ -36,7 +36,7 @@ translations:
         heading: Ablauf der Aufnahme
         items:
           - title: Angebot senden
-            text: Sie beschreiben Ihre Leistung über das Kontaktformular und wählen das Thema „Lieferanten“.
+            text: Sie beschreiben Ihre Leistung über die Kontaktseite und wählen das Thema „Lieferanten“.
           - title: Prüfung
             text: Wir prüfen Angebot, Sicherheitsmaßnahmen und Datenschutz und melden uns, wenn Fragen offen sind.
           - title: Vertrag
@@ -91,7 +91,7 @@ translations:
         heading: How onboarding works
         items:
           - title: Send a proposal
-            text: You describe your service through the contact form and choose the topic “Suppliers”.
+            text: You describe your service through the contact page and choose the topic “Suppliers”.
           - title: Review
             text: We review your proposal, your security measures and data protection, and get back to you if questions remain.
           - title: Contract
@@ -146,7 +146,7 @@ translations:
         heading: Kabul süreci
         items:
           - title: Teklif gönderin
-            text: Hizmetinizi iletişim formundan anlatın. Konu olarak “Tedarikçiler” seçeneğini seçin.
+            text: Hizmetinizi iletişim sayfasından anlatın. Konu olarak “Tedarikçiler” seçeneğini seçin.
           - title: İnceleme
             text: Teklifinizi, güvenlik önlemlerinizi ve veri korumayı inceleriz. Sorumuz olursa size yazarız.
           - title: Sözleşme

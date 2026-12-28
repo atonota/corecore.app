@@ -1,5 +1,6 @@
 // Site model: turns the page registry and the content records into the list of published routes.
 // Pure JavaScript with no Astro imports, so the site and the tests compute the same routes.
+import { assertPrivacyFitsForm, contactState } from './mail.mjs';
 import { PAGES, DETAILS, LOCALES, LOCALE_CODES, DEFAULT_LOCALE } from '../data/registry.mjs';
 
 /** Listing pages that must not be published without at least one published child. */
@@ -35,7 +36,7 @@ const targetKey = (target) => target.split('#')[0].split('?')[0];
  * - A record marked demo (the whole record is invented) is treated as a draft in every language,
  *   so it gets no page, no sitemap entry, no llms.txt line, no feed item, no card and no menu link.
  * - A section marked demo is left out. A form section stays: it is marked demo only because no form
- *   address is set, and the page says in words that the form sends nothing yet.
+ *   address is set, and the page shows the e-mail address in its place (src/lib/mail.mjs).
  * - Links to a hidden record are removed: a link object goes, and in running text the whole sentence
  *   with the link goes, because a sentence that sends the reader to a missing page is no longer true.
  *   A band or call-to-action section that only pointed to a hidden page goes as well.
@@ -89,13 +90,23 @@ export function withoutDemo(collections) {
   return Object.fromEntries(Object.entries(collections).map(([name, records]) => [name, (records || []).map(cleanRecord)]));
 }
 
+/** Every record with the texts of the current contact state: e-mail address or form (src/lib/mail.mjs). */
+const withContactState = (collections) =>
+  Object.fromEntries(
+    Object.entries(collections).map(([name, records]) => [
+      name,
+      (records || []).map((r) => (r.translations ? { ...r, translations: Object.fromEntries(Object.entries(r.translations).map(([locale, tr]) => [locale, tr && contactState(tr)])) } : r)),
+    ]),
+  );
+
 /**
  * Build the model.
  * @param {Record<string, any[]>} collections record data by collection name (pages, products, features, services, solutions, stories, resources, jobs)
  * @param {{ demo?: boolean }} [options] demo: true keeps sample content (dev server only); production builds and tests leave it out
  */
 export function buildModel(input, { demo = false } = {}) {
-  const collections = demo ? input : withoutDemo(input);
+  const collections = withContactState(demo ? input : withoutDemo(input));
+  assertPrivacyFitsForm(collections.pages || []);
   const routes = [];
   const byKey = new Map();
   const records = new Map();

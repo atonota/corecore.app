@@ -4,6 +4,7 @@
 home-hero:
   file: screens/home-hero.jpg
   focus: 50% 0%
+  detail: [556, 340]
   alt:
     de-DE: Vorschlag in AI Studio wartet auf Freigabe. Beispieldaten.
     en-GB: AI Studio proposal awaiting approval. Sample data.
@@ -18,6 +19,7 @@ home-hero:
 products-hero:
   file: screens/products-hero.jpg
   focus: 50% 0%
+  detail: [295, 140]
   alt:
     de-DE: Startseite „Ausstehend“ des Panels. Beispieldaten.
     en-GB: Panel home page 'Pending'. Sample data.
@@ -32,6 +34,7 @@ products-hero:
 services-hero:
   file: screens/services-hero.jpg
   focus: 50% 0%
+  detail: [325, 255]
   alt:
     de-DE: Formular für allgemeine Einstellungen. Beispieldaten.
     en-GB: "General settings form: language and region, time zone, date, time and number formats, and session. Sample data."
@@ -46,6 +49,7 @@ services-hero:
 solutions-hero:
   file: screens/solutions-hero.jpg
   focus: 50% 0%
+  detail: [295, 110]
   alt:
     de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Beispieldaten.
     en-GB: Leave requests list with status filters and one pending request in a table. Sample data.
@@ -60,6 +64,7 @@ solutions-hero:
 customers-hero:
   file: screens/customers-hero.jpg
   focus: 50% 0%
+  detail: [290, 105]
   alt:
     de-DE: Wiederverkäuferansicht der Kundenseite. Beispieldaten.
     en-GB: Reseller view of the Customers page. Sample data.
@@ -74,6 +79,7 @@ customers-hero:
 resources-hero:
   file: screens/resources-hero.jpg
   focus: 50% 0%
+  detail: [545, 215, 400]
   alt:
     de-DE: Startansicht von AI Studio. Türkische Oberfläche. Beispieldaten.
     en-GB: AI Studio start screen. Turkish interface. Sample data.
@@ -88,6 +94,7 @@ resources-hero:
 company-hero:
   file: screens/company-hero.jpg
   focus: 50% 0%
+  detail: [290, 90]
   alt:
     de-DE: Verwaltungsseite. Beispieldaten.
     en-GB: "Administration page: user list with active and disabled users, an Invite button and the roles section. Sample data."
@@ -102,6 +109,7 @@ company-hero:
 trust-hero:
   file: screens/trust-hero.jpg
   focus: 50% 0%
+  detail: [550, 215]
   alt:
     de-DE: Vorschlag mit hohem Risiko. Beispieldaten.
     en-GB: High-risk proposal. Sample data.
@@ -116,6 +124,7 @@ trust-hero:
 support-hero:
   file: screens/support-hero.jpg
   focus: 50% 0%
+  detail: [70, 100]
   alt:
     de-DE: Befehlsfeld im Suchmodus mit gefundenen Datensätzen zur Suche „örnek veri“ (Beispieldaten). Beispieldaten.
     en-GB: Command field in search mode with matching records for the query 'örnek veri' (sample data). Sample data.
@@ -144,6 +153,7 @@ contact-hero:
 news-hero:
   file: screens/news-hero.jpg
   focus: 50% 0%
+  detail: [295, 140]
   alt:
     de-DE: Startseite mit einem Zähler für ungelesene Benachrichtigungen in der oberen Leiste. Beispieldaten.
     en-GB: Home page with an unread notifications counter showing 3 in the top bar. Sample data.
@@ -158,6 +168,7 @@ news-hero:
 careers-hero:
   file: screens/careers-hero.jpg
   focus: 50% 0%
+  detail: [330, 255]
   alt:
     de-DE: Datensatzformular eines Beispieldatensatzes. Beispieldaten.
     en-GB: "Record form for a sample record: title, description and linked record fields, draft status and a Save button. Sample data."
@@ -172,6 +183,7 @@ careers-hero:
 partners-hero:
   file: screens/partners-hero.jpg
   focus: 50% 0%
+  detail: [290, 105]
   alt:
     de-DE: Kundenseite für die Rolle Reseller Assistant. Beispieldaten.
     en-GB: Customers page for the Reseller Assistant role. Sample data.
@@ -186,6 +198,7 @@ partners-hero:
 suppliers-hero:
   file: screens/suppliers-hero.jpg
   focus: 50% 0%
+  detail: [290, 240]
   alt:
     de-DE: Seite Datenübertragung. Beispieldaten.
     en-GB: "Data transfer page: import records from a file, export a list, and request a copy of your personal data. Sample data."
@@ -200,6 +213,7 @@ suppliers-hero:
 responsibility-hero:
   file: screens/responsibility-hero.jpg
   focus: 50% 0%
+  detail: [325, 420]
   alt:
     de-DE: "Einstellungen zum Markenauftritt: Logo hochladen sowie Haupt- und Akzentfarbe. Beispieldaten."
     en-GB: "Branding settings: logo upload and primary and accent colours. Sample data."
@@ -214,6 +228,7 @@ responsibility-hero:
 governance-hero:
   file: screens/governance-hero.jpg
   focus: 50% 0%
+  detail: [290, 290]
   alt:
     de-DE: Verwaltungsseite, gescrollt zu Benutzerberechtigungen, Zugriffsregeln und Änderungsprotokoll. Beispieldaten.
     en-GB: Administration page scrolled to user permissions, access rules and the change log. Sample data.
@@ -228,6 +243,7 @@ governance-hero:
 investors-hero:
   file: screens/investors-hero.jpg
   focus: 50% 0%
+  detail: [295, 140]
   alt:
     de-DE: "Startseite ohne offene Freigaben: Statt der Freigabekarte erscheint ein Hinweis auf den leeren Zustand. Beispieldaten."
     en-GB: "Home page with nothing awaiting approval: an empty-state message replaces the approval card. Sample data."
@@ -242,6 +258,7 @@ investors-hero:
 speak-up-hero:
   file: screens/speak-up-hero.jpg
   focus: 50% 0%
+  detail: [555, 115, 420]
   alt:
     de-DE: Dialog „Berechtigung hinzufügen“ mit Feldern für Benutzer, Datensatztyp und Wert sowie drei Optionen. Beispieldaten.
     en-GB: "'Add permission' dialog with user, record type and value fields and three options. Sample data."
@@ -256,6 +273,7 @@ speak-up-hero:
 product-platform:
   file: screens/product-platform.jpg
   focus: 50% 0%
+  detail: [315, 540]
   alt:
     de-DE: Allgemeine Datensatzliste für einen Beispieltyp mit gespeicherter Ansicht. Beispieldaten.
     en-GB: Generic record list for a sample record type, with saved view, search, sorting and linked record IDs. Sample data.
@@ -270,6 +288,7 @@ product-platform:
 product-hrms:
   file: screens/product-hrms.jpg
   focus: 50% 0%
+  detail: [295, 110]
   alt:
     de-DE: Liste der Urlaubsanträge mit geöffneter Prüfung eines Antrags. Beispieldaten.
     en-GB: "Leave requests list with the review section open for one request: dates, leave type and an approval checkbox. Sample data."
@@ -284,6 +303,7 @@ product-hrms:
 product-crm:
   file: screens/product-crm.jpg
   focus: 50% 0%
+  detail: [325, 545, 380]
   alt:
     de-DE: Liste der Kommunikationsdatensätze mit Typfilter und zwei Beispieleinträgen, einer E-Mail und einem Anruf. Beispieldaten.
     en-GB: Communication records list with a type filter and two sample entries, one email and one phone call. Sample data.
@@ -298,6 +318,7 @@ product-crm:
 product-webshop:
   file: screens/product-webshop.jpg
   focus: 50% 0%
+  detail: [560, 245, 420]
   alt:
     de-DE: Antwort von AI Studio auf eine Anfrage nach der Wochenübersicht. Beispieldaten.
     en-GB: "AI Studio answer to a weekly sales summary request: tool steps, key figures and a daily revenue bar chart. Sample data."
@@ -312,6 +333,7 @@ product-webshop:
 service-rollout:
   file: screens/service-rollout.jpg
   focus: 50% 0%
+  detail: [320, 255]
   alt:
     de-DE: Personaleinstellungen mit zwei Optionen für Urlaubsbenachrichtigungen. Beispieldaten.
     en-GB: HR settings with two leave notification options. Sample data.
@@ -326,6 +348,7 @@ service-rollout:
 service-training:
   file: screens/service-training.jpg
   focus: 50% 0%
+  detail: [1190, 110]
   alt:
     de-DE: Seitenleiste des Assistenten neben der Startseite mit einem sechsstufigen Beispielablauf. Beispieldaten.
     en-GB: Assistant side panel next to the home page. Sample data.
@@ -340,6 +363,7 @@ service-training:
 service-integration:
   file: screens/service-integration.jpg
   focus: 50% 0%
+  detail: [290, 250]
   alt:
     de-DE: Seite der KI-Anbieter mit geöffnetem Formular für eine neue Verbindung beim Schritt Kategorie. Beispieldaten.
     en-GB: AI providers page with the new connection form open at the category step. Sample data.
@@ -354,6 +378,7 @@ service-integration:
 service-care:
   file: screens/service-care.jpg
   focus: 50% 0%
+  detail: [290, 310]
   alt:
     de-DE: Seite der KI-Anbieter. Beispieldaten.
     en-GB: AI providers page. Sample data.
@@ -368,6 +393,7 @@ service-care:
 solution-ai:
   file: screens/solution-ai.jpg
   focus: 50% 0%
+  detail: [557, 215, 420]
   alt:
     de-DE: Startansicht von AI Studio. Beispieldaten.
     en-GB: AI Studio start screen. Sample data.
@@ -382,6 +408,7 @@ solution-ai:
 solution-leave:
   file: screens/solution-leave.jpg
   focus: 50% 0%
+  detail: [310, 425]
   alt:
     de-DE: "Formular für einen neuen Urlaubsantrag: Person, Resturlaub, Urlaubsart, Beginn, Ende und Beschreibung. Beispieldaten."
     en-GB: "New leave request form: person, remaining leave, leave type, start and end date and a description. Sample data."
@@ -396,6 +423,7 @@ solution-leave:
 solution-manufacturing:
   file: screens/solution-manufacturing.jpg
   focus: 50% 0%
+  detail: [560, 590]
   alt:
     de-DE: AI Studio schlägt eine Regel für Bestandswarnungen als bearbeitbares Formular vor (Name, Schwelle, Kanal). Beispieldaten.
     en-GB: AI Studio proposes a stock alert rule as an editable form. Sample data.
@@ -410,6 +438,7 @@ solution-manufacturing:
 solution-retail:
   file: screens/solution-retail.jpg
   focus: 50% 0%
+  detail: [550, 320]
   alt:
     de-DE: "AI Studio nach der Freigabe: Hinweis, dass die Freigabe gesendet wurde, und eine Ergebniskarte. Beispieldaten."
     en-GB: "AI Studio after approval: a note that the approval was sent and a result card. Sample data."
@@ -424,6 +453,7 @@ solution-retail:
 story-nordlicht:
   file: screens/story-nordlicht.jpg
   focus: 50% 0%
+  detail: [310, 425]
   alt:
     de-DE: Formular für einen neuen Urlaubsantrag mit geöffneter Liste der Urlaubsarten. Beispieldaten.
     en-GB: New leave request form with the leave type list open. Sample data.
@@ -438,6 +468,7 @@ story-nordlicht:
 story-atlas:
   file: screens/story-atlas.jpg
   focus: 50% 0%
+  detail: [290, 110]
   alt:
     de-DE: Wiederverkäuferansicht der Kundenseite. Türkische Oberfläche. Beispieldaten.
     en-GB: Reseller view of the Customers page. Turkish interface. Sample data.
@@ -452,6 +483,7 @@ story-atlas:
 story-brightwell:
   file: screens/story-brightwell.jpg
   focus: 50% 0%
+  detail: [290, 370]
   alt:
     de-DE: Kontoseite. Beispieldaten.
     en-GB: Account page. Sample data.
@@ -466,6 +498,7 @@ story-brightwell:
 guide-ai-approval:
   file: screens/guide-ai-approval.jpg
   focus: 50% 0%
+  detail: [290, 110]
   alt:
     de-DE: "Seite für KI-Vorgänge: Der Verlauf der Vorschläge ist leer („Keine Datensätze gefunden“). Beispieldaten."
     en-GB: "AI operations page: the proposal history is empty ('No records were found'). Sample data."
@@ -480,6 +513,7 @@ guide-ai-approval:
 guide-data:
   file: screens/guide-data.jpg
   focus: 50% 0%
+  detail: [290, 250]
   alt:
     de-DE: Seite Datenübertragung. Türkische Oberfläche. Beispieldaten.
     en-GB: Data transfer page. Turkish interface. Sample data.
@@ -494,6 +528,7 @@ guide-data:
 guide-headless:
   file: screens/guide-headless.jpg
   focus: 50% 0%
+  detail: [72, 110]
   alt:
     de-DE: Seite der Urlaubsanträge mit auf eine schmale Symbolleiste eingeklappter Seitenleiste. Beispieldaten.
     en-GB: Leave requests page with the sidebar collapsed to a narrow icon rail. Sample data.
@@ -508,6 +543,7 @@ guide-headless:
 report-mittelstand:
   file: screens/report-mittelstand.jpg
   focus: 50% 0%
+  detail: [300, 235]
   alt:
     de-DE: Startseite „Ausstehend“ des Panels. Türkische Oberfläche. Beispieldaten.
     en-GB: Panel home page 'Pending'. Turkish interface. Sample data.
@@ -522,6 +558,7 @@ report-mittelstand:
 article-personnel-file:
   file: screens/article-personnel-file.jpg
   focus: 50% 0%
+  detail: [290, 370]
   alt:
     de-DE: Kontoseite. Türkische Oberfläche. Beispieldaten.
     en-GB: Account page. Turkish interface. Sample data.
@@ -536,6 +573,7 @@ article-personnel-file:
 event-webinar:
   file: screens/event-webinar.jpg
   focus: 50% 0%
+  detail: [290, 110]
   alt:
     de-DE: Seite Website und Tarif. Beispieldaten.
     en-GB: Site and plan page. Sample data.
@@ -550,6 +588,7 @@ event-webinar:
 news-istanbul:
   file: screens/news-istanbul.jpg
   focus: 50% 0%
+  detail: [295, 110]
   alt:
     de-DE: Liste der Urlaubsanträge mit Statusfiltern und einem offenen Antrag in einer Tabelle. Türkische Oberfläche. Beispieldaten.
     en-GB: Leave requests list with status filters and one pending request in a table. Turkish interface. Sample data.
@@ -564,6 +603,7 @@ news-istanbul:
 news-partners:
   file: screens/news-partners.jpg
   focus: 50% 0%
+  detail: [290, 210]
   alt:
     de-DE: Formular für eine neue Kundenanfrage mit Kundenname und Kontaktadresse. Beispieldaten.
     en-GB: New customer request form with customer name and contact address. Sample data.
@@ -578,6 +618,7 @@ news-partners:
 news-preview:
   file: screens/news-preview.jpg
   focus: 50% 0%
+  detail: [300, 235]
   alt:
     de-DE: Startseite des Panels im dunklen Design. Beispieldaten.
     en-GB: Panel home page in the dark theme. Sample data.
@@ -592,6 +633,7 @@ news-preview:
 news-security:
   file: screens/news-security.jpg
   focus: 50% 0%
+  detail: [310, 425]
   alt:
     de-DE: Hilfebereich neben dem Formular für einen neuen Urlaubsantrag mit Seitenhilfe. Beispieldaten.
     en-GB: Help panel open next to the new leave request form, with page help, frequent tasks and a self-help mode switch. Sample data.
@@ -634,6 +676,7 @@ job-customer-success:
 job-design:
   file: screens/job-design.jpg
   focus: 50% 0%
+  detail: [290, 315]
   alt:
     de-DE: Seite der KI-Anbieter. Türkische Oberfläche. Beispieldaten.
     en-GB: AI providers page. Turkish interface. Sample data.

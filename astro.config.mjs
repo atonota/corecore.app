@@ -53,7 +53,7 @@ export default defineConfig({
   base: SITE_BASE,
   trailingSlash: 'never',
   build: { format: 'file' },
-  outDir: process.env.PSEUDO_LOCALE === '1' ? './dist-pseudo' : './dist',
+  outDir: process.env.PSEUDO_LOCALE === '1' ? './dist-pseudo' : `./${process.env.OUT_DIR || 'dist'}`,
   devToolbar: { enabled: false },
   integrations: [folderIndexCopies(), machineFiles(), bulunabilirlik(findability)],
   // Asset names use "-" before the hash so no file name can contain ".." (some proxies and CDNs reject it).

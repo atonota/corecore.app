@@ -38,11 +38,11 @@ translations:
           - title: Lizenz
             text: "Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0."
           - title: Pressekontakt
-            text: Schreiben Sie uns über das [Kontaktformular](page:contact).
+            text: Schreiben Sie uns über die [Kontaktseite](page:contact).
       - id: presse
         layout: cta
         heading: Sie schreiben über uns?
-        intro: Für ein Interview oder ein Hintergrundgespräch schreiben Sie uns über das Kontaktformular. Wir antworten mit Angaben, die wir belegen können.
+        intro: Für ein Interview oder ein Hintergrundgespräch schreiben Sie uns über die Kontaktseite. Wir antworten mit Angaben, die wir belegen können.
         links:
           - label: Presseanfrage senden
             to: page:contact
@@ -84,11 +84,11 @@ translations:
           - title: Licence
             text: "The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0."
           - title: Press contact
-            text: Write to us through the [contact form](page:contact).
+            text: Write to us through the [contact page](page:contact).
       - id: presse
         layout: cta
         heading: Writing about us?
-        intro: For an interview or a background briefing, write to us through the contact form. We will answer with details we can back up.
+        intro: For an interview or a background briefing, write to us through the contact page. We will answer with details we can back up.
         links:
           - label: Send a press enquiry
             to: page:contact
@@ -130,11 +130,11 @@ translations:
           - title: Lisans
             text: "Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. {{FIRST_APP_NAME}} uygulaması GPL-3.0 lisansını kullanır."
           - title: Basın iletişimi
-            text: Bize [iletişim formundan](page:contact) yazın.
+            text: Bize [iletişim sayfasından](page:contact) yazın.
       - id: presse
         layout: cta
         heading: Hakkımızda mı yazıyorsunuz?
-        intro: Röportaj ya da görüşme için iletişim formundan yazın. Kanıtlayabildiğimiz bilgilerle yanıt veririz.
+        intro: Röportaj ya da görüşme için iletişim sayfasından yazın. Kanıtlayabildiğimiz bilgilerle yanıt veririz.
         links:
           - label: Basın talebi gönderin
             to: page:contact
