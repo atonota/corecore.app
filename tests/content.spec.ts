@@ -123,8 +123,8 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
   }
 });
 
-// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026. The other legal texts are still drafts.
-const REVIEWED = ['privacy', 'cookies'];
+// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026 and of the legal notice on 28 December 2026. The other legal texts are still drafts.
+const REVIEWED = ['privacy', 'cookies', 'impressum'];
 const DRAFT_WORDS = /Entwurf|rechtliche Prüfung|juristische Prüfung|\bdraft\b|legal review|lawyers?\b|taslak|hukukçu|hukuki inceleme/i;
 
 test('legal texts carry the draft notice, reviewed ones only their date; status badges use the three labels of the locale', async ({ request }) => {
@@ -192,6 +192,8 @@ test('brand values and addresses live only in src/site.config.mjs', () => {
       .replace(/^\s*\/\/.*$/gm, '')
       .replace(/http:\/\/www\.w3\.org\/2000\/svg|http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9/g, '')
       .replace(/corecore-theme/g, '')
+      // The shared status file names its products by id; its texts hold no name.
+      .replace(file.endsWith('product-status.json') ? /"(corecore|idp-pass)": \{/g : /$^/, '')
       .replace(/https?:\/\/[\w.-]*example\.(com|org|net)/g, '');
     for (const pattern of [/https?:\/\//, /corecore/i, /idp pass/i, /HRMS TR/, /atonota/i, /github\.com/i]) {
       if (pattern.test(source)) bad.push(`${file}: ${pattern}`);

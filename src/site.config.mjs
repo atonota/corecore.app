@@ -151,6 +151,7 @@ export const NAMES = {
   COMPANY_ADDRESS: COMPANY.registered_address,
   COMPANY_TAX_OFFICE: COMPANY.tax_office,
   COMPANY_TAX_NUMBER: COMPANY.tax_number,
+  CONTACT_EMAIL: CONTACT_CHANNELS.email,
 };
 
 /** Addresses that content records may use as {{PLACEHOLDER}} in links. */
@@ -175,3 +176,6 @@ function normaliseBase(value) {
   const trimmed = value.replace(/^\/+|\/+$/g, '');
   return trimmed ? `/${trimmed}/` : '/';
 }
+
+// The keys of src/product-status.json. That file is the same in every site of the company, so it keeps its own ids.
+export const STATUS_IDS = { product: 'corecore', identity: 'idp-pass' };
