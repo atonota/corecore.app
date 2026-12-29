@@ -80,7 +80,7 @@ translations:
         layout: prose
         heading: Was später folgt
         intro: |
-          Wir haben die Entwicklungsaufgaben für CRM und Webshop geplant. Beide Anwendungen sind noch nicht verfügbar. CRM steht für Kundenbeziehungsmanagement und bündelt Kunden, Kontakte und Verkaufschancen. Der Webshop ist für den Onlineverkauf vorgesehen.
+          Wir haben die Entwicklungsaufgaben für CRM und Webshop geplant. Da beide Anwendungen noch nicht verfügbar sind, beschreiben wir hier die geplanten Funktionen. CRM steht für Kundenbeziehungsmanagement und bündelt Kunden, Kontakte und Verkaufschancen. Der Webshop ist für den Onlineverkauf vorgesehen.
 
           Der Produktplan der Plattform hat fünf Ausbaustufen: PoC, MVP, Post-MVP, Scale und Unternehmenseinsatz. Der Code aller fünf Stufen ist im Hauptzweig zusammengeführt und getestet. Einen Termin für CRM und Webshop nennen wir nicht.
         links:

@@ -138,15 +138,11 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 
 ## Şirket bilgilerini doldurmak
 
-Şirket bilgileri `src/site.config.mjs` dosyasındaki `COMPANY` bölümündedir. Bugün bu alanlarda örnek değerler var.
+Şirket bilgileri `src/site.config.mjs` dosyasındaki `COMPANY` bölümündedir. Bu alanlarda gerçek şirket bilgisi var. Bilgi değişirse yalnız bu dosyayı değiştirin.
 
-1. Şirketin yasal adını yazın.
-2. Kayıtlı adresi yazın.
-3. `demo: true` satırını silin.
+Künye sayfası şirketin adını, adresini, vergi bilgisini ve iletişim yollarını gösterir. Sicil ve temsilci bilgisi sitede yoktur.
 
-Sitede sicil, vergi ve temsilci bilgisi gösterilmez. Bu sizin 1 Aralık 2026 Salı günkü kararınızdır. Künye sayfasında yalnız sağlayıcı ve iletişim bilgisi kalır.
-
-Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Bu sayfa bugün örnek bilgi taşır ve derlenmez. Sayfayı gerçek bilgilerle doldurun. Sonra `demo: true` satırını silin.
+Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Sayfa gerçek şirket bilgisini ve e-posta adresini gösterir. Avukat metni onayladı.
 
 ## İş ilanları
 

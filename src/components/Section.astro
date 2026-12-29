@@ -110,8 +110,8 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
           <div class="prose" data-product-status>
             <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
             <ul>
-              <li><strong>{PRODUCT_NAME}:</strong> {statusOf(STATUS_IDS.product)}</li>
-              <li><strong>{IDENTITY_NAME}:</strong> {statusOf(STATUS_IDS.identity)}</li>
+              <li><strong>{PRODUCT_NAME}</strong> ({statusOf(STATUS_IDS.product)})</li>
+              <li><strong>{IDENTITY_NAME}</strong> ({statusOf(STATUS_IDS.identity)})</li>
             </ul>
           </div>
         )}

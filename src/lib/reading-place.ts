@@ -8,24 +8,32 @@ const main = document.querySelector<HTMLElement>('#main');
 const CONTROLS = 'a[href], button, input, select, textarea, summary, iframe, audio[controls], video[controls], [contenteditable], [tabindex]';
 const rendered = (el: Element) => el.getClientRects().length > 0 && getComputedStyle(el).visibility === 'visible' && !el.closest('[inert], details:not([open]) > :not(summary)');
 let pressed: Element | null = null;
+let pressedAt = 0;
 /** Remembers a press on the main content until the focus goes to a control. */
-export function follow({ type, target }: Event) {
-  if (type === 'mousedown') pressed = main?.contains(target as Node) ? (target as Element) : null;
-  else if (target !== main) pressed = null;
+export function follow(event: Event) {
+  const { type, target } = event;
+  if (type === 'mousedown') {
+    pressed = main?.contains(target as Node) ? (target as Element) : null;
+    pressedAt = (event as MouseEvent).pageY;
+  } else if (target !== main) pressed = null;
 }
 document.addEventListener('mousedown', follow, true);
 document.addEventListener('focusin', follow);
 /**
  * The pressed letter. A press leaves the start of the selection there: in the pressed element, or in a link of it that
- * stands right before the place. On empty room it would lie far away, so the element counts.
+ * stands right before the place. A press beside the text gives the letter on the same line. On other empty room it would
+ * lie far away, or in a list that sticks beside the text, so the element counts.
  */
 function pressedLetter() {
   const { anchorNode: text, anchorOffset: at } = getSelection() ?? {};
-  if (!pressed || !(text instanceof Text) || (text.parentElement !== pressed && text.parentElement?.parentElement !== pressed)) return null;
+  if (!pressed?.contains(text!) || !(text instanceof Text)) return null;
+  for (let part = text.parentElement!; part !== pressed; part = part.parentElement!) if (getComputedStyle(part).position === 'sticky') return null;
   const letter = document.createRange();
   letter.setStart(text, Math.max(0, Math.min(at!, text.length - 1)));
   letter.setEnd(text, Math.min(text.length, letter.startOffset + 1));
-  return letter;
+  const { top, height } = letter.getBoundingClientRect();
+  const sameLine = Math.abs(top + height / 2 + scrollY - pressedAt) <= height;
+  return sameLine || text.parentElement === pressed || text.parentElement!.parentElement === pressed ? letter : null;
 }
 main?.addEventListener('keydown', (event) => {
   if (event.key !== 'Tab' || event.target !== main || event.ctrlKey || event.metaKey) return;

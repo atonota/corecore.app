@@ -2,7 +2,9 @@ id: impressum
 type: page
 owner: legal
 legal: true
-written: "2026-12-26"
+# Reviewed by a lawyer (owner, 28 December 2026).
+legal_draft: false
+written: "2026-12-28"
 translations:
   de-DE:
     status: published
@@ -19,7 +21,7 @@ translations:
       - Steuernummer (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
 
       ### Kontakt
-      Schreiben Sie uns per Post an die oben genannte Anschrift. Fragen und Fehler zu dieser Website können Sie auch [als Issue auf GitHub melden]({{SITE_ISSUES_URL}}). Ein Issue ist öffentlich.
+      Schreiben Sie uns per E-Mail an [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) oder per Post an die oben genannte Anschrift. Fragen und Fehler zu dieser Website können Sie auch [als Issue auf GitHub melden]({{SITE_ISSUES_URL}}). Ein Issue ist öffentlich.
   en-GB:
     status: published
     title: Legal notice
@@ -35,7 +37,7 @@ translations:
       - Tax number (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
 
       ### Contact
-      Please write to us by post at the address above. You can also [report questions and errors about this website as an issue on GitHub]({{SITE_ISSUES_URL}}). An issue is public.
+      Please email us at [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) or write to us by post at the address above. You can also [report questions and errors about this website as an issue on GitHub]({{SITE_ISSUES_URL}}). An issue is public.
   tr-TR:
     status: published
     title: Künye
@@ -52,4 +54,4 @@ translations:
       Vergi dairemizin adı {{COMPANY_TAX_OFFICE}} şeklindedir. Vergi kimlik numaramız {{COMPANY_TAX_NUMBER}} şeklindedir. Bu numaranın kısa adı VKN'dir.
 
       ### İletişim
-      Bize yukarıdaki adrese posta ile yazabilirsiniz. Bu siteyle ilgili soruları ve hataları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Bu bildirimin adı “issue” olur. Issue herkese açıktır.
+      Bize [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) adresinden e-posta ile ulaşabilirsiniz. Yukarıdaki adrese mektup da gönderebilirsiniz. Bu siteyle ilgili soruları ve hataları [GitHub'da bildirebilirsiniz]({{SITE_ISSUES_URL}}). Bu bildirimin adı “issue” olur. Issue herkese açıktır.

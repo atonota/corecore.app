@@ -3,7 +3,7 @@ type: page
 owner: legal
 legal: true
 legal_draft: false
-written: "2026-12-27"
+written: "2026-12-28"
 translations:
   de-DE:
     status: published
@@ -26,7 +26,7 @@ translations:
 
           {{COMPANY_ADDRESS}}
 
-          Fragen zu Cookies, zu Ihrer Einwilligung und zu Ihren Rechten richten Sie bitte schriftlich per Post an diese Anschrift. Weitere Angaben zum Unternehmen stehen im [Impressum](page:impressum).
+          Fragen zu Cookies, zu Ihrer Einwilligung und zu Ihren Rechten richten Sie bitte schriftlich per E-Mail an [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) oder per Post an diese Anschrift. Weitere Angaben zum Unternehmen stehen im [Impressum](page:impressum).
       - id: technologies
         layout: prose
         heading: Cookies und verwandte Technologien
@@ -139,7 +139,7 @@ translations:
 
           Nach Art. 11 KVKK können Sie unter anderem erfahren, ob und wie Ihre Daten verarbeitet werden und an wen sie im In- und Ausland übermittelt wurden. Sie können ihre Berichtigung oder Löschung verlangen und Ersatz für einen Schaden fordern, der Ihnen durch eine rechtswidrige Verarbeitung entstanden ist. Richten Sie Ihren Antrag zunächst an uns. Wir antworten innerhalb von 30 Tagen. Sind Sie mit der Antwort nicht einverstanden oder erhalten Sie keine, können Sie sich an die türkische Datenschutzbehörde (Kişisel Verileri Koruma Kurulu) wenden, und zwar innerhalb von 30 Tagen nach unserer Antwort, spätestens aber 60 Tage nach Ihrem Antrag (Art. 13 und 14 KVKK).
 
-          Ihre Anfragen senden Sie bitte schriftlich per Post an die Anschrift im Abschnitt „Verantwortlicher“.
+          Ihre Anfragen senden Sie bitte schriftlich per E-Mail oder per Post. Beide Adressen stehen im Abschnitt „Verantwortlicher“.
       - id: questions
         layout: faq
         heading: Häufige Fragen
@@ -178,7 +178,7 @@ translations:
 
           {{COMPANY_ADDRESS}}
 
-          Please write to this address by post with any question about cookies, your consent or your rights. More company details are in the [legal notice](page:impressum).
+          If you have a question about cookies, your consent or your rights, email us at [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) or write to this address by post. More company details are in the [legal notice](page:impressum).
       - id: technologies
         layout: prose
         heading: Cookies and related technologies
@@ -291,7 +291,7 @@ translations:
 
           Under Article 11 KVKK you may, among other things, learn whether and how your data are processed and to whom they have been transferred within Türkiye or abroad. You may request their correction or erasure and claim compensation for damage caused by unlawful processing. Please address your request to us first. We reply within 30 days. If you disagree with our reply or receive none, you may complain to the Turkish Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of our reply, and at the latest 60 days after your request (Articles 13 and 14 KVKK).
 
-          Please send your requests in writing by post to the address in the “Controller” section.
+          Please send your requests in writing by email or by post. Both addresses are in the “Controller” section.
       - id: questions
         layout: faq
         heading: Frequently asked questions
@@ -332,7 +332,7 @@ translations:
 
           {{COMPANY_ADDRESS}}
 
-          Çerez, rıza ve haklarla ilgili sorularınızı bu adrese postayla yazın. Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
+          Çerez, rıza ve haklarla ilgili sorularınızı [{{CONTACT_EMAIL}}](mailto:{{CONTACT_EMAIL}}) adresine e-posta ile gönderin. Bu sorular için yukarıdaki adrese mektup da gönderebilirsiniz. Şirketin diğer bilgileri [künyede](page:impressum) yer alır.
       - id: technologies
         layout: prose
         heading: Çerezler ve benzeri teknolojiler
@@ -456,7 +456,7 @@ translations:
 
           Başvurunuzu önce bize gönderin. Biz en geç 30 gün içinde yanıt veririz. Yanıtı yeterli bulmazsanız Kişisel Verileri Koruma Kuruluna şikâyet edebilirsiniz. Biz yanıt vermezsek de şikâyet edebilirsiniz. Şikâyet için süre yanıttan sonra 30 gündür. Şikâyet her durumda başvurudan en geç 60 gün sonra yapılmalıdır (KVKK madde 13 ve 14).
 
-          Taleplerinizi “Veri sorumlusu” bölümündeki adrese posta ile gönderebilirsiniz.
+          Taleplerinizi e-posta ya da mektupla gönderebilirsiniz. İki adresimiz de “Veri sorumlusu” bölümündedir.
       - id: questions
         layout: faq
         heading: Sık sorulan sorular
