@@ -56,7 +56,7 @@ translations:
       - Before a call to the AI, the server masks personal data.
 
       ## When you leave
-      An administrator can request one package with all records and attachments of the organisation. When the organisation closes, access ends. The data is kept. When the contract ends, we return or delete the data. Expired records without a legal hold can be deleted. An authorised person starts this step by hand. Read more under [Your company stays in control](feature:enterprise).
+      An administrator can request one package with all records and attachments of the organisation. When the organisation closes, access ends. The data is kept. When the agreement ends, we return or delete the data. Expired records without a legal hold can be deleted. An authorised person starts this step by hand. Read more under [Your company stays in control](feature:enterprise).
 
       ## Status
       The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more about protecting your data under [Security starts with separation](feature:security) and in the [trust centre](page:trust).

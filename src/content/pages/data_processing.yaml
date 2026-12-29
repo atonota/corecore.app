@@ -91,7 +91,7 @@ translations:
       **Der Stand heute.** {{PRODUCT_NAME}} ist noch nicht installiert. Heute verarbeiten wir noch keine Kundendaten. Den schriftlichen Ablauf für unsere Meldung an Sie bereiten wir vor.
 
       ### Ende des Vertrags
-      Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Mit dem Vertragsende endet der Zugang. Sie können innerhalb von 32 Tagen die Beendigung zurücknehmen oder Ihre Daten herunterladen. Nach 32 Tagen löschen wir Ihre Daten. Die Sicherungen löschen wir spätestens innerhalb von weiteren 180 Tagen. Ist alles gelöscht, senden wir Ihnen eine E-Mail. Daten, die wir gesetzlich aufbewahren müssen, bleiben erhalten.
+      Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Mit dem Vertragsende endet der Zugang. Sie können innerhalb von 32 Tagen die Beendigung zurücknehmen oder Ihre Daten herunterladen. Nach 32 Tagen löschen wir Ihre Daten. Die Sicherungen löschen wir spätestens nach weiteren 180 Tagen. Ist alles gelöscht, senden wir Ihnen eine E-Mail. Daten, die wir gesetzlich aufbewahren müssen, bleiben erhalten.
   en-GB:
     status: published
     title: Data processing agreement
@@ -175,7 +175,7 @@ translations:
       **Where things stand today.** {{PRODUCT_NAME}} is not installed yet. Today we do not process any customer data. We are preparing the written process for our notification to you.
 
       ### End of the agreement
-      When the agreement ends, you decide: we return all personal data or delete it. When the agreement ends, access stops. Within 32 days, you can withdraw the cancellation or download your data. After 32 days, we delete your data. We delete the backups within a further 180 days at the latest. When the deletion is complete, we send you an email. We keep the records that the law requires us to keep.
+      When the agreement ends, you decide: we return all personal data or delete it. When the agreement ends, access stops. Within 32 days, you can withdraw the cancellation or download your data. After 32 days, we delete your data. We delete the backups no later than a further 180 days after that. When the deletion is complete, we send you an email. We keep the records that the law requires us to keep.
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
