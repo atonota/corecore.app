@@ -152,6 +152,40 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
         </svg>
         <span class="theme-label">{t(locale, 'theme.to_light')}</span>
       </button>
+      {/* Runs right behind the button, so its first picture already has the right name and icon. The name says what the
+          next press does. From the system setting the first press goes to the theme that is not on the screen, then to
+          the other one, then back to the system. Blocked storage: the choice lasts for this page only.
+          These notes stay out of the script, because an inline script is sent with every page. */}
+      <script is:inline>
+        (function () {
+          const KEY = 'corecore-theme';
+          var root = document.documentElement;
+          var button = document.getElementById('theme-button');
+          var names = JSON.parse(button.closest('.site-header').dataset.labels);
+          var system = matchMedia('(prefers-color-scheme: dark)');
+          function next() {
+            var now = root.getAttribute('data-theme');
+            var other = system.matches ? 'light' : 'dark';
+            return !now ? other : now === other ? (system.matches ? 'dark' : 'light') : 'auto';
+          }
+          function label() {
+            button.querySelector('.theme-label').textContent = names[next()];
+            button.setAttribute('data-next', next());
+          }
+          button.addEventListener('click', function () {
+            var mode = next();
+            if (mode === 'auto') root.removeAttribute('data-theme');
+            else root.setAttribute('data-theme', mode);
+            try {
+              if (mode === 'auto') localStorage.removeItem(KEY);
+              else localStorage.setItem(KEY, mode);
+            } catch (e) {}
+            label();
+          });
+          system.addEventListener('change', label);
+          label();
+        })();
+      </script>
     </div>
     {ctaHref && <a class="btn btn-primary header-cta" href={ctaHref}>{t(locale, 'header.primary_action')}</a>}
   </div>
@@ -159,13 +193,10 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
 
 <script>
   // Enhancements only: without this script the navigation is a plain, fully open list.
-  const KEY = 'corecore-theme';
-  const root = document.documentElement;
   const header = document.querySelector<HTMLElement>('.site-header')!;
   const inner = header.querySelector<HTMLElement>('.header-inner')!;
   const menuButton = document.getElementById('menu-button')!;
   const menu = document.getElementById('site-menu')!;
-  const themeButton = document.getElementById('theme-button')!;
   const toggles = Array.from(header.querySelectorAll<HTMLButtonElement>('.sub-toggle'));
 
   const isPanelMode = () => getComputedStyle(menuButton).display === 'none';
@@ -264,35 +295,6 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
   new ResizeObserver(schedule).observe(header.querySelector('.brand')!);
   document.fonts?.ready.then(schedule);
   fit();
-
-  // Theme cycle: auto, light, dark. The button name says what the next state is.
-  type Mode = 'auto' | 'light' | 'dark';
-  const NEXT: Record<Mode, Mode> = { auto: 'light', light: 'dark', dark: 'auto' };
-  const LABELS = JSON.parse(header.dataset.labels || '{}') as Record<Mode, string>;
-  const readMode = (): Mode => {
-    const value = root.getAttribute('data-theme');
-    return value === 'light' || value === 'dark' ? value : 'auto';
-  };
-  const themeLabel = themeButton.querySelector('.theme-label')!;
-  function label(mode: Mode) {
-    const next = NEXT[mode];
-    // The visible label (hidden visually on wide screens) is the button's name: it says what comes next.
-    themeLabel.textContent = LABELS[next];
-    themeButton.setAttribute('data-next', next);
-  }
-  function apply(mode: Mode) {
-    if (mode === 'auto') root.removeAttribute('data-theme');
-    else root.setAttribute('data-theme', mode);
-    try {
-      if (mode === 'auto') localStorage.removeItem(KEY);
-      else localStorage.setItem(KEY, mode);
-    } catch {
-      // Storage can be blocked; the choice then lasts for this page only.
-    }
-    label(mode);
-  }
-  label(readMode());
-  themeButton.addEventListener('click', () => apply(NEXT[readMode()]));
 
   // Skip link: move focus to main in browsers that only scroll on fragment links.
   document.querySelector('.skip-link')?.addEventListener('click', () => document.getElementById('main')?.focus());

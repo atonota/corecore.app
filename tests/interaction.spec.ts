@@ -276,23 +276,75 @@ test.describe('FAQ disclosures', () => {
 });
 
 test.describe('theme button', () => {
-  test('cycles auto, light, dark and names the next state in the page language', async ({ page }) => {
+  test('cycles auto, dark, light on a light system and names the next state in the page language', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'en-gb');
     const button = page.locator('#theme-button');
-    await expect(button).toHaveAccessibleName('Use the light theme');
-    await button.click();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
     await expect(button).toHaveAccessibleName('Use the dark theme');
     await button.click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(button).toHaveAccessibleName('Use the light theme');
+    await button.click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
     await expect(button).toHaveAccessibleName('Use the system theme');
     await page.goto('de');
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
     await expect(button).toHaveAccessibleName('Systemeinstellung verwenden');
     await button.click();
     await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
   });
+
+  // Approved finding (28 December 2026): with a light system the first press only chose the light theme again.
+  for (const scheme of ['light', 'dark'] as const) {
+    test(`${scheme} system: every press changes what the button says, the first one also changes the picture`, async ({ page }) => {
+      const names = { light: 'Use the light theme', dark: 'Use the dark theme', auto: 'Use the system theme' };
+      const other = scheme === 'light' ? 'dark' : 'light';
+      const ground = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+      const settled = () => page.waitForFunction(() => document.getAnimations().filter((x) => x.timeline === document.timeline).every((x) => x.playState !== 'running'));
+      await page.setViewportSize({ width: 1366, height: 900 });
+      await page.emulateMedia({ colorScheme: scheme, reducedMotion: 'reduce' });
+      await open(page, 'en-gb');
+      const button = page.locator('#theme-button');
+      const start = await ground();
+      for (const [name, theme] of [[names[other], other], [names[scheme], scheme], [names.auto, null]] as const) {
+        await expect(button).toHaveAccessibleName(name);
+        await button.click();
+        if (theme) await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
+        else await expect(page.locator('html')).not.toHaveAttribute('data-theme', /.*/);
+        await settled();
+        if (theme === other) expect(await ground()).not.toBe(start);
+        else expect(await ground()).toBe(start);
+      }
+      await expect(button).toHaveAccessibleName(names[other]);
+      // The system changes while the page is open: the name follows, also with a chosen theme.
+      await page.emulateMedia({ colorScheme: other });
+      await expect(button).toHaveAccessibleName(names[scheme]);
+      await button.click();
+      await expect(page.locator('html')).toHaveAttribute('data-theme', scheme);
+      await expect(button).toHaveAccessibleName(names[other]);
+      await page.emulateMedia({ colorScheme: scheme });
+      await expect(button).toHaveAccessibleName(names.auto);
+    });
+
+    test(`${scheme} system: the button never shows a wrong name while the page loads`, async ({ page }) => {
+      await page.setViewportSize({ width: 1366, height: 900 });
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.addInitScript(() => {
+        const seen: string[] = ((window as any).seen = []);
+        const look = () => {
+          const button = document.querySelector<HTMLElement>('#theme-button');
+          if (button?.getClientRects().length) seen.push(button.textContent!.trim());
+          requestAnimationFrame(look);
+        };
+        requestAnimationFrame(look);
+      });
+      // The files that finish the page come late, as on a slow connection.
+      await page.route(/\.js$/, async (route) => { await new Promise((r) => setTimeout(r, 400)); await route.continue(); });
+      await open(page, 'en-gb');
+      await page.waitForTimeout(300);
+      expect([...new Set(await page.evaluate(() => (window as any).seen as string[]))]).toEqual([scheme === 'light' ? 'Use the dark theme' : 'Use the light theme']);
+    });
+  }
 
   // Blocked storage cannot remember a language answer. A Turkish visitor on the Turkish page is not asked.
   test('works when browser storage is blocked', async ({ browser }) => {
@@ -311,7 +363,7 @@ test.describe('theme button', () => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'tr');
     await page.locator('#theme-button').click();
-    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     expect(errors).toEqual([]);
     await context.close();
   });

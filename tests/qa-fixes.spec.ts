@@ -207,7 +207,7 @@ test('12. theme button lives in the menu at narrow widths and in the header on w
   await page.locator('#menu-button').click();
   await expect(theme).toBeVisible();
   expect(await theme.evaluate((el) => !!el.closest('#site-menu'))).toBe(true);
-  await expect(theme).toContainText(messages['de-DE']['theme.to_light']);
+  await expect(theme).toContainText(messages['de-DE']['theme.to_dark']);
   // Logo, menu button and the conversation button in the open menu keep their room.
   const boxes = await page.evaluate(() =>
     ['.brand', '.menu-cta', '#menu-button'].map((s) => document.querySelector(s)!.getBoundingClientRect().width),
