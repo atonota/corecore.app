@@ -29,7 +29,7 @@ translations:
       ## Datenpaket und Ausstieg
 
       - Eine Administratorin oder ein Administrator fordert ein Paket mit den Datensätzen und Anhängen der Firma an. Nur diese Person darf das Paket herunterladen.
-      - Schließt Ihre Firma ihr Konto, enden neue Anmeldungen und offene Sitzungen. Freigabelinks zeigen keine Daten mehr. Die Daten selbst bleiben erhalten.
+      - Schließt Ihre Firma ihr Konto, enden neue Anmeldungen und offene Sitzungen. Freigabelinks zeigen keine Daten mehr. Endet der Vertrag, löschen wir Ihre Daten nach 32 Tagen.
       - Freigegebene Datensätze mit abgelaufener Aufbewahrungsfrist löscht eine berechtigte Person von Hand. Datensätze mit Sperrvermerk bleiben. Die Firmengeschichte zeigt, wie viele Datensätze gelöscht wurden.
 
       ## Regeln für IT und Compliance
@@ -77,7 +77,7 @@ translations:
       ## Data package and exit
 
       - An administrator requests one package with the company's records and attachments. Only this person may download the package.
-      - When your company closes its account, new sign-ins and open sessions stop. Share links no longer show any data. The data itself is kept.
+      - When your company closes its account, new sign-ins and open sessions stop. Share links no longer show any data. When the agreement ends, we delete your data after 32 days.
       - A person with the right permission removes approved records whose retention period has ended, by hand. Records on hold stay. The company history shows how many records were deleted.
 
       ## Rules for IT and compliance
@@ -125,7 +125,7 @@ translations:
       ## Veri paketi ve ayrılma
 
       - Bir yönetici şirketin kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
-      - Şirketiniz hesabını kapatırsa yeni girişler ve açık oturumlar durur. Paylaşım bağlantıları artık veri göstermez. Verinin kendisi saklanır.
+      - Şirketiniz hesabını kapatırsa yeni girişler ve açık oturumlar durur. Paylaşım bağlantıları artık veri göstermez. Sözleşme bitince verilerinizi 32 gün sonra sileriz.
       - Saklama süresi biten onaylı kayıtları yetkili bir kişi elle siler. Yasal olarak tutulması gereken kayıtlar kalır. Şirket geçmişi kaç kaydın silindiğini gösterir.
 
       ## Bilgi işlem ve uyum kuralları

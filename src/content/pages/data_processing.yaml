@@ -3,7 +3,8 @@ type: page
 owner: legal
 legal: true
 # Reviewed by a lawyer (owner, 29 December 2026).
-# The breach section was expanded at the lawyer's request on the same day. If its meaning changes, show it to the lawyer again.
+# The breach section was expanded at the lawyer's request on the same day. The deletion periods (32 days, then at most
+# 180 days for backups) were approved by the lawyer on the same day. If their meaning changes, show it to the lawyer again.
 legal_draft: false
 written: "2026-12-29"
 translations:
@@ -38,7 +39,7 @@ translations:
       - **Protokoll der KI-Aktionen:** mindestens 365 Tage.
       - **Vorschläge der KI:** 30 Tage nach der Entscheidung oder nach dem Ablauf.
       - **Verlauf eines KI-Gesprächs:** 90 Tage.
-      - **Sicherungen archivierter Sites:** mindestens 6 Monate.
+      - **Daten nach Vertragsende:** 32 Tage, Sicherungen danach höchstens weitere 180 Tage.
       - **Gelöschte Konten:** Das System anonymisiert die Angaben zur Person. Geschäftsdatensätze der Firma bleiben erhalten.
 
       ### Rollen
@@ -90,7 +91,7 @@ translations:
       **Der Stand heute.** {{PRODUCT_NAME}} ist noch nicht installiert. Heute verarbeiten wir noch keine Kundendaten. Den schriftlichen Ablauf für unsere Meldung an Sie bereiten wir vor.
 
       ### Ende des Vertrags
-      Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Ihre Site archivieren wir. Die Sicherungen der archivierten Site bewahren wir mindestens 6 Monate auf, danach löschen wir auch sie.
+      Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Mit dem Vertragsende endet der Zugang. Sie können innerhalb von 32 Tagen die Beendigung zurücknehmen oder Ihre Daten herunterladen. Nach 32 Tagen löschen wir Ihre Daten. Die Sicherungen löschen wir spätestens innerhalb von weiteren 180 Tagen. Ist alles gelöscht, senden wir Ihnen eine E-Mail. Daten, die wir gesetzlich aufbewahren müssen, bleiben erhalten.
   en-GB:
     status: published
     title: Data processing agreement
@@ -122,7 +123,7 @@ translations:
       - **Log of AI actions:** at least 365 days.
       - **AI proposals:** 30 days after the decision or after they expire.
       - **History of an AI conversation:** 90 days.
-      - **Backups of archived sites:** at least 6 months.
+      - **Data after the agreement ends:** 32 days, then backups for at most a further 180 days.
       - **Deleted accounts:** the system anonymises the personal details. The company's business records are kept.
 
       ### Roles
@@ -174,7 +175,7 @@ translations:
       **Where things stand today.** {{PRODUCT_NAME}} is not installed yet. Today we do not process any customer data. We are preparing the written process for our notification to you.
 
       ### End of the agreement
-      When the agreement ends, you decide: we return all personal data or delete it. We archive your site. We keep the backups of the archived site for at least 6 months, then we delete them too.
+      When the agreement ends, you decide: we return all personal data or delete it. When the agreement ends, access stops. Within 32 days, you can withdraw the cancellation or download your data. After 32 days, we delete your data. We delete the backups within a further 180 days at the latest. When the deletion is complete, we send you an email. We keep the records that the law requires us to keep.
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
@@ -208,7 +209,7 @@ translations:
       - Sistem yapay zekânın işlem kaydını en az 365 gün saklar.
       - Sistem yapay zekânın önerisini 30 gün saklar. Bu süre karardan ya da önerinin süresi bitince başlar.
       - Sistem bir yapay zekâ konuşmasının geçmişini 90 gün saklar.
-      - Sistem arşivlenen sitelerin yedeklerini en az 6 ay saklar.
+      - Sözleşme bitince sistem verileri 32 gün saklar. Yedekleri bundan sonra en çok 180 gün saklar.
       - Bir hesap silinirse sistem kişiyi tanıtan bilgileri anonim yapar. Anonim bilgi kimseyi tanıtmaz. Şirketin iş kayıtları kalır. İş kaydı, şirketin işine ait kayıttır.
 
       ### Roller
@@ -261,4 +262,4 @@ translations:
       **Bugünkü durum.** {{PRODUCT_NAME}} henüz kurulmadı. Bugün hiçbir müşteri verisini işlemiyoruz. Size yapacağımız bildirimin yazılı sürecini hazırlıyoruz.
 
       ### Sözleşmenin sona ermesi
-      Sözleşme sona erince siz karar verirsiniz. Bütün kişisel verileri size geri veririz ya da sileriz. Sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız. Sonra yedekleri de sileriz.
+      Sözleşme sona erince siz karar verirsiniz. Bütün kişisel verileri size geri veririz ya da sileriz. Sözleşme bitince erişim durur. 32 gün içinde vazgeçebilir ya da verilerinizi indirebilirsiniz. 32 gün dolunca verilerinizi sileriz. Yedekleri de bundan sonraki en geç 180 gün içinde sileriz. Silme bitince size e-posta göndeririz. Yasanın saklamamızı istediği kayıtlar kalır.

@@ -57,7 +57,6 @@ translations:
           - Höchstens 24 Stunden an Daten dürfen verloren gehen.
           - Die DevOps-Leitung erstellt jeden Monat einen Bericht über eine Probe-Wiederherstellung.
           - Alle 3 Monate stellt die DevOps-Leitung die Sicherung eines Unternehmens vollständig in einer neuen Umgebung wieder her.
-          - Das System bewahrt die Sicherung einer archivierten Umgebung mindestens 6 Monate auf.
 
           Diese Arbeiten laufen auf den Servern. Die Server sind noch nicht installiert. Einen Nachweis von einem Server gibt es deshalb noch nicht. Wie die Plattform die Last fair auf die Unternehmen verteilt, lesen Sie unter [Ein fairer Anteil für jede Firma](feature:scale).
       - id: fragen
@@ -138,7 +137,6 @@ translations:
           - At most 24 hours of data may be lost.
           - The DevOps lead writes a report on a test restore every month.
           - Every 3 months, the DevOps lead restores one company's backup in full in a new environment.
-          - The system keeps the backup of an archived site for at least 6 months.
 
           This work runs on the servers. The servers are not installed yet. So there is no proof from a server yet. Read how the platform shares the load fairly between companies under [A fair share for every company](feature:scale).
       - id: fragen
@@ -219,7 +217,6 @@ translations:
           - En çok 24 saatlik veri kaybolabilir.
           - DevOps sorumlusu her ay bir geri yükleme denemesi raporu yazar.
           - DevOps sorumlusu her 3 ayda bir, bir şirketin yedeğini yeni bir ortama tam olarak yükler.
-          - Sistem, arşivlenen bir sitenin yedeğini en az 6 ay saklar.
 
           Bu işler sunucularda yapılır. Sunucular henüz kurulmadı. Bu yüzden sunucudan gelen bir kanıt henüz yoktur. Platform yükü şirketler arasında adil paylaştırır. Ayrıntılar [Her şirkete adil pay](feature:scale) sayfasındadır.
       - id: fragen
