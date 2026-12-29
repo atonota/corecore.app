@@ -183,8 +183,8 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
             } catch (e) {}
             label();
           });
-          system.addEventListener('change', label);
           label();
+          system.addEventListener('change', label);
         })();
       </script>
     </div>

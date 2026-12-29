@@ -350,6 +350,7 @@ test.describe('theme button', () => {
 
   // The browser may draw the page between the button and the script that names it (a slow network cuts the HTML there).
   test('a page that arrives in two pieces never shows the button with a wrong name', async ({ page, baseURL }) => {
+    let split = false;
     const server = createServer(async (request, response) => {
       const file = await fetch(new URL(request.url!, baseURL));
       const body = Buffer.from(await file.arrayBuffer());
@@ -357,6 +358,7 @@ test.describe('theme button', () => {
       const button = body.indexOf('id="theme-button"');
       if (button < 0) return void response.end(body);
       const cut = body.indexOf('</button>', button) + '</button>'.length;
+      split = true;
       response.write(body.subarray(0, cut));
       setTimeout(() => response.end(body.subarray(cut)), 500);
     });
@@ -366,8 +368,10 @@ test.describe('theme button', () => {
       await page.emulateMedia({ colorScheme: 'light' });
       await page.addInitScript(() => {
         const seen: string[] = ((window as any).seen = []);
+        (window as any).unnamed = 0;
         const look = () => {
           const button = document.querySelector<HTMLElement>('#theme-button');
+          if (button && !button.dataset.next) (window as any).unnamed++;
           if (button?.getClientRects().length) seen.push(button.textContent!.trim());
           requestAnimationFrame(look);
         };
@@ -376,6 +380,8 @@ test.describe('theme button', () => {
       await page.goto(`http://127.0.0.1:${(server.address() as AddressInfo).port}/en-gb`);
       await expect(page.locator('#theme-button')).toBeVisible();
       await page.waitForTimeout(100);
+      expect(split, 'the page came in two pieces').toBe(true);
+      expect(await page.evaluate(() => (window as any).unnamed), 'the page was drawn before the button had its name').toBeGreaterThan(0);
       expect([...new Set(await page.evaluate(() => (window as any).seen as string[]))]).toEqual(['Use the dark theme']);
     } finally {
       server.closeAllConnections();
