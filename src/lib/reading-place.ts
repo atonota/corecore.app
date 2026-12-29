@@ -23,6 +23,8 @@ document.addEventListener('focusin', follow);
  * The pressed letter. A press leaves the start of the selection there: in the pressed element, or in a link of it that
  * stands right before the place. A press beside the text gives the letter on the same line. On other empty room it would
  * lie far away, or in a list that sticks beside the text, so the element counts.
+ * A press left of a line that begins with a link or a question gives its first letter, or the unseen space before it.
+ * That control (`ahead`) is still to be read, and its box is the place.
  */
 function pressedLetter() {
   const { anchorNode: text, anchorOffset: at } = getSelection() ?? {};
@@ -31,29 +33,37 @@ function pressedLetter() {
   const letter = document.createRange();
   letter.setStart(text, Math.max(0, Math.min(at!, text.length - 1)));
   letter.setEnd(text, Math.min(text.length, letter.startOffset + 1));
-  const { top, height } = letter.getBoundingClientRect();
-  const sameLine = Math.abs(top + height / 2 + scrollY - pressedAt) <= height;
-  return sameLine || text.parentElement === pressed || text.parentElement!.parentElement === pressed ? letter : null;
+  const control = text.parentElement!.closest(CONTROLS);
+  const read = document.createRange();
+  if (control && control !== main) {
+    read.setStart(control, 0);
+    read.setEnd(text, at!);
+  }
+  // A line of text is a little higher than its letters. A press below that is past the control.
+  const beside = !!control && pressedAt <= control.getBoundingClientRect().bottom + scrollY + 4;
+  const ahead = beside && control !== main && !read.toString().trim() ? control : null;
+  const box = ahead?.getBoundingClientRect() ?? letter.getClientRects()[0] ?? pressed.getBoundingClientRect();
+  const sameLine = Math.abs(box.top + box.height / 2 + scrollY - pressedAt) <= box.height;
+  return sameLine || text.parentElement === pressed || text.parentElement!.parentElement === pressed ? { letter, ahead, box } : null;
 }
 main?.addEventListener('keydown', (event) => {
   if (event.key !== 'Tab' || event.target !== main || event.ctrlKey || event.metaKey) return;
   const header = Math.max(0, document.querySelector('.site-header')?.getBoundingClientRect().bottom ?? 0);
   // The browser keeps the page's scroll padding free: a control inside it would be moved to the middle of the screen.
   const line = Math.max(header, parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0);
-  const onScreen = (el: Element | Range) => el.getBoundingClientRect().top < innerHeight && el.getBoundingClientRect().bottom > line;
-  const letter = pressedLetter();
-  const point = letter && onScreen(letter) ? letter : null;
-  // A press left of a line that begins with a link gives the first letter of that link: it is still to be read.
-  const { anchorNode, anchorOffset } = getSelection() ?? {};
-  const link = point && anchorOffset === 0 ? anchorNode!.parentElement!.closest('a[href]') : null;
-  const ahead = link?.textContent!.startsWith(anchorNode!.textContent!) ? link : null;
-  const from = !letter && pressed && onScreen(pressed) ? pressed : main;
+  const seen = ({ top, bottom }: DOMRect) => top < innerHeight && bottom > line;
+  const onScreen = (el: Element) => seen(el.getBoundingClientRect());
+  const place = pressedLetter();
+  const point = place && seen(place.box) ? place.letter : null;
+  const from = !place && pressed && onScreen(pressed) ? pressed : main;
   if (!point && from === main && main.getBoundingClientRect().top >= header) return;
   const next = Array.from(document.querySelectorAll<HTMLElement>(CONTROLS)).filter((el) => {
     if (el.tabIndex < 0 || el.matches(':disabled')) return false;
-    if (point) return (el === ahead || point.comparePoint(el, 0) > 0) && rendered(el);
+    if (point) return (el === place!.ahead || point.comparePoint(el, 0) > 0) && rendered(el);
     if (!(from.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) return false;
     const box = el.getBoundingClientRect();
+    // On empty room the reading goes on below the press.
+    if (from === pressed && box.bottom + scrollY < pressedAt) return false;
     if (box.bottom <= line || box.bottom - line < Math.min(box.height, innerHeight - line) / 2 || !rendered(el)) return false;
     for (let part: Element | null = el; part && part !== main; part = part.parentElement) {
       if (getComputedStyle(part).position === 'sticky' && !part.contains(from)) return false;
@@ -72,14 +82,14 @@ main?.addEventListener('keydown', (event) => {
     // Safari takes <details> as a unit and passes its question over, so the focus never goes to <details> itself. From
     // a part of a control Safari may step back to that control, so the control itself takes the focus.
     if (!rendered(el) || el.localName === 'details') continue;
-    const place = el.closest<HTMLElement>('a[href], button, summary') ?? el;
-    const lent = place.tabIndex < 0 && !place.hasAttribute('tabindex');
+    const spot = el.closest<HTMLElement>('a[href], button, summary') ?? el;
+    const lent = spot.tabIndex < 0 && !spot.hasAttribute('tabindex');
     if (lent) {
-      place.setAttribute('tabindex', '-1');
-      place.addEventListener('blur', () => place.removeAttribute('tabindex'), { once: true });
+      spot.setAttribute('tabindex', '-1');
+      spot.addEventListener('blur', () => spot.removeAttribute('tabindex'), { once: true });
     }
-    place.focus({ preventScroll: true });
-    if (document.activeElement === place) return;
-    if (lent) place.removeAttribute('tabindex');
+    spot.focus({ preventScroll: true });
+    if (document.activeElement === spot) return;
+    if (lent) spot.removeAttribute('tabindex');
   }
 });
