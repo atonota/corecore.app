@@ -2,6 +2,8 @@ id: terms
 type: page
 owner: legal
 legal: true
+# Reviewed by a lawyer (owner, 29 December 2026).
+legal_draft: false
 written: "2026-12-26"
 translations:
   de-DE:

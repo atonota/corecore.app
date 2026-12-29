@@ -2,6 +2,8 @@ id: accessibility
 type: page
 owner: product-owner
 legal: true
+# Reviewed by a lawyer (owner, 29 December 2026).
+legal_draft: false
 written: "2026-11-30"
 translations:
   de-DE:

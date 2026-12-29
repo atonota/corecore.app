@@ -214,7 +214,7 @@ translations:
       - id: vertraege
         layout: links
         heading: Verträge zur Datenverarbeitung
-        intro: Hier finden Sie den Entwurf des Auftragsverarbeitungsvertrags und die Liste der Unterauftragsverarbeiter. Beide Texte warten noch auf die rechtliche Prüfung.
+        intro: Hier finden Sie den Auftragsverarbeitungsvertrag und die Liste der Unterauftragsverarbeiter.
         links:
           - label: Auftragsverarbeitungsvertrag lesen
             to: page:data_processing
@@ -438,7 +438,7 @@ translations:
       - id: vertraege
         layout: links
         heading: Data processing documents
-        intro: Here you will find the draft data processing agreement and the list of sub-processors. Both texts are still waiting for legal review.
+        intro: Here you will find the data processing agreement and the list of sub-processors.
         links:
           - label: Read the data processing agreement
             to: page:data_processing
@@ -662,7 +662,7 @@ translations:
       - id: vertraege
         layout: links
         heading: Veri işleme belgeleri
-        intro: Veri işleme sözleşmesinin taslağı ve alt veri işleyenlerin listesi buradadır. İki metin de henüz hukuki incelemeyi bekliyor.
+        intro: Veri işleme sözleşmesi ve alt veri işleyenlerin listesi buradadır.
         links:
           - label: Veri işleme sözleşmesini okuyun
             to: page:data_processing
