@@ -157,7 +157,7 @@ translations:
             text: |
               Ein Administrator fordert alle Datensätze und Anhänge des Unternehmens als ein Paket an. Nur diese Person kann das Paket herunterladen.
 
-              Wird das Unternehmen geschlossen, enden alle Zugänge und Sitzungen. Freigabelinks zeigen dann nichts mehr. Die Daten bleiben dabei erhalten.
+              Wird das Unternehmen geschlossen, enden alle Zugänge und Sitzungen. Freigabelinks zeigen dann nichts mehr. Die Daten bleiben dabei erhalten. Endet der Vertrag, geben wir die Daten zurück oder löschen sie.
           - title: Was ist {{IDENTITY_NAME}}?
             text: |
               {{IDENTITY_NAME}} ist das Identitätsprodukt des Projekts. Mit ihm melden Sie sich über den offenen Standard OIDC bei allen Anwendungen von {{PRODUCT_NAME}} an. {{IDENTITY_NAME}} hat eine [eigene Website]({{IDENTITY_SITE_URL}}).
@@ -326,7 +326,7 @@ translations:
             text: |
               An administrator requests all records and attachments of the company as one package. Only that person can download the package.
 
-              When the company is closed, all access and sessions end. Share links then show nothing. The data is kept.
+              When the company is closed, all access and sessions end. Share links then show nothing. The data is kept. When the contract ends, we return or delete the data.
           - title: What is {{IDENTITY_NAME}}?
             text: |
               {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application through the open standard OIDC. {{IDENTITY_NAME}} has [a website of its own]({{IDENTITY_SITE_URL}}).
@@ -495,7 +495,7 @@ translations:
             text: |
               Yönetici şirketin bütün kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
 
-              Şirket kapanırsa bütün erişimler ve oturumlar biter. Paylaşım bağlantıları artık hiçbir kaydı göstermez. Veriler bu sırada silinmez.
+              Şirket kapanırsa bütün erişimler ve oturumlar biter. Paylaşım bağlantıları artık hiçbir kaydı göstermez. Veriler bu sırada silinmez. Sözleşme bitince verileri geri veririz ya da sileriz.
           - title: "{{IDENTITY_NAME}} nedir?"
             text: |
               {{IDENTITY_NAME}}, projenin kimlik ürünüdür. Bütün uygulamalara bu ürünle giriş yaparsınız. OIDC, güvenli giriş için herkese açık bir standarttır. Kimlik ürünümüz bu standardı kullanır. Ürünün [kendi sitesi]({{IDENTITY_SITE_URL}}) de var.
