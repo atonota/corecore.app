@@ -43,11 +43,15 @@ main?.addEventListener('keydown', (event) => {
   const onScreen = (el: Element | Range) => el.getBoundingClientRect().top < innerHeight && el.getBoundingClientRect().bottom > line;
   const letter = pressedLetter();
   const point = letter && onScreen(letter) ? letter : null;
+  // A press left of a line that begins with a link gives the first letter of that link: it is still to be read.
+  const { anchorNode, anchorOffset } = getSelection() ?? {};
+  const link = point && anchorOffset === 0 ? anchorNode!.parentElement!.closest('a[href]') : null;
+  const ahead = link?.textContent!.startsWith(anchorNode!.textContent!) ? link : null;
   const from = !letter && pressed && onScreen(pressed) ? pressed : main;
   if (!point && from === main && main.getBoundingClientRect().top >= header) return;
   const next = Array.from(document.querySelectorAll<HTMLElement>(CONTROLS)).filter((el) => {
     if (el.tabIndex < 0 || el.matches(':disabled')) return false;
-    if (point) return point.comparePoint(el, 0) > 0 && rendered(el);
+    if (point) return (el === ahead || point.comparePoint(el, 0) > 0) && rendered(el);
     if (!(from.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) return false;
     const box = el.getBoundingClientRect();
     if (box.bottom <= line || box.bottom - line < Math.min(box.height, innerHeight - line) / 2 || !rendered(el)) return false;
