@@ -79,7 +79,7 @@ Site yalnız gerçek bilgi taşır. Bu, site sahibinin 26 Aralık 2026 Cumartesi
 
 Örnek kayıtları silmeyin. Bu kayıtlar gerçek içerik için kalıptır. Gerçek bilgiyi yazıp `demo: true` satırını silince kayıt yayına çıkar. Kural `src/lib/model.mjs` dosyasındaki `withoutDemo` işlevindedir. `tests/demo-publish.spec.ts` testi derlenen dosyaları denetler.
 
-Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal taslaklardaki uydurma adların sonunda "(Demo)" yazar. Yasal yer tutucu "Musterfirma GmbH" kaynak dosyada kalır. Bu ad derlenen siteye çıkmaz.
+Sitede müşteri adı yoktur. Kullanım örnekleri bir şirket türünü anlatır. Örneğin "vardiyalı çalışan bir lojistik şirketi" yazılır. Yasal metinlerde uydurma ad yoktur. Yasal yer tutucu "Musterfirma GmbH" kaynak dosyada kalır. Bu ad derlenen siteye çıkmaz.
 
 Gerçek ürün bilgileri örnek değildir. Bu bilgiler `demo` işareti taşımaz. Örneğin ürünlerin durum etiketleri gerçektir.
 
@@ -143,6 +143,8 @@ Sayfanın üstündeki fotoğraf hemen yüklenir. Diğer fotoğraflar sayfa kayd�
 Künye sayfası şirketin adını, adresini, vergi bilgisini ve iletişim yollarını gösterir. Sicil ve temsilci bilgisi sitede yoktur.
 
 Almanca konuşan ülkelerde yayın için bir künye sayfası gerekir. Almancada bu sayfaya "Impressum" denir. Künye sayfası `src/content/pages/impressum.yaml` dosyasındadır. Sayfa gerçek şirket bilgisini ve e-posta adresini gösterir. Avukat metni onayladı.
+
+Sahip, avukatın öteki dört yasal metni de onayladığını 29 Aralık 2026 Salı günü bildirdi. Bu metinler kullanım koşulları, veri işleme sözleşmesi, alt veri işleyenler ve erişilebilirlik sayfalarıdır. Dört kayıtta da `legal_draft: false` satırı vardır. Bir metnin anlamı değişirse metni yeniden avukata gösterin.
 
 ## İş ilanları
 

@@ -2,7 +2,9 @@ id: data_processing
 type: page
 owner: legal
 legal: true
-written: "2026-12-26"
+# Reviewed by a lawyer (owner, 29 December 2026).
+legal_draft: false
+written: "2026-12-29"
 translations:
   de-DE:
     status: published
@@ -53,7 +55,7 @@ translations:
       - **iyzico** nimmt Zahlungen in der Türkei entgegen.
       - **Paddle** ist bei Käufen außerhalb der Türkei der Verkäufer (Merchant of Record). Paddle nimmt die Zahlung entgegen und stellt die Rechnung aus.
 
-      Die Liste steht auch auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Über jede geplante Änderung informieren wir Sie vorab. Sie können der Änderung widersprechen.
+      Die Liste steht auch auf der Seite [Unterauftragsverarbeiter](page:subprocessors). Bevor ein neuer Dienstleister Daten verarbeitet, informieren wir Sie. Wir nennen seinen Namen, seine Aufgabe und die betroffenen Daten. Sie können der Änderung widersprechen. Außerdem nehmen wir ihn vorher in die Liste auf.
 
       ### Anwendbare Gesetze
       Dieser Vertrag richtet sich nach den Gesetzen der Länder, in denen wir verkaufen wollen. Wo ein Punkt noch offen ist, steht das hier:
@@ -70,7 +72,7 @@ translations:
       Ein schriftlicher Ablauf für den Fall einer Datenpanne ist in Vorbereitung. Er wird festlegen, wie und wie schnell wir Sie informieren.
 
       ### Ende des Vertrags
-      Nach Vertragsende archivieren wir Ihre Umgebung. Die Sicherungen einer archivierten Site bewahren wir mindestens 6 Monate auf.
+      Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Ihre Site archivieren wir. Die Sicherungen der archivierten Site bewahren wir mindestens 6 Monate auf, danach löschen wir auch sie.
   en-GB:
     status: published
     title: Data processing agreement
@@ -120,7 +122,7 @@ translations:
       - **iyzico** takes payments in Türkiye.
       - **Paddle** is the seller (merchant of record) for purchases outside Türkiye. Paddle takes the payment and issues the invoice.
 
-      The list is also on the [sub-processors](page:subprocessors) page. We shall tell you in advance about every planned change. You can object to the change.
+      The list is also on the [sub-processors](page:subprocessors) page. Before a new provider processes data, we inform you. We state its name, its task and the data concerned. You can object to the change. We also add the provider to the list beforehand.
 
       ### Applicable laws
       This agreement follows the laws of the countries where we intend to sell. Where a point is still open, this section says so:
@@ -137,7 +139,7 @@ translations:
       A written procedure for a data breach is being prepared. It will set out how and how quickly we inform you.
 
       ### End of the agreement
-      When the agreement ends, we archive your site. We keep the backups of an archived site for at least 6 months.
+      When the agreement ends, you decide: we return all personal data or delete it. We archive your site. We keep the backups of the archived site for at least 6 months, then we delete them too.
   tr-TR:
     status: published
     title: Veri işleme sözleşmesi
@@ -190,7 +192,7 @@ translations:
       - **iyzico** Türkiye'deki ödemeleri alır.
       - **Paddle** Türkiye dışındaki satışlarda satıcı olur. Bu rolün adı “merchant of record” şeklindedir. Paddle ödemeyi alır ve faturayı düzenler.
 
-      Liste [Alt veri işleyenler](page:subprocessors) sayfasında da yer alır. Biz her planlı değişikliği size önceden bildiririz. Siz bu değişikliğe itiraz edebilirsiniz.
+      Liste [Alt veri işleyenler](page:subprocessors) sayfasında da yer alır. Yeni bir şirket veri işlemeden önce size haber veririz. Şirketin adını, işini ve alacağı verileri yazarız. Bu değişikliğe itiraz edebilirsiniz. Şirketi önceden listeye de ekleriz.
 
       ### Geçerli yasalar
       Bu sözleşme satış yapmak istediğimiz ülkelerin yasalarına göre yazıldı. Bir konu henüz açıksa bu bölüm bunu söyler.
@@ -207,4 +209,4 @@ translations:
       Veri ihlali, verinin izinsiz kişilerin eline geçmesidir. Biz veri ihlali için yazılı bir süreç hazırlıyoruz. Süreç size nasıl ve ne kadar hızlı haber vereceğimizi belirleyecek.
 
       ### Sözleşmenin sona ermesi
-      Sözleşme sona erince biz sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız.
+      Sözleşme sona erince siz karar verirsiniz. Bütün kişisel verileri size geri veririz ya da sileriz. Sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız. Sonra yedekleri de sileriz.

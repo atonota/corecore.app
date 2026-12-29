@@ -123,8 +123,8 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
   }
 });
 
-// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026 and of the legal notice on 28 December 2026. The other legal texts are still drafts.
-const REVIEWED = ['privacy', 'cookies', 'impressum'];
+// The owner reported the lawyer's approval of the privacy and cookie texts on 27 December 2026, of the legal notice on 28 December 2026 and of the other four legal texts on 29 December 2026.
+const REVIEWED = ['privacy', 'cookies', 'impressum', 'terms', 'data_processing', 'subprocessors', 'accessibility'];
 const DRAFT_WORDS = /Entwurf|rechtliche Prüfung|juristische Prüfung|\bdraft\b|legal review|lawyers?\b|taslak|hukukçu|hukuki inceleme/i;
 
 test('legal texts carry the draft notice, reviewed ones only their date; status badges use the three labels of the locale', async ({ request }) => {
@@ -140,6 +140,15 @@ test('legal texts carry the draft notice, reviewed ones only their date; status 
     }
     const allowed = ['ready', 'progress', 'planned'].map((k) => messages[p.locale][`status.${k}`]);
     for (const m of html.matchAll(/<span class="status status--\w+">([^<]+)<\/span>/g)) expect(allowed, p.url).toContain(m[1]);
+  }
+});
+
+test('no page says that a legal text is a draft or still waits for a lawyer', async ({ request }) => {
+  const waiting = /Entwurf des Auftrags|rechtliche Prüfung|juristische Prüfung|draft data processing|legal review|lawyer has not|sözleşmesinin taslağı|hukuki inceleme|hukukçu onayı/i;
+  for (const p of PAGES) {
+    const html = await (await request.get(p.url)).text();
+    const main = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<[^>]+>/g, ' ').replace(/&shy;|[\u00ad\u2060\u200b]/g, '');
+    expect(main, p.url).not.toMatch(waiting);
   }
 });
 

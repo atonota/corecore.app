@@ -30,7 +30,7 @@ translations:
       - Vor einem Aufruf der KI maskiert der Server personenbezogene Daten.
 
       ## Wenn Sie gehen
-      Die Administration kann ein Paket mit allen Datensätzen und Anhängen der Organisation anfordern. Schließt die Organisation, endet der Zugang. Die Daten bleiben dabei erhalten. Abgelaufene Datensätze ohne rechtliche Sperre lassen sich löschen. Diesen Schritt startet eine berechtigte Person von Hand. Mehr dazu unter [Ihre Firma behält die Kontrolle](feature:enterprise).
+      Die Administration kann ein Paket mit allen Datensätzen und Anhängen der Organisation anfordern. Schließt die Organisation, endet der Zugang. Die Daten bleiben dabei erhalten. Endet der Vertrag, geben wir die Daten zurück oder löschen sie. Abgelaufene Datensätze ohne rechtliche Sperre lassen sich löschen. Diesen Schritt startet eine berechtigte Person von Hand. Mehr dazu unter [Ihre Firma behält die Kontrolle](feature:enterprise).
 
       ## Stand
       Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr zum Schutz Ihrer Daten lesen Sie unter [Sicherheit beginnt mit Trennung](feature:security) und im [Trust Center](page:trust).
@@ -56,7 +56,7 @@ translations:
       - Before a call to the AI, the server masks personal data.
 
       ## When you leave
-      An administrator can request one package with all records and attachments of the organisation. When the organisation closes, access ends. The data is kept. Expired records without a legal hold can be deleted. An authorised person starts this step by hand. Read more under [Your company stays in control](feature:enterprise).
+      An administrator can request one package with all records and attachments of the organisation. When the organisation closes, access ends. The data is kept. When the contract ends, we return or delete the data. Expired records without a legal hold can be deleted. An authorised person starts this step by hand. Read more under [Your company stays in control](feature:enterprise).
 
       ## Status
       The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more about protecting your data under [Security starts with separation](feature:security) and in the [trust centre](page:trust).
@@ -82,7 +82,7 @@ translations:
       - Sunucu yapay zekâya bir şey göndermeden önce kişisel verileri gizler.
 
       ## Hizmetten ayrılırsanız
-      Yönetici, kuruluşun bütün kayıtlarını ve eklerini tek bir paket olarak isteyebilir. Kuruluş kapanınca erişim biter. Veriler yine de saklanır. Süresi dolan kayıtlar silinebilir. Yasal bir engeli olan kayıt silinmez. Silme işini yetkili bir kişi elle başlatır. Ayrıntılar [kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.
+      Yönetici, kuruluşun bütün kayıtlarını ve eklerini tek bir paket olarak isteyebilir. Kuruluş kapanınca erişim biter. Veriler yine de saklanır. Sözleşme bitince verileri geri veririz ya da sileriz. Süresi dolan kayıtlar silinebilir. Yasal bir engeli olan kayıt silinmez. Silme işini yetkili bir kişi elle başlatır. Ayrıntılar [kontrol şirketinizde kalır](feature:enterprise) sayfasındadır.
 
       ## Bugünkü durum
       Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir. Ayrıntılar [güvenlik ayrı veriyle başlar](feature:security) sayfasındadır. [Güven merkezi](page:trust) sayfasını da okuyabilirsiniz.
