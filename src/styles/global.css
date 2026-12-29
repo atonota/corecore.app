@@ -534,7 +534,7 @@ html[data-kbd] .choice:has(input[type='radio']:focus) {
 }
 
 html[data-js] .menu-button,
-html[data-js] .theme-button,
+html[data-js] .theme-button[data-next],
 html[data-js] .sub-toggle {
   display: inline-flex;
 }

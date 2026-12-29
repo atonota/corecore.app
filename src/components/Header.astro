@@ -134,7 +134,7 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
           </ul>
         </div>
       </nav>
-      <button id="theme-button" class="theme-button js-only" type="button" data-next="light">
+      <button id="theme-button" class="theme-button js-only" type="button">
         <svg class="theme-icon theme-icon--light" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <circle cx="12" cy="12" r="5"></circle>
           <rect x="11" y="1" width="2" height="4" rx="1"></rect>
@@ -152,7 +152,8 @@ const languages = LOCALES.map((l) => ({ ...l, route: alternates.find((a) => a.lo
         </svg>
         <span class="theme-label">{t(locale, 'theme.to_light')}</span>
       </button>
-      {/* Runs right behind the button, so its first picture already has the right name and icon. The name says what the
+      {/* Runs right behind the button, so its first picture already has the right name and icon. The button stays
+          hidden until this script names it (data-next), because a slow page can be drawn between the two. The name says what the
           next press does. From the system setting the first press goes to the theme that is not on the screen, then to
           the other one, then back to the system. Blocked storage: the choice lasts for this page only.
           These notes stay out of the script, because an inline script is sent with every page. */}

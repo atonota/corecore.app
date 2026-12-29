@@ -1,3 +1,5 @@
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
 import { test, expect, type Page } from '@playwright/test';
 import { TEMPLATE_PAGES, open } from './helpers';
 
@@ -345,6 +347,41 @@ test.describe('theme button', () => {
       expect([...new Set(await page.evaluate(() => (window as any).seen as string[]))]).toEqual([scheme === 'light' ? 'Use the dark theme' : 'Use the light theme']);
     });
   }
+
+  // The browser may draw the page between the button and the script that names it (a slow network cuts the HTML there).
+  test('a page that arrives in two pieces never shows the button with a wrong name', async ({ page, baseURL }) => {
+    const server = createServer(async (request, response) => {
+      const file = await fetch(new URL(request.url!, baseURL));
+      const body = Buffer.from(await file.arrayBuffer());
+      response.writeHead(file.status, { 'content-type': file.headers.get('content-type') ?? 'application/octet-stream' });
+      const button = body.indexOf('id="theme-button"');
+      if (button < 0) return void response.end(body);
+      const cut = body.indexOf('</button>', button) + '</button>'.length;
+      response.write(body.subarray(0, cut));
+      setTimeout(() => response.end(body.subarray(cut)), 500);
+    });
+    await new Promise<void>((ready) => server.listen(0, '127.0.0.1', ready));
+    try {
+      await page.setViewportSize({ width: 1366, height: 900 });
+      await page.emulateMedia({ colorScheme: 'light' });
+      await page.addInitScript(() => {
+        const seen: string[] = ((window as any).seen = []);
+        const look = () => {
+          const button = document.querySelector<HTMLElement>('#theme-button');
+          if (button?.getClientRects().length) seen.push(button.textContent!.trim());
+          requestAnimationFrame(look);
+        };
+        requestAnimationFrame(look);
+      });
+      await page.goto(`http://127.0.0.1:${(server.address() as AddressInfo).port}/en-gb`);
+      await expect(page.locator('#theme-button')).toBeVisible();
+      await page.waitForTimeout(100);
+      expect([...new Set(await page.evaluate(() => (window as any).seen as string[]))]).toEqual(['Use the dark theme']);
+    } finally {
+      server.closeAllConnections();
+      server.close();
+    }
+  });
 
   // Blocked storage cannot remember a language answer. A Turkish visitor on the Turkish page is not asked.
   test('works when browser storage is blocked', async ({ browser }) => {
