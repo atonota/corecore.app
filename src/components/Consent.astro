@@ -79,6 +79,16 @@ const categories = [
   const VERSION = 2;
   /** A stored choice is asked again after twelve months. */
   const MAX_AGE = 365 * 24 * 60 * 60 * 1000;
+  // Keeps the place where the visitor reads when Tab leaves the main content. The file loads with the first focus or
+  // press, so the first view stays light. Every way to a cookie choice or to the skip link starts with one of them.
+  // If the file is lost, the next focus or press asks again. The events of the meantime are handed over in their order.
+  const starts = ['focusin', 'mousedown'];
+  const keepPlace = (event: Event) =>
+    import('../lib/reading-place').then((m) => {
+      starts.forEach((type) => removeEventListener(type, keepPlace));
+      m.follow(event);
+    }, () => {});
+  starts.forEach((type) => addEventListener(type, keepPlace));
   const banner = document.querySelector<HTMLElement>('[data-consent]');
   const skip = document.querySelector<HTMLElement>('[data-consent-skip]');
   if (banner) {

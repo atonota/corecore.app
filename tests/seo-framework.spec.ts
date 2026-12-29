@@ -244,7 +244,11 @@ test('no published page shows the old demo or "not available" statements', () =>
   const stale =
     /\(Demo\)|noch nicht verfügbar\.|is not available yet|henüz kullanıma hazır değil|Pilotunternehmen|pilot companies|pilot şirket|Finnland|Finland|Finlandiya|unter der MIT-Lizenz\. Anforderungen/i;
   const real = INDEXABLE.filter((p) => !model.get(p.key, p.locale).record.demo);
-  const hits = real.filter((p) => stale.test(textOf(html(p.url).split('<body')[1] ?? ''))).map((p) => `${p.url}: ${textOf(html(p.url).split('<body')[1]).match(stale)?.[0]}`);
+  // CRM and Webshop are planned, and the site says so (owner's decision, 28 December 2026). The sentence before must
+  // name one of the two.
+  const planned = /CRM und Webshop sind geplant und noch nicht verfügbar\.|(?<=\b(?:CRM|Webshop)\b[^.]*\.\s*)(?:Die Anwendung ist|Beide Anwendungen sind) noch nicht verfügbar\./g;
+  const words = (p: (typeof real)[number]) => textOf(html(p.url).split('<body')[1] ?? '').replace(planned, '');
+  const hits = real.filter((p) => stale.test(words(p))).map((p) => `${p.url}: ${words(p).match(stale)?.[0]}`);
   expect(hits).toEqual([]);
 });
 
