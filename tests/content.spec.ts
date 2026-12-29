@@ -143,6 +143,22 @@ test('legal texts carry the draft notice, reviewed ones only their date; status 
   }
 });
 
+// Both sites make the same promise about a personal data breach (lawyer's request, 29 December 2026).
+test('the agreement explains a personal data breach in detail', async ({ request }) => {
+  const claims: Record<string, string[]> = {
+    'de-DE': ['unverzüglich', 'ungefähre Zahl', 'wahrscheinlichen Folgen', 'Ursache', '72 Stunden', 'schriftlichen Ablauf'],
+    'en-GB': ['without undue delay', 'approximate number', 'likely consequences', 'the cause', '72 hours', 'written process'],
+    'tr-TR': ['gecikmeden haber veririz', 'yaklaşık sayısını', 'olası sonuçlarını', 'nedenini araştırırız', '72 saattir', 'yazılı sürecini'],
+  };
+  const pages = PAGES.filter((p) => model.get(p.key, p.locale).record.id === 'data_processing');
+  expect(pages).toHaveLength(3);
+  for (const p of pages) {
+    const html = await (await request.get(p.url)).text();
+    const text = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<[^>]+>/g, ' ').replace(/&shy;|[\u00ad\u2060\u200b]/g, '');
+    for (const c of claims[p.locale]) expect(text, `${p.locale}: ${c}`).toContain(c);
+  }
+});
+
 test('no page says that a legal text is a draft or still waits for a lawyer', async ({ request }) => {
   const waiting = /Entwurf des Auftrags|rechtliche Prüfung|juristische Prüfung|draft data processing|legal review|lawyer has not|sözleşmesinin taslağı|hukuki inceleme|hukukçu onayı/i;
   for (const p of PAGES) {

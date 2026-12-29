@@ -3,6 +3,7 @@ type: page
 owner: legal
 legal: true
 # Reviewed by a lawyer (owner, 29 December 2026).
+# The breach section was expanded at the lawyer's request on the same day. If its meaning changes, show it to the lawyer again.
 legal_draft: false
 written: "2026-12-29"
 translations:
@@ -68,8 +69,25 @@ translations:
       - **Kanada (PIPEDA):** Wir verarbeiten die Daten nur in Ihrem Auftrag. Den Zusatz für Kanada bereiten wir vor.
       - **Australien (Privacy Act 1988):** Wir verarbeiten die Daten nur in Ihrem Auftrag. Den Zusatz für Australien bereiten wir vor.
 
-      ### Datenpannen
-      Ein schriftlicher Ablauf für den Fall einer Datenpanne ist in Vorbereitung. Er wird festlegen, wie und wie schnell wir Sie informieren.
+      ### Datenschutzverletzungen
+      Eine Datenschutzverletzung ist eine Verletzung der Sicherheit personenbezogener Daten. Ein Beispiel: Unbefugte erhalten Zugang zu Daten. Auch der Verlust von Daten gehört dazu. Dasselbe gilt, wenn Daten versehentlich oder unbefugt gelöscht oder geändert werden.
+
+      **Wann melden wir uns?** Sobald uns eine Datenschutzverletzung bekannt wird, informieren wir Sie unverzüglich. Wir warten nicht, bis alle Einzelheiten feststehen. Fehlende Angaben reichen wir nach, sobald wir sie kennen.
+
+      **Was melden wir?** Die Meldung enthält diese Angaben:
+
+      - Wir beschreiben, was passiert ist und wann uns die Verletzung bekannt wurde.
+      - Wir nennen die betroffenen Arten von Daten und Personengruppen. Beschäftigte sind eine solche Gruppe.
+      - Wir nennen die ungefähre Zahl der betroffenen Personen und Datensätze. Steht die Zahl noch nicht fest, sagen wir das.
+      - Wir beschreiben die wahrscheinlichen Folgen.
+      - Wir nennen die Maßnahmen, die wir ergriffen haben, und die Maßnahmen, die Sie ergreifen können.
+      - Wir nennen eine Anlaufstelle für Rückfragen.
+
+      **Was tun wir?** Wir arbeiten sofort daran, die Verletzung zu beenden und den Schaden zu begrenzen. Wir untersuchen die Ursache. Wir dokumentieren den Vorfall, seine Auswirkungen und unsere Maßnahmen.
+
+      **Wer meldet an die Behörde?** Sie sind Verantwortlicher im Sinne des Datenschutzrechts. Verlangt das Gesetz eine Meldung, informieren Sie die Datenschutzbehörde und die betroffenen Personen. DSGVO und KVKK, das türkische Datenschutzgesetz, verlangen eine unverzügliche Meldung an die Behörde. Nach der KVKK beträgt die Frist höchstens 72 Stunden. Die DSGVO verlangt die Meldung möglichst binnen 72 Stunden. Die Frist beginnt, wenn dem Verantwortlichen die Verletzung bekannt wird. Die nötigen Angaben für diese Meldungen erhalten Sie von uns.
+
+      **Der Stand heute.** {{PRODUCT_NAME}} ist noch nicht installiert. Heute verarbeiten wir noch keine Kundendaten. Den schriftlichen Ablauf für unsere Meldung an Sie bereiten wir vor.
 
       ### Ende des Vertrags
       Nach Vertragsende entscheiden Sie: Wir geben alle personenbezogenen Daten zurück oder löschen sie. Ihre Site archivieren wir. Die Sicherungen der archivierten Site bewahren wir mindestens 6 Monate auf, danach löschen wir auch sie.
@@ -135,8 +153,25 @@ translations:
       - **Canada (PIPEDA):** we process the data only on your behalf. We are preparing the Canadian addendum.
       - **Australia (Privacy Act 1988):** we process the data only on your behalf. We are preparing the Australian addendum.
 
-      ### Data breaches
-      A written procedure for a data breach is being prepared. It will set out how and how quickly we inform you.
+      ### Personal data breaches
+      A personal data breach is a breach of the security of personal data. For example, unauthorised people gain access to data. The loss of data is also a breach. The same applies when data is deleted or changed by accident or without permission.
+
+      **When do we tell you?** Once we become aware of a personal data breach, we inform you without undue delay. We do not wait until every detail is known. We send missing information as soon as we have it.
+
+      **What do we report?** The report contains this information:
+
+      - We describe what happened and when we became aware of the breach.
+      - We name the types of data and the groups of people affected. Employees are one such group.
+      - We give the approximate number of people and records affected. If the number is not known yet, we say so.
+      - We describe the likely consequences.
+      - We name the measures we have taken and the measures you can take.
+      - We say how to reach us with questions.
+
+      **What do we do?** We start work at once to stop the breach and limit the damage. We investigate the cause. We record what happened, its effects and the measures we took.
+
+      **Who notifies the authority?** You are the data controller. If the law requires a notification, you notify the data protection authority and the people affected. The GDPR and the KVKK, the Turkish data protection law, require the authority to be notified without undue delay. Under the KVKK the time limit is 72 hours at the latest. The GDPR asks for notification within 72 hours where feasible. The time limit starts when the controller becomes aware of the breach. We give you the information needed for these notifications.
+
+      **Where things stand today.** {{PRODUCT_NAME}} is not installed yet. Today we do not process any customer data. We are preparing the written process for our notification to you.
 
       ### End of the agreement
       When the agreement ends, you decide: we return all personal data or delete it. We archive your site. We keep the backups of the archived site for at least 6 months, then we delete them too.
@@ -206,7 +241,24 @@ translations:
       - **Avustralya (Privacy Act 1988):** Biz veriyi yalnız sizin adınıza işleriz. Biz Avustralya ekini hazırlıyoruz.
 
       ### Veri ihlali
-      Veri ihlali, verinin izinsiz kişilerin eline geçmesidir. Biz veri ihlali için yazılı bir süreç hazırlıyoruz. Süreç size nasıl ve ne kadar hızlı haber vereceğimizi belirleyecek.
+      Veri ihlali, kişisel verilerin güvenliğinin bozulmasıdır. Örneğin veriler izinsiz kişilerin eline geçer. Verilerin kaybolması da veri ihlalidir. Verilerin yanlışlıkla ya da izinsiz silinmesi veya değiştirilmesi de veri ihlalidir.
+
+      **Ne zaman haber veririz?** Bir veri ihlalini öğrenince size gecikmeden haber veririz. Bütün ayrıntıların belli olmasını beklemeyiz. Eksik bilgileri öğrendikçe size göndeririz.
+
+      **Ne bildiririz?** Bildirimde şu bilgileri yazarız:
+
+      - Ne olduğunu ve ihlali ne zaman öğrendiğimizi yazarız.
+      - Hangi tür verilerin ve hangi kişi gruplarının etkilendiğini yazarız. Çalışanlar bir kişi grubudur.
+      - Etkilenen kişilerin ve kayıtların yaklaşık sayısını yazarız. Sayı henüz belli değilse bunu söyleriz.
+      - İhlalin olası sonuçlarını yazarız.
+      - Aldığımız önlemleri ve sizin alabileceğiniz önlemleri yazarız.
+      - Sorular için bize nasıl ulaşılacağını yazarız.
+
+      **Ne yaparız?** İhlali durdurmak ve zararı azaltmak için hemen çalışırız. İhlalin nedenini araştırırız. Olanları, etkilerini ve aldığımız önlemleri kayda geçiririz.
+
+      **Resmî bildirimi kim yapar?** Siz veri sorumlususunuz. Kanun bildirim isterse veri koruma kurumuna siz haber verirsiniz. Etkilenen kişilere de siz haber verirsiniz. KVKK ve GDPR, kuruma gecikmeden bildirim yapılmasını ister. KVKK için süre en geç 72 saattir. GDPR, mümkünse 72 saat içinde bildirim ister. Süre, veri sorumlusu ihlali öğrenince başlar. Bu bildirimler için gereken bilgileri size veririz.
+
+      **Bugünkü durum.** {{PRODUCT_NAME}} henüz kurulmadı. Bugün hiçbir müşteri verisini işlemiyoruz. Size yapacağımız bildirimin yazılı sürecini hazırlıyoruz.
 
       ### Sözleşmenin sona ermesi
       Sözleşme sona erince siz karar verirsiniz. Bütün kişisel verileri size geri veririz ya da sileriz. Sitenizi arşivleriz. Arşivlenen sitenin yedeklerini en az 6 ay saklarız. Sonra yedekleri de sileriz.
