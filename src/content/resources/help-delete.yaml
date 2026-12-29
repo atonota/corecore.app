@@ -33,16 +33,16 @@ translations:
       - Offene Sitzungen enden.
       - Freigabelinks zeigen nichts mehr.
 
-      Wer auch zu einer anderen offenen Organisation gehört, behält dort den Zugang. Die Daten der geschlossenen Organisation bleiben erhalten. Eine geschlossene Organisation lässt sich nicht wieder öffnen.
+      Wer auch zu einer anderen offenen Organisation gehört, behält dort den Zugang. Endet Ihr Vertrag, können Sie innerhalb von 32 Tagen die Beendigung zurücknehmen oder Ihre Daten herunterladen. Danach löschen wir die Daten, und die Organisation lässt sich nicht wieder öffnen. Mehr dazu steht im [Vertrag zur Auftragsverarbeitung](page:data_processing).
 
       ## Datensätze nach Ablauf der Frist löschen
       Ein Datensatz lässt sich löschen, wenn seine Aufbewahrungsfrist freigegeben und abgelaufen ist. Ein Datensatz mit rechtlicher Sperre wird nie gelöscht. Ein berechtigter Administrator startet diesen Schritt von Hand. Er läuft nicht zeitgesteuert. Das System schreibt die Zahl der gelöschten Datensätze in die Geschichte der Organisation.
 
-      ## Was noch nicht im Code ist
-      Eine ganze Firmenumgebung samt Datenbank zu löschen, ist noch nicht im Code.
+      ## Die Firmenumgebung löschen
+      Die Aufbewahrungsfrist dieser Umgebung beträgt 32 Tage nach dem Vertragsende. Die Sicherungen löschen wir spätestens nach weiteren 180 Tagen. Ist diese Frist vorbei, startet heute eine Person aus unserem Team die Löschung von Hand. Das System löscht dann die archivierte Umgebung und ihre Sicherungen. Eine automatische Löschung gibt es noch nicht.
 
       ## Stand
-      Der übrige Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise) und [Sicherheit beginnt mit Trennung](feature:security).
+      Der Code ist im Hauptzweig zusammengeführt und getestet. Rücknahme, Herunterladen nach dem Vertragsende und die E-Mail nach der Löschung sind noch nicht im Code. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Mehr dazu lesen Sie unter [Ihre Firma behält die Kontrolle](feature:enterprise) und [Sicherheit beginnt mit Trennung](feature:security).
   en-GB:
     status: "published"
     slug: "deleting-your-account"
@@ -68,16 +68,16 @@ translations:
       - Open sessions end.
       - Share links show nothing any more.
 
-      People who also belong to another open organisation keep their access there. The data of the closed organisation is kept. A closed organisation cannot be opened again.
+      People who also belong to another open organisation keep their access there. When your agreement ends, you can withdraw the cancellation or download your data within 32 days. After that, we delete the data and the organisation cannot be opened again. The [data processing agreement](page:data_processing) says more.
 
       ## Deleting records after the retention period
       A record can be deleted once its retention period is approved and over. A record with a legal hold is never deleted. An authorised administrator starts this step by hand. It does not run on a schedule. The system writes the number of deleted records into the organisation's history.
 
-      ## What is not in the code yet
-      Deleting a whole company site together with its database is not in the code yet.
+      ## Deleting the company site
+      The retention period of this site is 32 days after the agreement ends. We delete the backups no later than a further 180 days after that. Today a person from our team starts the deletion by hand after this period. The system then deletes the archived site and its backups. There is no automatic deletion yet.
 
       ## Status
-      The rest of the code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [Your company stays in control](feature:enterprise) and [Security starts with separation](feature:security).
+      The code is merged into the main branch and tested. Withdrawing, downloading after the agreement ends and the email after deletion are not in the code yet. The environments are not installed yet. Our DevOps lead carries out the installation. Read more under [Your company stays in control](feature:enterprise) and [Security starts with separation](feature:security).
   tr-TR:
     status: "published"
     slug: "hesabi-silmek"
@@ -105,13 +105,13 @@ translations:
       - Açık oturumlar kapanır.
       - Paylaşım bağlantıları artık hiçbir şey göstermez.
 
-      Bir kişi başka bir açık kuruluşa da üye olabilir. Bu kişinin o kuruluştaki erişimi sürer. Kapanan kuruluşun verisi saklanır. Kapanan bir kuruluş yeniden açılamaz.
+      Bir kişi başka bir açık kuruluşa da üye olabilir. Bu kişinin o kuruluştaki erişimi sürer. Sözleşmeniz bitince 32 gün içinde vazgeçebilir ya da verilerinizi indirebilirsiniz. Bu süreden sonra verileri sileriz ve kuruluş yeniden açılamaz. Ayrıntılar [veri işleme sözleşmesindedir](page:data_processing).
 
       ## Süresi dolan kayıtları silmek
       Bir kaydın saklama süresi onaylanmış ve dolmuş olabilir. O zaman kayıt silinebilir. Yasal bir engeli olan kayıt hiç silinmez. Silme işini yetkili bir yönetici elle başlatır. Bu iş belli saatlerde kendiliğinden çalışmaz. Sistem silinen kayıtların sayısını kuruluşun geçmişine yazar.
 
-      ## Henüz kodda olmayan iş
-      Bir şirket sitesini veritabanıyla birlikte tümden silen kod henüz yoktur.
+      ## Şirket sitesini silmek
+      Bu sitenin saklama süresi, sözleşme bittikten sonraki 32 gündür. Yedekleri bundan sonraki en geç 180 gün içinde sileriz. Süre dolunca bugün ekibimizden bir kişi silmeyi elle başlatır. Sistem o zaman arşivlenen siteyi ve yedeklerini siler. Kendiliğinden çalışan bir silme henüz yoktur.
 
       ## Bugünkü durum
-      Kalan kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) ve [Güvenlik ayrı veriyle başlar](feature:security) sayfalarındadır.
+      Kod ana dala birleştirildi ve test edildi. Ana dal, ürün kodunun ortak ve onaylı hâlidir. Vazgeçme, sözleşme bittikten sonra indirme ve silme e-postası henüz kodda yoktur. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Ayrıntılar [Kontrol şirketinizde kalır](feature:enterprise) ve [Güvenlik ayrı veriyle başlar](feature:security) sayfalarındadır.

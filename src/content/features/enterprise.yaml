@@ -29,7 +29,7 @@ translations:
       ## Datenpaket und Ausstieg
 
       - Eine Administratorin oder ein Administrator fordert ein Paket mit den Datensätzen und Anhängen der Firma an. Nur diese Person darf das Paket herunterladen.
-      - Schließt Ihre Firma ihr Konto, enden neue Anmeldungen und offene Sitzungen. Freigabelinks zeigen keine Daten mehr. Die Daten selbst bleiben erhalten.
+      - Schließt Ihre Firma ihr Konto, enden neue Anmeldungen und offene Sitzungen. Freigabelinks zeigen keine Daten mehr. Endet der Vertrag, löschen wir Ihre Daten nach 32 Tagen. Die Sicherungen löschen wir spätestens nach weiteren 180 Tagen. Mehr dazu steht im [Vertrag zur Auftragsverarbeitung](page:data_processing).
       - Freigegebene Datensätze mit abgelaufener Aufbewahrungsfrist löscht eine berechtigte Person von Hand. Datensätze mit Sperrvermerk bleiben. Die Firmengeschichte zeigt, wie viele Datensätze gelöscht wurden.
 
       ## Regeln für IT und Compliance
@@ -42,7 +42,7 @@ translations:
 
       ## Stand
 
-      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Sechs weitere Aufgaben dieser Stufe sind geplant. Der Umzug einer Firma auf einen eigenen Server ist ebenfalls geplant. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+      Der Code für diese Funktionen ist im Hauptzweig zusammengeführt und getestet. Sechs weitere Aufgaben dieser Stufe sind geplant. Der Umzug einer Firma auf einen eigenen Server ist ebenfalls geplant. Rücknahme, Herunterladen nach dem Vertragsende und die E-Mail nach der Löschung sind noch nicht im Code. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung. Technische Einzelheiten finden Sie auf [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: fragen
         layout: faq
@@ -77,7 +77,7 @@ translations:
       ## Data package and exit
 
       - An administrator requests one package with the company's records and attachments. Only this person may download the package.
-      - When your company closes its account, new sign-ins and open sessions stop. Share links no longer show any data. The data itself is kept.
+      - When your company closes its account, new sign-ins and open sessions stop. Share links no longer show any data. When the agreement ends, we delete your data after 32 days. We delete the backups no later than a further 180 days after that. The [data processing agreement](page:data_processing) says more.
       - A person with the right permission removes approved records whose retention period has ended, by hand. Records on hold stay. The company history shows how many records were deleted.
 
       ## Rules for IT and compliance
@@ -90,7 +90,7 @@ translations:
 
       ## Status
 
-      The code for these features is merged into the main branch and tested. Six further tasks of this stage are planned. Moving a company to its own server is also planned. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
+      The code for these features is merged into the main branch and tested. Six further tasks of this stage are planned. Moving a company to its own server is also planned. Withdrawing, downloading after the agreement ends and the email after deletion are not in the code yet. The environments are not installed yet. Our DevOps lead carries out the installation. Technical details are on [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}).
     sections:
       - id: fragen
         layout: faq
@@ -125,7 +125,7 @@ translations:
       ## Veri paketi ve ayrılma
 
       - Bir yönetici şirketin kayıtlarını ve eklerini tek bir paket olarak ister. Paketi yalnız bu yönetici indirebilir.
-      - Şirketiniz hesabını kapatırsa yeni girişler ve açık oturumlar durur. Paylaşım bağlantıları artık veri göstermez. Verinin kendisi saklanır.
+      - Şirketiniz hesabını kapatırsa yeni girişler ve açık oturumlar durur. Paylaşım bağlantıları artık veri göstermez. Sözleşme bitince verilerinizi 32 gün sonra sileriz. Yedekleri bundan sonraki en geç 180 gün içinde sileriz. Ayrıntılar [veri işleme sözleşmesindedir](page:data_processing).
       - Saklama süresi biten onaylı kayıtları yetkili bir kişi elle siler. Yasal olarak tutulması gereken kayıtlar kalır. Şirket geçmişi kaç kaydın silindiğini gösterir.
 
       ## Bilgi işlem ve uyum kuralları
@@ -138,7 +138,7 @@ translations:
 
       ## Bugünkü durum
 
-      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Bu aşamanın altı işi daha planlandı. Bir şirketi kendine ait bir sunucuya taşımak da planlandı. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
+      Bu özelliklerin kodu ana dala birleştirildi ve test edildi. Bu aşamanın altı işi daha planlandı. Bir şirketi kendine ait bir sunucuya taşımak da planlandı. Vazgeçme, sözleşme bittikten sonra indirme ve silme e-postası henüz kodda yoktur. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. Teknik ayrıntılar [{{DEV_DOMAIN}}]({{DEV_SITE_URL}}) sitesindedir.
     sections:
       - id: fragen
         layout: faq

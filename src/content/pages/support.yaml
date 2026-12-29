@@ -326,7 +326,7 @@ translations:
             text: |
               An administrator requests all records and attachments of the company as one package. Only that person can download the package.
 
-              When the company is closed, all access and sessions end. Share links then show nothing. The data is kept. When the contract ends, we return or delete the data.
+              When the company is closed, all access and sessions end. Share links then show nothing. The data is kept. When the agreement ends, we return or delete the data.
           - title: What is {{IDENTITY_NAME}}?
             text: |
               {{IDENTITY_NAME}} is the project's identity product. You use it to sign in to every {{PRODUCT_NAME}} application through the open standard OIDC. {{IDENTITY_NAME}} has [a website of its own]({{IDENTITY_SITE_URL}}).

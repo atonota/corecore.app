@@ -159,6 +159,22 @@ test('the agreement explains a personal data breach in detail', async ({ request
   }
 });
 
+test('the agreement gives the approved deletion periods and no page gives the old one', async ({ request }) => {
+  const claims: Record<string, string[]> = {
+    'de-DE': ['32 Tagen', 'weiteren 180 Tagen', 'E-Mail', 'gesetzlich aufbewahren'],
+    'en-GB': ['32 days', 'a further 180 days', 'email', 'the law requires us to keep'],
+    'tr-TR': ['32 gün içinde vazgeç', 'bundan sonraki en geç 180 gün içinde sileriz', 'e-posta göndeririz', 'Yasanın saklamamızı istediği'],
+  };
+  const old = /mindestens 6 Monate|at least 6 months|en az 6 ay/;
+  for (const p of PAGES) {
+    const id = model.get(p.key, p.locale).record.id;
+    const html = await (await request.get(p.url)).text();
+    const text = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<[^>]+>/g, ' ').replace(/&shy;|[\u00ad\u2060\u200b]/g, '');
+    expect(text, p.url).not.toMatch(old);
+    if (id === 'data_processing') for (const c of claims[p.locale]) expect(text, `${p.locale}: ${c}`).toContain(c);
+  }
+});
+
 test('no page says that a legal text is a draft or still waits for a lawyer', async ({ request }) => {
   const waiting = /Entwurf des Auftrags|rechtliche Prüfung|juristische Prüfung|draft data processing|legal review|lawyer has not|sözleşmesinin taslağı|hukuki inceleme|hukukçu onayı/i;
   for (const p of PAGES) {
