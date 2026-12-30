@@ -6,7 +6,6 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Photo from '../components/Photo.astro';
 import MailHead from '../components/MailHead.astro';
 import MailLink from '../components/MailLink.astro';
-import Status from '../components/Status.astro';
 import RecordCards from '../components/RecordCards.astro';
 import PhotoBand from '../components/blocks/PhotoBand.astro';
 import TocScript from '../components/TocScript.astro';
@@ -206,9 +205,8 @@ const nextTint = () => tintIndex++ % 2 === 1;
                     <span>{fill(tr.metric.label)}</span>
                   </p>
                 )}
-                {(record.stage || (record.date && !byline) || tr.location) && (
+                {((record.date && !byline) || tr.location) && (
                   <p class="notice-row">
-                    {record.stage && <Status kind={record.stage} locale={locale} />}
                     {record.date && !byline && <time datetime={record.date}>{formatDate(locale, record.date)}</time>}
                     {tr.location && <span>{t(locale, 'job.location', { location: tr.location })}</span>}
                   </p>

@@ -4,7 +4,6 @@
 // status, solutions and customer stories put their outcome first, resources carry a type chip.
 // When the last row would hold a single card, the first card spans the row (wide screens) or the
 // last card does (two columns), so no card stands alone.
-import Status from './Status.astro';
 import Photo from './Photo.astro';
 import { t } from '../i18n/index.mjs';
 import { formatDate } from '../i18n/format.mjs';
@@ -61,7 +60,6 @@ const cta = (r: Route) => t(locale, ['resource', 'news_item', 'customer_story'].
             <div class="card-body">
               <div class="card-top">
                 <span class:list={['card-eyebrow', r.type === 'resource' && 'chip', r.type === 'customer_story' && 'card-wordmark']}>{eyebrow(r)}</span>
-                {rec.stage && <Status kind={rec.stage} locale={locale} />}
                 {badge && <span class="chip chip--primary">{badge}</span>}
               </div>
               <Heading class="card-title">
