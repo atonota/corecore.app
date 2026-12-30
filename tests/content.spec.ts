@@ -127,7 +127,7 @@ test('invented content sits inside demo-marked areas; e-mails only on example do
 const REVIEWED = ['privacy', 'cookies', 'impressum', 'terms', 'data_processing', 'subprocessors', 'accessibility'];
 const DRAFT_WORDS = /Entwurf|rechtliche Prüfung|juristische Prüfung|\bdraft\b|legal review|lawyers?\b|taslak|hukukçu|hukuki inceleme/i;
 
-test('legal texts carry the draft notice, reviewed ones only their date; status badges use the three labels of the locale', async ({ request }) => {
+test('legal texts carry the draft notice, reviewed ones only their date; product status badges are absent', async ({ request }) => {
   for (const p of PAGES) {
     const html = await (await request.get(p.url)).text();
     const record = model.get(p.key, p.locale).record;
@@ -138,8 +138,8 @@ test('legal texts carry the draft notice, reviewed ones only their date; status 
       const main = html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<[^>]+>/g, ' ').replace(/&shy;|[\u00ad\u2060\u200b]/g, '');
       if (reviewed) expect(main, p.url).not.toMatch(DRAFT_WORDS);
     }
-    const allowed = ['ready', 'progress', 'planned'].map((k) => messages[p.locale][`status.${k}`]);
-    for (const m of html.matchAll(/<span class="status status--\w+">([^<]+)<\/span>/g)) expect(allowed, p.url).toContain(m[1]);
+    expect(html, p.url).not.toContain('class="status status--');
+    expect(html, p.url).not.toContain('class="status-tile-value"');
   }
 });
 

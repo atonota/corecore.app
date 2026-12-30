@@ -3,7 +3,6 @@ import status from '../product-status.json';
 import { PRODUCT_NAME, IDENTITY_NAME, STATUS_IDS } from '../site.config.mjs';
 // Renders one content section from a record. The layout decides the markup; text comes from the record.
 import Feature from './Feature.astro';
-import StatusLegend from './StatusLegend.astro';
 import RecordCards from './RecordCards.astro';
 import NewsList from './NewsList.astro';
 import JobsTable from './JobsTable.astro';
@@ -14,7 +13,6 @@ import Form from './Form.astro';
 import MailPanel from './MailPanel.astro';
 import { HAS_FORM, mailHref } from '../lib/mail.mjs';
 import Icon from './Icon.astro';
-import Status from './Status.astro';
 import Mark from './blocks/Mark.astro';
 import PhotoBand from './blocks/PhotoBand.astro';
 import { t } from '../i18n/index.mjs';
@@ -86,7 +84,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
         quote={section.align === 'split' && items[0]?.text && !items[0]?.value ? { text: fill(items[0].text), name: fill(items[0].title), role: items[0].role ? fill(items[0].role) : undefined } : undefined}
       />
     </section>
-  ) : !hidden && (
+  ) : !hidden && section.layout !== 'legend' && (
     <section
       class:list={['section', tint && 'section--tint', `section--${section.layout}`, afterHead && 'section--after-head']}
       id={section.id}
@@ -115,8 +113,6 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
             </ul>
           </div>
         )}
-
-        {section.layout === 'legend' && <StatusLegend locale={locale} />}
 
         {section.layout === 'cards' && (
           <div class="grid">
@@ -325,9 +321,7 @@ const priceItems = items.filter((i) => typeof i.price === 'number' || i.value);
               <li class:list={['status-tile', item.status && `status-tile--${item.status}`]}>
                 <div class="status-tile-top">
                   <h3>{fill(item.title)}</h3>
-                  {item.status && <Status kind={item.status} locale={locale} />}
                 </div>
-                {item.value && <p class="status-tile-value">{fill(item.value)}</p>}
                 {item.text && <div class="status-tile-text" set:html={rich(item.text)} />}
               </li>
             ))}
