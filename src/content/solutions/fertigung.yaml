@@ -24,7 +24,9 @@ translations:
       Für Werke mit Schichtbetrieb, in denen viele Mitarbeitende keinen eigenen Schreibtisch haben.
 
       ## Das Problem
-      Urlaub wird auf Papier beantragt. Anträge gehen verloren. Später weiß niemand, wer was freigegeben hat.
+      Die Frühschicht reicht vor Feierabend einen Urlaubsantrag auf Papier ein. Beim Schichtwechsel bleibt der Zettel im Büro liegen. Am nächsten Morgen ist unklar, wer den Antrag prüft.
+
+      Probieren Sie den Ablauf zunächst mit einer Schicht aus. Finden die Beschäftigten die zuständige Person ohne Rückfrage? Sieht die Schichtleitung nur die Anträge des eigenen Teams?
 
       ## Was die Plattform heute im Code bietet
       - Jedes Unternehmen hat eine eigene Datenbank. Kein anderes Unternehmen sieht Ihre Daten. Mehr dazu unter [Jede Firma für sich](feature:multi-tenancy).
@@ -63,7 +65,9 @@ translations:
       For plants running shifts, where many employees have no desk of their own.
 
       ## The problem
-      Leave is requested on paper. Requests get lost. Later nobody knows who approved what.
+      A worker hands in a paper leave request just before the early shift ends. The slip stays in the office at handover. By morning, nobody knows who should review it.
+
+      Try the process with one shift first. Can staff find the approver without asking a colleague? Can the shift supervisor see only requests from their own team?
 
       ## What the platform offers in the code today
       - Every company has its own database. No other company sees your data. More under [Every company on its own](feature:multi-tenancy).
@@ -102,7 +106,9 @@ translations:
       Bu çözüm vardiyalı çalışan fabrikalar içindir. Bu fabrikalarda çalışanların çoğunun kendi masası yoktur.
 
       ## Sorun
-      İzin kâğıt üzerinde istenir. Talepler kaybolur. Sonra neyi kimin onayladığını kimse bilmez.
+      Sabah vardiyasındaki bir çalışan çıkışta izin formunu bırakır. Vardiya değişince form ofiste kalır. Ertesi sabah talebi kimin inceleyeceği belli değildir.
+
+      İzin sürecini önce tek vardiyada deneyin. Çalışan, kimin onay vereceğini kimseye sormadan bulabiliyor mu? Vardiya sorumlusu yalnızca kendi ekibinin taleplerini mi görüyor?
 
       ## Platform bugün kodda neler sunuyor?
       - Her şirketin ayrı bir veritabanı vardır. Başka hiçbir şirket sizin verinizi görmez. Ayrıntılar [her şirket kendi alanında](feature:multi-tenancy) sayfasındadır.

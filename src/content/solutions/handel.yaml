@@ -24,7 +24,9 @@ translations:
       Für Händler mit mehreren Filialen und einem eigenen Onlineverkauf.
 
       ## Das Problem
-      Kundendaten, Bestellungen und Personalplanung liegen in getrennten Systemen. Zahlen werden von einem Bildschirm in den nächsten abgetippt.
+      Eine Kundin möchte einen online gekauften Artikel in der Filiale zurückgeben. Die Bestellung steht im Onlineshop, der Bestand im Warenwirtschaftssystem. Das Team an der Kasse muss die Bestellnummer erneut eingeben.
+
+      Klären Sie vor der Anbindung, wer die Rückgabe erfasst. Welches System führt den Bestand? Welche Bestelldaten braucht die Filiale dafür?
 
       ## Was die Plattform heute im Code bietet
       - Jedes Unternehmen hat eine eigene Datenbank. Kein anderes Unternehmen sieht Ihre Daten.
@@ -66,7 +68,9 @@ translations:
       For retailers with several branches and online sales of their own.
 
       ## The problem
-      Customer data, orders and staff planning sit in separate systems. Figures are retyped from one screen into the next.
+      A customer brings an online purchase back to a branch. The online shop holds the order and a separate system tracks stock. Staff at the till have to type in the order number again.
+
+      Before connecting the systems, decide who records the return. Which system keeps the stock count? Which order details does the branch need?
 
       ## What the platform offers in the code today
       - Every company has its own database. No other company sees your data.
@@ -108,7 +112,9 @@ translations:
       Bu çözüm, birden çok şubesi olan perakendeciler içindir. Bu şirketler internetten de satış yapar.
 
       ## Sorun
-      Müşteri verileri, siparişler ve personel planı ayrı sistemlerde durur. Çalışanlar rakamları bir ekrandan öbür ekrana elle yazar.
+      Müşteri internetten aldığı ürünü mağazaya iade etmek ister. Sipariş internet mağazasında, stok ayrı bir sistemdedir. Kasadaki çalışan sipariş numarasını yeniden yazar.
+
+      Sistemleri bağlamadan önce iadeyi kimin kaydedeceğini belirleyin. Stok hangi sistemde tutuluyor? Şubenin bunun için hangi sipariş bilgilerine ihtiyacı var?
 
       ## Platform bugün kodda neler sunuyor?
       - Her şirketin ayrı bir veritabanı vardır. Başka hiçbir şirket sizin verinizi görmez.
