@@ -33,8 +33,8 @@ translations:
             text: Der Code ist im Hauptzweig zusammengeführt und getestet. Die Umgebungen sind noch nicht installiert. Die Installation übernimmt unsere DevOps-Leitung.
           - title: Betrieb
             text: Die Umgebungen sollen bei einem europäischen Cloud-Anbieter laufen.
-          - title: Projektträger
-            text: "{{INVESTOR_NAME}} ({{COMPANY_NAME}}) ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Beträge und Beteiligungen nennen wir nicht."
+          - title: Investor
+            text: "{{INVESTOR_NAME}} investiert seit Dezember 2025 in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}."
           - title: Lizenz
             text: "Der Kern steht unter der MIT-Lizenz. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0. {{FIRST_APP_NAME}} steht unter GPL-3.0."
           - title: Pressekontakt
@@ -79,8 +79,8 @@ translations:
             text: The code is merged into the main branch and tested. The environments are not installed yet. Our DevOps lead carries out the installation.
           - title: Hosting
             text: The environments are to run with a European cloud provider.
-          - title: Project owner
-            text: "{{INVESTOR_NAME}} ({{COMPANY_NAME}}) is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. We do not name amounts or shareholdings."
+          - title: Investor
+            text: "{{INVESTOR_NAME}} has been an investor in {{PRODUCT_NAME}} and {{IDENTITY_NAME}} since December 2025."
           - title: Licence
             text: "The core is under the MIT licence. One extension for the hosting control panel is under AGPL-3.0. {{FIRST_APP_NAME}} is under GPL-3.0."
           - title: Press contact
@@ -125,8 +125,8 @@ translations:
             text: Kod ana dala birleştirildi ve test edildi. Ortamlar henüz kurulmadı. Kurulumu DevOps sorumlumuz yapacak. DevOps sorumlusu, sunucuları kuran ve işleten kişidir.
           - title: Sunucular
             text: Ortamlar Avrupa'da bir bulut sağlayıcısında çalışacak.
-          - title: Projenin sahibi
-            text: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Şirketin yasal adı {{COMPANY_NAME}} olarak yazılır. Para tutarı ve ortaklık payı paylaşmıyoruz."
+          - title: Yatırımcı
+            text: "{{INVESTOR_NAME}}, Aralık 2025’ten beri {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} yatırımcısıdır."
           - title: Lisans
             text: "Ana kod MIT lisansını kullanır. Barındırma yönetim panelinin bir eki AGPL-3.0 lisansını kullanır. {{FIRST_APP_NAME}} uygulaması GPL-3.0 lisansını kullanır."
           - title: Basın iletişimi

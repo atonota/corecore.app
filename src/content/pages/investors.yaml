@@ -7,9 +7,9 @@ translations:
     status: published
     eyebrow: Investor Relations
     title: "Investor Relations: {{INVESTOR_NAME}} und der Stand von {{PRODUCT_NAME}}"
-    summary: "{{INVESTOR_NAME}} ist das Unternehmen hinter {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Hier finden Sie den Stand des Codes, die Regeln und die Entscheidungsrechte."
+    summary: "{{INVESTOR_NAME}} investiert seit Dezember 2025 in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) entwickelt die eigenen Produkte {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Über {{IDENTITY_NAME}} melden Sie sich bei {{PRODUCT_NAME}} an.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) investiert seit Dezember 2025 in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Über {{IDENTITY_NAME}} melden Sie sich bei {{PRODUCT_NAME}} an.
 
       Auf dieser Seite steht nur, was sich im Code, in den Projektunterlagen oder in den Angaben des Unternehmens nachprüfen lässt: der Stand der fünf Lieferstufen, die Lizenzen, die Bedingungen für eine Veröffentlichung und die Regeln für Entscheidungen. Beträge, Beteiligungen, Finanzierungsrunden und Prognosen veröffentlichen wir nicht, weil wir sie hier nicht belegen können.
     sections:
@@ -180,7 +180,7 @@ translations:
           - **Einspielen:** Die DevOps-Leitung installiert die Umgebungen, spielt Versionen ein und nimmt sie bei Bedarf zurück.
           - **Offener Code:** Der Kern steht unter MIT. Eine Erweiterung für das Hosting-Kontrollpanel steht unter AGPL-3.0.
 
-          Beteiligungen, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie nicht belegen können. Wie Rollen und Regeln insgesamt zusammenspielen, lesen Sie auf der Seite [Unternehmensführung](page:governance).
+          Beteiligungsquoten, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie nicht belegen können. Wie Rollen und Regeln insgesamt zusammenspielen, lesen Sie auf der Seite [Unternehmensführung](page:governance).
       - id: struktur
         layout: table
         heading: Was wir belegen können
@@ -234,9 +234,9 @@ translations:
     status: published
     eyebrow: Investor relations
     title: "Investor relations: {{INVESTOR_NAME}} and the state of {{PRODUCT_NAME}}"
-    summary: "{{INVESTOR_NAME}} is the company behind {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. Here you find the state of the code, the rules and the decision rights."
+    summary: "{{INVESTOR_NAME}} has been an investor in {{PRODUCT_NAME}} and {{IDENTITY_NAME}} since December 2025."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) develops its own products, {{PRODUCT_NAME}} and {{IDENTITY_NAME}}. You can use {{IDENTITY_NAME}} to sign in to {{PRODUCT_NAME}}.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}) has been an investor in {{PRODUCT_NAME}} and {{IDENTITY_NAME}} since December 2025. You can use {{IDENTITY_NAME}} to sign in to {{PRODUCT_NAME}}.
 
       This page only sets out what you can check in the code, in the project records or in the company's own details: the state of the five delivery stages, the licences, the conditions for a release and the rules for decisions. We publish no amounts, shareholdings, funding rounds or forecasts, because we cannot prove them here.
     sections:
@@ -407,7 +407,7 @@ translations:
           - **Deployment:** the DevOps lead installs the environments, deploys versions and rolls them back when needed.
           - **Open code:** the core is under MIT. One extension for the hosting control panel is under AGPL-3.0.
 
-          We name no shareholdings, board seats or reporting duties here, because we cannot prove them. How roles and rules fit together is set out on the [corporate governance](page:governance) page.
+          We name no ownership percentages, board seats or reporting duties here, because we cannot prove them. How roles and rules fit together is set out on the [corporate governance](page:governance) page.
       - id: struktur
         layout: table
         heading: What we can prove
@@ -461,9 +461,9 @@ translations:
     status: published
     eyebrow: Yatırımcı ilişkileri
     title: "{{INVESTOR_NAME}} ve {{PRODUCT_NAME}} ürününün bugünkü durumu"
-    summary: "{{INVESTOR_NAME}}, {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasındaki şirkettir. Bu sayfa kodun durumunu, kuralları ve karar yetkilerini anlatır."
+    summary: "{{INVESTOR_NAME}}, Aralık 2025’ten beri {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} yatırımcısıdır."
     body: |
-      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}), {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerini geliştirir. {{IDENTITY_NAME}}, {{PRODUCT_NAME}} için varsayılan giriş yöntemidir.
+      [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) ({{COMPANY_NAME}}), Aralık 2025’ten beri {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} yatırımcısıdır. {{IDENTITY_NAME}}, {{PRODUCT_NAME}} için varsayılan giriş yöntemidir.
 
       Bu sayfa yalnız doğrulanabilen bilgileri verir. Bu bilgiler kodda, proje belgelerinde ya da şirket bilgilerinde yazılıdır. Örneğin beş teslim aşamasının durumu bu bilgilerdendir. Lisanslar, yayın koşulları ve karar kuralları da bu bilgilerdendir. Bu sayfada para tutarı yayımlamıyoruz. Ortaklık payı, yatırım turu ve tahmin de yayımlamıyoruz. Bu bilgileri burada kanıtlayamayız.
     sections:

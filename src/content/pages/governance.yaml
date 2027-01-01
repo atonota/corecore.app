@@ -44,9 +44,9 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}} und die Produkte"
         intro: |
-          Das Unternehmen [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) steht hinter {{PRODUCT_NAME}} und dem Identitätsprodukt {{IDENTITY_NAME}}. Der Code beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) investiert seit Dezember 2025 in {{PRODUCT_NAME}} und {{IDENTITY_NAME}}. Der Code beider Produkte liegt in den öffentlichen [Repositorys der Organisation]({{GITHUB_ORG_URL}}).
 
-          Beteiligungen, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie auf dieser Website nicht belegen können. Mehr über {{INVESTOR_NAME}} und den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
+          Beteiligungsquoten, Beiratssitze oder Berichtspflichten nennen wir hier nicht, weil wir sie auf dieser Website nicht belegen können. Mehr über {{INVESTOR_NAME}} und den Stand des Produkts lesen Sie auf der Seite [Investor Relations](page:investors).
         links:
           - label: Zu Investor Relations
             to: page:investors
@@ -132,9 +132,9 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}} and the products"
         intro: |
-          The company [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) is behind {{PRODUCT_NAME}} and the identity product {{IDENTITY_NAME}}. The code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) has been an investor in {{PRODUCT_NAME}} and {{IDENTITY_NAME}} since December 2025. The code of both products is in the public [repositories of the organisation]({{GITHUB_ORG_URL}}).
 
-          We name no shareholdings, board seats or reporting duties here, because we cannot prove them on this website. Read more about {{INVESTOR_NAME}} and the state of the product on the [investor relations](page:investors) page.
+          We name no ownership percentages, board seats or reporting duties here, because we cannot prove them on this website. Read more about {{INVESTOR_NAME}} and the state of the product on the [investor relations](page:investors) page.
         links:
           - label: Go to investor relations
             to: page:investors
@@ -220,7 +220,7 @@ translations:
         layout: prose
         heading: "{{INVESTOR_NAME}} ve ürünler"
         intro: |
-          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}) bir şirkettir. Şirket {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} ürünlerinin arkasında durur. {{IDENTITY_NAME}} bir kimlik ürünüdür. İki ürünün kodu da kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
+          [{{INVESTOR_NAME}}]({{INVESTOR_URL}}), Aralık 2025’ten beri {{PRODUCT_NAME}} ve {{IDENTITY_NAME}} yatırımcısıdır. {{IDENTITY_NAME}} bir kimlik ürünüdür. İki ürünün kodu da kuruluşun herkese açık [kod depolarında]({{GITHUB_ORG_URL}}) durur.
 
           Bu sayfada ortaklık payı yazmıyoruz. Kurul üyeliği ve rapor yükümlülüğü de yazmıyoruz. Bu bilgileri bu sitede kanıtlayamayız. Şirket ve ürünün durumu hakkında daha fazla bilgi [yatırımcı ilişkileri](page:investors) sayfasındadır.
         links:

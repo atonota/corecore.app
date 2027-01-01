@@ -6,7 +6,7 @@ export const PRODUCT_NAME = 'corecore';
 /** The wordmark splits the product name into two parts; the second part takes the accent colour. */
 export const WORDMARK = ['core', 'core'];
 /** Name of the identity product that provides sign-in. */
-export const IDENTITY_NAME = 'idp pass';
+export const IDENTITY_NAME = 'idpass';
 /** The company behind the products (investor relations, company and news pages). */
 export const INVESTOR_NAME = 'AtonotA';
 export const INVESTOR_URL = 'https://atonota.com';
