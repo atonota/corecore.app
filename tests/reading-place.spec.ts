@@ -244,7 +244,23 @@ test('after a press on the text Tab goes on from that text, not from the top of 
   await arrive(page, 'tr', [1280, 800]);
   await page.locator(REJECT).click();
   await expect(page.locator(BANNER)).toBeHidden();
-  await scrollTo(page, 0.5);
+  // Place a real link above the text. The middle of the page may contain no links at all.
+  await page.evaluate(() => {
+    const header = document.querySelector('.site-header')!.getBoundingClientRect().bottom;
+    const links = [...document.querySelectorAll('main a[href]')].filter((a) => a.getClientRects().length);
+    const texts = [...document.querySelectorAll('main :is(h2, h3, p)')].filter((el) =>
+      !el.closest('a, button, summary') && el.getClientRects().length);
+    const link = links.find((a) => {
+      const r = a.getBoundingClientRect();
+      return r.top > innerHeight && texts.some((t) => {
+        const box = t.getBoundingClientRect();
+        return (a.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+          box.top > r.bottom && box.bottom - r.top < innerHeight - header - 32;
+      });
+    });
+    if (!link) throw new Error('Expected a link above readable text beyond the first screen');
+    window.scrollBy({ top: link.getBoundingClientRect().top - header - 16, behavior: 'instant' });
+  });
   // The lowest heading or paragraph on the screen that has a control above it on the screen.
   const point = await page.evaluate(() => {
     const line = document.querySelector('.site-header')!.getBoundingClientRect().bottom;
@@ -254,8 +270,10 @@ test('after a press on the text Tab goes on from that text, not from the top of 
     });
     const el = texts.reverse().find((t) => [...document.querySelectorAll('main a[href]')].some((a) => {
       const r = a.getBoundingClientRect();
-      return r.top > line && a.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING;
-    }))!;
+      return r.width > 0 && r.top > line && r.bottom < t.getBoundingClientRect().top &&
+        a.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING;
+    }));
+    if (!el) throw new Error('Expected a clickable text line below a visible link');
     el.setAttribute('data-pressed', '');
     const range = document.createRange();
     range.selectNodeContents(el);
